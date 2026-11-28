@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Rutin?">
-<strong>Rutin</strong> currently has <strong>141 news articles</strong>, with 8 predicted indications.
+<strong>Rutin</strong> currently has <strong>146 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page combines the AI-predicted indications for Rutin with the latest health
 <p><a href="{{ '/drugs/rutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (141)
+## Related News (146)
+
+### [One Simple Dietary Change Can Reduce Blood Sugar Spikes by 27%](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWVtUThRLUQtLTJYMzRyRUpBd25OTnFNcHBTRkFZams4VTRYdGxsdmFQRVlUR3ZzN0k2b0gyQmk0UEdzWFc5cTNYRU9wb3NvNWpEUkp0WVNjRlFRNU9sZlNMVElneTJza2lSUjJQOXVvNWx6Q0tTbkhLLUlSaUc4d29XYnlXbm80MlpraUFHeVF1WkJV?oc=5)
+
+2026-11-28 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWVtUThRLUQtLTJYMzRyRUpBd25OTnFNcHBTRkFZams4VTRYdGxsdmFQRVlUR3ZzN0k2b0gyQmk0UEdzWFc5cTNYRU9wb3NvNWpEUkp0WVNjRlFRNU9sZlNMVElneTJza2lSUjJQOXVvNWx6Q0tTbkhLLUlSaUc4d29XYnlXbm80MlpraUFHeVF1WkJV?oc=5)
+
+---
 
 ### [Tinnitus Is Connected Somehow to a Crucial Bodily Function](https://news.google.com/rss/articles/CBMikAFBVV95cUxONDM0OHJsY1RzanY0YUtsbmZRMVJ3dHBaVlFybk5Xam1hUVJmVlJYUlZzc0djNURhVWtYMGhvQVRiYUQ2cm9fZFd6Y1FJWE1UYWFrQ0JIcDR1d0VCZ2Q2SzcwU3E1UkRib3ZGa0RXVXYyWDZuQlBGTGE5NDE4a3NCX3cxQ2xpRlJrQmtkUnJYVmU?oc=5)
 
@@ -50,11 +58,27 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMikAFBVV95cUxONDM0
 
 ---
 
+### [Brain area’s mysterious role in speech decoded at last](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JU0E0bkx1S1o1WUxNd1dFdnoyb2RhNTNXODVtSzE1ZXdWUEVHcjNKRUVoaXR0T3pUaVRhTld0Q3R2dFp1TTZTY2Q3WEo3TUZsbmlISHJidWRuc2pGMTRR?oc=5)
+
+2026-11-27 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JU0E0bkx1S1o1WUxNd1dFdnoyb2RhNTNXODVtSzE1ZXdWUEVHcjNKRUVoaXR0T3pUaVRhTld0Q3R2dFp1TTZTY2Q3WEo3TUZsbmlISHJidWRuc2pGMTRR?oc=5)
+
+---
+
 ### [What went right this week: the good news that matters - Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 
 2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
 
 Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
+
+---
+
+### [Chromosome ‘glue’ could boost fertility by stabilizing ageing eggs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YTRiZnBGY0h2N3hFZnhpSnB3SHFJT08xaXNKMFJ1NzhUX2JoaXlwVzhadkx4V0lpcE16b2JjOGVGRFVub1NSMGhfMmVMa2lTOGd1WU9ZSWJ6ZVVHR193?oc=5)
+
+2026-11-27 <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YTRiZnBGY0h2N3hFZnhpSnB3SHFJT08xaXNKMFJ1NzhUX2JoaXlwVzhadkx4V0lpcE16b2JjOGVGRFVub1NSMGhfMmVMa2lTOGd1WU9ZSWJ6ZVVHR193?oc=5)
 
 ---
 
@@ -119,6 +143,14 @@ Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ
 2026-11-25 <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxObHMzTnhiYVFZQm93YkFmbHF3X1ZHYkxuUDVxSFBpb0ZTQjUxVnVMNnRzYU9SLXlMaTZsS21lMG43SGZnWS01Yl9oYkowVEVMYXlxWGZKcVNHZnY1S2RweFVYQ3pMRWg1WVlYTVhHOGlkaGVnWmpRRHJ3MXBYRW9ZY196anZ3UUJsQl9SclhYazM2c1ptWW15dHk2aXoxM1lvWTNWSg?oc=5)
+
+---
+
+### [Earth's Strange New Moonlet Has Revealed Something Astronomers Predicted in 1878](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0VhVHZaaHFmSnlyY2xTZlBuRmVqRzFQTjFpeFpIYm1vMmd2Nm1Vb1lsMFBvRHl6c1JLcWhwamx5dFVFY0RWLVFNaXVqR3RfY0htRkF4bmdUc0F1WUszaktURHlrZzQ0QUs2alh2V28zMXg0UWwxVEhxcUJ4cGlTcVptSkFYTWxFa001OFpwZVRfWGFKdmxCdWQzcklMbDltYXdMUE5fN3lhQQ?oc=5)
+
+2026-11-25 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0VhVHZaaHFmSnlyY2xTZlBuRmVqRzFQTjFpeFpIYm1vMmd2Nm1Vb1lsMFBvRHl6c1JLcWhwamx5dFVFY0RWLVFNaXVqR3RfY0htRkF4bmdUc0F1WUszaktURHlrZzQ0QUs2alh2V28zMXg0UWwxVEhxcUJ4cGlTcVptSkFYTWxFa001OFpwZVRfWGFKdmxCdWQzcklMbDltYXdMUE5fN3lhQQ?oc=5)
 
 ---
 
@@ -226,9 +258,17 @@ Source: [Gizmodo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnBpajNPV
 
 ---
 
+### [Doctors Warn of Hidden Risk From Pickleball](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGhvV0FpQWlwZ1dpY3hRcmxXWDdzU0lNOEtkZW5xbU1zdG05WHhERy04azczX2pfaEFIOU5nek84eERjRVlBbS1Fb2g0TmdNZVdtQ1lPaGgzZkZrR3FCLVJJVF9BSmhJYjZJQVZGU0luc0pEVE05Ymk3UlNpVDVfbUVaLUpFVHZVZ1MzNA?oc=5)
+
+2026-11-24 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [Newser](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGhvV0FpQWlwZ1dpY3hRcmxXWDdzU0lNOEtkZW5xbU1zdG05WHhERy04azczX2pfaEFIOU5nek84eERjRVlBbS1Fb2g0TmdNZVdtQ1lPaGgzZkZrR3FCLVJJVF9BSmhJYjZJQVZGU0luc0pEVE05Ymk3UlNpVDVfbUVaLUpFVHZVZ1MzNA?oc=5)
+
+---
+
 ### [The Mortality Gap Between Black and White Americans Is Shrinking - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnlpYU96SUUydnc2OFNXTG9CNmZDWUFud3B4NzAzQmJhQk9ZS3RSWEh5Y2hwWHViUVlpTEpGSU1HUmRFbjJpeFRpRWEtQzdkeE1QQ0NKYVBCUC1KU3hLNWVONlZveXFxbkdHMG45X2tNbVcyTEtldjZZdkcySzNrSHhKa1lFVWIzTFV0Mnd3?oc=5)
 
-2026-11-24 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span> <span class="news-indication-tag">MI</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnlpYU96SUUydnc2OFNXTG9CNmZDWUFud3B4NzAzQmJhQk9ZS3RSWEh5Y2hwWHViUVlpTEpGSU1HUmRFbjJpeFRpRWEtQzdkeE1QQ0NKYVBCUC1KU3hLNWVONlZveXFxbkdHMG45X2tNbVcyTEtldjZZdkcySzNrSHhKa1lFVWIzTFV0Mnd3?oc=5)
 
@@ -276,7 +316,7 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkdU
 
 ### [Is There Such a Thing as Too Much Sleep? - The New York Times](https://news.google.com/rss/articles/CBMia0FVX3lxTE5tT0lsdVRYVzRzcVQ4TG9CWl90aVNiRjdqbVBfSHBxMzRERkdHNG8wUHdyRDFzZUx6TUx6bHNxeEtBS0ZaQmdfRFFiT1lQT192M3dDaUMyNUw1WWJUdlZjLVYxZjMyQ3VZN1BJ?oc=5)
 
-2026-11-24 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
+2026-11-24 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">UC</span> <span class="news-indication-tag">MI</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMia0FVX3lxTE5tT0lsdVRYVzRzcVQ4TG9CWl90aVNiRjdqbVBfSHBxMzRERkdHNG8wUHdyRDFzZUx6TUx6bHNxeEtBS0ZaQmdfRFFiT1lQT192M3dDaUMyNUw1WWJUdlZjLVYxZjMyQ3VZN1BJ?oc=5)
 
@@ -332,7 +372,7 @@ Source: [WHAS11](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaWxhVmNBZm
 
 ### [Measles Is a Growing Risk for Adults in the United States - The New York Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGtaQzBHT0syWURzekZ3WkxPWEVlcXFlZXRGVXZHNGh1akRVTlA4c2dxNHlJbzNNWnBIekU5Wi1VRkhOUEhNU0lPNmRsVnE2TXJIVURzYkFWektCTk1fVXMwQmFBMmdpUXdUcndKemV5R2g4eXBRVmRzSnN6S0c3QjRVN28?oc=5)
 
-2026-11-23 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span> <span class="news-indication-tag">RA</span>
+2026-11-23 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZGtaQzBHT0syWURzekZ3WkxPWEVlcXFlZXRGVXZHNGh1akRVTlA4c2dxNHlJbzNNWnBIekU5Wi1VRkhOUEhNU0lPNmRsVnE2TXJIVURzYkFWektCTk1fVXMwQmFBMmdpUXdUcndKemV5R2g4eXBRVmRzSnN6S0c3QjRVN28?oc=5)
 

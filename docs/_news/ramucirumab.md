@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ramucirumab?">
-<strong>Ramucirumab</strong> currently has <strong>96 news articles</strong>, with 10 predicted indications.
+<strong>Ramucirumab</strong> currently has <strong>98 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page combines the AI-predicted indications for Ramucirumab with the latest 
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (96)
+## Related News (98)
+
+### [I’m an oncologist — here’s exactly what I’d do if someone in my family was diagnosed with cancer - New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHJUUm1VbjUwQ2hRRG9qQVpiMno2RXl4cm03WGFLUUM5X0ZyQVpEN2ZMUWExQ1lWUHhNT0NKc2RKTUp0QWxTSkRLQUhLTV9uRUVBVVVlNnJUajBzQ05YMkNqMm8tbXMxNFhLdUt0YlZjMS1YcFFUME9qS1pCQ1lXTGFtb3hiX1BPclRQd1BVSHg1ZGt0d254VnRMSjZZOGppbjdfZg?oc=5)
+
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">MI</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHJUUm1VbjUwQ2hRRG9qQVpiMno2RXl4cm03WGFLUUM5X0ZyQVpEN2ZMUWExQ1lWUHhNT0NKc2RKTUp0QWxTSkRLQUhLTV9uRUVBVVVlNnJUajBzQ05YMkNqMm8tbXMxNFhLdUt0YlZjMS1YcFFUME9qS1pCQ1lXTGFtb3hiX1BPclRQd1BVSHg1ZGt0d254VnRMSjZZOGppbjdfZg?oc=5)
+
+---
 
 ### [Scientists ‘reprogramme’ immune system to fight melanoma - The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGtzWVg5LUtZcFBOWjd6bE5XMDNoc2pLanI2blJ1MnlOVm93c21JR1F5SDRZZlk4ODZsaHpzc1IwTWFpdU9GbnhRMkd3ZjlqWWVwclo5M0ZHOThMRTQ3b1ZVa28wZURzWlVOQ1ZZd2lhN2FqdWFNR1ZTbHBZYVEtTHRKaDdrT2dWNlpzT2RqeEx5aUpoQ3Vjak9iQ0VEQ0E?oc=5)
 
@@ -73,6 +81,14 @@ Source: [Inquirer.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNaFlk
 2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
 
 Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
+
+---
+
+### [Something in New York City's Soil Kills Lung Cancer Cells](https://news.google.com/rss/articles/CBMijgFBVV95cUxQa05CZWg4aDU5ZUJ3ZXhMM002LWVweUxHazZpQWlReU9vRWc3SzZNdkk4ZFBLR2JzaGc1cHhQejlqX0lTY2NIVGtzeE5JRGFzVWs1cUs5dmwwZXREVDBvTk9NNW44R3VXblp6S0pvRHBzczdlTDlKRlc1YndpUlV3Z1p0eUREaGZnTWw2Y1hR?oc=5)
+
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">RA</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMijgFBVV95cUxQa05CZWg4aDU5ZUJ3ZXhMM002LWVweUxHazZpQWlReU9vRWc3SzZNdkk4ZFBLR2JzaGc1cHhQejlqX0lTY2NIVGtzeE5JRGFzVWs1cUs5dmwwZXREVDBvTk9NNW44R3VXblp6S0pvRHBzczdlTDlKRlc1YndpUlV3Z1p0eUREaGZnTWw2Y1hR?oc=5)
 
 ---
 
@@ -190,7 +206,7 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aMWJMQ05XN2
 
 ### [The Mortality Gap Between Black and White Americans Is Shrinking - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnlpYU96SUUydnc2OFNXTG9CNmZDWUFud3B4NzAzQmJhQk9ZS3RSWEh5Y2hwWHViUVlpTEpGSU1HUmRFbjJpeFRpRWEtQzdkeE1QQ0NKYVBCUC1KU3hLNWVONlZveXFxbkdHMG45X2tNbVcyTEtldjZZdkcySzNrSHhKa1lFVWIzTFV0Mnd3?oc=5)
 
-2026-11-24 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span> <span class="news-indication-tag">MI</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnlpYU96SUUydnc2OFNXTG9CNmZDWUFud3B4NzAzQmJhQk9ZS3RSWEh5Y2hwWHViUVlpTEpGSU1HUmRFbjJpeFRpRWEtQzdkeE1QQ0NKYVBCUC1KU3hLNWVONlZveXFxbkdHMG45X2tNbVcyTEtldjZZdkcySzNrSHhKa1lFVWIzTFV0Mnd3?oc=5)
 

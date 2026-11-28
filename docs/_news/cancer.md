@@ -3,7 +3,7 @@ layout: default
 title: "tumor (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor (cancer). 96 articles, 1 related drugs."
+description: "Health news about tumor (cancer). 98 articles, 1 related drugs."
 permalink: /news/cancer/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about tumor (cancer)?">
-<strong>tumor (cancer)</strong> currently has <strong>96 news articles</strong> and 1 related drugs.
+<strong>tumor (cancer)</strong> currently has <strong>98 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “tumor” and lists the
 </ul>
 </div>
 
-## Related News (96)
+## Related News (98)
+
+### [I’m an oncologist — here’s exactly what I’d do if someone in my family was diagnosed with cancer - New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHJUUm1VbjUwQ2hRRG9qQVpiMno2RXl4cm03WGFLUUM5X0ZyQVpEN2ZMUWExQ1lWUHhNT0NKc2RKTUp0QWxTSkRLQUhLTV9uRUVBVVVlNnJUajBzQ05YMkNqMm8tbXMxNFhLdUt0YlZjMS1YcFFUME9qS1pCQ1lXTGFtb3hiX1BPclRQd1BVSHg1ZGt0d254VnRMSjZZOGppbjdfZg?oc=5)
+
+2026-11-27
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHJUUm1VbjUwQ2hRRG9qQVpiMno2RXl4cm03WGFLUUM5X0ZyQVpEN2ZMUWExQ1lWUHhNT0NKc2RKTUp0QWxTSkRLQUhLTV9uRUVBVVVlNnJUajBzQ05YMkNqMm8tbXMxNFhLdUt0YlZjMS1YcFFUME9qS1pCQ1lXTGFtb3hiX1BPclRQd1BVSHg1ZGt0d254VnRMSjZZOGppbjdfZg?oc=5)
+
+---
 
 ### [Scientists ‘reprogramme’ immune system to fight melanoma - The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGtzWVg5LUtZcFBOWjd6bE5XMDNoc2pLanI2blJ1MnlOVm93c21JR1F5SDRZZlk4ODZsaHpzc1IwTWFpdU9GbnhRMkd3ZjlqWWVwclo5M0ZHOThMRTQ3b1ZVa28wZURzWlVOQ1ZZd2lhN2FqdWFNR1ZTbHBZYVEtTHRKaDdrT2dWNlpzT2RqeEx5aUpoQ3Vjak9iQ0VEQ0E?oc=5)
 
@@ -61,6 +69,14 @@ Source: [Inquirer.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNaFlk
 2026-11-27
 
 Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
+
+---
+
+### [Something in New York City's Soil Kills Lung Cancer Cells](https://news.google.com/rss/articles/CBMijgFBVV95cUxQa05CZWg4aDU5ZUJ3ZXhMM002LWVweUxHazZpQWlReU9vRWc3SzZNdkk4ZFBLR2JzaGc1cHhQejlqX0lTY2NIVGtzeE5JRGFzVWs1cUs5dmwwZXREVDBvTk9NNW44R3VXblp6S0pvRHBzczdlTDlKRlc1YndpUlV3Z1p0eUREaGZnTWw2Y1hR?oc=5)
+
+2026-11-27
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMijgFBVV95cUxQa05CZWg4aDU5ZUJ3ZXhMM002LWVweUxHazZpQWlReU9vRWc3SzZNdkk4ZFBLR2JzaGc1cHhQejlqX0lTY2NIVGtzeE5JRGFzVWs1cUs5dmwwZXREVDBvTk9NNW44R3VXblp6S0pvRHBzczdlTDlKRlc1YndpUlV3Z1p0eUREaGZnTWw2Y1hR?oc=5)
 
 ---
 

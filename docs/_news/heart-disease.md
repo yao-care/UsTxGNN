@@ -3,7 +3,7 @@ layout: default
 title: "CAD (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about CAD (heart disease). 61 articles, 1 related drugs."
+description: "Health news about CAD (heart disease). 63 articles, 1 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about CAD (heart disease)?">
-<strong>CAD (heart disease)</strong> currently has <strong>61 news articles</strong> and 1 related drugs.
+<strong>CAD (heart disease)</strong> currently has <strong>63 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “CAD” and lists the d
 </ul>
 </div>
 
-## Related News (61)
+## Related News (63)
 
 ### [Scientists Find Early 'Red Flags' That Can Predict Cardiovascular Events Decades Ahead](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1LOUtuNWQ2STFtM2hMdzVTQ1FvR3hKR0I2X0k3V3hWTUVUSHJ2MFhoLUNRa3dBMDFrYVVyYWphTzN4OFhiVEJUUnlWZ01kV1dlajY0QTBvSk4wUlI1d1FfOHM3RUNpS180QmVyVlNseTNsT0ZhR0k0QW5hMnBldWlQbjQ3cG5OMzkzb1lobkpRdkM4Q1hselNfWXNuaDc0dUV6bUV2SG13SmJJN2NGNkV6b0NfcVNENkJteE1HM09EdEltMHE4alJ6S0gyVE9WR2c?oc=5)
 
@@ -48,11 +48,27 @@ Source: [Inquirer.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNaFlk
 
 ---
 
+### [Chromosome ‘glue’ could boost fertility by stabilizing ageing eggs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YTRiZnBGY0h2N3hFZnhpSnB3SHFJT08xaXNKMFJ1NzhUX2JoaXlwVzhadkx4V0lpcE16b2JjOGVGRFVub1NSMGhfMmVMa2lTOGd1WU9ZSWJ6ZVVHR193?oc=5)
+
+2026-11-27
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YTRiZnBGY0h2N3hFZnhpSnB3SHFJT08xaXNKMFJ1NzhUX2JoaXlwVzhadkx4V0lpcE16b2JjOGVGRFVub1NSMGhfMmVMa2lTOGd1WU9ZSWJ6ZVVHR193?oc=5)
+
+---
+
 ### [For decades, scientists may have misunderstood how brain cells work - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EYU4zTzNjZ0NleHRsd1VOVDZESWc5NlpRMDJMTlVQb3h6a0dNZHhvOVB4LWZobEg2QkJLc2JQQ09yd2FuQzJPV3VsRUxnU2dESkt6N0VVa1dSOF9lQ3k0YmZYWlFpR0lPb05tdnE2aw?oc=5)
 
 2026-11-26
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EYU4zTzNjZ0NleHRsd1VOVDZESWc5NlpRMDJMTlVQb3h6a0dNZHhvOVB4LWZobEg2QkJLc2JQQ09yd2FuQzJPV3VsRUxnU2dESkt6N0VVa1dSOF9lQ3k0YmZYWlFpR0lPb05tdnE2aw?oc=5)
+
+---
+
+### [Contraceptive pill usage in Great Britain fell drastically in last decade, research finds - The Guardian](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkE2QkpXZHFaZDQyYjRDdE5wUm4tcVFyajU3NkR2cDJBaFNmMHZKd20tc0Rpdk1aemlIaEhqUlNKeXE3VDJJRjR3VlZXZEZlbjkyUDVObjdEaVB5c2RndzBtdW1IU19wMVltdWNuX25qOGVYd0pxTWk3dFNCY0p0eEtSczNiZEc1bl9PcGtIUnRUTGhrVjdFSFBLTnNHdE85LUVsUXk2SGtfVV9hcDN1a0lKOUNwZDNmX0IxazBUeXNIcmRobHRfekdmaTZtclhzLWc?oc=5)
+
+2026-11-26
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkE2QkpXZHFaZDQyYjRDdE5wUm4tcVFyajU3NkR2cDJBaFNmMHZKd20tc0Rpdk1aemlIaEhqUlNKeXE3VDJJRjR3VlZXZEZlbjkyUDVObjdEaVB5c2RndzBtdW1IU19wMVltdWNuX25qOGVYd0pxTWk3dFNCY0p0eEtSczNiZEc1bl9PcGtIUnRUTGhrVjdFSFBLTnNHdE85LUVsUXk2SGtfVV9hcDN1a0lKOUNwZDNmX0IxazBUeXNIcmRobHRfekdmaTZtclhzLWc?oc=5)
 
 ---
 

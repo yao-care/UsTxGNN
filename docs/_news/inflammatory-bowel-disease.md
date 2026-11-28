@@ -3,7 +3,7 @@ layout: default
 title: "UC (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about UC (inflammatory bowel disease). 139 articles, 6 related drugs."
+description: "Health news about UC (inflammatory bowel disease). 144 articles, 6 related drugs."
 permalink: /news/inflammatory-bowel-disease/
 last_modified_at: 2026-11-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about UC (inflammatory bowel disease)?">
-<strong>UC (inflammatory bowel disease)</strong> currently has <strong>139 news articles</strong> and 6 related drugs.
+<strong>UC (inflammatory bowel disease)</strong> currently has <strong>144 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “UC” and lists the dr
 </ul>
 </div>
 
-## Related News (139)
+## Related News (144)
+
+### [One Simple Dietary Change Can Reduce Blood Sugar Spikes by 27%](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWVtUThRLUQtLTJYMzRyRUpBd25OTnFNcHBTRkFZams4VTRYdGxsdmFQRVlUR3ZzN0k2b0gyQmk0UEdzWFc5cTNYRU9wb3NvNWpEUkp0WVNjRlFRNU9sZlNMVElneTJza2lSUjJQOXVvNWx6Q0tTbkhLLUlSaUc4d29XYnlXbm80MlpraUFHeVF1WkJV?oc=5)
+
+2026-11-28
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWVtUThRLUQtLTJYMzRyRUpBd25OTnFNcHBTRkFZams4VTRYdGxsdmFQRVlUR3ZzN0k2b0gyQmk0UEdzWFc5cTNYRU9wb3NvNWpEUkp0WVNjRlFRNU9sZlNMVElneTJza2lSUjJQOXVvNWx6Q0tTbkhLLUlSaUc4d29XYnlXbm80MlpraUFHeVF1WkJV?oc=5)
+
+---
 
 ### [Tinnitus Is Connected Somehow to a Crucial Bodily Function](https://news.google.com/rss/articles/CBMikAFBVV95cUxONDM0OHJsY1RzanY0YUtsbmZRMVJ3dHBaVlFybk5Xam1hUVJmVlJYUlZzc0djNURhVWtYMGhvQVRiYUQ2cm9fZFd6Y1FJWE1UYWFrQ0JIcDR1d0VCZ2Q2SzcwU3E1UkRib3ZGa0RXVXYyWDZuQlBGTGE5NDE4a3NCX3cxQ2xpRlJrQmtkUnJYVmU?oc=5)
 
@@ -45,11 +53,27 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMikAFBVV95cUxONDM0
 
 ---
 
+### [Brain area’s mysterious role in speech decoded at last](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JU0E0bkx1S1o1WUxNd1dFdnoyb2RhNTNXODVtSzE1ZXdWUEVHcjNKRUVoaXR0T3pUaVRhTld0Q3R2dFp1TTZTY2Q3WEo3TUZsbmlISHJidWRuc2pGMTRR?oc=5)
+
+2026-11-27
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JU0E0bkx1S1o1WUxNd1dFdnoyb2RhNTNXODVtSzE1ZXdWUEVHcjNKRUVoaXR0T3pUaVRhTld0Q3R2dFp1TTZTY2Q3WEo3TUZsbmlISHJidWRuc2pGMTRR?oc=5)
+
+---
+
 ### [What went right this week: the good news that matters - Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 
 2026-11-27
 
 Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
+
+---
+
+### [Chromosome ‘glue’ could boost fertility by stabilizing ageing eggs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YTRiZnBGY0h2N3hFZnhpSnB3SHFJT08xaXNKMFJ1NzhUX2JoaXlwVzhadkx4V0lpcE16b2JjOGVGRFVub1NSMGhfMmVMa2lTOGd1WU9ZSWJ6ZVVHR193?oc=5)
+
+2026-11-27
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YTRiZnBGY0h2N3hFZnhpSnB3SHFJT08xaXNKMFJ1NzhUX2JoaXlwVzhadkx4V0lpcE16b2JjOGVGRFVub1NSMGhfMmVMa2lTOGd1WU9ZSWJ6ZVVHR193?oc=5)
 
 ---
 
@@ -114,6 +138,14 @@ Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ
 2026-11-25
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxObHMzTnhiYVFZQm93YkFmbHF3X1ZHYkxuUDVxSFBpb0ZTQjUxVnVMNnRzYU9SLXlMaTZsS21lMG43SGZnWS01Yl9oYkowVEVMYXlxWGZKcVNHZnY1S2RweFVYQ3pMRWg1WVlYTVhHOGlkaGVnWmpRRHJ3MXBYRW9ZY196anZ3UUJsQl9SclhYazM2c1ptWW15dHk2aXoxM1lvWTNWSg?oc=5)
+
+---
+
+### [Earth's Strange New Moonlet Has Revealed Something Astronomers Predicted in 1878](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0VhVHZaaHFmSnlyY2xTZlBuRmVqRzFQTjFpeFpIYm1vMmd2Nm1Vb1lsMFBvRHl6c1JLcWhwamx5dFVFY0RWLVFNaXVqR3RfY0htRkF4bmdUc0F1WUszaktURHlrZzQ0QUs2alh2V28zMXg0UWwxVEhxcUJ4cGlTcVptSkFYTWxFa001OFpwZVRfWGFKdmxCdWQzcklMbDltYXdMUE5fN3lhQQ?oc=5)
+
+2026-11-25
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0VhVHZaaHFmSnlyY2xTZlBuRmVqRzFQTjFpeFpIYm1vMmd2Nm1Vb1lsMFBvRHl6c1JLcWhwamx5dFVFY0RWLVFNaXVqR3RfY0htRkF4bmdUc0F1WUszaktURHlrZzQ0QUs2alh2V28zMXg0UWwxVEhxcUJ4cGlTcVptSkFYTWxFa001OFpwZVRfWGFKdmxCdWQzcklMbDltYXdMUE5fN3lhQQ?oc=5)
 
 ---
 
@@ -218,6 +250,14 @@ Source: [Space](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQamQyRW9UOGN
 2026-11-24
 
 Source: [Gizmodo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnBpajNPVHdPVDBOV2pkdUJWeTc2cWVVVW5JdVZHNVY4M2liMVhQMVYzVGVsNFRFdERmM3lvRUkxSE43N1ZvM1BPTWtObkpmOERYYkxob1JNNkFqTlJwTXFjSEc0dU1HZzZQWG1xTkd4dWJHSDRjM0pXYktLb0dxRkFyQm9ILWpwOEdiVndZVGRXUXp5NXZlRUNYOHBuZXZ4R2xTSlNKUGJKVmJVUFozcw?oc=5)
+
+---
+
+### [Doctors Warn of Hidden Risk From Pickleball](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGhvV0FpQWlwZ1dpY3hRcmxXWDdzU0lNOEtkZW5xbU1zdG05WHhERy04azczX2pfaEFIOU5nek84eERjRVlBbS1Fb2g0TmdNZVdtQ1lPaGgzZkZrR3FCLVJJVF9BSmhJYjZJQVZGU0luc0pEVE05Ymk3UlNpVDVfbUVaLUpFVHZVZ1MzNA?oc=5)
+
+2026-11-24
+
+Source: [Newser](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGhvV0FpQWlwZ1dpY3hRcmxXWDdzU0lNOEtkZW5xbU1zdG05WHhERy04azczX2pfaEFIOU5nek84eERjRVlBbS1Fb2g0TmdNZVdtQ1lPaGgzZkZrR3FCLVJJVF9BSmhJYjZJQVZGU0luc0pEVE05Ymk3UlNpVDVfbUVaLUpFVHZVZ1MzNA?oc=5)
 
 ---
 

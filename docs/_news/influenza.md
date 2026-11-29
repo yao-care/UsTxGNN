@@ -3,9 +3,9 @@ layout: default
 title: "flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about flu (influenza). 51 articles, 2 related drugs."
+description: "Health news about flu (influenza). 53 articles, 2 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-29
 ---
 
 # flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="What news is there about flu (influenza)?">
-<strong>flu (influenza)</strong> currently has <strong>51 news articles</strong> and 2 related drugs.
+<strong>flu (influenza)</strong> currently has <strong>53 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “flu” and lists the d
 </ul>
 </div>
 
-## Related News (51)
+## Related News (53)
+
+### [Health officials urge flu shots, with cases up sharply](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVkZFTVBob1BXSG0tLWhFdjdIbUpFM3BWS2lSRHVqUi1PWnBleFZ3enJxSzIwSmk3NzV1blBmZGV1UmxIbmhDRjdFMXJfaVkwTWZHNWM0WXVoV2hfUVNvY2syOA?oc=5)
+
+2026-11-28
+
+Source: [Newsday](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVkZFTVBob1BXSG0tLWhFdjdIbUpFM3BWS2lSRHVqUi1PWnBleFZ3enJxSzIwSmk3NzV1blBmZGV1UmxIbmhDRjdFMXJfaVkwTWZHNWM0WXVoV2hfUVNvY2syOA?oc=5)
+
+---
+
+### [North Texas doctors urge vigilance as flu, RSV cases climb - FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
+
+2026-11-28
+
+Source: [FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
+
+---
 
 ### [Flu cases and deaths are climbing early this year. Here’s what you need to know. - The Boston Globe](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmx5SHlGWklRbDBFd3VtVkZrTzdveDRmOFdYRnF3RldhMUtXWlJoYXctUl9oMHVwOWxVRFhOMTZKRm9KYm5MUjJ6dlBYdVNVV0hVOFZRdUdVV24weUR6WnU3U1hmNE5MR0ZxRDM2UHJWOTVYMkI0VlBZajNmR002ckdtRW5md0VmQkFJZmdn?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "tumor (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor (cancer). 98 articles, 1 related drugs."
+description: "Health news about tumor (cancer). 100 articles, 1 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-29
 ---
 
 # tumor (cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-28
 ---
 
 <p class="key-answer" data-question="What news is there about tumor (cancer)?">
-<strong>tumor (cancer)</strong> currently has <strong>98 news articles</strong> and 1 related drugs.
+<strong>tumor (cancer)</strong> currently has <strong>100 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “tumor” and lists the
 </ul>
 </div>
 
-## Related News (98)
+## Related News (100)
+
+### [A college student was exhausted and losing weight. Doctors found a golf ball-sized brain tumor. - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5)
+
+2026-11-28
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5)
+
+---
+
+### [New cancer drug tears down tumors’ walls and unleashes the immune system - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5)
+
+2026-11-28
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1RQkMxSzUySHNkejltbkdRVlRtOFpYRndtSGxocDZWVHNzSVpkRVJ5ME1tbjNVaGVSUTBRR1R3NUtjYktHOFRjenFJVnpQR2NOVERHbkdicjd5RzFmWWZkcm9XaXFGWE1mNFNaaEQ4VQ?oc=5)
+
+---
 
 ### [I’m an oncologist — here’s exactly what I’d do if someone in my family was diagnosed with cancer - New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHJUUm1VbjUwQ2hRRG9qQVpiMno2RXl4cm03WGFLUUM5X0ZyQVpEN2ZMUWExQ1lWUHhNT0NKc2RKTUp0QWxTSkRLQUhLTV9uRUVBVVVlNnJUajBzQ05YMkNqMm8tbXMxNFhLdUt0YlZjMS1YcFFUME9qS1pCQ1lXTGFtb3hiX1BPclRQd1BVSHg1ZGt0d254VnRMSjZZOGppbjdfZg?oc=5)
 

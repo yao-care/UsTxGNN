@@ -3,9 +3,9 @@ layout: default
 title: "UC (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about UC (inflammatory bowel disease). 149 articles, 6 related drugs."
+description: "Health news about UC (inflammatory bowel disease). 153 articles, 6 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # UC (inflammatory bowel disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about UC (inflammatory bowel disease)?">
-<strong>UC (inflammatory bowel disease)</strong> currently has <strong>149 news articles</strong> and 6 related drugs.
+<strong>UC (inflammatory bowel disease)</strong> currently has <strong>153 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,45 @@ This page brings together the latest health news about “UC” and lists the dr
 </ul>
 </div>
 
-## Related News (149)
+## Related News (153)
+
+### [Astronomers Discover a Strange Galaxy Almost Untouched by Evolution](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlMzZUhCbWZIekwtbDQxdWxkVHBEVUlpN3k3NEJHQVNpajhtblJucGZ6Y0p0ZTdXVEI2dHd6NUV6eDhOdVlabjRkYndVWmx5WWJkdkVTdnNKSllUZnNDNWlfUXhpc3VlTlFqTGlfamowUmFmYV91djg0bENuUEtncmpieVBtYml4NExPNm1iR3ZKNlhSbWJFR3FHNk1YQWNGUWhQZXdCVW9HTG8xVUpSX0VPSC1iLUZMenFFdmRsQ3Q?oc=5)
+
+2026-11-29
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlMzZUhCbWZIekwtbDQxdWxkVHBEVUlpN3k3NEJHQVNpajhtblJucGZ6Y0p0ZTdXVEI2dHd6NUV6eDhOdVlabjRkYndVWmx5WWJkdkVTdnNKSllUZnNDNWlfUXhpc3VlTlFqTGlfamowUmFmYV91djg0bENuUEtncmpieVBtYml4NExPNm1iR3ZKNlhSbWJFR3FHNk1YQWNGUWhQZXdCVW9HTG8xVUpSX0VPSC1iLUZMenFFdmRsQ3Q?oc=5)
+
+---
 
 ### [5-minute walking habit beats a 45-minute workout if you sit all day, study finds - Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTB4dnRQOTA1X2thcGVtb0ROcTJuQTJSTnpyOXlHZXN1NEttQXdNczBuQUZ5TWlpWC14bmhycFR4ZkRpTkFhSnNmclljQ012M2VPeDdIRVo2RmNLdnQ3WXVWZThjbEY1TE5udHI4aE9SWlliekx3c2pGVWUzcG9oYUxETjRjTWNNYUFpSGx4M2lyU3F0RE5LMUYtbEFnSmRLMDZR0gGoAUFVX3lxTE54aWZnV2IxQVdfZnRfaThRZThsZ3FiVVRPQ1QwM3NCNVpyeVJ3YTlQdHVTZXM1M2M1dzFPRXZCN3JEVlJQX2RQV1A0aExvTVdIVm5ZLU5jODRRQXVJYkZpTjVjYzIxNjVtV3ZmM1BOQUtLaEhnbHhyeXRDbThVdHVERXNoc3B5VlhBYnJ6WTl2Rzgzdm5Nd1loa3gyeC1qb09HaVRqeVphSg?oc=5)
 
 2026-11-29
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTB4dnRQOTA1X2thcGVtb0ROcTJuQTJSTnpyOXlHZXN1NEttQXdNczBuQUZ5TWlpWC14bmhycFR4ZkRpTkFhSnNmclljQ012M2VPeDdIRVo2RmNLdnQ3WXVWZThjbEY1TE5udHI4aE9SWlliekx3c2pGVWUzcG9oYUxETjRjTWNNYUFpSGx4M2lyU3F0RE5LMUYtbEFnSmRLMDZR0gGoAUFVX3lxTE54aWZnV2IxQVdfZnRfaThRZThsZ3FiVVRPQ1QwM3NCNVpyeVJ3YTlQdHVTZXM1M2M1dzFPRXZCN3JEVlJQX2RQV1A0aExvTVdIVm5ZLU5jODRRQXVJYkZpTjVjYzIxNjVtV3ZmM1BOQUtLaEhnbHhyeXRDbThVdHVERXNoc3B5VlhBYnJ6WTl2Rzgzdm5Nd1loa3gyeC1qb09HaVRqeVphSg?oc=5)
+
+---
+
+### [Chinese device breaks efficiency limit for making oxygen on Mars - South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUzVWT3RDdGYzcUE4ek14MnVERE9FUXRwLVNTNWxUZUFRcnZYam5UZHJvWm94N1g2MzhtS1ZnTHF4S212YktuMmdyZFpEdHNsbHB0allvSjJWR0xvVEZPQ095TXZwaDJYamduYXJLZFk4RkVBc0QtM0JrTm90UHp1RjE1dDZZTUg5WHdRYTlJV001dVoxVGJDV2phSXBmRXNuME1Bbno1RE5tWDlTYU5xMVduMTdXNFU2TC14VWV6RlI2cDBlelZWRWJDcFBmRzBuWmfSAdIBQVVfeXFMTmtFS0hkVDI0WDJTbW1LeHBwVmdLYjVKb0NZTjMweU5NRUxnVURwUTI5eVh6WkFQQ1dBSWhBbG40RjVPcThYNlBnZXRmMTV2MmdlQ2h1dXlXQ3YxMkZFeEh1b1lhYXNhdjY3bXlmUzlueUd3VVNmdGc2bVpMZDZydHNGaUx4dzlpemtQek5RQTN5NnlibDJXRGYwNS1iNlhlemJCVEt4cFp5TGR0NEdmTm1GRi1kRTN6TjZqc1B4Vmk0NFNjemhvQ19oSGIwZXVxM1pB?oc=5)
+
+2026-11-29
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUzVWT3RDdGYzcUE4ek14MnVERE9FUXRwLVNTNWxUZUFRcnZYam5UZHJvWm94N1g2MzhtS1ZnTHF4S212YktuMmdyZFpEdHNsbHB0allvSjJWR0xvVEZPQ095TXZwaDJYamduYXJLZFk4RkVBc0QtM0JrTm90UHp1RjE1dDZZTUg5WHdRYTlJV001dVoxVGJDV2phSXBmRXNuME1Bbno1RE5tWDlTYU5xMVduMTdXNFU2TC14VWV6RlI2cDBlelZWRWJDcFBmRzBuWmfSAdIBQVVfeXFMTmtFS0hkVDI0WDJTbW1LeHBwVmdLYjVKb0NZTjMweU5NRUxnVURwUTI5eVh6WkFQQ1dBSWhBbG40RjVPcThYNlBnZXRmMTV2MmdlQ2h1dXlXQ3YxMkZFeEh1b1lhYXNhdjY3bXlmUzlueUd3VVNmdGc2bVpMZDZydHNGaUx4dzlpemtQek5RQTN5NnlibDJXRGYwNS1iNlhlemJCVEt4cFp5TGR0NEdmTm1GRi1kRTN6TjZqc1B4Vmk0NFNjemhvQ19oSGIwZXVxM1pB?oc=5)
+
+---
+
+### [Depression: Psilocybin, a mushroom psychedelic, could help anhedonia - Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
+
+2026-11-29
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
+
+---
+
+### [Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
+
+2026-11-29
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
 
 ---
 

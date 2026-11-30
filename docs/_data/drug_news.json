@@ -3,112 +3,112 @@
     {
       "url": "/news/baricitinib/",
       "title": "Baricitinib News",
-      "count": 656
+      "count": 673
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 574
+      "count": 589
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     }
   ],
   "/drugs/insulin-glargine/": [
     {
       "url": "/news/insulin_glargine/",
       "title": "Insulin glargine News",
-      "count": 677
+      "count": 694
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 574
+      "count": 589
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
       "title": "UC (inflammatory bowel disease) News",
-      "count": 149
+      "count": 153
     }
   ],
   "/drugs/insulin-human/": [
     {
       "url": "/news/insulin_human/",
       "title": "Insulin human News",
-      "count": 677
+      "count": 694
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 574
+      "count": 589
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
       "title": "UC (inflammatory bowel disease) News",
-      "count": 149
+      "count": 153
     }
   ],
   "/drugs/insulin-lispro/": [
     {
       "url": "/news/insulin_lispro/",
       "title": "Insulin lispro News",
-      "count": 677
+      "count": 694
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 574
+      "count": 589
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
       "title": "UC (inflammatory bowel disease) News",
-      "count": 149
+      "count": 153
     }
   ],
   "/drugs/lasmiditan/": [
     {
       "url": "/news/lasmiditan/",
       "title": "Lasmiditan News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     }
   ],
   "/drugs/raloxifene/": [
     {
       "url": "/news/raloxifene/",
       "title": "Raloxifene News",
-      "count": 480
+      "count": 492
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
       "title": "UC (inflammatory bowel disease) News",
-      "count": 149
+      "count": 153
     },
     {
       "url": "/news/influenza/",
@@ -120,36 +120,36 @@
     {
       "url": "/news/ramucirumab/",
       "title": "Ramucirumab News",
-      "count": 100
+      "count": 105
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 100
+      "count": 105
     }
   ],
   "/drugs/rutin/": [
     {
       "url": "/news/rutin/",
       "title": "Rutin News",
-      "count": 151
+      "count": 155
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
       "title": "UC (inflammatory bowel disease) News",
-      "count": 149
+      "count": 153
     }
   ],
   "/drugs/selpercatinib/": [
     {
       "url": "/news/selpercatinib/",
       "title": "Selpercatinib News",
-      "count": 394
+      "count": 404
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/hypertension/",
@@ -161,56 +161,56 @@
     {
       "url": "/news/sodium_acetate/",
       "title": "Sodium acetate News",
-      "count": 574
+      "count": 589
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 574
+      "count": 589
     }
   ],
   "/drugs/tadalafil/": [
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil News",
-      "count": 667
+      "count": 684
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 574
+      "count": 589
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/heart-disease/",
       "title": "CAD (heart disease) News",
-      "count": 64
+      "count": 66
     }
   ],
   "/drugs/teriparatide/": [
     {
       "url": "/news/teriparatide/",
       "title": "Teriparatide News",
-      "count": 681
+      "count": 698
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 574
+      "count": 589
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 391
+      "count": 401
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
       "title": "UC (inflammatory bowel disease) News",
-      "count": 149
+      "count": 153
     },
     {
       "url": "/news/influenza/",

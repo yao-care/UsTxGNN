@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramucirumab. 10 predicted indications."
 permalink: /news/ramucirumab/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Ramucirumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Ramucirumab?">
-<strong>Ramucirumab</strong> currently has <strong>100 news articles</strong>, with 10 predicted indications.
+<strong>Ramucirumab</strong> currently has <strong>105 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Ramucirumab with the latest 
 <p><a href="{{ '/drugs/ramucirumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (100)
+## Related News (105)
+
+### [Cancer-finding blood tests for patients with baffling disease](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ad1lnZnBvQjJKWDlUZThja3hKNy11eFQ3LW4wcjhhM0FFRk5nRUlXSGN2X3VTOTNBaVl3VmM2dUQyR01remszd0hOdEU1a3ROaDloOWNjakxNcG8?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ad1lnZnBvQjJKWDlUZThja3hKNy11eFQ3LW4wcjhhM0FFRk5nRUlXSGN2X3VTOTNBaVl3VmM2dUQyR01remszd0hOdEU1a3ROaDloOWNjakxNcG8?oc=5)
+
+---
+
+### [Mother grieves loss of 23-year-old son amid her cancer diagnosis - WRIC ABC 8News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1pHa0hzS3p0SmdVWnhrN0xHamRWVXFsbUdFVDZneUJwOHFHYm9JUjFiTm81LVRjSEhIRDQ1ZHpXUEtSZVpCSUpfVmoyQWlLNFo4c0ljZEF0T3QxRXV1NmpnVGFhRnhVeGcycnV6d196SE1TXzk0U0xabUVBWi1ZV0V6MUVCaGxITWpvMUxjdHJLVVBJQlF1bXZIMTRFYUZUakZTSE41cEItLXlMMWlfVElMSm1CNFlLcVMyTm1tY9IBxAFBVV95cUxQYWpocEVXQ2dKaGJwczB0aFBKT2NRTDB4U25KMko2WWEwMHJWeHI0UnhGdEV0SHZFTUh2RzNUdmlmNG9KS3k0NUdZaUhRRGwtLUp5R29rQU5CbXNfZkdFZTItQXZXMXNKZy1SSWhNMzBwa1BUWWZMVkE4eUl3RE5COVQ1ZmpOUzlvS3dZZ3lSajJtaTdrb01UMWJzMU9OR1ZCMmJmOFRCcG5YNHJpN282SDl1RDhYLUtxbHJkZ3dURU9WRExu?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">MI</span>
+
+Source: [WRIC ABC 8News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1pHa0hzS3p0SmdVWnhrN0xHamRWVXFsbUdFVDZneUJwOHFHYm9JUjFiTm81LVRjSEhIRDQ1ZHpXUEtSZVpCSUpfVmoyQWlLNFo4c0ljZEF0T3QxRXV1NmpnVGFhRnhVeGcycnV6d196SE1TXzk0U0xabUVBWi1ZV0V6MUVCaGxITWpvMUxjdHJLVVBJQlF1bXZIMTRFYUZUakZTSE41cEItLXlMMWlfVElMSm1CNFlLcVMyTm1tY9IBxAFBVV95cUxQYWpocEVXQ2dKaGJwczB0aFBKT2NRTDB4U25KMko2WWEwMHJWeHI0UnhGdEV0SHZFTUh2RzNUdmlmNG9KS3k0NUdZaUhRRGwtLUp5R29rQU5CbXNfZkdFZTItQXZXMXNKZy1SSWhNMzBwa1BUWWZMVkE4eUl3RE5COVQ1ZmpOUzlvS3dZZ3lSajJtaTdrb01UMWJzMU9OR1ZCMmJmOFRCcG5YNHJpN282SDl1RDhYLUtxbHJkZ3dURU9WRExu?oc=5)
+
+---
+
+### [‘I Would Have Never Guessed It Was Cancer’: 31-Year-Old Woman Shared The Subtle Signs That She Had Colon Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlhV20zZjJaOVkxRTRXQmo5VEdPUlMzMG9TWlFrbEJ1VTF3NkhtTE00dDNER05VTV9NeTNoOU9VTnhrWDhoZTlacXh6Z0RsUzVFcEZIWkh1bjFRYzZIQWxLOGVOd0RNN2Flb0JzcV9TWXhpVmE3MXdYeS1IcmE0WW9abFcwSTB2YXhLOG9lNTYwZjdxcVBnWVVONkZENkw4b2szeDA3eXpYVVZ3VFBIaW5pY240c1Aw0gGUAUFVX3lxTE1XYlVla0pET09tM2FjMVBld3NMZVFtUVNJLUxxZlZPcnd2ZWhGYldWQW5WYnRLREZvZmxXWEtyNExGUDNaZUJFVDNLZzZDLTN0bkZFUjctbFJGVjIyem56MndnVV91R1IxcDk4U2FCZGxGNXlkWXlGVVdVcVBiaDB5MV92V0FhRTBxY1hreUlYTnl3SkY?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlhV20zZjJaOVkxRTRXQmo5VEdPUlMzMG9TWlFrbEJ1VTF3NkhtTE00dDNER05VTV9NeTNoOU9VTnhrWDhoZTlacXh6Z0RsUzVFcEZIWkh1bjFRYzZIQWxLOGVOd0RNN2Flb0JzcV9TWXhpVmE3MXdYeS1IcmE0WW9abFcwSTB2YXhLOG9lNTYwZjdxcVBnWVVONkZENkw4b2szeDA3eXpYVVZ3VFBIaW5pY240c1Aw0gGUAUFVX3lxTE1XYlVla0pET09tM2FjMVBld3NMZVFtUVNJLUxxZlZPcnd2ZWhGYldWQW5WYnRLREZvZmxXWEtyNExGUDNaZUJFVDNLZzZDLTN0bkZFUjctbFJGVjIyem56MndnVV91R1IxcDk4U2FCZGxGNXlkWXlGVVdVcVBiaDB5MV92V0FhRTBxY1hreUlYTnl3SkY?oc=5)
+
+---
+
+### [David Sinclair says a longevity pill could reach humans next year — and it may cost hundreds, not six figures - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ZkFneGVCWjNPV09sQ0RjZzVLYmdRSHN1S1FyT2JJeXFISUZkbmlCdlk0X29ldklYcmIxVWViYWZLdWdpaG56R1VGYWh2elV2X1M2cl9fTjJzTHM?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ZkFneGVCWjNPV09sQ0RjZzVLYmdRSHN1S1FyT2JJeXFISUZkbmlCdlk0X29ldklYcmIxVWViYWZLdWdpaG56R1VGYWh2elV2X1M2cl9fTjJzTHM?oc=5)
+
+---
+
+### [Nanoscale ‘Robots’ Deliver Lifesaving Treatments to the Brain –Then Biodegrade Afterward - Good News Network](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbjFpNlJQWkF1N3NIaTFFX3dEZERCOVkyb2JqSG5keW1rdDJ4VDNGZktGaUFQSk0yTUhEWmdYdDUwazJFcUhKUnVhY1ZndWZYOVU0TDBlcVhiRDRURUdLclA4UHJjLWJEaUZNMDA4WWZYa1M5Q3RiSWkxb1M0SXBYNGVZbk5DbHl6ZVF2MUpVS3pjQQ?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">RA</span>
+
+Source: [Good News Network](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbjFpNlJQWkF1N3NIaTFFX3dEZERCOVkyb2JqSG5keW1rdDJ4VDNGZktGaUFQSk0yTUhEWmdYdDUwazJFcUhKUnVhY1ZndWZYOVU0TDBlcVhiRDRURUdLclA4UHJjLWJEaUZNMDA4WWZYa1M5Q3RiSWkxb1M0SXBYNGVZbk5DbHl6ZVF2MUpVS3pjQQ?oc=5)
+
+---
 
 ### [A college student was exhausted and losing weight. Doctors found a golf ball-sized brain tumor. - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5)
 
@@ -94,7 +134,7 @@ Source: [Inquirer.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNaFlk
 
 ### [What went right this week: the good news that matters - Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
 
 Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 

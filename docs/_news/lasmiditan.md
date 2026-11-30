@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lasmiditan. 2 predicted indications."
 permalink: /news/lasmiditan/
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 ---
 
 # Lasmiditan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-29
 ---
 
 <p class="key-answer" data-question="What news is there about Lasmiditan?">
-<strong>Lasmiditan</strong> currently has <strong>391 news articles</strong>, with 2 predicted indications.
+<strong>Lasmiditan</strong> currently has <strong>401 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,37 @@ This page combines the AI-predicted indications for Lasmiditan with the latest h
 <p><a href="{{ '/drugs/lasmiditan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (391)
+## Related News (401)
+
+### [Mother grieves loss of 23-year-old son amid her cancer diagnosis - WRIC ABC 8News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1pHa0hzS3p0SmdVWnhrN0xHamRWVXFsbUdFVDZneUJwOHFHYm9JUjFiTm81LVRjSEhIRDQ1ZHpXUEtSZVpCSUpfVmoyQWlLNFo4c0ljZEF0T3QxRXV1NmpnVGFhRnhVeGcycnV6d196SE1TXzk0U0xabUVBWi1ZV0V6MUVCaGxITWpvMUxjdHJLVVBJQlF1bXZIMTRFYUZUakZTSE41cEItLXlMMWlfVElMSm1CNFlLcVMyTm1tY9IBxAFBVV95cUxQYWpocEVXQ2dKaGJwczB0aFBKT2NRTDB4U25KMko2WWEwMHJWeHI0UnhGdEV0SHZFTUh2RzNUdmlmNG9KS3k0NUdZaUhRRGwtLUp5R29rQU5CbXNfZkdFZTItQXZXMXNKZy1SSWhNMzBwa1BUWWZMVkE4eUl3RE5COVQ1ZmpOUzlvS3dZZ3lSajJtaTdrb01UMWJzMU9OR1ZCMmJmOFRCcG5YNHJpN282SDl1RDhYLUtxbHJkZ3dURU9WRExu?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">MI</span>
+
+Source: [WRIC ABC 8News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1pHa0hzS3p0SmdVWnhrN0xHamRWVXFsbUdFVDZneUJwOHFHYm9JUjFiTm81LVRjSEhIRDQ1ZHpXUEtSZVpCSUpfVmoyQWlLNFo4c0ljZEF0T3QxRXV1NmpnVGFhRnhVeGcycnV6d196SE1TXzk0U0xabUVBWi1ZV0V6MUVCaGxITWpvMUxjdHJLVVBJQlF1bXZIMTRFYUZUakZTSE41cEItLXlMMWlfVElMSm1CNFlLcVMyTm1tY9IBxAFBVV95cUxQYWpocEVXQ2dKaGJwczB0aFBKT2NRTDB4U25KMko2WWEwMHJWeHI0UnhGdEV0SHZFTUh2RzNUdmlmNG9KS3k0NUdZaUhRRGwtLUp5R29rQU5CbXNfZkdFZTItQXZXMXNKZy1SSWhNMzBwa1BUWWZMVkE4eUl3RE5COVQ1ZmpOUzlvS3dZZ3lSajJtaTdrb01UMWJzMU9OR1ZCMmJmOFRCcG5YNHJpN282SDl1RDhYLUtxbHJkZ3dURU9WRExu?oc=5)
+
+---
 
 ### [Major brain emergency could impact 20 million Americans by 2050, experts warn - Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2RYZ1FsNS0xUUpZWHFFZmNCZndzWG9TNzZjOWVmRjVTSWFNM0ZKVkJleW9hZms0b1NEYjhxQm1IRXU0TW82amNwQTkzM2hobUR6UXhjVXNoc1VwVlBEcXRsN0FoRDloVFJrMnllY2p1MXZlSEtuMkpVcmVmWEhPa3ZKWVNHOUtMV2JybTdmUkpRSEpZb0RQUUExMWlkZXdQTmJpUllsONIBrAFBVV95cUxQcFlOeDdIOTBJdE02SGVOalhyTFU2OWVpUEcwSkRra2R3d01GbUEyUGpKOTh0bHA0SUFQXzVnQm9wMDVoTnI1V29hcTVtemFfSlBPNzZXWDlsNUhqX1YteVhwNEtVMW1QWDhMdWFyMlFEQktHVDJST2NXd25vdVRBOXh2bUUta3V4ZUo1RkFxQXZLOUhOXzltRzFiSWJxcldkMFU5aWoydXpmOGNn?oc=5)
 
 2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2RYZ1FsNS0xUUpZWHFFZmNCZndzWG9TNzZjOWVmRjVTSWFNM0ZKVkJleW9hZms0b1NEYjhxQm1IRXU0TW82amNwQTkzM2hobUR6UXhjVXNoc1VwVlBEcXRsN0FoRDloVFJrMnllY2p1MXZlSEtuMkpVcmVmWEhPa3ZKWVNHOUtMV2JybTdmUkpRSEpZb0RQUUExMWlkZXdQTmJpUllsONIBrAFBVV95cUxQcFlOeDdIOTBJdE02SGVOalhyTFU2OWVpUEcwSkRra2R3d01GbUEyUGpKOTh0bHA0SUFQXzVnQm9wMDVoTnI1V29hcTVtemFfSlBPNzZXWDlsNUhqX1YteVhwNEtVMW1QWDhMdWFyMlFEQktHVDJST2NXd25vdVRBOXh2bUUta3V4ZUo1RkFxQXZLOUhOXzltRzFiSWJxcldkMFU5aWoydXpmOGNn?oc=5)
+
+---
+
+### [Lyme Disease Rewrites The Body's Immune Response, New Evidence in Mice Suggests](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM3Q1lDSVhPd2xGUlZtZlh2b1JzSjhOMHUtUG5pU3VBdHB1TUVvZkpkc2FoU000Nk9WS3BJOTJ0YURiR2JSU3BxbDRaM3Q0SzZXcEgtVEJ6aFRDV3VRLTdTSDFPcmh0bG9QSzRwQTY2dkgtbXEwZTBndFhzUklaNFVBLWNwWC12SGY2TWZzV3ZIaW1ra2dGZ25nRzF4T21Ib2xmZDVOdlN2Mmk1M0JMU1RybXZQQQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM3Q1lDSVhPd2xGUlZtZlh2b1JzSjhOMHUtUG5pU3VBdHB1TUVvZkpkc2FoU000Nk9WS3BJOTJ0YURiR2JSU3BxbDRaM3Q0SzZXcEgtVEJ6aFRDV3VRLTdTSDFPcmh0bG9QSzRwQTY2dkgtbXEwZTBndFhzUklaNFVBLWNwWC12SGY2TWZzV3ZIaW1ra2dGZ25nRzF4T21Ib2xmZDVOdlN2Mmk1M0JMU1RybXZQQQ?oc=5)
+
+---
+
+### [One Small Change to a Keto Diet Flipped Weight Loss Into Weight Gain in Mice](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTNRX1RkdmFxd0ZwTnU3N042X1FBbTFsRmJkUVJzdnhmNE1remRhdjRBaGVhT1dUZXJRbXZOSVE1RjE4QWxNLTZfcFRSTkZ4dWdWWGZfV1ZhSmZMcDhpa1FHT2xwV001TlZpVGJMa0w4OEt5eDJicEt4RkRUYkVuOEVEeXc3b1BNMGFhck85RHJiTjE5cW9GWlk1aTY3MVU?oc=5)
+
+2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTNRX1RkdmFxd0ZwTnU3N042X1FBbTFsRmJkUVJzdnhmNE1remRhdjRBaGVhT1dUZXJRbXZOSVE1RjE4QWxNLTZfcFRSTkZ4dWdWWGZfV1ZhSmZMcDhpa1FHT2xwV001TlZpVGJMa0w4OEt5eDJicEt4RkRUYkVuOEVEeXc3b1BNMGFhck85RHJiTjE5cW9GWlk1aTY3MVU?oc=5)
 
 ---
 
@@ -60,6 +84,30 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTB4dnRQ
 
 ---
 
+### [This Is The Most Commonly Missed Warning Sign Of Dementia](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckJKVF9fY2VYMGtFRFdRTFlkSmdZZi1iZkF4Z0tCUXJPcWkwbnlBdHViRVk2SDdlNmRaR0p5TnNLQlAxcUppSE5lU2NCNUtyeFZwMDgzRFRQV0FnWHNTVkpLcE5SYmZPYXg1OE5yTTN2dm5PQm1MMTJHenY0TVJZUTlnNVplSGk0MEY2MXRHM1BrRDU2dS1mWmRPUGctSU83ZTVDX1NEcnRVb2p1LTJjTzVTcXRXU0JW0gG-AUFVX3lxTE9rOTZtbkNobHgzZS1IN2Y5aUswRzRid09BRlhmTzhEMDdNYXYzaTVkMndmVGFlekNTcjItRm5HTnNNTjNXWlpEc0V0bGtPa0Z0ZUZTQmhJTVp1OENaT2dVUlJjV0pPblJrQkRsSnpZQ0JOVUZqS043ZjlRb2FUel82YzdmZkp5Y0hzSWk5eGlhcXJ6WFlsekltb1VKdm05SUlWV3FWd1c4eHNabzBjcmdXSnQwRm5IcFgtR1F4NHc?oc=5)
+
+2026-11-29 <span class="news-indication-tag">MI</span>
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckJKVF9fY2VYMGtFRFdRTFlkSmdZZi1iZkF4Z0tCUXJPcWkwbnlBdHViRVk2SDdlNmRaR0p5TnNLQlAxcUppSE5lU2NCNUtyeFZwMDgzRFRQV0FnWHNTVkpLcE5SYmZPYXg1OE5yTTN2dm5PQm1MMTJHenY0TVJZUTlnNVplSGk0MEY2MXRHM1BrRDU2dS1mWmRPUGctSU83ZTVDX1NEcnRVb2p1LTJjTzVTcXRXU0JW0gG-AUFVX3lxTE9rOTZtbkNobHgzZS1IN2Y5aUswRzRid09BRlhmTzhEMDdNYXYzaTVkMndmVGFlekNTcjItRm5HTnNNTjNXWlpEc0V0bGtPa0Z0ZUZTQmhJTVp1OENaT2dVUlJjV0pPblJrQkRsSnpZQ0JOVUZqS043ZjlRb2FUel82YzdmZkp5Y0hzSWk5eGlhcXJ6WFlsekltb1VKdm05SUlWV3FWd1c4eHNabzBjcmdXSnQwRm5IcFgtR1F4NHc?oc=5)
+
+---
+
+### [Chinese device breaks efficiency limit for making oxygen on Mars - South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUzVWT3RDdGYzcUE4ek14MnVERE9FUXRwLVNTNWxUZUFRcnZYam5UZHJvWm94N1g2MzhtS1ZnTHF4S212YktuMmdyZFpEdHNsbHB0allvSjJWR0xvVEZPQ095TXZwaDJYamduYXJLZFk4RkVBc0QtM0JrTm90UHp1RjE1dDZZTUg5WHdRYTlJV001dVoxVGJDV2phSXBmRXNuME1Bbno1RE5tWDlTYU5xMVduMTdXNFU2TC14VWV6RlI2cDBlelZWRWJDcFBmRzBuWmfSAdIBQVVfeXFMTmtFS0hkVDI0WDJTbW1LeHBwVmdLYjVKb0NZTjMweU5NRUxnVURwUTI5eVh6WkFQQ1dBSWhBbG40RjVPcThYNlBnZXRmMTV2MmdlQ2h1dXlXQ3YxMkZFeEh1b1lhYXNhdjY3bXlmUzlueUd3VVNmdGc2bVpMZDZydHNGaUx4dzlpemtQek5RQTN5NnlibDJXRGYwNS1iNlhlemJCVEt4cFp5TGR0NEdmTm1GRi1kRTN6TjZqc1B4Vmk0NFNjemhvQ19oSGIwZXVxM1pB?oc=5)
+
+2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUzVWT3RDdGYzcUE4ek14MnVERE9FUXRwLVNTNWxUZUFRcnZYam5UZHJvWm94N1g2MzhtS1ZnTHF4S212YktuMmdyZFpEdHNsbHB0allvSjJWR0xvVEZPQ095TXZwaDJYamduYXJLZFk4RkVBc0QtM0JrTm90UHp1RjE1dDZZTUg5WHdRYTlJV001dVoxVGJDV2phSXBmRXNuME1Bbno1RE5tWDlTYU5xMVduMTdXNFU2TC14VWV6RlI2cDBlelZWRWJDcFBmRzBuWmfSAdIBQVVfeXFMTmtFS0hkVDI0WDJTbW1LeHBwVmdLYjVKb0NZTjMweU5NRUxnVURwUTI5eVh6WkFQQ1dBSWhBbG40RjVPcThYNlBnZXRmMTV2MmdlQ2h1dXlXQ3YxMkZFeEh1b1lhYXNhdjY3bXlmUzlueUd3VVNmdGc2bVpMZDZydHNGaUx4dzlpemtQek5RQTN5NnlibDJXRGYwNS1iNlhlemJCVEt4cFp5TGR0NEdmTm1GRi1kRTN6TjZqc1B4Vmk0NFNjemhvQ19oSGIwZXVxM1pB?oc=5)
+
+---
+
+### [Depression: Psilocybin, a mushroom psychedelic, could help anhedonia - Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
+
+2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
+
+---
+
 ### [Speaking more than one language isn't just about keeping your mind sharp — scientists found it tracks with staying physically healthier too](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVTVocWx4aHM2MzF6WDE5aDMyRldPdG5kM083clA3Z2lvZ3kwSGhqU0hFRi1ZTmpxcWw5TjRjV3dvNDdlVEduTzgxN3VseGxXSjVSOG1wSEFLTFJaUVpiNXpNMHVUTUUtZDlTdE15TUxhaDVyRm5Dc2xJRFc0X0NpODdnbzRiMTBfbmk3Z3lmQXlqOWRnRUtiZ2ZCVm9XdDZGbHhSNEwxM1hVMkJjcnY4TGRIRGduTmVEZkZVckVXMjBlQ0hjNWJlbHhDbmd1d2ZLcE1Ya1RnaXgtVUgxY05mRjRaaEQ3bmlOWUhWalpabnhUUTA?oc=5)
 
 2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
@@ -68,11 +116,35 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVTVocWx4a
 
 ---
 
+### [Coming off the pill: Why it's no longer the automatic choice when it comes to contraception](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNc1MwbUZvNk5IUU91MkM0SWJVelEycXI4UExZNUlBaUNneEczRm1yUDdEM1M0WV9FclpUbGhYZzdTbldybXdrVG9tbkZwb0tuVW15WU00ajBjczg?oc=5)
+
+2026-11-29 <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNc1MwbUZvNk5IUU91MkM0SWJVelEycXI4UExZNUlBaUNneEczRm1yUDdEM1M0WV9FclpUbGhYZzdTbldybXdrVG9tbkZwb0tuVW15WU00ajBjczg?oc=5)
+
+---
+
+### [Investigation under way into E.coli outbreak linked to nursery](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PVHlmZ1ZHQTdyY29RZkp1VU1XXzkzYkU1VnZqU2FHSFhiMWtuaGt1aFpWWTF1ektDVkJaVkNPamNiNUlLT3MwbjJ1OUJGdTVCbkpWbzlCM3F5dW8?oc=5)
+
+2026-11-28 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PVHlmZ1ZHQTdyY29RZkp1VU1XXzkzYkU1VnZqU2FHSFhiMWtuaGt1aFpWWTF1ektDVkJaVkNPamNiNUlLT3MwbjJ1OUJGdTVCbkpWbzlCM3F5dW8?oc=5)
+
+---
+
 ### [Tracking measles cases in the United States - KSL News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5)
 
 2026-11-28 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
 
 Source: [KSL News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5)
+
+---
+
+### [Breakthrough That Restores Aging Joints May Help Treat Osteoarthritis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkF1T2MxNy1zUDNrOVM4bTFTbDMxTWVCc0Z4TF96ZlhIQ2pNLXdaYkpvVWFGaGRpOVhwWEd3dGVIMXpodFQtUVNKOHlIMEU1d2hCZjJxbEw4WGZpMTdJcWUwN1hWVzF0TXhRbWtkRVcwbFFXYnA0cGlUc3dOZldlbFZwVEFYZURUanA5NmFjVF84OW9wemo5TU1UdEstMmc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">arthritis</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkF1T2MxNy1zUDNrOVM4bTFTbDMxTWVCc0Z4TF96ZlhIQ2pNLXdaYkpvVWFGaGRpOVhwWEd3dGVIMXpodFQtUVNKOHlIMEU1d2hCZjJxbEw4WGZpMTdJcWUwN1hWVzF0TXhRbWtkRVcwbFFXYnA0cGlUc3dOZldlbFZwVEFYZURUanA5NmFjVF84OW9wemo5TU1UdEstMmc?oc=5)
 
 ---
 
@@ -124,7 +196,7 @@ Source: [Al Jazeera](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTNUdF
 
 ---
 
-### [It’s the World’s Third Leading Cause of Death. Are Better Treatments Coming? - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTE56ZDl4SjExbUlEZ0h6eWdudW9OZ3NDREZaZjBvOWZPak1EZk5COW9hNFVxRmxNUE1WcmtQVXJaZVN5RjJNU2cxZkUxVjRzUi1mUkJ4U3JWWUEzN3JaMXU1WHlidUZFeXlCeVFINw?oc=5)
+### [COPD Is the World’s Third Leading Cause of Death. Are Better Treatments Coming? - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTE56ZDl4SjExbUlEZ0h6eWdudW9OZ3NDREZaZjBvOWZPak1EZk5COW9hNFVxRmxNUE1WcmtQVXJaZVN5RjJNU2cxZkUxVjRzUi1mUkJ4U3JWWUEzN3JaMXU1WHlidUZFeXlCeVFINw?oc=5)
 
 2026-11-28 <span class="news-indication-tag">MI</span>
 
@@ -254,7 +326,7 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOO
 
 ### [Contractile function maintains cardiomyocyte differentiation and inhibits cell cycle activity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53aDdjV3k1Vk5ydzloMXNUYnZGRHFOMzZiejZsTGxWM3R5a0EzamJBcC1Vb2puc3ZFVmZFUXNaOERjbld6eGI0QnF0WUZmUTgxNjJBRlRZM3ZpNkVxcENJ?oc=5)
 
-2026-11-27 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">RA</span>
+2026-11-27 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">heart attack</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE53aDdjV3k1Vk5ydzloMXNUYnZGRHFOMzZiejZsTGxWM3R5a0EzamJBcC1Vb2puc3ZFVmZFUXNaOERjbld6eGI0QnF0WUZmUTgxNjJBRlRZM3ZpNkVxcENJ?oc=5)
 
@@ -278,7 +350,7 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSl
 
 ### [Bacterial colonies turn themselves inside out when oxygen is scarce](https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WjFpVmJiQVpMM0J6YWJYNWdPX1dUUkZRNV9DMHQ2X2R3c0Y5X1kzZ1gzeVZKb01FUkFLaDhEZ2QwTWQ1QmpibThMTmtVQzA1VWRwc3pSeFB0eU5Qdzc0Z2JzTEEyWm9XNXdvLVV6QnBFaUVqalE?oc=5)
 
-2026-11-27 <span class="news-indication-tag">MI</span>
+2026-11-27 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
 
 Source: [Phys.org](https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WjFpVmJiQVpMM0J6YWJYNWdPX1dUUkZRNV9DMHQ2X2R3c0Y5X1kzZ1gzeVZKb01FUkFLaDhEZ2QwTWQ1QmpibThMTmtVQzA1VWRwc3pSeFB0eU5Qdzc0Z2JzTEEyWm9XNXdvLVV6QnBFaUVqalE?oc=5)
 
@@ -294,7 +366,7 @@ Source: [NPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM
 
 ### [What went right this week: the good news that matters - Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
 
 Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 
@@ -433,6 +505,14 @@ Source: [Hornell Evening Tribune](https://news.google.com/rss/articles/CBMi0gFBV
 2026-11-26 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span>
 
 Source: [CNN](https://news.google.com/rss/articles/CBMie0FVX3lxTFAwaEFXV1lUMm1OU1V4bi1QOE1wVkxyZ0w1NVp2TWpGQnhSZlV4dXd3a3NqVWhCYzZfc3Zla3F1T0ljWkJnMDdVZG16WkNyamxPRFVFXzNHX2txOTl2dzduX3B6QnlNaFpVYzh1SW1LMkFaN2d5SXM4dGVrYw?oc=5)
+
+---
+
+### [Simulated Martian Conditions Reshape Cyanobacterial Growth and Lipid Metabolism for Space Missions](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTlQS2w4c0QyMGVRV1lpdDd6b3I0LWxMb3o5Y0N6dEt4YWJWNmgxMlZjbGVKOEZ6amdZS2FZREtrLWJEQzVvc3Vxbzg2SXd4eTFvZjZEYlF4RXlVM0VsNkw0UDNsV2pQcEtIclAtR2pVOU9iQUNfM0pkQzJzbUVwOEZwaU5veUs3WkZ1TWxfdDUwbXJFWGg1VllVbk85VVpMbV92RjlwU005Rml4VEZ2Q09zRHZ1c1R0dFhDek5BT3A?oc=5)
+
+2026-11-26 <span class="news-indication-tag">MI</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTlQS2w4c0QyMGVRV1lpdDd6b3I0LWxMb3o5Y0N6dEt4YWJWNmgxMlZjbGVKOEZ6amdZS2FZREtrLWJEQzVvc3Vxbzg2SXd4eTFvZjZEYlF4RXlVM0VsNkw0UDNsV2pQcEtIclAtR2pVOU9iQUNfM0pkQzJzbUVwOEZwaU5veUs3WkZ1TWxfdDUwbXJFWGg1VllVbk85VVpMbV92RjlwU005Rml4VEZ2Q09zRHZ1c1R0dFhDek5BT3A?oc=5)
 
 ---
 
@@ -1094,7 +1174,7 @@ Source: [Gothamist](https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzA4Xy0
 
 ### [Cardiovascular Risk Factors and Biomarkers in the Decades Prior to a Cardiovascular Event](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
 
-2026-11-23 <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">RA</span>
+2026-11-23 <span class="news-indication-tag">CVD</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">RA</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
 

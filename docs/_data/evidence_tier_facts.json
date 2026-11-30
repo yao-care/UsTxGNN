@@ -1182,8 +1182,8 @@
     "u": "/drugs/ephedrine/",
     "l": "L4",
     "i": "nasal cavity disease",
-    "lt": 24,
-    "lv": 20,
+    "lt": 25,
+    "lv": 21,
     "r": 4,
     "rs": "Removed: \"Only one is an oral tablet, and none is a nasal formulation.\"",
     "x": 0
@@ -1656,8 +1656,8 @@
     "u": "/drugs/metformin/",
     "l": "L5",
     "i": "classic stiff person syndrome",
-    "lt": 174,
-    "lv": 100,
+    "lt": 190,
+    "lv": 116,
     "r": 3,
     "rs": "Removed: \"since the data lists 14 valid authorizations\"",
     "x": 0
@@ -1689,8 +1689,8 @@
     "u": "/drugs/doxycycline/",
     "l": "L5",
     "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 146,
-    "lv": 74,
+    "lt": 147,
+    "lv": 75,
     "r": 4,
     "rs": "Corrected: \"All products are oral (tablets and capsules).\"",
     "x": 0
@@ -1822,7 +1822,7 @@
     "l": "L5",
     "i": "obstructive lung disease",
     "lt": 96,
-    "lv": 54,
+    "lv": 53,
     "r": 4,
     "rs": "Removed: \"against the 11 valid licenses\"",
     "x": 0
@@ -1839,6 +1839,17 @@
     "x": 0
    },
    {
+    "t": "Esomeprazole",
+    "u": "/drugs/esomeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 73,
+    "lv": 52,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": 0
+   },
+   {
     "t": "Nystatin",
     "u": "/drugs/nystatin/",
     "l": "L5",
@@ -1847,17 +1858,6 @@
     "lv": 51,
     "r": 2,
     "rs": "Corrected: \"Eleven are valid and one is cancelled; the list may be partial\"",
-    "x": 0
-   },
-   {
-    "t": "Esomeprazole",
-    "u": "/drugs/esomeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 71,
-    "lv": 50,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -2037,17 +2037,6 @@
     "x": 0
    },
    {
-    "t": "Bupivacaine",
-    "u": "/drugs/bupivacaine/",
-    "l": "L5",
-    "i": "acrodermatitis chronica atrophicans",
-    "lt": 52,
-    "lv": 35,
-    "r": 2,
-    "rs": "Corrected: \"The licence records compiled for this report list 13 single-ingredient injectable products (all…",
-    "x": 0
-   },
-   {
     "t": "Carbamazepine",
     "u": "/drugs/carbamazepine/",
     "l": "L5",
@@ -2089,6 +2078,17 @@
     "lv": 34,
     "r": 2,
     "rs": "Corrected: \"Market status is \"Marketed\", with 2 licences in the local records.\"",
+    "x": 0
+   },
+   {
+    "t": "Bupivacaine",
+    "u": "/drugs/bupivacaine/",
+    "l": "L5",
+    "i": "acrodermatitis chronica atrophicans",
+    "lt": 52,
+    "lv": 34,
+    "r": 2,
+    "rs": "Corrected: \"The licence records compiled for this report list 13 single-ingredient injectable products (all…",
     "x": 0
    },
    {
@@ -2279,6 +2279,17 @@
     "x": 0
    },
    {
+    "t": "Verapamil",
+    "u": "/drugs/verapamil/",
+    "l": "L5",
+    "i": "obsolete bundle branch block",
+    "lt": 80,
+    "lv": 30,
+    "r": 3,
+    "rs": "Removed: \"with 12 valid licences\"",
+    "x": 0
+   },
+   {
     "t": "Ampicillin",
     "u": "/drugs/ampicillin/",
     "l": "L5",
@@ -2320,17 +2331,6 @@
     "lv": 29,
     "r": 2,
     "rs": "Removed: \"with 13 valid authorizations\"",
-    "x": 0
-   },
-   {
-    "t": "Verapamil",
-    "u": "/drugs/verapamil/",
-    "l": "L5",
-    "i": "obsolete bundle branch block",
-    "lt": 79,
-    "lv": 29,
-    "r": 3,
-    "rs": "Removed: \"with 12 valid licences\"",
     "x": 0
    },
    {
@@ -4303,6 +4303,17 @@
     "x": 0
    },
    {
+    "t": "Treprostinil",
+    "u": "/drugs/treprostinil/",
+    "l": "L5",
+    "i": "pulmonary arteriovenous malformation (disease)",
+    "lt": 12,
+    "lv": 10,
+    "r": 4,
+    "rs": "Removed: \"Four generic injection ANDAs (Dr. Reddy's, Alembic, Sandoz, Teva) are also listed as cancelled\"",
+    "x": 0
+   },
+   {
     "t": "Zinc Sulfate Unspecified Form",
     "u": "/drugs/zinc-sulfate-unspecified-form/",
     "l": "L5",
@@ -4487,17 +4498,6 @@
     "lv": 9,
     "r": 3,
     "rs": "Removed: \"All nine US licenses are valid, and t\"",
-    "x": 0
-   },
-   {
-    "t": "Treprostinil",
-    "u": "/drugs/treprostinil/",
-    "l": "L5",
-    "i": "pulmonary arteriovenous malformation (disease)",
-    "lt": 11,
-    "lv": 9,
-    "r": 4,
-    "rs": "Removed: \"Four generic injection ANDAs (Dr. Reddy's, Alembic, Sandoz, Teva) are also listed as cancelled\"",
     "x": 0
    },
    {

@@ -17,8 +17,8 @@
   "drugs_none_current": 21,
   "drugs_without_data": 60,
   "drugs_partial": 0,
-  "items_total": 19563,
-  "items_current": 9939
+  "items_total": 19585,
+  "items_current": 9959
  },
  "reviews": {
   "records": 2176,
@@ -66,8 +66,8 @@
    "t": "Metformin",
    "u": "/drugs/metformin/",
    "l": "L5",
-   "lt": 174,
-   "lv": 100,
+   "lt": 190,
+   "lv": 116,
    "r": 3,
    "i": "classic stiff person syndrome"
   },
@@ -102,8 +102,8 @@
    "t": "Doxycycline",
    "u": "/drugs/doxycycline/",
    "l": "L5",
-   "lt": 146,
-   "lv": 74,
+   "lt": 147,
+   "lv": 75,
    "r": 4,
    "i": "punctate epithelial keratoconjunctivitis"
   }

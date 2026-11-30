@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 672
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "ESOMEPRAZOLE"
 predicted_indications: ["duodenal obstruction"]
-description: "Esomeprazole: predicted new indication Duodenal obstruction (evidence level L5). In the US: 71 FDA applications (50 active)"
+description: "Esomeprazole: predicted new indication Duodenal obstruction (evidence level L5). In the US: 73 FDA applications (52 active)"
 ---
 
 # Esomeprazole
@@ -50,8 +50,8 @@ Esomeprazole is a proton pump inhibitor originally used for acid-related conditi
 | Predicted New Indication | Duodenal obstruction |
 | TxGNN Prediction Score | 0.9945 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 50 of 71) |
-| Number of FDA Applications | 71 (active: 50) |
+| US Market Status | Marketed (active FDA-approved applications: 52 of 73) |
+| Number of FDA Applications | 73 (active: 52) |
 | Recommended Decision | Hold |
 
 ---
@@ -90,7 +90,7 @@ Currently no related clinical trials registered.
 | ANDA203349 | ESOMEPRAZOLE SODIUM | GLAND | Injectable; intravenous | Valid |
 | ANDA205563 | ESOMEPRAZOLE MAGNESIUM | LANNETT CO INC | Capsule, delayed rel pellets; oral | Valid |
 
-Showing 5 of 71 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 73 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

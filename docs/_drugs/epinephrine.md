@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 660
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "EPINEPHRINE"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
-description: "Epinephrine: predicted new indication Obstructive lung disease (evidence level L5). In the US: 96 FDA applications (54 active), plus 143 OTC monograph/unapproved NDC listings"
+description: "Epinephrine: predicted new indication Obstructive lung disease (evidence level L5). In the US: 96 FDA applications (53 active), plus 143 OTC monograph/unapproved NDC listings"
 ---
 
 # Epinephrine
@@ -50,8 +50,8 @@ with **15 clinical trials** and **20 publications** currently supporting this di
 | Predicted New Indication | Obstructive lung disease |
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 54 of 96; OTC monograph / unapproved listings: 143) |
-| Number of FDA Applications | 96 (active: 54) |
+| US Market Status | Marketed (active FDA-approved applications: 53 of 96; OTC monograph / unapproved listings: 143) |
+| Number of FDA Applications | 96 (active: 53) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

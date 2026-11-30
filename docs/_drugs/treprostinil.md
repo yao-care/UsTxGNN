@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 1256
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-01
 description: "Treprostinil: predicted new indication pulmonary arteriovenous malformation (disease) (evidence level L5). Approved use: Pulmonary arterial hypertension"
 monitor_inn: "TREPROSTINIL"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita"]
@@ -49,8 +49,8 @@ The TxGNN model's top-ranked prediction is **pulmonary arteriovenous malformatio
 | Predicted New Indication | Pulmonary arteriovenous malformation (top-ranked prediction) |
 | TxGNN Prediction Score | 0.9970 |
 | Evidence Level | L5 (top prediction); best among the top 10 predictions is L3 (PAH associated with connective tissue disease) |
-| US Market Status | Marketed (active FDA-approved applications: 9 of 11) |
-| Number of FDA Applications | 11 (active: 9) |
+| US Market Status | Marketed (active FDA-approved applications: 10 of 12) |
+| Number of FDA Applications | 12 (active: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -103,11 +103,11 @@ Approved indication text was not available in the data.
 |------|------|------|------|------|
 | ANDA203649 | TREPROSTINIL | SANDOZ | Injectable; intravenous, subcutaneous | Valid |
 | ANDA206648 | TREPROSTINIL | TEVA PHARMS USA | Injectable; intravenous, subcutaneous | Valid |
+| ANDA208906 | TREPROSTINIL DIOLAMINE | ACTAVIS LABS FL | Tablet, extended release; oral | Valid |
 | ANDA210214 | TREPROSTINIL | DR REDDYS | Injectable; intravenous, subcutaneous | Valid |
 | ANDA211574 | TREPROSTINIL | ALEMBIC GLOBAL | Injectable; intravenous, subcutaneous | Valid |
-| NDA021272 | REMODULIN | UNITED THERAP | Injectable; intravenous, subcutaneous | Valid |
 
-Showing 5 of 11 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 12 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

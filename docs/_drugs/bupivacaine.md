@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "BUPIVACAINE"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
-last_modified_at: 2026-11-24
-description: "Bupivacaine: predicted new indication acrodermatitis chronica atrophicans (evidence level L5). In the US: 52 FDA applications (35 active), plus 2 OTC monograph/unapproved NDC listings"
+last_modified_at: 2026-12-01
+description: "Bupivacaine: predicted new indication acrodermatitis chronica atrophicans (evidence level L5). In the US: 52 FDA applications (34 active), plus 2 OTC monograph/unapproved NDC listings"
 ---
 
 # Bupivacaine
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be relevant to **acrodermatitis chronica atrophi
 | Predicted New Indication | acrodermatitis chronica atrophicans |
 | TxGNN Prediction Score | 0.9923 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 35 of 52; OTC monograph / unapproved listings: 2) |
-| Number of FDA Applications | 52 (active: 35) |
+| US Market Status | Marketed (active FDA-approved applications: 34 of 52; OTC monograph / unapproved listings: 2) |
+| Number of FDA Applications | 52 (active: 34) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

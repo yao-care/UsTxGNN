@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 1287
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "VERAPAMIL"
 predicted_indications: ["obsolete bundle branch block", "malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "periodic paralysis with transient compartment-like syndrome"]
-description: "Verapamil: predicted new indication Obsolete bundle branch block (evidence level L5). In the US: 79 FDA applications (29 active)"
+description: "Verapamil: predicted new indication Obsolete bundle branch block (evidence level L5). In the US: 80 FDA applications (30 active)"
 ---
 
 # Verapamil
@@ -50,8 +50,8 @@ This is a model-only prediction, and the plausible direction of effect is unfavo
 | Predicted New Indication | Obsolete bundle branch block |
 | TxGNN Prediction Score | 0.9962 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 29 of 79) |
-| Number of FDA Applications | 79 (active: 29) |
+| US Market Status | Marketed (active FDA-approved applications: 30 of 80) |
+| Number of FDA Applications | 80 (active: 30) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -111,7 +111,7 @@ The drug is marketed in the US. Approved-indication text is not available in the
 | ANDA070995 | VERAPAMIL HYDROCHLORIDE | WATSON LABS | Tablet; oral | Valid |
 | ANDA071881 | VERAPAMIL HYDROCHLORIDE | HERITAGE | Tablet; oral | Valid |
 
-Showing 5 of 79 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 80 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

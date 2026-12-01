@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 1
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Arginine: predicted new indication Gastroparesis (evidence level L4). Approved use: Not specified in the available data"
 ---
 
@@ -62,7 +62,7 @@ but there are currently **0 clinical trials** and only **9 publications**, all p
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data for arginine are not currently available in the data compiled for this report. The following reasoning is based on the mechanistic link identified for this prediction.
+According to the Clinical Pharmacology section of the FDA-approved prescribing information for arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-01.) The following reasoning is based on the mechanistic link identified for this prediction.
 
 Arginine is the substrate of nitric oxide synthase (nNOS) in enteric nitrergic neurons. Nitric oxide helps the stomach relax to accommodate food (gastric accommodation) and relaxes the pyloric sphincter so that food can pass out of the stomach. Impaired nitrergic signaling is a recognized contributor to gastroparesis.
 
@@ -154,13 +154,14 @@ The prediction is mechanistically plausible, because arginine is the substrate f
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "All three US authorizations are valid, and n" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "ll three US licenses are valid, a" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-12-01 | “marketed in injectable, liquid and other forms” → FDA data include these forms | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | "Detailed mechanism of action data for arginine are not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

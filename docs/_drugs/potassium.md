@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 5
 monitor_inn: "POTASSIUM"
 predicted_indications: ["hypertensive disorder", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant renovascular hypertension", "malignant hypertensive renal disease"]
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 description: "Potassium: predicted new indication Hypertensive disorder (evidence level L1). In the US: no FDA-approved application; 5 OTC monograph/unapproved NDC listings"
 ---
 
@@ -68,7 +68,7 @@ This direction is supported by **25 registered clinical trials** (only a few dir
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the drug record. Based on the published literature, however, increased potassium intake lowers blood pressure through several mechanisms:
+According to the Mechanism of Action section of the FDA-approved prescribing information for potassium: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Based on the published literature, however, increased potassium intake lowers blood pressure through several mechanisms:
 - Natriuresis and reduced sodium retention
 - Vasodilation through hyperpolarization of vascular smooth muscle (Kir channels, Na+/K+-ATPase)
 - Reduced sympathetic activity
@@ -185,7 +185,7 @@ For hypertension, two meta-analyses of randomized trials show a consistent blood
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
@@ -193,6 +193,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "because the US market records are cancelled and mix potassium citrate with unrelated products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "with 7 valid licenses Some entries are unrelated products (for example, a homeopathic pellet and a clorazepate salt) that match the name onl" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "the market records are cancelled with no recorded indication" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

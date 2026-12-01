@@ -139,7 +139,7 @@
     "i": "hypertensive disorder",
     "lt": 0,
     "lv": 0,
-    "r": 4,
+    "r": 5,
     "rs": "Removed: \"the market records are cancelled with no recorded indication\"",
     "x": 0
    },
@@ -986,7 +986,7 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "“marketed in injectable, liquid and other forms” → FDA data include these forms",
     "x": 0
    },
@@ -1426,7 +1426,7 @@
     "i": "renal tubular acidosis",
     "lt": 285,
     "lv": 145,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"with 15 valid authorizations in the data\"",
     "x": 0
    },

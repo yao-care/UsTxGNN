@@ -21,13 +21,13 @@
   "items_current": 9959
  },
  "reviews": {
-  "records": 2592,
+  "records": 2595,
   "pages": 1010,
   "public_pages_with_records": 909,
   "by_action": {
    "annotate": 1,
    "correct": 1772,
-   "mechanism": 819
+   "mechanism": 822
   }
  },
  "fhir": {
@@ -41,7 +41,7 @@
    "l": "L4",
    "lt": 285,
    "lv": 145,
-   "r": 2,
+   "r": 3,
    "i": "renal tubular acidosis"
   },
   {

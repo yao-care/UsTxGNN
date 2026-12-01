@@ -98,7 +98,13 @@ Please refer to individual ingredient package inserts or regulatory submissions 
 **Decision: Hold**
 
 **Rationale:**
-The candidate cannot be evaluated as a drug repurposing candidate because it is a heterogeneous multi-ingredient mixture with no unified pharmacological identity, no DrugBank mapping, no regulatory authorisation, and no TxGNN prediction output.
+The candidate cannot be evaluated as a drug repurposing candidate because it is a heterogeneous multi-ingredient mixture with no unified pharmacological identity, no DrugBank mapping, no FDA application (only NDC listings, which are not FDA approval), and no TxGNN prediction output.
+
+<!-- review:begin us-lic-20261201h-7-keto-dehydroepiandrosterone_adenosine_triphospha-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The candidate cannot be evaluated as a drug repurposing candidate because it is a heterogeneous multi-ingredient mixture with no unified pharmacological identity, no DrugBank mapping, no regulatory authorisation, and no TxGNN prediction output." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-7-keto-dehydroepiandrosterone_adenosine_triphospha-1 -->
 
 **To proceed, the following is needed:**
 
@@ -107,6 +113,19 @@ The candidate cannot be evaluated as a drug repurposing candidate because it is 
 3. **Determine product classification** — Confirm whether this is a registered homeopathic product, a dietary supplement, or a compounded formulation, as this affects the regulatory pathway.
 4. **Obtain full ingredient-level safety data** — particularly for Insulin Human (hypoglycaemia) and Strychnos nux-vomica (strychnine toxicity) components.
 5. **Re-run Evidence Pack generation** on the individual active ingredient once identified.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The candidate cannot be evaluated as a drug repurposing cand…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

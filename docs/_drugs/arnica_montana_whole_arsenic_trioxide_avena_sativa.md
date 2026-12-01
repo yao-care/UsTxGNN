@@ -48,13 +48,19 @@ Currently, **0 clinical trials** and **0 publications** are linked to this compo
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available (no regulatory record) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None (TxGNN returned no prediction) |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 — model prediction only; in this case no prediction was generated |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-arnica_montana_whole_arsenic_trioxide_avena_sativa-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available (no regulatory record)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-arnica_montana_whole_arsenic_trioxide_avena_sativa-1 -->
 
 ---
 
@@ -82,11 +88,11 @@ Currently no related literature available.
 
 ## US Market Information
 
-No US (NDA) regulatory authorizations on file for this product.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
 
 <!-- review:begin us-lic-20261105-arnica_montana_whole_arsenic_trioxide_avena_sativa-1 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "No US (NDA) or Taiwan regulatory authorizations on file for this product." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "No US (NDA) or Taiwan regulatory authorizations on file for this product." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-arnica_montana_whole_arsenic_trioxide_avena_sativa-1 -->
 
@@ -149,9 +155,10 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-05 | Removed: "or Taiwan" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "or Taiwan"; 2026-12-01: US status → FDA application / NDC listing wording | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "no Taiwan regulatory record" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "Taiwan TFDA and" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “&#124; Original Indication &#124; Not available (no regulatory record)…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

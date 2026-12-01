@@ -48,13 +48,19 @@ Without a prediction target, this candidate cannot proceed through standard repu
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available (no regulatory record found) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None — TxGNN returned no predictions |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | N/A — no predictions generated |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 3) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_ascor-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available (no regulatory record found)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_ascor-1 -->
 
 ---
 
@@ -88,6 +94,19 @@ The pipeline received a multi-ingredient combination string that could not be re
 - **Identify intended original indication**: Clarify whether this combination was formulated for a specific clinical use (e.g., nutritional supplementation in a disease population, perioperative support, or a branded multivitamin) so that the original indication field can be populated.
 - **Obtain MOA data**: Once individual DrugBank IDs are resolved, mechanism of action data will be retrievable and can support mechanistic plausibility analysis.
 - **Regulatory check**: Run individual TFDA queries per ingredient to determine which components hold existing Taiwan licenses and whether a combination product has any prior regulatory history.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “&#124; Original Indication &#124; Not available (no regulatory record …” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

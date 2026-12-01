@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This candidate is a multi-component combination product containing 10 ingredients—including botanical extracts, mineral compounds, and biological materials—consistent with a homeopathic or complex herbal formulation.
-The TxGNN model **returned no predicted indications** for this candidate, and no regulatory approvals, original indications, or safety records were identified in available databases.
+The TxGNN model **returned no predicted indications** for this candidate, and no original indications or safety records were identified in available databases; there is no FDA application (only NDC listings, which are not FDA approval).
 As a result, **no evidence-based repurposing evaluation can be completed at this time**.
+
+<!-- review:begin us-lic-20261201h-actaea_spicata_root_aloe_copper_cupric_arsenite_fr-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model **returned no predicted indications** for this candidate, and no regulatory approvals, original indications, or safety records were identified in available databases." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-actaea_spicata_root_aloe_copper_cupric_arsenite_fr-1 -->
 
 ---
 
@@ -110,6 +116,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "TFDA package insert or equivalent" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN model **returned no predicted indications** for th…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

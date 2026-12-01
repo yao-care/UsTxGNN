@@ -60,13 +60,19 @@ A repurposing evaluation cannot be completed at this stage — a **Hold** decisi
 
 ## US Market Information
 
-No authorizations were found for this 28-ingredient complex. No matching NDA/ANDA/BLA was identified.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview. 
 
 <!-- review:begin us-lic-20261105-anas_platyrhynchos_feather_anemone_pulsatilla_anse-1 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "The TFDA query returned 0 records, and no matching NDA/ANDA/BLA was identified." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The TFDA query returned 0 records, and no matching NDA/ANDA/BLA was identified." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-anas_platyrhynchos_feather_anemone_pulsatilla_anse-1 -->
+
+<!-- review:begin us-lic-20261201h-anas_platyrhynchos_feather_anemone_pulsatilla_anse-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No authorizations were found for this 28-ingredient complex." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anas_platyrhynchos_feather_anemone_pulsatilla_anse-1 -->
 
 > **Note on ingredient Arsenic Trioxide:** As a standalone drug, Arsenic Trioxide (Trisenox) holds FDA approval for relapsed/refractory acute promyelocytic leukemia (APL). However, in this context it appears as one component of a multi-ingredient preparation alongside allergens and classical homeopathic minerals, consistent with a homeopathic dilution rather than a therapeutic oncologic dose. If the concentration in this product is in fact pharmacologically active (i.e., not ultra-diluted), the candidate should be re-evaluated separately under an oncology repurposing framework.
 
@@ -85,7 +91,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The pipeline could not match this 28-ingredient complex to a single DrugBank ID, produced zero TxGNN repurposing predictions, and found no regulatory authorizations or safety data — there is no actionable evidence base on which to conduct a repurposing evaluation.
+The pipeline could not match this 28-ingredient complex to a single DrugBank ID, produced zero TxGNN repurposing predictions, and found no safety data — there is no actionable evidence base on which to conduct a repurposing evaluation.
+
+<!-- review:begin us-lic-20261201h-anas_platyrhynchos_feather_anemone_pulsatilla_anse-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The pipeline could not match this 28-ingredient complex to a single DrugBank ID, produced zero TxGNN repurposing predictions, and found no regulatory authorizations or safety data — there is no actionable evidence base on which to conduct a repurposing evaluation." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anas_platyrhynchos_feather_anemone_pulsatilla_anse-3 -->
 
 **To proceed, the following is needed:**
 
@@ -105,7 +117,9 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-05 | Removed: "The TFDA query returned 0 records, and n" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "The TFDA query returned 0 records, and n"; 2026-12-01: US status → FDA application / NDC listing wording | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No authorizations were found for this 28-ingredient complex.…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The pipeline could not match this 28-ingredient complex to a…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

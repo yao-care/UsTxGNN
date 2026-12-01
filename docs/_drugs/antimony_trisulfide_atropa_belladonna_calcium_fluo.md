@@ -75,7 +75,13 @@ Currently no related literature available.
 
 ## Market Information
 
-This preparation has no regulatory licenses on file.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-antimony_trisulfide_atropa_belladonna_calcium_fluo-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This preparation has no regulatory licenses on file." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-antimony_trisulfide_atropa_belladonna_calcium_fluo-1 -->
 
 ---
 
@@ -86,6 +92,18 @@ Please refer to the package insert for safety information.
 > **Note**: Several ingredients in this formula carry significant toxicological concern if used outside homeopathic dilution ranges. **Lead** and **Hydrofluoric Acid** are acutely toxic substances; **Atropa Belladonna** contains anticholinergic alkaloids (atropine, scopolamine). Any future evaluation must explicitly document the dilution levels (e.g., 6X, 30C) used in the formulation, as toxicity profiles differ entirely between homeopathic dilutions and pharmacologically active doses.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This preparation has no regulatory licenses on file.…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -43,9 +43,26 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 | Original Indications | Not recorded in the local data |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
-| NDA Count | 0 |
+
+<!-- review:begin us-lic-20261201h-aconitum_napellus_whole_bryonia_alba_root_ferrosof-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "NDA Count / 0" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-aconitum_napellus_whole_bryonia_alba_root_ferrosof-1 -->
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | deleted: &#124; NDA Count &#124; 0 &#124; | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

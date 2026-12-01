@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This entry represents a complex multi-component allergen immunotherapy mixture comprising 70+ aeroallergen extracts (tree, grass, and weed pollens plus botanical roots), classically used for allergic desensitization therapy.
-The TxGNN pipeline returned **no predicted new indications** for this candidate, and the US regulatory search found **no approved NDA/BLA** on record.
+The TxGNN pipeline returned **no predicted new indications** for this candidate, and the data compiled for this report show no FDA application (only NDC listings, which are not FDA approval).
 As a result, no evidence-based repurposing analysis can be performed at this time.
+
+<!-- review:begin us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN pipeline returned **no predicted new indications** for this candidate, and the US regulatory search found **no approved NDA/BLA** on record." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-1 -->
 
 ---
 
@@ -74,7 +80,19 @@ The TxGNN knowledge graph operates on single DrugBank-indexed entities. Because 
 
 ## US Market Information
 
-No US authorizations (NDA/BLA/ANDA) were retrieved for this product combination. Individual allergen extract components may be regulated as biological products under separate licenses; however, this specific 70-component mixture as a unit was not found in the regulatory database queried.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview. Individual allergen extract components may be regulated as biological products under separate licenses.
+
+<!-- review:begin us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US authorizations (NDA/BLA/ANDA) were retrieved for this product combination." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-2 -->
+
+<!-- review:begin us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Individual allergen extract components may be regulated as biological products under separate licenses; however, this specific 70-component mixture as a unit was not found in the regulatory database queried." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-3 -->
 
 ---
 
@@ -89,7 +107,13 @@ Please refer to the package insert for safety information. For allergen immunoth
 **Decision: Hold**
 
 **Rationale:**
-This evidence pack does not represent a repurposable small-molecule drug — it is a multi-component allergen extract mixture that falls outside the TxGNN prediction framework. No predictions, regulatory data, or safety records were retrieved, making a standard repurposing evaluation impossible.
+This evidence pack does not represent a repurposable small-molecule drug — it is a multi-component allergen extract mixture that falls outside the TxGNN prediction framework. No predictions or safety records were retrieved, making a standard repurposing evaluation impossible.
+
+<!-- review:begin us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-4 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No predictions, regulatory data, or safety records were retrieved, making a standard repurposing evaluation impossible." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acer_negundo_pollen_acer_saccharum_pollen_agrostis-4 -->
 
 **To proceed, the following is needed:**
 
@@ -98,6 +122,22 @@ This evidence pack does not represent a repurposable small-molecule drug — it 
 - **Separate ingredients for individual analysis**: If the goal is to explore any individual pollen protein or botanical compound (e.g., berberine from Goldenseal, echinacoside from Echinacea), each should be submitted as a separate query with its own DrugBank ID
 - **Obtain MOA data (DG002)**: Once the correct single-entity candidate is identified, retrieve mechanism of action from DrugBank
 - **Obtain regulatory safety data (DG001)**: Retrieve package insert warnings and contraindications from the relevant regulatory authority
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN pipeline returned **no predicted new indications**…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No US authorizations (NDA/BLA/ANDA) were retrieved for this …” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Individual allergen extract components may be regulated as b…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No predictions, regulatory data, or safety records were retr…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

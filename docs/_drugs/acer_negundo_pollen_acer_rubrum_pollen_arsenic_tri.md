@@ -70,7 +70,13 @@ It is worth noting that **arsenic trioxide** is listed as one of the components.
 
 ## US Market Information
 
-No US regulatory authorizations are on record for this compound as formulated.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-acer_negundo_pollen_acer_rubrum_pollen_arsenic_tri-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US regulatory authorizations are on record for this compound as formulated." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acer_negundo_pollen_acer_rubrum_pollen_arsenic_tri-1 -->
 
 ---
 
@@ -96,6 +102,19 @@ The TxGNN pipeline could not generate predictions because no DrugBank ID was res
 - **Obtain original indication records**: If this is an approved homeopathic product elsewhere (e.g., US OTC homeopathic), retrieve the labeled indication so a "From X to Y" repurposing frame can be established.
 - **Assess component concentrations**: Determine whether arsenic trioxide is present at pharmacologically active levels, which would trigger the cytotoxicity and safety review pathway applicable to antineoplastic agents.
 - **Safety data collection**: Download the package insert (if available) to populate key warnings and contraindications before any S1 safety evaluation can proceed.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “No US regulatory authorizations are on record for this compo…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

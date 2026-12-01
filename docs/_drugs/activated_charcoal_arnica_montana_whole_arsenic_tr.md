@@ -64,7 +64,13 @@ The TxGNN model operates on a knowledge graph that maps individual drug entities
 The input string is a semicolon-delimited list of 22 heterogeneous ingredients — ranging from conventional small molecules (Arsenic Trioxide, Nitroglycerin) to botanical extracts (Arnica Montana, Kalmia Latifolia), animal-derived substances (Naja Naja Venom, Pork Heart, Pork Liver), homeopathic nosodes (Human Herpesvirus 4 & 5), and organic acids (Fumaric Acid, Lactic Acid, Malic Acid). The DrugBank query returned one result for the string as a whole but could not resolve it to a single canonical entity, so no graph embedding was generated.
 
 **2. No original indication was available as an anchor.**
-The TFDA registry returned zero records. Without a regulatory anchor, the pipeline has no baseline from which to compute repurposing distance. The combination does not appear to be approved or registered under any searchable product name in the US market.
+The TFDA registry returned zero records. Without a regulatory anchor, the pipeline has no baseline from which to compute repurposing distance.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arnica_montana_whole_arsenic_tr-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The combination does not appear to be approved or registered under any searchable product name in the US market." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arnica_montana_whole_arsenic_tr-1 -->
 
 Ingredient-level inspection suggests this may be a **homeopathic cardiac remedy**: Strophanthus Hispidus (a cardiac glycoside source), Selenicereus Grandiflorus (traditionally indicated for heart weakness in phytotherapy), Spigelia Anthelmia (a classical homeopathic heart remedy), and Nitroglycerin (well-established for angina) all point in this direction. However, this is interpretive and cannot substitute for regulatory data.
 
@@ -72,11 +78,11 @@ Ingredient-level inspection suggests this may be a **homeopathic cardiac remedy*
 
 ## US Market Information
 
-No US market authorizations are on record for this combination product.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
 
 <!-- review:begin us-lic-20261105-activated_charcoal_arnica_montana_whole_arsenic_tr-1 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "No US market authorizations are on record for this combination product. The TFDA query on 2026-03-24 returned zero results." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "No US market authorizations are on record for this combination product. The TFDA query on 2026-03-24 returned zero results." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-activated_charcoal_arnica_montana_whole_arsenic_tr-1 -->
 
@@ -101,7 +107,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN pipeline could not generate any repurposing prediction because the input could not be resolved to a single DrugBank entity, and no regulatory approval records exist to anchor the evaluation. There is no evidence base — clinical, observational, or mechanistic — to assess.
+The TxGNN pipeline could not generate any repurposing prediction because the input could not be resolved to a single DrugBank entity; there is no FDA application (only NDC listings, which are not FDA approval) to anchor the evaluation. There is no evidence base — clinical, observational, or mechanistic — to assess.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arnica_montana_whole_arsenic_tr-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN pipeline could not generate any repurposing prediction because the input could not be resolved to a single DrugBank entity, and no regulatory approval records exist to anchor the evaluation." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arnica_montana_whole_arsenic_tr-3 -->
 
 **To proceed, the following is needed:**
 
@@ -125,8 +137,10 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-05 | Removed: "The TFDA query on 2026-03-24 returned zero results" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "The TFDA query on 2026-03-24 returned zero results"; 2026-12-01: US status → FDA application / NDC listing wording | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "TFDA" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: The combination does not appear to be approved or registered under any searchabl | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN pipeline could not generate any repurposing predic…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

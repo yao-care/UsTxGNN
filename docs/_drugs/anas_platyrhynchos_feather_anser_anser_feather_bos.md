@@ -109,7 +109,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-This product cannot be evaluated under the standard TxGNN drug repurposing framework because it is a multi-allergen diagnostic/therapeutic mixture with no DrugBank mapping, no approved indication on record, and no US market registration — the model produced zero predictions.
+This product cannot be evaluated under the standard TxGNN drug repurposing framework because it is a multi-allergen diagnostic/therapeutic mixture with no DrugBank mapping, no approved indication on record, and no FDA application (only NDC listings, which are not FDA approval) — the model produced zero predictions.
+
+<!-- review:begin us-lic-20261201h-anas_platyrhynchos_feather_anser_anser_feather_bos-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product cannot be evaluated under the standard TxGNN drug repurposing framework because it is a multi-allergen diagnostic/therapeutic mixture with no DrugBank mapping, no approved indication on record, and no US market registration — the model produced zero predictions." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anas_platyrhynchos_feather_anser_anser_feather_bos-1 -->
 
 **To proceed, the following is needed:**
 
@@ -134,6 +140,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "TFDA" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This product cannot be evaluated under the standard TxGNN dr…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

@@ -86,7 +86,13 @@ Currently no related literature available for this specific combination as a uni
 
 ## US Market Information
 
-This drug combination has no US market authorisations on record.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-androctonus_australis_whole_calcium_fluoride_viscu-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This drug combination has no US market authorisations on record." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-androctonus_australis_whole_calcium_fluoride_viscu-1 -->
 
 ---
 
@@ -111,6 +117,19 @@ The Evidence Pack contains no predicted indications, no regulatory history, no M
 - **Indication clarification**: Determine the intended therapeutic area from the product's regulatory submission, prescribing information, or manufacturer documentation. *Viscum album*-based products are frequently used in oncology supportive care — confirming this would enable targeted evidence retrieval.
 - **Safety package**: Download and parse the product's package insert (or equivalent regulatory document) to populate warnings, contraindications, and DDI fields.
 - **TxGNN re-run**: Once DrugBank IDs are confirmed, re-submit individual components to the TxGNN pipeline to generate per-component predictions, then aggregate results at the combination level.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This drug combination has no US market authorisations on rec…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

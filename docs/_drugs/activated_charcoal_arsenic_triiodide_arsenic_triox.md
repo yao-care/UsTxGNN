@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This candidate is a 12-component compound mixture — including arsenic compounds (arsenic trioxide, arsenic triiodide), a heavy metal element (gold), egg phospholipids, and eight botanical extracts — consistent with a homeopathic or traditional medicine formulation rather than a defined single-entity pharmaceutical.
-The TxGNN model generated **no repurposing predictions** for this compound, and the product holds **zero US or Taiwan market authorizations**.
+The TxGNN model generated **no repurposing predictions** for this compound, and the product has no FDA application (only NDC listings, which are not FDA approval) in the US.
 With no original indication on record, no predicted indication, and all safety data absent, a meaningful drug repurposing evaluation is not currently feasible.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_triiodide_arsenic_triox-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model generated **no repurposing predictions** for this compound, and the product holds **zero US or Taiwan market authorizations**." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_triiodide_arsenic_triox-1 -->
 
 ---
 
@@ -99,7 +105,13 @@ There is no established single mechanism of action, no standard indication, and 
 
 ## Safety Considerations
 
-Safety data for this compound as a whole is not available. The absence of any market authorization means no approved package insert or formal safety labeling exists for review.
+Safety data for this compound as a whole is not available. Without an FDA application, no FDA-approved package insert or formal safety labeling exists for review.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_triiodide_arsenic_triox-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The absence of any market authorization means no approved package insert or formal safety labeling exists for review." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_triiodide_arsenic_triox-2 -->
 
 Given the presence of **arsenic-containing ingredients**, the following general cautions are recognized in the medical literature:
 - Arsenic trioxide is associated with **QT prolongation and risk of fatal arrhythmia**
@@ -147,6 +159,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "TFDA" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "TFDA" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN model generated **no repurposing predictions** for…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The absence of any market authorization means no approved pa…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

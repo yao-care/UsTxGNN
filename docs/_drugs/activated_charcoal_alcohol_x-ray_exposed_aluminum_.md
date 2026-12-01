@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This submission describes a 15-ingredient compound whose components include activated charcoal, metals (gold, platinum, tin, tellurium), botanical extracts (Phytolacca americana root, Stillingia sylvatica root, Strychnos nux-vomica seed), and homeopathic-classified substances (Causticum, calcium sulfide, nitric acid). The composition pattern is consistent with a homeopathic multi-compound preparation, for which no original approved indication, no DrugBank identifier, and no regulatory license in Taiwan or the United States could be identified. The TxGNN model returned **no predicted indications** for this entry, and no supporting clinical trials or literature were retrievable for the compound as a whole.
+This submission describes a 15-ingredient compound whose components include activated charcoal, metals (gold, platinum, tin, tellurium), botanical extracts (Phytolacca americana root, Stillingia sylvatica root, Strychnos nux-vomica seed), and homeopathic-classified substances (Causticum, calcium sulfide, nitric acid). The composition pattern is consistent with a homeopathic multi-compound preparation, for which no original approved indication and no DrugBank identifier could be identified, and there is no FDA application (only NDC listings, which are not FDA approval) in the United States. The TxGNN model returned **no predicted indications** for this entry, and no supporting clinical trials or literature were retrievable for the compound as a whole.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_alcohol_x-ray_exposed_aluminum_-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The composition pattern is consistent with a homeopathic multi-compound preparation, for which no original approved indication, no DrugBank identifier, and no regulatory license in Taiwan or the United States could be identified." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_alcohol_x-ray_exposed_aluminum_-1 -->
 
 ---
 
@@ -86,6 +92,19 @@ The compound lacks a DrugBank ID, an approved indication, a confirmed mechanism 
 - **MOA documentation**: For any ingredients with known pharmacological activity at conventional doses (e.g., activated charcoal for GI adsorption, cysteine as a mucolytic precursor, platinum compounds for cytotoxicity), provide compound-level evidence distinguishing pharmacological from homeopathic use.
 - **Re-run pipeline**: Once a DrugBank ID and indication are confirmed, re-submit to the TxGNN pipeline with corrected metadata.
 - **Regulatory pathway check**: If this is intended as a homeopathic OTC, assess applicability under FDA's 2019 Homeopathic Drug Products Guidance rather than the standard NDA repurposing pathway.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The composition pattern is consistent with a homeopathic mul…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

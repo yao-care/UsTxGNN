@@ -40,7 +40,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 Activated charcoal (active ingredient: charcoal, medicinal) is a well-established agent used in emergency medicine for acute poisoning and drug overdose management.
 The current Evidence Pack contains **no TxGNN repurposing predictions**, likely due to a mapping or pipeline gap at the prediction stage,
-and **no regulatory authorizations** are on record, preventing a standard repurposing evaluation from being completed at this time.
+and the data compiled for this report show no FDA application (only NDC listings, which are not FDA approval), preventing a standard repurposing evaluation from being completed at this time.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and **no regulatory authorizations** are on record, preventing a standard repurposing evaluation from being completed at this time." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal-1 -->
 
 ---
 
@@ -65,8 +71,20 @@ There are two root causes blocking a standard repurposing evaluation:
 **1. No TxGNN predictions returned.**
 The `predicted_indications` array is empty. This typically occurs when the drug's DrugBank ID (`DB09278`) fails to match any node in the TxGNN knowledge graph, or when the prediction run was not triggered for this candidate. Without at least one predicted indication, the core sections of this report — mechanism analysis, clinical trial evidence, and literature evidence — cannot be populated.
 
-**2. No regulatory data on record.**
-The regulatory query against the FDA database returned 0 results for "ACTIVATED CHARCOAL." Activated charcoal is primarily used as a hospital emergency agent and may be registered under a different INN variant, a combination product, or as a medical device / OTC product not captured by the current query pipeline. This also means original indication data is unavailable.
+**2. No FDA application on record.**
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for "ACTIVATED CHARCOAL," only NDC listings (OTC monograph or unapproved products), which are not FDA approval; the current status is shown in the Quick Overview. This also means original indication data is unavailable.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No regulatory data on record.**" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal-2 -->
+
+<!-- review:begin us-lic-20261201h-activated_charcoal-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The regulatory query against the FDA database returned 0 results for "ACTIVATED CHARCOAL." Activated charcoal is primarily used as a hospital emergency agent and may be registered under a different INN variant, a combination product, or as a medical device / OTC product not captured by the current query pipeline." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal-3 -->
 
 ---
 
@@ -90,6 +108,21 @@ With zero predicted indications and no original indication data, there is no rep
 - **Retrieve MOA data** — Query DrugBank API for `DB09278` to populate `original_moa`; this is required for mechanism-relevance analysis (currently flagged as DG002, severity: High).
 - **Retrieve regulatory warnings** — Download and parse the package insert PDF from the relevant regulatory authority to fill safety warnings and contraindications (currently flagged as DG001, severity: Blocking).
 - **Verify market status** — Confirm whether activated charcoal is registered under a different product category (e.g., OTC, hospital-use only, or medical device) that is excluded from the current regulatory query scope.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “and **no regulatory authorizations** are on record, preventi…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No regulatory data on record.**…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The regulatory query against the FDA database returned 0 res…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

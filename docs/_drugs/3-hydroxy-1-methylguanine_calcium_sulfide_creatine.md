@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This submission contains a multi-component formula consisting of six ingredients (3-Hydroxy-1-Methylguanine, Calcium Sulfide, Creatine, Pulsatilla Montana Whole, Sodium Carbonate, and Sulfur), which appears to be a homeopathic compound.
-The TxGNN model returned **no predicted indications** for this formula, and the drug has no registered market presence in Taiwan or the United States.
+The TxGNN model returned **no predicted indications** for this formula, and the drug has no FDA application (only NDC listings, which are not FDA approval) in the United States.
 As a result, this candidate **cannot proceed to standard evaluation** without substantial additional data.
+
+<!-- review:begin us-lic-20261201h-3-hydroxy-1-methylguanine_calcium_sulfide_creatine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted indications** for this formula, and the drug has no registered market presence in Taiwan or the United States." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-3-hydroxy-1-methylguanine_calcium_sulfide_creatine-1 -->
 
 ---
 
@@ -94,7 +100,13 @@ Please refer to the package insert for safety information. No DDI data, warnings
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN model returned no repurposing predictions for this formula, and the compound has no regulatory approval history or DrugBank identifier, making standard evidence-based evaluation impossible at this time.
+The TxGNN model returned no repurposing predictions for this formula, and the compound has no DrugBank identifier, making standard evidence-based evaluation impossible at this time.
+
+<!-- review:begin us-lic-20261201h-3-hydroxy-1-methylguanine_calcium_sulfide_creatine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned no repurposing predictions for this formula, and the compound has no regulatory approval history or DrugBank identifier, making standard evidence-based evaluation impossible at this time." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-3-hydroxy-1-methylguanine_calcium_sulfide_creatine-2 -->
 
 **To proceed, the following is needed:**
 
@@ -103,6 +115,20 @@ The TxGNN model returned no repurposing predictions for this formula, and the co
 - **Establish original indication**: Identify what condition this formula is intended to treat, which is prerequisite for any repurposing analysis.
 - **MOA documentation**: Retrieve mechanism of action for each active ingredient, particularly 3-Hydroxy-1-Methylguanine and Pulsatilla Montana Whole.
 - **Safety assessment**: Collect toxicity, interaction, and contraindication data for each component before any clinical consideration.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN model returned **no predicted indications** for th…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN model returned no repurposing predictions for this…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

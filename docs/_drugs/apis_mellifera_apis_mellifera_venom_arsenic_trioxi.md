@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This candidate entry covers a multi-component preparation containing **Apis mellifera** (honeybee), **Apis mellifera venom**, **arsenic trioxide**, **Bryonia alba root**, and **sulfur** — a profile consistent with a homeopathic formulation combined with a conventional oncology agent.
-The TxGNN model returned **no predicted indications** for this compound combination, and no regulatory approvals or safety records were located.
+The TxGNN model returned **no predicted indications** for this compound combination, and no safety records were located.
 Without a prediction target or original indication on file, a standard repurposing evaluation cannot be completed; this record requires data remediation before further analysis.
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_apis_mellifera_venom_arsenic_trioxi-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted indications** for this compound combination, and no regulatory approvals or safety records were located." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_apis_mellifera_venom_arsenic_trioxi-1 -->
 
 ---
 
@@ -92,6 +98,19 @@ The TxGNN pipeline could not generate a repurposing prediction because the candi
 - **Retrieve package-insert data (DG001 — Blocking):** Download the TFDA product monograph PDF and extract warnings and contraindications to enable S1 safety screening.
 - **Retrieve MOA data (DG002 — High):** Query DrugBank API using the individual component IDs to populate the mechanism-of-action field.
 - **Verify regulatory status:** Confirm whether any individual component (particularly arsenic trioxide) holds an independent NDA or approval under a different product name.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN model returned **no predicted indications** for th…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

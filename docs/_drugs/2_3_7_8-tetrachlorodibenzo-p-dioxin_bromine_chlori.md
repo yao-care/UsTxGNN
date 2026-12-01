@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 The submitted entry contains a semicolon-delimited list of environmental contaminants and industrial chemicals — including 2,3,7,8-tetrachlorodibenzo-p-dioxin (TCDD), chloroform, lead, fluoride, phenol, and others — none of which constitute a single pharmaceutical drug entity.
-The TxGNN model returned **no predicted indications**, and no US market authorization exists for this compound mixture.
+The TxGNN model returned **no predicted indications**, and this compound mixture has no FDA application (only NDC listings, which are not FDA approval).
 A meaningful repurposing evaluation cannot be performed without first resolving the data entry issue.
+
+<!-- review:begin us-lic-20261201h-2_3_7_8-tetrachlorodibenzo-p-dioxin_bromine_chlori-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted indications**, and no US market authorization exists for this compound mixture." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-2_3_7_8-tetrachlorodibenzo-p-dioxin_bromine_chlori-1 -->
 
 ---
 
@@ -93,6 +99,19 @@ This entry does not represent a viable drug repurposing candidate. The input str
 4. **Flag for data quality review** — Add a deduplication and format-validation step upstream in the pipeline to prevent non-drug chemical strings from reaching the prediction stage.
 
 > ⚠️ **Note:** Several compounds in this entry (TCDD, chloroform, lead) are classified as human carcinogens or reproductive toxicants. They are subject to hazardous substance regulations and are not candidates for conventional drug repurposing without extraordinary toxicological justification.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN model returned **no predicted indications**, and n…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

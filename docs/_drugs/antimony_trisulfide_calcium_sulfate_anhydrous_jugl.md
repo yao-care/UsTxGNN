@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This multi-component compound — combining antimony trisulfide, anhydrous calcium sulfate, *Juglans regia* (walnut) flowering top, and sulfur iodide — has no established regulatory approval, no recorded indications, and no DrugBank entry.
+This multi-component compound — combining antimony trisulfide, anhydrous calcium sulfate, *Juglans regia* (walnut) flowering top, and sulfur iodide — has no FDA application (only NDC listings, which are not FDA approval), no recorded indications, and no DrugBank entry.
 Due to these fundamental data gaps, the TxGNN model was unable to generate any repurposing predictions, and no supporting clinical trials or literature were identified.
 No repurposing assessment is possible at this stage.
+
+<!-- review:begin us-lic-20261201h-antimony_trisulfide_calcium_sulfate_anhydrous_jugl-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This multi-component compound — combining antimony trisulfide, anhydrous calcium sulfate, *Juglans regia* (walnut) flowering top, and sulfur iodide — has no established regulatory approval, no recorded indications, and no DrugBank entry." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-antimony_trisulfide_calcium_sulfate_anhydrous_jugl-1 -->
 
 ---
 
@@ -63,7 +69,13 @@ No repurposing assessment is possible at this stage.
 **Decision: Hold**
 
 **Rationale:**
-This compound lacks a DrugBank identifier, a documented mechanism of action, and any regulatory approval, making it impossible for TxGNN to generate a repurposing prediction or for reviewers to assess pharmacological plausibility.
+This compound lacks a DrugBank identifier and a documented mechanism of action, making it impossible for TxGNN to generate a repurposing prediction or for reviewers to assess pharmacological plausibility.
+
+<!-- review:begin us-lic-20261201h-antimony_trisulfide_calcium_sulfate_anhydrous_jugl-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This compound lacks a DrugBank identifier, a documented mechanism of action, and any regulatory approval, making it impossible for TxGNN to generate a repurposing prediction or for reviewers to assess pharmacological plausibility." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-antimony_trisulfide_calcium_sulfate_anhydrous_jugl-2 -->
 
 **To proceed, the following is needed:**
 
@@ -73,6 +85,20 @@ This compound lacks a DrugBank identifier, a documented mechanism of action, and
 - **Establish original indication**: Identify what condition(s) this compound was or is intended to treat, as a baseline for repurposing comparison
 - **Re-run TxGNN pipeline**: Once the above gaps are resolved, resubmit to the prediction pipeline to generate candidate repurposing indications
 - **Safety data collection**: Obtain contraindications and drug interaction data, particularly for the antimony and iodide components which carry known toxicological concerns
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This multi-component compound — combining antimony trisulfid…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This compound lacks a DrugBank identifier, a documented mech…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

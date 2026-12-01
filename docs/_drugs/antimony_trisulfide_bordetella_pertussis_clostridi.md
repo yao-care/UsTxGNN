@@ -54,11 +54,29 @@ Detailed safety data (warnings, contraindications, drug interactions) was not id
 > - **Thimerosal** (ethylmercury-containing preservative): regulatory limits and special populations (pregnancy, paediatrics) must be assessed
 > - **Attenuated/inactivated pathogens** (pertussis, tetanus, measles, mumps, rubella, polio): require biologics-grade safety documentation and cold-chain handling
 > - **Human breast tumor cell** material: requires full characterisation of cell origin, sterility, and oncogenic potential per applicable regulatory guidance
-> - This product is unregistered; no package insert is available for reference
+> - No FDA-approved package insert is available for reference
+
+<!-- review:begin us-lic-20261201h-antimony_trisulfide_bordetella_pertussis_clostridi-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "> - This product is unregistered; no package insert is available for reference" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-antimony_trisulfide_bordetella_pertussis_clostridi-1 -->
 
 Please obtain regulatory-grade documentation before any further safety assessment.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “> - This product is unregistered; no package insert is avail…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

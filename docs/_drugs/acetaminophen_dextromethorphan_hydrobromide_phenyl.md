@@ -100,7 +100,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-TxGNN could not generate any predictions because this combination product lacks the unified DrugBank ID required for knowledge graph analysis. There is no prediction to evaluate, and the US market status shows zero approved authorizations.
+TxGNN could not generate any predictions because this combination product lacks the unified DrugBank ID required for knowledge graph analysis. There is no prediction to evaluate; the current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_phenyl-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There is no prediction to evaluate, and the US market status shows zero approved authorizations." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_phenyl-1 -->
 
 **To proceed, the following is needed:**
 
@@ -108,6 +114,19 @@ TxGNN could not generate any predictions because this combination product lacks 
 - **Obtain DrugBank IDs** for each ingredient: acetaminophen (DB00316), dextromethorphan (DB00514), phenylephrine (DB00388), triprolidine (DB00792) — confirm mappings via DrugBank API
 - **Retrieve US FDA labeling** (NDA or OTC monograph) to populate approved indication and safety fields
 - **Collect DDI and warning data** from individual ingredient package inserts before proceeding to any safety screen
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “There is no prediction to evaluate, and the US market status…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

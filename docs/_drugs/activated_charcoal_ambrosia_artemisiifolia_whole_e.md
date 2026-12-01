@@ -89,7 +89,13 @@ Currently no literature is available for citation (TxGNN produced no predicted i
 
 ## US Market Information
 
-This combination formulation has **no approved marketing record in the United States** (number of NDAs: 0).
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_ambrosia_artemisiifolia_whole_e-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This combination formulation has **no approved marketing record in the United States** (number of NDAs: 0)." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_ambrosia_artemisiifolia_whole_e-1 -->
 
 ---
 
@@ -120,6 +126,18 @@ This drug cannot proceed with the drug repurposing assessment workflow due to th
 - **Data completion** (if proceeding):
   - Download and parse the package insert PDF from the FDA website warnings/contraindications (corresponding to DG001)
   - Query the DrugBank API to obtain mechanism of action (corresponding to DG002)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This combination formulation has **no approved marketing rec…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -40,7 +40,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This candidate is a 14-component multivitamin and mineral combination (including Vitamins B1, B2, B3, B5, B6, B9, B12, C, D3, E, beta-carotene, calcium carbonate, ferrous fumarate, and zinc oxide), which currently holds **no US market authorization** in the Evidence Pack provided. The TxGNN model returned **no predicted indications**, most likely because the multi-ingredient string could not be resolved to a single DrugBank ID. Accordingly, **no clinical trial or literature evidence** for a repurposing direction is available at this time.
+This candidate is a 14-component multivitamin and mineral combination (including Vitamins B1, B2, B3, B5, B6, B9, B12, C, D3, E, beta-carotene, calcium carbonate, ferrous fumarate, and zinc oxide), with no FDA application (only NDC listings, which are not FDA approval) in the data compiled for this report. The TxGNN model returned **no predicted indications**, most likely because the multi-ingredient string could not be resolved to a single DrugBank ID. Accordingly, **no clinical trial or literature evidence** for a repurposing direction is available at this time.
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_calci-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This candidate is a 14-component multivitamin and mineral combination (including Vitamins B1, B2, B3, B5, B6, B9, B12, C, D3, E, beta-carotene, calcium carbonate, ferrous fumarate, and zinc oxide), which currently holds **no US market authorization** in the Evidence Pack provided." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_calci-1 -->
 
 ---
 
@@ -48,13 +54,19 @@ This candidate is a 14-component multivitamin and mineral combination (including
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not established (no regulatory records found) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None identified |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 — Model prediction unavailable; no supporting studies |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_calci-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not established (no regulatory records found)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_calci-2 -->
 
 ---
 
@@ -82,7 +94,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-No US market authorizations found for this drug combination.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_calci-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US market authorizations found for this drug combination." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_acetate_dl-_beta_-carotene_calci-3 -->
 
 ---
 
@@ -124,6 +142,9 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "**Note:** No Taiwan regulatory records (仿單) were retrieved for this combination" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This candidate is a 14-component multivitamin and mineral co…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “&#124; Original Indication &#124; Not established (no regulatory recor…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No US market authorizations found for this drug combination.…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

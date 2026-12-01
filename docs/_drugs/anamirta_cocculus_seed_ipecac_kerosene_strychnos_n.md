@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This product is a five-component combination formula containing Anamirta Cocculus Seed, Ipecac, Kerosene, Strychnos Nux-Vomica Seed, and Tobacco Leaf, with unclear original indication data. The TxGNN model **failed to generate any drug repurposing predictions**, and this combination formula has no market authorization record in the United States; currently lacks fundamental data to support assessment.
+This product is a five-component combination formula containing Anamirta Cocculus Seed, Ipecac, Kerosene, Strychnos Nux-Vomica Seed, and Tobacco Leaf, with unclear original indication data. The TxGNN model **failed to generate any drug repurposing predictions**, and this combination formula has no FDA application (only NDC listings, which are not FDA approval) in the United States; currently lacks fundamental data to support assessment.
+
+<!-- review:begin us-lic-20261201h-anamirta_cocculus_seed_ipecac_kerosene_strychnos_n-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model **failed to generate any drug repurposing predictions**, and this combination formula has no market authorization record in the United States; currently lacks fundamental data to support assessment." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anamirta_cocculus_seed_ipecac_kerosene_strychnos_n-1 -->
 
 ---
 
@@ -86,7 +92,13 @@ Currently no relevant literature data.
 
 ## US Market Information
 
-This combination formula has no NDA or market authorization records in the United States, unable to provide authorization information table.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-anamirta_cocculus_seed_ipecac_kerosene_strychnos_n-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This combination formula has no NDA or market authorization records in the United States, unable to provide authorization information table." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anamirta_cocculus_seed_ipecac_kerosene_strychnos_n-2 -->
 
 ---
 
@@ -107,7 +119,13 @@ This combination formula has no NDA or market authorization records in the Unite
 **Decision: Hold**
 
 **Rationale:**
-This combination formula has no TxGNN prediction results, no market records, no DrugBank registration, no safety data, and the component composition contains multiple known toxic substances (kerosene, strychnine, picrotoxin), does not meet the basic conditions to enter the drug repurposing evaluation process.
+This combination formula has no TxGNN prediction results, no DrugBank registration, no safety data, and the component composition contains multiple known toxic substances (kerosene, strychnine, picrotoxin), does not meet the basic conditions to enter the drug repurposing evaluation process.
+
+<!-- review:begin us-lic-20261201h-anamirta_cocculus_seed_ipecac_kerosene_strychnos_n-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This combination formula has no TxGNN prediction results, no market records, no DrugBank registration, no safety data, and the component composition contains multiple known toxic substances (kerosene, strychnine, picrotoxin), does not meet the basic conditions to enter the drug repurposing evaluation process." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anamirta_cocculus_seed_ipecac_kerosene_strychnos_n-3 -->
 
 **This case is not recommended to proceed further; if assessment is still needed, the following tasks must be completed first:**
 
@@ -116,6 +134,20 @@ This combination formula has no TxGNN prediction results, no market records, no 
 - Perform TxGNN prediction for each individual component separately, then evaluate combination formula interactions
 - Complete toxicological data (acute toxicity, chronic toxicity, carcinogenicity) is a prerequisite for entering assessment
 - Clarify whether Kerosene is an excipient or active ingredient, if it is an active ingredient, safety rationale must be provided
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN model **failed to generate any drug repurposing pr…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This combination formula has no NDA or market authorization …” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This combination formula has no TxGNN prediction results, no…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

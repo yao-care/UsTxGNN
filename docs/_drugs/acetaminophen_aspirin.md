@@ -52,13 +52,19 @@ Acetaminophen and Aspirin is a well-established analgesic and antipyretic combin
 
 | Item | Content |
 |------|---------|
-| Original Indication | No regulatory registration found |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | No TxGNN predictions generated |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 — model prediction stage not reached; data gaps blocking evaluation |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | Hold |
+
+<!-- review:begin us-lic-20261201h-acetaminophen_aspirin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / No regulatory registration found" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_aspirin-1 -->
 
 ---
 
@@ -143,6 +149,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-12-01 | “zero results, not registered” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “no registration records” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “no license records” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “&#124; Original Indication &#124; No regulatory registration found &#124;…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

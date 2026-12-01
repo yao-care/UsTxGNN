@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This entry represents a 13-ingredient mixture containing multiple toxic heavy metals and botanical substances — a profile consistent with a homeopathic or traditional compound preparation. The TxGNN pipeline returned **no predicted repurposing indications**, and the product has no US market authorization. No supporting clinical trial or literature evidence was retrieved.
+This entry represents a 13-ingredient mixture containing multiple toxic heavy metals and botanical substances — a profile consistent with a homeopathic or traditional compound preparation. The TxGNN pipeline returned **no predicted repurposing indications**, and the product has no FDA application (only NDC listings, which are not FDA approval). No supporting clinical trial or literature evidence was retrieved.
+
+<!-- review:begin us-lic-20261201h-aluminum_oxide_arsenic_trioxide_calomel_chelidoniu-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN pipeline returned **no predicted repurposing indications**, and the product has no US market authorization." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-aluminum_oxide_arsenic_trioxide_calomel_chelidoniu-1 -->
 
 ---
 
@@ -60,7 +66,13 @@ This entry represents a 13-ingredient mixture containing multiple toxic heavy me
 
 There are no predicted indications to evaluate. The compound is a 13-ingredient mixture whose composition raises immediate concern: **arsenic trioxide** (a cytotoxic oncology drug regulated under strict protocols), **calomel** (mercurous chloride), **mercuric iodide**, and **Mercurius Solubilis** (a homeopathic mercury preparation), **lead** and **lead iodide** (neurotoxins with no established safe exposure level), and **silver nitrate** (a caustic agent). The presence of botanical entries — *Chelidonium majus*, *Solidago virgaurea* flowering top — and the Latin naming convention of "Mercurius Solubilis" strongly suggests this is a **homeopathic formulation**, not a conventional pharmaceutical entity.
 
-Currently, no mechanism of action data is available. The product lacks a DrugBank ID, carries no TFDA or US approval records, and cannot be matched to a single pharmacologically characterized compound. Standard TxGNN drug repurposing pipelines operate on single-entity drugs mapped to the DrugBank knowledge graph; a 13-ingredient homeopathic mixture, particularly one without a DrugBank ID, is outside the model's intended input domain.
+Currently, no mechanism of action data is available. The product lacks a DrugBank ID, has no FDA application (only NDC listings, which are not FDA approval), and cannot be matched to a single pharmacologically characterized compound. Standard TxGNN drug repurposing pipelines operate on single-entity drugs mapped to the DrugBank knowledge graph; a 13-ingredient homeopathic mixture, particularly one without a DrugBank ID, is outside the model's intended input domain.
+
+<!-- review:begin us-lic-20261201h-aluminum_oxide_arsenic_trioxide_calomel_chelidoniu-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product lacks a DrugBank ID, carries no TFDA or US approval records, and cannot be matched to a single pharmacologically characterized compound." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-aluminum_oxide_arsenic_trioxide_calomel_chelidoniu-2 -->
 
 The absence of any TxGNN output is therefore **expected and appropriate**, not a data pipeline error.
 
@@ -80,7 +92,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-No US market authorizations exist for this product.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-aluminum_oxide_arsenic_trioxide_calomel_chelidoniu-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US market authorizations exist for this product." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-aluminum_oxide_arsenic_trioxide_calomel_chelidoniu-3 -->
 
 ---
 
@@ -111,6 +129,21 @@ The TxGNN model produced no repurposing predictions for this entry, and the form
 - **Do not aggregate toxic ingredients**: Submitting lead, mercury compounds, and arsenic trioxide as a single drug entity bypasses the safety review mechanisms designed for each toxic component individually.
 - **Obtain component-level safety data**: Each heavy-metal-containing ingredient requires its own toxicology review before any clinical evaluation is considered.
 - **Regulatory opinion**: Seek a pre-submission meeting with FDA or equivalent authority to clarify the product's classification before investing further in any development or repurposing programme.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN pipeline returned **no predicted repurposing indic…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The product lacks a DrugBank ID, carries no TFDA or US appro…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No US market authorizations exist for this product.…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

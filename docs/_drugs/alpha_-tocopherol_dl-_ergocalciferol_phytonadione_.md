@@ -48,13 +48,19 @@ No clinical trial or literature evidence is available within this evaluation pac
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available (no regulatory records found) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None identified |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | N/A — no predictions generated |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 3) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | Hold |
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_dl-_ergocalciferol_phytonadione_-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available (no regulatory records found)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_dl-_ergocalciferol_phytonadione_-1 -->
 
 ---
 
@@ -70,7 +76,13 @@ Without a unified DrugBank identifier or TxGNN graph embedding, a formal mechani
 
 ## US Market Information
 
-No US NDA records were found for this specific four-component combination formulation.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_dl-_ergocalciferol_phytonadione_-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US NDA records were found for this specific four-component combination formulation." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_dl-_ergocalciferol_phytonadione_-2 -->
 
 ---
 
@@ -94,6 +106,20 @@ The TxGNN pipeline produced zero predictions for this entry due to missing DrugB
 - **Obtain MOA data** — call DrugBank API for each ingredient to populate mechanism-of-action fields (currently listed as Data Gap DG002)
 - **Download package insert** — retrieve the TFDA/FDA labelling PDF to resolve safety warnings and contraindications (Data Gap DG001)
 - **Clarify product scope** — determine whether this combination exists as a single licensed product or as individually co-prescribed ingredients, as this affects regulatory pathway analysis
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “&#124; Original Indication &#124; Not available (no regulatory records…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No US NDA records were found for this specific four-componen…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This candidate is a 16-ingredient multivitamin and multimineral combination (including α-Tocopherol, Ascorbic Acid, Beta Carotene, Cholecalciferol, Cyanocobalamin, Folic Acid, and others), with no approved indication documented and no US market authorization.
+This candidate is a 16-ingredient multivitamin and multimineral combination (including α-Tocopherol, Ascorbic Acid, Beta Carotene, Cholecalciferol, Cyanocobalamin, Folic Acid, and others), with no approved indication documented and no FDA application (only NDC listings, which are not FDA approval).
 The TxGNN model did not generate any predicted new indications for this combination — most likely because the multi-ingredient formula could not be mapped to a single DrugBank entity, which is a prerequisite for the model's knowledge graph traversal.
 This candidate cannot be evaluated for drug repurposing potential until the underlying data gaps are resolved.
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_ascorbic_acid_beta_carotene_biot-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This candidate is a 16-ingredient multivitamin and multimineral combination (including α-Tocopherol, Ascorbic Acid, Beta Carotene, Cholecalciferol, Cyanocobalamin, Folic Acid, and others), with no approved indication documented and no US market authorization." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_ascorbic_acid_beta_carotene_biot-1 -->
 
 ---
 
@@ -96,6 +102,19 @@ No TxGNN predictions were generated because the multi-ingredient formula lacks a
 - **Clarify the intended product** — determine whether this is a specific branded formulation (e.g., prenatal vitamin, ophthalmic supplement such as AREDS formula) to establish the clinical context
 - **Obtain MOA and safety data** from DrugBank for key active ingredients to support mechanistic analysis
 - **Confirm US regulatory status** — verify whether any branded product containing this exact combination holds an NDA, OTC monograph approval, or DSHEA dietary supplement notification
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This candidate is a 16-ingredient multivitamin and multimine…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

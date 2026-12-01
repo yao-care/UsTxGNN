@@ -38,9 +38,21 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This candidate is a complex 20-ingredient mixture — including Krebs cycle intermediates, trace minerals, plant extracts (ginkgo), and porcine organ extracts (lung, colon, pancreas) — with no registered indication or regulatory approval in Taiwan or the US.
+This candidate is a complex 20-ingredient mixture — including Krebs cycle intermediates, trace minerals, plant extracts (ginkgo), and porcine organ extracts (lung, colon, pancreas) — with no registered indication and no FDA application (only NDC listings, which are not FDA approval) in the US.
 The TxGNN model returned **no predicted indications**, likely because this multi-component formulation could not be mapped to a single DrugBank entity.
-Without predictions, regulatory records, or safety data, a full repurposing evaluation cannot proceed at this time.
+Without predictions or safety data, a full repurposing evaluation cannot proceed at this time.
+
+<!-- review:begin us-lic-20261201h-1_2-naphthoquinone_aconitic_acid_arsenic_citric_ac-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This candidate is a complex 20-ingredient mixture — including Krebs cycle intermediates, trace minerals, plant extracts (ginkgo), and porcine organ extracts (lung, colon, pancreas) — with no registered indication or regulatory approval in Taiwan or the US." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-1_2-naphthoquinone_aconitic_acid_arsenic_citric_ac-1 -->
+
+<!-- review:begin us-lic-20261201h-1_2-naphthoquinone_aconitic_acid_arsenic_citric_ac-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Without predictions, regulatory records, or safety data, a full repurposing evaluation cannot proceed at this time." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-1_2-naphthoquinone_aconitic_acid_arsenic_citric_ac-2 -->
 
 ---
 
@@ -103,7 +115,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-No TxGNN predictions were generated, no regulatory approvals exist, and no safety profile has been established for this formulation as a whole. The complexity of the 20-component mixture prevents standard drug repurposing evaluation.
+No TxGNN predictions were generated, there is no FDA application (only NDC listings, which are not FDA approval), and no safety profile has been established for this formulation as a whole. The complexity of the 20-component mixture prevents standard drug repurposing evaluation.
+
+<!-- review:begin us-lic-20261201h-1_2-naphthoquinone_aconitic_acid_arsenic_citric_ac-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No TxGNN predictions were generated, no regulatory approvals exist, and no safety profile has been established for this formulation as a whole." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-1_2-naphthoquinone_aconitic_acid_arsenic_citric_ac-3 -->
 
 **To proceed, the following is needed:**
 
@@ -112,6 +130,21 @@ No TxGNN predictions were generated, no regulatory approvals exist, and no safet
 - **Safety audit**: Conduct independent toxicology review for arsenic, germanium sesquioxide, tin, and 1,2-naphthoquinone components before any human exposure study is considered
 - **MOA documentation**: Map individual ingredient mechanisms to assess whether any coherent combined pharmacological activity can be proposed
 - **DrugBank linkage**: Attempt to link each active ingredient to a DrugBank entry to enable component-level TxGNN scoring
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This candidate is a complex 20-ingredient mixture — includin…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Without predictions, regulatory records, or safety data, a f…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No TxGNN predictions were generated, no regulatory approvals…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

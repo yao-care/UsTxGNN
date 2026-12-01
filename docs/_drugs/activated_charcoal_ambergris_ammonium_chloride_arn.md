@@ -110,7 +110,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN model produced no output because this multi-component mixture cannot be mapped to a single DrugBank entity, which is a prerequisite for knowledge-graph traversal. There is no original indication, no US market presence, and no evidence base to evaluate.
+The TxGNN model produced no output because this multi-component mixture cannot be mapped to a single DrugBank entity, which is a prerequisite for knowledge-graph traversal. There is no original indication, no FDA application or NDC listing in the data compiled for this report, and no evidence base to evaluate.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_ambergris_ammonium_chloride_arn-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There is no original indication, no US market presence, and no evidence base to evaluate." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) and no current NDC listing for this product. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_ambergris_ammonium_chloride_arn-1 -->
 
 **To proceed, the following is needed:**
 
@@ -129,6 +135,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-12-01 | “zero NDAs” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “no US market authorizations” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “There is no original indication, no US market presence, and …” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

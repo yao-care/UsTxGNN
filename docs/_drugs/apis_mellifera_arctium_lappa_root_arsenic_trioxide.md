@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This candidate is a complex homeopathic combination containing 25 ingredients — including animal venoms, botanical extracts, heavy metals, and minerals — with no registered indication, no US market approval, and no DrugBank identifier.
+This candidate is a complex homeopathic combination containing 25 ingredients — including animal venoms, botanical extracts, heavy metals, and minerals — with no registered indication, no FDA application (only NDC listings, which are not FDA approval), and no DrugBank identifier.
 The TxGNN pipeline returned **no predicted indications** for this entry, and no supporting clinical trials or publications were retrieved.
 As a result, a standard repurposing evaluation cannot be completed at this time.
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_arctium_lappa_root_arsenic_trioxide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This candidate is a complex homeopathic combination containing 25 ingredients — including animal venoms, botanical extracts, heavy metals, and minerals — with no registered indication, no US market approval, and no DrugBank identifier." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_arctium_lappa_root_arsenic_trioxide-1 -->
 
 ---
 
@@ -99,7 +105,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-This entry could not be evaluated because TxGNN generated no repurposing predictions, no regulatory approval exists in any tracked jurisdiction, no DrugBank identifier is available, and all safety data are absent. The multi-ingredient homeopathic format is structurally incompatible with single-drug repurposing frameworks without decomposition into individual components.
+This entry could not be evaluated because TxGNN generated no repurposing predictions, there is no FDA application (only NDC listings, which are not FDA approval), no DrugBank identifier is available, and all safety data are absent. The multi-ingredient homeopathic format is structurally incompatible with single-drug repurposing frameworks without decomposition into individual components.
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_arctium_lappa_root_arsenic_trioxide-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This entry could not be evaluated because TxGNN generated no repurposing predictions, no regulatory approval exists in any tracked jurisdiction, no DrugBank identifier is available, and all safety data are absent." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_arctium_lappa_root_arsenic_trioxide-2 -->
 
 **To proceed, the following is needed:**
 
@@ -108,6 +120,20 @@ This entry could not be evaluated because TxGNN generated no repurposing predict
 - **Clarify clinical context**: Identify the therapeutic area this combination is intended for (e.g., oncology supportive care, cardiovascular, immunomodulation) before scoping a repurposing hypothesis.
 - **Safety documentation**: Obtain or reconstruct a minimum safety profile, including dilution levels for toxic components (arsenic, mercury, venoms), before any clinical development discussion.
 - **DrugBank mapping**: Assign individual DrugBank IDs to each active ingredient to enable knowledge graph traversal.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This candidate is a complex homeopathic combination containi…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This entry could not be evaluated because TxGNN generated no…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

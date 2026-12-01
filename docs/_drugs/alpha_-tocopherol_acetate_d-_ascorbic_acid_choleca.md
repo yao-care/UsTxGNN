@@ -48,13 +48,19 @@ The TxGNN model was **unable to generate repurposing predictions** for this entr
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available (no regulatory record found) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | No predictions generated |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 — Model prediction only; no actual predictions generated |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_acetate_d-_ascorbic_acid_choleca-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available (no regulatory record found)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_acetate_d-_ascorbic_acid_choleca-1 -->
 
 ---
 
@@ -105,6 +111,19 @@ The pipeline failed at the entity-resolution step — the multi-component INN st
 - **Identify the intended product**: Confirm whether this is a specific branded prenatal product and look up its NDA/ANDA directly (e.g., FDA Orange Book search for prenatal vitamins with DHA).
 - **Correct the candidate ID**: The `candidate_id` is listed as `TW-UNKNOWN-multi`, suggesting a data ingestion anomaly — investigate upstream data source for parsing errors on multi-component INN fields.
 - **Evaluate individually high-interest components**: Doconexent (DHA) and Icosapent (EPA) both have independent TxGNN-eligible DrugBank IDs and active repurposing research (e.g., cardiovascular, neurological indications); these warrant separate evaluation.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “&#124; Original Indication &#124; Not available (no regulatory record …” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This candidate is a complex eight-ingredient formulation composed primarily of topical UV filters (4-methylbenzylidene camphor, ethylhexyl methoxycinnamate, octocrylene, phenylbenzimidazole sulfonic acid, methylene bis-benzotriazolyl tetramethylbutylphenol) and cosmetic actives (honey, hydrolysed marine collagen, saccharomyces lysate), with no registered marketing authorization in Taiwan or the US.
+This candidate is a complex eight-ingredient formulation composed primarily of topical UV filters (4-methylbenzylidene camphor, ethylhexyl methoxycinnamate, octocrylene, phenylbenzimidazole sulfonic acid, methylene bis-benzotriazolyl tetramethylbutylphenol) and cosmetic actives (honey, hydrolysed marine collagen, saccharomyces lysate), with no FDA application (only NDC listings, which are not FDA approval) in the US.
 The TxGNN pipeline did not generate any predicted new indications for this multi-ingredient entry, as the submission could not be resolved to a single DrugBank-mapped compound.
 Current data is insufficient to support a repurposing evaluation.
+
+<!-- review:begin us-lic-20261201h-4-methylbenzylidene_camphor_ethylhexyl_methoxycinn-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This candidate is a complex eight-ingredient formulation composed primarily of topical UV filters (4-methylbenzylidene camphor, ethylhexyl methoxycinnamate, octocrylene, phenylbenzimidazole sulfonic acid, methylene bis-benzotriazolyl tetramethylbutylphenol) and cosmetic actives (honey, hydrolysed marine collagen, saccharomyces lysate), with no registered marketing authorization in Taiwan or the US." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-4-methylbenzylidene_camphor_ethylhexyl_methoxycinn-1 -->
 
 ---
 
@@ -48,13 +54,19 @@ Current data is insufficient to support a repurposing evaluation.
 
 | Item | Content |
 |------|------|
-| Original Indication | Not established — no marketing authorization on record |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None — TxGNN returned no predictions |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 (TxGNN model (deep learning) prediction stage not reached) |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | Hold |
+
+<!-- review:begin us-lic-20261201h-4-methylbenzylidene_camphor_ethylhexyl_methoxycinn-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not established — no marketing authorization on record" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-4-methylbenzylidene_camphor_ethylhexyl_methoxycinn-2 -->
 
 ---
 
@@ -91,7 +103,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN pipeline returned zero predicted indications because the entry could not be resolved to a single DrugBank-mapped compound, and no marketing authorization, safety profile, or clinical evidence is available for this multi-ingredient cosmetic formulation as a unified entity.
+The TxGNN pipeline returned zero predicted indications because the entry could not be resolved to a single DrugBank-mapped compound, and no safety profile or clinical evidence is available for this multi-ingredient cosmetic formulation as a unified entity.
+
+<!-- review:begin us-lic-20261201h-4-methylbenzylidene_camphor_ethylhexyl_methoxycinn-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN pipeline returned zero predicted indications because the entry could not be resolved to a single DrugBank-mapped compound, and no marketing authorization, safety profile, or clinical evidence is available for this multi-ingredient cosmetic formulation as a unified entity." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-4-methylbenzylidene_camphor_ethylhexyl_methoxycinn-3 -->
 
 **To proceed, the following is needed:**
 - **Decompose the ingredient string** into individual INN-level compounds and submit each separately to the TxGNN pipeline (priority candidates: octocrylene, ensulizole/phenylbenzimidazole sulfonic acid, ethylhexyl methoxycinnamate)
@@ -99,6 +117,21 @@ The TxGNN pipeline returned zero predicted indications because the entry could n
 - **Retrieve MOA data** for each individual compound from DrugBank to support mechanistic plausibility analysis
 - **Clarify the repurposing intent** — if the goal is to investigate a specific UV filter for a systemic therapeutic indication, narrow the query to that single compound before resubmission
 - **Retrieve safety data** from TFDA product monograph (if any) or the relevant cosmetic/pharmaceutical regulatory dossier for individual components
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This candidate is a complex eight-ingredient formulation com…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “&#124; Original Indication &#124; Not established — no marketing autho…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN pipeline returned zero predicted indications becau…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

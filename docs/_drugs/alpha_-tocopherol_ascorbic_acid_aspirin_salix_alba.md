@@ -48,13 +48,19 @@ Without a model prediction or supporting evidence, this candidate cannot proceed
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available (no regulatory record found) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None generated |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 — model prediction only; no supporting studies |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_ascorbic_acid_aspirin_salix_alba-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available (no regulatory record found)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_ascorbic_acid_aspirin_salix_alba-1 -->
 
 ---
 
@@ -104,6 +110,19 @@ This combination product cannot be evaluated by the TxGNN pipeline in its curren
 - **Obtain safety documentation**: Download and parse the package insert (if any exists) or equivalent product monograph to populate warnings and contraindications.
 - **Verify salicylate dosing**: Quantify the total salicylate contribution from both Aspirin and Salix alba bark to assess duplication risk before any clinical evaluation.
 - **Resolve regulatory status**: Confirm whether this combination holds an authorisation in any jurisdiction (EU, US, Japan, etc.) — the Taiwan query returned zero results but a DrugBank query returned one result, suggesting partial data may exist.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “&#124; Original Indication &#124; Not available (no regulatory record …” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

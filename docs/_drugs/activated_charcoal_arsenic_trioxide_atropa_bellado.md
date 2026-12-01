@@ -38,9 +38,21 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This candidate is a ten-ingredient complex comprising activated charcoal, arsenic trioxide, belladonna, and seven additional botanical/mineral constituents, which is not currently authorised in the United States.
-The TxGNN model returned **no predicted new indications** for this submission, and the regulatory query likewise retrieved **no approved licences**.
+This candidate is a ten-ingredient complex comprising activated charcoal, arsenic trioxide, belladonna, and seven additional botanical/mineral constituents, with no FDA application (only NDC listings, which are not FDA approval) in the United States.
+The TxGNN model returned **no predicted new indications** for this submission, and the data compiled for this report show no FDA application (only NDC listings, which are not FDA approval).
 Consequently, a standard repurposing evaluation cannot be completed at this time; a **Hold** decision is warranted until foundational data are obtained.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This candidate is a ten-ingredient complex comprising activated charcoal, arsenic trioxide, belladonna, and seven additional botanical/mineral constituents, which is not currently authorised in the United States." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-1 -->
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted new indications** for this submission, and the regulatory query likewise retrieved **no approved licences**." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-2 -->
 
 ---
 
@@ -48,13 +60,19 @@ Consequently, a standard repurposing evaluation cannot be completed at this time
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available — no approved licences on record |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None — TxGNN returned no candidates |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | Below L5 (no predictions, no studies identified) |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available — no approved licences on record" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-3 -->
 
 ---
 
@@ -82,7 +100,13 @@ Currently no related literature available for this multi-ingredient combination 
 
 ## US Market Information
 
-No approved US licences (NDAs or BLAs) are on record for this combination.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-4 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No approved US licences (NDAs or BLAs) are on record for this combination." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_trioxide_atropa_bellado-4 -->
 
 ---
 
@@ -113,6 +137,22 @@ The TxGNN pipeline requires a single, DrugBank-mapped entity as input; this subm
 3. **Clarify the intended indication** — without a known original indication, it is impossible to anchor the "from → to" repurposing hypothesis.
 4. **Safety baseline** — retrieve full package-insert warnings, contraindications, and DDI data for each constituent, particularly for arsenic trioxide and nux-vomica, before any clinical feasibility discussion.
 5. **Re-run the pipeline** — once individual APIs are mapped, re-submit each to TxGNN and merge results at the combination level if appropriate.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This candidate is a ten-ingredient complex comprising activa…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN model returned **no predicted new indications** fo…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “&#124; Original Indication &#124; Not available — no approved licences…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “No approved US licences (NDAs or BLAs) are on record for thi…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

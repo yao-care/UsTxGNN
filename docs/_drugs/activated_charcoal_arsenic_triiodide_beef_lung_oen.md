@@ -69,7 +69,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The evidence pack contains no predicted indications, no regulatory approval, no mechanism of action data, and no supporting clinical or preclinical literature — making any repurposing evaluation impossible at this stage.
+The evidence pack contains no predicted indications, no mechanism of action data, and no supporting clinical or preclinical literature — making any repurposing evaluation impossible at this stage.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_triiodide_beef_lung_oen-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The evidence pack contains no predicted indications, no regulatory approval, no mechanism of action data, and no supporting clinical or preclinical literature — making any repurposing evaluation impossible at this stage." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_triiodide_beef_lung_oen-1 -->
 
 **To proceed, the following is needed:**
 
@@ -78,6 +84,19 @@ The evidence pack contains no predicted indications, no regulatory approval, no 
 - **Clarify preparation type:** The combination of herbal, mineral, and biological components (beef lung) is characteristic of a homeopathic or traditional formulation. Confirm whether standard evidence-based drug repurposing methodology applies, or whether an alternative evaluation framework is required.
 - **Re-run TxGNN pipeline:** Once each active ingredient has a confirmed DrugBank ID and INN, run predictions per ingredient separately. Multi-ingredient mixtures without a single DrugBank ID cannot be processed as a unit by TxGNN.
 - **Re-generate Evidence Pack (v5):** After the above steps, regenerate this report with complete inputs.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The evidence pack contains no predicted indications, no regu…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 Acetaldehyde (ethanal) is a reactive aldehyde best known as a toxic intermediate of ethanol metabolism and a Group 1 carcinogen, rather than an established therapeutic agent.
-The TxGNN model returned **no predicted indications** for this compound, and no regulatory approvals or safety records are available in the current evidence pack.
+The TxGNN model returned **no predicted indications** for this compound, and no safety records are available in the current evidence pack; the data compiled for this report show no FDA application (only NDC listings, which are not FDA approval).
 This report cannot advance to a standard repurposing evaluation without foundational data remediation.
+
+<!-- review:begin us-lic-20261201h-acetaldehyde-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted indications** for this compound, and no regulatory approvals or safety records are available in the current evidence pack." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaldehyde-1 -->
 
 ---
 
@@ -72,7 +78,13 @@ Because no therapeutic indication has been established and no TxGNN prediction w
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN model produced no repurposing predictions for Acetaldehyde, no regulatory approvals exist, and all safety data fields are empty — the minimum evidence threshold for any repurposing pathway has not been met.
+The TxGNN model produced no repurposing predictions for Acetaldehyde, there is no FDA application (only NDC listings, which are not FDA approval), and all safety data fields are empty — the minimum evidence threshold for any repurposing pathway has not been met.
+
+<!-- review:begin us-lic-20261201h-acetaldehyde-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model produced no repurposing predictions for Acetaldehyde, no regulatory approvals exist, and all safety data fields are empty — the minimum evidence threshold for any repurposing pathway has not been met." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaldehyde-2 -->
 
 **To proceed, the following is needed:**
 
@@ -81,6 +93,20 @@ The TxGNN model produced no repurposing predictions for Acetaldehyde, no regulat
 - **Re-run TxGNN prediction:** After confirming correct entity mapping, resubmit to the prediction pipeline to generate candidate indications
 - **Obtain safety data:** Source package insert warnings and contraindications from the regulatory agency to resolve Data Gap DG001 before any safety evaluation
 - **Re-evaluate evidence level:** Once predictions are available, re-classify evidence level (L1–L5) based on supporting clinical trials and literature
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN model returned **no predicted indications** for th…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN model produced no repurposing predictions for Acet…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

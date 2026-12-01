@@ -95,7 +95,13 @@ No relevant literature is available for retrieval at present.
 
 ## US Market Information
 
-This product has no approved marketing authorization (NDA) in the United States (Number of NDAs: 0).
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_araneus_diadematus_artemisia_ci-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product has no approved marketing authorization (NDA) in the United States (Number of NDAs: 0)." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_araneus_diadematus_artemisia_ci-1 -->
 
 ---
 
@@ -125,6 +131,18 @@ This formula, owing to its highly complex composition and special homeopathic ca
 - **Indication definition**: Supplement the formula's original approved indication or traditional use record as the starting point for drug repurposing
 - **MOA data completion**: For each plant component, query the DrugBank API or PubChem to supplement mechanism of action data
 - **Safety data completion**: Download package inserts or toxicological data for each component to complete the warnings/contraindications assessment required by S1 safety initial review
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This product has no approved marketing authorization (NDA) i…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

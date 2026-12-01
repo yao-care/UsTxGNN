@@ -60,11 +60,11 @@ Without a valid drug node, TxGNN has no traversal starting point and correctly r
 
 ## US Market Information
 
-No regulatory licenses were found in the US database for this entry.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
 
 <!-- review:begin us-lic-20261105-activated_charcoal_apple_atlantic_cod_atlantic_sal-1 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "No regulatory licenses were found in the US database for this entry (TFDA query returned 0 results, total_licenses = 0)." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "No regulatory licenses were found in the US database for this entry (TFDA query returned 0 results, total_licenses = 0)." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-activated_charcoal_apple_atlantic_cod_atlantic_sal-1 -->
 
@@ -94,7 +94,7 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-05 | Removed: "(TFDA query returned 0 results, total_licenses = 0)" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "(TFDA query returned 0 results, total_licenses = 0)"; 2026-12-01: US status → FDA application / NDC listing wording | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

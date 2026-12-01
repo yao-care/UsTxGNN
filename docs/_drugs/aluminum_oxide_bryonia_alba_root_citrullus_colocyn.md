@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This candidate is a nine-ingredient homeopathic mixture — including Bryonia Alba, Nux-Vomica, Sulfur, and potentially toxic heavy metal compounds such as Lead Acetate Anhydrous and Mercuric Chloride — with no recorded original indication and no US market authorization. The TxGNN model was unable to generate any repurposing prediction, as no DrugBank identifier could be resolved for this preparation, preventing knowledge-graph traversal. Without a prediction anchor or mapped indication, a standard repurposing evaluation cannot be completed at this stage.
+This candidate is a nine-ingredient homeopathic mixture — including Bryonia Alba, Nux-Vomica, Sulfur, and potentially toxic heavy metal compounds such as Lead Acetate Anhydrous and Mercuric Chloride — with no recorded original indication and no FDA application (only NDC listings, which are not FDA approval). The TxGNN model was unable to generate any repurposing prediction, as no DrugBank identifier could be resolved for this preparation, preventing knowledge-graph traversal. Without a prediction anchor or mapped indication, a standard repurposing evaluation cannot be completed at this stage.
+
+<!-- review:begin us-lic-20261201h-aluminum_oxide_bryonia_alba_root_citrullus_colocyn-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This candidate is a nine-ingredient homeopathic mixture — including Bryonia Alba, Nux-Vomica, Sulfur, and potentially toxic heavy metal compounds such as Lead Acetate Anhydrous and Mercuric Chloride — with no recorded original indication and no US market authorization." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-aluminum_oxide_bryonia_alba_root_citrullus_colocyn-1 -->
 
 ---
 
@@ -103,6 +109,19 @@ TxGNN could not generate a repurposing prediction because no DrugBank ID was res
 - Determine whether the intent is to evaluate the mixture as a whole, or to submit individual active components (e.g., Bryonia Alba, Lycopodium Clavatum) separately to TxGNN using their respective DrugBank IDs
 - Obtain the full regulatory dossier (package insert, TFDA/FDA classification) and route of administration for this preparation
 - Resolve the DrugBank identifier gap (one result was returned but not confirmed) before resubmitting to the pipeline
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This candidate is a nine-ingredient homeopathic mixture — in…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

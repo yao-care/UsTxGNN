@@ -43,9 +43,26 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 | Original indication | Not recorded in the local data |
 | US Market Status | Not marketed (no license on record) |
 | Number of FDA Applications | 0 |
-| NDA count | 0 |
+
+<!-- review:begin us-lic-20261201h-antimony_trisulfide_iris_germanica_root_pulsatilla-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "NDA count / 0" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) and no current NDC listing for this product. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-antimony_trisulfide_iris_germanica_root_pulsatilla-1 -->
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | deleted: &#124; NDA count &#124; 0 &#124; | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

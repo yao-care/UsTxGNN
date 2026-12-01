@@ -71,7 +71,13 @@ the model returned zero repurposing candidates. This is an expected and correct 
 
 ## US Market Information
 
-No FDA-approved licenses found for this combination or any of its individual components under this combined submission.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) or NDC listing for this product; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_antimony_trisulfide_cinchona_of-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No FDA-approved licenses found for this combination or any of its individual components under this combined submission." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) and no current NDC listing for this product. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_antimony_trisulfide_cinchona_of-1 -->
 
 ---
 
@@ -86,6 +92,18 @@ Please refer to the package insert for safety information.
 > - These concerns apply to pharmacological dosing; homeopathic dilutions are a different regulatory and safety category.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “No FDA-approved licenses found for this combination or any o…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

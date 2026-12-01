@@ -72,9 +72,21 @@ Currently no related literature available.
 
 ## US Market Information
 
-No NDA records were found for this exact four-component combination in the regulatory database.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
 
-> **Note:** Each individual component is widely available in the US as an OTC active ingredient — for example, similar combinations are sold under brand names such as NyQuil Severe. The 0-record result reflects the database query finding no registration under this specific multi-ingredient string. A brand-name or NDA-level search may yield results.
+<!-- review:begin us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_doxyla-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No NDA records were found for this exact four-component combination in the regulatory database." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_doxyla-1 -->
+
+> **Note:** Each individual component is widely available in the US as an OTC active ingredient — for example, similar combinations are sold under brand names such as NyQuil Severe. A brand-name or NDA-level search may yield results.
+
+<!-- review:begin us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_doxyla-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The 0-record result reflects the database query finding no registration under this specific multi-ingredient string." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_doxyla-2 -->
 
 ---
 
@@ -103,6 +115,20 @@ TxGNN returned no repurposing predictions for this entry, and both DrugBank mapp
 - **Identify any brand NDA:** Determine whether a specific brand-name product (e.g., NyQuil Severe, Vicks Formula 44, or equivalent) holds an NDA, and re-query the regulatory database by brand name or active ingredient list
 - **Retrieve full prescribing information:** Download FDA-approved labeling (package insert PDF) from FDA.gov to populate key warnings, contraindications, and drug interaction data
 - **Clarify analysis scope:** Decide whether the research question targets the combination as a unit (e.g., exploring the DXM component for CNS indications) or individual components — this determines the correct TxGNN query strategy
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “No NDA records were found for this exact four-component comb…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: The 0-record result reflects the database query finding no registration under th | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

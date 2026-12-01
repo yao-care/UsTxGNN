@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This four-component combination product — comprising *Anamirta cocculus* seed, *Conium maculatum* flowering top, silver nitrate, and *Theridion curassavicum* — has no registered market authorization and no documented approved indications in the regulatory record.
+This four-component combination product — comprising *Anamirta cocculus* seed, *Conium maculatum* flowering top, silver nitrate, and *Theridion curassavicum* — has no FDA application (only NDC listings, which are not FDA approval) and no documented approved indications in the regulatory record.
 The TxGNN model returned **no predicted new indications** for this combination, and no supporting clinical trials or publications were retrieved.
 At this time, a drug repurposing evaluation cannot be completed due to insufficient input data.
+
+<!-- review:begin us-lic-20261201h-anamirta_cocculus_seed_conium_maculatum_flowering_-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This four-component combination product — comprising *Anamirta cocculus* seed, *Conium maculatum* flowering top, silver nitrate, and *Theridion curassavicum* — has no registered market authorization and no documented approved indications in the regulatory record." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anamirta_cocculus_seed_conium_maculatum_flowering_-1 -->
 
 ---
 
@@ -103,6 +109,19 @@ The TxGNN pipeline returned no predicted indications for this multi-component co
 - Retrieve **MOA data** for each component via DrugBank API (Data Gap DG002)
 - Retrieve **package insert warnings and contraindications** (Data Gap DG001)
 - Re-run TxGNN prediction at the **individual ingredient level** rather than as a combined query string, then aggregate results
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This four-component combination product — comprising *Anamir…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

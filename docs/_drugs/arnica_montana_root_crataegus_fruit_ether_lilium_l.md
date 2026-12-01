@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This submission contains a twelve-ingredient botanical/homeopathic mixture — including Arnica Montana Root, Crataegus Fruit, Valerian, Wood Creosote, and Sanguinaria Canadensis Root, among others — with no registered market authorization in any reviewed jurisdiction.
+This submission contains a twelve-ingredient botanical/homeopathic mixture — including Arnica Montana Root, Crataegus Fruit, Valerian, Wood Creosote, and Sanguinaria Canadensis Root, among others — with no FDA application (only NDC listings, which are not FDA approval) in the US.
 The TxGNN model returned **no predicted indications** for this combination, likely because the multi-ingredient formulation could not be mapped to a single DrugBank entity.
 Without a prediction, original indication data, or safety profile, no repurposing analysis can be meaningfully performed at this time.
+
+<!-- review:begin us-lic-20261201h-arnica_montana_root_crataegus_fruit_ether_lilium_l-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This submission contains a twelve-ingredient botanical/homeopathic mixture — including Arnica Montana Root, Crataegus Fruit, Valerian, Wood Creosote, and Sanguinaria Canadensis Root, among others — with no registered market authorization in any reviewed jurisdiction." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-arnica_montana_root_crataegus_fruit_ether_lilium_l-1 -->
 
 ---
 
@@ -95,6 +101,19 @@ The TxGNN pipeline returned no predictions for this multi-ingredient formulation
 - **Retrieve safety data**: Download and parse the package insert (if available) to identify key warnings, contraindications, and drug interactions.
 - **Re-run TxGNN per active component**: If a unified formulation-level prediction is not feasible, run individual predictions for the principal active ingredients (e.g., Valerian, Crataegus extract, Sanguinaria Canadensis) and synthesize results.
 - **Address Data Gap DG001 (Safety)** and **DG002 (MOA)** before any further evaluation.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This submission contains a twelve-ingredient botanical/homeo…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

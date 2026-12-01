@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This submission involves a complex multi-ingredient product composed of 21 components spanning activated charcoal, homeopathic preparations, botanical extracts, animal organ fractions, and microbial-derived materials.
-The product holds **no regulatory approvals** in Taiwan or the United States, and the TxGNN model produced **no predicted indications** for this compound — meaning no repurposing assessment can be made at this time.
+The data compiled for this report show no FDA application (only NDC listings, which are not FDA approval) in the United States, and the TxGNN model produced **no predicted indications** for this compound — meaning no repurposing assessment can be made at this time.
 Given zero clinical trial evidence, zero literature evidence from the pipeline, and complete absence of MOA and safety data, this candidate is rated **Hold** pending fundamental data remediation.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_aethusa_cynapium_althaea_offici-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The product holds **no regulatory approvals** in Taiwan or the United States, and the TxGNN model produced **no predicted indications** for this compound — meaning no repurposing assessment can be made at this time." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_aethusa_cynapium_althaea_offici-1 -->
 
 ---
 
@@ -84,7 +90,19 @@ Currently no related literature available.
 
 ## US Market Information
 
-This product holds no US (FDA) marketing authorizations. No NDA, ANDA, or OTC monograph listing was identified for this 21-ingredient combination.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_aethusa_cynapium_althaea_offici-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product holds no US (FDA) marketing authorizations." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_aethusa_cynapium_althaea_offici-2 -->
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_aethusa_cynapium_althaea_offici-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No NDA, ANDA, or OTC monograph listing was identified for this 21-ingredient combination." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_aethusa_cynapium_althaea_offici-3 -->
 
 ---
 
@@ -116,6 +134,21 @@ The TxGNN pipeline cannot generate a repurposing prediction for a multi-ingredie
 - **Remediate DG002**: Query DrugBank for MOA data on each individual active ingredient separately.
 - **Establish original indication**: Without a known therapeutic use, the "repurposing" framework cannot be applied; a baseline indication must be documented.
 - **Re-run TxGNN on individual components**: If the goal is to explore repurposing potential for any single ingredient (e.g., Silybum Marianum / Silymarin, or Taraxacum Officinale), submit that ingredient as a standalone candidate.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The product holds **no regulatory approvals** in Taiwan or t…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This product holds no US (FDA) marketing authorizations.…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: No NDA, ANDA, or OTC monograph listing was identified for this 21-ingredient com | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

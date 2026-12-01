@@ -86,7 +86,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-This compound is a multi-ingredient homeopathic mixture with no DrugBank ID, no approved indication, no US market presence, and no TxGNN prediction. The evidence framework required for a repurposing evaluation does not exist for this entry.
+This compound is a multi-ingredient homeopathic mixture with no DrugBank ID, no approved indication, no FDA application (only NDC listings, which are not FDA approval), and no TxGNN prediction. The evidence framework required for a repurposing evaluation does not exist for this entry.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_triiodide_causticum_cup-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This compound is a multi-ingredient homeopathic mixture with no DrugBank ID, no approved indication, no US market presence, and no TxGNN prediction." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_triiodide_causticum_cup-1 -->
 
 **To proceed, the following is needed:**
 
@@ -95,6 +101,19 @@ This compound is a multi-ingredient homeopathic mixture with no DrugBank ID, no 
 - **Clarify regulatory scope:** Homeopathic combinations are exempt from standard NDA pathways in most jurisdictions; confirm whether conventional drug repurposing methodology is the appropriate framework for this product.
 - **Obtain MOA data:** If any single ingredient in this mixture has a documented pharmacological mechanism, retrieve it via DrugBank API before resubmitting.
 - **Safety assessment:** Retrieve package insert or TFDA product dossier to complete the baseline safety profile, particularly regarding the arsenic and venom components.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This compound is a multi-ingredient homeopathic mixture with…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

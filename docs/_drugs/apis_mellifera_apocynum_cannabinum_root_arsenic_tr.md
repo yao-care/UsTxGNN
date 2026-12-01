@@ -40,7 +40,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 This submission involves an 8-ingredient homeopathic combination product — including Apis mellifera, Digitalis, Arsenic Trioxide, Strophanthus hispidus, and four other botanical/mineral agents — with classical cardiovascular/edema indications in homeopathic medicine.
 The TxGNN model **could not generate any drug repurposing predictions** for this combination, as the multi-ingredient formulation could not be mapped to a single DrugBank entry.
-There is currently **no clinical trial or published literature** associated with this specific combination under the TxGNN pipeline, and **no market authorisation** exists in the United States.
+There is currently **no clinical trial or published literature** associated with this specific combination under the TxGNN pipeline, and there is no FDA application (only NDC listings, which are not FDA approval) in the United States.
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There is currently **no clinical trial or published literature** associated with this specific combination under the TxGNN pipeline, and **no market authorisation** exists in the United States." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-1 -->
 
 ---
 
@@ -48,13 +54,19 @@ There is currently **no clinical trial or published literature** associated with
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available (no regulatory approval records found) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | Not available — TxGNN returned no predictions |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | N/A (pipeline could not process multi-ingredient input) |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available (no regulatory approval records found)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-2 -->
 
 ---
 
@@ -84,7 +96,19 @@ Currently no related literature available for this combination as an entity in t
 
 ## US Market Information
 
-This product has **no NDA or market authorisation** on record. No regulatory licences were found for this 8-ingredient combination in the United States.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product has **no NDA or market authorisation** on record." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-3 -->
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-4 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No regulatory licences were found for this 8-ingredient combination in the United States." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-4 -->
 
 ---
 
@@ -101,7 +125,13 @@ All other safety data (warnings, contraindications, drug–drug interactions) re
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN pipeline cannot process multi-ingredient homeopathic combinations, returning zero predictions; combined with the complete absence of US market authorisation and no retrievable safety data for the combination, there is no actionable evidence base to proceed.
+The TxGNN pipeline cannot process multi-ingredient homeopathic combinations, returning zero predictions; combined with no FDA application (only NDC listings, which are not FDA approval) and no retrievable safety data for the combination, there is no actionable evidence base to proceed.
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-5 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN pipeline cannot process multi-ingredient homeopathic combinations, returning zero predictions; combined with the complete absence of US market authorisation and no retrievable safety data for the combination, there is no actionable evidence base to proceed." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_apocynum_cannabinum_root_arsenic_tr-5 -->
 
 **To proceed, the following is needed:**
 
@@ -110,6 +140,23 @@ The TxGNN pipeline cannot process multi-ingredient homeopathic combinations, ret
 - **ATO concentration disclosure:** Confirm the dilution factor of Arsenic Trioxide in the formulation; if above pharmacological threshold, a full oncology-grade safety review is required before any indication expansion
 - **MOA data:** Obtain mechanism of action documentation for each ingredient from DrugBank and published pharmacology literature
 - **Safety data:** Download and parse individual ingredient package inserts (FDA or TFDA) to populate warnings, contraindications, and DDI profiles
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “There is currently **no clinical trial or published literatu…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “&#124; Original Indication &#124; Not available (no regulatory approva…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This product has **no NDA or market authorisation** on recor…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: No regulatory licences were found for this 8-ingredient combination in the Unite | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The TxGNN pipeline cannot process multi-ingredient homeopath…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

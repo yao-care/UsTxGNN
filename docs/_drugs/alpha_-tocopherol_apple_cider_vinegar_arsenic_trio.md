@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This entry describes a 21-component mixture containing both a known cytotoxic agent (Arsenic Trioxide) and a range of nutritional/herbal ingredients; it has no regulatory registration in the United States and no original indications on record.
+This entry describes a 21-component mixture containing both a known cytotoxic agent (Arsenic Trioxide) and a range of nutritional/herbal ingredients; it has no FDA application (only NDC listings, which are not FDA approval) in the United States and no original indications on record.
 The TxGNN pipeline generated **no predicted indications** for this entry, likely because the multi-ingredient string could not be resolved to a single DrugBank ID.
 Without a matchable identity or predicted target, a formal repurposing evaluation **cannot be completed at this time**.
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_apple_cider_vinegar_arsenic_trio-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This entry describes a 21-component mixture containing both a known cytotoxic agent (Arsenic Trioxide) and a range of nutritional/herbal ingredients; it has no regulatory registration in the United States and no original indications on record." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_apple_cider_vinegar_arsenic_trio-1 -->
 
 ---
 
@@ -88,7 +94,19 @@ Currently no related literature available (no predicted indication to search aga
 
 ## US Market Information
 
-This product has no US regulatory filings. Zero NDAs were found for the combined ingredient string.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_apple_cider_vinegar_arsenic_trio-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product has no US regulatory filings." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_apple_cider_vinegar_arsenic_trio-2 -->
+
+<!-- review:begin us-lic-20261201h-alpha_-tocopherol_apple_cider_vinegar_arsenic_trio-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Zero NDAs were found for the combined ingredient string." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-alpha_-tocopherol_apple_cider_vinegar_arsenic_trio-3 -->
 
 > **Note:** Arsenic Trioxide as a standalone drug is marketed in the US (Trisenox®, NDA 021248, indication: APL). If Arsenic Trioxide is the active ingredient of interest, it should be evaluated separately.
 
@@ -136,6 +154,21 @@ The TxGNN pipeline could not resolve this 21-ingredient string to a DrugBank ent
 - **Obtain regulatory data**: If this mixture holds any foreign market authorization (e.g., traditional medicine registration), retrieve the indication text and safety labeling.
 - **MOA documentation**: For any ingredient identified as the primary active, retrieve mechanism of action from DrugBank or primary literature.
 - **DDI assessment**: Run individual DDI queries for Arsenic Trioxide and the CYP3A4-active botanicals (grapefruit seed, garlic, curcumin) before any clinical use scenario is modeled.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This entry describes a 21-component mixture containing both …” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This product has no US regulatory filings.…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: Zero NDAs were found for the combined ingredient string. | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This submission is a 31-component mixture comprising pesticides, heavy metals, herbal extracts, and animal-derived substances, with no registered original indication in any jurisdiction. The TxGNN pipeline returned **no predicted indications**, and the drug has **no US or Taiwan market authorization**, making a formal repurposing evaluation impossible at this stage. This report documents the evidence gaps and recommends a Hold decision pending data remediation.
+This submission is a 31-component mixture comprising pesticides, heavy metals, herbal extracts, and animal-derived substances, with no registered original indication in any jurisdiction. The TxGNN pipeline returned **no predicted indications**, and the drug has no FDA application (only NDC listings, which are not FDA approval) in the US, making a formal repurposing evaluation impossible at this stage. This report documents the evidence gaps and recommends a Hold decision pending data remediation.
+
+<!-- review:begin us-lic-20261201h-2_3_7_8-tetrachlorodibenzo-p-dioxin_aluminum_arcti-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN pipeline returned **no predicted indications**, and the drug has **no US or Taiwan market authorization**, making a formal repurposing evaluation impossible at this stage." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-2_3_7_8-tetrachlorodibenzo-p-dioxin_aluminum_arcti-1 -->
 
 ---
 
@@ -85,7 +91,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-This product has no US NDA or equivalent authorization on record.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-2_3_7_8-tetrachlorodibenzo-p-dioxin_aluminum_arcti-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product has no US NDA or equivalent authorization on record." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-2_3_7_8-tetrachlorodibenzo-p-dioxin_aluminum_arcti-2 -->
 
 ---
 
@@ -119,6 +131,20 @@ The TxGNN pipeline produced no repurposing candidates, likely because no DrugBan
 - **Safety data remediation (DG001)**: Obtain the package insert or regulatory dossier to extract warnings and contraindications.
 - **MOA data remediation (DG002)**: If a lead active ingredient is identified, retrieve mechanism-of-action data from DrugBank or primary literature.
 - **Re-run TxGNN**: After resolving the DrugBank ID, resubmit individual active ingredients to the prediction pipeline.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN pipeline returned **no predicted indications**, an…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This product has no US NDA or equivalent authorization on re…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

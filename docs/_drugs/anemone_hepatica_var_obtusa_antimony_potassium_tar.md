@@ -54,8 +54,13 @@ Currently there are **no clinical trials or literature** supporting its drug rep
 | Evidence level | L5 (only model input, no actual research) |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
-| Total number of approvals | 0 |
 | Recommended decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-anemone_hepatica_var_obtusa_antimony_potassium_tar-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Total number of approvals / 0" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anemone_hepatica_var_obtusa_antimony_potassium_tar-1 -->
 
 ---
 
@@ -89,7 +94,13 @@ No related literature is currently available for citation.
 
 ## US market information
 
-This product has no NDA/BLA/ANDA approval records in the United States (query result: 0 approvals).
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-anemone_hepatica_var_obtusa_antimony_potassium_tar-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product has no NDA/BLA/ANDA approval records in the United States (query result: 0 approvals)." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anemone_hepatica_var_obtusa_antimony_potassium_tar-2 -->
 
 ---
 
@@ -110,7 +121,13 @@ Please refer to the label warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-TxGNN cannot generate any drug repurposing predictions for this complex homeopathic preparation, primarily due to lack of DrugBank ID and modern pharmacological data; combined with no US market authorization record and completely missing safety data, the current conditions are not sufficient for conducting a drug repurposing assessment.
+TxGNN cannot generate any drug repurposing predictions for this complex homeopathic preparation, primarily due to lack of DrugBank ID and modern pharmacological data; combined with no FDA application (only NDC listings, which are not FDA approval) and completely missing safety data, the current conditions are not sufficient for conducting a drug repurposing assessment.
+
+<!-- review:begin us-lic-20261201h-anemone_hepatica_var_obtusa_antimony_potassium_tar-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "TxGNN cannot generate any drug repurposing predictions for this complex homeopathic preparation, primarily due to lack of DrugBank ID and modern pharmacological data; combined with no US market authorization record and completely missing safety data, the current conditions are not sufficient for conducting a drug repurposing assessment." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anemone_hepatica_var_obtusa_antimony_potassium_tar-3 -->
 
 **To advance, the following data must be supplemented:**
 
@@ -122,6 +139,20 @@ TxGNN cannot generate any drug repurposing predictions for this complex homeopat
 6. **Clinical literature search**: Conduct separate PubMed searches using the INN of each component to collect individual component clinical or preclinical evidence
 
 > ⚠️ **Disclaimer**: The results of this report are for research reference only and do not constitute medical advice. Drug repurposing candidates must undergo clinical validation before application in clinical practice.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | deleted: &#124; Total number of approvals &#124; 0 &#124; | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This product has no NDA/BLA/ANDA approval records in the Uni…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “TxGNN cannot generate any drug repurposing predictions for t…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

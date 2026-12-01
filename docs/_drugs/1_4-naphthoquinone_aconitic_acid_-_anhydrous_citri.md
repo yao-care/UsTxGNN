@@ -70,7 +70,19 @@ Currently no related literature available.
 
 ## US Market Information
 
-This drug has no approved licenses in the US regulatory database. No authorization records are available to display.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-1_4-naphthoquinone_aconitic_acid_-_anhydrous_citri-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This drug has no approved licenses in the US regulatory database." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-1_4-naphthoquinone_aconitic_acid_-_anhydrous_citri-1 -->
+
+<!-- review:begin us-lic-20261201h-1_4-naphthoquinone_aconitic_acid_-_anhydrous_citri-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No authorization records are available to display." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-1_4-naphthoquinone_aconitic_acid_-_anhydrous_citri-2 -->
 
 ---
 
@@ -81,6 +93,19 @@ Please refer to the package insert for safety information.
 > **Note on arsenic content**: This formula lists arsenic as an ingredient. In any future evaluation, arsenic speciation (organic vs. inorganic) and concentration must be clarified, as inorganic arsenic carries significant toxicity concerns (carcinogenicity, peripheral neuropathy, QTc prolongation). Regulatory thresholds for arsenic in medicinal products vary by jurisdiction and must be verified before any clinical use.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “This drug has no approved licenses in the US regulatory data…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: No authorization records are available to display. | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

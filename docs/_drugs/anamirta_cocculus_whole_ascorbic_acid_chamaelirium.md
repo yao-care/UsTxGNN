@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This candidate is a complex multi-ingredient formulation composed of eight components including botanical extracts (Anamirta cocculus, Chamaelirium luteum, Citrus limon, Rosa canina, Strychnos ignatii), nutritional agents (Ascorbic acid, Zinc), and Phosphoric acid.
-The TxGNN pipeline returned **no predicted indications** for this entry, and the drug holds **no market authorization** in Taiwan nor any associated approvals on record.
+The TxGNN pipeline returned **no predicted indications** for this entry, and there is no FDA application or NDC listing in the data compiled for this report.
 As a result, a full repurposing evaluation cannot be completed at this stage; this report documents the data gaps and recommended remediation steps.
+
+<!-- review:begin us-lic-20261201h-anamirta_cocculus_whole_ascorbic_acid_chamaelirium-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN pipeline returned **no predicted indications** for this entry, and the drug holds **no market authorization** in Taiwan nor any associated approvals on record." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) and no current NDC listing for this product. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-anamirta_cocculus_whole_ascorbic_acid_chamaelirium-1 -->
 
 ---
 
@@ -91,6 +97,19 @@ The TxGNN pipeline produced no prediction output for this entry because the mult
 - **Retrieve MOA via DrugBank API.** For each decomposed ingredient with a DrugBank ID, query `mechanism_of_action` and `pharmacodynamics` fields to establish a biological rationale.
 - **Clarify formulation intent.** Determine whether this is a homeopathic product, a dietary supplement, or a traditional herbal medicine — the regulatory pathway and evidentiary standards differ substantially across these categories.
 - **Safety pre-screen for alkaloid components.** *Strychnos ignatii* and *Anamirta cocculus* both carry narrow therapeutic indices; a toxicity pre-assessment should be completed before any clinical hypothesis is formed.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN pipeline returned **no predicted indications** for…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

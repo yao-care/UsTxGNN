@@ -48,7 +48,7 @@ Acetaminophen + Caffeine is a fixed-dose analgesic combination in which caffeine
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not available (no regulatory records retrieved) |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | No predictions generated |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 — model prediction only; no supporting studies |
@@ -56,19 +56,31 @@ Acetaminophen + Caffeine is a fixed-dose analgesic combination in which caffeine
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
 
+<!-- review:begin us-lic-20261201h-acetaminophen_caffeine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Not available (no regulatory records retrieved)" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_caffeine-1 -->
+
 ---
 
 ## US Market Information
 
-No US market authorizations were retrieved for the combined entity "ACETAMINOPHEN; CAFFEINE." Although both active ingredients are individually available over-the-counter in the United States, no NDA record for this fixed-dose combination was found in the current data pull.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for the combined entity "ACETAMINOPHEN; CAFFEINE," only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview. Both active ingredients are individually available over-the-counter in the United States.
 
 <!-- review:begin us-lic-20261105-acetaminophen_caffeine-1 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "No US market authorizations were retrieved for the combined entity "ACETAMINOPHEN; CAFFEINE." The TFDA query returned 0 results (query ID 1, 2026-03-24). Although both active ingredients are individually available over-the-counter in the United States, no NDA record for this fixed-dose combination was found in the current data pull." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "No US market authorizations were retrieved for the combined entity "ACETAMINOPHEN; CAFFEINE." The TFDA query returned 0 results (query ID 1, 2026-03-24). Although both active ingredients are individually available over-the-counter in the United States, no NDA record for this fixed-dose combination was found in the current data pull." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-acetaminophen_caffeine-1 -->
 
-> **Note:** The FDA Orange Book lists numerous acetaminophen + caffeine OTC products (e.g., Excedrin Tension Headache). The absence of records here likely reflects a query-string mismatch or scope limitation of the current data source, and should be verified before drawing conclusions about market status.
+> **Note:** The FDA Orange Book lists numerous acetaminophen + caffeine OTC products (e.g., Excedrin Tension Headache).
+
+<!-- review:begin us-lic-20261201h-acetaminophen_caffeine-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The absence of records here likely reflects a query-string mismatch or scope limitation of the current data source, and should be verified before drawing conclusions about market status." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_caffeine-3 -->
 
 ---
 
@@ -102,7 +114,9 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-05 | Removed: "The TFDA query returned 0 results (query ID 1, 2026-03-24)" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "The TFDA query returned 0 results (query ID 1, 2026-03-24)"; 2026-12-01: US status → FDA application / NDC listing wording | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “&#124; Original Indication &#124; Not available (no regulatory records…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: The absence of records here likely reflects a query-string mismatch or scope lim | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

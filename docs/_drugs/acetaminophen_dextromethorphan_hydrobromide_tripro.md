@@ -40,7 +40,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 This is a three-component OTC cold and flu combination product containing a pain reliever/antipyretic (acetaminophen), a cough suppressant (dextromethorphan hydrobromide), and a first-generation antihistamine (triprolidine), commonly used to relieve cold symptoms such as fever, cough, and runny nose.
 
-The TxGNN model returned **no predicted new indications** for this combination query, and the drug has **no marketing authorization** in Taiwan (US regulatory data not applicable). At this stage, there is **insufficient data to perform a drug repurposing evaluation**.
+The TxGNN model returned **no predicted new indications** for this combination query; the data compiled for this report show no FDA application (only NDC listings, which are not FDA approval) in the US. At this stage, there is **insufficient data to perform a drug repurposing evaluation**.
+
+<!-- review:begin us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_tripro-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted new indications** for this combination query, and the drug has **no marketing authorization** in Taiwan (US regulatory data not applicable)." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_tripro-1 -->
 
 ---
 
@@ -73,7 +79,13 @@ Running three separate TxGNN queries (one per component) and cross-referencing t
 
 ## US Market Information
 
-No marketing authorizations were found for this combination in Taiwan. No US NDA data was queried in this Evidence Pack.
+No marketing authorizations were found for this combination in Taiwan.
+
+<!-- review:begin us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_tripro-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US NDA data was queried in this Evidence Pack." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-acetaminophen_dextromethorphan_hydrobromide_tripro-2 -->
 
 ---
 
@@ -100,6 +112,20 @@ The TxGNN pipeline returned no predictions because this entry was submitted as a
 - **Retrieve safety data**: Download package inserts from TFDA or FDA for each active ingredient to populate warnings and contraindications.
 - **Confirm regulatory scope**: Clarify whether the repurposing target is the fixed-dose combination or one of the individual components, as this determines the regulatory and IP strategy.
 - **Re-run the Evidence Pack**: Once DrugBank IDs are resolved and individual predictions are available, re-generate this report.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN model returned **no predicted new indications** fo…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | deleted: No US NDA data was queried in this Evidence Pack. | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

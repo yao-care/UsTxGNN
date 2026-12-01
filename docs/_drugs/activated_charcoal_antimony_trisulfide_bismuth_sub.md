@@ -50,13 +50,19 @@ This evaluation cannot proceed beyond the data-gathering stage without first res
 
 | Item | Content |
 |------|---------|
-| Original Indication | Unknown — no regulatory records found |
+| Original Indication | Not available (no approved indication text in the data compiled for this report) |
 | Predicted New Indication | None — TxGNN returned no predictions |
 | TxGNN Prediction Score | N/A |
 | Evidence Level | L5 (model prediction only — and even this is absent) |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 1) |
 | Number of FDA Applications | 0 |
 | Recommended Decision | **Hold** |
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_antimony_trisulfide_bismuth_sub-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Original Indication / Unknown — no regulatory records found" Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_antimony_trisulfide_bismuth_sub-1 -->
 
 ---
 
@@ -95,7 +101,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-This preparation could not be evaluated because TxGNN produced no predictions, no regulatory authorization exists in any jurisdiction, and the multi-ingredient heterogeneous composition cannot be matched to a DrugBank knowledge graph entry. There is no evidence base (clinical trials or literature) linking this specific combination to any new indication.
+This preparation could not be evaluated because TxGNN produced no predictions, there is no FDA application (only NDC listings, which are not FDA approval), and the multi-ingredient heterogeneous composition cannot be matched to a DrugBank knowledge graph entry. There is no evidence base (clinical trials or literature) linking this specific combination to any new indication.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_antimony_trisulfide_bismuth_sub-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This preparation could not be evaluated because TxGNN produced no predictions, no regulatory authorization exists in any jurisdiction, and the multi-ingredient heterogeneous composition cannot be matched to a DrugBank knowledge graph entry." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_antimony_trisulfide_bismuth_sub-2 -->
 
 **To proceed, the following is needed:**
 
@@ -105,6 +117,20 @@ This preparation could not be evaluated because TxGNN produced no predictions, n
 4. **MOA documentation** — Provide a proposed mechanism of action for the preparation's intended therapeutic effect; this is required before any repurposing rationale can be constructed
 5. **Safety review** — Obtain or reconstruct a package insert for each active ingredient; several components (Ipecac, Antimony Trisulfide, Silver Nitrate) have well-documented toxicity profiles that must be formally assessed before any repurposing study is initiated
 6. **Re-submit as single-agent candidates** — If repurposing evaluation is the goal, consider splitting the preparation and submitting each pharmacologically active ingredient (e.g., Dopamine, Human Epidermal Growth Factor) as separate Evidence Pack entries
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “&#124; Original Indication &#124; Unknown — no regulatory records foun…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “This preparation could not be evaluated because TxGNN produc…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

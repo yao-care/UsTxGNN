@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This entry is a six-component combination product — APIS MELLIFERA, ARNICA MONTANA, BENZOIC ACID, CAUSTICUM, COLCHICUM AUTUMNALE BULB, and SODIUM CARBONATE — with characteristics typical of a homeopathic formulation.
-The TxGNN model was **unable to generate any repurposing predictions** for this drug: it carries no DrugBank ID, has no documented original indications, and holds zero US market authorizations.
+The TxGNN model was **unable to generate any repurposing predictions** for this drug: it carries no DrugBank ID, has no documented original indications, and has no FDA application (only NDC listings, which are not FDA approval).
 Without foundational drug identity data, no evidence-based repurposing evaluation can be completed at this stage.
+
+<!-- review:begin us-lic-20261201h-apis_mellifera_arnica_montana_benzoic_acid_caustic-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model was **unable to generate any repurposing predictions** for this drug: it carries no DrugBank ID, has no documented original indications, and holds zero US market authorizations." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-apis_mellifera_arnica_montana_benzoic_acid_caustic-1 -->
 
 ---
 
@@ -99,6 +105,19 @@ The minimum requirements for a TxGNN repurposing evaluation — a resolvable Dru
 - **Obtain MOA data**: Query DrugBank API for mechanism-of-action profiles for each constituent
 - **Retrieve safety information**: Download and parse the package insert PDF to extract warnings, contraindications, and handling requirements
 - **Resolve market status**: Determine whether any single-component or combination version of this formulation holds authorization in any jurisdiction, which would provide an anchoring indication for repurposing analysis
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “The TxGNN model was **unable to generate any repurposing pre…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -78,7 +78,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-No US approvals (NDAs) on record for this candidate.
+The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201h-activated_charcoal_arsenic_triiodide_oenanthe_aqua-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US approvals (NDAs) on record for this candidate." Rewritten (review 2026-12-01): the FDA data (Drugs@FDA, the NDC Directory and the Purple Book) contain no FDA application (NDA, ANDA or BLA) for this product; it appears only as NDC listings (OTC monograph or unapproved, mostly homeopathic products), and an NDC listing is not FDA approval. The sentence no longer states a fixed US authorization status; the current status is shown in the Quick Overview. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+
+<!-- review:end us-lic-20261201h-activated_charcoal_arsenic_triiodide_oenanthe_aqua-1 -->
 
 ---
 
@@ -89,6 +95,18 @@ Please refer to the package insert for safety information.
 > **Note — Arsenic Triiodide component:** Although this mixture is presumed homeopathic (ultra-dilute), the nominal presence of arsenic triiodide warrants flagging. In pharmaceutical concentrations, arsenic-containing compounds carry significant toxicity (hepatotoxicity, cardiotoxicity, QTc prolongation). If this product is ever reformulated or evaluated at non-homeopathic concentrations, a full arsenic-specific safety assessment will be mandatory.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “No US approvals (NDAs) on record for this candidate.…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

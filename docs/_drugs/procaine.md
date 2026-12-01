@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **methemoglobinemia**, but ther
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on pharmacology records, procaine is a local anaesthetic that is thought to act on ryanodine receptors (RYR1 and RYR2), although no publicly available bioactivity data confirm a primary target. Its general anaesthetic effect is commonly attributed to sodium-channel blockade.
+ChEMBL (EMBL-EBI) records the mechanism of action of procaine as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; accessed 2026-12-01.) Based on pharmacology records, procaine is a local anaesthetic that is thought to act on ryanodine receptors (RYR1 and RYR2), although no publicly available bioactivity data confirm a primary target. Its general anaesthetic effect is commonly attributed to sodium-channel blockade.
 
 The prediction itself is hard to justify mechanistically. The available literature shows that procaine and related local anesthetics (such as lignocaine) are more likely to **induce** methemoglobinemia than to treat it. This includes a case report of methemoglobinemia after intravenous procaine (1970) and a case report following lignocaine (1965). The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence of a therapeutic relationship. Using procaine for this condition could worsen it.
 
@@ -130,11 +130,12 @@ The literature suggests procaine is more likely to cause methemoglobinemia than 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | “licences all cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
 
 <!-- review:end log -->
 

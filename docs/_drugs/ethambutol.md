@@ -56,7 +56,7 @@ The evidence indicates that this is a tuberculosis-related manifestation, not a 
 
 ## Why is This Prediction Reasonable?
 
-Ethambutol inhibits arabinosyl transferase, an enzyme that mycobacteria need to build their cell wall. This is how it acts against *Mycobacterium tuberculosis* as part of multidrug anti-TB regimens. Detailed mechanism data was not available in the data compiled for this report, so this description reflects the drug's generally known pharmacology.
+Ethambutol inhibits arabinosyl transferase, an enzyme that mycobacteria need to build their cell wall. This is how it acts against *Mycobacterium tuberculosis* as part of multidrug anti-TB regimens. This description reflects the drug's generally known pharmacology. ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-01.)
 
 The link between tuberculosis and epiglottitis most likely comes from laryngeal tuberculosis, in which the epiglottis can be one of the affected sites. In the one case series retrieved (41 patients), patients were treated with multidrug anti-TB regimens that included ethambutol. This supports ethambutol as part of anti-TB therapy when TB involves the larynx. It does not support use against typical epiglottitis, which is mainly caused by bacteria such as *Haemophilus influenzae* type b and streptococci, and against which ethambutol has no known activity. The high TxGNN score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -114,11 +114,12 @@ The only supporting evidence is a single case series on laryngeal tuberculosis, 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | Removed: "with 3 valid US licenses out of 3" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Detailed mechanism data was not available in the data compiled for this report, so this description reflects the drug's generally known pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
 
 <!-- review:end log -->
 

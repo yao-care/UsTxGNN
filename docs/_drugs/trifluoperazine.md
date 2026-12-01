@@ -56,7 +56,7 @@ but currently there are **0 registered clinical trials** and only **a small set 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Based on its drug class, trifluoperazine is a phenothiazine antipsychotic whose main action is dopamine D2 receptor antagonism. Its efficacy in schizophrenia is established, and mechanistically it may be applicable to manic bipolar affective disorder.
+ChEMBL (EMBL-EBI) records the mechanism of action of trifluoperazine as: Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; accessed 2026-12-01.) Based on its drug class, trifluoperazine is a phenothiazine antipsychotic whose main action is dopamine D2 receptor antagonism. Its efficacy in schizophrenia is established, and mechanistically it may be applicable to manic bipolar affective disorder.
 
 D2 antagonism is a mechanism shared by antipsychotics used to control acute mania and psychotic features in bipolar disorder, so the link is biologically plausible. The high TxGNN score (0.9951) is a computational prediction and most likely reflects this class-level similarity. The data compiled for this report contain no drug-specific clinical data for trifluoperazine in mania, so the prediction should be treated as a hypothesis rather than a confirmed finding.
 
@@ -143,12 +143,13 @@ The prediction is plausible because D2 antagonism is shared with antipsychotics 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "All five US licenses are single-ingredient oral tablets and are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-12-01 | Removed: "with 5 of 5 licenses valid" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
 
 <!-- review:end log -->
 

@@ -21,13 +21,13 @@
   "items_current": 9959
  },
  "reviews": {
-  "records": 2595,
-  "pages": 1010,
-  "public_pages_with_records": 909,
+  "records": 2612,
+  "pages": 1011,
+  "public_pages_with_records": 910,
   "by_action": {
    "annotate": 1,
    "correct": 1772,
-   "mechanism": 822
+   "mechanism": 839
   }
  },
  "fhir": {
@@ -160,7 +160,7 @@
    "l": "L5",
    "lt": 8,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "recalcitrant atopic dermatitis"
   },
   {
@@ -214,7 +214,7 @@
    "l": "L5",
    "lt": 3,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "bronchitis"
   }
  ],

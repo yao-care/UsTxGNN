@@ -62,7 +62,7 @@ There are currently **no registered clinical trials** and **no publications** su
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Butenafine belongs to the benzylamine class of antifungals, which act by inhibiting squalene epoxidase and so disrupting fungal cell membrane synthesis. Its efficacy against dermatophyte skin infections is the basis for the prediction.
+ChEMBL (EMBL-EBI) records the mechanism of action of butenafine as: Squalene monooxygenase inhibitor ([ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397), CC BY-SA 3.0; accessed 2026-12-01.) Butenafine belongs to the benzylamine class of antifungals, which act by inhibiting squalene epoxidase and so disrupting fungal cell membrane synthesis. Its efficacy against dermatophyte skin infections is the basis for the prediction.
 
 Endothrix infections, such as those caused by *Trichophyton tonsurans*, are dermatophyte infections in which the fungus grows inside the hair shaft. Because the causative organisms are dermatophytes, an antifungal that targets squalene epoxidase is mechanistically plausible.
 
@@ -119,12 +119,13 @@ The prediction score is high (0.9902), but no trials or publications address thi
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | “cream and gel, all single-ingredient” → FDA data include topical creams | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “Butenafine is a topical benzylamine antifungal that is available in th…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,7 @@ This is a model-only prediction with no direct clinical evidence.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, methohexital is an ultra-short-acting barbiturate that enhances GABA-A receptor activity, producing sedation and hypnosis. This gives a plausible rationale for sleep induction.
+ChEMBL (EMBL-EBI) records the mechanism of action of methohexital as: GABA-A receptor; anion channel positive allosteric modulator ([ChEMBL CHEMBL30219 (methohexital sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL30219), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, methohexital is an ultra-short-acting barbiturate that enhances GABA-A receptor activity, producing sedation and hypnosis. This gives a plausible rationale for sleep induction.
 
 There are strong practical reasons to doubt the prediction. Barbiturates are not used for chronic insomnia because of tolerance, dependence, a narrow therapeutic index, and respiratory depression. Methohexital also redistributes rapidly, so its duration of action is very short. The high score (0.9988) is a model output only, with no supporting trials or literature.
 
@@ -130,12 +130,13 @@ The insomnia prediction rests on model score alone, with no trials or literature
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "no US license for methohexital is currently valid, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "and the cancelled license status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL30219 (methohexital sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL30219) |
 
 <!-- review:end log -->
 

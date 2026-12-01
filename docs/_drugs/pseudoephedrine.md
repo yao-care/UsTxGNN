@@ -60,7 +60,7 @@ This is largely an extension of existing use rather than a true repurposing.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, pseudoephedrine is an indirect sympathomimetic that releases norepinephrine and activates alpha-adrenergic receptors on nasal mucosal blood vessels. This causes vasoconstriction, reducing mucosal swelling and congestion.
+ChEMBL (EMBL-EBI) records the mechanism of action of pseudoephedrine as: Norepinephrine transporter releasing agent ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, pseudoephedrine is an indirect sympathomimetic that releases norepinephrine and activates alpha-adrenergic receptors on nasal mucosal blood vessels. This causes vasoconstriction, reducing mucosal swelling and congestion.
 
 "Nasal cavity disease" is a broad category that overlaps heavily with the drug's existing indications (allergic rhinitis, vasomotor rhinitis, rhinitis, common cold). The decongestant mechanism applies to nasal congestion across allergic and non-allergic conditions, so the prediction is plausible. However, the benefit would be symptomatic relief of congestion, not treatment of the underlying disease.
 
@@ -147,12 +147,13 @@ The top prediction (nasal cavity disease) is biologically plausible but overlaps
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All three authorizations are currently valid, and the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-12-01 | Removed: "with 3 valid licenses" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 

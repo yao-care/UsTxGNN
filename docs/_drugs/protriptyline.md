@@ -56,7 +56,7 @@ The TxGNN model predicts it may be effective for **attention deficit-hyperactivi
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, protriptyline is a tricyclic antidepressant that mainly inhibits norepinephrine reuptake, with weaker serotonin reuptake inhibition. This is background knowledge, not something confirmed by the compiled data.
+ChEMBL (EMBL-EBI) records the mechanism of action of protriptyline as: Serotonin transporter inhibitor; Norepinephrine transporter inhibitor ([ChEMBL CHEMBL1200332 (protriptyline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200332), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, protriptyline is a tricyclic antidepressant that mainly inhibits norepinephrine reuptake, with weaker serotonin reuptake inhibition. This is background knowledge, not something confirmed by the compiled data.
 
 Enhanced noradrenergic signalling in the prefrontal cortex is a plausible mechanism for improving attention-related symptoms. Other noradrenergic agents, including atomoxetine and other tricyclics such as desipramine, are used in ADHD. Anxiety and dysthymia also commonly co-occur with ADHD, which may partly explain the network proximity behind the prediction.
 
@@ -138,12 +138,13 @@ The only support for ADHD is a single uncontrolled 1996 observational study and 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "Limited safety data, a heavy interaction burden, and cancelled-only US market status further limit feasibility" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "given that both US authorizations are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200332 (protriptyline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200332) |
 
 <!-- review:end log -->
 

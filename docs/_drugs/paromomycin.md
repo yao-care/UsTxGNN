@@ -56,7 +56,7 @@ This is a computational prediction only, with no direct supporting evidence.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known information, paromomycin is an aminoglycoside that is poorly absorbed from the gut, so it acts mainly by reducing intestinal bacteria. This gut-decontaminating effect is the basis of its use in hepatic encephalopathy, where gut-derived toxins such as ammonia contribute to disease.
+ChEMBL (EMBL-EBI) records the mechanism of action of paromomycin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, paromomycin is an aminoglycoside that is poorly absorbed from the gut, so it acts mainly by reducing intestinal bacteria. This gut-decontaminating effect is the basis of its use in hepatic encephalopathy, where gut-derived toxins such as ammonia contribute to disease.
 
 The predicted indication, idiopathic copper-associated cirrhosis, is a chronic liver disease. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. No direct mechanistic connection to copper accumulation or copper-driven liver injury has been established. Any rationale would depend on speculative gut-liver axis modulation in chronic liver disease.
 
@@ -119,11 +119,12 @@ The prediction rests only on a model score, with no clinical trials, no literatu
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, and the label safety information is missing, which blocks safety screening" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196) |
 
 <!-- review:end log -->
 

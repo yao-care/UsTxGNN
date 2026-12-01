@@ -59,7 +59,7 @@ Currently there are **0 clinical trials** and **1 publication** (a 1954 clinical
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, tripelennamine is a first-generation H1 antihistamine. It blocks H1 receptors, which reduces histamine-mediated wheal and flare in the skin.
+ChEMBL (EMBL-EBI) records the mechanism of action of tripelennamine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200769 (tripelennamine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200769), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, tripelennamine is a first-generation H1 antihistamine. It blocks H1 receptors, which reduces histamine-mediated wheal and flare in the skin.
 
 Urticaria is already among the drug's original indications. Allergic urticaria is a subtype of that labeled condition, so the mechanistic link is strong. The high TxGNN score most likely reflects this overlap, so the prediction should not be read as discovery of a truly new use.
 
@@ -139,11 +139,12 @@ There are no registered clinical trials and only a 1954 report with no abstract.
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | “only cream and liquid, now cancelled” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200769 (tripelennamine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200769) |
 
 <!-- review:end log -->
 

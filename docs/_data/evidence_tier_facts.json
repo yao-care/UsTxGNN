@@ -953,7 +953,7 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 0,
-    "r": 2,
+    "r": 3,
     "rs": "“licence cancelled” → premise removed",
     "x": 0
    },
@@ -1470,7 +1470,7 @@
     "i": "methemoglobinemia",
     "lt": 17,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "“licences all cancelled” → removed",
     "x": 0
    },
@@ -1525,7 +1525,7 @@
     "i": "conjunctivitis",
     "lt": 6,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The drug's only US licence is cancelled, and systemic aminoglycoside toxicity argues against use in…",
     "x": 0
    },
@@ -1638,7 +1638,7 @@
   "with_current": 712,
   "none_current": 17,
   "without_data": 48,
-  "with_reviews": 767,
+  "with_reviews": 768,
   "rows": [
    {
     "t": "Ibuprofen",
@@ -1801,7 +1801,7 @@
     "i": "nasal cavity disease",
     "lt": 129,
     "lv": 57,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"with 3 valid licenses\"",
     "x": 0
    },
@@ -2472,7 +2472,7 @@
     "i": "rosacea conjunctivitis",
     "lt": 36,
     "lv": 26,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"with five valid US licenses in the data\"",
     "x": 0
    },
@@ -5860,8 +5860,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 13,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -5992,7 +5992,7 @@
     "i": "manic bipolar affective disorder",
     "lt": 22,
     "lv": 5,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"with 5 of 5 licenses valid\"",
     "x": 0
    },
@@ -6399,7 +6399,7 @@
     "i": "endothrix infectious disease",
     "lt": 5,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "“cream and gel, all single-ingredient” → FDA data include topical creams",
     "x": 0
    },
@@ -6586,7 +6586,7 @@
     "i": "epiglottitis",
     "lt": 4,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"with 3 valid US licenses out of 3\"",
     "x": 0
    },
@@ -7268,7 +7268,7 @@
     "i": "insomnia (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"and the cancelled license status\"",
     "x": 5
    },
@@ -7422,7 +7422,7 @@
     "i": "attention deficit hyperactivity disorder, inattentive type",
     "lt": 6,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"given that both US authorizations are cancelled\"",
     "x": 5
    },
@@ -8060,7 +8060,7 @@
     "i": "bronchitis",
     "lt": 2,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"The drug's US licenses are all cancelled, and m\"",
     "x": 10
    },
@@ -8852,7 +8852,7 @@
     "i": "idiopathic copper-associated cirrhosis",
     "lt": 5,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The only US license is cancelled, and the label safety information is missing, which blocks safety…",
     "x": 0
    },
@@ -9380,7 +9380,7 @@
     "i": "nasal cavity disease",
     "lt": 28,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The only US license is cancelled, and the label safety data needed for screening are missing\"",
     "x": 0
    },
@@ -9622,7 +9622,7 @@
     "i": "recalcitrant atopic dermatitis",
     "lt": 8,
     "lv": 0,
-    "r": 2,
+    "r": 3,
     "rs": "“given cancelled status” → premise removed",
     "x": 0
    },
@@ -9831,7 +9831,7 @@
     "i": "bronchitis",
     "lt": 3,
     "lv": 0,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"The only US product record compiled for this report is a cancelled tablet, and it carries no…",
     "x": 0
    },
@@ -10106,7 +10106,7 @@
     "i": "nasal cavity disease",
     "lt": 14,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "“only cream and liquid, now cancelled” → pointer",
     "x": 0
    },

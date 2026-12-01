@@ -56,7 +56,7 @@ with **0 registered clinical trials** and **6 publications** currently supportin
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, xylometazoline is an imidazoline sympathomimetic that acts as an alpha-adrenergic agonist. It constricts the blood vessels of the nasal mucosa, which reduces swelling and lowers nasal resistance. Pharmacology records list activity at alpha-2 adrenoceptor subtypes (2A, 2B, 2C), although affinity data at the human targets were not available to confirm a primary target.
+ChEMBL (EMBL-EBI) records the mechanism of action of xylometazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, xylometazoline is an imidazoline sympathomimetic that acts as an alpha-adrenergic agonist. It constricts the blood vessels of the nasal mucosa, which reduces swelling and lowers nasal resistance. Pharmacology records list activity at alpha-2 adrenoceptor subtypes (2A, 2B, 2C), although affinity data at the human targets were not available to confirm a primary target.
 
 The original indications, the common cold and pharyngitis, involve upper airway congestion. Nasal cavity disease with obstruction and mucosal swelling shares the same underlying problem, so a vasoconstrictor is mechanistically plausible. The high TxGNN score is a model prediction and does not by itself count as clinical evidence.
 
@@ -122,12 +122,13 @@ The mechanism is plausible and the existing literature (mostly procedural nasal 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "However, no clinical trials are registered, the evidence is largely indirect, and the only US licence is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-12-01 | “licence cancelled” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,7 @@ but there are currently **0 clinical trials** and **0 publications** supporting 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on pharmacology records, naphazoline binds alpha-1A, alpha-2A and alpha-2C adrenoceptors, and it is used as a vasoconstrictor that narrows swollen blood vessels, for example to reduce eye redness.
+ChEMBL (EMBL-EBI) records the mechanism of action of naphazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; accessed 2026-12-01.) Based on pharmacology records, naphazoline binds alpha-1A, alpha-2A and alpha-2C adrenoceptors, and it is used as a vasoconstrictor that narrows swollen blood vessels, for example to reduce eye redness.
 
 The prediction is difficult to justify mechanistically. No plausible link has been established between an alpha-adrenergic vasoconstrictor and hair follicle biology or the genetic basis of hypotrichosis simplex (for example CDSN, APCDD1 or RPL21 variants). Vasoconstriction is also the opposite of the vasodilator-based approach of hair growth agents such as minoxidil.
 
@@ -110,6 +110,19 @@ All ten predicted indications are supported only by model scores, with no clinic
 - Any preclinical or clinical evidence for naphazoline in the predicted indication
 - Route and formulation compatibility assessment (current forms are nasal spray and ophthalmic drops, not scalp-appropriate)
 - Consideration of whether the glaucoma predictions (ranks 5 and 8) merit review, given the angle-closure risk
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

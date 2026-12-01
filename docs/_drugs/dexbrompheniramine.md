@@ -55,7 +55,7 @@ Allergic urticaria is a subtype of an already established indication (urticaria)
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known information, dexbrompheniramine is a first-generation H1-antihistamine. Its efficacy in histamine-mediated allergic conditions is established, and mechanistically H1-receptor blockade may be applicable to allergic urticaria.
+ChEMBL (EMBL-EBI) records the mechanism of action of dexbrompheniramine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200638 (dexbrompheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200638), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, dexbrompheniramine is a first-generation H1-antihistamine. Its efficacy in histamine-mediated allergic conditions is established, and mechanistically H1-receptor blockade may be applicable to allergic urticaria.
 
 Urticaria is already among the drug's original indications, so allergic urticaria largely overlaps with existing use. Blocking H1 receptors counters the histamine-driven wheal and flare that characterise the condition. The support is indirect (class effect plus overlap with the original indication), not drug-specific clinical data.
 
@@ -134,12 +134,13 @@ The predicted indication is largely a subtype of an existing labeled use, so it 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, and label safety data is missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-12-01 | “given cancelled status” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200638 (dexbrompheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200638) |
 
 <!-- review:end log -->
 

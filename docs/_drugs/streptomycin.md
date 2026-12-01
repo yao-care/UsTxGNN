@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **conjunctivitis**, but there a
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Based on general pharmacology, streptomycin is a bactericidal aminoglycoside that inhibits bacterial protein synthesis by binding the 30S ribosomal subunit. Bacterial conjunctivitis is plausibly susceptible to such an agent.
+ChEMBL (EMBL-EBI) records the mechanism of action of streptomycin as: Bacterial 70S ribosome inhibitor ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, streptomycin is a bactericidal aminoglycoside that inhibits bacterial protein synthesis by binding the 30S ribosomal subunit. Bacterial conjunctivitis is plausibly susceptible to such an agent.
 
 The literature links streptomycin-treatable organisms to eye disease. *Francisella tularensis* can cause Parinaud oculoglandular syndrome, and *Brucella* has been reported to cause keratoconjunctivitis. These are, however, manifestations of the already approved tularemia and brucellosis indications. They are not independent evidence for treating conjunctivitis in general.
 
@@ -152,11 +152,12 @@ There are no clinical trials, and the literature for conjunctivitis consists of 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The drug's only US licence is cancelled, and systemic aminoglycoside toxicity argues against use in a usually self-limiting, topically treat" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
 
 <!-- review:end log -->
 

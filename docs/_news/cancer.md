@@ -3,9 +3,9 @@ layout: default
 title: "tumor (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor (cancer). 105 articles, 1 related drugs."
+description: "Health news about tumor (cancer). 109 articles, 1 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # tumor (cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about tumor (cancer)?">
-<strong>tumor (cancer)</strong> currently has <strong>105 news articles</strong> and 1 related drugs.
+<strong>tumor (cancer)</strong> currently has <strong>109 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “tumor” and lists the
 </ul>
 </div>
 
-## Related News (105)
+## Related News (109)
+
+### [A Long-Overlooked Breast Cancer is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+2026-11-30
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+---
+
+### [Almost 50% of Preventable Cancers Are Linked to Just Two Lifestyle Habits](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjNvMkFwQ1ZaQzJ5a3VDMC1RYWMxbVppUWRTanpJUHpkMzNWelI5QXBZS3BkZFZVSjRlR195czlVckRTSm9BNm1nV1plNFgteTl0ckZCX2trRnl2MW5UeUtuYmtvcm1PbGFUYUd3WVpCMGxyRW9zQmVlZUt0QWZPOVM3azRLMjlKTENsXzRZZDJvWm9PaWR6OFJCSi1pd0pPemVN?oc=5)
+
+2026-11-30
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjNvMkFwQ1ZaQzJ5a3VDMC1RYWMxbVppUWRTanpJUHpkMzNWelI5QXBZS3BkZFZVSjRlR195czlVckRTSm9BNm1nV1plNFgteTl0ckZCX2trRnl2MW5UeUtuYmtvcm1PbGFUYUd3WVpCMGxyRW9zQmVlZUt0QWZPOVM3azRLMjlKTENsXzRZZDJvWm9PaWR6OFJCSi1pd0pPemVN?oc=5)
+
+---
+
+### [College Student Diagnosed With Lung Cancer at 20 Recalls First Symptoms: ‘The Last Thing We Were Expecting’](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWThmM3hrLURPb2tuVUZqZ3lpTjBEel9GWnZxTXVnWlFTaFk2ekU0dkVwSDFjZUJEaGVxbC1QYlU2ZXpiaUJPRHNuMVlZN1BvVHF0cExJQ0hUS1VYOUw2OWFac2xUZWJUOEMtTVJuNXNwNW1lU3JyVUlUWTdMeGQ2SUNLQWx4SEE?oc=5)
+
+2026-11-30
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWThmM3hrLURPb2tuVUZqZ3lpTjBEel9GWnZxTXVnWlFTaFk2ekU0dkVwSDFjZUJEaGVxbC1QYlU2ZXpiaUJPRHNuMVlZN1BvVHF0cExJQ0hUS1VYOUw2OWFac2xUZWJUOEMtTVJuNXNwNW1lU3JyVUlUWTdMeGQ2SUNLQWx4SEE?oc=5)
+
+---
 
 ### [Cancer-finding blood tests for patients with baffling disease](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ad1lnZnBvQjJKWDlUZThja3hKNy11eFQ3LW4wcjhhM0FFRk5nRUlXSGN2X3VTOTNBaVl3VmM2dUQyR01remszd0hOdEU1a3ROaDloOWNjakxNcG8?oc=5)
 
@@ -45,6 +69,14 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ad1lnZnBvQjJKW
 2026-11-29
 
 Source: [WRIC ABC 8News](https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1pHa0hzS3p0SmdVWnhrN0xHamRWVXFsbUdFVDZneUJwOHFHYm9JUjFiTm81LVRjSEhIRDQ1ZHpXUEtSZVpCSUpfVmoyQWlLNFo4c0ljZEF0T3QxRXV1NmpnVGFhRnhVeGcycnV6d196SE1TXzk0U0xabUVBWi1ZV0V6MUVCaGxITWpvMUxjdHJLVVBJQlF1bXZIMTRFYUZUakZTSE41cEItLXlMMWlfVElMSm1CNFlLcVMyTm1tY9IBxAFBVV95cUxQYWpocEVXQ2dKaGJwczB0aFBKT2NRTDB4U25KMko2WWEwMHJWeHI0UnhGdEV0SHZFTUh2RzNUdmlmNG9KS3k0NUdZaUhRRGwtLUp5R29rQU5CbXNfZkdFZTItQXZXMXNKZy1SSWhNMzBwa1BUWWZMVkE4eUl3RE5COVQ1ZmpOUzlvS3dZZ3lSajJtaTdrb01UMWJzMU9OR1ZCMmJmOFRCcG5YNHJpN282SDl1RDhYLUtxbHJkZ3dURU9WRExu?oc=5)
+
+---
+
+### [Using GLP-1s Can More Than Double Your Chances of Getting a Callback After a Mammogram](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXM1MFBqSFB0S2xWSDlnOHBETlZIR3BISHEtQ3d6NkxPRkVTNGUwazUtSkJFb1laLVhxenM4TnpTOWdaQ3BCblN6Y0JidTZtSXhTRWVHa0VwU2ZlVkVVR2UzWlBDaGJ6dDBhZlNtRkN6ckJfZ1lLS2pVQUdoQjlDdFVSX0FLSVdKbXRxbUw2bmNGOUE?oc=5)
+
+2026-11-29
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXM1MFBqSFB0S2xWSDlnOHBETlZIR3BISHEtQ3d6NkxPRkVTNGUwazUtSkJFb1laLVhxenM4TnpTOWdaQ3BCblN6Y0JidTZtSXhTRWVHa0VwU2ZlVkVVR2UzWlBDaGJ6dDBhZlNtRkN6ckJfZ1lLS2pVQUdoQjlDdFVSX0FLSVdKbXRxbUw2bmNGOUE?oc=5)
 
 ---
 

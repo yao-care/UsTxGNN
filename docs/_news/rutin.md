@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rutin. 8 predicted indications."
 permalink: /news/rutin/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # Rutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about Rutin?">
-<strong>Rutin</strong> currently has <strong>155 news articles</strong>, with 8 predicted indications.
+<strong>Rutin</strong> currently has <strong>163 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,31 @@ This page combines the AI-predicted indications for Rutin with the latest health
 <p><a href="{{ '/drugs/rutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (155)
+## Related News (163)
+
+### [A popular snack habit in your teens may be linked to chronic gut diseases - New York Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTItNUZzek1hV3Y1MGp0c2FUanM3ZzRSazZET1M0Q3FDRFFPZXMwMlNVNkFrNFBWZ0c3LVdMX3RQVUd1ZXpIX2p6MVY5aGMwVUhIenFsYy1GbTBudGJVOFdBLTl2d2RnUWNhc0hqZ0NWbElWb0dUR2xLVk5UdFNOb2hLRHhHQ0hPT3pBdGFkLUJySkYwQzgxbjZ5OEo?oc=5)
+
+2026-11-30 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">IBD</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTItNUZzek1hV3Y1MGp0c2FUanM3ZzRSazZET1M0Q3FDRFFPZXMwMlNVNkFrNFBWZ0c3LVdMX3RQVUd1ZXpIX2p6MVY5aGMwVUhIenFsYy1GbTBudGJVOFdBLTl2d2RnUWNhc0hqZ0NWbElWb0dUR2xLVk5UdFNOb2hLRHhHQ0hPT3pBdGFkLUJySkYwQzgxbjZ5OEo?oc=5)
+
+---
+
+### [‘Healthy’ eating hasn’t changed much in 25 years. Here’s why. - The Washington Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFcwTTJzNEtfZDV1MzFqSUNOTXFMajlJcmFGR21SMjVST2Y0MmRnb1hHYlNvZ21sMlAxaEltUXRxTUo5NzZlWV9NaXVCaDlFRFJtaXNpVGYtd1lDLXpjcWNvQmVMYU43QWt5QmdRdjlBWTVCd1Y5ZzFvN0szaF9ZLUdPd2RhX1R4bGxaQmk0bGY2VnNyNEZHODRDc05jei1wSjFXTGluMEU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">UC</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFcwTTJzNEtfZDV1MzFqSUNOTXFMajlJcmFGR21SMjVST2Y0MmRnb1hHYlNvZ21sMlAxaEltUXRxTUo5NzZlWV9NaXVCaDlFRFJtaXNpVGYtd1lDLXpjcWNvQmVMYU43QWt5QmdRdjlBWTVCd1Y5ZzFvN0szaF9ZLUdPd2RhX1R4bGxaQmk0bGY2VnNyNEZHODRDc05jei1wSjFXTGluMEU?oc=5)
+
+---
+
+### [After 27 years in space, NASA to shut down satellite that helped South African researchers access 30TB of Earth data - Business Insider Africa](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbXdVMG84NHBXM2JuLUpkNHRhVERlaE5xU0hLRXBxMmVnLXpvR1ZLeW4zZ21ZVVVpaUJYRHNsQnFOM1hmZXRUVzNiOXRXc0ZZN2NTbWUwcDkzUlc5V3RtQ093X2dNTTZaYVNiRFN6WVYxRlc4eWdiS3lVbGc4SUp6WXJYQ0VCclhmTnYwdEpCWlI3ZXFuZGd4Nk16OGhIR0c2RVFickxtQUJ1UThDMzVVQVVGYWQ0WW1xU0FJU2JDQXpHcXVQV0JkaUN0LWUzZXM?oc=5)
+
+2026-11-30 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [Business Insider Africa](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbXdVMG84NHBXM2JuLUpkNHRhVERlaE5xU0hLRXBxMmVnLXpvR1ZLeW4zZ21ZVVVpaUJYRHNsQnFOM1hmZXRUVzNiOXRXc0ZZN2NTbWUwcDkzUlc5V3RtQ093X2dNTTZaYVNiRFN6WVYxRlc4eWdiS3lVbGc4SUp6WXJYQ0VCclhmTnYwdEpCWlI3ZXFuZGd4Nk16OGhIR0c2RVFickxtQUJ1UThDMzVVQVVGYWQ0WW1xU0FJU2JDQXpHcXVQV0JkaUN0LWUzZXM?oc=5)
+
+---
 
 ### [Astronomers Discover a Strange Galaxy Almost Untouched by Evolution](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlMzZUhCbWZIekwtbDQxdWxkVHBEVUlpN3k3NEJHQVNpajhtblJucGZ6Y0p0ZTdXVEI2dHd6NUV6eDhOdVlabjRkYndVWmx5WWJkdkVTdnNKSllUZnNDNWlfUXhpc3VlTlFqTGlfamowUmFmYV91djg0bENuUEtncmpieVBtYml4NExPNm1iR3ZKNlhSbWJFR3FHNk1YQWNGUWhQZXdCVW9HTG8xVUpSX0VPSC1iLUZMenFFdmRsQ3Q?oc=5)
 
@@ -50,11 +74,27 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlMz
 
 ---
 
+### [Is exercise or eating healthy more important for longevity? Huge review settles the debate - New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeEx3TEtTa1dMRkZvdlNHRm00Z3V4V0hXQUNnQ0RhTUxQOWxFdER4bkZjRmJqNXJlbEJ0U2M1QTNFdUk1anNHaUZmMWU1UndtVXJieHpIb1lqeFQ4QlY5b1NYVWNjYW5MRFRHQ1BQQ0JzdlBNWm9UT1prYm9GSEtiVEx1UDRadzI3b0dQZW5KMEF3NXlUV05vQzBERHpiS0tUT2xYa2lGMWVSUQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">UC</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeEx3TEtTa1dMRkZvdlNHRm00Z3V4V0hXQUNnQ0RhTUxQOWxFdER4bkZjRmJqNXJlbEJ0U2M1QTNFdUk1anNHaUZmMWU1UndtVXJieHpIb1lqeFQ4QlY5b1NYVWNjYW5MRFRHQ1BQQ0JzdlBNWm9UT1prYm9GSEtiVEx1UDRadzI3b0dQZW5KMEF3NXlUV05vQzBERHpiS0tUT2xYa2lGMWVSUQ?oc=5)
+
+---
+
 ### [5-minute walking habit beats a 45-minute workout if you sit all day, study finds - Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTB4dnRQOTA1X2thcGVtb0ROcTJuQTJSTnpyOXlHZXN1NEttQXdNczBuQUZ5TWlpWC14bmhycFR4ZkRpTkFhSnNmclljQ012M2VPeDdIRVo2RmNLdnQ3WXVWZThjbEY1TE5udHI4aE9SWlliekx3c2pGVWUzcG9oYUxETjRjTWNNYUFpSGx4M2lyU3F0RE5LMUYtbEFnSmRLMDZR0gGoAUFVX3lxTE54aWZnV2IxQVdfZnRfaThRZThsZ3FiVVRPQ1QwM3NCNVpyeVJ3YTlQdHVTZXM1M2M1dzFPRXZCN3JEVlJQX2RQV1A0aExvTVdIVm5ZLU5jODRRQXVJYkZpTjVjYzIxNjVtV3ZmM1BOQUtLaEhnbHhyeXRDbThVdHVERXNoc3B5VlhBYnJ6WTl2Rzgzdm5Nd1loa3gyeC1qb09HaVRqeVphSg?oc=5)
 
 2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTB4dnRQOTA1X2thcGVtb0ROcTJuQTJSTnpyOXlHZXN1NEttQXdNczBuQUZ5TWlpWC14bmhycFR4ZkRpTkFhSnNmclljQ012M2VPeDdIRVo2RmNLdnQ3WXVWZThjbEY1TE5udHI4aE9SWlliekx3c2pGVWUzcG9oYUxETjRjTWNNYUFpSGx4M2lyU3F0RE5LMUYtbEFnSmRLMDZR0gGoAUFVX3lxTE54aWZnV2IxQVdfZnRfaThRZThsZ3FiVVRPQ1QwM3NCNVpyeVJ3YTlQdHVTZXM1M2M1dzFPRXZCN3JEVlJQX2RQV1A0aExvTVdIVm5ZLU5jODRRQXVJYkZpTjVjYzIxNjVtV3ZmM1BOQUtLaEhnbHhyeXRDbThVdHVERXNoc3B5VlhBYnJ6WTl2Rzgzdm5Nd1loa3gyeC1qb09HaVRqeVphSg?oc=5)
+
+---
+
+### [Two hospitals reintroduce mask-wearing as flu cases surge - The Independent](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzJQb1RtQjBnTDlJWUtPa1UzMEFLSVltNHlWQ19GOUhoVHg5WGhkblFPQ0x3dkhjRDJSbE45elA4MnduVThkemJjNFZ3bUV3MllLLXNiRkVCMkdORFJtdWRhd2dtdGlvc2VVS1hlSDNfUmlQdlVjMEs3WkVSN3BVUlM0YnZhWS0yUGVCNmdR?oc=5)
+
+2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">flu</span> <span class="news-indication-tag">UC</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzJQb1RtQjBnTDlJWUtPa1UzMEFLSVltNHlWQ19GOUhoVHg5WGhkblFPQ0x3dkhjRDJSbE45elA4MnduVThkemJjNFZ3bUV3MllLLXNiRkVCMkdORFJtdWRhd2dtdGlvc2VVS1hlSDNfUmlQdlVjMEs3WkVSN3BVUlM0YnZhWS0yUGVCNmdR?oc=5)
 
 ---
 
@@ -98,6 +138,22 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWVt
 
 ---
 
+### [Chronic Wasting Disease detected in additional Idaho game unit - Capital Press](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0hlRDF6M016X2huOU1aTGpMaWpZeUI4blNlVmFmcHM4VzJXVVlpeVNuYnBGUkRMQU14N0EtZFkwMXJmeXNlYVlTSUcxNDZ0cWRNRGNXTHpNSnVpcGxxMGpjRmxYMVVjVHVhWmNUTXhESmhWbVExVmZNUC16U1d0dHNneW9sLUlmZkxJUTZhNzA5a2R5QktySHZ6MDJWbm5a?oc=5)
+
+2026-11-27 <span class="news-indication-tag">UC</span>
+
+Source: [Capital Press](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0hlRDF6M016X2huOU1aTGpMaWpZeUI4blNlVmFmcHM4VzJXVVlpeVNuYnBGUkRMQU14N0EtZFkwMXJmeXNlYVlTSUcxNDZ0cWRNRGNXTHpNSnVpcGxxMGpjRmxYMVVjVHVhWmNUTXhESmhWbVExVmZNUC16U1d0dHNneW9sLUlmZkxJUTZhNzA5a2R5QktySHZ6MDJWbm5a?oc=5)
+
+---
+
+### [Your scrambled eggs aren't just breakfast — scientists found eating at least five a week is linked to a 27 percent lower Alzheimer's risk](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUZtbnJyRk5xVmZ4d3dqS1Jva3ozSWRuaXh1VDhCV2dKTVhHbVNYMm9pWVcyLWdGU0ZBa0xnTXBYbllPZnl5MFQ0bEhUVTRVTE83OEhnUldXc1M2ZjJDWFU0S3oxYWN4Y2VTU1JtUlN3ckdpUFFwU19VeEdkMGczTUgzcXA0VXBkWXpEY2dxeHMwUEJ1THdBVVhpT1VVMFdtOERGZl91SWlEUE9leWNtdGdZTUtIemxDZFdYSUM2WmdCSXp6dXd4M3A3dm9xZEQxc0tUQ2JlclhfRmpLVkdyQ3BWWnRrLWQ3ZkdTQjFRdw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUZtbnJyRk5xVmZ4d3dqS1Jva3ozSWRuaXh1VDhCV2dKTVhHbVNYMm9pWVcyLWdGU0ZBa0xnTXBYbllPZnl5MFQ0bEhUVTRVTE83OEhnUldXc1M2ZjJDWFU0S3oxYWN4Y2VTU1JtUlN3ckdpUFFwU19VeEdkMGczTUgzcXA0VXBkWXpEY2dxeHMwUEJ1THdBVVhpT1VVMFdtOERGZl91SWlEUE9leWNtdGdZTUtIemxDZFdYSUM2WmdCSXp6dXd4M3A3dm9xZEQxc0tUQ2JlclhfRmpLVkdyQ3BWWnRrLWQ3ZkdTQjFRdw?oc=5)
+
+---
+
 ### [Scientists identify brain circuit behind sensory hypersensitivity in autism - Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXRXeXFXNWJ0d28yMzJ6VXowYkJnWmlKTTRieHo2SkcwNzdjRDRrbFkwUTJFaEt5QjJnYWZTZlVJWDlGTEZYMmEtdFNnMTVUUmNXbFFmTkJZYkg5Vi1tc3Zla2N0YVdZdWRKWjV0VzAxalZ1cTgyTnNRQTRxUDNpMmxqQkZiQ05qeTc1Z25hU01nLU9iUnU5Rg?oc=5)
 
 2026-11-27 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
@@ -132,7 +188,7 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JU0E0bkx1S1
 
 ### [What went right this week: the good news that matters - Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
+2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">CAD</span> <span class="news-indication-tag">UC</span>
 
 Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3RpWXBnc2wxQTdDaFdpQmxYZTlISmpzZUtZal83SjZob0VOUjFHeTRJbHRQc0JReU53eEp0eUIweVI5YThxdTA5QkdPT196YzM0R3Y1Y1JOdFg2Rk1LYjBpMlR5VFpXNmJYZWd6TG54ZGtmTW9pcWNQUmtWdw?oc=5)
 
@@ -175,6 +231,14 @@ Source: [The Times of Israel](https://news.google.com/rss/articles/CBMitwFBVV95c
 2026-11-26 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
 
 Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnljbS1qVHRfVEt4dGw3dmtQTUEzZUpUdEtyX3gzZmVJdGVqMXBETEZhQXRyMjZVODBqY3E0YjZLc25xeU8xVnBCS21PY2FBbzJvNUh0REdXQXNZZFA1M3R4eW9DTEdnUDF3YzNqV29zX0NYLXNxN1NQSVBkOGVnVkZSNEMzSkZvNlE4?oc=5)
+
+---
+
+### [Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcUw5SG13RUpIcnhsMkhFRFBORVRyc3lyV2hIRTBoZXhCOVBhbGh1b0h3Z1NIcGNqV1JJVXNmU243RmF3RndaMnU5Z0FSRHpaRjdmY1c1bGR3SFJMWk5pUQ?oc=5)
+
+2026-11-25 <span class="news-indication-tag">hypertensive</span> <span class="news-indication-tag">UC</span>
+
+Source: [NEJM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcUw5SG13RUpIcnhsMkhFRFBORVRyc3lyV2hIRTBoZXhCOVBhbGh1b0h3Z1NIcGNqV1JJVXNmU243RmF3RndaMnU5Z0FSRHpaRjdmY1c1bGR3SFJMWk5pUQ?oc=5)
 
 ---
 
@@ -340,7 +404,7 @@ Source: [Newser](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGhvV0FpQW
 
 ### [The Mortality Gap Between Black and White Americans Is Shrinking - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnlpYU96SUUydnc2OFNXTG9CNmZDWUFud3B4NzAzQmJhQk9ZS3RSWEh5Y2hwWHViUVlpTEpGSU1HUmRFbjJpeFRpRWEtQzdkeE1QQ0NKYVBCUC1KU3hLNWVONlZveXFxbkdHMG45X2tNbVcyTEtldjZZdkcySzNrSHhKa1lFVWIzTFV0Mnd3?oc=5)
 
-2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span> <span class="news-indication-tag">MI</span>
+2026-11-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnlpYU96SUUydnc2OFNXTG9CNmZDWUFud3B4NzAzQmJhQk9ZS3RSWEh5Y2hwWHViUVlpTEpGSU1HUmRFbjJpeFRpRWEtQzdkeE1QQ0NKYVBCUC1KU3hLNWVONlZveXFxbkdHMG45X2tNbVcyTEtldjZZdkcySzNrSHhKa1lFVWIzTFV0Mnd3?oc=5)
 

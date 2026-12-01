@@ -3,9 +3,9 @@ layout: default
 title: "CAD (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about CAD (heart disease). 66 articles, 1 related drugs."
+description: "Health news about CAD (heart disease). 70 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 # CAD (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-30
 ---
 
 <p class="key-answer" data-question="What news is there about CAD (heart disease)?">
-<strong>CAD (heart disease)</strong> currently has <strong>66 news articles</strong> and 1 related drugs.
+<strong>CAD (heart disease)</strong> currently has <strong>70 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “CAD” and lists the d
 </ul>
 </div>
 
-## Related News (66)
+## Related News (70)
+
+### [We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
+
+2026-11-30
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
+
+---
+
+### [US updates cholesterol advice: Why a normal test may not mean your heart is safe - The Indian Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHc1V0JtdW9WMkxwYjd4eWJPM202aUdWc1U1OW1iX294Y2p2cWRocDUyeHlnTVUybF9Ta0tKSm9iZ0U4Wk9tdGdReTRNNGRNbG1vOURKeDZrUGxPaDhFUzFQeHQwQ2pzT2YwYnBMbXpVdkRKbzdjZE82VVN6UWdXVG9QREZ2cVNCS3oyLVptdEVIT09EWFFfOVN0RHZQUEp3Yjd1OHJOY2FER29LMWxWVjloWmVZY1FhaEVWcEJ1akZ0MFVKOWfSAcwBQVVfeXFMTVZOUGlBeEFKQV9DNDZGUW4wVUhBMmhWeUU4TXp3TEpUZkRCS0ZCS0NVanVWcVFpZDl1VlY4QmdrLUZWemFFdnZlZGJRZ1VxYjRzQUJMWXZlU2phcE9hR1d5aXlJQzdOZHBUNkdvM2hUaTVNWnhLU0c0bm00UHhuWHRjWTZNOEtIRkJaYnRhaHBBRjRxMEpVTUtWc3YxMUc3NkpVZ25CSkxyRmR2REM1RVJrTXhDUUxpQUFwd1ZheFVyNDhnbHlNUm52WGpv?oc=5)
+
+2026-11-30
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHc1V0JtdW9WMkxwYjd4eWJPM202aUdWc1U1OW1iX294Y2p2cWRocDUyeHlnTVUybF9Ta0tKSm9iZ0U4Wk9tdGdReTRNNGRNbG1vOURKeDZrUGxPaDhFUzFQeHQwQ2pzT2YwYnBMbXpVdkRKbzdjZE82VVN6UWdXVG9QREZ2cVNCS3oyLVptdEVIT09EWFFfOVN0RHZQUEp3Yjd1OHJOY2FER29LMWxWVjloWmVZY1FhaEVWcEJ1akZ0MFVKOWfSAcwBQVVfeXFMTVZOUGlBeEFKQV9DNDZGUW4wVUhBMmhWeUU4TXp3TEpUZkRCS0ZCS0NVanVWcVFpZDl1VlY4QmdrLUZWemFFdnZlZGJRZ1VxYjRzQUJMWXZlU2phcE9hR1d5aXlJQzdOZHBUNkdvM2hUaTVNWnhLU0c0bm00UHhuWHRjWTZNOEtIRkJaYnRhaHBBRjRxMEpVTUtWc3YxMUc3NkpVZ25CSkxyRmR2REM1RVJrTXhDUUxpQUFwd1ZheFVyNDhnbHlNUm52WGpv?oc=5)
+
+---
 
 ### [Coming off the pill: Why it's no longer the automatic choice when it comes to contraception](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNc1MwbUZvNk5IUU91MkM0SWJVelEycXI4UExZNUlBaUNneEczRm1yUDdEM1M0WV9FclpUbGhYZzdTbldybXdrVG9tbkZwb0tuVW15WU00ajBjczg?oc=5)
 
 2026-11-29
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNc1MwbUZvNk5IUU91MkM0SWJVelEycXI4UExZNUlBaUNneEczRm1yUDdEM1M0WV9FclpUbGhYZzdTbldybXdrVG9tbkZwb0tuVW15WU00ajBjczg?oc=5)
+
+---
+
+### [Major Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
+
+2026-11-27
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
 
 ---
 
@@ -69,6 +93,14 @@ Source: [Positive News](https://news.google.com/rss/articles/CBMifkFVX3lxTE85V3R
 2026-11-27
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04YTRiZnBGY0h2N3hFZnhpSnB3SHFJT08xaXNKMFJ1NzhUX2JoaXlwVzhadkx4V0lpcE16b2JjOGVGRFVub1NSMGhfMmVMa2lTOGd1WU9ZSWJ6ZVVHR193?oc=5)
+
+---
+
+### [Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2MtOVVfTzdhZmJEcVhnalp2NndsOFQya3ZobTFEN2RIcVVjbGpoWE52MXpIMVlTdXNqaHh2TVVvTkZnOFlPUDJjNVg5c3A4a2xBRlh0WDZacm5fSngtbmM5Vk51cmNGSmx5WHoxZm5ZSzlQZS14YWlJZlRqSTF1aFZ6OENkM3NOeTAyRnliaUx0amJieGdHcWx0Rk90MHhtMC1vMVczVzA0QjBUeENFX1pOdTZuOXM?oc=5)
+
+2026-11-27
+
+Source: [WSJ](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2MtOVVfTzdhZmJEcVhnalp2NndsOFQya3ZobTFEN2RIcVVjbGpoWE52MXpIMVlTdXNqaHh2TVVvTkZnOFlPUDJjNVg5c3A4a2xBRlh0WDZacm5fSngtbmM5Vk51cmNGSmx5WHoxZm5ZSzlQZS14YWlJZlRqSTF1aFZ6OENkM3NOeTAyRnliaUx0amJieGdHcWx0Rk90MHhtMC1vMVczVzA0QjBUeENFX1pOdTZuOXM?oc=5)
 
 ---
 

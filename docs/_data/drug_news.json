@@ -3,219 +3,219 @@
     {
       "url": "/news/baricitinib/",
       "title": "Baricitinib News",
-      "count": 673
+      "count": 698
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 589
+      "count": 611
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     }
   ],
   "/drugs/insulin-glargine/": [
     {
       "url": "/news/insulin_glargine/",
       "title": "Insulin glargine News",
-      "count": 694
+      "count": 723
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 589
+      "count": 611
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "UC (inflammatory bowel disease) News",
-      "count": 153
+      "title": "IBD (inflammatory bowel disease) News",
+      "count": 161
     }
   ],
   "/drugs/insulin-human/": [
     {
       "url": "/news/insulin_human/",
       "title": "Insulin human News",
-      "count": 694
+      "count": 723
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 589
+      "count": 611
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "UC (inflammatory bowel disease) News",
-      "count": 153
+      "title": "IBD (inflammatory bowel disease) News",
+      "count": 161
     }
   ],
   "/drugs/insulin-lispro/": [
     {
       "url": "/news/insulin_lispro/",
       "title": "Insulin lispro News",
-      "count": 694
+      "count": 723
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 589
+      "count": 611
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "UC (inflammatory bowel disease) News",
-      "count": 153
+      "title": "IBD (inflammatory bowel disease) News",
+      "count": 161
     }
   ],
   "/drugs/lasmiditan/": [
     {
       "url": "/news/lasmiditan/",
       "title": "Lasmiditan News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     }
   ],
   "/drugs/raloxifene/": [
     {
       "url": "/news/raloxifene/",
       "title": "Raloxifene News",
-      "count": 492
+      "count": 518
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "UC (inflammatory bowel disease) News",
-      "count": 153
+      "title": "IBD (inflammatory bowel disease) News",
+      "count": 161
     },
     {
       "url": "/news/influenza/",
       "title": "flu (influenza) News",
-      "count": 53
+      "count": 57
     }
   ],
   "/drugs/ramucirumab/": [
     {
       "url": "/news/ramucirumab/",
       "title": "Ramucirumab News",
-      "count": 105
+      "count": 109
     },
     {
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
-      "count": 105
+      "count": 109
     }
   ],
   "/drugs/rutin/": [
     {
       "url": "/news/rutin/",
       "title": "Rutin News",
-      "count": 155
+      "count": 163
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "UC (inflammatory bowel disease) News",
-      "count": 153
+      "title": "IBD (inflammatory bowel disease) News",
+      "count": 161
     }
   ],
   "/drugs/selpercatinib/": [
     {
       "url": "/news/selpercatinib/",
       "title": "Selpercatinib News",
-      "count": 404
+      "count": 422
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/hypertension/",
-      "title": "high blood pressure (hypertension) News",
-      "count": 6
+      "title": "hypertensive (hypertension) News",
+      "count": 7
     }
   ],
   "/drugs/sodium-acetate/": [
     {
       "url": "/news/sodium_acetate/",
       "title": "Sodium acetate News",
-      "count": 589
+      "count": 611
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 589
+      "count": 611
     }
   ],
   "/drugs/tadalafil/": [
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil News",
-      "count": 684
+      "count": 709
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 589
+      "count": 611
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/heart-disease/",
       "title": "CAD (heart disease) News",
-      "count": 66
+      "count": 70
     }
   ],
   "/drugs/teriparatide/": [
     {
       "url": "/news/teriparatide/",
       "title": "Teriparatide News",
-      "count": 698
+      "count": 729
     },
     {
       "url": "/news/arthritis/",
       "title": "RA (arthritis) News",
-      "count": 589
+      "count": 611
     },
     {
       "url": "/news/myocardial-infarction/",
       "title": "MI (myocardial infarction) News",
-      "count": 401
+      "count": 418
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "UC (inflammatory bowel disease) News",
-      "count": 153
+      "title": "IBD (inflammatory bowel disease) News",
+      "count": 161
     },
     {
       "url": "/news/influenza/",
       "title": "flu (influenza) News",
-      "count": 53
+      "count": 57
     }
   ]
 }

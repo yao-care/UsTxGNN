@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "high blood pressure (hypertension) News"
+title: "hypertensive (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 6 articles, 1 related drugs."
+description: "Health news about hypertensive (hypertension). 7 articles, 1 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 ---
 
-# high blood pressure (hypertension) News
+# hypertensive (hypertension) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about hypertensive (hypertension)?">
+<strong>hypertensive (hypertension)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “high blood pressure” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hypertensive” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcUw5SG13RUpIcnhsMkhFRFBORVRyc3lyV2hIRTBoZXhCOVBhbGh1b0h3Z1NIcGNqV1JJVXNmU243RmF3RndaMnU5Z0FSRHpaRjdmY1c1bGR3SFJMWk5pUQ?oc=5)
+
+2026-11-25
+
+Source: [NEJM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcUw5SG13RUpIcnhsMkhFRFBORVRyc3lyV2hIRTBoZXhCOVBhbGh1b0h3Z1NIcGNqV1JJVXNmU243RmF3RndaMnU5Z0FSRHpaRjdmY1c1bGR3SFJMWk5pUQ?oc=5)
+
+---
 
 ### [Peppermint oil significantly lowers blood pressure in just 20 days - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nZGJCQmV6Y040Y0N2MGhWMkJpWms2SmZzem43RUVTRlRLR2plWklQaVIteGxKb1pldGY2OGpBUk1YLVpRVFEzd3NBUDBZRnNhdjRlcVhUcGJRZWZGV2xjTnZzZjlEd2JxLTdLNVdBTQ?oc=5)
 

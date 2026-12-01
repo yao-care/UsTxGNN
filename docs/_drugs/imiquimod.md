@@ -58,7 +58,7 @@ with **2 clinical trials** and **9 publications** currently supporting this dire
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the FDA-approved prescribing information for imiquimod: "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown." ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), label version 2025-05-23; accessed 2026-11-19.) However, imiquimod is a well-established Toll-like receptor 7 (TLR7) agonist. It triggers local innate and adaptive immune responses, including interferon-alpha, TNF-alpha and IL-12, which help clear abnormal epithelial cells and HPV-infected tissue.
+ChEMBL (EMBL-EBI) records the mechanism of action of imiquimod as: Toll-like receptor 7 agonist ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; accessed 2026-12-01.) However, imiquimod is a well-established Toll-like receptor 7 (TLR7) agonist. It triggers local innate and adaptive immune responses, including interferon-alpha, TNF-alpha and IL-12, which help clear abnormal epithelial cells and HPV-infected tissue.
 
 The original indications (actinic keratosis, superficial basal cell carcinoma, HPV-related warts) are themselves pre-malignant or HPV-driven epithelial lesions. "Pre-malignant neoplasm" is a broader class that includes them. Off-label use in intraepithelial neoplasia of the cervix, vulva, anus and penis is documented in the literature, which fits this mechanism.
 
@@ -165,7 +165,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-05 | Removed: "All five US authorizations are valid, and no approved indication text was available for them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "All five US authorizations are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "the cancelled US market status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-19 | "Detailed mechanism of action data is not available in the drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 
 <!-- review:end log -->
 

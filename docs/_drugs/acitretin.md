@@ -60,7 +60,7 @@ Because just one case report directly describes acitretin in nodulocystic acne, 
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the FDA-approved prescribing information for acitretin: "The mechanism of action of acitretin is unknown." ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), label version 2026-10-20; accessed 2026-11-19.) Based on what is known, acitretin is a second-generation oral retinoid. It normalizes keratinocyte differentiation and proliferation and reduces follicular hyperkeratinization, which is the process behind follicular plugging in acne.
+ChEMBL (EMBL-EBI) records the mechanism of action of acitretin as: Retinoid receptor agonist ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131), CC BY-SA 3.0; accessed 2026-12-01.) Based on what is known, acitretin is a second-generation oral retinoid. It normalizes keratinocyte differentiation and proliferation and reduces follicular hyperkeratinization, which is the process behind follicular plugging in acne.
 
 Its direct effect on sebaceous glands is weaker than that of isotretinoin, the retinoid usually used for severe acne. A review of retinoids and sebaceous gland activity notes that the anti-acne effect of newer oral retinoids is hard to predict from experimental models. The plausibility therefore rests mainly on retinoid class effects on the pilosebaceous unit.
 
@@ -152,7 +152,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "all currently valid, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
 
 <!-- review:end log -->
 

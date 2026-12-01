@@ -78606,7 +78606,8 @@
      "label_version": "2024-11-13",
      "section": "12.1 Mechanism of Action",
      "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "7c9bdeaa-9822-4c69-a719-ea4a8643f59c"
+     "set_id": "7c9bdeaa-9822-4c69-a719-ea4a8643f59c",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: ChEMBL CHEMBL48449 has no mechanism entry)"
     }
    ],
    "checked": "2026-11-19",
@@ -81926,7 +81927,8 @@
      "label_version": "2025-10-07",
      "section": "12.1 Mechanism of Action",
      "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "19862ae9-d6e1-70e6-e063-6394a90ae749"
+     "set_id": "19862ae9-d6e1-70e6-e063-6394a90ae749",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: Unknown)"
     }
    ],
    "checked": "2026-11-19",
@@ -90431,7 +90433,8 @@
      "label_version": "2024-09-18",
      "section": "Clinical Pharmacology",
      "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "f0ba651e-3d8a-11df-8fbe-119855d89593"
+     "set_id": "f0ba651e-3d8a-11df-8fbe-119855d89593",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: no approved ChEMBL molecule named 'pentosan polysulfate')"
     }
    ],
    "checked": "2026-11-19",
@@ -90823,7 +90826,8 @@
      "label_version": "2025-12-05",
      "section": "12.1 Mechanism of Action",
      "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e"
+     "set_id": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: Unknown)"
     }
    ],
    "checked": "2026-11-19",

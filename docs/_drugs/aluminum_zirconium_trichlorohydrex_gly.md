@@ -60,7 +60,13 @@ As a result, this report cannot proceed to a standard repurposing evaluation —
 
 ## Why is This Prediction Reasonable?
 
-No prediction is available to evaluate. Aluminum Zirconium Trichlorohydrex Gly is primarily known as a cosmetic/OTC antiperspirant active — it is not registered as a pharmaceutical drug in the queried databases, which likely explains the absence of TxGNN output.
+No prediction is available to evaluate. Aluminum Zirconium Trichlorohydrex Gly is primarily known as a cosmetic/OTC antiperspirant active rather than a prescription drug, which likely explains the absence of TxGNN output.
+
+<!-- review:begin us-lic-20261201s-aluminum_zirconium_trichlorohydrex_gly-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Aluminum Zirconium Trichlorohydrex Gly is primarily known as a cosmetic/OTC antiperspirant active — it is not registered as a pharmaceutical drug in the queried databases, which likely explains the absence of TxGNN output." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aluminum_zirconium_trichlorohydrex_gly-1 -->
 
 Currently, detailed mechanism of action data is not available. Based on known information, Aluminum Zirconium Trichlorohydrex Gly belongs to the aluminum salt antiperspirant class. Its primary mechanism involves precipitation of aluminum-protein complexes within eccrine sweat ducts, forming a physical obstruction that reduces perspiration. Whether this mechanism has any meaningful pharmacological application beyond topical antiperspirant use remains unexplored in the current dataset.
 
@@ -82,11 +88,11 @@ Currently no related literature available in the Evidence Pack. Literature searc
 
 ## US Market Status
 
-No authorizations found.
+The current FDA application and NDC listing status is shown in the Quick Overview.
 
 <!-- review:begin us-lic-20261105-aluminum_zirconium_trichlorohydrex_gly-1 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "No authorizations found. The TFDA query on 2026-03-24 returned 0 results for this compound." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "No authorizations found. The TFDA query on 2026-03-24 returned 0 results for this compound." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-aluminum_zirconium_trichlorohydrex_gly-1 -->
 
@@ -123,7 +129,8 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-05 | Removed: "The TFDA query on 2026-03-24 returned 0 results for this compound" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "The TFDA query on 2026-03-24 returned 0 results for this compound" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “not registered as a pharmaceutical drug” → OTC antiperspirant active rather than a prescription drug | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L4** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Phenylalanine is an essential amino acid. Its only US authorization in the data compiled for this report is a cancelled liquid product, and no approved indication is recorded.
+Phenylalanine is an essential amino acid. Its US entries in the data compiled for this report include liquid products, and no approved indication is recorded.
 The TxGNN model predicts it may be effective for **sclerosing cholangitis**, but there are **0 clinical trials** and only **3 publications** that are indirectly related, so the prediction is essentially unsupported by clinical evidence.
+
+<!-- review:begin us-lic-20261201s-phenylalanine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Its only US authorization in the data compiled for this report is a cancelled liquid product, and no approved indication is recorded." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-phenylalanine-1 -->
 
 ---
 
@@ -147,6 +153,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US authorization is cancelled, and package insert safety data are missing, which blocks safety screening" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “only authorization, cancelled” → entries include liquid products | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

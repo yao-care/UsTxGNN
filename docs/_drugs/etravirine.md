@@ -109,7 +109,13 @@ Please refer to the package insert for warnings and contraindications, as label 
 **Decision: Hold**
 
 **Rationale:**
-The top prediction (feline AIDS) has no clinical or literature support, and its mechanistic basis is weak because FIV reverse transcriptase is generally NNRTI-resistant. All four US licenses are valid.
+The top prediction (feline AIDS) has no clinical or literature support, and its mechanistic basis is weak because FIV reverse transcriptase is generally NNRTI-resistant.
+
+<!-- review:begin us-lic-20261201s-etravirine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "is generally NNRTI-resistant. All four US licenses are valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-etravirine-1 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
@@ -133,6 +139,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "Confirmation of why the US licenses were cancelled (commercial or safety reasons)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
+| 2026-12-01 | “all four valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

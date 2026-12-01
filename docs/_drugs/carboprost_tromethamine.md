@@ -84,7 +84,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-The drug is marketed, with 13 valid licenses. No approved indication text is available in the data compiled for this report.
+The current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table below. No approved indication text is available in the data compiled for this report.
+
+<!-- review:begin us-lic-20261201s-carboprost_tromethamine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, with 13 valid licenses." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-carboprost_tromethamine-2 -->
 
 <!-- licenses:begin -->
 
@@ -114,23 +120,38 @@ From the mechanism-of-action review of the predicted indications, the following 
 **Decision: Hold**
 
 **Rationale:**
-All ten predictions are model output only (L5), with no clinical trials or literature. For the top predictions (aortic and esophageal malformations, migraine, pulmonary hypertension), the drug's FP-agonist mechanism is irrelevant or potentially harmful. The drug is marketed in the US, with 13 valid licenses.
+All ten predictions are model output only (L5), with no clinical trials or literature. For the top predictions (aortic and esophageal malformations, migraine, pulmonary hypertension), the drug's FP-agonist mechanism is irrelevant or potentially harmful.
+
+<!-- review:begin us-lic-20261201s-carboprost_tromethamine-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "or potentially harmful. The drug is marketed in the US, with 13 valid licenses." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-carboprost_tromethamine-3 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings, contraindications and approved indications (a blocking gap for safety screening)
 - Mechanism of action data from DrugBank
 - If any direction is pursued, glaucoma is the only one with class precedent, and it would require a dedicated ocular formulation and preclinical studies
-- Confirmation of current market and supply status, given that the drug is marketed with 13 valid licenses
+- Confirmation of current market and supply status (current status shown in the Quick Overview and in the table under US Market Information)
+
+<!-- review:begin us-lic-20261201s-carboprost_tromethamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of current market and supply status, given that the drug is marketed with 13 valid licenses" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-carboprost_tromethamine-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemabate (carboprost tromethamine) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d282998-ff0c-480a-bd80-155606ef0a65) |
+| 2026-12-01 | “marketed with 13 valid licenses” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed, 13 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed, 13 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

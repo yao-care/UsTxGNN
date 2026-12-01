@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Cemiplimab is a PD-1 blocking antibody that is marketed in the United States.
+Cemiplimab is a PD-1 blocking antibody (US brand name Libtayo).
 The TxGNN model predicts it may be effective for **gallbladder adenosquamous carcinoma**,
 but **no clinical trials and no publications** were found to support this direction, so the prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201s-cemiplimab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cemiplimab is a PD-1 blocking antibody that is marketed in the United States." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-cemiplimab-1 -->
 
 ## Quick Overview
 
@@ -80,7 +86,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-Manufacturer: Regeneron Pharmaceuticals, Inc. The license is currently valid.
+Manufacturer: Regeneron Pharmaceuticals, Inc. The current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-cemiplimab-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The license is currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-cemiplimab-2 -->
 
 ## Safety Considerations
 
@@ -105,11 +117,13 @@ The prediction score is very high, but there are no clinical trials or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Libtayo (cemiplimab-rwlc) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a) |
+| 2026-12-01 | “marketed in the United States” → US brand name Libtayo | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “license currently valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

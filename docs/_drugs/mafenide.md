@@ -106,8 +106,14 @@ The prediction rests only on a model score, with no trials, no literature and no
 - Package insert warnings and contraindications (a blocking gap for safety screening)
 - Mechanism of action data from DrugBank
 - Any preclinical or clinical evidence linking mafenide to irritable bowel syndrome
-- A route-of-administration assessment, since only a topical cream has been marketed
+- A route-of-administration assessment, since the US products in the FDA data are topical (cream and topical solution)
 - If the team wants to pursue a more plausible direction, a separate assessment of acne, where a topical antibacterial rationale exists, compared with established alternatives
+
+<!-- review:begin us-lic-20261201s-mafenide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "since only a topical cream has been marketed" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-mafenide-1 -->
 
 <!-- review:begin log -->
 
@@ -119,6 +125,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, and mafenide is a topical product with notable tissue toxicity and metabolic acidosis risk" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sulfamylon (mafenide acetate) prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=008eaa23-8f19-4e39-85ff-540c1c834a9e) |
+| 2026-12-01 | “only a topical cream marketed” → topical cream and solution in FDA data | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

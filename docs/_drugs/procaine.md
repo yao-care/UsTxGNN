@@ -112,13 +112,32 @@ Package insert warnings and contraindications were not available for this report
 **Decision: Hold**
 
 **Rationale:**
-The literature suggests procaine is more likely to cause methemoglobinemia than treat it. There are no clinical trials, the supporting publications are old case reports, and the US licences are all cancelled. The high TxGNN score is not supported by mechanistic or clinical evidence.
+The literature suggests procaine is more likely to cause methemoglobinemia than treat it. There are no clinical trials, and the supporting publications are old case reports. The high TxGNN score is not supported by mechanistic or clinical evidence.
+
+<!-- review:begin us-lic-20261201s-procaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are no clinical trials, the supporting publications are old case reports, and the US licences are all cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-procaine-1 -->
 
 **To proceed, the following is needed:**
 - A mechanistic rationale showing how procaine could reduce methemoglobin, which is currently implausible given the reports of induction
 - Package insert warnings and contraindications for formal safety screening
 - Mechanism of action data confirmed from DrugBank
 - A decision on whether to shift attention to better-supported predictions, such as tendinitis (the 2022 neural therapy study) and fibromyalgia, which are research questions and would need controlled studies
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “licences all cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

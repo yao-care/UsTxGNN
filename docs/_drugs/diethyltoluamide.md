@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Diethyltoluamide (DEET) is widely known as an insect repellent, and its only U.S. record in the data compiled for this report is a cancelled liquid product with no approved indication text.
+Diethyltoluamide (DEET) is widely known as an insect repellent; its U.S. records in the data compiled for this report include a liquid product, and no approved indication text is recorded.
 The TxGNN model predicts it may be effective for **insomnia** (score 0.9967), but there are **0 clinical trials** and **0 publications** supporting this prediction.
 This is a model-only prediction with no supporting evidence.
+
+<!-- review:begin us-lic-20261201s-diethyltoluamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Diethyltoluamide (DEET) is widely known as an insect repellent, and its only U.S. record in the data compiled for this report is a cancelled liquid product with no approved indication text." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-diethyltoluamide-1 -->
 
 ## Quick Overview
 
@@ -105,7 +111,13 @@ No drug interaction records were found, and no contraindications from the knowle
 **Decision: Hold**
 
 **Rationale:**
-All eight predictions are supported only by model scores, with no clinical trials, literature, or documented mechanism. DEET's neurotoxicity signals make neurological and developmental indications especially unfavorable without foundational data. The only U.S. license is cancelled, and no label-based safety information is available.
+All eight predictions are supported only by model scores, with no clinical trials, literature, or documented mechanism. DEET's neurotoxicity signals make neurological and developmental indications especially unfavorable without foundational data. No label-based safety information is available.
+
+<!-- review:begin us-lic-20261201s-diethyltoluamide-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only U.S. license is cancelled, and no label-based safety information is available." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-diethyltoluamide-2 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (a blocking gap for safety screening)
@@ -113,6 +125,20 @@ All eight predictions are supported only by model scores, with no clinical trial
 - Preclinical evidence of a biological link to the predicted indication (e.g., sleep-related targets for insomnia)
 - A toxicology and exposure assessment for any systemic or therapeutic use, since DEET is used topically as a repellent
 - Route and formulation feasibility assessment, as route compatibility has not yet been evaluated
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “only record, cancelled liquid” → records include a liquid product | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

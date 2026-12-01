@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Gadodiamide is a gadolinium-based contrast agent for magnetic resonance imaging (MRI), marketed in the US as OMNISCAN.
+Gadodiamide is a gadolinium-based contrast agent for magnetic resonance imaging (MRI); its US brand name is OMNISCAN.
 The TxGNN model predicts it may be effective for **Rheumatoid Arthritis**, but there are **0 clinical trials** and only **3 publications**, all of which use the drug as an imaging aid rather than as a treatment.
 This prediction is most likely a computational artifact and is not supported as a therapeutic direction.
+
+<!-- review:begin us-lic-20261201s-gadodiamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Gadodiamide is a gadolinium-based contrast agent for magnetic resonance imaging (MRI), marketed in the US as OMNISCAN." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-gadodiamide-1 -->
 
 ---
 
@@ -137,6 +143,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "and the license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200346 (gadodiamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200346) |
+| 2026-12-01 | “marketed in the US as OMNISCAN” → US brand name OMNISCAN | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

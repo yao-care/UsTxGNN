@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (ADC) carrying a topoisomerase I inhibitor payload (deruxtecan), marketed in the US as Enhertu.
+Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate (ADC) carrying a topoisomerase I inhibitor payload (deruxtecan); its US brand name is Enhertu.
 The TxGNN model predicts it may be effective for **drug-induced osteoporosis**, but **0 clinical trials** and **0 publications** currently support this direction.
 The prediction rests on a model score alone and should be treated as a low-confidence signal.
+
+<!-- review:begin us-lic-20261201s-trastuzumab_deruxtecan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "payload (deruxtecan), marketed in the US as Enhertu." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-trastuzumab_deruxtecan-1 -->
 
 ## Quick Overview
 
@@ -133,6 +139,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "and the reason the US license is recorded as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
+| 2026-12-01 | “marketed in the US as Enhertu” → US brand name Enhertu | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

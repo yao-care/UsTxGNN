@@ -100,24 +100,38 @@ Please refer to the package insert for official warnings and contraindications, 
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a TxGNN model (deep learning) score, with no clinical trials or literature. It has no plausible mechanistic link to the underlying genetic defect. Salsalate is also cancelled-only in the US market, so there is no marketed product to build on.
+The prediction rests only on a TxGNN model (deep learning) score, with no clinical trials or literature. It has no plausible mechanistic link to the underlying genetic defect.
+
+<!-- review:begin us-lic-20261201s-salsalate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "to the underlying genetic defect. Salsalate is also cancelled-only in the US market, so there is no marketed product to build on." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-salsalate-1 -->
 
 **To proceed, the following is needed:**
 - A targeted literature and trial search for each predicted indication, especially spondyloarthropathy, where NSAID-class evidence could support an upgrade to L4
 - Detailed mechanism of action data
 - FDA package insert warnings and contraindications for safety screening
-- Confirmation of the regulatory and supply situation, given the cancelled US license
+- Confirmation of the regulatory and supply situation
 - Route and formulation compatibility assessment for any candidate indication
+
+<!-- review:begin us-lic-20261201s-salsalate-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of the regulatory and supply situation, given the cancelled US license" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-salsalate-2 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: salsalate prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=213f0930-4a4a-4894-90b9-70c12daaa093) |
+| 2026-12-01 | “cancelled-only, no marketed product” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “given cancelled license” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

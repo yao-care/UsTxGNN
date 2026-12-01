@@ -126,7 +126,13 @@ Official package insert warnings and contraindications were not available in the
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is very high (0.9991), but the supporting evidence is indirect (diagnostic registry, procedural uses, case reports, animal studies) and the predicted indication largely overlaps papaverine's existing indications. The US license is cancelled, and the official safety label data are missing, which blocks safety screening.
+The prediction score is very high (0.9991), but the supporting evidence is indirect (diagnostic registry, procedural uses, case reports, animal studies) and the predicted indication largely overlaps papaverine's existing indications. The official safety label data are missing, which blocks safety screening.
+
+<!-- review:begin us-lic-20261201s-papaverine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The US license is cancelled, and the official safety label data are missing, which blocks safety screening." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-papaverine-1 -->
 
 **Other predicted indications (for reference):**
 - **Raynaud disease** (L4, the most credible secondary candidate): vasospasm is a coherent target, supported only by a 1951 article, a case report of intra-arterial infusion, and a 2025 DIEP flap case series. It would need prospective comparison against calcium channel blockers.
@@ -138,19 +144,27 @@ The prediction score is very high (0.9991), but the supporting evidence is indir
 **To proceed, the following is needed:**
 - Obtain and review the current FDA package insert (warnings, contraindications) to complete safety screening
 - Detailed mechanism of action data from DrugBank
-- Clarify the regulatory status of the cancelled injection license and the availability of any marketed papaverine product
+- Clarify the regulatory status of the papaverine injection products and the availability of any marketed papaverine product
 - Prospective or controlled clinical data for a defined ischemic indication (Raynaud disease is the most promising starting point)
 - A cardiovascular safety and drug-interaction management plan, given the many Major interactions and the knowledge-graph contraindications
+
+<!-- review:begin us-lic-20261201s-papaverine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarify the regulatory status of the cancelled injection license and the availability of any marketed papaverine product" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-papaverine-2 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: papaverine hydrochloride prescribing information, American Regent, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e5e2ce4-7a57-4c61-a826-64c8d11d038e) |
+| 2026-12-01 | “license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “cancelled injection license” → injection products | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

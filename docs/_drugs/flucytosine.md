@@ -106,7 +106,13 @@ Package insert warnings and contraindications were not available for this report
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a model score (L5). There are no clinical trials or publications, and no plausible mechanistic link between an antifungal prodrug and Paget disease of bone. The drug is marketed in the US with 6 valid licenses, and bone marrow, kidney, and liver toxicity are noted as safety concerns.
+The prediction rests only on a model score (L5). There are no clinical trials or publications, and no plausible mechanistic link between an antifungal prodrug and Paget disease of bone. Bone marrow, kidney, and liver toxicity are noted as safety concerns.
+
+<!-- review:begin us-lic-20261201s-flucytosine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the US with 6 valid licenses, and bone marrow, kidney, and liver toxicity are noted as safety concerns." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-flucytosine-2 -->
 
 **To proceed, the following is needed:**
 - A biological rationale for Paget disease, such as preclinical or mechanistic studies
@@ -114,7 +120,13 @@ The prediction rests only on a model score (L5). There are no clinical trials or
 - FDA package insert warnings and contraindications, so safety screening can proceed
 - A literature and trial search for any real-world or preclinical signal
 - A benefit-risk assessment, given the myelosuppression and renal and hepatic risks, against existing Paget disease treatments
-- Clarification of current US availability (marketed, 6 valid licenses)
+- Clarification of current US availability (current status shown in the Quick Overview and in the table under US Market Information)
+
+<!-- review:begin us-lic-20261201s-flucytosine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of current US availability (marketed, 6 valid licenses)" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-flucytosine-1 -->
 
 <!-- review:begin log -->
 
@@ -126,6 +138,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "One further license (ANDA218005, Laurus Labs, capsule) is also cancelled. All six licenses are for oral capsules" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ancobon (flucytosine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aea0df00-a88c-4a16-abcf-750f3ff2004e) |
+| 2026-12-01 | “marketed, 6 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed, 6 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

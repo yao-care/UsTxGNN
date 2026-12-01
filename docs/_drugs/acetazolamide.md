@@ -75,7 +75,13 @@ Currently no related literature available.
 
 <!-- review:end us-lic-20261124b-acetazolamide-1 -->
 
- All are generic (ANDA) records for single-ingredient acetazolamide. The records carry no approved-indication text.
+ The records carry no approved-indication text; the current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table below.
+
+<!-- review:begin us-lic-20261201s-acetazolamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All are generic (ANDA) records for single-ingredient acetazolamide. The records carry no approved-indication text." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-acetazolamide-1 -->
 
 <!-- licenses:begin -->
 
@@ -125,6 +131,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for acetazolamide are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acetazolamide prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8e48a25-5f6c-4b5a-a5f2-ee87aabea33b) |
 | 2026-11-24 | Removed: "The data compiled for this report list 12 US licences, and the list may be partial." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “all generic single-ingredient” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

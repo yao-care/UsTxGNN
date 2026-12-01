@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Belinostat is an HDAC inhibitor that was marketed in the US as an injectable anticancer drug (the product record in the data compiled for this report does not list an approved indication).
+Belinostat is an HDAC inhibitor used as an injectable anticancer drug (US brand name Beleodaq; the product record in the data compiled for this report does not list an approved indication).
 The TxGNN model predicts it may be effective for **myeloid leukemia**,
 with **6 clinical trials** (all early phase, Phase 1 to Phase 2) and **20 publications** currently supporting this direction, although single-agent activity appears limited.
+
+<!-- review:begin us-lic-20261201s-belinostat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Belinostat is an HDAC inhibitor that was marketed in the US as an injectable anticancer drug (the product record in the data compiled for this report does not list an approved indication)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-belinostat-1 -->
 
 ## Quick Overview
 
@@ -166,6 +172,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "The US NDA is cancelled, and l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "given the cancelled NDA" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beleodaq (belinostat) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8ef36b-71fa-4492-a16f-577d5f7d111d) |
+| 2026-12-01 | “was marketed in the US as an injectable” → injectable, US brand name Beleodaq | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -92,7 +92,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-All five authorizations are single-ingredient products and all five are valid in the data compiled for this report.
+The current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-cysteamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five authorizations are single-ingredient products and all five are valid in the data compiled for this report." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-cysteamine-1 -->
 
 ---
 
@@ -109,7 +115,13 @@ Please refer to the package insert for authoritative safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction has a very high model score but no clinical trials, no literature and no established mechanistic link (Evidence Level L5). All five US authorizations are valid, but there is not enough support to advance this indication.
+The prediction has a very high model score but no clinical trials, no literature and no established mechanistic link (Evidence Level L5). There is not enough support to advance this indication.
+
+<!-- review:begin us-lic-20261201s-cysteamine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five US authorizations are valid, but there is not enough support to advance this indication." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-cysteamine-2 -->
 
 **To proceed, the following is needed:**
 - Detailed mechanism-of-action data (MOA) from DrugBank
@@ -121,11 +133,13 @@ The prediction has a very high model score but no clinical trials, no literature
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Procysbi (cysteamine bitartrate) prescribing information, Horizon Therapeutics USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3a3ec28-f746-463a-bb92-3bc8826db09e) |
+| 2026-12-01 | “all five single-ingredient and valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “all five valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

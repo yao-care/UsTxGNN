@@ -73,7 +73,13 @@ Currently no related clinical trials registered.
 
 ## US Market Information
 
-The drug is marketed in the US with 11 valid authorizations; approved indication text was not available in the compiled data. The main authorizations are:
+Approved indication text was not available in the compiled data; the current number and status of FDA applications are shown in the Quick Overview and in the table below. The main authorizations are:
+
+<!-- review:begin us-lic-20261201s-digoxin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the US with 11 valid authorizations; approved indication text was not available in the compiled data." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-digoxin-1 -->
 
 <!-- licenses:begin -->
 
@@ -103,14 +109,26 @@ Please refer to the package insert for full warnings and contraindications, as l
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on a model score alone (L5), with no clinical trials and no relevant literature. The known pharmacology (raised intracellular calcium) may even be unfavorable in vasospastic angina. The drug is marketed in the US with 11 valid authorizations, and label safety data is missing.
+The prediction rests on a model score alone (L5), with no clinical trials and no relevant literature. The known pharmacology (raised intracellular calcium) may even be unfavorable in vasospastic angina. Label safety data is missing.
+
+<!-- review:begin us-lic-20261201s-digoxin-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the US with 11 valid authorizations, and label safety data is missing." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-digoxin-3 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
 - Mechanism of action data confirmed from DrugBank
 - Preclinical or mechanistic evidence on digoxin in coronary vasospasm, including safety assessment
 - Systematic literature search specific to digoxin and vasospastic angina
-- Clarification of current US marketing status, given the 11 valid authorizations
+- Clarification of current US marketing status (current status shown in the Quick Overview and in the table under US Market Information)
+
+<!-- review:begin us-lic-20261201s-digoxin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of current US marketing status, given the 11 valid authorizations" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-digoxin-2 -->
 
 **Other predictions reviewed (all L5, Hold):** duodenal obstruction, duodenal ulcer, duodenogastric reflux, obsolete susceptibility to ischemic stroke and hypoalphalipoproteinemia. None has clinical trials or a plausible supporting mechanism, and the stroke entry is an obsolete ontology term that should be excluded.
 
@@ -118,11 +136,14 @@ The prediction rests on a model score alone (L5), with no clinical trials and no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lanoxin (digoxin) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ec84cac-6ecc-43dc-8006-6ccc029e2707) |
+| 2026-12-01 | “marketed with 11 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “given 11 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed, 11 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

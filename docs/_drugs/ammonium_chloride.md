@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Ammonium chloride is marketed in the United States in smelling-salt products.
+In the US FDA data, ammonium chloride appears in injectable products and in homeopathic pellet products.
 The TxGNN model predicts it may be effective for **nasal cavity disease**.
 There are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201s-ammonium_chloride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ammonium chloride is marketed in the United States in smelling-salt products." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-ammonium_chloride-1 -->
 
 ## Quick Overview
 
@@ -121,8 +127,14 @@ The prediction rests only on a high model score. No clinical trials or publicati
 - Mechanism of action data
 - Label warnings and contraindications from the FDA package insert
 - Literature or trial evidence directly studying ammonium chloride in nasal cavity disease
-- Clarification of the specific nasal condition and the route of administration, since the marketed products are smelling salts rather than treatments for nasal disease
+- Clarification of the specific nasal condition and the route of administration, since the US products in the FDA data are injectables and homeopathic pellets rather than treatments for nasal disease
 - Review of the knowledge-graph contraindications (especially cardiovascular, renal and hepatic) against the intended use
+
+<!-- review:begin us-lic-20261201s-ammonium_chloride-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "since the marketed products are smelling salts rather than treatments for nasal disease" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-ammonium_chloride-2 -->
 
 <!-- review:begin log -->
 
@@ -133,6 +145,8 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The list may be partial, and all three are single-ingredient products." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “marketed in smelling-salt products” → appears in injectable and homeopathic pellet products in the FDA data | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed products are smelling salts” → injectables and homeopathic pellets | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -58,11 +58,11 @@ but there are currently **0 clinical trials** and **0 publications** supporting 
 
 According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for plazomicin: "ZEMDRI is an antibacterial drug. […] Plazomicin is an aminoglycoside that acts by binding to bacterial 30S ribosomal subunit, thereby inhibiting protein synthesis. Plazomicin has concentration-dependent bactericidal activity as measured by time kill studies." ([DailyMed: Zemdri (Plazomicin) (plazomicin) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eccf9fd9-53ac-4252-a106-5567b3a82a70), label version 2024-12-20; accessed 2026-11-19.) Based on known information, plazomicin belongs to the aminoglycoside class, which acts against many Gram-negative bacteria, including Enterobacterales. Its efficacy in urinary tract infection is the basis of its original use.
 
-*Neisseria gonorrhoeae* is also a Gram-negative pathogen, and other aminoglycosides (e.g., gentamicin) have been used in gonorrhea treatment. This gives the prediction a plausible antibacterial link. However, plazomicin has not been established for gonococcal infection, and current standard-of-care options are well defined. The high score (0.9964) comes from the TxGNN model (deep learning) and is a computational output only; it may reflect similarities the model learned between related diseases, not biological evidence. Its only US application (1 of 1) is no longer active.
+*Neisseria gonorrhoeae* is also a Gram-negative pathogen, and other aminoglycosides (e.g., gentamicin) have been used in gonorrhea treatment. This gives the prediction a plausible antibacterial link. However, plazomicin has not been established for gonococcal infection, and current standard-of-care options are well defined. The high score (0.9964) comes from the TxGNN model (deep learning) and is a computational output only; it may reflect similarities the model learned between related diseases, not biological evidence. Its current US status is shown in the Quick Overview and in the table under US Market Information.
 
 <!-- review:begin us-lic-20261031-plazomicin-1 -->
 
-> **Review correction (2026-10-31)**: Originally stated: "The drug is currently marketed in the US (1 valid licence of 1)." Removed: its description of the US products did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-10-31). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The drug is currently marketed in the US (1 valid licence of 1)." Removed: its description of the US products did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-10-31). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261031-plazomicin-1 -->
 
@@ -98,14 +98,26 @@ Currently no related literature available.
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no supporting clinical trials or publications (evidence level L5). Although there is a plausible antibacterial link for gonococcal urethritis, standard-of-care options are well established, and the product's US authorization is cancelled. The remaining predicted indications lack a credible mechanism.
+The prediction has no supporting clinical trials or publications (evidence level L5). Although there is a plausible antibacterial link for gonococcal urethritis, standard-of-care options are well established. The remaining predicted indications lack a credible mechanism.
+
+<!-- review:begin us-lic-20261201s-plazomicin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "standard-of-care options are well established, and the product's US authorization is cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-plazomicin-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (required before any safety screening)
 - Mechanism of action data
 - In vitro susceptibility data for *N. gonorrhoeae* and comparison with current standard-of-care agents
 - Any clinical or observational evidence in gonococcal urethritis
-- Assessment of the feasibility of reintroducing or re-licensing the product, given the cancelled US status
+- Assessment of the feasibility of reintroducing or re-licensing the product, given its current US status (shown in the Quick Overview and in the table under US Market Information)
+
+<!-- review:begin us-lic-20261201s-plazomicin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Assessment of the feasibility of reintroducing or re-licensing the product, given the cancelled US status" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-plazomicin-2 -->
 
 <!-- review:begin log -->
 
@@ -115,8 +127,10 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-10-31 | Removed: "The drug i curre t marketed in the (1 v lid e ce" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "The drug i curre t marketed in the (1 v lid e ce" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zemdri (Plazomicin) (plazomicin) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eccf9fd9-53ac-4252-a106-5567b3a82a70) |
+| 2026-12-01 | “authorization cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “given cancelled status” → given current status (pointer) | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

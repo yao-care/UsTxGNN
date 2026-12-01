@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Enfortumab vedotin is a Nectin-4-directed antibody-drug conjugate (with an MMAE payload) marketed as PADCEV for urothelial carcinoma.
+Enfortumab vedotin is a Nectin-4-directed antibody-drug conjugate (with an MMAE payload; US brand name PADCEV) used for urothelial carcinoma.
 The TxGNN model predicts it may be effective for **leprosy**, but there are **0 clinical trials** and **0 publications** supporting this direction, so the prediction is purely computational.
+
+<!-- review:begin us-lic-20261201s-enfortumab_vedotin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(with an MMAE payload) marketed as PADCEV for urothelial carcinoma." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-enfortumab_vedotin-1 -->
 
 ## Quick Overview
 
@@ -136,6 +142,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "he US license record is cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Padcev Ejfv (enfortumab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed) |
+| 2026-12-01 | “marketed as PADCEV” → US brand name PADCEV | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

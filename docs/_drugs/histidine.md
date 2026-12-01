@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Histidine is an essential amino acid. The only U.S. product record compiled for this report is a cancelled liquid product, and it lists no approved indication.
+Histidine is an essential amino acid. The U.S. product records compiled for this report include a liquid product, and no approved indication is listed.
 The TxGNN model predicts it may be effective for **gastroparesis**, but **0 clinical trials** and only **1 loosely related publication** support this prediction. The evidence is model-prediction only.
+
+<!-- review:begin us-lic-20261201s-histidine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only U.S. product record compiled for this report is a cancelled liquid product, and it lists no approved indication." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-histidine-1 -->
 
 ---
 
@@ -111,7 +117,13 @@ Please refer to the package insert for further safety information. No drug inter
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a TxGNN model (deep learning) score, which may reflect similarities the model learned between related diseases, not biological evidence. There are no clinical trials, the single publication does not involve histidine, and no mechanistic link is evident. The only U.S. product record is valid (the drug is marketed) and has no indication.
+The prediction rests only on a TxGNN model (deep learning) score, which may reflect similarities the model learned between related diseases, not biological evidence. There are no clinical trials, the single publication does not involve histidine, and no mechanistic link is evident. The U.S. product records in the data compiled for this report carry no indication text.
+
+<!-- review:begin us-lic-20261201s-histidine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only U.S. product record is valid (the drug is marketed) and has no indication." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-histidine-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data for histidine
@@ -128,6 +140,20 @@ The second prediction, **sclerosing cholangitis** (TxGNN score 0.9927, evidence 
 - **Mechanism:** Histidine is the precursor of histamine via L-histidine decarboxylase. Preclinical studies show that mast cell-derived histamine drives biliary proliferation and fibrosis in primary sclerosing cholangitis models (PMIDs 27351144, 35799467, 32054995, 29601088).
 - **Direction of effect:** Reducing histamine signaling was beneficial in these models. Supplemental histidine could therefore be neutral or potentially harmful, so the evidence does not support repurposing histidine for this condition.
 - **Status:** Treat it as a research question only.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “only record, cancelled” → records include a liquid product | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only record valid, marketed” → records carry no indication text | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

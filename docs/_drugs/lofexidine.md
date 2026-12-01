@@ -105,7 +105,13 @@ Please refer to the package insert for warnings and contraindications, as this i
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a computational score. There are no clinical trials, and the single publication is a drug-news roundup with no migraine data for lofexidine. The drug is marketed in the US, with 4 of 4 licenses valid, but the package insert safety information is missing.
+The prediction rests only on a computational score. There are no clinical trials, and the single publication is a drug-news roundup with no migraine data for lofexidine. The package insert safety information is missing.
+
+<!-- review:begin us-lic-20261201s-lofexidine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the US, with 4 of 4 licenses valid, but the package insert safety information is missing." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-lofexidine-1 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
@@ -118,11 +124,12 @@ The prediction rests only on a computational score. There are no clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lucemyra (lofexidine hydrochloride) prescribing information, BioCorRx Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a848cc2-4dda-40d9-8b01-d789fe8981ed) |
+| 2026-12-01 | “4 of 4 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

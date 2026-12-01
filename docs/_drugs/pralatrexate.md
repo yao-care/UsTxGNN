@@ -127,7 +127,13 @@ Label warnings and contraindications were not available in the compiled data. Pl
 **Decision: Hold**
 
 **Rationale:**
-The only direct evidence is a 2007 single-arm Phase II study in pleural mesothelioma, which was assessed from limited information only, and there are no registered trials. The top-ranked prediction (pleural adenomatoid tumor) and most other predictions have no evidence. Pralatrexate has a significant toxicity profile, which limits practical development. It is marketed in the US, with 2 of 2 licenses valid. Pleural mesothelioma, particularly the epithelioid subtype, is the only prediction worth a follow-up research question.
+The only direct evidence is a 2007 single-arm Phase II study in pleural mesothelioma, which was assessed from limited information only, and there are no registered trials. The top-ranked prediction (pleural adenomatoid tumor) and most other predictions have no evidence. Pralatrexate has a significant toxicity profile, which limits practical development. Pleural mesothelioma, particularly the epithelioid subtype, is the only prediction worth a follow-up research question.
+
+<!-- review:begin us-lic-20261201s-pralatrexate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "which limits practical development. It is marketed in the US, with 2 of 2 licenses valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-pralatrexate-1 -->
 
 **To proceed, the following is needed:**
 - Full text of the Phase II study (PMID 17409804): response rate, survival, histology breakdown, and toxicity
@@ -152,6 +158,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "of the cancelled US licenses" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Folotyn (pralatrexate) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f3d9c4d-9386-4451-b712-0fbdc5478d8f) |
+| 2026-12-01 | “2 of 2 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

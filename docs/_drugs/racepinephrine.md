@@ -57,7 +57,13 @@ The TxGNN model predicts it may be effective for **primary hereditary glaucoma**
 
 Detailed mechanism-of-action data for racepinephrine is not available in the compiled data. Based on known information, racepinephrine is a racemic mixture of epinephrine and a non-selective adrenergic agonist. Epinephrine and related adrenergic agents have historically been used topically to lower intraocular pressure by changing aqueous humor dynamics (increased outflow, reduced production). This gives a general mechanistic rationale for glaucoma.
 
-The caveat is that primary hereditary (developmental) glaucoma is typically managed surgically. No trials or publications were found for this specific form. The high TxGNN score is a model prediction only, and the product's US license is cancelled.
+The caveat is that primary hereditary (developmental) glaucoma is typically managed surgically. No trials or publications were found for this specific form. The high TxGNN score is a model prediction only.
+
+<!-- review:begin us-lic-20261201s-racepinephrine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The high TxGNN score is a model prediction only, and the product's US license is cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-racepinephrine-1 -->
 
 **Other predicted indications (all L5, no trials or literature):**
 
@@ -106,7 +112,13 @@ Please refer to the package insert for label warnings and contraindications, whi
 **Decision: Hold**
 
 **Rationale:**
-All seven predicted indications are supported by model prediction only (L5), with no trials or literature. The product's US license is cancelled. Several flagged disease associations, including angle-closure glaucoma, hypertension, and coronary artery disease, are relevant to systemic and ocular use. Open-angle glaucoma is the most plausible of the predictions and merits a literature review as a research question, but there is no basis to advance.
+All seven predicted indications are supported by model prediction only (L5), with no trials or literature. Several flagged disease associations, including angle-closure glaucoma, hypertension, and coronary artery disease, are relevant to systemic and ocular use. Open-angle glaucoma is the most plausible of the predictions and merits a literature review as a research question, but there is no basis to advance.
+
+<!-- review:begin us-lic-20261201s-racepinephrine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "with no trials or literature. The product's US license is cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-racepinephrine-2 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
@@ -114,6 +126,20 @@ All seven predicted indications are supported by model prediction only (L5), wit
 - A systematic literature review of adrenergic agents for open-angle and hereditary glaucoma, compared with current standard therapies
 - A clear original indication and a route and formulation assessment for any ophthalmic use
 - A review of the systemic exposure risks, given the 56 drug interactions
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

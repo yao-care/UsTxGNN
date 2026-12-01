@@ -108,7 +108,13 @@ Please refer to the package insert for warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on model output alone (evidence level L5), with no trials or literature for autoimmune oophoritis and no plausible direct mechanism. The high score likely reflects similarities the TxGNN model (deep learning) learned between related diseases, such as comorbidity with autoimmune diabetes. The drug is marketed in the US, with 6 valid licenses on record.
+The prediction rests on model output alone (evidence level L5), with no trials or literature for autoimmune oophoritis and no plausible direct mechanism. The high score likely reflects similarities the TxGNN model (deep learning) learned between related diseases, such as comorbidity with autoimmune diabetes.
+
+<!-- review:begin us-lic-20261201s-insulin_lispro-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "such as comorbidity with autoimmune diabetes. The drug is marketed in the US, with 6 valid licenses on record." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-insulin_lispro-1 -->
 
 **To proceed, the following is needed:**
 - Mechanistic evidence showing insulin lispro could affect ovarian autoimmune pathology
@@ -134,6 +140,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "One additional cancelled license (BLA761109, LYUMJEV, injection solution, A-S Medication Solutions) is also on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Admelog (insulin lispro) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12ec9e3f-e2ac-43a1-b334-8b6538cf2bb0) |
+| 2026-12-01 | “marketed, 6 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

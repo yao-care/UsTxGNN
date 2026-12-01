@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Glucarpidase is a recombinant enzyme (marketed as Voraxaze) that breaks down methotrexate in the blood. The TxGNN model predicts it may be useful for **diabetic cataract** and several other eye conditions. There are currently **0 clinical trials** and **0 publications** supporting this prediction, and the mechanistic review found no biological rationale for it.
+Glucarpidase is a recombinant enzyme (US brand name Voraxaze) that breaks down methotrexate in the blood. The TxGNN model predicts it may be useful for **diabetic cataract** and several other eye conditions. There are currently **0 clinical trials** and **0 publications** supporting this prediction, and the mechanistic review found no biological rationale for it.
+
+<!-- review:begin us-lic-20261201s-glucarpidase-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(marketed as Voraxaze)" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-glucarpidase-1 -->
 
 ## Quick Overview
 
@@ -117,6 +123,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-10-31 | Removed: "The drug is also an intravenously given enzyme unlikely to reach the lens or retina, and its only US license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Voraxaze (glucarpidase) prescribing information, BTG International Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acaef5a6-b740-40e3-8ffe-74a75c74745c) |
+| 2026-12-01 | “marketed as Voraxaze” → US brand name Voraxaze | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

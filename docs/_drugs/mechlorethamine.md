@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Mechlorethamine is a nitrogen mustard alkylating agent that is marketed in the US as a topical gel.
+Mechlorethamine is a nitrogen mustard alkylating agent; its US products in the FDA data include a topical gel (Valchlor).
 The TxGNN model predicts it may be useful for **relapsing-remitting multiple sclerosis**, with a score of **0.9913**.
 There are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the model alone.
+
+<!-- review:begin us-lic-20261201s-mechlorethamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Mechlorethamine is a nitrogen mustard alkylating agent that is marketed in the US as a topical gel." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-mechlorethamine-1 -->
 
 ## Quick Overview
 
@@ -81,7 +87,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-At least one licence is currently valid, and the drug is marketed in the US only as a topical gel.
+The US products in the FDA data include a topical gel (Valchlor) and an injection (Mustargen); the current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-mechlorethamine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "At least one licence is currently valid, and the drug is marketed in the US only as a topical gel." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-mechlorethamine-2 -->
 
 ## Cytotoxicity
 
@@ -111,7 +123,13 @@ The prediction score is high (0.9913), but there are no clinical trials or publi
 - Preclinical or mechanistic evidence that mechlorethamine acts on MS-relevant pathways
 - Mechanism-of-action data
 - Package insert warnings and contraindications
-- Evidence that any exposure route could be safe enough for a chronic autoimmune disease; the only marketed product is a topical gel
+- Evidence that any exposure route could be safe enough for a chronic autoimmune disease; the US products in the FDA data include a topical gel (Valchlor) and an injection (Mustargen)
+
+<!-- review:begin us-lic-20261201s-mechlorethamine-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "the only marketed product is a topical gel" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-mechlorethamine-3 -->
 
 <!-- review:begin log -->
 
@@ -123,6 +141,9 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-10-31 | Removed: "The supporting literature is mostly old combination-regimen studies, no clinical trials are registered, and the only US license is cancelled" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Valchlor (mechlorethamine hydrochloride) prescribing information, Helsinn Therapeutics (U.S.), Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a52e4c2-6a9f-4ebb-bc77-046b4f8bcd57) |
+| 2026-12-01 | “marketed in the US as a topical gel” → FDA data include a topical gel (Valchlor) | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “one valid; marketed only as gel” → gel and injection in FDA data; pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only marketed product is a gel” → gel and injection in FDA data | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

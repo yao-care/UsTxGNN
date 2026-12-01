@@ -83,7 +83,13 @@ Showing 5 of 11 entries (FDA applications first, active before discontinued; NDC
 
 <!-- licenses:end -->
 
-The list of approvals may be partial (at least 4 records, all currently valid).
+The current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-adalimumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The list of approvals may be partial (at least 4 records, all currently valid)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-adalimumab-1 -->
 
 ## Safety Considerations
 
@@ -108,11 +114,12 @@ The prediction has a very high model score but no supporting trials or literatur
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
+| 2026-12-01 | “at least 4 records, all currently valid” → pointer to Quick Overview and table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

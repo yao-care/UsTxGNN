@@ -38,9 +38,15 @@ Evidence Level: **L4** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Serotonin is an endogenous neurotransmitter, and the only US listing in the data compiled for this report is a cancelled liquid product with no approved indication on file.
+Serotonin is an endogenous neurotransmitter; its US listings in the data compiled for this report include liquid products, and no approved indication is on file.
 The TxGNN model predicts it may be effective for **insomnia**, but none of the **2 clinical trials** found actually tests serotonin itself, and the **18 publications** are mostly reviews and mechanistic papers about serotonin-related drugs.
 The prediction is a network-based signal, not clinical evidence.
+
+<!-- review:begin us-lic-20261201s-serotonin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Serotonin is an endogenous neurotransmitter, and the only US listing in the data compiled for this report is a cancelled liquid product with no approved indication on file." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-serotonin-1 -->
 
 ## Quick Overview
 
@@ -143,6 +149,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, and the safety label data needed for screening is missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “only listing, cancelled” → listings include liquid products | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

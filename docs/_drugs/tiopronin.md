@@ -114,8 +114,14 @@ The prediction rests only on a computational score. The knowledge-graph contrain
 - Package insert warnings and contraindications (a blocking gap for safety screening)
 - Detailed mechanism of action data
 - A literature and trial search for tiopronin in renal tubular acidosis, with preclinical evidence of a plausible mechanism
-- Confirmation of current availability of the 7 valid US licenses
+- Confirmation of current availability of the US products (status shown in the Quick Overview and in the table under US Market Information)
 - Route and dosage-form compatibility assessment for the proposed indication
+
+<!-- review:begin us-lic-20261201s-tiopronin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of current availability of the 7 valid US licenses" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tiopronin-1 -->
 
 <!-- review:begin log -->
 
@@ -127,6 +133,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-24 | Removed: "All 7 licenses are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Venxxiva (tiopronin) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=02e24443-04c6-4b98-a395-49aec4a468de) |
+| 2026-12-01 | “7 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Calaspargase pegol is a pegylated asparaginase product (marketed in the US as Asparlas), and the data compiled for this report do not list an approved indication for it.
+Calaspargase pegol is a pegylated asparaginase product (US brand name Asparlas), and the data compiled for this report do not list an approved indication for it.
 The TxGNN model predicts it may be effective for **insomnia**, but **no clinical trials** and **no publications** support this prediction, and the biological rationale is weak.
+
+<!-- review:begin us-lic-20261201s-calaspargase_pegol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Calaspargase pegol is a pegylated asparaginase product (marketed in the US as Asparlas), and the data compiled for this report do not list an approved indication for it." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-calaspargase_pegol-1 -->
 
 ## Quick Overview
 
@@ -137,6 +143,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "The only US license is cancelled, and the label safety data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-10-31 | Removed: "Confirm the current regulatory and supply status, since the only license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Asparlas (calaspargase pegol) prescribing information, Servier Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6585bd0d-bd78-4341-9e87-0f7664821f05) |
+| 2026-12-01 | “marketed in the US as Asparlas” → US brand name Asparlas | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

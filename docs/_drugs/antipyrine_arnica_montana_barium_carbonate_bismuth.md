@@ -42,9 +42,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This product is a complex mixture of 14 components spanning a synthetic analgesic (antipyrine), homeopathic botanicals, and mineral preparations, with no formal market registration found in the evaluated jurisdiction.
+This product is a complex mixture of 14 components spanning a synthetic analgesic (antipyrine), homeopathic botanicals, and mineral preparations.
 The TxGNN model did not generate any repurposing predictions for this compound, most likely because no recognized DrugBank identifier could be resolved for the multi-ingredient entry as a whole.
 Without a prediction target and with all regulatory and safety fields absent, no evidence-level evaluation can be conducted at this time.
+
+<!-- review:begin us-lic-20261201s-antipyrine_arnica_montana_barium_carbonate_bismuth-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product is a complex mixture of 14 components spanning a synthetic analgesic (antipyrine), homeopathic botanicals, and mineral preparations, with no formal market registration found in the evaluated jurisdiction." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-antipyrine_arnica_montana_barium_carbonate_bismuth-1 -->
 
 ---
 
@@ -85,7 +91,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-No DrugBank ID could be resolved for this multi-ingredient homeopathic preparation, preventing TxGNN from generating any repurposing candidates; combined with zero market registrations and absent safety data, there is no actionable basis to proceed.
+No DrugBank ID could be resolved for this multi-ingredient homeopathic preparation, preventing TxGNN from generating any repurposing candidates; combined with absent safety data, there is no actionable basis to proceed.
+
+<!-- review:begin us-lic-20261201s-antipyrine_arnica_montana_barium_carbonate_bismuth-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "combined with zero market registrations and absent safety data, there is no actionable basis to proceed." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-antipyrine_arnica_montana_barium_carbonate_bismuth-2 -->
 
 **To proceed, the following is needed:**
 
@@ -94,6 +106,20 @@ No DrugBank ID could be resolved for this multi-ingredient homeopathic preparati
 - **Original indication**: Clarify the approved therapeutic use in at least one reference jurisdiction
 - **Safety data**: Download and parse the product package insert to fill the Blocking-severity gap on warnings and contraindications (DG001)
 - **Re-run TxGNN**: Once a single INN or DrugBank ID is confirmed, resubmit as a single-ingredient query to obtain a valid prediction score and ranked indication list
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no formal market registration” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “zero market registrations” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Capmatinib is an oral MET (c-Met) tyrosine kinase inhibitor, marketed in the US as TABRECTA, but the data compiled for this report do not list its original approved indication.
+Capmatinib is an oral MET (c-Met) tyrosine kinase inhibitor (US brand name TABRECTA); the data compiled for this report do not list its original approved indication.
 The TxGNN model predicts it may be effective for **Rheumatoid Arthritis**.
 Support is very limited: **0 clinical trials** and **1 general review publication**, so this is essentially a model-based prediction.
+
+<!-- review:begin us-lic-20261201s-capmatinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Capmatinib is an oral MET (c-Met) tyrosine kinase inhibitor, marketed in the US as TABRECTA, but the data compiled for this report do not list its original approved indication." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-capmatinib-1 -->
 
 ## Quick Overview
 
@@ -133,6 +139,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-10-31 | Removed: "The drug's only US license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data from DrugBank are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tabrecta (capmatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d) |
+| 2026-12-01 | “marketed in the US as TABRECTA” → US brand name TABRECTA | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

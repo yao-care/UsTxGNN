@@ -128,7 +128,13 @@ Primidone is metabolized to phenobarbital, an enzyme inducer, which likely expla
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN score for trigeminal nerve neoplasm is very high, but there are no clinical trials, no literature, and no plausible mechanism for antitumor activity. The prediction is model output only (L5). The drug is marketed in the US, with 8 valid licenses, and label safety data is missing.
+The TxGNN score for trigeminal nerve neoplasm is very high, but there are no clinical trials, no literature, and no plausible mechanism for antitumor activity. The prediction is model output only (L5). Label safety data is missing.
+
+<!-- review:begin us-lic-20261201s-primidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the US, with 8 valid licenses, and label safety data is missing." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-primidone-1 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data (e.g., from DrugBank) and any biological rationale linking primidone to trigeminal nerve tumours
@@ -146,6 +152,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "Three more cancelled ANDAs (083551, 218366, 084903) are not shown. All 8 authorizations in the data compiled for this report are cancelled, " | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mysoline (primidone) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af593171-dabb-4ea3-b44c-89ed457b2c46) |
+| 2026-12-01 | “marketed, 8 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

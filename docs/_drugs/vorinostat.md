@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Vorinostat is an oral histone deacetylase (HDAC) inhibitor that is currently marketed in the United States.
+Vorinostat is an oral histone deacetylase (HDAC) inhibitor (US brand name Zolinza).
 The TxGNN model predicts it may be effective for **primary cutaneous B-cell lymphoma**, with a score of 0.9921.
 Four early-phase clinical trials and one preclinical publication are linked to this prediction, but **none studies this disease directly**.
+
+<!-- review:begin us-lic-20261201s-vorinostat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Vorinostat is an oral histone deacetylase (HDAC) inhibitor that is currently marketed in the United States." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-vorinostat-1 -->
 
 ## Quick Overview
 
@@ -127,11 +133,12 @@ No trial or publication in the compiled data studies vorinostat in primary cutan
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zolinza (vorinostat) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd86ee78-2781-468b-930c-3c4677bcc092) |
+| 2026-12-01 | “currently marketed in the United States” → US brand name Zolinza | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

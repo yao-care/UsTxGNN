@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Mercuric iodide is an inorganic mercury salt. The only U.S. record is a cancelled homeopathic pellet product, and no approved indication is documented.
+Mercuric iodide is an inorganic mercury salt. Its U.S. records in the data compiled for this report include homeopathic pellet products, and no approved indication is documented.
 The TxGNN model predicts it may be effective for **ventricular tachycardia**, but there are **0 clinical trials** and **0 publications** supporting this prediction.
 It is a purely computational result, and mercury compounds are known to be cardiotoxic.
+
+<!-- review:begin us-lic-20261201s-mercuric_iodide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only U.S. record is a cancelled homeopathic pellet product, and no approved indication is documented." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-mercuric_iodide-1 -->
 
 ## Quick Overview
 
@@ -110,7 +116,13 @@ Please refer to the package insert for other safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction is computational only (L5), with no clinical trials or publications. There is no documented mechanism, the only U.S. license is cancelled, and mercury's known cardiotoxicity argues against use in arrhythmia. The risk-benefit profile is unfavorable.
+The prediction is computational only (L5), with no clinical trials or publications. There is no documented mechanism, and mercury's known cardiotoxicity argues against use in arrhythmia. The risk-benefit profile is unfavorable.
+
+<!-- review:begin us-lic-20261201s-mercuric_iodide-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There is no documented mechanism, the only U.S. license is cancelled, and mercury's known cardiotoxicity argues against use in arrhythmia." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-mercuric_iodide-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data (for example, from DrugBank)
@@ -118,6 +130,20 @@ The prediction is computational only (L5), with no clinical trials or publicatio
 - Preclinical evidence that the compound has any antiarrhythmic effect at non-toxic exposure
 - Route and formulation compatibility assessment, which is currently pending
 - Independent literature review confirming a plausible biological link before any further investment
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “only record, cancelled” → records include homeopathic pellets | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

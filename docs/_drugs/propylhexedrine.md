@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Propylhexedrine is a volatile sympathomimetic amine that was marketed as an inhalant (BENZEDREX); its only U.S. license on record is now cancelled.
+Propylhexedrine is a volatile sympathomimetic amine used as an inhalant (BENZEDREX).
 The TxGNN model predicts it may be effective for **attention deficit-hyperactivity disorder (ADHD)**, but **0 clinical trials** and **0 publications** currently support this direction, so the prediction rests on model output alone.
+
+<!-- review:begin us-lic-20261201s-propylhexedrine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Propylhexedrine is a volatile sympathomimetic amine that was marketed as an inhalant (BENZEDREX); its only U.S. license on record is now cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-propylhexedrine-1 -->
 
 ## Quick Overview
 
@@ -111,7 +117,13 @@ Please refer to the package insert for the full safety information, including wa
 **Decision: Hold**
 
 **Rationale:**
-The predictions rest only on model scores. There are no clinical trials or publications, no mechanism of action data, and the only U.S. license is cancelled. The ADHD link is plausible only through structural similarity to amphetamine, and the other predictions are mostly implausible or pharmacologically contradicted.
+The predictions rest only on model scores. There are no clinical trials or publications and no mechanism of action data. The ADHD link is plausible only through structural similarity to amphetamine, and the other predictions are mostly implausible or pharmacologically contradicted.
+
+<!-- review:begin us-lic-20261201s-propylhexedrine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are no clinical trials or publications, no mechanism of action data, and the only U.S. license is cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-propylhexedrine-2 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (a blocking gap for safety screening)
@@ -129,6 +141,8 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "1 of 1 licenses is valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “only license now cancelled” → inhalant (BENZEDREX) | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

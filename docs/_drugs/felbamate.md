@@ -130,15 +130,27 @@ Package insert warnings and contraindications were not available for this report
 **Decision: Hold**
 
 **Rationale:**
-- Trigeminal neuralgia is mechanistically plausible, but the only direct clinical evidence is a single 1995 case report, and no trials are registered. Safer, established alternatives (carbamazepine, oxcarbazepine, lamotrigine) exist, while felbamate's risks of aplastic anemia and hepatic failure make its risk-benefit profile unfavorable. Felbamate is marketed in the US, with 8 valid licenses.
+- Trigeminal neuralgia is mechanistically plausible, but the only direct clinical evidence is a single 1995 case report, and no trials are registered. Safer, established alternatives (carbamazepine, oxcarbazepine, lamotrigine) exist, while felbamate's risks of aplastic anemia and hepatic failure make its risk-benefit profile unfavorable.
 - Trigeminal nerve neoplasm has a very high model score but no evidence and no plausible antitumour mechanism, so it should not be pursued.
+
+<!-- review:begin us-lic-20261201s-felbamate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "make its risk-benefit profile unfavorable. Felbamate is marketed in the US, with 8 valid licenses." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-felbamate-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (a blocking gap for safety screening)
 - Detailed mechanism-of-action data
 - Controlled clinical data in trigeminal neuralgia, ideally comparing felbamate with carbamazepine or oxcarbazepine
 - A risk-benefit justification, such as use only in patients refractory to standard therapy, with a hematologic and liver monitoring plan
-- Clarification of the regulatory and commercial status, since felbamate is marketed in the US with 8 valid licenses
+- Clarification of the regulatory and commercial status (current status shown in the Quick Overview and in the table under US Market Information)
+
+<!-- review:begin us-lic-20261201s-felbamate-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of the regulatory and commercial status, since felbamate is marketed in the US with 8 valid licenses" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-felbamate-2 -->
 
 <!-- review:begin log -->
 
@@ -150,6 +162,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "Eight authorizations are on record in total, and all are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Felbatol (felbamate) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f522701-397a-11de-8a39-0800200c9a66) |
+| 2026-12-01 | “marketed with 8 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed with 8 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

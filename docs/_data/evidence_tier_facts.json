@@ -205,8 +205,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"given the cancelled NDA\"",
+    "r": 4,
+    "rs": "“was marketed in the US as an injectable” → injectable, US brand name Beleodaq",
     "x": 0
    },
    {
@@ -271,8 +271,8 @@
     "i": "Ewing sarcoma",
     "lt": 13,
     "lv": 13,
-    "r": 4,
-    "rs": "Corrected: \"all eight licenses are listed as valid in the data compiled for this report.\"",
+    "r": 5,
+    "rs": "“all licenses valid” → pointer",
     "x": 0
    },
    {
@@ -469,8 +469,8 @@
     "i": "seborrheic dermatitis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for pimecrolimus are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“3 of 3 valid” → removed; 'not a straightforward Go' kept",
     "x": 0
    },
    {
@@ -603,7 +603,7 @@
   "with_current": 79,
   "none_current": 3,
   "without_data": 9,
-  "with_reviews": 87,
+  "with_reviews": 89,
   "rows": [
    {
     "t": "Abatacept",
@@ -612,8 +612,8 @@
     "i": "ankylosing spondylitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“already marketed in the United States” → US brand name Orencia",
     "x": 0
    },
    {
@@ -931,8 +931,8 @@
     "i": "restless legs syndrome",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"Clarification of the regulatory pathway, given that the only US license is cancelled\"",
+    "r": 3,
+    "rs": "“cancelled only” → removed",
     "x": 0
    },
    {
@@ -953,8 +953,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"However, no clinical trials are registered, the evidence is largely indirect, and the only US…",
+    "r": 2,
+    "rs": "“licence cancelled” → premise removed",
     "x": 0
    },
    {
@@ -986,8 +986,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"ll three US licenses are valid, a\"",
+    "r": 3,
+    "rs": "“marketed in injectable, liquid and other forms” → FDA data include these forms",
     "x": 0
    },
    {
@@ -1129,8 +1129,8 @@
     "i": "hepatic porphyria",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"One further authorization, ANDA220132 (Dr. Reddy's, coated tablet), is also cancelled\"",
+    "r": 4,
+    "rs": "“marketed with all six valid” → removed",
     "x": 0
    },
    {
@@ -1173,8 +1173,8 @@
     "i": "chronic hepatitis C virus infection",
     "lt": 20,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "“marketed, 10 valid” → pointer",
     "x": 0
    },
    {
@@ -1327,8 +1327,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 0,
-    "r": 2,
-    "rs": "Removed: \"(marketed in the US as Cesamet) that is known as an antiemetic\"",
+    "r": 4,
+    "rs": "“(cancelled license)” → removed",
     "x": 0
    },
    {
@@ -1382,8 +1382,8 @@
     "i": "ischemic disease",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 3,
+    "rs": "“cancelled injection license” → injection products",
     "x": 0
    },
    {
@@ -1404,8 +1404,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"The only US authorization is cancelled, and package insert safety data are missing, which blocks…",
+    "r": 2,
+    "rs": "“only authorization, cancelled” → entries include liquid products",
     "x": 0
    },
    {
@@ -1470,8 +1470,8 @@
     "i": "methemoglobinemia",
     "lt": 17,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“licences all cancelled” → removed",
     "x": 0
    },
    {
@@ -1514,8 +1514,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"The only US license is cancelled, and the safety label data needed for screening is missing\"",
+    "r": 2,
+    "rs": "“only listing, cancelled” → listings include liquid products",
     "x": 0
    },
    {
@@ -1547,8 +1547,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "“only record cancelled” → premise removed",
     "x": 0
    },
    {
@@ -1638,7 +1638,7 @@
   "with_current": 712,
   "none_current": 17,
   "without_data": 48,
-  "with_reviews": 757,
+  "with_reviews": 767,
   "rows": [
    {
     "t": "Ibuprofen",
@@ -2384,8 +2384,8 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 43,
     "lv": 27,
-    "r": 2,
-    "rs": "Removed: \"The data compiled for this report list 12 US licences, and the list may be partial.\"",
+    "r": 3,
+    "rs": "“all generic single-ingredient” → pointer",
     "x": 0
    },
    {
@@ -2956,8 +2956,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 59,
     "lv": 21,
-    "r": 3,
-    "rs": "Removed: \"Six further cancelled ANDAs exist (tablets, film-coated tablets and an injection) from other…",
+    "r": 4,
+    "rs": "“11 valid” → removed",
     "x": 0
    },
    {
@@ -3748,8 +3748,8 @@
     "i": "atypical coarctation of aorta",
     "lt": 14,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 4,
+    "rs": "“marketed, 13 valid” → removed",
     "x": 0
    },
    {
@@ -3759,8 +3759,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 13,
     "lv": 13,
-    "r": 4,
-    "rs": "Removed: \"and all 10 of 10 authorizations are valid\"",
+    "r": 5,
+    "rs": "“all 10 of 10 valid” → pointer",
     "x": 0
    },
    {
@@ -3990,8 +3990,8 @@
     "i": "anaphylaxis",
     "lt": 14,
     "lv": 12,
-    "r": 4,
-    "rs": "Removed: \"The remaining seven ANDAs (International Medication Systems, Hikma, Baxter, Gland Pharma, Accord…",
+    "r": 5,
+    "rs": "“12 valid” → pointer",
     "x": 0
    },
    {
@@ -4012,8 +4012,8 @@
     "i": "hypermobility of coccyx",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“at least 4 records, all currently valid” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -4045,8 +4045,8 @@
     "i": "Prinzmetal angina",
     "lt": 20,
     "lv": 11,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 4,
+    "rs": "“marketed, 11 valid” → removed",
     "x": 0
    },
    {
@@ -4122,8 +4122,8 @@
     "i": "cauda equina neoplasm",
     "lt": 18,
     "lv": 11,
-    "r": 2,
-    "rs": "Corrected: \"All are single-ingredient oral capsules.\"",
+    "r": 3,
+    "rs": "“at least 6 approvals; nearly all single-ingredient capsules” → most are capsules; IV powder",
     "x": 0
    },
    {
@@ -4650,8 +4650,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 9,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"Eight authorizations are on record in total, and all are cancelled\"",
+    "r": 4,
+    "rs": "“marketed with 8 valid” → pointer",
     "x": 0
    },
    {
@@ -4727,8 +4727,8 @@
     "i": "autoimmune oophoritis",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"The compiled data lists 8 authorizations in total, all with cancelled status\"",
+    "r": 3,
+    "rs": "“marketed with 8 valid” → pointer",
     "x": 0
    },
    {
@@ -4760,8 +4760,8 @@
     "i": "bronchitis",
     "lt": 8,
     "lv": 8,
-    "r": 4,
-    "rs": "Corrected: \"All 10 US authorizations are listed as valid,\"",
+    "r": 5,
+    "rs": "“all valid, marketed” → pointer",
     "x": 0
    },
    {
@@ -4826,8 +4826,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 12,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"Three more cancelled ANDAs (083551, 218366, 084903) are not shown. All 8 authorizations in the data…",
+    "r": 3,
+    "rs": "“marketed, 8 valid” → removed",
     "x": 0
    },
    {
@@ -5079,8 +5079,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 24,
     "lv": 7,
-    "r": 3,
-    "rs": "Removed: \"Two further cancelled authorizations are not shown: ANDA206136 (Proficient Rx) and ANDA074118…",
+    "r": 4,
+    "rs": "“marketed, 7 valid” → removed",
     "x": 0
    },
    {
@@ -5167,8 +5167,8 @@
     "i": "renal tubular acidosis",
     "lt": 9,
     "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"All 7 licenses are valid\"",
+    "r": 3,
+    "rs": "“7 valid” → pointer",
     "x": 0
    },
    {
@@ -5387,8 +5387,8 @@
     "i": "primary release disorder of platelets",
     "lt": 6,
     "lv": 6,
-    "r": 3,
-    "rs": "Removed: \"Clarification of the cancelled status of all six US licenses and their approved indication text\"",
+    "r": 4,
+    "rs": "“all six valid” → pointer",
     "x": 0
    },
    {
@@ -5398,8 +5398,8 @@
     "i": "bone Paget disease",
     "lt": 8,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"One further license (ANDA218005, Laurus Labs, capsule) is also cancelled. All six licenses are for…",
+    "r": 4,
+    "rs": "“marketed, 6 valid” → removed",
     "x": 0
    },
    {
@@ -5420,8 +5420,8 @@
     "i": "autoimmune oophoritis",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"One additional cancelled license (BLA761109, LYUMJEV, injection solution, A-S Medication Solutions)…",
+    "r": 3,
+    "rs": "“marketed, 6 valid” → removed",
     "x": 0
    },
    {
@@ -5497,8 +5497,8 @@
     "i": "homozygous familial hypercholesterolemia",
     "lt": 9,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“4 of 4 valid” → removed",
     "x": 0
    },
    {
@@ -5508,8 +5508,8 @@
     "i": "renal tubular acidosis",
     "lt": 7,
     "lv": 6,
-    "r": 1,
-    "rs": "Removed: \"A sixth entry, ANDA212390 (Nitisinone, Analog Pharma, capsule), is also cancelled\"",
+    "r": 3,
+    "rs": "“six valid” → removed",
     "x": 0
    },
    {
@@ -5530,8 +5530,8 @@
     "i": "Prinzmetal angina",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"One further authorization (ANDA214382, Lannett Company, Inc.) is also valid.\"",
+    "r": 5,
+    "rs": "“all 6 valid” → pointer",
     "x": 0
    },
    {
@@ -5728,8 +5728,8 @@
     "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“all five valid” → removed",
     "x": 0
    },
    {
@@ -5948,8 +5948,8 @@
     "i": "bilateral parasagittal parieto-occipital polymicrogyria",
     "lt": 5,
     "lv": 5,
-    "r": 2,
-    "rs": "Removed: \"of the cancelled US authorizations\"",
+    "r": 4,
+    "rs": "“all currently valid” → removed",
     "x": 0
    },
    {
@@ -5959,8 +5959,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 16,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“5 valid” → pointer",
     "x": 0
    },
    {
@@ -6124,8 +6124,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Removed: \"Confirmation of why the US licenses were cancelled (commercial or safety reasons)\"",
+    "r": 3,
+    "rs": "“all four valid” → removed",
     "x": 0
    },
    {
@@ -6135,8 +6135,8 @@
     "i": "post-infectious neuralgia",
     "lt": 9,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“4 currently valid” → pointer",
     "x": 0
    },
    {
@@ -6212,8 +6212,8 @@
     "i": "migraine disorder",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "“4 of 4 valid” → removed",
     "x": 0
    },
    {
@@ -6234,8 +6234,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "“all four valid” → removed",
     "x": 0
    },
    {
@@ -6355,8 +6355,8 @@
     "i": "pulmonary hypertension",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Removed: \"and the reasons for the NDA cancellations\"",
+    "r": 3,
+    "rs": "“marketed, all three NDAs valid” → removed; missing safety data kept",
     "x": 0
    },
    {
@@ -6399,8 +6399,8 @@
     "i": "endothrix infectious disease",
     "lt": 5,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“cream and gel, all single-ingredient” → FDA data include topical creams",
     "x": 0
    },
    {
@@ -6432,8 +6432,8 @@
     "i": "atopic eczema",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not otherwise available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“both single-ingredient from Covis” → removed",
     "x": 0
    },
    {
@@ -6487,8 +6487,8 @@
     "i": "hypervitaminosis",
     "lt": 16,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“marketed with 3 valid licenses” → removed",
     "x": 4
    },
    {
@@ -6597,8 +6597,8 @@
     "i": "non-syndromic esophageal malformation",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available for ferumoxytol in the data compiled for this…",
+    "r": 2,
+    "rs": "“all three valid” → pointer",
     "x": 5
    },
    {
@@ -6729,8 +6729,8 @@
     "i": "infectious otitis media",
     "lt": 4,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“3 valid of 3” → removed",
     "x": 0
    },
    {
@@ -6751,8 +6751,8 @@
     "i": "uterine corpus perivascular epithelioid cell tumor",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“all three valid” → removed",
     "x": 0
    },
    {
@@ -7411,8 +7411,8 @@
     "i": "has no evidence.",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Removed: \"of the cancelled US licenses\"",
+    "r": 3,
+    "rs": "“2 of 2 valid” → removed",
     "x": 0
    },
    {
@@ -7488,8 +7488,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“marketed, 2 of 2 valid” → removed",
     "x": 0
    },
    {
@@ -7554,8 +7554,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“marketed, 2 valid” → removed",
     "x": 0
    },
    {
@@ -7620,8 +7620,8 @@
     "i": "non-syndromic esophageal malformation",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only US license is cancelled, and warnings and contraindications are not available\"",
+    "r": 3,
+    "rs": "“marketed in the US as Tymlos” → US brand name Tymlos",
     "x": 0
    },
    {
@@ -7631,8 +7631,8 @@
     "i": "Ureaplasma urethritis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Clarification of the regulatory and supply pathway, given that the only US product is cancelled\"",
+    "r": 4,
+    "rs": "“marketed, the one license is valid” → holder kept; status in Quick Overview and table",
     "x": 0
    },
    {
@@ -7664,8 +7664,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The US marketing authorisation is also cancelled\"",
+    "r": 3,
+    "rs": "“was marketed in the US as a topical gel (Panretin)” → topical gel, US brand name Panretin",
     "x": 0
    },
    {
@@ -7686,8 +7686,8 @@
     "i": "nasal cavity disease",
     "lt": 5,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"The list may be partial, and all three are single-ingredient products.\"",
+    "r": 3,
+    "rs": "“marketed products are smelling salts” → injectables and homeopathic pellets",
     "x": 0
    },
    {
@@ -7697,8 +7697,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The available record lists one authorization, and it is marked as cancelled in the licence details…",
+    "r": 3,
+    "rs": "“marketed in the United States as an injectable solution” → injectable solution, US brand name Kineret",
     "x": 0
    },
    {
@@ -7752,8 +7752,8 @@
     "i": "thrombocytopenia due to immune destruction",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"since the data list the BLA as cancelled while pharmacology data describe approved uses\"",
+    "r": 3,
+    "rs": "“marketed in the US for” → US labeled uses include … (Fasenra)",
     "x": 0
    },
    {
@@ -7851,8 +7851,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Confirm the current regulatory and supply status, since the only license is cancelled\"",
+    "r": 4,
+    "rs": "“marketed in the US as Asparlas” → US brand name Asparlas",
     "x": 0
    },
    {
@@ -7862,8 +7862,8 @@
     "i": "renal tubular acidosis",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“one licence; marketed” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -7895,8 +7895,8 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The drug's only US license is cancelled\"",
+    "r": 3,
+    "rs": "“marketed in the US as TABRECTA” → US brand name TABRECTA",
     "x": 0
    },
    {
@@ -7906,8 +7906,8 @@
     "i": "gallbladder adenosquamous carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“license currently valid” → pointer",
     "x": 0
    },
    {
@@ -7928,8 +7928,8 @@
     "i": "hypermobility of coccyx",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“marketed in the US as an injectable biologic” → injectable biologic, US brand name Cimzia",
     "x": 0
    },
    {
@@ -7961,8 +7961,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for conestat alfa is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“marketed in the United States” → injectable biologic, US brand name Ruconest",
     "x": 0
    },
    {
@@ -7994,8 +7994,8 @@
     "i": "homozygous familial hypercholesterolemia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Clarification of the cancelled NDA status\"",
+    "r": 4,
+    "rs": "“marketed under the brand name NUBEQA” → US brand name NUBEQA",
     "x": 0
    },
    {
@@ -8071,8 +8071,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"Confirmation of current US availability, since the only license (BLA125277) is cancelled\"",
+    "r": 3,
+    "rs": "“Marketed, 1 valid licence” → pointer",
     "x": 5
    },
    {
@@ -8148,8 +8148,8 @@
     "i": "leprosy",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"he US license record is cancelled, and t\"",
+    "r": 3,
+    "rs": "“marketed as PADCEV” → US brand name PADCEV",
     "x": 0
    },
    {
@@ -8236,8 +8236,8 @@
     "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for ferric maltol are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“one valid licence” → capsule kept; pointer",
     "x": 0
    },
    {
@@ -8280,8 +8280,8 @@
     "i": "rheumatoid arthritis",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"and the license is cancelled\"",
+    "r": 3,
+    "rs": "“marketed in the US as OMNISCAN” → US brand name OMNISCAN",
     "x": 0
    },
    {
@@ -8324,8 +8324,8 @@
     "i": "diabetic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The drug is also an intravenously given enzyme unlikely to reach the lens or retina, and its only…",
+    "r": 3,
+    "rs": "“marketed as Voraxaze” → US brand name Voraxaze",
     "x": 0
    },
    {
@@ -8434,8 +8434,8 @@
     "i": "potassium deficiency disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“marketed, 1 of 1 valid” → removed",
     "x": 0
    },
    {
@@ -8456,8 +8456,8 @@
     "i": "heart disease",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"the US licenses are cancelled and\"",
+    "r": 3,
+    "rs": "“marketed in the US as Actimmune” → US brand name Actimmune",
     "x": 0
    },
    {
@@ -8500,8 +8500,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“one valid licence, marketed” → pointer",
     "x": 0
    },
    {
@@ -8544,8 +8544,8 @@
     "i": "leprosy",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"he US license is also cancelled, and t\"",
+    "r": 3,
+    "rs": "“marketed in the US as Zokinvy” → US brand name Zokinvy",
     "x": 0
    },
    {
@@ -8566,8 +8566,8 @@
     "i": "endothrix infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only US authorization is cancelled, and label safety information is missing, so the case is not…",
+    "r": 3,
+    "rs": "“Marketed, 1 valid licence” → pointer",
     "x": 0
    },
    {
@@ -8588,8 +8588,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Clarification of the cancelled license status\"",
+    "r": 4,
+    "rs": "“marketed in the US as ZEPZELCA” → US brand name ZEPZELCA",
     "x": 0
    },
    {
@@ -8610,8 +8610,8 @@
     "i": "irritable bowel syndrome",
     "lt": 4,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only US license is cancelled, and mafenide is a topical product with notable tissue toxicity…",
+    "r": 3,
+    "rs": "“only a topical cream marketed” → topical cream and solution in FDA data",
     "x": 0
    },
    {
@@ -8632,8 +8632,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, which limits how…",
+    "r": 2,
+    "rs": "“from MacroGenics, licence valid” → single-ingredient biologic; pointer",
     "x": 1
    },
    {
@@ -8676,8 +8676,8 @@
     "i": "relapsing-remitting multiple sclerosis",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The supporting literature is mostly old combination-regimen studies, no clinical trials are…",
+    "r": 5,
+    "rs": "“only marketed product is a gel” → gel and injection in FDA data",
     "x": 0
    },
    {
@@ -8687,8 +8687,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"given the cancelled license\"",
+    "r": 4,
+    "rs": "“marketed as Mircera” → US brand name Mircera",
     "x": 0
    },
    {
@@ -8775,8 +8775,8 @@
     "i": "vulvitis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The only license is cancelled, and it covers an ophthalmic product, not a vaginal one\"",
+    "r": 4,
+    "rs": "“one licence, valid” → pointer",
     "x": 0
    },
    {
@@ -8885,8 +8885,8 @@
     "i": "diabetic retinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"Clarification of the regulatory status of the cancelled BLA and its approved indication text\"",
+    "r": 4,
+    "rs": "“marketed, 1 of 1 valid” → removed",
     "x": 0
    },
    {
@@ -8896,8 +8896,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Review of the cancelled NDA status and its implications for any development path\"",
+    "r": 4,
+    "rs": "“marketed in the US as PEMAZYRE tablets” → tablets, US brand name PEMAZYRE",
     "x": 0
    },
    {
@@ -8940,8 +8940,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"the cancelled NDA status and\"",
+    "r": 4,
+    "rs": "“marketed in the US as Trulance” → US brand name Trulance",
     "x": 0
    },
    {
@@ -8951,8 +8951,8 @@
     "i": "HER2 positive breast carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"The US license is also listed as cancelled, and p\"",
+    "r": 2,
+    "rs": "“marketed in the US as POLIVY” → US brand name POLIVY",
     "x": 0
    },
    {
@@ -9127,8 +9127,8 @@
     "i": "Scheie syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "“one licence valid, marketed” → injectable and holder kept; pointer",
     "x": 0
    },
    {
@@ -9138,8 +9138,8 @@
     "i": "alopecia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"and a review of the cancelled license's history\"",
+    "r": 3,
+    "rs": "“marketed as an allergenic extract” → appears in the FDA data as one",
     "x": 1
    },
    {
@@ -9160,8 +9160,8 @@
     "i": "open-angle glaucoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"The only US license is cancelled, and label safety information is missing, so the candidate cannot…",
+    "r": 2,
+    "rs": "“marketed in the US as ChiRhoStim” → injectable, US brand name ChiRhoStim",
     "x": 10
    },
    {
@@ -9248,8 +9248,8 @@
     "i": "glottis squamous cell carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“1 of 1 valid” → pointer",
     "x": 0
    },
    {
@@ -9259,8 +9259,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"the cancelled US market status and\"",
+    "r": 4,
+    "rs": "“was marketed as Xermelo” → US brand name Xermelo",
     "x": 0
    },
    {
@@ -9303,8 +9303,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"of the cancelled BLA and its original approved indication\"",
+    "r": 3,
+    "rs": "“marketed, 1 of 1 valid” → removed",
     "x": 0
    },
    {
@@ -9314,8 +9314,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"and of the regulatory implications of the cancelled license status\"",
+    "r": 4,
+    "rs": "“marketed in the US as ILUMYA” → US brand name ILUMYA",
     "x": 0
    },
    {
@@ -9336,8 +9336,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"and the reason the US license is recorded as cancelled\"",
+    "r": 3,
+    "rs": "“marketed in the US as Enhertu” → US brand name Enhertu",
     "x": 0
    },
    {
@@ -9369,8 +9369,8 @@
     "i": "tetanic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"he US license is also cancelled, and t\"",
+    "r": 3,
+    "rs": "“was marketed as DOJOLVI” → US brand name DOJOLVI",
     "x": 0
    },
    {
@@ -9413,8 +9413,8 @@
     "i": "faciodigitogenital syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"given that the licence record shows \"cancelled\" while the literature describes it as FDA-approved\"",
+    "r": 4,
+    "rs": "“marketed as an extended-release product” → extended-release product (Qelbree) labeled for ADHD",
     "x": 0
    },
    {
@@ -9446,8 +9446,8 @@
     "i": "primary cutaneous B-cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“currently marketed in the United States” → US brand name Zolinza",
     "x": 0
    },
    {
@@ -9523,8 +9523,8 @@
     "i": "acrodermatitis chronica atrophicans",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"Both listed licences are single-ingredient products.\"",
+    "r": 2,
+    "rs": "“at least 2 records; status cancelled” → pointer to Quick Overview and table",
     "x": 0
    },
    {
@@ -9589,8 +9589,8 @@
     "i": "heart disease",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“license cancelled” → removed; missing warning data kept",
     "x": 10
    },
    {
@@ -9611,8 +9611,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 2,
-    "rs": "Corrected: \"The only authorization is a single-ingredient product (manufacturer: Professional Complementary…",
+    "r": 5,
+    "rs": "“no current authorization” → removed",
     "x": 0
    },
    {
@@ -9622,8 +9622,8 @@
     "i": "recalcitrant atopic dermatitis",
     "lt": 8,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"The only US license is cancelled, and label safety data is missing\"",
+    "r": 2,
+    "rs": "“given cancelled status” → premise removed",
     "x": 0
    },
    {
@@ -9633,8 +9633,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "“only license cancelled” → removed",
     "x": 8
    },
    {
@@ -9655,8 +9655,8 @@
     "i": "zinc, elevated plasma",
     "lt": 5,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "“given cancelled status” → premise removed",
     "x": 0
    },
    {
@@ -9688,8 +9688,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "“only record valid, marketed” → records carry no indication text",
     "x": 0
    },
    {
@@ -9710,8 +9710,8 @@
     "i": "gastroduodenitis",
     "lt": 0,
     "lv": 0,
-    "r": 2,
-    "rs": "Corrected: \"the only US authorization on record is cancelled,\"",
+    "r": 4,
+    "rs": "“no FDA-approved application” → removed",
     "x": 0
    },
    {
@@ -9732,8 +9732,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "\"The data compiled for this report do not include a formal mechanism-of-action entry, so this description…",
+    "r": 2,
+    "rs": "“only authorization cancelled” → availability uncertain; pointer",
     "x": 0
    },
    {
@@ -9754,8 +9754,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"The only US license is cancelled, so there is no current regulatory support, and safety and…",
+    "r": 2,
+    "rs": "“behind the cancelled license” → premise removed",
     "x": 1
    },
    {
@@ -9776,8 +9776,8 @@
     "i": "ventricular tachycardia",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "“only license cancelled” → removed",
     "x": 10
    },
    {
@@ -9798,8 +9798,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 4,
+    "rs": "“cancelled status” → US status",
     "x": 4
    },
    {
@@ -9820,8 +9820,8 @@
     "i": "leprosy",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“cancelled authorizations for topical liquids and patches” → US entries are topical/rectal products",
     "x": 0
    },
    {
@@ -9853,8 +9853,8 @@
     "i": "acne (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "“only product cancelled” → removed",
     "x": 2
    },
    {
@@ -9864,8 +9864,8 @@
     "i": "gonococcal urethritis",
     "lt": 1,
     "lv": 0,
-    "r": 2,
-    "rs": "Removed: \"The drug i curre t marketed in the (1 v lid e ce\"",
+    "r": 4,
+    "rs": "“given cancelled status” → given current status (pointer)",
     "x": 7
    },
    {
@@ -9897,8 +9897,8 @@
     "i": "gastroduodenitis",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "“cancelled market status” → US regulatory status",
     "x": 0
    },
    {
@@ -9952,8 +9952,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"1 of 1 licenses is valid\"",
+    "r": 3,
+    "rs": "“only license cancelled” → removed",
     "x": 9
    },
    {
@@ -9963,8 +9963,8 @@
     "i": "primary hereditary glaucoma",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "“license cancelled” → removed",
     "x": 7
    },
    {
@@ -9996,8 +9996,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 3,
+    "rs": "“given cancelled license” → premise removed",
     "x": 0
    },
    {
@@ -10073,8 +10073,8 @@
     "i": "relapsing-remitting multiple sclerosis",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“license cancelled” → removed",
     "x": 0
    },
    {
@@ -10095,8 +10095,8 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 5,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report, so this description…",
+    "r": 3,
+    "rs": "“neither valid” → pointer",
     "x": 0
    },
    {
@@ -10106,8 +10106,8 @@
     "i": "nasal cavity disease",
     "lt": 14,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“only cream and liquid, now cancelled” → pointer",
     "x": 0
    },
    {
@@ -10117,8 +10117,8 @@
     "i": "exostosis",
     "lt": 0,
     "lv": 0,
-    "r": 2,
-    "rs": "Removed: \"with 3 valid licenses\"",
+    "r": 3,
+    "rs": "“why the licenses were cancelled” → US regulatory status",
     "x": 0
    },
    {
@@ -10161,8 +10161,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Removed: \"The only US authorization is cancelled and has no recorded indication\"",
+    "r": 2,
+    "rs": "“only authorization, cancelled” → entries include liquid products",
     "x": 0
    },
    {
@@ -10172,8 +10172,8 @@
     "i": "hereditary thrombocytopenia with normal platelets",
     "lt": 2,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“both cancelled, none marketed” → current status (pointer) bears on feasibility",
     "x": 0
    },
    {

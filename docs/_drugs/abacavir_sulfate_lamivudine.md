@@ -96,11 +96,11 @@ Currently no related literature available via the TxGNN pipeline for this candid
 
 ## Taiwan Market Information
 
-No license records exist.
+The current FDA application and NDC listing status is shown in the Quick Overview.
 
 <!-- review:begin us-lic-20261105-abacavir_sulfate_lamivudine-3 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "This combination is **not registered** in the Taiwan TFDA database. No license records exist." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "This combination is **not registered** in the Taiwan TFDA database. No license records exist." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-abacavir_sulfate_lamivudine-3 -->
 
@@ -159,7 +159,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "**this drug combination is not registered in the Taiwan TFDA database**, and" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "**No Taiwan TFDA registration**: TFDA query returned 0 results (query ID 1), meaning this combination is not approved or registered in Taiwa" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-05 | Removed: "This combination is **not registered** in the Taiwan TFDA database" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "This combination is **not registered** in the Taiwan TFDA database" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "and the absence of Taiwan TFDA registration data" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "**Confirm Taiwan regulatory status**: Verify whether any generics or branded combinations are pending TFDA registration" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 

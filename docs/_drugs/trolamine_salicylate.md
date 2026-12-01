@@ -127,8 +127,14 @@ The top prediction (exostosis) rests only on a score from the TxGNN model (deep 
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
 - Mechanism of action data, for example from DrugBank
 - A literature and trial search for topical salicylates and NSAIDs in tendinopathy and inflammatory arthritis, as the more plausible alternatives
-- Confirmation of the original approved indications and a review of why the licenses were cancelled
+- Confirmation of the original approved indications and a review of the US regulatory status
 - Route compatibility assessment between the available topical forms and the intended use
+
+<!-- review:begin us-lic-20261201s-trolamine_salicylate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of the original approved indications and a review of why the licenses were cancelled" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-trolamine_salicylate-1 -->
 
 <!-- review:begin log -->
 
@@ -140,6 +146,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "All three licenses are single-ingredient products and all are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "with 3 valid licenses" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “why the licenses were cancelled” → US regulatory status | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

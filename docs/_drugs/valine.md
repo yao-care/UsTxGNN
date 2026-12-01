@@ -38,8 +38,14 @@ Evidence Level: **L4** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Valine is a branched-chain amino acid. The data compiled for this report list no approved indication for it, and its only U.S. record is a cancelled liquid product.
+Valine is a branched-chain amino acid. The data compiled for this report list no approved indication for it, and its U.S. records include liquid products.
 The TxGNN model predicts it may be useful for **sclerosing cholangitis**, but there are **0 clinical trials** and only **2 loosely related publications** (a cohort study and a Mendelian randomization study), and neither tests valine as a treatment.
+
+<!-- review:begin us-lic-20261201s-valine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and its only U.S. record is a cancelled liquid product." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-valine-1 -->
 
 ---
 
@@ -117,7 +123,13 @@ The prediction rests on a high model score and indirect metabolic associations o
 - Mechanism of action data (for example from DrugBank) and a hypothesis for why valine would affect cholestatic liver disease
 - Package insert warnings and contraindications to allow a safety screen
 - Preclinical or early interventional evidence showing benefit in sclerosing cholangitis models or patients
-- Clarification of the regulatory status and intended formulation, since the only U.S. record is cancelled
+- Clarification of the regulatory status and intended formulation
+
+<!-- review:begin us-lic-20261201s-valine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of the regulatory status and intended formulation, since the only U.S. record is cancelled" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-valine-2 -->
 
 ---
 
@@ -128,6 +140,20 @@ The other top predictions do not change the decision.
 - **Hyperthyroidism:** Observational links exist between BCAA levels and thyroid function. Most retrieved papers concern TSH receptor mutations and appear to be keyword matches on valine in mutation names. Evidence level L4, Hold.
 - **Angle-closure glaucoma, aqueous misdirection, traumatic glaucoma, neovascular glaucoma, glaucomatous optic disc atrophy, obsolete bundle branch block:** Prediction only, with no relevant evidence (L5, Hold).
 - **Resistance to thyroid hormone (THRB mutation) and hyperthyroxinemia:** The papers are genetic reports where valine appears only in mutation nomenclature. They give no therapeutic evidence (L5, Hold).
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “only record, cancelled” → records include liquid products | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only record cancelled” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

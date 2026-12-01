@@ -41,8 +41,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This candidate is a nine-ingredient mixture — Aconitum napellus, Arabica coffee bean, Arsenic trioxide, Magnesium, Oyster shell calcium carbonate, Pulsatilla vulgaris, Sepia officinalis, Strychnos nux-vomica seed, and Sulfur — whose ingredient profile is characteristic of a **homeopathic combination product**.
-The TxGNN model returned **no predicted new indications** for this candidate string, and the compound carries **zero US regulatory licenses** and **no supporting clinical trial or literature evidence** within this analysis.
+The TxGNN model returned **no predicted new indications** for this candidate string, and the compound has **no supporting clinical trial or literature evidence** within this analysis.
 Evaluation cannot advance until foundational data gaps are resolved.
+
+<!-- review:begin us-lic-20261201s-aconitum_napellus_whole_arabica_coffee_bean_arseni-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and the compound carries **zero US regulatory licenses** and **no supporting clinical trial or literature evidence**" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aconitum_napellus_whole_arabica_coffee_bean_arseni-2 -->
 
 ---
 
@@ -84,7 +90,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-No US regulatory licenses found. Zero NDA / ANDA records are associated with this compound string.
+The current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-aconitum_napellus_whole_arabica_coffee_bean_arseni-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US regulatory licenses found. Zero NDA / ANDA records are associated with this compound string." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aconitum_napellus_whole_arabica_coffee_bean_arseni-1 -->
 
 ---
 
@@ -101,7 +113,13 @@ All standard warning and contraindication fields returned no data; please refer 
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN model produced no repurposing predictions for this multi-component string, and the compound has no US regulatory approvals, no recorded indications, and no resolvable mechanism of action. There is no actionable repurposing signal to evaluate at this time.
+The TxGNN model produced no repurposing predictions for this multi-component string, and the compound has no recorded indications and no resolvable mechanism of action. There is no actionable repurposing signal to evaluate at this time.
+
+<!-- review:begin us-lic-20261201s-aconitum_napellus_whole_arabica_coffee_bean_arseni-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and the compound has no US regulatory approvals, no recorded indications, and no resolvable mechanism of action." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aconitum_napellus_whole_arabica_coffee_bean_arseni-3 -->
 
 **To proceed, the following is needed:**
 
@@ -110,6 +128,21 @@ The TxGNN model produced no repurposing predictions for this multi-component str
 - **Obtain individual MOA data**: Retrieve DrugBank records for each component — particularly arsenic trioxide, magnesium, and calcium carbonate — to enable mechanistic analysis (resolves DG002 — High)
 - **Clarify arsenic trioxide dose and form**: If the product contains pharmacologically significant arsenic trioxide, a full oncology safety evaluation (including QTc monitoring protocol) is required before any further steps
 - **Assess evaluation framework fit**: If the product is confirmed homeopathic (ultra-dilute), standard drug-repurposing methodology may not be the appropriate evaluation pathway; consider referencing FDA's Homeopathic Drug Products guidance (2019) instead
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no licenses, zero NDA/ANDA” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “zero US licenses” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no US approvals” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

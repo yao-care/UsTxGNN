@@ -109,7 +109,13 @@ Please refer to the package insert for warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction is supported only by the model score (L5). There are no clinical trials, and the sole publication is a case report of a lung adverse effect rather than a benefit. The drug is marketed, with all three US NDAs valid, and label-based safety data is missing.
+The prediction is supported only by the model score (L5). There are no clinical trials, and the sole publication is a case report of a lung adverse effect rather than a benefit. Label-based safety data is missing.
+
+<!-- review:begin us-lic-20261201s-alpelisib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, with all three US NDAs valid, and label-based safety data is missing." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-alpelisib-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications, which are needed before safety screening can proceed
@@ -134,6 +140,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "and the reasons for the NDA cancellations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
+| 2026-12-01 | “marketed, all three NDAs valid” → removed; missing safety data kept | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

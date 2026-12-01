@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Natamycin is a topical polyene antifungal, currently marketed in the US as an ophthalmic suspension.
+Natamycin is a topical polyene antifungal given as an ophthalmic suspension (US brand name Natacyn).
 The TxGNN model predicts it may be useful for **vulvitis**, but **no study directly examines vulvitis**.
 The data compiled for this report contain **1 Phase 3 trial** and **15 publications** on vaginal natamycin use, and all of them are indirect evidence.
+
+<!-- review:begin us-lic-20261201s-natamycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Natamycin is a topical polyene antifungal, currently marketed in the US as an ophthalmic suspension." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-natamycin-1 -->
 
 ## Quick Overview
 
@@ -89,7 +95,13 @@ Vulvar inflammation has many other causes, including irritants, allergens, bacte
 
 <!-- licenses:end -->
 
-One licence is on record, and it is valid.
+The current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-natamycin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "One licence is on record, and it is valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-natamycin-2 -->
 
 ## Safety Considerations
 
@@ -124,6 +136,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only license is cancelled, and it covers an ophthalmic product, not a vaginal one" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200656 (natamycin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200656) |
+| 2026-12-01 | “currently marketed as an ophthalmic suspension” → ophthalmic suspension, US brand name Natacyn | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “one licence, valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

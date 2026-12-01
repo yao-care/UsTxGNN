@@ -115,15 +115,27 @@ For label warnings and formal contraindications, please refer to the package ins
 **Decision: Hold**
 
 **Rationale:**
-The prediction is biologically plausible, but support is limited to an indirect class-level systematic review, with no registered trials and no nabilone-specific migraine data. The US license is cancelled, and the knowledge-graph contraindications (cardiovascular, psychiatric and substance-use conditions) are significant for a chronic condition like migraine. The most direct nabilone signal is a small preliminary trial in medication overuse headache, which supports further research but not a go decision.
+The prediction is biologically plausible, but support is limited to an indirect class-level systematic review, with no registered trials and no nabilone-specific migraine data. The knowledge-graph contraindications (cardiovascular, psychiatric and substance-use conditions) are significant for a chronic condition like migraine. The most direct nabilone signal is a small preliminary trial in medication overuse headache, which supports further research but not a go decision.
+
+<!-- review:begin us-lic-20261201s-nabilone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The US license is cancelled, and the knowledge-graph contraindications" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-nabilone-1 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
 - Mechanism of action data from DrugBank
 - Nabilone-specific migraine studies or registered clinical trials
 - A review of the 2026 systematic review to confirm what it reports for nabilone specifically
-- Confirmation of the original indication and a clarification of the regulatory status (cancelled license) and available formulation
+- Confirmation of the original indication and a clarification of the regulatory status and available formulation
 - A risk assessment for patients with cardiovascular, psychiatric or substance-use history, and a plan for managing CNS-depressant interactions
+
+<!-- review:begin us-lic-20261201s-nabilone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "a clarification of the regulatory status (cancelled license) and available formulation" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-nabilone-2 -->
 
 <!-- review:begin log -->
 
@@ -135,6 +147,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "(marketed in the US as Cesamet) that is known as an antiemetic" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2218896 (nabilone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2218896) |
+| 2026-12-01 | “US license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “(cancelled license)” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

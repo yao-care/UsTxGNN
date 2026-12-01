@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Pemigatinib is an oral FGFR1-3 kinase inhibitor, marketed in the US as PEMAZYRE tablets. The label indication text was not available in the data compiled for this report.
+Pemigatinib is an oral FGFR1-3 kinase inhibitor given as tablets (US brand name PEMAZYRE). The label indication text was not available in the data compiled for this report.
 The TxGNN model predicts it may be effective for **multiple endocrine neoplasia** with a very high score, but there are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the model alone.
+
+<!-- review:begin us-lic-20261201s-pemigatinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Pemigatinib is an oral FGFR1-3 kinase inhibitor, marketed in the US as PEMAZYRE tablets." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-pemigatinib-1 -->
 
 ## Quick Overview
 
@@ -143,6 +149,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "The prediction is model-only (L5), with no clinical trials or literature, no demonstrated mechanistic link between FGFR inhibition and multi" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "Review of the cancelled NDA status and its implications for any development path" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pemazyre (pemigatinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
+| 2026-12-01 | “marketed in the US as PEMAZYRE tablets” → tablets, US brand name PEMAZYRE | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

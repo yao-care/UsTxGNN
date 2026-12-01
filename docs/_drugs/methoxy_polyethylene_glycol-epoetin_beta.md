@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Methoxy polyethylene glycol-epoetin beta (marketed as Mircera) is a long-acting erythropoiesis-stimulating agent (ESA), but the data compiled for this report do not list an approved indication.
+Methoxy polyethylene glycol-epoetin beta (US brand name Mircera) is a long-acting erythropoiesis-stimulating agent (ESA), but the data compiled for this report do not list an approved indication.
 The TxGNN model predicts it may be effective for **primary release disorder of platelets**,
 but there are currently **0 clinical trials** and **0 publications** supporting this direction, so it rests on a model prediction alone.
+
+<!-- review:begin us-lic-20261201s-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(marketed as Mircera)" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-methoxy_polyethylene_glycol-epoetin_beta-1 -->
 
 ## Quick Overview
 
@@ -132,6 +138,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "The only US license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "given the cancelled license" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mircera (methoxy polyethylene glycol-epoetin beta) prescribing information, Vifor (International) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=22c56f2a-f73c-60e7-e054-00144ff88e88) |
+| 2026-12-01 | “marketed as Mircera” → US brand name Mircera | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

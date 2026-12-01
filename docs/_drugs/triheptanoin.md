@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Triheptanoin is a synthetic triglyceride of heptanoate (a seven-carbon fatty acid). It was marketed in the US as DOJOLVI, but the data compiled for this report do not list an approved indication.
+Triheptanoin is a synthetic triglyceride of heptanoate (a seven-carbon fatty acid). Its US brand name is DOJOLVI, but the data compiled for this report do not list an approved indication.
 The TxGNN model predicts it may be effective for **tetanic cataract**, but there are currently **0 clinical trials** and **0 publications** supporting this direction.
 The prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201s-triheptanoin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It was marketed in the US as DOJOLVI, but" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-triheptanoin-1 -->
 
 ## Quick Overview
 
@@ -116,6 +122,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "he US license is also cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dojolvi (triheptanoin) prescribing information, Ultragenyx Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cfeb8bd-143e-4dd7-bc34-b0bcda02460d) |
+| 2026-12-01 | “was marketed as DOJOLVI” → US brand name DOJOLVI | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

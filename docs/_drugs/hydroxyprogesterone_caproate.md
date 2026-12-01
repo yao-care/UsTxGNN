@@ -84,11 +84,11 @@ Showing 5 of 8 entries (FDA applications first, active before discontinued; NDC 
 
 <!-- licenses:end -->
 
-The drug currently has no valid US licence. All licences on record are cancelled.
+The current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
 
 <!-- review:begin us-lic-20261124b-hydroxyprogesterone_caproate-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "The drug currently has no valid US licence. The only licence on record is cancelled." Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The drug currently has no valid US licence. The only licence on record is cancelled." Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261124b-hydroxyprogesterone_caproate-1 -->
 
@@ -101,11 +101,11 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The progestin-class mechanism makes the prediction plausible. However, no trial or publication directly studies this drug in endometriosis of uterus, so the evidence level is L5. All licences on record are cancelled.
+The progestin-class mechanism makes the prediction plausible. However, no trial or publication directly studies this drug in endometriosis of uterus, so the evidence level is L5.
 
 <!-- review:begin us-lic-20261124b-hydroxyprogesterone_caproate-2 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "so the evidence level is L5. The only licence on record is cancelled." Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "so the evidence level is L5. The only licence on record is cancelled." Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261124b-hydroxyprogesterone_caproate-2 -->
 
@@ -113,11 +113,11 @@ The progestin-class mechanism makes the prediction plausible. However, no trial 
 - Retrieval and review of the package insert warnings and contraindications, which are not yet available
 - Detailed mechanism-of-action data for the drug
 - Clinical evidence, such as trials or comparative studies, of this drug in endometriosis of uterus
-- Confirmation of the regulatory pathway and formulation, since all licences on record are cancelled
+- Confirmation of the regulatory pathway and formulation, given the current status shown in the Quick Overview and in the table under US Market Information
 
 <!-- review:begin us-lic-20261124b-hydroxyprogesterone_caproate-3 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "since the only licence is cancelled" Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "since the only licence is cancelled" Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261124b-hydroxyprogesterone_caproate-3 -->
 
@@ -130,9 +130,9 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for this drug is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: hydroxyprogesterone caproate prescribing information, Eugia US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=687bcf42-f437-42c7-8909-a91f621f55df) |
-| 2026-11-24 | Corrected: "The drug currently has no valid US licence. The only licence on record is cancelled." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-24 | Corrected: "so the evidence level is L5. The only licence on record is cancelled." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-24 | Corrected: "since the only licence is cancelled" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Corrected: "The drug currently has no valid US licence. The only licence on record is cancelled." | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Corrected: "so the evidence level is L5. The only licence on record is cancelled." | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Corrected: "since the only licence is cancelled" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->
 

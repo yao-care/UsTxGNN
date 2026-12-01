@@ -98,7 +98,13 @@ Please refer to the package insert for warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction is supported only by a high model score, with no trials, no literature, no known mechanism, and a plausible biological argument against benefit. The drug is marketed in the US, with 2 valid licenses of 2.
+The prediction is supported only by a high model score, with no trials, no literature, no known mechanism, and a plausible biological argument against benefit.
+
+<!-- review:begin us-lic-20261201s-sodium_ferric_gluconate_complex-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and a plausible biological argument against benefit. The drug is marketed in the US, with 2 valid licenses of 2." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-sodium_ferric_gluconate_complex-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (a blocking gap for safety screening)
@@ -111,11 +117,12 @@ The prediction is supported only by a high model score, with no trials, no liter
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ferrlecit (sodium ferric gluconate complex) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b25b34ab-9cf1-4a2b-bdf2-5eaf66625999) |
+| 2026-12-01 | “marketed, 2 of 2 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

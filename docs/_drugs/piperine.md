@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Piperine is a pepper alkaloid whose only U.S. record is a single cancelled liquid product; no approved indication is documented in the data compiled for this report.
+Piperine is a pepper alkaloid whose U.S. records include liquid products; no approved indication is documented in the data compiled for this report.
 The TxGNN model predicts it may be effective for **Acne**, but there are currently **0 clinical trials** and **0 publications** supporting this prediction.
+
+<!-- review:begin us-lic-20261201s-piperine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Piperine is a pepper alkaloid whose only U.S. record is a single cancelled liquid product; no approved indication is documented in the data compiled for this report." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-piperine-1 -->
 
 ## Quick Overview
 
@@ -92,7 +98,13 @@ Please refer to the package insert for safety information. No drug interaction r
 **Decision: Hold**
 
 **Rationale:**
-The prediction is supported only by a high model score (L5). There are no clinical trials or publications, the mechanism of action is unavailable, and the only U.S. product is cancelled. The safety profile is uncharacterized.
+The prediction is supported only by a high model score (L5). There are no clinical trials or publications, and the mechanism of action is unavailable. The safety profile is uncharacterized.
+
+<!-- review:begin us-lic-20261201s-piperine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "There are no clinical trials or publications, the mechanism of action is unavailable, and the only U.S. product is cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-piperine-2 -->
 
 **To proceed, the following is needed:**
 - Safety information from the FDA package insert (warnings and contraindications), which is a blocking gap for safety screening
@@ -100,6 +112,20 @@ The prediction is supported only by a high model score (L5). There are no clinic
 - A literature and trial search for piperine in acne, covering preclinical and clinical studies
 - Confirmation of the original or approved indication and the regulatory status of the product
 - Assessment of route compatibility (topical vs. oral) for acne
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “single cancelled liquid product” → records include liquid products | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only product cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

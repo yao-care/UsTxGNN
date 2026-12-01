@@ -90,7 +90,13 @@ Showing 5 of 33 entries (FDA applications first, active before discontinued; NDC
 
 <!-- licenses:end -->
 
-At least 2 records are listed, and the list may be partial.  Their status in the licence records is cancelled, although overall market status is recorded as Marketed, so the status information should be verified before any decision relies on it.
+The current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-ammonia-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "At least 2 records are listed, and the list may be partial.  Their status in the licence records is cancelled, although overall market status is recorded as Marketed, so the status information should be verified before any decision relies on it." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-ammonia-1 -->
 
 ## Safety Considerations
 
@@ -121,6 +127,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Both listed licences are single-ingredient products." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “at least 2 records; status cancelled” → pointer to Quick Overview and table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

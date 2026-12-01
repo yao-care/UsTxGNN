@@ -113,24 +113,38 @@ Please refer to the package insert for full safety information, as no label warn
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no clinical trials, no direct literature, and no established mechanism. The sole publication is only tangentially related. In addition, the product's US authorization is cancelled and label safety data are missing.
+The prediction has no clinical trials, no direct literature, and no established mechanism. The sole publication is only tangentially related. In addition, label safety data are missing.
+
+<!-- review:begin us-lic-20261201s-estrone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In addition, the product's US authorization is cancelled and label safety data are missing." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-estrone-1 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data for estrone, and any evidence linking estrogen activity to zinc homeostasis
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
 - Evidence that elevated plasma zinc is a meaningful clinical target, and studies measuring zinc in estrogen-treated patients
 - Clarification of the relationship between the original indication (acne) and the predicted indication
-- Route and formulation compatibility assessment, given the cancelled US status
+- Route and formulation compatibility assessment
+
+<!-- review:begin us-lic-20261201s-estrone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Route and formulation compatibility assessment, given the cancelled US status" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-estrone-2 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1405 (estrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1405) |
+| 2026-12-01 | “authorization cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “given cancelled status” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

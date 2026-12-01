@@ -132,7 +132,13 @@ Package insert warnings and contraindications were not available in the data com
 
 **Rationale:**
 - The highest-scoring predictions are rare genetic skeletal, ocular, or immune syndromes with no trials, no literature, and no plausible COX-inhibition rationale, so they look like model artifacts (L5).
-- Juvenile idiopathic arthritis has some support (L3), but the evidence is dated, there are no registered trials, and it is essentially an extension of the existing NSAID class use rather than a new repurposing. The drug is marketed in the US, with 7 valid licenses.
+- Juvenile idiopathic arthritis has some support (L3), but the evidence is dated, there are no registered trials, and it is essentially an extension of the existing NSAID class use rather than a new repurposing.
+
+<!-- review:begin us-lic-20261201s-piroxicam-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "rather than a new repurposing. The drug is marketed in the US, with 7 valid licenses." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-piroxicam-1 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
@@ -152,6 +158,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "All seven authorizations are generic capsules and all are now cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "Two further cancelled authorizations are not shown: ANDA206136 (Proficient Rx) and ANDA074118 (Bryant Ranch Prepack)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: piroxicam prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41425352-2a59-43ef-bccc-f8cc69e72be4) |
+| 2026-12-01 | “marketed, 7 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -76,7 +76,13 @@ Currently no related literature available for Scheie syndrome.
 
 <!-- licenses:end -->
 
-The one listed licence is valid, and the product is marketed as a single-ingredient injectable (manufacturer: Alexion Pharmaceuticals, Inc.).
+KANUMA is a single-ingredient injectable (manufacturer: Alexion Pharmaceuticals, Inc.); the current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-sebelipase_alfa-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The one listed licence is valid, and the product is marketed as a single-ingredient injectable (manufacturer: Alexion Pharmaceuticals, Inc.)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-sebelipase_alfa-1 -->
 
 ## Safety Considerations
 
@@ -99,11 +105,12 @@ The prediction has no supporting trials or publications, and the biology does no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3039537 (sebelipase alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039537) |
+| 2026-12-01 | “one licence valid, marketed” → injectable and holder kept; pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

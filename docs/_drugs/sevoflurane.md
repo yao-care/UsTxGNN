@@ -92,7 +92,11 @@ Showing 5 of 6 entries (FDA applications first, active before discontinued; NDC 
 
 <!-- licenses:end -->
 
- All six authorizations are valid.
+<!-- review:begin us-lic-20261201s-sevoflurane-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All six authorizations are valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-sevoflurane-1 -->
 
 ## Safety Considerations
 
@@ -106,14 +110,26 @@ For label warnings and contraindications, please refer to the package insert.
 **Decision: Hold**
 
 **Rationale:**
-The prediction has a very high model score but no clinical trials and no supporting literature. Sevoflurane is an inhaled general anesthetic with no plausible route to chronic use in vasospastic angina, and the drug is marketed in the US with all 6 authorizations valid. The kidney disease, liver disease and hypotension signals add to the concern.
+The prediction has a very high model score but no clinical trials and no supporting literature. Sevoflurane is an inhaled general anesthetic with no plausible route to chronic use in vasospastic angina. The kidney disease, liver disease and hypotension signals add to the concern.
+
+<!-- review:begin us-lic-20261201s-sevoflurane-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "in vasospastic angina, and the drug is marketed in the US with all 6 authorizations valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-sevoflurane-2 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (a blocking gap for safety screening)
 - Mechanism of action data
 - Preclinical or mechanistic evidence on coronary vasospasm
 - An assessment of whether any feasible route or formulation could suit a chronic cardiac indication
-- Clarification of current US availability, although all 6 authorizations are valid
+- Clarification of current US availability (current status shown in the Quick Overview and in the table under US Market Information)
+
+<!-- review:begin us-lic-20261201s-sevoflurane-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of current US availability, although all 6 authorizations are valid" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-sevoflurane-3 -->
 
 <!-- review:begin log -->
 
@@ -125,6 +141,9 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
 | 2026-11-24 | Removed: "One further authorization (ANDA214382, Lannett Company, Inc.) is also valid." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “all six valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed, all 6 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “all 6 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

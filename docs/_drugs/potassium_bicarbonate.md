@@ -100,24 +100,38 @@ Please refer to the package insert for further safety information, such as warni
 **Decision: Hold**
 
 **Rationale:**
-The prediction has a high model score (0.9972) but no supporting clinical trials or literature (evidence level L5). The US product is cancelled, there is no mechanism data, and the many interactions with hyperkalemia-related drugs need careful review.
+The prediction has a high model score (0.9972) but no supporting clinical trials or literature (evidence level L5). There is no mechanism data, and the many interactions with hyperkalemia-related drugs need careful review.
+
+<!-- review:begin us-lic-20261201s-potassium_bicarbonate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The US product is cancelled, there is no mechanism data, and the many interactions" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-potassium_bicarbonate-1 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (currently a blocking gap for safety screening)
 - Detailed mechanism of action data (MOA)
 - Literature and trial searches for potassium bicarbonate or alkalinizing agents in gastroduodenitis
 - Assessment of whether gastroduodenitis is a true new indication or an extension of existing uses
-- Review of the cancelled market status and the hyperkalemia-related interaction risk
+- Review of the US regulatory status and the hyperkalemia-related interaction risk
+
+<!-- review:begin us-lic-20261201s-potassium_bicarbonate-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Review of the cancelled market status and the hyperkalemia-related interaction risk" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-potassium_bicarbonate-2 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: sodium bicarbonate prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50c858a-00c8-4cb2-ad73-8797f19e656d) |
+| 2026-12-01 | “US product cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “cancelled market status” → US regulatory status | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

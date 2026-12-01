@@ -121,8 +121,14 @@ The predicted indication is largely a subtype of an existing labeled use, so it 
 - Package insert warnings and contraindications (blocking for safety screening)
 - Mechanism of action data
 - Drug-specific clinical or literature evidence for allergic urticaria and cold urticaria
-- Comparison against newer non-sedating antihistamines, given the drug's cancelled US market status
+- Comparison against newer non-sedating antihistamines
 - Route compatibility assessment
+
+<!-- review:begin us-lic-20261201s-dexbrompheniramine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Comparison against newer non-sedating antihistamines, given the drug's cancelled US market status" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-dexbrompheniramine-1 -->
 
 <!-- review:begin log -->
 
@@ -133,6 +139,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, and label safety data is missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “given cancelled status” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -108,7 +108,13 @@ Both predictions (nasal cavity disease and acute laryngopharyngitis) rest on mod
 - Mechanism of action data, for example from DrugBank
 - Clinical or observational evidence for the predicted indications
 - Assessment of route and formulation compatibility, since the only known product was an inhalant
-- Review of the regulatory and safety history behind the cancelled license
+- Review of the regulatory and safety history
+
+<!-- review:begin us-lic-20261201s-levmetamfetamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Review of the regulatory and safety history behind the cancelled license" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-levmetamfetamine-1 -->
 
 <!-- review:begin log -->
 
@@ -119,6 +125,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, so there is no current regulatory support, and safety and mechanism data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “behind the cancelled license” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

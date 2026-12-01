@@ -86,7 +86,13 @@ Currently no related literature available for Rasmussen subacute encephalitis.
 
 <!-- licenses:end -->
 
-Approved indication text was not available for either authorization. Neither is currently valid.
+Approved indication text was not available for these authorizations; the current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table above.
+
+<!-- review:begin us-lic-20261201s-tolcapone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Approved indication text was not available for either authorization. Neither is currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tolcapone-2 -->
 
 ## Safety Considerations
 
@@ -111,17 +117,25 @@ Safety signals (liver disease, among others) further argue against advancing wit
 - Mechanism of action data (e.g., from DrugBank)
 - Preclinical or mechanistic evidence linking COMT inhibition to Rasmussen encephalitis pathology
 - Consideration of a better-supported candidate, such as Lewy body dementia, as a research question
-- Review of the cancelled US licensing status and its reasons
+- Review of the US licensing status and its reasons
+
+<!-- review:begin us-lic-20261201s-tolcapone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Review of the cancelled US licensing status and its reasons" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tolcapone-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description relies on general knowledge of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
+| 2026-12-01 | “cancelled licensing status” → US licensing status | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “neither valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

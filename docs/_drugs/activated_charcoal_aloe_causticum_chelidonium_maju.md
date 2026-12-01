@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This is a 19-ingredient homeopathic combination formulation (including Activated Charcoal, Colchicum Autumnale, Mercury, Phosphorus, Tobacco Leaf, and others), with no approved indication on record and no US market authorization.
+This is a 19-ingredient homeopathic combination formulation (including Activated Charcoal, Colchicum Autumnale, Mercury, Phosphorus, Tobacco Leaf, and others), with no approved indication on record.
 The TxGNN model returned **no predicted new indications** for this candidate, and critical data including mechanism of action and safety warnings are unavailable.
 As a result, this report serves as a data gap assessment rather than a standard repurposing evaluation.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_aloe_causticum_chelidonium_maju-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "with no approved indication on record and no US market authorization." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_aloe_causticum_chelidonium_maju-2 -->
 
 ---
 
@@ -82,7 +88,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-This formulation holds no US NDA or marketing authorisation. No licence records are available.
+The current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_aloe_causticum_chelidonium_maju-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This formulation holds no US NDA or marketing authorisation. No licence records are available." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_aloe_causticum_chelidonium_maju-1 -->
 
 ---
 
@@ -105,7 +117,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN pipeline was unable to generate any repurposing prediction for this candidate, most likely because the 19-ingredient string could not be resolved to a single DrugBank node. With no approved indication, no market authorization, no MOA data, and no predicted target disease, there is no basis on which to advance this candidate.
+The TxGNN pipeline was unable to generate any repurposing prediction for this candidate, most likely because the 19-ingredient string could not be resolved to a single DrugBank node. With no approved indication, no MOA data, and no predicted target disease, there is no basis on which to advance this candidate.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_aloe_causticum_chelidonium_maju-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "With no approved indication, no market authorization, no MOA data," Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_aloe_causticum_chelidonium_maju-3 -->
 
 **To proceed, the following is needed:**
 
@@ -114,6 +132,21 @@ The TxGNN pipeline was unable to generate any repurposing prediction for this ca
 3. **Resolve DrugBank mapping** — Obtain DrugBank IDs for pharmacologically active components (e.g., Colchicine from *Colchicum autumnale*, Physostigmine from *Physostigma venenosum*) to enable knowledge graph traversal.
 4. **Obtain safety documentation** — For any component present at pharmacologically active concentrations, a full safety profile (warnings, contraindications, DDI) must be assembled before S1 triage can proceed.
 5. **Define the target indication** — Without an original or predicted indication, no repurposing direction can be assessed. A literature-driven hypothesis should be formulated first.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no NDA or marketing authorisation; no licence records” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no market authorization” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no market authorization” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

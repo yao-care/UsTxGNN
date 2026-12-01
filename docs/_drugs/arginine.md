@@ -38,9 +38,15 @@ Evidence Level: **L4** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Arginine is an amino acid that has been marketed in the US in injectable, liquid and other forms, but the data compiled for this report do not list a specific approved indication.
+Arginine is an amino acid; its US entries in the FDA data include injectable, liquid and other forms, but the data compiled for this report do not list a specific approved indication.
 The TxGNN model predicts it may be effective for **gastroparesis**,
 but there are currently **0 clinical trials** and only **9 publications**, all preclinical studies or a case report, supporting this direction.
+
+<!-- review:begin us-lic-20261201s-arginine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Arginine is an amino acid that has been marketed in the US in injectable, liquid and other forms, but the data compiled for this report do not list a specific approved indication." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-arginine-1 -->
 
 ## Quick Overview
 
@@ -154,6 +160,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "All three US authorizations are valid, and n" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "ll three US licenses are valid, a" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “marketed in injectable, liquid and other forms” → FDA data include these forms | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

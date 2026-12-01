@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This submission contains an 11-ingredient compound — including Activated Charcoal, Atropa Belladonna, Arsenic Triiodide, Strychnos Nux-Vomica Seed, and several botanical/mineral components — whose original indication, mechanism of action, and regulatory status are entirely undocumented in the current Evidence Pack. The TxGNN model returned **no predicted indications**, and the drug is **not registered in the US market**. Without a DrugBank ID or any mapped indication, no repurposing analysis can be completed at this stage.
+This submission contains an 11-ingredient compound — including Activated Charcoal, Atropa Belladonna, Arsenic Triiodide, Strychnos Nux-Vomica Seed, and several botanical/mineral components — whose original indication, mechanism of action, and regulatory status are entirely undocumented in the current Evidence Pack. The TxGNN model returned **no predicted indications**. Without a DrugBank ID or any mapped indication, no repurposing analysis can be completed at this stage.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_anemone_pratensis_arsenic_triio-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted indications**, and the drug is **not registered in the US market**." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_anemone_pratensis_arsenic_triio-1 -->
 
 ---
 
@@ -62,7 +68,13 @@ No repurposing prediction is available for this compound. The TxGNN knowledge gr
 
 The 11 listed ingredients span a highly heterogeneous pharmacological space: activated charcoal is an adsorptive agent used in toxicology; atropa belladonna and strychnos nux-vomica contain potent alkaloids (atropine/scopolamine and strychnine, respectively); arsenic triiodide is a heavy metal compound; and lycopodium clavatum and anemone pratensis are botanicals used in traditional/homeopathic medicine. The combination profile is consistent with a **homeopathic or complex traditional preparation**, where individual components may be present in highly diluted form.
 
-Because no unified MOA, no regulatory license, and no mapped indication exist for this compound as a whole, it is not possible to reason about mechanistic applicability to any new indication without substantial additional data.
+Because no unified MOA and no mapped indication exist for this compound as a whole, it is not possible to reason about mechanistic applicability to any new indication without substantial additional data.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_anemone_pratensis_arsenic_triio-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Because no unified MOA, no regulatory license, and no mapped indication exist" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_anemone_pratensis_arsenic_triio-2 -->
 
 ---
 
@@ -80,7 +92,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-This compound has no US NDA filings on record. It is not a currently marketed product in the United States.
+The current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_anemone_pratensis_arsenic_triio-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This compound has no US NDA filings on record. It is not a currently marketed product in the United States." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_anemone_pratensis_arsenic_triio-3 -->
 
 ---
 
@@ -113,6 +131,21 @@ The Evidence Pack contains no usable data for repurposing analysis — no DrugBa
 - **Regulatory history**: Identify any prior approval in any jurisdiction (homeopathic registry, traditional medicine registry, etc.) to establish the original indication and safety context
 - **Toxicology assessment**: Quantify actual concentrations of arsenic triiodide, strychnine, and belladonna alkaloids in the finished product
 - **MOA documentation**: Define the intended mechanism or therapeutic rationale for the combination before re-submitting for TxGNN analysis
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “not registered in the US market” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no regulatory license” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no NDA; not marketed” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

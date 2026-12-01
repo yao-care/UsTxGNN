@@ -85,7 +85,13 @@ Currently no related literature available for this combination as a unified prod
 
 ## US Market Information
 
-This product has no US regulatory approval records (0 NDAs). No license table can be generated.
+The current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-apis_mellifera_arctostaphylos_uva-ursi_leaf_berber-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product has no US regulatory approval records (0 NDAs). No license table can be generated." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-apis_mellifera_arctostaphylos_uva-ursi_leaf_berber-1 -->
 
 ---
 
@@ -102,7 +108,13 @@ No drug interaction data was found in the DDI database for this combination. Ind
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN model did not generate any repurposing predictions for this candidate, and the product has no regulatory approval, no DrugBank entry, and no mechanism of action data. The combination's complexity (eleven ingredients) makes standard drug repurposing methodology inapplicable without first resolving fundamental data gaps.
+The TxGNN model did not generate any repurposing predictions for this candidate, and the product has no DrugBank entry and no mechanism of action data. The combination's complexity (eleven ingredients) makes standard drug repurposing methodology inapplicable without first resolving fundamental data gaps.
+
+<!-- review:begin us-lic-20261201s-apis_mellifera_arctostaphylos_uva-ursi_leaf_berber-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and the product has no regulatory approval, no DrugBank entry, and no mechanism of action data." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-apis_mellifera_arctostaphylos_uva-ursi_leaf_berber-2 -->
 
 **To proceed, the following is needed:**
 
@@ -112,6 +124,20 @@ The TxGNN model did not generate any repurposing predictions for this candidate,
 - **Conduct a systematic literature review**: Search PubMed for each individual ingredient against conditions relevant to the mixture's traditional use (e.g., urinary tract infection, BPH, nephrolithiasis).
 - **Obtain safety data**: Review traditional use monographs (e.g., EMA/HMPC, German Commission E) for each ingredient to construct a preliminary safety profile.
 - **Confirm intended indication**: Clarify whether this product was submitted for any specific therapeutic claim, which would anchor the repurposing analysis.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “0 NDAs; no license table” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no regulatory approval” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

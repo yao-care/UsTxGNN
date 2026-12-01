@@ -127,7 +127,26 @@ There are no registered clinical trials and only a 1954 report with no abstract.
 - Mechanism of action data, for example from DrugBank.
 - Drug-specific clinical evidence for allergic urticaria or cold urticaria, with comparison against second-generation antihistamines.
 - A decision on the target indication, since the current ones overlap with existing uses or have a weak mechanistic link (nasal cavity disease, atopic dermatitis).
-- A route and formulation plan, since the only past products were a topical cream and an oral liquid and are now cancelled.
+- A route and formulation plan (the US products and their current status are shown in the Quick Overview and in the table under US Market Information).
+
+<!-- review:begin us-lic-20261201s-tripelennamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A route and formulation plan, since the only past products were a topical cream and an oral liquid and are now cancelled." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tripelennamine-1 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “only cream and liquid, now cancelled” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

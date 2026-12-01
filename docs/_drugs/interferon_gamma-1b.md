@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Interferon gamma-1b is a recombinant immune-signalling protein (marketed in the US as Actimmune). The data compiled for this report do not list an original approved indication for it.
+Interferon gamma-1b is a recombinant immune-signalling protein (US brand name Actimmune). The data compiled for this report do not list an original approved indication for it.
 The TxGNN model predicts it may be effective for **heart disease**, but there are **0 registered clinical trials** and only **3 loosely related publications**, none of which tests the drug in heart disease. This prediction rests almost entirely on the model score.
+
+<!-- review:begin us-lic-20261201s-interferon_gamma-1b-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(marketed in the US as Actimmune)" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-interferon_gamma-1b-1 -->
 
 ---
 
@@ -151,6 +157,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "the US licenses are cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Actimmune (interferon gamma-1b) prescribing information, Horizon Therapeutics USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d0b1256-1981-4519-94f4-a4a2f98bd8a3) |
+| 2026-12-01 | “marketed in the US as Actimmune” → US brand name Actimmune | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

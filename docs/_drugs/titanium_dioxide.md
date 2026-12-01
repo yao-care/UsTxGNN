@@ -121,7 +121,13 @@ No drug interaction records were found for this compound.
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a score from the TxGNN model (deep learning), which may reflect similarities the model learned between related diseases, not biological evidence. There are no clinical trials, no supportive literature, and no plausible mechanism for titanium dioxide in drug-induced osteoporosis. The compound is inert and poorly absorbed, and its available literature concerns diagnostic and analytical tools rather than therapy. It is marketed in the US, with 2 valid licenses.
+The prediction rests only on a score from the TxGNN model (deep learning), which may reflect similarities the model learned between related diseases, not biological evidence. There are no clinical trials, no supportive literature, and no plausible mechanism for titanium dioxide in drug-induced osteoporosis. The compound is inert and poorly absorbed, and its available literature concerns diagnostic and analytical tools rather than therapy.
+
+<!-- review:begin us-lic-20261201s-titanium_dioxide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "rather than therapy. It is marketed in the US, with 2 valid licenses." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-titanium_dioxide-1 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data and a credible biological pathway linking titanium dioxide to bone metabolism
@@ -129,6 +135,19 @@ The prediction rests only on a score from the TxGNN model (deep learning), which
 - Safety and warning information from FDA labeling, which has not been obtained
 - Evaluation of route compatibility, since current products are topical or homeopathic rather than systemic
 - Reassessment of whether similarities the model learned between related diseases, rather than biological evidence, explain the high scores across the osteoporosis, retinopathy, and cataract predictions
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “marketed, 2 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

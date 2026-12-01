@@ -56,7 +56,13 @@ Oliceridine is a G protein-biased mu-opioid receptor agonist given by injection,
 
 According to the Mechanism of Action section of the FDA-approved prescribing information for oliceridine: "Oliceridine is a full opioid agonist and is relatively selective for the mu-opioid receptor. The principal therapeutic action of oliceridine is analgesia. Like all full opioid agonists, there is no ceiling effect to analgesia for oliceridine." ([DailyMed: Olinvyk (oliceridine) prescribing information, Trevena, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ce167984-8b9d-40b7-84ce-d0f33fff1eaa), label version 2025-12-31; accessed 2026-11-19.) Based on known information, oliceridine is a G protein-biased mu-opioid receptor agonist, and its use is in acute pain. Opioids can cause sedation, so a link to sleep is conceivable.
 
-That link is weak. Opioids generally disrupt sleep architecture by reducing slow-wave and REM sleep. They also carry risks of tolerance, dependence, and respiratory depression. The high score (0.9979) is a TxGNN model (deep learning) prediction only. No clinical or mechanistic evidence supports it, and the link cannot be verified. The product's US market status is also "cancelled only".
+That link is weak. Opioids generally disrupt sleep architecture by reducing slow-wave and REM sleep. They also carry risks of tolerance, dependence, and respiratory depression. The high score (0.9979) is a TxGNN model (deep learning) prediction only. No clinical or mechanistic evidence supports it, and the link cannot be verified.
+
+<!-- review:begin us-lic-20261201s-oliceridine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and the link cannot be verified. The product's US market status is also "cancelled only"." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-oliceridine-1 -->
 
 **Other predicted indications (all L5, Hold):**
 
@@ -98,24 +104,39 @@ Interactions with other opioids (morphine) and with CYP-affecting drugs (clarith
 **Decision: Hold**
 
 **Rationale:**
-All four predictions rest on model scores alone, with no registered trials and no publications. The mechanistic rationale is weak or contradicted for each one, for example opioid disruption of sleep and opioid-induced GI dysfunction. The only US license is cancelled, and the safety and mechanism data are incomplete.
+All four predictions rest on model scores alone, with no registered trials and no publications. The mechanistic rationale is weak or contradicted for each one, for example opioid disruption of sleep and opioid-induced GI dysfunction. The safety and mechanism data are incomplete.
+
+<!-- review:begin us-lic-20261201s-oliceridine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only US license is cancelled, and the safety and mechanism data are incomplete." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-oliceridine-2 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
 - Detailed mechanism of action data (MOA)
 - Preclinical or observational evidence linking biased mu-opioid agonism to the predicted indication
-- Review of the cancelled status of NDA210730 and its implications for supply
+- Review of the US status of NDA210730 and its implications for supply
 - An assessment of whether an IV-only product can fit chronic or outpatient conditions such as insomnia, migraine, and IBS
+
+<!-- review:begin us-lic-20261201s-oliceridine-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Review of the cancelled status of NDA210730 and its implications for supply" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-oliceridine-3 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Olinvyk (oliceridine) prescribing information, Trevena, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ce167984-8b9d-40b7-84ce-d0f33fff1eaa) |
+| 2026-12-01 | “cancelled only” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only license cancelled” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “cancelled status” → US status | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

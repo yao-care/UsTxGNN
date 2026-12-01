@@ -134,8 +134,14 @@ Both predictions have high TxGNN scores (0.9963 and 0.9923) but no clinical tria
 - Mechanism of action data, and preclinical evidence on whether RANKL/RANK signaling affects retinal microvasculature
 - Targeted literature review for denosumab and diabetic retinopathy, including whether the 2024 cohort study reports retinopathy outcomes separately
 - FDA package insert warnings and contraindications (currently blocking for safety screening)
-- Clarification of the current US regulatory status, given that the drug is marketed and all 10 of 10 listed authorizations are valid
+- Clarification of the current US regulatory status (current status shown in the Quick Overview and in the table under US Market Information)
 - Assessment of route compatibility (denosumab is injectable; any ocular indication would need route and dosing evaluation)
+
+<!-- review:begin us-lic-20261201s-denosumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of the current US regulatory status, given that the drug is marketed and all 10 of 10 listed authorizations are valid" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-denosumab-1 -->
 
 <!-- review:begin log -->
 
@@ -149,6 +155,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "and the drug's US authorizations are all cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "and all 10 of 10 authorizations are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
+| 2026-12-01 | “all 10 of 10 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

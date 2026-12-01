@@ -116,20 +116,26 @@ Package insert warnings and contraindications were not available for this report
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no registered clinical trials and no directly relevant literature (L5, model prediction only). The mechanism is plausible but only symptomatic, no FDA-approved application is on record (only NDC listings without an FDA application), and the knowledge graph lists gastritis and gastric ulcer among its contraindications.
+The prediction has no registered clinical trials and no directly relevant literature (L5, model prediction only). The mechanism is plausible but only symptomatic, and the knowledge graph lists gastritis and gastric ulcer among its contraindications.
 
-<!-- review:begin us-lic-20261124b-hyoscyamine-1 -->
+<!-- review:begin us-lic-20261201s-hyoscyamine-2 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "the only US authorization on record is cancelled," Corrected: the status statement did not match the FDA data (Drugs@FDA and the NDC Directory); see the Quick Overview and the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The mechanism is plausible but only symptomatic, no FDA-approved application is on record (only NDC listings without an FDA application), and the knowledge graph" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
 
-<!-- review:end us-lic-20261124b-hyoscyamine-1 -->
+<!-- review:end us-lic-20261201s-hyoscyamine-2 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
 - Mechanism of action data
 - A targeted literature search on antimuscarinics in gastroduodenitis or gastritis, and review of whether any trials exist
 - Clarification of the knowledge-graph gastritis and gastric ulcer contraindication signals
-- Confirmation of the regulatory pathway, given the cancelled US status, and of route and formulation compatibility
+- Confirmation of the regulatory pathway and of route and formulation compatibility
+
+<!-- review:begin us-lic-20261201s-hyoscyamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Confirmation of the regulatory pathway, given the cancelled US status, and of route and formulation compatibility" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-hyoscyamine-1 -->
 
 <!-- review:begin log -->
 
@@ -140,7 +146,9 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nulev (hyoscyamine sulfate) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ae2a78b2-b811-11e2-9e96-0800200c9a66) |
-| 2026-11-24 | Corrected: "the only US authorization on record is cancelled," | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-11-24 | Corrected: "the only US authorization on record is cancelled," | Superseded by the program-generated license table (was: Corrected) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “given cancelled status” → premise removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no FDA-approved application” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

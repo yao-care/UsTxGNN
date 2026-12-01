@@ -86,7 +86,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-No US FDA license records were returned for this drug combination under the queried name `"ACETAMINOPHEN; BUTALBITAL; CAFFEINE"`.
+The current FDA application and NDC listing status of this combination is shown in the Quick Overview; the earlier query used the name `"ACETAMINOPHEN; BUTALBITAL; CAFFEINE"`.
+
+<!-- review:begin us-lic-20261201s-acetaminophen_butalbital_caffeine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US FDA license records were returned for this drug combination under the queried name" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-acetaminophen_butalbital_caffeine-1 -->
 
 > **Note:** This combination is commercially available in the US under brand names such as Fioricet and Esgic. The zero-result query likely reflects a name formatting mismatch (semicolon-delimited multi-ingredient string vs. individual ingredient queries). It is recommended to requery using the individual active ingredients or the brand name.
 
@@ -114,6 +120,19 @@ The TxGNN model returned no predicted indications for this combination, and the 
 3. **Retrieve MOA data** — Pull mechanism of action from DrugBank for each component to enable mechanistic plausibility scoring.
 4. **Retrieve safety data** — Download the prescribing information to populate key warnings and contraindications, which are currently blocking the safety screen (DG001, severity: Blocking).
 5. **Re-run pipeline** — After resolving the above gaps, re-execute the full TxGNN pipeline to obtain predicted indications and generate a complete evaluation report.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no records returned” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

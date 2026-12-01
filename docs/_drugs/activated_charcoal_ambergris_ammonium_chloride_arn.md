@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This submission contains a complex mixture of eight components — including Activated Charcoal, Atropa Belladonna, Arnica Montana, and Claviceps Purpurea — whose profile resembles a homeopathic combination product.
-The TxGNN model returned **no predicted indications** for this compound, and the drug holds **no US market authorizations**.
+The TxGNN model returned **no predicted indications** for this compound.
 Without a defined single active ingredient, DrugBank mapping, or TxGNN output, a standard repurposing evaluation cannot proceed.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_ambergris_ammonium_chloride_arn-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "for this compound, and the drug holds **no US market authorizations**." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_ambergris_ammonium_chloride_arn-2 -->
 
 ---
 
@@ -81,7 +87,13 @@ The combination profile is consistent with a **classical homeopathic compound fo
 
 ## US Market Information
 
-No US market authorizations found. This product has zero NDAs on record.
+The current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-activated_charcoal_ambergris_ammonium_chloride_arn-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No US market authorizations found. This product has zero NDAs on record." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-activated_charcoal_ambergris_ammonium_chloride_arn-1 -->
 
 ---
 
@@ -106,6 +118,20 @@ The TxGNN model produced no output because this multi-component mixture cannot b
 - **Clarify product identity**: Confirm whether this is a licensed homeopathic product, an investigational botanical combination, or a data entry artifact.
 - **Obtain regulatory classification**: Determine whether the product would be regulated as a drug, dietary supplement, or homeopathic remedy under US FDA rules — each pathway has different evidence requirements.
 - **Manual literature review**: If the combination is of genuine research interest, a manual PubMed search by individual component is feasible, but TxGNN-driven repurposing is not applicable in the current form.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “zero NDAs” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no US market authorizations” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

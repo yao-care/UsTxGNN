@@ -95,7 +95,13 @@ No randomized trials were found. The table lists the most relevant items, with r
 
 ## US Market Information
 
-All four US licenses are valid. The license records contain no approved-indication text.
+The license records contain no approved-indication text; the current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table below.
+
+<!-- review:begin us-lic-20261201s-nitric_oxide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All four US licenses are valid. The license records contain no approved-indication text." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-nitric_oxide-1 -->
 
 <!-- licenses:begin -->
 
@@ -128,7 +134,13 @@ Please refer to the package insert for complete warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a very high model score (0.9957). No clinical trials exist, and the literature is indirect laboratory work on periodontitis. NO is also delivered as an inhaled gas, and all four US licenses are valid. No clear mechanism links it to a congenital malformation syndrome with a dental component.
+The prediction rests only on a very high model score (0.9957). No clinical trials exist, and the literature is indirect laboratory work on periodontitis. NO is also delivered as an inhaled gas. No clear mechanism links it to a congenital malformation syndrome with a dental component.
+
+<!-- review:begin us-lic-20261201s-nitric_oxide-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "NO is also delivered as an inhaled gas, and all four US licenses are valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-nitric_oxide-2 -->
 
 **To proceed, the following is needed:**
 - Mechanism of action data for the drug
@@ -140,11 +152,13 @@ The prediction rests only on a very high model score (0.9957). No clinical trial
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inomax (nitric oxide) prescribing information, INO Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a) |
+| 2026-12-01 | “all four valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “all four valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

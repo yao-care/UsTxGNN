@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Alitretinoin (9-cis-retinoic acid) is a retinoid that was marketed in the US as a topical gel (Panretin). The TxGNN model's top prediction is **Amenorrhea**, with a score of 0.9999. However, there are **0 clinical trials** and **0 publications** supporting this prediction, so it is a computational signal only.
+Alitretinoin (9-cis-retinoic acid) is a retinoid formulated as a topical gel (US brand name Panretin). The TxGNN model's top prediction is **Amenorrhea**, with a score of 0.9999. However, there are **0 clinical trials** and **0 publications** supporting this prediction, so it is a computational signal only.
+
+<!-- review:begin us-lic-20261201s-alitretinoin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Alitretinoin (9-cis-retinoic acid) is a retinoid that was marketed in the US as a topical gel (Panretin)." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-alitretinoin-1 -->
 
 ## Quick Overview
 
@@ -137,6 +143,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "The US marketing authorisation is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Panretin (alitretinoin) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49c16717-7d86-4257-80c9-baa1417e5555) |
+| 2026-12-01 | “was marketed in the US as a topical gel (Panretin)” → topical gel, US brand name Panretin | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

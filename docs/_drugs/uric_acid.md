@@ -55,7 +55,13 @@ The TxGNN model predicts it may be relevant to **Rheumatoid Arthritis**, but the
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Uric acid is an endogenous end product of purine metabolism. The only US authorization on record is a cancelled liquid product, and it lists no approved indication.
+Currently, detailed mechanism of action data is not available. Uric acid is an endogenous end product of purine metabolism. The US entries on record include liquid products, and no approved indication is listed.
+
+<!-- review:begin us-lic-20261201s-uric_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The only US authorization on record is a cancelled liquid product, and it lists no approved indication." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-uric_acid-1 -->
 
 The literature links uric acid to rheumatoid arthritis (RA) as a marker or comorbidity factor, not as a therapy. Reported associations include cardiovascular risk, prognosis of RA-associated interstitial lung disease, skeletal muscle status, and allantoin levels. Oxidized urate can also form reactive electrophiles during inflammation. Elevated uric acid is generally regarded as pro-inflammatory, which argues against a therapeutic role.
 
@@ -130,6 +136,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US authorization is cancelled and has no recorded indication" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “only authorization, cancelled” → entries include liquid products | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

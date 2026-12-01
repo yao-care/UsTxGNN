@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Telotristat ethyl was originally used to treat diarrheal disease (in the US it was marketed as Xermelo).
+Telotristat ethyl was originally used to treat diarrheal disease (US brand name Xermelo).
 The TxGNN model predicts it may be effective for **Cauda Equina Syndrome**,
 but there are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the computational model alone.
+
+<!-- review:begin us-lic-20261201s-telotristat_ethyl-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(in the US it was marketed as Xermelo)" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-telotristat_ethyl-1 -->
 
 ## Quick Overview
 
@@ -128,6 +134,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "The only US authorization is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "the cancelled US market status and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xermelo (telotristat ethyl) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a4ac9d62-887c-4c8f-b04d-a5f31cec7c86) |
+| 2026-12-01 | “was marketed as Xermelo” → US brand name Xermelo | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

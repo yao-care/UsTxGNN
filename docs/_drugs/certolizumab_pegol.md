@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Certolizumab pegol is a PEGylated antigen-binding fragment of a recombinant human antibody that neutralizes tumour necrosis factor alpha (TNF-α), and it is marketed in the US as an injectable biologic.
+Certolizumab pegol is a PEGylated antigen-binding fragment of a recombinant human antibody that neutralizes tumour necrosis factor alpha (TNF-α), and it is given as an injectable biologic (US brand name Cimzia).
 The TxGNN model predicts it may be useful for **hypermobility of coccyx**, with a score of 0.9975.
 **No clinical trials and no publications** directly support this prediction, so it rests on the model score alone.
+
+<!-- review:begin us-lic-20261201s-certolizumab_pegol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and it is marketed in the US as an injectable biologic." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-certolizumab_pegol-1 -->
 
 ## Quick Overview
 
@@ -109,11 +115,12 @@ The prediction has only a model score behind it. There are no trials or publicat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cimzia (certolizumab pegol) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d) |
+| 2026-12-01 | “marketed in the US as an injectable biologic” → injectable biologic, US brand name Cimzia | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

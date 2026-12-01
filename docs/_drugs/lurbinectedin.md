@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Lurbinectedin is an injectable anticancer drug marketed in the US as ZEPZELCA. The approved indication text is not available in the data compiled for this report.
+Lurbinectedin is an injectable anticancer drug (US brand name ZEPZELCA). The approved indication text is not available in the data compiled for this report.
 The TxGNN model predicts it may be effective for **multiple endocrine neoplasia**, but **no clinical trials and no publications** currently support this prediction.
+
+<!-- review:begin us-lic-20261201s-lurbinectedin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Lurbinectedin is an injectable anticancer drug marketed in the US as ZEPZELCA." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-lurbinectedin-1 -->
 
 ## Quick Overview
 
@@ -139,6 +145,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "and the US license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "Clarification of the cancelled license status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zepzelca (lurbinectedin) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=632bb50c-3bcb-4c85-9056-fc33410550ae) |
+| 2026-12-01 | “marketed in the US as ZEPZELCA” → US brand name ZEPZELCA | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

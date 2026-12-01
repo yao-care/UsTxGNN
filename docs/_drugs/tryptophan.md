@@ -147,10 +147,16 @@ Showing 5 of 20 entries (FDA applications first, active before discontinued; NDC
 ## Safety Considerations
 
 - **Disease contraindication signals (knowledge graph, not label text):** autoimmune disease, systemic lupus erythematosus (including pediatric), anxiety disorder, neurotic disorder, dysthymic disorder, schizophrenia, phenylketonuria and other disorders of phenylalanine metabolism, and eosinophilia-myalgia syndrome (including the form associated with tryptophan).
-- **Historical concern:** Eosinophilia-myalgia syndrome was linked in 1989 to contaminated L-tryptophan products, and the literature describes the contamination as arising in production. This history, together with the cancelled US market status, warrants caution.
+- **Historical concern:** Eosinophilia-myalgia syndrome was linked in 1989 to contaminated L-tryptophan products, and the literature describes the contamination as arising in production. This history warrants caution.
 - **Drug interactions:** 17 interactions were identified.
   - **Major (9):** lorcaserin, dolasetron, palonosetron, ondansetron, fenfluramine, granisetron, sibutramine, methylene blue, doxepin (oral and topical), procarbazine. Most of these involve additive serotonergic effects.
   - **Moderate (6):** morphine, codeine, hydrocodone, cyproheptadine, ozanimod, ifosfamide.
+
+<!-- review:begin us-lic-20261201s-tryptophan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This history, together with the cancelled US market status, warrants caution." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tryptophan-1 -->
 
 Please refer to the package insert for label warnings and contraindications; these were not available for this report.
 
@@ -161,7 +167,13 @@ Please refer to the package insert for label warnings and contraindications; the
 **Decision: Hold**
 
 **Rationale:**
-The top prediction, restless legs syndrome, rests on two small studies from the 1980s with no modern RCTs or registered trials. Insomnia has the strongest rationale and some older controlled data, but the evidence is dated, no trials are registered, the US market status is cancelled only, and L-tryptophan carries a historical safety concern (eosinophilia-myalgia syndrome). The other predictions are model outputs without credible supporting evidence. Insomnia and restless legs syndrome may be framed as research questions at best.
+The top prediction, restless legs syndrome, rests on two small studies from the 1980s with no modern RCTs or registered trials. Insomnia has the strongest rationale and some older controlled data, but the evidence is dated, no trials are registered, and L-tryptophan carries a historical safety concern (eosinophilia-myalgia syndrome). The other predictions are model outputs without credible supporting evidence. Insomnia and restless legs syndrome may be framed as research questions at best.
+
+<!-- review:begin us-lic-20261201s-tryptophan-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "no trials are registered, the US market status is cancelled only, and L-tryptophan" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tryptophan-2 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
@@ -185,6 +197,8 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "Clarification of the regulatory pathway, given that the only US license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “cancelled market status” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “cancelled only” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

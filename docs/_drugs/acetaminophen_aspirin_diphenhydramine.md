@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-Acetaminophen, Aspirin, and Diphenhydramine is a fixed-dose combination commonly used for pain relief with sleep assistance (e.g., nighttime analgesic formulations). The TxGNN model returned **no predicted new indications** for this combination, and the drug is **not registered in the US database** as a unified combination product — making a standard repurposing evaluation infeasible at this time.
+Acetaminophen, Aspirin, and Diphenhydramine is a fixed-dose combination commonly used for pain relief with sleep assistance (e.g., nighttime analgesic formulations). The TxGNN model returned **no predicted new indications** for this combination, making a standard repurposing evaluation infeasible at this time.
+
+<!-- review:begin us-lic-20261201s-acetaminophen_aspirin_diphenhydramine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model returned **no predicted new indications** for this combination, and the drug is **not registered in the US database** as a unified combination product — making a standard repurposing evaluation infeasible at this time." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-acetaminophen_aspirin_diphenhydramine-1 -->
 
 ---
 
@@ -115,6 +121,19 @@ This pipeline run returned zero predicted indications, zero registered products,
 - Retrieve MOA data for each component from DrugBank API (data gap DG002)
 - Retrieve package insert warnings and contraindications (data gap DG001)
 - If repurposing analysis is the goal, consider running TxGNN against acetaminophen, aspirin, and diphenhydramine as individual drug nodes and then assess combination potential
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “not registered in the US database” → removed; no-prediction reason kept | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

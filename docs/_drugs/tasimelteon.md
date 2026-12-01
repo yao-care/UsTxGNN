@@ -59,6 +59,12 @@ According to the Mechanism of Action section of the FDA-approved prescribing inf
 
 No mechanistic link to the predicted indication could be identified. Polymicrogyria is a cortical malformation of developmental origin, and the circadian and sleep effects of MT1/MT2 agonism have no clear connection to it. The high score (0.9948) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. No trials or literature support it. It should be treated as a hypothesis-generating signal rather than a rationale for development.
 
+<!-- review:begin us-lic-20261201s-tasimelteon-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "not biological evidence. All US authorizations are also currently valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tasimelteon-2 -->
+
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
@@ -69,7 +75,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-All five authorizations are valid, and the compiled data does not list approved indication text for any of them.
+The compiled data does not list approved indication text for any of the authorizations; the current number and status of FDA applications and NDC listings for this drug are shown in the Quick Overview and in the table below.
+
+<!-- review:begin us-lic-20261201s-tasimelteon-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five authorizations are valid, and the compiled data does not list approved indication text for any of them." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tasimelteon-1 -->
 
 <!-- licenses:begin -->
 
@@ -96,7 +108,7 @@ Please refer to the package insert for warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no clinical trials, no literature, and no identifiable mechanistic link. The high TxGNN score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. All US authorizations are also currently valid.
+The prediction has no clinical trials, no literature, and no identifiable mechanistic link. The high TxGNN score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
 **To proceed, the following is needed:**
 - A plausible biological rationale connecting MT1/MT2 agonism to cortical malformation
@@ -123,6 +135,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "of the cancelled US authorizations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hetlioz (tasimelteon) prescribing information, Vanda Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ca4a9b63-708e-49e9-8f9b-010625443b90) |
+| 2026-12-01 | “all five valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “all currently valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

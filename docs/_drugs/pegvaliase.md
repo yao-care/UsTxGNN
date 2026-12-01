@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Pegvaliase is a PEGylated phenylalanine ammonia lyase enzyme therapy, marketed in the US as Palynziq. It is generally used to lower phenylalanine in phenylketonuria, but the label indication text is not available in the data compiled for this report.
+Pegvaliase is a PEGylated phenylalanine ammonia lyase enzyme therapy (US brand name Palynziq). It is generally used to lower phenylalanine in phenylketonuria, but the label indication text is not available in the data compiled for this report.
 The TxGNN model predicts it may be effective for **diabetic retinopathy**, but there are currently **0 clinical trials** and **0 publications** supporting this direction.
+
+<!-- review:begin us-lic-20261201s-pegvaliase-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Pegvaliase is a PEGylated phenylalanine ammonia lyase enzyme therapy, marketed in the US as Palynziq." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-pegvaliase-1 -->
 
 ## Quick Overview
 
@@ -95,7 +101,13 @@ Please refer to the package insert for the remaining safety information (warning
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a TxGNN model (deep learning) score, with no clinical trials, no publications, and no supported mechanism (Evidence Level L5). Pegvaliase also has a serious anaphylaxis risk. The drug is marketed in the US, with 1 valid licence out of 1.
+The prediction rests only on a TxGNN model (deep learning) score, with no clinical trials, no publications, and no supported mechanism (Evidence Level L5). Pegvaliase also has a serious anaphylaxis risk.
+
+<!-- review:begin us-lic-20261201s-pegvaliase-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Pegvaliase also has a serious anaphylaxis risk. The drug is marketed in the US, with 1 valid licence out of 1." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-pegvaliase-2 -->
 
 **To proceed, the following is needed:**
 - Package insert warnings and contraindications (a blocking gap for safety screening)
@@ -119,6 +131,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "Clarification of the regulatory status of the cancelled BLA and its approved indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c) |
+| 2026-12-01 | “marketed in the US as Palynziq” → US brand name Palynziq | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed, 1 of 1 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

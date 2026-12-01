@@ -39,8 +39,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 ## One-Sentence Summary
 
 This candidate is a 14-component nutritional supplement combination — including omega-3 fatty acids (DHA/EPA), active folate (5-MTHF), iron, iodine, and multiple vitamins — whose composition strongly suggests a prenatal or maternal nutrition indication.
-However, the TxGNN model returned **no predicted indications** for this candidate, and the drug is **not registered** in Taiwan under any authorization number.
+However, the TxGNN model returned **no predicted indications** for this candidate.
 Without regulatory baseline data or model output, this evaluation cannot progress beyond preliminary triage.
+
+<!-- review:begin us-lic-20261201s-alpha_-tocopherol_acetate_dl-_5-methyltetrahydrofo-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "However, the TxGNN model returned **no predicted indications** for this candidate, and the drug is **not registered** in Taiwan under any authorization number." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-alpha_-tocopherol_acetate_dl-_5-methyltetrahydrofo-1 -->
 
 ---
 
@@ -128,6 +134,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "3. **No Taiwan regulatory baseline** — zero approved licenses means there is no approved indication to seed the "original indication → new i" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "and no Taiwan regulatory baseline exists" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “not registered in Taiwan” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

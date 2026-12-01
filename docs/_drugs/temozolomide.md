@@ -92,13 +92,13 @@ Showing 5 of 18 entries (FDA applications first, active before discontinued; NDC
 
 <!-- licenses:end -->
 
-At least 6 approvals are on record (the sixth is ANDA213328, Nivagen Pharmaceuticals), and the list may be partial. Nearly all are single-ingredient oral capsules; an intravenous powder is also on record.
+Most of the US products in the FDA data are oral capsules; an intravenous powder (Temodar) is also on record.
 
-<!-- review:begin us-lic-20261124b-temozolomide-1 -->
+<!-- review:begin us-lic-20261201s-temozolomide-1 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "All are single-ingredient oral capsules." Corrected: the dosage-form statement did not match the dosage forms of all FDA applications on record (Drugs@FDA and the NDC Directory); see the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "At least 6 approvals are on record (the sixth is ANDA213328, Nivagen Pharmaceuticals), and the list may be partial. Nearly all are single-ingredient oral capsules; an intravenous powder is also on record." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
 
-<!-- review:end us-lic-20261124b-temozolomide-1 -->
+<!-- review:end us-lic-20261201s-temozolomide-1 -->
 
 ## Cytotoxicity
 
@@ -140,7 +140,8 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
-| 2026-11-24 | Corrected: "All are single-ingredient oral capsules." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-11-24 | Corrected: "All are single-ingredient oral capsules." | Superseded by the program-generated license table (was: Corrected) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “at least 6 approvals; nearly all single-ingredient capsules” → most are capsules; IV powder | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -38,7 +38,13 @@ Evidence Level: **L3** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Abatacept is a biologic that blocks T-cell co-stimulation and is already marketed in the United States. The TxGNN model predicts it may be effective for **ankylosing spondylitis**. Support is thin: **1 small open-label Phase 2 pilot trial** and **1 open-label pilot publication** study the disease directly. Several reviews describe abatacept as not effective in axial spondyloarthritis.
+Abatacept is a biologic that blocks T-cell co-stimulation (US brand name Orencia). The TxGNN model predicts it may be effective for **ankylosing spondylitis**. Support is thin: **1 small open-label Phase 2 pilot trial** and **1 open-label pilot publication** study the disease directly. Several reviews describe abatacept as not effective in axial spondyloarthritis.
+
+<!-- review:begin us-lic-20261201s-abatacept-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Abatacept is a biologic that blocks T-cell co-stimulation and is already marketed in the United States." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-abatacept-1 -->
 
 ## Quick Overview
 
@@ -123,11 +129,12 @@ The only direct evidence is a small, uncontrolled pilot trial with unknown statu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
+| 2026-12-01 | “already marketed in the United States” → US brand name Orencia | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

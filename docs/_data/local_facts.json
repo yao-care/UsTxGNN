@@ -21,12 +21,12 @@
   "items_current": 9959
  },
  "reviews": {
-  "records": 2176,
-  "pages": 919,
-  "public_pages_with_records": 896,
+  "records": 2372,
+  "pages": 945,
+  "public_pages_with_records": 908,
   "by_action": {
    "annotate": 1,
-   "correct": 1356,
+   "correct": 1552,
    "mechanism": 819
   }
  },
@@ -160,7 +160,7 @@
    "l": "L5",
    "lt": 8,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "recalcitrant atopic dermatitis"
   },
   {
@@ -169,7 +169,7 @@
    "l": "L5",
    "lt": 5,
    "lv": 0,
-   "r": 1,
+   "r": 3,
    "i": "zinc, elevated plasma"
   },
   {
@@ -187,7 +187,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "atrophoderma vermiculata"
   },
   {
@@ -196,7 +196,7 @@
    "l": "L4",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 4,
    "i": "migraine disorder"
   },
   {
@@ -205,7 +205,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 4,
    "i": "insomnia (disease)"
   },
   {
@@ -257,22 +257,22 @@
    "i": "feline acquired immunodeficiency syndrome"
   },
   {
-   "t": "Dexamethasone",
-   "u": "/drugs/dexamethasone/",
-   "l": "L5",
-   "lt": 159,
-   "lv": 65,
+   "t": "Dasatinib",
+   "u": "/drugs/dasatinib/",
+   "l": "L2",
+   "lt": 13,
+   "lv": 13,
    "r": 5,
-   "i": "alopecia mucinosa"
+   "i": "Ewing sarcoma"
   },
   {
-   "t": "Folic Acid",
-   "u": "/drugs/folic-acid/",
+   "t": "Deanol",
+   "u": "/drugs/deanol/",
    "l": "L5",
-   "lt": 57,
-   "lv": 17,
+   "lt": 0,
+   "lv": 0,
    "r": 5,
-   "i": "biotin metabolic disease"
+   "i": "insomnia (disease)"
   }
  ],
  "example": {
@@ -286,198 +286,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Hydroxyurea",
-   "u": "/drugs/hydroxyurea/",
-   "s": "Corrected: \"Clarification of the US regulatory position, since 7 authorizations are currently valid\"",
-   "d": "2026-11-25"
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "“licence cancelled” → premise removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sumatriptan",
-   "u": "/drugs/sumatriptan/",
-   "s": "Removed: \"Only part of the licence list is held in the data; the list may be incomplete.\"",
-   "d": "2026-11-24"
+   "t": "Voxelotor",
+   "u": "/drugs/voxelotor/",
+   "s": "“both cancelled, none marketed” → current status (pointer) bears on feasibility",
+   "d": "2026-12-01"
   },
   {
-   "t": "Undecylenic Acid",
-   "u": "/drugs/undecylenic-acid/",
-   "s": "Removed: \"All three are single-ingredient products.\"",
-   "d": "2026-11-24"
+   "t": "Vorinostat",
+   "u": "/drugs/vorinostat/",
+   "s": "“currently marketed in the United States” → US brand name Zolinza",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tretinoin",
-   "u": "/drugs/tretinoin/",
-   "s": "Removed: \"All listed products are topical (gel, cream, lotion).\"",
-   "d": "2026-11-24"
+   "t": "Viloxazine",
+   "u": "/drugs/viloxazine/",
+   "s": "“marketed as an extended-release product” → extended-release product (Qelbree) labeled for ADHD",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trastuzumab",
-   "u": "/drugs/trastuzumab/",
-   "s": "Removed: \"Four further listings are not shown: HERZUMA (BLA761091), OGIVRI (BLA761074), HERCESSI (BLA761346)…",
-   "d": "2026-11-24"
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "“only record cancelled” → premise removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tocilizumab",
-   "u": "/drugs/tocilizumab/",
-   "s": "Removed: \"A sixth license, BLA761275 (TYENNE, injection solution concentrate, Fresenius Kabi), is also…",
-   "d": "2026-11-24"
+   "t": "Uric Acid",
+   "u": "/drugs/uric-acid/",
+   "s": "“only authorization, cancelled” → entries include liquid products",
+   "d": "2026-12-01"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "Removed: \"The records compiled for this report list 13 ANDAs, and the list may be partial.\"",
-   "d": "2026-11-24"
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "“cancelled only” → removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trolamine Salicylate",
+   "u": "/drugs/trolamine-salicylate/",
+   "s": "“why the licenses were cancelled” → US regulatory status",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tripelennamine",
+   "u": "/drugs/tripelennamine/",
+   "s": "“only cream and liquid, now cancelled” → pointer",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Triheptanoin",
+   "u": "/drugs/triheptanoin/",
+   "s": "“was marketed as DOJOLVI” → US brand name DOJOLVI",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "“marketed in the US as Enhertu” → US brand name Enhertu",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tolcapone",
+   "u": "/drugs/tolcapone/",
+   "s": "“neither valid” → pointer",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Titanium Dioxide",
+   "u": "/drugs/titanium-dioxide/",
+   "s": "“marketed, 2 valid” → removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tiopronin",
+   "u": "/drugs/tiopronin/",
+   "s": "“7 valid” → pointer",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tildrakizumab",
+   "u": "/drugs/tildrakizumab/",
+   "s": "“marketed in the US as ILUMYA” → US brand name ILUMYA",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Thyrotropin Alfa",
+   "u": "/drugs/thyrotropin-alfa/",
+   "s": "“marketed, 1 of 1 valid” → removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Terazosin",
+   "u": "/drugs/terazosin/",
+   "s": "“5 valid” → pointer",
+   "d": "2026-12-01"
   },
   {
    "t": "Temozolomide",
    "u": "/drugs/temozolomide/",
-   "s": "Corrected: \"All are single-ingredient oral capsules.\"",
-   "d": "2026-11-24"
+   "s": "“at least 6 approvals; nearly all single-ingredient capsules” → most are capsules; IV powder",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sofosbuvir",
-   "u": "/drugs/sofosbuvir/",
-   "s": "Removed: \"Two further licences are not listed here: NDA212477 (Harvoni, pellet) and NDA209195 (Vosevi…",
-   "d": "2026-11-24"
+   "t": "Telotristat Ethyl",
+   "u": "/drugs/telotristat-ethyl/",
+   "s": "“was marketed as Xermelo” → US brand name Xermelo",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tasimelteon",
+   "u": "/drugs/tasimelteon/",
+   "s": "“all currently valid” → removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Talimogene Laherparepvec",
+   "u": "/drugs/talimogene-laherparepvec/",
+   "s": "“1 of 1 valid” → pointer",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Streptozocin",
+   "u": "/drugs/streptozocin/",
+   "s": "“license cancelled” → removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sodium Ferric Gluconate Complex",
+   "u": "/drugs/sodium-ferric-gluconate-complex/",
+   "s": "“marketed, 2 of 2 valid” → removed",
+   "d": "2026-12-01"
   },
   {
    "t": "Sevoflurane",
    "u": "/drugs/sevoflurane/",
-   "s": "Removed: \"One further authorization (ANDA214382, Lannett Company, Inc.) is also valid.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Scopolamine",
-   "u": "/drugs/scopolamine/",
-   "s": "Corrected: \"The nine US license records for scopolamine are all valid.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Propafenone",
-   "u": "/drugs/propafenone/",
-   "s": "Removed: \"Four further cancelled ANDAs (Northstar, Strides, Rising, Bryant Ranch Prepack) are not listed.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Prochlorperazine",
-   "u": "/drugs/prochlorperazine/",
-   "s": "Removed: \"Six further cancelled ANDAs exist (tablets, film-coated tablets and an injection) from other…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Prednisolone",
-   "u": "/drugs/prednisolone/",
-   "s": "Removed: \"Note that some listed licenses are for methylprednisolone products (e.g., SOLU-MEDROL), which are a…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Povidone",
-   "u": "/drugs/povidone/",
-   "s": "Corrected: \"The only US authorization on record is cancelled, and\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Phenazopyridine",
-   "u": "/drugs/phenazopyridine/",
-   "s": "Corrected: \"The only US product record compiled for this report is a cancelled tablet, and it carries no…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Pegfilgrastim",
-   "u": "/drugs/pegfilgrastim/",
-   "s": "Corrected: \"All seven US biologics licenses for pegfilgrastim are valid,\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Palonosetron",
-   "u": "/drugs/palonosetron/",
-   "s": "Removed: \"Only injectable forms are listed.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Nitrous Oxide",
-   "u": "/drugs/nitrous-oxide/",
-   "s": "Corrected: \"All three listed authorizations are valid,\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Methylene Blue",
-   "u": "/drugs/methylene-blue/",
-   "s": "Corrected: \"All 10 US authorizations are listed as valid,\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Mannitol",
-   "u": "/drugs/mannitol/",
-   "s": "Removed: \"Two further cancelled authorizations are not shown: QR PAIN (cream) and Sorbitol-Mannitol…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Lacosamide",
-   "u": "/drugs/lacosamide/",
-   "s": "Corrected: \"Available dosage forms across all licenses: oral tablets (plain and film-coated), oral solution…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Labetalol",
-   "u": "/drugs/labetalol/",
-   "s": "Removed: \"Four more authorizations (oral tablets and injections) are also cancelled.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Icosapent Ethyl",
-   "u": "/drugs/icosapent-ethyl/",
-   "s": "Corrected: \"All 10 authorizations below are listed as valid.\"",
-   "d": "2026-11-24"
+   "s": "“all 6 valid” → pointer",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Hydroxyurea",
-   "u": "/drugs/hydroxyurea/",
-   "s": "Corrected: \"Clarification of the US regulatory position, since 7 authorizations are currently valid\"",
-   "d": "2026-11-25"
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "“licence cancelled” → premise removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sumatriptan",
-   "u": "/drugs/sumatriptan/",
-   "s": "Removed: \"Only part of the licence list is held in the data; the list may be incomplete.\"",
-   "d": "2026-11-24"
+   "t": "Voxelotor",
+   "u": "/drugs/voxelotor/",
+   "s": "“both cancelled, none marketed” → current status (pointer) bears on feasibility",
+   "d": "2026-12-01"
   },
   {
-   "t": "Undecylenic Acid",
-   "u": "/drugs/undecylenic-acid/",
-   "s": "Removed: \"All three are single-ingredient products.\"",
-   "d": "2026-11-24"
+   "t": "Vorinostat",
+   "u": "/drugs/vorinostat/",
+   "s": "“currently marketed in the United States” → US brand name Zolinza",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tretinoin",
-   "u": "/drugs/tretinoin/",
-   "s": "Removed: \"All listed products are topical (gel, cream, lotion).\"",
-   "d": "2026-11-24"
+   "t": "Viloxazine",
+   "u": "/drugs/viloxazine/",
+   "s": "“marketed as an extended-release product” → extended-release product (Qelbree) labeled for ADHD",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trastuzumab",
-   "u": "/drugs/trastuzumab/",
-   "s": "Removed: \"Four further listings are not shown: HERZUMA (BLA761091), OGIVRI (BLA761074), HERCESSI (BLA761346)…",
-   "d": "2026-11-24"
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "“only record cancelled” → premise removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tocilizumab",
-   "u": "/drugs/tocilizumab/",
-   "s": "Removed: \"A sixth license, BLA761275 (TYENNE, injection solution concentrate, Fresenius Kabi), is also…",
-   "d": "2026-11-24"
+   "t": "Uric Acid",
+   "u": "/drugs/uric-acid/",
+   "s": "“only authorization, cancelled” → entries include liquid products",
+   "d": "2026-12-01"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "Removed: \"The records compiled for this report list 13 ANDAs, and the list may be partial.\"",
-   "d": "2026-11-24"
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "“cancelled only” → removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Temozolomide",
-   "u": "/drugs/temozolomide/",
-   "s": "Corrected: \"All are single-ingredient oral capsules.\"",
-   "d": "2026-11-24"
+   "t": "Trolamine Salicylate",
+   "u": "/drugs/trolamine-salicylate/",
+   "s": "“why the licenses were cancelled” → US regulatory status",
+   "d": "2026-12-01"
   }
  ],
  "files": {

@@ -133,7 +133,13 @@ The prediction for autoimmune oophoritis is supported only by a TxGNN model (dee
 - Mechanism of action data for insulin human
 - A literature and trial search specific to autoimmune oophoritis and insulin, to test whether any real-world support exists
 - Route compatibility and similarity-to-original-indication assessments, which are still pending
-- Clarification of the regulatory picture, since the drug is marketed with 8 valid licenses
+- Clarification of the regulatory picture (current status shown in the Quick Overview and in the table under US Market Information)
+
+<!-- review:begin us-lic-20261201s-insulin_human-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of the regulatory picture, since the drug is marketed with 8 valid licenses" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-insulin_human-1 -->
 
 <!-- review:begin log -->
 
@@ -145,6 +151,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "The compiled data lists 8 authorizations in total, all with cancelled status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Humulin R U-500 Kwikpen (insulin human) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60e8dd0-1d48-4dc9-87fd-e14675255e8c) |
+| 2026-12-01 | “marketed with 8 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

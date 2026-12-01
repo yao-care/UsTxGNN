@@ -119,7 +119,13 @@ No warning or contraindication data (label-based or knowledge-graph-based) were 
 **Decision: Hold**
 
 **Rationale:**
-The prediction for uterine corpus PEComa rests on the model score alone (L5). There are no trials or publications, and the known biology of this tumor points to mTOR rather than JAK/STAT signaling. All three US licenses are also valid.
+The prediction for uterine corpus PEComa rests on the model score alone (L5). There are no trials or publications, and the known biology of this tumor points to mTOR rather than JAK/STAT signaling.
+
+<!-- review:begin us-lic-20261201s-ruxolitinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "rather than JAK/STAT signaling. All three US licenses are also valid." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-ruxolitinib-1 -->
 
 **To proceed, the following is needed:**
 - Any preclinical or clinical evidence linking JAK/STAT signaling to PEComa
@@ -134,11 +140,12 @@ The prediction for uterine corpus PEComa rests on the model score alone (L5). Th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
+| 2026-12-01 | “all three valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

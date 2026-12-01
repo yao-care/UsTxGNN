@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-Acetaminophen and Aspirin is a well-established analgesic and antipyretic combination widely used for pain and fever management worldwide. However, the TxGNN model did not generate any new indication predictions for this combination drug entry, and the combination product has no registration records in the current regulatory database. This report documents the current data status and outlines the remediation steps required before a formal repurposing evaluation can proceed.
+Acetaminophen and Aspirin is a well-established analgesic and antipyretic combination widely used for pain and fever management worldwide. However, the TxGNN model did not generate any new indication predictions for this combination drug entry; the current FDA application and NDC listing status of the combination is shown in the Quick Overview. This report documents the current data status and outlines the remediation steps required before a formal repurposing evaluation can proceed.
+
+<!-- review:begin us-lic-20261201s-acetaminophen_aspirin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "However, the TxGNN model did not generate any new indication predictions for this combination drug entry, and the combination product has no registration records in the current regulatory database." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-acetaminophen_aspirin-1 -->
 
 ---
 
@@ -60,7 +66,13 @@ Acetaminophen and Aspirin is a well-established analgesic and antipyretic combin
 
 Currently, detailed mechanism of action data is not available in this Evidence Pack. Acetaminophen (paracetamol) is a centrally-acting analgesic and antipyretic agent, while Aspirin (acetylsalicylic acid) is a non-selective COX inhibitor with analgesic, anti-inflammatory, antipyretic, and antiplatelet properties. As individual drugs, both have decades of well-documented clinical use and are among the most widely marketed OTC analgesics globally.
 
-The combination product returned zero results from the regulatory database query, suggesting it is not registered as a fixed-dose combination under this exact naming string in the current market. Notably, the DrugBank query returned 1 result, indicating that component-level data exists but was not successfully mapped into this Evidence Pack — likely because the combined string `"ACETAMINOPHEN; ASPIRIN"` did not match a single DrugBank entity.
+The current FDA application and NDC listing status of the combination product is shown in the Quick Overview. Notably, the DrugBank query returned 1 result, indicating that component-level data exists but was not successfully mapped into this Evidence Pack — likely because the combined string `"ACETAMINOPHEN; ASPIRIN"` did not match a single DrugBank entity.
+
+<!-- review:begin us-lic-20261201s-acetaminophen_aspirin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The combination product returned zero results from the regulatory database query, suggesting it is not registered as a fixed-dose combination under this exact naming string in the current market." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-acetaminophen_aspirin-2 -->
 
 Because no TxGNN repurposing predictions were generated for this entry, a formal comparison between original and predicted indications cannot be performed. The evaluation is blocked at the data preparation stage.
 
@@ -80,7 +92,13 @@ Currently no related literature available in this Evidence Pack.
 
 ## Market Information
 
-This combination product has no registration records in the current regulatory database query. Individual components (acetaminophen and aspirin) are widely available as separate products in most markets, but their status as a fixed-dose combination under this exact entry could not be confirmed.
+The current FDA application and NDC listing status of this combination product is shown in the Quick Overview. Individual components (acetaminophen and aspirin) are widely available as separate products in most markets, but their status as a fixed-dose combination under this exact entry could not be confirmed.
+
+<!-- review:begin us-lic-20261201s-acetaminophen_aspirin-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This combination product has no registration records in the current regulatory database query." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-acetaminophen_aspirin-3 -->
 
 ---
 
@@ -97,7 +115,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-This Evidence Pack contains multiple blocking data gaps — no TxGNN predictions were generated, no regulatory license records exist for the combination product, and both MOA and safety data are absent. A meaningful repurposing evaluation cannot proceed in its current state.
+This Evidence Pack contains multiple blocking data gaps — no TxGNN predictions were generated, and both MOA and safety data are absent. A meaningful repurposing evaluation cannot proceed in its current state.
+
+<!-- review:begin us-lic-20261201s-acetaminophen_aspirin-4 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "no TxGNN predictions were generated, no regulatory license records exist for the combination product, and both MOA" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-acetaminophen_aspirin-4 -->
 
 **To proceed, the following is needed:**
 
@@ -106,6 +130,22 @@ This Evidence Pack contains multiple blocking data gaps — no TxGNN predictions
 - **Source safety data**: Obtain the package insert (仿單/prescribing information) for each component to populate warnings, contraindications, and drug interactions
 - **Retrieve MOA from DrugBank**: The DrugBank query returned 1 result — extract MOA, drug categories, and toxicity data from that record
 - **Verify regulatory status**: Confirm whether this combination product is marketed under a different brand name or trade name that may explain the zero-result regulatory query
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no registration records” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “zero results, not registered” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no registration records” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no license records” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

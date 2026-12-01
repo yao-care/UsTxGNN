@@ -87,7 +87,13 @@ Currently no related literature available for this combination under a unified d
 
 ## US Market Information
 
-No approved licenses found. This combination is not registered in the queried regulatory databases.
+The current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-alpha_-tocopherol_beta_-carotene_american_ginseng_-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No approved licenses found. This combination is not registered in the queried regulatory databases." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-alpha_-tocopherol_beta_-carotene_american_ginseng_-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ The TxGNN pipeline was unable to generate predictions because the multi-ingredie
 - **Formulation intent clarification**: Determine whether this is a proprietary fixed-dose combination product or a compounded preparation, and identify its intended therapeutic area (e.g., immunodeficiency, oncology supportive care, general wellness).
 - **Phytolacca safety review**: Commission a dedicated toxicological assessment for pokeweed root before any clinical consideration.
 - **Original indication documentation**: Retrieve package insert or prescribing history from the originating market to establish a baseline indication for comparison.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no licenses, not registered” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -121,14 +121,26 @@ Please refer to the package insert for warnings and contraindications.
 **Decision: Hold**
 
 **Rationale:**
-The prediction for renal tubular acidosis has a high model score but no clinical trials or publications. The mechanistic link is indirect (through Fanconi-type tubular dysfunction in tyrosinemia type 1). The drug is marketed with six valid US licenses. The score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
+The prediction for renal tubular acidosis has a high model score but no clinical trials or publications. The mechanistic link is indirect (through Fanconi-type tubular dysfunction in tyrosinemia type 1). The score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
+
+<!-- review:begin us-lic-20261201s-nitisinone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "in tyrosinemia type 1). The drug is marketed with six valid US licenses." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-nitisinone-2 -->
 
 **To proceed, the following is needed:**
 - Retrieve and review the current FDA package insert (warnings and contraindications)
 - Confirm the mechanism of action from DrugBank
 - Literature search and preclinical or case-level evidence for nitisinone in renal tubular acidosis, separating tyrosinemia-related tubulopathy from other causes
-- Clarify the regulatory and market status, since the drug is marketed with six valid US licenses
+- Clarify the regulatory and market status (current status shown in the Quick Overview and in the table under US Market Information)
 - Review the kidney-disease contraindication signal and assess a safety monitoring plan
+
+<!-- review:begin us-lic-20261201s-nitisinone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarify the regulatory and market status, since the drug is marketed with six valid US licenses" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-nitisinone-1 -->
 
 <!-- review:begin log -->
 
@@ -139,6 +151,8 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "A sixth entry, ANDA212390 (Nitisinone, Analog Pharma, capsule), is also cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “marketed with six valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “six valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

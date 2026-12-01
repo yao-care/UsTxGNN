@@ -84,7 +84,13 @@ No drug interaction records were found. Please refer to the package insert for f
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a model score, with no clinical trials or publications for this disease and no plausible mechanism linking PEG 3500 to the keratinization defect. The drug is also not marketed in the US, which complicates any development path.
+The prediction rests only on a model score, with no clinical trials or publications for this disease and no plausible mechanism linking PEG 3500 to the keratinization defect.
+
+<!-- review:begin us-lic-20261201s-polyethylene_glycol_3500-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "linking PEG 3500 to the keratinization defect. The drug is also not marketed in the US, which complicates any development path." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-polyethylene_glycol_3500-1 -->
 
 **To proceed, the following is needed:**
 - Detailed mechanism of action data and a testable mechanistic hypothesis for ichthyosis
@@ -101,6 +107,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "There are no clinical trials or publications, the mechanism is unknown, oral PEG 3500 is minimally absorbed, and the only US license is canc" | No longer present after the report was regenerated (2026-11-16: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “not marketed in the US” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

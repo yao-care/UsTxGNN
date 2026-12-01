@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Inclisiran is a small interfering RNA (siRNA) that targets PCSK9 and is marketed in the US under the brand name LEQVIO. The TxGNN model (deep learning) predicts it may be effective for **potassium deficiency disease**, but **no clinical trials or publications** currently support this prediction. The score is a computational result from the TxGNN model only.
+Inclisiran is a small interfering RNA (siRNA) that targets PCSK9 (US brand name LEQVIO). The TxGNN model (deep learning) predicts it may be effective for **potassium deficiency disease**, but **no clinical trials or publications** currently support this prediction. The score is a computational result from the TxGNN model only.
+
+<!-- review:begin us-lic-20261201s-inclisiran-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Inclisiran is a small interfering RNA (siRNA) that targets PCSK9 and is marketed in the US under the brand name LEQVIO." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-inclisiran-1 -->
 
 ## Quick Overview
 
@@ -94,7 +100,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a TxGNN model (deep learning) score, which may reflect similarities the model learned between related diseases, not biological evidence. There is no mechanistic rationale, no relevant clinical trial, and no literature for potassium deficiency disease. The drug is marketed, with 1 valid licence of 1.
+The prediction rests only on a TxGNN model (deep learning) score, which may reflect similarities the model learned between related diseases, not biological evidence. There is no mechanistic rationale, no relevant clinical trial, and no literature for potassium deficiency disease.
+
+<!-- review:begin us-lic-20261201s-inclisiran-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and no literature for potassium deficiency disease. The drug is marketed, with 1 valid licence of 1." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-inclisiran-2 -->
 
 **To proceed, the following is needed:**
 - Documented original indication and approved indication text from the FDA label
@@ -107,11 +119,13 @@ The prediction rests only on a TxGNN model (deep learning) score, which may refl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
+| 2026-12-01 | “marketed under the brand name LEQVIO” → US brand name LEQVIO | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “marketed, 1 of 1 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

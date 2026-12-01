@@ -125,7 +125,26 @@ The prediction rests on one small, completed, non-phased trial and one related p
 - Larger, adequately powered trials in hypertension, followed by studies on cardiovascular disease outcomes
 - Mechanism of action data for peppermint oil, especially vascular and calcium channel effects
 - Safety information from the FDA package insert (warnings, contraindications) and drug interaction data
-- Clarification of the regulatory status and intended product type, since the cancelled authorizations are for topical liquids and patches, not oral formulations like those tested in the trials
+- Clarification of the regulatory status and intended product type, since the US entries in the FDA data are topical or rectal products (oils, liquids, patches, creams, ointment, suppositories), not oral formulations like those tested in the trials
+
+<!-- review:begin us-lic-20261201s-peppermint_oil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarification of the regulatory status and intended product type, since the cancelled authorizations are for topical liquids and patches, not oral formulations like those tested in the trials" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-peppermint_oil-1 -->
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “cancelled authorizations for topical liquids and patches” → US entries are topical/rectal products | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

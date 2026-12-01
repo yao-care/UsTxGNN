@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Tildrakizumab is an anti-IL-23 p19 monoclonal antibody marketed in the US as ILUMYA. The indication text was not captured in the data compiled for this report, but the drug is known as a treatment for plaque psoriasis.
+Tildrakizumab is an anti-IL-23 p19 monoclonal antibody (US brand name ILUMYA). The indication text was not captured in the data compiled for this report, but the drug is known as a treatment for plaque psoriasis.
 The TxGNN model predicts it may be effective for **severe nonproliferative diabetic retinopathy**, but there are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201s-tildrakizumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tildrakizumab is an anti-IL-23 p19 monoclonal antibody marketed in the US as ILUMYA." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-tildrakizumab-1 -->
 
 ## Quick Overview
 
@@ -131,6 +137,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "In addition, the only US license is recorded as cancelled, and the package insert safety data has not been obtained" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "and of the regulatory implications of the cancelled license status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilumya (tildrakizumab-asmn) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6a322bb-51b9-4f0e-8642-62a9682ffcde) |
+| 2026-12-01 | “marketed in the US as ILUMYA” → US brand name ILUMYA | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

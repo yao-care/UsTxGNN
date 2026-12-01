@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Secale cereale pollen (rye pollen extract) was marketed in the US as an allergenic extract solution, but no approved indication is recorded in the data compiled for this report.
+Secale cereale pollen (rye pollen extract) appears in the US FDA data as an allergenic extract solution, but no approved indication is recorded in the data compiled for this report.
 The TxGNN model predicts it may be effective for **alopecia**,
 but currently there are **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the model alone.
+
+<!-- review:begin us-lic-20261201s-secale_cereale_pollen-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Secale cereale pollen (rye pollen extract) was marketed in the US as an allergenic extract solution, but" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-secale_cereale_pollen-1 -->
 
 ## Quick Overview
 
@@ -124,6 +130,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, and safety and mechanism data are missing, so the project should not advance" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "and a review of the cancelled license's history" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “marketed as an allergenic extract” → appears in the FDA data as one | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

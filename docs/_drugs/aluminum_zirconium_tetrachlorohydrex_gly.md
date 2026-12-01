@@ -40,7 +40,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 Aluminum Zirconium Tetrachlorohydrex Gly is an aluminum-zirconium complex widely used as an active antiperspirant ingredient in personal care products, primarily functioning by forming transient plugs in eccrine sweat ducts to mechanically reduce perspiration.
 
-The TxGNN model **did not generate any predicted new indications** for this compound, and no pharmaceutical registrations were found in either Taiwan or US databases, meaning there is currently **no evidence base** to support a drug repurposing evaluation.
+The TxGNN model **did not generate any predicted new indications** for this compound, meaning there is currently **no evidence base** to support a drug repurposing evaluation.
+
+<!-- review:begin us-lic-20261201s-aluminum_zirconium_tetrachlorohydrex_gly-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The TxGNN model **did not generate any predicted new indications** for this compound, and no pharmaceutical registrations were found in either Taiwan or US databases, meaning there is currently **no evidence base** to support a drug repurposing evaluation." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aluminum_zirconium_tetrachlorohydrex_gly-1 -->
 
 ## Quick Overview
 
@@ -71,7 +77,13 @@ Please refer to the package insert or cosmetic product safety data sheet for saf
 **Decision: Hold**
 
 **Rationale:**
-Aluminum Zirconium Tetrachlorohydrex Gly is a cosmetically regulated antiperspirant active ingredient with no pharmaceutical registrations, no systemic pharmacological mechanism, and no TxGNN-generated repurposing predictions. It does not currently meet the entry criteria for drug repurposing evaluation.
+Aluminum Zirconium Tetrachlorohydrex Gly is a cosmetically regulated antiperspirant active ingredient with no systemic pharmacological mechanism and no TxGNN-generated repurposing predictions. It does not currently meet the entry criteria for drug repurposing evaluation.
+
+<!-- review:begin us-lic-20261201s-aluminum_zirconium_tetrachlorohydrex_gly-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "antiperspirant active ingredient with no pharmaceutical registrations, no systemic pharmacological mechanism, and no TxGNN-generated repurposing predictions." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aluminum_zirconium_tetrachlorohydrex_gly-2 -->
 
 **To proceed, the following is needed:**
 
@@ -79,6 +91,20 @@ Aluminum Zirconium Tetrachlorohydrex Gly is a cosmetically regulated antiperspir
 - If a specific therapeutic hypothesis exists, a manual literature review of primary research (not TxGNN) should be conducted, as the compound falls outside the model's coverage scope
 - Retrieve full DrugBank entry (DrugBank query returned 1 result per the query log) to confirm molecular target annotations, if any exist
 - Clarify regulatory pathway: if the intention is to develop a dermatological prescription product (e.g., for primary hyperhidrosis), an NDA/505(b)(2) pathway assessment is more appropriate than a repurposing analysis
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no registrations in Taiwan or US” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no registrations” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

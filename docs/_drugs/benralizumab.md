@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Benralizumab is an anti-IL-5 receptor alpha antibody. Its original indications are eosinophilic pneumonia and pulmonary eosinophilia, and it is marketed in the US for severe eosinophilic asthma and eosinophilic granulomatosis with polyangiitis.
+Benralizumab is an anti-IL-5 receptor alpha antibody. Its original indications are eosinophilic pneumonia and pulmonary eosinophilia, and its US labeled uses include severe eosinophilic asthma and eosinophilic granulomatosis with polyangiitis (US brand name Fasenra).
 The TxGNN model's top-scoring predictions have no supporting studies. The best-supported prediction is **Dermatitis** (rank 2), backed by **3 clinical trials** and **20 publications**, but the key placebo-controlled trial was terminated and the published results report no benefit in atopic dermatitis.
+
+<!-- review:begin us-lic-20261201s-benralizumab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Its original indications are eosinophilic pneumonia and pulmonary eosinophilia, and it is marketed in the US for severe eosinophilic asthma and eosinophilic granulomatosis with polyangiitis." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-benralizumab-1 -->
 
 ---
 
@@ -143,6 +149,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "since the data list the BLA as cancelled while pharmacology data describe approved uses" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fasenra (benralizumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784) |
+| 2026-12-01 | “marketed in the US for” → US labeled uses include … (Fasenra) | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

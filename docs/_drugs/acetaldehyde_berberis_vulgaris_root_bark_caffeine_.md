@@ -70,11 +70,11 @@ Because no single DrugBank ID was resolved for this multi-ingredient formula, th
 
 ## US Market Information
 
-This formula has no recorded market authorizations.
+The current FDA application and NDC listing status is shown in the Quick Overview.
 
 <!-- review:begin us-lic-20261105-acetaldehyde_berberis_vulgaris_root_bark_caffeine_-1 -->
 
-> **Review correction (2026-11-05)**: Originally stated: "This formula has no recorded market authorizations. The TFDA query confirmed 0 licenses and no approved dosage forms or indications." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "This formula has no recorded market authorizations. The TFDA query confirmed 0 licenses and no approved dosage forms or indications." Removed: leftover template text about Taiwan's TFDA, which does not apply to this US page. Updated 2026-12-01: fixed licence counts/status removed; the current state is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261105-acetaldehyde_berberis_vulgaris_root_bark_caffeine_-1 -->
 
@@ -115,7 +115,7 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-05 | Removed: "The TFDA query confirmed 0 licenses and no approved dosage forms or indications" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "The TFDA query confirmed 0 licenses and no approved dosage forms or indications" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "TFDA package inserts and" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 
 <!-- review:end log -->

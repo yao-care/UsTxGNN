@@ -72,7 +72,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-The available US products are topical: a cream and a gel. All are single-ingredient products. The local records do not include approved-indication text, and the record set may be partial.
+The US products in the FDA data include topical creams. The local records do not include approved-indication text, and the record set may be partial.
+
+<!-- review:begin us-lic-20261201s-butenafine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The available US products are topical: a cream and a gel. All are single-ingredient products." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-butenafine-1 -->
 
 <!-- licenses:begin -->
 
@@ -102,6 +108,19 @@ The prediction score is high (0.9902), but no trials or publications address thi
 - Obtain detailed mechanism of action data.
 - Assess whether topical butenafine can reach the hair follicle and hair shaft, or whether a systemic route would be required.
 - Search for preclinical, in vitro (e.g., activity against *Trichophyton tonsurans*) or clinical data in hair-shaft dermatophyte infections.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “cream and gel, all single-ingredient” → FDA data include topical creams | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

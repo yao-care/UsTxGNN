@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 ## One-Sentence Summary
 
-This Evidence Pack describes a 14-ingredient compound (including Senna Leaf, Goldenseal, Anacardium Occidentale Fruit, and mineral/inorganic constituents consistent with a homeopathic formulation) with no registered original indication and no US market authorization.
+This Evidence Pack describes a 14-ingredient compound (including Senna Leaf, Goldenseal, Anacardium Occidentale Fruit, and mineral/inorganic constituents consistent with a homeopathic formulation) with no registered original indication.
 The TxGNN model was **unable to generate any repurposing prediction** for this compound — most likely because none of the 14 ingredients could be mapped to a DrugBank node in the knowledge graph.
 Without a valid prediction target, this report serves as a **data-gap summary and triage record** rather than a standard repurposing evaluation.
+
+<!-- review:begin us-lic-20261201s-aluminum_oxide_ammonium_carbonate_anacardium_occid-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "with no registered original indication and no US market authorization." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aluminum_oxide_ammonium_carbonate_anacardium_occid-2 -->
 
 ---
 
@@ -82,7 +88,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-No authorizations found for this compound in the regulatory database. The query returned zero matching records.
+The current FDA application and NDC listing status is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-aluminum_oxide_ammonium_carbonate_anacardium_occid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "No authorizations found for this compound in the regulatory database. The query returned zero matching records." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aluminum_oxide_ammonium_carbonate_anacardium_occid-1 -->
 
 ---
 
@@ -101,7 +113,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The TxGNN pipeline could not generate any repurposing prediction because the compound lacks a DrugBank identifier and no individual ingredient mapping succeeded. Combined with zero regulatory authorizations and complete absence of safety documentation, there is no evaluable evidence base to support moving forward.
+The TxGNN pipeline could not generate any repurposing prediction because the compound lacks a DrugBank identifier and no individual ingredient mapping succeeded. Combined with the complete absence of safety documentation, there is no evaluable evidence base to support moving forward.
+
+<!-- review:begin us-lic-20261201s-aluminum_oxide_ammonium_carbonate_anacardium_occid-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Combined with zero regulatory authorizations and complete absence of safety documentation," Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-aluminum_oxide_ammonium_carbonate_anacardium_occid-3 -->
 
 **To proceed, the following is needed:**
 
@@ -110,6 +128,21 @@ The TxGNN pipeline could not generate any repurposing prediction because the com
 - **Safety documentation**: Obtain the package insert or equivalent monograph to populate key warnings, contraindications, and drug interactions — currently all flagged as blocking data gaps (DG001).
 - **MOA clarification**: Establish whether any constituent has a defined pharmacological mechanism or if the product is regulated purely as a homeopathic (DG002).
 - **Toxicology review**: Conduct a formal assessment of Strychnos Ignatii Seed and Osmium constituents before any clinical repurposing discussion.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no authorizations, zero records” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no market authorization” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “zero authorizations” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

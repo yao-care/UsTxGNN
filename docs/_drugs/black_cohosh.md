@@ -109,7 +109,13 @@ Please refer to the package insert for formal warnings, contraindications and dr
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no clinical trials and no supportive clinical literature, and no cardioprotective mechanism is established. The only cardiac-specific report is a safety signal, and the hepatotoxicity literature adds further concern. The US license is cancelled, and there is no package insert warning data, which blocks safety screening.
+The prediction has no clinical trials and no supportive clinical literature, and no cardioprotective mechanism is established. The only cardiac-specific report is a safety signal, and the hepatotoxicity literature adds further concern. There is no package insert warning data, which blocks safety screening.
+
+<!-- review:begin us-lic-20261201s-black_cohosh-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The US license is cancelled, and there is no package insert warning data, which blocks safety screening." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-black_cohosh-1 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (download and parse the label)
@@ -120,6 +126,19 @@ The prediction has no clinical trials and no supportive clinical literature, and
 ### Other Predictions (Reference Only)
 
 The other nine predictions have TxGNN scores from 0.9911 to 0.9916. They are Laubry-Pezzi syndrome (0.9916), Pierre Robin syndrome with a chromosomal anomaly (0.9916), genetic syndromic Pierre Robin syndrome (0.9915), partial deletion of the long arm of chromosome 7 (0.9915), Jeune syndrome situs inversus (0.9914), orofacial clefting syndrome (0.9913), disorder of fucoglycosan synthesis (0.9912), pulmonary valve disease (0.9912) and interventricular septum aneurysm (0.9911). All have evidence level L5 and a recommendation of Hold. None has clinical trials, and none has a plausible pharmacological link to black cohosh. The literature retrieved for the fucoglycosan disorder concerns menopause, animal studies and toxicity rather than that disease.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “license cancelled” → removed; missing warning data kept | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

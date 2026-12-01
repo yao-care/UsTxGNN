@@ -113,7 +113,13 @@ Please refer to the package insert for other safety information, including warni
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on a TxGNN model (deep learning) score alone, with no clinical trials, no literature and no plausible mechanistic link to migraine. The drug is marketed in the US, with 1 valid license of 1, and the package insert safety data has not yet been obtained.
+The prediction rests on a TxGNN model (deep learning) score alone, with no clinical trials, no literature and no plausible mechanistic link to migraine. The package insert safety data has not yet been obtained.
+
+<!-- review:begin us-lic-20261201s-thyrotropin_alfa-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the US, with 1 valid license of 1, and the package insert safety data has not yet been obtained." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-thyrotropin_alfa-1 -->
 
 **To proceed, the following is needed:**
 - FDA package insert warnings and contraindications (a blocking gap for safety screening)
@@ -138,6 +144,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "of the cancelled BLA and its original approved indication" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
+| 2026-12-01 | “marketed, 1 of 1 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

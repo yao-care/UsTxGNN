@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Human secretin is a gastrointestinal peptide hormone, marketed in the US as the injectable product ChiRhoStim. The TxGNN model predicts it may be effective for **open-angle glaucoma**, but **0 clinical trials** and **0 publications** currently support this prediction. It is a computational signal only.
+Human secretin is a gastrointestinal peptide hormone given as an injectable product (US brand name ChiRhoStim). The TxGNN model predicts it may be effective for **open-angle glaucoma**, but **0 clinical trials** and **0 publications** currently support this prediction. It is a computational signal only.
+
+<!-- review:begin us-lic-20261201s-secretin_human-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Human secretin is a gastrointestinal peptide hormone, marketed in the US as the injectable product ChiRhoStim." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-secretin_human-1 -->
 
 ## Quick Overview
 
@@ -114,6 +120,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "The only US license is cancelled, and label safety information is missing, so the candidate cannot move to safety screening" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “marketed in the US as ChiRhoStim” → injectable, US brand name ChiRhoStim | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

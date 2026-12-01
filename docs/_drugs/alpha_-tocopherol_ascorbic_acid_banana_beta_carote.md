@@ -81,7 +81,13 @@ No relevant literature is currently available (TxGNN generated no predicted indi
 
 ## US Market Information
 
-This product holds no drug license in Taiwan and has no corresponding US FDA drug license data to display.
+The current FDA application and NDC listing status of this product is shown in the Quick Overview.
+
+<!-- review:begin us-lic-20261201s-alpha_-tocopherol_ascorbic_acid_banana_beta_carote-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "This product holds no drug license in Taiwan and has no corresponding US FDA drug license data to display." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-alpha_-tocopherol_ascorbic_acid_banana_beta_carote-1 -->
 
 ---
 
@@ -90,6 +96,18 @@ This product holds no drug license in Taiwan and has no corresponding US FDA dru
 Please refer to the individual product information sheets or safety data sheets of each ingredient for safety information.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “no license in Taiwan or the US” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

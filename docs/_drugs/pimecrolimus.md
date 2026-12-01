@@ -137,7 +137,13 @@ Several other retrieved publications were only tangentially related and are not 
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-A completed, randomized Phase 2 trial in seborrheic dermatitis plus two systematic reviews of RCTs and several open-label studies support effectiveness and tolerability. The evidence is below Phase 3 level and the boxed warning on long-term use applies. The drug is currently marketed in the US, with 3 of 3 licenses valid, so this is not a straightforward Go.
+A completed, randomized Phase 2 trial in seborrheic dermatitis plus two systematic reviews of RCTs and several open-label studies support effectiveness and tolerability. The evidence is below Phase 3 level and the boxed warning on long-term use applies. This is not a straightforward Go.
+
+<!-- review:begin us-lic-20261201s-pimecrolimus-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is currently marketed in the US, with 3 of 3 licenses valid, so this is not a straightforward Go." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-pimecrolimus-1 -->
 
 **To proceed, the following is needed:**
 - Review of the current package insert (warnings, contraindications, boxed warning text), as label safety data are not available in the data compiled
@@ -149,11 +155,12 @@ A completed, randomized Phase 2 trial in seborrheic dermatitis plus two systemat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for pimecrolimus are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pimecrolimus prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6601e43e-ce7d-446a-8568-8e7b24b86f06) |
+| 2026-12-01 | “3 of 3 valid” → removed; 'not a straightforward Go' kept | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -83,13 +83,13 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-The only product on record is an NDC listing without an FDA application (unapproved homeopathic; manufacturer: Professional Complementary Health Formulas). The drug is marketed in the United States.
+The US entries and their current status are shown in the Quick Overview and in the table above.
 
-<!-- review:begin us-lic-20261124b-deanol-1 -->
+<!-- review:begin us-lic-20261201s-deanol-2 -->
 
-> **Review correction (2026-11-24)**: Originally stated: "The only authorization is a single-ingredient product (manufacturer: Professional Complementary Health Formulas), and it is currently valid." Corrected: the status statement did not match the FDA data (Drugs@FDA and the NDC Directory); see the Quick Overview and the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The only product on record is an NDC listing without an FDA application (unapproved homeopathic; manufacturer: Professional Complementary Health Formulas). The drug is marketed in the United States." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
 
-<!-- review:end us-lic-20261124b-deanol-1 -->
+<!-- review:end us-lic-20261201s-deanol-2 -->
 
 ## Safety Considerations
 
@@ -102,14 +102,26 @@ No drug-interaction records were found for this drug, and no disease contraindic
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a model score (L5), with no clinical trials, no literature, no mechanism data, and no current US marketing authorization. Safety information is also missing, so the drug cannot yet move into safety screening.
+The prediction rests only on a model score (L5), with no clinical trials, no literature, and no mechanism data. Safety information is also missing, so the drug cannot yet move into safety screening.
+
+<!-- review:begin us-lic-20261201s-deanol-3 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "no literature, no mechanism data, and no current US marketing authorization." Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-deanol-3 -->
 
 **To proceed, the following is needed:**
 - Obtain and review the FDA package insert for warnings and contraindications (a blocking gap)
 - Obtain mechanism of action data (for example from DrugBank) to assess a plausible link to sleep regulation
 - Search for preclinical or clinical studies of deanol in insomnia or sleep disorders
-- Clarify the original approved indication and the regulatory history of the cancelled product
+- Clarify the original approved indication and the regulatory history of the product
 - Assess route and formulation compatibility, since only a liquid form is on record
+
+<!-- review:begin us-lic-20261201s-deanol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clarify the original approved indication and the regulatory history of the cancelled product" Removed fixed licence counts/status (review 2026-12-01) because they change with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201s-deanol-1 -->
 
 <!-- review:begin log -->
 
@@ -120,7 +132,10 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "Deanol (DMAE) has no recorded approved indication in the data compiled for this report, and its only US listing is a cancelled product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-24 | Corrected: "The only authorization is a single-ingredient product (manufacturer: Professional Complementary Health Formulas), and it" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-11-24 | Corrected: "The only authorization is a single-ingredient product (manufacturer: Professional Complementary Health Formulas), and it" | Superseded by the program-generated license table (was: Corrected) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “cancelled product” → the product | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “only product, NDC listing; marketed” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “no current authorization” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

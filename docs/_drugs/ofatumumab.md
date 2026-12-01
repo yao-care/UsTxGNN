@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "OFATUMUMAB"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ofatumumab: predicted new indication Follicular lymphoma (evidence level L2). In the US: 1 FDA application (1 active)"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **follicular lymphoma**, with *
 | Evidence Level | L2 |
 | US Market Status | Marketed (active FDA-approved applications: 1 of 1) |
 | Number of FDA Applications | 1 (active: 1) |
-| Number of approvals | 1 BLA |
+| Number of approvals | 1 (active: 1) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

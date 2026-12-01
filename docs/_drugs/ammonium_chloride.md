@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "AMMONIUM CHLORIDE"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ammonium Chloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Pharyngitis, common cold, nasopharyngitis"
 ---
 
@@ -58,7 +58,7 @@ There are currently **0 clinical trials** and **0 publications** supporting this
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 1 of 5; OTC monograph / unapproved listings: 49) |
 | Number of FDA Applications | 5 (active: 1) |
-| Number of approvals | At least 3 licences (the list may be partial) |
+| Number of approvals | 5 (active: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

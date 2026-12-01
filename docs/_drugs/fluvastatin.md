@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "FLUVASTATIN"
 predicted_indications: ["HIV infectious disease", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "fibroma of prostate"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Fluvastatin: predicted new indication HIV infectious disease (evidence level L5). Approved use: Arteriosclerosis disorder, atherosclerosis…"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be relevant to **HIV infectious disease**, but *
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 5 of 7) |
 | Number of FDA Applications | 7 (active: 5) |
-| Number of Approvals | 1 NDA and 4 ANDAs (5 in total) |
+| Number of Approvals | 7 (active: 5) |
 | Recommended Decision | Hold |
 
 The evidence level is L5 because no cited study directly examines fluvastatin as a treatment for HIV infection itself. The studies address lipid lowering in people with HIV, drug interactions, HCV co-infection, and a mouse kidney model.

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "IOVERSOL"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "brachyolmia", "hemoglobinopathy", "brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "alopecia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ioversol: predicted new indication Osteoarthritis (evidence level L5). Approved use: Not stated in the available licence text (ioversol is an iodinated co…"
 ---
 
@@ -50,7 +50,7 @@ Ioversol is an iodinated radiographic contrast agent, marketed in the US as Opti
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 2 of 2) |
 | Number of FDA Applications | 2 (active: 2) |
-| Number of approvals | 1 NDA |
+| Number of approvals | 2 (active: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

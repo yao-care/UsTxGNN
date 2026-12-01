@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "IODIXANOL"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Iodixanol: predicted new indication Osteoarthritis (evidence level L5). Approved use: Not available"
 ---
 
@@ -52,7 +52,7 @@ Iodixanol is an iodinated, non-ionic, iso-osmolar contrast agent used in diagnos
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 3 of 3) |
 | Number of FDA Applications | 3 (active: 3) |
-| Number of approvals | 1 NDA and 1 ANDA |
+| Number of approvals | 3 (active: 3) |
 | Recommended Decision | Hold |
 
 *Evidence level note:* the cited studies use iodixanol as an imaging or transport probe in cartilage. None evaluates it as a treatment for osteoarthritis, so the level is capped at L5 and not the L4 label shown in the source data.

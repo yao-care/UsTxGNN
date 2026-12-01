@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "ISOSORBIDE DINITRATE"
 predicted_indications: ["alopecia", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "pulmonary hypertension", "diffuse alopecia areata", "vascular disease", "hypertrichosis (disease)", "kyphoscoliotic heart disease", "visceral calciphylaxis", "venous thoracic outlet syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Isosorbide Dinitrate: predicted new indication Alopecia (evidence level L5). Approved use: Not stated in the licence records compiled for this report"
 ---
 
@@ -52,7 +52,7 @@ The prediction comes from the TxGNN model (deep learning) and may reflect simila
 | Evidence Level | L5 (model prediction only) |
 | US Market Status | Marketed (active FDA-approved applications: 17 of 46) |
 | Number of FDA Applications | 46 (active: 17) |
-| Number of approvals | At least 8 (7 ANDAs, 1 NDA); the list may be partial |
+| Number of approvals | 46 (active: 17) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

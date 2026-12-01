@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "LEVOTHYROXINE"
 predicted_indications: ["renal hypodysplasia/aplasia", "bilateral renal agenesis", "Potter sequence", "Carney complex"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Levothyroxine: predicted new indication Renal hypodysplasia/aplasia (evidence level L5). Approved use: Hypothyroidism"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **renal hypodysplasia/aplasia**
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 22 of 34; OTC monograph / unapproved listings: 62) |
 | Number of FDA Applications | 34 (active: 22) |
-| Number of approvals | At least 11 (NDAs and ANDAs; the list may be partial) |
+| Number of approvals | 34 (active: 22) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

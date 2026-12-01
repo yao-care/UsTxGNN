@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "VINCRISTINE"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Vincristine: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). In the US: 18 FDA applications (1 active)"
 ---
 
@@ -51,7 +51,7 @@ Evidence for this specific disease is indirect and weak.
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 1 of 18) |
 | Number of FDA Applications | 18 (active: 1) |
-| Number of approvals | 1 ANDA |
+| Number of approvals | 18 (active: 1) |
 | Recommended Decision | Hold |
 
 *Note on the top-ranked prediction:* The highest-ranked prediction, "vertebral anomalies and variable endocrine and T-cell dysfunction" (score 0.9924), has no trials or literature and no mechanistic link. It is not pursued here, and the report focuses on rank 2 because it has some literature.

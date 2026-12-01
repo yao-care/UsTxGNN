@@ -631,3 +631,10 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
 - 只有 NDC 列名、沒有 FDA 申請號的頁（多為同類療法複方；2026-12-01 用戶決定「改成不寫死的口徑」）：正文「no US market authorization／no approved licenses／not approved or marketed／No license table can be generated」這類寫死美國許可狀態的句子，全量掃快照事實層 total＝0 的頁（含 noindex），另寫獨立寬掃（否定字樣＋許可／核准／NDA／登記字樣）逐句讀過：改成「The data compiled for this report contain no FDA application (NDA, ANDA or BLA) for this product, only NDC listings, which are not FDA approval; the current status is shown in the Quick Overview.」（沒有 NDC 列名的 3 頁寫「no FDA application or NDC listing」），句中子句改成「no FDA application (only NDC listings, which are not FDA approval)」；同頁第二句起的重複說法刪除；快速總覽「Original Indication」格以「沒有許可」為理由的改成「no approved indication text in the data compiled for this report」；AI 另寫的「NDA Count／Total Licenses／Total number of approvals | 0」列刪除（程式維護的「Number of FDA Applications」列保留；polyethylene_glycol_3500 的「Authorization Number」列是該頁唯一的張數列、checker 讀它，保留）。新紀錄 `us-lic-20261201h-*` 141 筆（81 頁，刪句 19 筆），11-05 紀錄同 id 重發 5 筆（更正文字本身寫死美國許可狀態，前版存 history）。只講台灣（TFDA）、講「approved indication」文字、DrugBank、臨床試驗登記的句子不動。程式表只在公開頁，這批幾乎都是 noindex 頁，所以只指向概覽表。
 - 驗證：同一支模擬重掃 0 句（另註明者除外）；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 概覽表同義列由程式同步（2026-12-01）
+
+用戶 2026-12-01 決定（30 站量測，有不一致的照 FRTxGNN／ThTxGNN 做法改程式同步）：報告（AI）在概覽表另寫了跟程式狀態列「US Market Status」、張數列「Number of FDA Applications」同義的列，每週排程的 sync_market_rows 不認，一直停在舊值。
+- `scripts/sync_known_rows.py`：「Number of approvals」（張數）、「Number of Approvals」（張數），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
+- 2026-12-01 套用：27 頁（noindex 0 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。
+- 驗證：apply --check 0、gate exit 0、full_check.sh 通過。

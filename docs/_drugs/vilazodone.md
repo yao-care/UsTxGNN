@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "VILAZODONE"
 predicted_indications: ["neurotic disorder", "obsessive-compulsive disorder", "agoraphobia", "benign paroxysmal torticollis of infancy", "Keppen-Lubinsky syndrome", "Ohdo syndrome and variants", "schizoid personality disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Vilazodone: predicted new indication Neurotic disorder (evidence level L5). Approved use: Major depressive disorder"
 ---
 
@@ -52,7 +52,7 @@ There are currently **0 clinical trials** and **0 publications** that directly s
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 6 of 6) |
 | Number of FDA Applications | 6 (active: 6) |
-| Number of approvals | At least 6 (1 NDA and 5 ANDAs; the list may be partial) |
+| Number of approvals | 6 (active: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -622,3 +622,11 @@ gate（licenses.py 的 page_problems 第 5 項）擋「公開頁快照有程式�
   證據包 local_regulatory 重算 11 個（有證據包的 11 頁）；概覽狀態列／張數列 11 頁 22 格、程式表 11 頁、description 6 頁由程式同步；last_modified_at 11 頁改 2026-11-25。
   正文跟新事實矛盾 1 句：hydroxyurea 待辦「since 7 authorizations are currently valid」（事實層有效 8 張）以 `us-lic-20261125-hydroxyurea-1` 拿掉寫死的張數。另寫的寬偵測（11 頁正文的張數、only／all／both＋許可字樣）其餘命中都是試驗、文獻數。
   data/raw 的兩份全量檔、狀態檔與改到的 bundles、evidence_packs 以 data-overlay 換進 Release。checker 前後都是 P1 369／P3 136／P4 1／P7 352（本機只還原 bundles、raw 與 11 個 evidence_packs，P 類前後相同、跟許可證無關；改後中途出現的 M3 1 句即上面那句，已更正，M 類 0）；gate exit 0。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：模擬 153 句、寬掃另 62 句；新紀錄 `us-lic-20261201s-*` 197 筆、既有紀錄同 id 重發 18 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。5 筆舊紀錄（us-lic-20261124b-dasatinib／deanol／hyoscyamine／methylene_blue／temozolomide-1）的更正文字被新紀錄改寫，標 superseded。andexanet_alfa「license is also cancelled in the US」現在成立、但被 11-06 那筆 annotate 紀錄綁住，未改（模擬剩 1 句）。同類療法（homeopathic）「沒有美國許可」句約 115 句未處理，待用戶決定。
+- 驗證：同一支模擬重掃 0 句（另註明者除外）；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。

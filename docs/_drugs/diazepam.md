@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Diazepam is a benzodiazepine that enhances GABA-A receptor signalling and is sold in the US as tablets, gel, solution, injection and nasal spray.
+Diazepam is a benzodiazepine that enhances GABA-A receptor signalling and has been sold in the US as tablets, gel, solution, injection and nasal spray (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **insomnia (disease)**.
 The data compiled for this report contain **no registered clinical trials** and **18 publications**. One of them is a 7-day double-blind trial in 100 outpatients with insomnia (PMID 6113175), which supports an evidence level of **L2**.
+
+<!-- review:begin us-lic-20261201m-diazepam-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Diazepam is a benzodiazepine that enhances GABA-A receptor signalling and is sold in the US as tablets, gel, solution, injection and nasal spray." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-diazepam-1 -->
 
 ---
 
@@ -91,11 +97,11 @@ Currently no related clinical trials registered.
 
 ## US Market Information
 
-The US market status is **Marketed**. The list may be partial. Approved-indication text is not recorded.
+The current US market status is shown in the Quick Overview and in the table in this section. The list may be partial. Approved-indication text is not recorded.
 
 <!-- review:begin us-lic-20261106-diazepam-1 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "The US market status is **Marketed**, with 12 valid licences on record." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The US market status is **Marketed**, with 12 valid licences on record." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-diazepam-1 -->
 
@@ -155,9 +161,10 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Removed: "with 12 valid licences on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "with 12 valid licences on record" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "for these licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available for this drug in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Valium (diazepam) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6) |
+| 2026-12-01 | “Diazepam is a benzodiazepine that enhances GABA-A receptor signalling …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

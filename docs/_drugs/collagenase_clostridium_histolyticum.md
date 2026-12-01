@@ -38,11 +38,11 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Collagenase Clostridium histolyticum is a collagen-degrading enzyme product that is marketed in the United States. The TxGNN model predicts it may be relevant to **primary release disorder of platelets**, but **no clinical trials and no publications** were found for this disease. The prediction rests on model output alone, and the mechanistic review found no plausible therapeutic rationale.
+Collagenase Clostridium histolyticum is a collagen-degrading enzyme product that has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information). The TxGNN model predicts it may be relevant to **primary release disorder of platelets**, but **no clinical trials and no publications** were found for this disease. The prediction rests on model output alone, and the mechanistic review found no plausible therapeutic rationale.
 
 <!-- review:begin us-lic-20261106-collagenase_clostridium_histolyticum-2 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "Collagenase Clostridium histolyticum is a collagen-degrading enzyme product that is marketed in the United States as a topical ointment." Removed: its description of the US products did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "Collagenase Clostridium histolyticum is a collagen-degrading enzyme product that is marketed in the United States as a topical ointment." Removed: its description of the US products did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-collagenase_clostridium_histolyticum-2 -->
 
@@ -86,11 +86,11 @@ Currently no related literature available.
 
 <!-- licenses:end -->
 
-At least one valid licence exists, so the drug is currently marketed in the United States.
+The drug has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information).
 
 <!-- review:begin us-lic-20261106-collagenase_clostridium_histolyticum-3 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "At least one valid licence exists, so the drug is currently marketed in the United States. The manufacturer is Smith & Nephew, Inc." Removed: it conflicted with the FDA application data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "At least one valid licence exists, so the drug is currently marketed in the United States. The manufacturer is Smith & Nephew, Inc." Removed: it conflicted with the FDA application data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-collagenase_clostridium_histolyticum-3 -->
 
@@ -126,8 +126,8 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-10-31 | Removed: "Verification of the regulatory and supply status of the injectable product in the US, since the only record listed is a cancelled ointment" | No longer present after the report was regenerated (2026-11-12: the report was regenerated in 2026-11 and no longer contains this statement; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-06 | Removed: "as a topical ointment" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-06 | Removed: "The manufacturer is Smith & Nephew, Inc" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "as a topical ointment" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "The manufacturer is Smith & Nephew, Inc" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xiaflex (collagenase clostridium histolyticum) prescribing information, Endo USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=805cecd0-fd1f-11dd-87af-0800200c9a66) |
 
 <!-- review:end log -->

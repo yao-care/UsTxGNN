@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Benazepril is an angiotensin-converting enzyme (ACE) inhibitor marketed in the United States.
+Benazepril is an angiotensin-converting enzyme (ACE) inhibitor that has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **malignant hypertensive renal disease**.
 So far, **no clinical trials and no publications** directly studying this disease with benazepril have been compiled, so the prediction rests on the model score and class-level mechanistic reasoning.
+
+<!-- review:begin us-lic-20261201m-benazepril-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Benazepril is an angiotensin-converting enzyme (ACE) inhibitor marketed in the United States." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-benazepril-1 -->
 
 ## Quick Overview
 
@@ -72,7 +78,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-Benazepril is marketed in the United States.
+Benazepril has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information).
+
+<!-- review:begin us-lic-20261201m-benazepril-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Benazepril is marketed in the United States." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-benazepril-2 -->
 
 <!-- licenses:begin -->
 
@@ -118,11 +130,13 @@ The prediction score is high (0.9965) and the mechanistic reasoning is plausible
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for benazepril are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lotensin (benazepril hydrochloride) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2abb091b-a53e-46b0-9b84-e5ee8f2bdd8e) |
+| 2026-12-01 | “Benazepril is an angiotensin-converting enzyme (ACE) inhibitor markete…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Benazepril is marketed in the United States.” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Bimatoprost is a prostamide F2α analog that is marketed in the United States in eye-drop, gel and implant forms.
+Bimatoprost is a prostamide F2α analog that has been marketed in the United States in eye-drop, gel and implant forms (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be relevant to **malformation syndrome with odontal and/or periodontal component**, but **no clinical trials and no publications** currently support this prediction.
+
+<!-- review:begin us-lic-20261201m-bimatoprost-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Bimatoprost is a prostamide F2α analog that is marketed in the United States in eye-drop, gel and implant forms." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-bimatoprost-1 -->
 
 ## Quick Overview
 
@@ -108,11 +114,12 @@ The prediction score is very high, but there are no clinical trials, no publicat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
+| 2026-12-01 | “Bimatoprost is a prostamide F2α analog that is marketed in the United …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -69,13 +69,19 @@ Currently no related literature available.
 
 ## US Market Information
 
-The compiled data show US licence records for single-ingredient clobetasol propionate products. The licence records list the following dosage forms: cream, gel, lotion, ointment, shampoo and solution. Approved-indication text is not recorded in the local data. Because the licence records carry conflicting status information, the status counts are not itemised here; the overall market status is marketed.
+The compiled data show US licence records for single-ingredient clobetasol propionate products. The licence records list the following dosage forms: cream, gel, lotion, ointment, shampoo and solution. Approved-indication text is not recorded in the local data. Because the licence records carry conflicting status information, the status counts are not itemised here (current status: see the Quick Overview and the table under US Market Information).
 
 <!-- review:begin us-lic-20261124b-clobetasol_propionate-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "The compiled data show 18 US licence records for single-ingredient clobetasol propionate products, and the list may be partial." Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261124b-clobetasol_propionate-1 -->
+
+<!-- review:begin us-lic-20261201m-clobetasol_propionate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Because the licence records carry conflicting status information, the status counts are not itemised here; the overall market status is marketed." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-clobetasol_propionate-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,6 +127,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action text is not available in the data compiled for this report, so this description relies on the receptor-pharmacology record and general knowledge of the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Clobetasol Propionate (Emollient) (clobetasol propionate) prescribing information, The J. Molner Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26ccb1d8-c466-e238-e063-6394a90a0069) |
 | 2026-11-24 | Corrected: "The compiled data show 18 US licence records for single-ingredient clobetasol propionate products, and the list may be p" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Because the licence records carry conflicting status information, the …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

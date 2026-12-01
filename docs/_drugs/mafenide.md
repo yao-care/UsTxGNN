@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Mafenide is a topical sulfonamide antimicrobial, sold in the US as a cream under the brand name Sulfamylon.
+Mafenide is a topical sulfonamide antimicrobial, which has been sold in the US as a cream under the brand name Sulfamylon (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **irritable bowel syndrome**, but **no clinical trials and no publications** currently support this prediction.
+
+<!-- review:begin us-lic-20261201m-mafenide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Mafenide is a topical sulfonamide antimicrobial, sold in the US as a cream under the brand name Sulfamylon." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-mafenide-1 -->
 
 ## Quick Overview
 
@@ -126,6 +132,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "The only US license is cancelled, and mafenide is a topical product with notable tissue toxicity and metabolic acidosis risk" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sulfamylon (mafenide acetate) prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=008eaa23-8f19-4e39-85ff-540c1c834a9e) |
 | 2026-12-01 | “only a topical cream marketed” → topical cream and solution in FDA data | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Mafenide is a topical sulfonamide antimicrobial, sold in the US as a c…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

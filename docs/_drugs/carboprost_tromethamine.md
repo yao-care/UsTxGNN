@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Carboprost tromethamine is a prostaglandin F2alpha analog marketed in the US as an injectable (Hemabate and generics). The TxGNN model predicts it may be effective for **atypical coarctation of aorta**, but **no clinical trials and no publications** currently support this prediction, and the biological rationale is weak. The prediction rests on model output alone.
+Carboprost tromethamine is a prostaglandin F2alpha analog that has been marketed in the US as an injectable (Hemabate and generics) (current status: see the Quick Overview and the table under US Market Information). The TxGNN model predicts it may be effective for **atypical coarctation of aorta**, but **no clinical trials and no publications** currently support this prediction, and the biological rationale is weak. The prediction rests on model output alone.
+
+<!-- review:begin us-lic-20261201m-carboprost_tromethamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Carboprost tromethamine is a prostaglandin F2alpha analog marketed in the US as an injectable (Hemabate and generics)." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-carboprost_tromethamine-1 -->
 
 ## Quick Overview
 
@@ -152,6 +158,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-12-01 | “marketed with 13 valid licenses” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “marketed, 13 valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “marketed, 13 valid” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Carboprost tromethamine is a prostaglandin F2alpha analog marketed in …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

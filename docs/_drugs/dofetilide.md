@@ -125,11 +125,11 @@ Please refer to the package insert for full safety information.
 **Decision: Hold**
 
 **Rationale:**
-The stroke prediction comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases such as atrial fibrillation, not biological evidence. No trials exist, the literature contains no stroke-outcome data, and the drug carries a serious proarrhythmic risk. The drug is marketed. The other nine predicted indications are either unsupported by any evidence (L5) or biologically implausible, so none is a better candidate.
+The stroke prediction comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases such as atrial fibrillation, not biological evidence. No trials exist, the literature contains no stroke-outcome data, and the drug carries a serious proarrhythmic risk. The other nine predicted indications are either unsupported by any evidence (L5) or biologically implausible, so none is a better candidate.
 
 <!-- review:begin us-lic-20261106-dofetilide-3 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "The drug is marketed, with 9 valid US authorizations." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed, with 9 valid US authorizations." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-dofetilide-3 -->
 
@@ -154,7 +154,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "A review of whether the cancelled US market status limits practical development" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-24 | Removed: "All 9 authorizations are in valid status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-06 | Removed: "with 9 valid US authorizations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "with 9 valid US authorizations" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tikosyn (dofetilide) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=02438044-d6a3-49e9-a1ac-3aad21ef2c8c) |
 
 <!-- review:end log -->

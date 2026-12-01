@@ -38,8 +38,14 @@ Evidence Level: **L2** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Tizanidine is a centrally acting alpha-2 adrenergic agonist that is marketed in the United States as tablets and capsules.
+Tizanidine is a centrally acting alpha-2 adrenergic agonist that has been marketed in the United States as tablets and capsules (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **偏頭痛 (migraine disorder)**, supported by **1 Phase 3 trial (no results yet)** and **one randomized placebo-controlled trial in chronic daily headache**, at evidence level **L2**.
+
+<!-- review:begin us-lic-20261201m-tizanidine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Tizanidine is a centrally acting alpha-2 adrenergic agonist that is marketed in the United States as tablets and capsules." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-tizanidine-1 -->
 
 ## Quick Overview
 
@@ -129,6 +135,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "The list may be partial; all 9 licence records in the data compiled for this report are currently valid, and the 5 above are shown" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this reasoning rests on the drug's known class properties" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Zanaflex (tizanidine hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08) |
+| 2026-12-01 | “Tizanidine is a centrally acting alpha-2 adrenergic agonist that is ma…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

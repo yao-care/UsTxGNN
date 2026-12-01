@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Sodium fluoride is a fluoride salt, listed in the data compiled for this report under the original indication of vitamin deficiency disorder. It is marketed in the US mainly as oral and dental products.
+Sodium fluoride is a fluoride salt, listed in the data compiled for this report under the original indication of vitamin deficiency disorder. It has been marketed in the US mainly as oral and dental products (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **epiglottitis**, but this rests on the model score alone: **0 clinical trials** and **0 publications** support this specific prediction.
+
+<!-- review:begin us-lic-20261201m-sodium_fluoride-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed in the US mainly as oral and dental products." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-sodium_fluoride-1 -->
 
 ## Quick Overview
 
@@ -138,6 +144,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-05 | Removed: "All three US authorizations in the data are valid, and none carries approved indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-05 | Removed: "The drug is marketed, with 3 valid US authorizations, and the safety package is incomplete" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Clinpro 5000 (sodium fluoride) prescribing information, Solventum US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a20d3cf0-2e1f-4191-971e-9e47936b4580) |
+| 2026-12-01 | “It is marketed in the US mainly as oral and dental products.” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

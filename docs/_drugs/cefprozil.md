@@ -92,13 +92,19 @@ Currently no related clinical trials registered for urinary tract infection.
 
 ## US Market Information
 
-The data compiled for this report show the drug as marketed in the United States, with single-ingredient generic (ANDA) records in oral tablet and powder-for-suspension forms. The record list may be partial, and the licence text carries no indication wording.
+The data compiled for this report list US records for the drug (current status: see the Quick Overview and the table under US Market Information), with single-ingredient generic (ANDA) records in oral tablet and powder-for-suspension forms. The record list may be partial, and the licence text carries no indication wording.
 
 <!-- review:begin us-lic-20261124b-cefprozil-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "with six single-ingredient generic (ANDA) records in oral tablet and powder-for-suspension forms." Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261124b-cefprozil-1 -->
+
+<!-- review:begin us-lic-20261201m-cefprozil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "show the drug as marketed in the United States," Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-cefprozil-1 -->
 
 <!-- licenses:begin -->
 
@@ -147,6 +153,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Corrected: "with six single-ingredient generic (ANDA) records in oral tablet and powder-for-suspension forms." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “The data compiled for this report show the drug as marketed in the Uni…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

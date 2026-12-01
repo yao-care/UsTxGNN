@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Bleomycin is a cytotoxic antibiotic that damages tumour-cell DNA and is already marketed in the United States.
+Bleomycin is a cytotoxic antibiotic that damages tumour-cell DNA and has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **cauda equina neoplasm**.
 The data compiled for this report contain **no registered clinical trials** and **1 publication**, and that publication does not study bleomycin for this disease, so support rests on the model prediction alone.
+
+<!-- review:begin us-lic-20261201m-bleomycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Bleomycin is a cytotoxic antibiotic that damages tumour-cell DNA and is already marketed in the United States." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-bleomycin-1 -->
 
 ## Quick Overview
 
@@ -122,11 +128,12 @@ No clinical trial or publication directly studies bleomycin in cauda equina neop
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bleomycin (bleomycin sulfate) prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=640602f9-a7df-46f0-a9b1-19c471008bee) |
+| 2026-12-01 | “Bleomycin is a cytotoxic antibiotic that damages tumour-cell DNA and i…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

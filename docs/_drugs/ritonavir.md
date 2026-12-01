@@ -125,11 +125,11 @@ The package insert warnings and contraindications were not available for this re
 **Decision: Hold**
 
 **Rationale:**
-The top prediction (feline AIDS) is a veterinary indication with no clinical trials and no literature, so its evidence level is L5. Its score of 0.9992 comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. The related SIV prediction has only preclinical support (L4), and the third prediction has no identifiable mechanistic link. In addition, the drug is marketed in the US, and the safety data are incomplete.
+The top prediction (feline AIDS) is a veterinary indication with no clinical trials and no literature, so its evidence level is L5. Its score of 0.9992 comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. The related SIV prediction has only preclinical support (L4), and the third prediction has no identifiable mechanistic link. In addition, the safety data are incomplete.
 
 <!-- review:begin us-lic-20261106-ritonavir-2 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "In addition, the drug is marketed in the US with 11 valid licenses out of 11, and the safety data are incomplete." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "In addition, the drug is marketed in the US with 11 valid licenses out of 11, and the safety data are incomplete." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-ritonavir-2 -->
 
@@ -150,7 +150,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All 11 US licenses are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-06 | Removed: "with 11 valid licenses out of 11" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "with 11 valid licenses out of 11" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
 
 <!-- review:end log -->

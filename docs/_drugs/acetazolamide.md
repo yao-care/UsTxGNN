@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Acetazolamide is a carbonic anhydrase inhibitor sold in the United States as tablets, extended-release capsules, capsules and an injectable.
+Acetazolamide is a carbonic anhydrase inhibitor that has been sold in the United States as tablets, extended-release capsules, capsules and an injectable (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **exercise-induced malignant hyperthermia**, but there are **0 clinical trials** and **0 publications** supporting this prediction, so it rests on the model alone.
+
+<!-- review:begin us-lic-20261201m-acetazolamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Acetazolamide is a carbonic anhydrase inhibitor sold in the United States as tablets, extended-release capsules, capsules and an injectable." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-acetazolamide-1 -->
 
 ## Quick Overview
 
@@ -132,6 +138,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-19 | "Detailed mechanism-of-action data for acetazolamide are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acetazolamide prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8e48a25-5f6c-4b5a-a5f2-ee87aabea33b) |
 | 2026-11-24 | Removed: "The data compiled for this report list 12 US licences, and the list may be partial." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-12-01 | “all generic single-ingredient” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Acetazolamide is a carbonic anhydrase inhibitor sold in the United Sta…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

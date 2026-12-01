@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Methylprednisolone is a synthetic corticosteroid with anti-inflammatory and immunosuppressive activity, marketed in the United States in oral and injectable forms.
+Methylprednisolone is a synthetic corticosteroid with anti-inflammatory and immunosuppressive activity, which has been marketed in the United States in oral and injectable forms (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **alopecia mucinosa**, but **no clinical trials and no publications** on this disease were found, so the prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201m-methylprednisolone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Methylprednisolone is a synthetic corticosteroid with anti-inflammatory and immunosuppressive activity, marketed in the United States in oral and injectable forms." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-methylprednisolone-1 -->
 
 ---
 
@@ -142,6 +148,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "Of the 8 licence records in the local data, 7 are valid and 1 is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
+| 2026-12-01 | “Methylprednisolone is a synthetic corticosteroid with anti-inflammator…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

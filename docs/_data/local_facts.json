@@ -21,12 +21,12 @@
   "items_current": 9959
  },
  "reviews": {
-  "records": 2513,
-  "pages": 1009,
-  "public_pages_with_records": 908,
+  "records": 2592,
+  "pages": 1010,
+  "public_pages_with_records": 909,
   "by_action": {
    "annotate": 1,
-   "correct": 1693,
+   "correct": 1772,
    "mechanism": 819
   }
  },
@@ -86,7 +86,7 @@
    "l": "L5",
    "lt": 141,
    "lv": 85,
-   "r": 2,
+   "r": 3,
    "i": "punctate epithelial keratoconjunctivitis"
   },
   {
@@ -221,6 +221,15 @@
  "no_current_more": 9,
  "most_reviewed": [
   {
+   "t": "Dexamethasone",
+   "u": "/drugs/dexamethasone/",
+   "l": "L5",
+   "lt": 159,
+   "lv": 65,
+   "r": 6,
+   "i": "alopecia mucinosa"
+  },
+  {
    "t": "Apomorphine",
    "u": "/drugs/apomorphine/",
    "l": "L5",
@@ -248,31 +257,22 @@
    "i": "acute intermittent porphyria"
   },
   {
-   "t": "Darunavir",
-   "u": "/drugs/darunavir/",
-   "l": "L5",
-   "lt": 16,
-   "lv": 15,
+   "t": "Busulfan",
+   "u": "/drugs/busulfan/",
+   "l": "L1",
+   "lt": 17,
+   "lv": 9,
    "r": 5,
-   "i": "feline acquired immunodeficiency syndrome"
+   "i": "myelodysplastic syndrome"
   },
   {
-   "t": "Dasatinib",
-   "u": "/drugs/dasatinib/",
-   "l": "L2",
-   "lt": 13,
+   "t": "Carboprost Tromethamine",
+   "u": "/drugs/carboprost-tromethamine/",
+   "l": "L5",
+   "lt": 14,
    "lv": 13,
    "r": 5,
-   "i": "Ewing sarcoma"
-  },
-  {
-   "t": "Deanol",
-   "u": "/drugs/deanol/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 0,
-   "r": 5,
-   "i": "insomnia (disease)"
+   "i": "atypical coarctation of aorta"
   }
  ],
  "example": {

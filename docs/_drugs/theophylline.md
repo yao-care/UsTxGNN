@@ -90,7 +90,13 @@ None of the retrieved papers tests theophylline as a treatment for thrombotic di
 
 <!-- review:end us-lic-20261124b-theophylline-1 -->
 
-Theophylline is marketed in the US as single-ingredient products.  The records contain no approved-indication text. The main authorizations are:
+Theophylline has been marketed in the US as single-ingredient products (current status: see the Quick Overview and the table under US Market Information).  The records contain no approved-indication text. The main authorizations are:
+
+<!-- review:begin us-lic-20261201m-theophylline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Theophylline is marketed in the US as single-ingredient products." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-theophylline-1 -->
 
 <!-- licenses:begin -->
 
@@ -139,6 +145,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
 | 2026-11-24 | Removed: "The records compiled for this report list 13 ANDAs, and the list may be partial." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Theophylline is marketed in the US as single-ingredient products.” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

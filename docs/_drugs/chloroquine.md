@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Chloroquine is an antimalarial and immunomodulatory drug that is already marketed in the United States.
+Chloroquine is an antimalarial and immunomodulatory drug that has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **rheumatoid factor-positive polyarticular juvenile idiopathic arthritis**, with a score of 0.9941.
 There are **no registered clinical trials** and only **1 publication** for this disease, and that publication does not study chloroquine, so the evidence is model prediction only.
+
+<!-- review:begin us-lic-20261201m-chloroquine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Chloroquine is an antimalarial and immunomodulatory drug that is already marketed in the United States." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-chloroquine-1 -->
 
 ## Quick Overview
 
@@ -124,6 +130,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "The local data hold 6 licence records in total, and the list above shows 5 of them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chloroquine phosphate prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06c69e2b-211b-4746-9f3a-f86d36520570) |
+| 2026-12-01 | “Chloroquine is an antimalarial and immunomodulatory drug that is alrea…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

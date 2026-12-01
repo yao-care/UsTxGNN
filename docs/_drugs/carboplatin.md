@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Carboplatin is a platinum-based cytotoxic chemotherapy drug that is already marketed in the United States as an injectable. The TxGNN model predicts it may be useful for **rectum mucinous adenocarcinoma** (TxGNN score 0.9928). **No clinical trials and no publications** were found for this disease, so the prediction rests on the model score alone.
+Carboplatin is a platinum-based cytotoxic chemotherapy drug that has been marketed in the United States as an injectable (current status: see the Quick Overview and the table under US Market Information). The TxGNN model predicts it may be useful for **rectum mucinous adenocarcinoma** (TxGNN score 0.9928). **No clinical trials and no publications** were found for this disease, so the prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201m-carboplatin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Carboplatin is a platinum-based cytotoxic chemotherapy drug that is already marketed in the United States as an injectable." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-carboplatin-1 -->
 
 ---
 
@@ -78,7 +84,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-Carboplatin is marketed in the United States as injectable products (injection solution and injection). The local records do not include approved-indication text, and the licence list may be partial.
+Carboplatin has been marketed in the United States as injectable products (injection solution and injection) (current status: see the Quick Overview and the table under US Market Information). The local records do not include approved-indication text, and the licence list may be partial.
+
+<!-- review:begin us-lic-20261201m-carboplatin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Carboplatin is marketed in the United States as injectable products (injection solution and injection)." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-carboplatin-2 -->
 
 <!-- licenses:begin -->
 
@@ -136,11 +148,13 @@ The only support for this prediction is the model score (0.9928). There are no c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
+| 2026-12-01 | “Carboplatin is a platinum-based cytotoxic chemotherapy drug that is al…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Carboplatin is marketed in the United States as injectable products (i…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Anastrozole is an aromatase inhibitor, a hormone-lowering drug with a marketed oral tablet form in the United States.
+Anastrozole is an aromatase inhibitor, a hormone-lowering drug that has been marketed in the United States as an oral tablet (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be relevant to **neuroblastoma** with a score of 0.9953, but **no clinical trials and no publications** currently support this prediction.
 This is a computational prediction only.
+
+<!-- review:begin us-lic-20261201m-anastrozole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Anastrozole is an aromatase inhibitor, a hormone-lowering drug with a marketed oral tablet form in the United States." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-anastrozole-1 -->
 
 ## Quick Overview
 
@@ -128,6 +134,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arimidex (anastrozole) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de) |
 | 2026-11-24 | Removed: "The list may be partial; further records exist beyond those shown (NDA020541, ARIMIDEX, is also on file)." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Anastrozole is an aromatase inhibitor, a hormone-lowering drug with a …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

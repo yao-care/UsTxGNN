@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Apixaban is a direct factor Xa inhibitor (an oral anticoagulant) marketed in the United States.
+Apixaban is a direct factor Xa inhibitor (an oral anticoagulant) that has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be relevant for **migraine disorder**, but the evidence level is **L5**: no study supports apixaban for migraine. The two case reports describe migraine with aura that worsened, or did not resolve, on apixaban.
+
+<!-- review:begin us-lic-20261201m-apixaban-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Apixaban is a direct factor Xa inhibitor (an oral anticoagulant) marketed in the United States." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-apixaban-1 -->
 
 ## Quick Overview
 
@@ -125,6 +131,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
 | 2026-11-24 | Removed: "Of the 5 licences listed, 3 are valid and 2 are cancelled." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Apixaban is a direct factor Xa inhibitor (an oral anticoagulant) marke…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -80,7 +80,13 @@ None of these publications studies letrozole in nipple carcinoma. They are case 
 
 ## US Market Information
 
-Letrozole is currently marketed in the United States, and the licence records show valid status. Approved-indication text is not recorded in the local data.
+Letrozole has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information). Approved-indication text is not recorded in the local data.
+
+<!-- review:begin us-lic-20261201m-letrozole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Letrozole is currently marketed in the United States, and the licence records show valid status." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-letrozole-1 -->
 
 <!-- licenses:begin -->
 
@@ -129,11 +135,12 @@ The prediction score is high (0.9976), but no clinical trial exists and no publi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Femara (letrozole) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82b77d74-085f-45ac-a7dd-1f5c038bf406) |
+| 2026-12-01 | “Letrozole is currently marketed in the United States, and the licence …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

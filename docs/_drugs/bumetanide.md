@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Bumetanide is a loop diuretic that is marketed in the United States as tablets, injections and a nasal spray.
+Bumetanide is a loop diuretic that has been marketed in the United States as tablets, injections and a nasal spray (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **acute pulmonary heart disease**, but no clinical trials are registered and no study has tested bumetanide in this disease, so the evidence level is **L5** (model prediction only).
+
+<!-- review:begin us-lic-20261201m-bumetanide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Bumetanide is a loop diuretic that is marketed in the United States as tablets, injections and a nasal spray." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-bumetanide-1 -->
 
 ## Quick Overview
 
@@ -131,6 +137,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "The local data list 11 US records, all currently valid, and the list may be partial" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbumyst (bumetanide) prescribing information, Corstasis USA LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6f752c5-d2bd-4f77-9611-ca2110066d1f) |
+| 2026-12-01 | “Bumetanide is a loop diuretic that is marketed in the United States as…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

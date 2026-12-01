@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Nystatin is an antifungal medicine that is already marketed in the United States in several dosage forms.
+Nystatin is an antifungal medicine that has been marketed in the United States in several dosage forms (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **disease of orbital region**, but this is a computational prediction only.
 The data compiled for this report contain **1 registered clinical trial** (which studies a different drug in a different eye condition) and **no publications** on this disease.
+
+<!-- review:begin us-lic-20261201m-nystatin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nystatin is an antifungal medicine that is already marketed in the United States in several dosage forms." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-nystatin-1 -->
 
 ## Quick Overview
 
@@ -125,6 +131,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-12 | Corrected: "Eleven are valid and one is cancelled; the list may be partial" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data for nystatin are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nystatin Oral Suspension (nystatin) prescribing information, Xttrium Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4a670371-d373-1ba6-e063-6394a90a13b6) |
+| 2026-12-01 | “Nystatin is an antifungal medicine that is already marketed in the Uni…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

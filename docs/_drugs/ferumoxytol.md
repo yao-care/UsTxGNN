@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Ferumoxytol is an injectable iron oxide nanoparticle product marketed in the United States under several authorizations.
+Ferumoxytol is an injectable iron oxide nanoparticle product that has been marketed in the United States under several authorizations (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be relevant to **non-syndromic esophageal malformation**, but **no clinical trials and no publications** in the data compiled for this report address this disease, so the prediction rests on the model alone.
+
+<!-- review:begin us-lic-20261201m-ferumoxytol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ferumoxytol is an injectable iron oxide nanoparticle product marketed in the United States under several authorizations." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-ferumoxytol-1 -->
 
 ## Quick Overview
 
@@ -119,6 +125,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for ferumoxytol in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Feraheme (ferumoxytol) prescribing information, AMAG Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=32b0e320-a739-11dc-a704-0002a5d5c51b) |
 | 2026-12-01 | “all three valid” → pointer | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Ferumoxytol is an injectable iron oxide nanoparticle product marketed …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

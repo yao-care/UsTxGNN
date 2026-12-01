@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Acetylcysteine is a mucolytic and antioxidant thiol drug that is marketed in the United States as inhalant, solution and injection products.
+Acetylcysteine is a mucolytic and antioxidant thiol drug that has been marketed in the United States as inhalant, solution and injection products (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **thrombotic disease**, with **7 clinical trials** and **20 publications** currently listed for this direction.
 Most of this work concerns specific subtypes (thrombotic thrombocytopenic purpura, transplant-associated thrombotic microangiopathy and immune thrombocytopenia) rather than thrombosis in general.
+
+<!-- review:begin us-lic-20261201m-acetylcysteine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Acetylcysteine is a mucolytic and antioxidant thiol drug that is marketed in the United States as inhalant, solution and injection products." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-acetylcysteine-1 -->
 
 ## Quick Overview
 
@@ -144,6 +150,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
 | 2026-11-24 | Corrected: "The data compiled for this report records 14 US licences for single-ingredient acetylcysteine, in inhalant, solution and" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Acetylcysteine is a mucolytic and antioxidant thiol drug that is marke…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

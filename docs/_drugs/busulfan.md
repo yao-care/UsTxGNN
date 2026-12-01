@@ -38,9 +38,15 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Busulfan is an alkylating chemotherapy agent used as a myeloablative conditioning drug before stem cell transplantation, and it is marketed in the US as injection (Busulfex and generics) and oral tablet (Myleran).
+Busulfan is an alkylating chemotherapy agent used as a myeloablative conditioning drug before stem cell transplantation, and it has been marketed in the US as injection (Busulfex and generics) and oral tablet (Myleran) (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **Myelodysplastic Syndrome (MDS)**,
 with **39 clinical trials** and **18 publications** compiled for this prediction. The role is as a transplant-conditioning backbone, not as a stand-alone disease-modifying therapy.
+
+<!-- review:begin us-lic-20261201m-busulfan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Busulfan is an alkylating chemotherapy agent used as a myeloablative conditioning drug before stem cell transplantation, and it is marketed in the US as injection (Busulfex and generics) and oral tablet (Myleran)." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-busulfan-1 -->
 
 ## Quick Overview
 
@@ -176,6 +182,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-05 | Removed: "all 9 of 9 US licenses are valid and the drug is marketed" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "Four more ANDAs (Amneal, Sagent, Eugia, Hospira) are also listed as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
+| 2026-12-01 | “Busulfan is an alkylating chemotherapy agent used as a myeloablative c…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

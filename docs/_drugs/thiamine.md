@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Thiamine (vitamin B1) is marketed in the United States as injectable products, but the data compiled for this report contain no approved indication text. The TxGNN model's top prediction is **resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta**, which has **0 clinical trials** and **0 publications** behind it. The only prediction with any literature is **open-angle glaucoma** (6 publications, none of them interventional), and that literature is indirect.
+Thiamine (vitamin B1) has been marketed in the United States as injectable products (current status: see the Quick Overview and the table under US Market Information), but the data compiled for this report contain no approved indication text. The TxGNN model's top prediction is **resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta**, which has **0 clinical trials** and **0 publications** behind it. The only prediction with any literature is **open-angle glaucoma** (6 publications, none of them interventional), and that literature is indirect.
+
+<!-- review:begin us-lic-20261201m-thiamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Thiamine (vitamin B1) is marketed in the United States as injectable products, but" Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-thiamine-1 -->
 
 ---
 
@@ -146,6 +152,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-06 | Removed: "single-ingredient" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Thiamine (vitamin B1) is marketed in the United States as injectable products…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Icatibant is a bradykinin B2 receptor antagonist that is marketed in the United States as an injectable product. The TxGNN model predicts it may be relevant to **serpinopathy with toxic serpin polymerization**, with a score of 0.9999. **No clinical trials and no publications** currently support this prediction, so it remains a computational signal only.
+Icatibant is a bradykinin B2 receptor antagonist that has been marketed in the United States as an injectable product (current status: see the Quick Overview and the table under US Market Information). The TxGNN model predicts it may be relevant to **serpinopathy with toxic serpin polymerization**, with a score of 0.9999. **No clinical trials and no publications** currently support this prediction, so it remains a computational signal only.
+
+<!-- review:begin us-lic-20261201m-icatibant-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Icatibant is a bradykinin B2 receptor antagonist that is marketed in the United States as an injectable product." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-icatibant-1 -->
 
 ## Quick Overview
 
@@ -119,6 +125,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "All 8 licences on record are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
+| 2026-12-01 | “Icatibant is a bradykinin B2 receptor antagonist that is marketed in t…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

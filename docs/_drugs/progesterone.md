@@ -38,8 +38,14 @@ Evidence Level: **L4** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Progesterone is a natural female sex hormone (a progestogen) that is marketed in the United States as oral capsules and injections.
+Progesterone is a natural female sex hormone (a progestogen) that has been marketed in the United States as oral capsules and injections (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **breast fibrocystic disease**, but the support so far is indirect: **0 registered clinical trials** and **19 publications**, mostly reviews and pathology or hormone-level studies.
+
+<!-- review:begin us-lic-20261201m-progesterone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Progesterone is a natural female sex hormone (a progestogen) that is marketed in the United States as oral capsules and injections." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-progesterone-1 -->
 
 ## Quick Overview
 
@@ -132,6 +138,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "Of the licence records, 8 are valid and 1 (an injectable product) is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
+| 2026-12-01 | “Progesterone is a natural female sex hormone (a progestogen) that is m…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

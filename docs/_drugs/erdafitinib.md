@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Erdafitinib is an oral pan-FGFR (FGFR1-4) tyrosine kinase inhibitor sold in the US as BALVERSA, and the data compiled for this report do not state its original approved indication.
+Erdafitinib is an oral pan-FGFR (FGFR1-4) tyrosine kinase inhibitor that has been sold in the US as BALVERSA, and the data compiled for this report do not state its original approved indication (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **pulmonary hypertension**, but there are **0 clinical trials** and **0 publications** supporting this direction.
 This is a computational prediction only, so the evidence is very weak.
+
+<!-- review:begin us-lic-20261201m-erdafitinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Erdafitinib is an oral pan-FGFR (FGFR1-4) tyrosine kinase inhibitor sold in the US as BALVERSA, and the data compiled for this report do not state its original approved indication." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-erdafitinib-1 -->
 
 ## Quick Overview
 
@@ -137,6 +143,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "The only US license is cancelled, and the label warnings and original indication data are missing" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "Clarification of the cancelled US market status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Balversa (erdafitinib) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee) |
+| 2026-12-01 | “Erdafitinib is an oral pan-FGFR (FGFR1-4) tyrosine kinase inhibitor so…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

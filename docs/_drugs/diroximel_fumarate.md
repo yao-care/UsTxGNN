@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Diroximel fumarate is an oral capsule marketed in the US as Vumerity, but the data compiled for this report do not list an approved indication.
+Diroximel fumarate is an oral capsule that has been marketed in the US as Vumerity, but the data compiled for this report do not list an approved indication (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **diabetic cataract** (along with diabetic retinopathy and several other cataract subtypes),
 but **0 clinical trials** and **0 publications** currently support this direction, so the prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201m-diroximel_fumarate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Diroximel fumarate is an oral capsule marketed in the US as Vumerity, but the data compiled for this report do not list an approved indication." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-diroximel_fumarate-1 -->
 
 ## Quick Overview
 
@@ -127,6 +133,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "and the US license is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the source data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vumerity (diroximel fumarate) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d74414f-6b83-4ea2-9a95-3cecabbce774) |
+| 2026-12-01 | “Diroximel fumarate is an oral capsule marketed in the US as Vumerity, …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

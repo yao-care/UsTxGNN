@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Butenafine is a topical benzylamine antifungal that is available in the US as creams and a gel.
+Butenafine is a topical benzylamine antifungal that has been available in the US as creams and a gel (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **endothrix infectious disease**.
 There are currently **no registered clinical trials** and **no publications** supporting this prediction, so it rests on the model prediction alone.
+
+<!-- review:begin us-lic-20261201m-butenafine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Butenafine is a topical benzylamine antifungal that is available in the US as creams and a gel." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-butenafine-1 -->
 
 ## Quick Overview
 
@@ -118,6 +124,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | “cream and gel, all single-ingredient” → FDA data include topical creams | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Butenafine is a topical benzylamine antifungal that is available in th…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

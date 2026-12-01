@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Clotrimazole is a topical azole antifungal marketed in the United States as creams. The TxGNN model predicts it may be useful for **acne (disease)**, but the evidence is thin: the only related study is **1 suspended clinical trial** of a three-drug combination cream, and **no publications** were found. The evidence level is **L5** (model prediction only).
+Clotrimazole is a topical azole antifungal that has been marketed in the United States as creams (current status: see the Quick Overview and the table under US Market Information). The TxGNN model predicts it may be useful for **acne (disease)**, but the evidence is thin: the only related study is **1 suspended clinical trial** of a three-drug combination cream, and **no publications** were found. The evidence level is **L5** (model prediction only).
+
+<!-- review:begin us-lic-20261201m-clotrimazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clotrimazole is a topical azole antifungal marketed in the United States as creams." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-clotrimazole-1 -->
 
 ---
 
@@ -140,6 +146,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "All 4 listed licences are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
+| 2026-12-01 | “Clotrimazole is a topical azole antifungal marketed in the United Stat…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

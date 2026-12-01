@@ -38,9 +38,15 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Nepafenac is a topical ophthalmic NSAID (eye-drop suspension) marketed in the US as Nevanac and Ilevro.
+Nepafenac is a topical ophthalmic NSAID (eye-drop suspension) that has been marketed in the US as Nevanac and Ilevro (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **eye disease** (a broad category), with **40 clinical trials** and **20 publications** currently supporting this direction.
 Most of this evidence concerns uses that nepafenac is already established for, such as inflammation and macular edema after cataract surgery, so this is largely confirmation of an existing use rather than a novel repurposing.
+
+<!-- review:begin us-lic-20261201m-nepafenac-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nepafenac is a topical ophthalmic NSAID (eye-drop suspension) marketed in the US as Nevanac and Ilevro." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-nepafenac-1 -->
 
 ## Quick Overview
 
@@ -156,6 +162,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "The US licenses are currently cancelled, and l" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "given that both US NDAs are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-01 | “Nepafenac is a topical ophthalmic NSAID (eye-drop suspension) marketed…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

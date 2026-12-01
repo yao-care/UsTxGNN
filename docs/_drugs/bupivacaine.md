@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Bupivacaine is an amide local anesthetic that is marketed in the United States as injectable solutions.
+Bupivacaine is an amide local anesthetic that has been marketed in the United States as injectable solutions (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be relevant to **acrodermatitis chronica atrophicans**, but there are **no clinical trials and no publications** in the data compiled for this report that study this disease, so the prediction rests on the model score alone.
+
+<!-- review:begin us-lic-20261201m-bupivacaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Bupivacaine is an amide local anesthetic that is marketed in the United States as injectable solutions." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-bupivacaine-1 -->
 
 ## Quick Overview
 
@@ -121,6 +127,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66) |
 | 2026-11-24 | Corrected: "The licence records compiled for this report list 13 single-ingredient injectable products (all in the form of injection" | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Bupivacaine is an amide local anesthetic that is marketed in the Unite…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

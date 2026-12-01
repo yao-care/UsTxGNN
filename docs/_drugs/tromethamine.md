@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Tromethamine was originally linked to allergic eye conditions (atopic, papillary and vernal conjunctivitis) by the TxGNN model (deep learning); this link may reflect similarities the model learned between related diseases, not biological evidence. In the US it is also marketed as an injectable alkalinizing agent and as the salt form of fosfomycin.
+Tromethamine was originally linked to allergic eye conditions (atopic, papillary and vernal conjunctivitis) by the TxGNN model (deep learning); this link may reflect similarities the model learned between related diseases, not biological evidence. In the US it has also been marketed as an injectable alkalinizing agent and as the salt form of fosfomycin (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **Allergic Urticaria**, but there are **0 clinical trials** and only **1 publication** (a case report of an adverse reaction to a different drug), so the evidence is essentially model prediction only.
+
+<!-- review:begin us-lic-20261201m-tromethamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "In the US it is also marketed as an injectable alkalinizing agent and as the salt form of fosfomycin." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-tromethamine-1 -->
 
 ---
 
@@ -152,6 +158,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "All nine US licenses are valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "Four further licenses (all fosfomycin tromethamine, also cancelled) are not shown" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "All nine US licenses are valid, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “In the US it is also marketed as an injectable alkalinizing agent and …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

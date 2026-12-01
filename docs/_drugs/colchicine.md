@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Colchicine is a microtubule-disrupting agent that is marketed in the United States as oral tablets and capsules. The TxGNN model predicts it may be effective for **Plasmodium falciparum malaria**, but the data compiled for this report contain **0 clinical trials** and only **2 preclinical publications**, neither of which tests colchicine as a malaria treatment. This is a model prediction with a mechanistic rationale only.
+Colchicine is a microtubule-disrupting agent that has been marketed in the United States as oral tablets and capsules (current status: see the Quick Overview and the table under US Market Information). The TxGNN model predicts it may be effective for **Plasmodium falciparum malaria**, but the data compiled for this report contain **0 clinical trials** and only **2 preclinical publications**, neither of which tests colchicine as a malaria treatment. This is a model prediction with a mechanistic rationale only.
+
+<!-- review:begin us-lic-20261201m-colchicine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Colchicine is a microtubule-disrupting agent that is marketed in the United States as oral tablets and capsules." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-colchicine-1 -->
 
 ## Quick Overview
 
@@ -73,13 +79,19 @@ Currently no related clinical trials registered.
 
 ## US Market Information
 
-Colchicine is marketed in the United States as single-ingredient oral products in film-coated tablet, tablet and capsule forms, from multiple manufacturers. The records carry no approved-indication text.
+Colchicine has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information) as single-ingredient oral products in film-coated tablet, tablet and capsule forms, from multiple manufacturers. The records carry no approved-indication text.
 
 <!-- review:begin us-lic-20261124b-colchicine-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "from multiple manufacturers (11 records in the data compiled for this report; the list may be partial)." Corrected: the number or type of FDA applications stated here did not match the FDA data (Drugs@FDA and the NDC Directory). The current figures are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261124b-colchicine-1 -->
+
+<!-- review:begin us-lic-20261201m-colchicine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Colchicine is marketed in the United States as single-ingredient" Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-colchicine-2 -->
 
 <!-- licenses:begin -->
 
@@ -129,6 +141,8 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mitigare (colchicine) prescribing information, Hikma Specialty USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb5f9d85-6b81-49f8-bcd6-17b7bfbc10f2) |
 | 2026-11-24 | Corrected: "from multiple manufacturers (11 records in the data compiled for this report; the list may be partial)." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Colchicine is a microtubule-disrupting agent that is marketed in the U…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “Colchicine is marketed in the United States as single-ingredient oral …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

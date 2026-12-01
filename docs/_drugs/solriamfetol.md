@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Solriamfetol is a wake-promoting dopamine and norepinephrine reuptake inhibitor marketed in the United States as SUNOSI.
+Solriamfetol is a wake-promoting dopamine and norepinephrine reuptake inhibitor that has been marketed in the United States as SUNOSI (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **attention deficit-hyperactivity disorder**, with a score of 0.9999.
 Evidence is at **Level L2**: **5 clinical trials** and **6 publications** have been compiled, with one completed adult Phase 3 trial and one completed Phase 2/3 pilot trial.
+
+<!-- review:begin us-lic-20261201m-solriamfetol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Solriamfetol is a wake-promoting dopamine and norepinephrine reuptake inhibitor marketed in the United States as SUNOSI." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-solriamfetol-1 -->
 
 ## Quick Overview
 
@@ -94,7 +100,13 @@ Its wake-promoting profile also fits the attention and alertness problems seen i
 
 <!-- licenses:end -->
 
-At least one licence is currently valid, and the drug is marketed in the United States. The dosage form is oral.
+The drug has been marketed in the United States (current status: see the Quick Overview and the table under US Market Information). The dosage form is oral.
+
+<!-- review:begin us-lic-20261201m-solriamfetol-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "At least one licence is currently valid, and the drug is marketed in the United States." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-solriamfetol-2 -->
 
 ## Safety Considerations
 
@@ -117,6 +129,19 @@ A completed adult Phase 3 placebo-controlled trial and a completed Phase 2/3 pil
 - Package insert warnings and contraindications, which are missing from the compiled data
 - Detailed mechanism-of-action data
 - A cardiovascular monitoring plan, given the noradrenergic effects and the recorded interactions with sympathomimetics
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “Solriamfetol is a wake-promoting dopamine and norepinephrine reuptake …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “At least one licence is currently valid, and the drug is marketed in t…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

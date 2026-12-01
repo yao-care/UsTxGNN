@@ -121,11 +121,11 @@ For label-based warnings and contraindications, please refer to the package inse
 **Decision: Hold**
 
 **Rationale:**
-The biological rationale is coherent and there are small randomized and hemodynamic studies, including a 2025 RCT in neonatal PPHN. However, there is no completed Phase 2/3 RCT, the main comparator trial is of unknown status, and the drug is marketed in the US. Label-based safety data are also missing. This is best treated as a research question rather than a candidate for advancement now.
+The biological rationale is coherent and there are small randomized and hemodynamic studies, including a 2025 RCT in neonatal PPHN. However, there is no completed Phase 2/3 RCT, and the main comparator trial is of unknown status. Label-based safety data are also missing. This is best treated as a research question rather than a candidate for advancement now.
 
 <!-- review:begin us-lic-20261106-nitroglycerin-2 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "However, there is no completed Phase 2/3 RCT, the main comparator trial is of unknown status, and the drug is marketed in the US with nine valid licenses." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "However, there is no completed Phase 2/3 RCT, the main comparator trial is of unknown status, and the drug is marketed in the US with nine valid licenses." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-nitroglycerin-2 -->
 
@@ -134,7 +134,13 @@ The biological rationale is coherent and there are small randomized and hemodyna
 - Mechanism of action data from DrugBank
 - Results from the completed nebulized nitroglycerin PAH study (NCT07214129) and verification of the status of NCT04594629
 - Adequately powered controlled trials of the nebulized route, with a hypotension and gas-exchange monitoring plan
-- A formulation and route plan, since no inhaled product is currently authorized in the US
+- A formulation and route plan for inhaled delivery
+
+<!-- review:begin us-lic-20261201m-nitroglycerin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "A formulation and route plan, since no inhaled product is currently authorized in the US" Removed the premise that the drug is currently marketed in the US (review 2026-12-01): that status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book) and is shown in the Quick Overview and in the program-generated table under US Market Information. The decision and the remaining reasoning are unchanged. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-nitroglycerin-1 -->
 
 **Other predicted indications (brief):** Kyphoscoliotic heart disease, primary hereditary glaucoma and congenital hypotrichosis milia have no clinical or literature evidence and little plausible mechanism, so Hold is recommended.
 
@@ -147,8 +153,9 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All nine US authorizations are valid, and the drug is marketed in the US" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-06 | Removed: "with nine valid licenses" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "with nine valid licenses" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nitroglycerin Lingual (nitroglycerin) prescribing information, Allegis Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fadd07b7-189b-4678-ad0f-bf1e4d3d1300) |
+| 2026-12-01 | “- A formulation and route plan, since no inhaled product is currently …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

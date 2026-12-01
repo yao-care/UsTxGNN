@@ -38,8 +38,14 @@ Evidence Level: **L2** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Armodafinil is a wakefulness-promoting agent (the R-enantiomer of modafinil) marketed in the United States as tablets.
+Armodafinil is a wakefulness-promoting agent (the R-enantiomer of modafinil) that has been marketed in the United States as tablets (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be relevant to **insomnia (disease)**, with **3 clinical trials** and **2 publications** in the compiled data. However, the trials mostly use armodafinil for fatigue and sleepiness alongside insomnia, and the two publications are general reviews of shift work disorder, so direct support is limited.
+
+<!-- review:begin us-lic-20261201m-armodafinil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Armodafinil is a wakefulness-promoting agent (the R-enantiomer of modafinil) marketed in the United States as tablets." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-armodafinil-1 -->
 
 ---
 
@@ -88,7 +94,13 @@ The very high TxGNN score (0.9989) is a computational prediction and should not 
 
 ## US Market Information
 
-The drug is marketed in the United States as oral tablets. The local records list authorizations from several manufacturers. The list may be partial.
+The drug has been marketed in the United States as oral tablets (current status: see the Quick Overview and the table under US Market Information). The local records list authorizations from several manufacturers. The list may be partial.
+
+<!-- review:begin us-lic-20261201m-armodafinil-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the United States as oral tablets." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-armodafinil-2 -->
 
 <!-- licenses:begin -->
 
@@ -132,11 +144,13 @@ The three trials involve insomnia populations, but armodafinil is mainly used th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nuvigil (armodafinil) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd49302-f757-d945-e063-6294a90afcba) |
+| 2026-12-01 | “Armodafinil is a wakefulness-promoting agent (the R-enantiomer of moda…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
+| 2026-12-01 | “The drug is marketed in the United States as oral tablets.” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

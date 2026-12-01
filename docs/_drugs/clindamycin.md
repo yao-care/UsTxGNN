@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Clindamycin is a lincosamide antibacterial that is marketed in the United States in oral, injectable, and topical forms.
+Clindamycin is a lincosamide antibacterial that has been marketed in the United States in oral, injectable, and topical forms (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **punctate epithelial keratoconjunctivitis** (score 0.9997), but **no clinical trials and no publications** were found for this disease, so the prediction rests on the model alone.
+
+<!-- review:begin us-lic-20261201m-clindamycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clindamycin is a lincosamide antibacterial that is marketed in the United States in oral, injectable, and topical forms." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-clindamycin-1 -->
 
 ---
 
@@ -141,6 +147,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cleocin Hydrochloride (clindamycin hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df9a2a41-b132-4f43-8940-b2d773b1369a) |
 | 2026-11-24 | Removed: "The US records compiled for this report list 14 licences, and the list may be partial." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Clindamycin is a lincosamide antibacterial that is marketed in the Uni…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

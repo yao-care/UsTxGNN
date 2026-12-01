@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Pazopanib is an oral multi-target tyrosine kinase inhibitor with anti-angiogenic activity, marketed in the United States as the brand product VOTRIENT and as several generics.
+Pazopanib is an oral multi-target tyrosine kinase inhibitor with anti-angiogenic activity, which has been marketed in the United States as the brand product VOTRIENT and as several generics (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **liposarcoma**, with a score of 0.9959.
 Evidence consists of **2 liposarcoma-specific Phase 2 trials**, several other sarcoma trials, and **20 publications**, giving an evidence level of **L2** (no Phase 3 trial).
+
+<!-- review:begin us-lic-20261201m-pazopanib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Pazopanib is an oral multi-target tyrosine kinase inhibitor with anti-angiogenic activity, marketed in the United States as the brand product VOTRIENT and as several generics." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-pazopanib-1 -->
 
 ## Quick Overview
 
@@ -136,11 +142,12 @@ Two liposarcoma-specific Phase 2 trials (NCT01506596, NCT01692496) and a publish
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
+| 2026-12-01 | “Pazopanib is an oral multi-target tyrosine kinase inhibitor with anti-…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

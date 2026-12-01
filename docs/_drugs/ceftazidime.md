@@ -68,7 +68,13 @@ Currently no related literature available.
 
 ## US Market Information
 
-Ceftazidime is marketed in the United States as an injectable (powder for solution) dosage form, under single-ingredient products from more than one manufacturer. No indication text is recorded in the local data for these products.
+Ceftazidime has been marketed in the United States as an injectable (powder for solution) dosage form, under single-ingredient products from more than one manufacturer (current status: see the Quick Overview and the table under US Market Information). No indication text is recorded in the local data for these products.
+
+<!-- review:begin us-lic-20261201m-ceftazidime-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ceftazidime is marketed in the United States as an injectable (powder for solution) dosage form, under single-ingredient products from more than one manufacturer." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-ceftazidime-1 -->
 
 <!-- licenses:begin -->
 
@@ -114,11 +120,12 @@ The prediction has no supporting trials or publications, and no plausible link b
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for ceftazidime is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ceftazidime prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=112c5457-8d71-49f5-b531-9761d7d38c93) |
+| 2026-12-01 | “Ceftazidime is marketed in the United States as an injectable (powder …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

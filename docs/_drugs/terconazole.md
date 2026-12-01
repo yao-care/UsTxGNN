@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Terconazole is a topical triazole antifungal, marketed in the United States as a vaginal cream and suppository.
+Terconazole is a topical triazole antifungal, which has been marketed in the United States as a vaginal cream and suppository (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **trichomonal vulvovaginitis**, but the data compiled for this report contain **no clinical trials** and **no publications that report trichomonal outcomes**. Evidence is therefore model prediction only.
+
+<!-- review:begin us-lic-20261201m-terconazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Terconazole is a topical triazole antifungal, marketed in the United States as a vaginal cream and suppository." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-terconazole-1 -->
 
 ## Quick Overview
 
@@ -120,6 +126,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-05 | Removed: "All six authorizations in the local data are currently valid. This table lists the first five; the sixth is ANDA077149 (suppository)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Terconazole Vaginal Cream 0.8% (terconazole) prescribing information, E. Fougera & Co. a division of Fougera Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f59448bd-f730-46d2-a785-c2d6205579ff) |
+| 2026-12-01 | “Terconazole is a topical triazole antifungal, marketed in the United S…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

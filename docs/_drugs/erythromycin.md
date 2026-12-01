@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Erythromycin is a macrolide antibiotic marketed in the United States in oral, topical, and injectable forms.
+Erythromycin is a macrolide antibiotic that has been marketed in the United States in oral, topical, and injectable forms (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be useful for **punctate epithelial keratoconjunctivitis**,
 but there are currently **no registered clinical trials** and only **1 publication** (a pediatric management review) on this direction.
+
+<!-- review:begin us-lic-20261201m-erythromycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Erythromycin is a macrolide antibiotic marketed in the United States in oral, topical, and injectable forms." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-erythromycin-1 -->
 
 ## Quick Overview
 
@@ -124,6 +130,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "At least 15 US licence records are listed, and the list may be partial. Of these, 14 are valid and 1 is cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ery-Tab (erythromycin) prescribing information, Arbor Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda44eb6-7901-4b80-ba0b-216f6cacf3fd) |
+| 2026-12-01 | “Erythromycin is a macrolide antibiotic marketed in the United States i…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

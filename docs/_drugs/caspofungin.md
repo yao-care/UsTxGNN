@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Caspofungin is an echinocandin antifungal drug marketed in the United States as injectable products.
+Caspofungin is an echinocandin antifungal drug that has been marketed in the United States as injectable products (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be related to **gastrin secretion abnormality**, with a score of **0.9944**.
 Currently there are **no clinical trials** and **no publications** in the compiled data supporting this direction, so it is a computational prediction only.
+
+<!-- review:begin us-lic-20261201m-caspofungin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Caspofungin is an echinocandin antifungal drug marketed in the United States as injectable products." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-caspofungin-1 -->
 
 ## Quick Overview
 
@@ -111,11 +117,12 @@ The prediction score is high (0.9944), but there are no clinical trials, no publ
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
+| 2026-12-01 | “Caspofungin is an echinocandin antifungal drug marketed in the United …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

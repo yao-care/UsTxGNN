@@ -38,13 +38,13 @@ Evidence Level: **L2** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Ketamine is an injectable drug marketed in the United States under the brand Ketalar and several generic labels.
+Ketamine is an injectable drug that has been marketed in the United States under the brand Ketalar and several generic labels (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **headache disorder**, with **9 clinical trials** and **20 publications** currently supporting this direction.
 The evidence includes one completed Phase 3 trial (THINK), but no trial results are available in the data, so efficacy cannot yet be confirmed.
 
 <!-- review:begin us-lic-20261106-ketamine-1 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "Ketamine is an injectable drug marketed in the United States under the brand Ketalar and several generic labels, but all six U.S. authorizations in the data compiled for this report are now listed as cancelled." Removed: it said the FDA applications were cancelled, discontinued, or not active, which did not match the FDA data (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "Ketamine is an injectable drug marketed in the United States under the brand Ketalar and several generic labels, but all six U.S. authorizations in the data compiled for this report are now listed as cancelled." Removed: it said the FDA applications were cancelled, discontinued, or not active, which did not match the FDA data (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-ketamine-1 -->
 
@@ -127,11 +127,11 @@ Showing 5 of 13 entries (FDA applications first, active before discontinued; NDC
 
 <!-- licenses:end -->
 
-A sixth authorization, ANDA076092 (Eugia US LLC, injection), is also valid. The drug is marketed in the U.S.
+A sixth authorization, ANDA076092 (Eugia US LLC, injection), is also valid. The drug has been marketed in the U.S. (current status: see the Quick Overview and the table under US Market Information).
 
 <!-- review:begin us-lic-20261106-ketamine-2 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "The drug is marketed in the U.S., and all six authorizations are listed as valid in the data compiled for this report." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
+> **Review correction (2026-12-01)**: Originally stated: "The drug is marketed in the U.S., and all six authorizations are listed as valid in the data compiled for this report." Removed: the number or status of FDA applications stated here did not match the FDA data after applications were matched by ingredient (Drugs@FDA and the NDC Directory as of 2026-11-06). The current number of FDA applications and NDC listings for this drug is shown in the Quick Overview and in the table under US Market Information. Revised 2026-12-01: the present-tense statement that the drug is marketed in the US was replaced by a pointer to the Quick Overview and the table under US Market Information, or removed where it was only a premise. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/).
 
 <!-- review:end us-lic-20261106-ketamine-2 -->
 
@@ -192,8 +192,8 @@ Below is the review log for this page: statements checked against official FDA d
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Removed: "but all six U S. authorizations in the data compiled for this report are now listed as cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
-| 2026-11-06 | Removed: "and all six authorizations are listed as valid in the data compiled for this report" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "but all six U S. authorizations in the data compiled for this report are now listed as cancelled" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | Removed: "and all six authorizations are listed as valid in the data compiled for this report" | Corrected (revised 2026-12-01; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "all U.S. authorizations are cancelled and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "given that the drug is marketed with 6 valid authorizations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data from the source record is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |

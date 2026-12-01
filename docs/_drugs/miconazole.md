@@ -79,7 +79,13 @@ Currently no related clinical trials registered.
 
 ## US Market Information
 
-Miconazole is marketed in the US in several topical and vaginal forms (the list below may be partial). The data compiled for this report do not record approved-indication text for these licences.
+Miconazole has been marketed in the US in several topical and vaginal forms (the list below may be partial; current status: see the Quick Overview and the table under US Market Information). The data compiled for this report do not record approved-indication text for these licences.
+
+<!-- review:begin us-lic-20261201m-miconazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Miconazole is marketed in the US in several topical and vaginal forms (the list below may be partial)." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-miconazole-1 -->
 
 <!-- licenses:begin -->
 
@@ -119,11 +125,12 @@ The TxGNN score is high (0.9954), but the evidence level is L4: support comes on
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oravig (miconazole) prescribing information, Galt Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc2427ff-e566-4b48-b289-9e51c011250a) |
+| 2026-12-01 | “Miconazole is marketed in the US in several topical and vaginal forms …” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

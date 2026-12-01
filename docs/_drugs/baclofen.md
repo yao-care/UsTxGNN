@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Baclofen is a GABA-B receptor agonist marketed in the United States as oral tablets and an injection.
+Baclofen is a GABA-B receptor agonist that has been marketed in the United States as oral tablets and an injection (current status: see the Quick Overview and the table under US Market Information).
 The TxGNN model predicts it may be effective for **attention deficit-hyperactivity disorder**, but **no clinical trials** are registered for this disease and none of the **9 publications** retrieved studies baclofen in it directly, so the evidence rests on the model prediction alone.
+
+<!-- review:begin us-lic-20261201m-baclofen-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Baclofen is a GABA-B receptor agonist marketed in the United States as oral tablets and an injection." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-baclofen-1 -->
 
 ## Quick Overview
 
@@ -139,6 +145,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-19 | "Detailed mechanism-of-action data for baclofen is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lyvispah (baclofen) prescribing information, Anvi Pharmaceuticals Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b13c40d-a109-f838-e063-6294a90aecf2) |
 | 2026-11-24 | Corrected: "They cover oral tablets and one injection product," | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-24 | Removed: "Baclofen has 11 ANDA records in the US data; the list may be partial." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Baclofen is a GABA-B receptor agonist marketed in the United States as…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

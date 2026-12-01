@@ -9,7 +9,7 @@
   "with_current": 50,
   "none_current": 0,
   "without_data": 2,
-  "with_reviews": 51,
+  "with_reviews": 52,
   "rows": [
    {
     "t": "Bendamustine",
@@ -51,8 +51,8 @@
     "i": "myelodysplastic syndrome",
     "lt": 17,
     "lv": 9,
-    "r": 4,
-    "rs": "Removed: \"Four more ANDAs (Amneal, Sagent, Eugia, Hospira) are also listed as cancelled\"",
+    "r": 5,
+    "rs": "“Busulfan is an alkylating chemotherapy agent used as a myeloablative c…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -62,8 +62,8 @@
     "i": "myeloid leukemia",
     "lt": 13,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled data, but t\" replaced with a sourced…",
+    "r": 2,
+    "rs": "“Clofarabine is a purine nucleoside analog anticancer drug that is alre…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -95,8 +95,8 @@
     "i": "eye disease",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Removed: \"given that both US NDAs are cancelled\"",
+    "r": 4,
+    "rs": "“Nepafenac is a topical ophthalmic NSAID (eye-drop suspension) marketed…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -172,8 +172,8 @@
     "i": "thrombotic disease",
     "lt": 34,
     "lv": 18,
-    "r": 2,
-    "rs": "Corrected: \"The data compiled for this report records 14 US licences for single-ingredient acetylcysteine, in…",
+    "r": 3,
+    "rs": "“Acetylcysteine is a mucolytic and antioxidant thiol drug that is marke…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -183,8 +183,8 @@
     "i": "insomnia (disease)",
     "lt": 7,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“The drug is marketed in the United States as oral tablets.” → pointer to the Quick Overview / table",
     "x": 0
    },
    {
@@ -227,8 +227,8 @@
     "i": "urinary tract infection (disease)",
     "lt": 18,
     "lv": 7,
-    "r": 1,
-    "rs": "Corrected: \"with six single-ingredient generic (ANDA) records in oral tablet and powder-for-suspension forms.\"",
+    "r": 2,
+    "rs": "“The data compiled for this report show the drug as marketed in the Uni…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -249,8 +249,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 16,
     "lv": 10,
-    "r": 2,
-    "rs": "Corrected: \"The list below may be partial, and the local records carry no approved-indication text.\"",
+    "r": 3,
+    "rs": "“Clozapine is currently marketed in the United States.” → pointer to the Quick Overview / table",
     "x": 0
    },
    {
@@ -282,8 +282,8 @@
     "i": "insomnia (disease)",
     "lt": 97,
     "lv": 31,
-    "r": 3,
-    "rs": "Removed: \"for these licences\"",
+    "r": 4,
+    "rs": "“Diazepam is a benzodiazepine that enhances GABA-A receptor signalling …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -293,8 +293,8 @@
     "i": "Ewing sarcoma",
     "lt": 31,
     "lv": 21,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Docetaxel is a taxane chemotherapy drug that is marketed in the United…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -371,7 +371,7 @@
     "lt": 13,
     "lv": 9,
     "r": 5,
-    "rs": "Removed: \"given that the drug is marketed with 6 valid authorizations\"",
+    "rs": "Removed: \"and all six authorizations are listed as valid in the data compiled for this report\"",
     "x": 0
    },
    {
@@ -404,7 +404,7 @@
     "lt": 52,
     "lv": 34,
     "r": 4,
-    "rs": "Removed: \"The cancelled-only status in this dataset should be checked against current FDA records before any…",
+    "rs": "Removed: \"with 14 valid authorizations\"",
     "x": 0
    },
    {
@@ -458,8 +458,8 @@
     "i": "liposarcoma",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Pazopanib is an oral multi-target tyrosine kinase inhibitor with anti-…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -481,7 +481,7 @@
     "lt": 134,
     "lv": 26,
     "r": 3,
-    "rs": "Removed: \"Note that some listed licenses are for methylprednisolone products (e.g., SOLU-MEDROL), which are a…",
+    "rs": "Removed: \"with 13 valid licenses in the data\"",
     "x": 0
    },
    {
@@ -546,8 +546,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 4,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "“At least one licence is currently valid, and the drug is marketed in t…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -558,7 +558,7 @@
     "lt": 17,
     "lv": 14,
     "r": 4,
-    "rs": "Removed: \"where the drug is marketed with 9 valid licenses\"",
+    "rs": "Removed: \"with 9 valid licenses\"",
     "x": 0
    },
    {
@@ -568,8 +568,8 @@
     "i": "migraine disorder",
     "lt": 32,
     "lv": 24,
-    "r": 2,
-    "rs": "Removed: \"The list may be partial; all 9 licence records in the data compiled for this report are currently…",
+    "r": 3,
+    "rs": "“Tizanidine is a centrally acting alpha-2 adrenergic agonist that is ma…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -623,8 +623,8 @@
     "i": "insomnia (disease)",
     "lt": 40,
     "lv": 14,
-    "r": 2,
-    "rs": "Removed: \"Seven US licences are recorded, and the list may be partial.\"",
+    "r": 3,
+    "rs": "“Alprazolam is a benzodiazepine that enhances GABA-A receptor signaling…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -700,8 +700,8 @@
     "i": "liposarcoma",
     "lt": 23,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for everolimus are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“Everolimus is an mTOR inhibitor that is marketed in the United States …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -767,7 +767,7 @@
     "lt": 17,
     "lv": 13,
     "r": 3,
-    "rs": "Removed: \"since 11 valid authorizations are recorded\"",
+    "rs": "Removed: \"with 11 valid authorizations recorded\"",
     "x": 0
    },
    {
@@ -810,8 +810,8 @@
     "i": "pulmonary hypertension",
     "lt": 63,
     "lv": 26,
-    "r": 3,
-    "rs": "Removed: \"with nine valid licenses\"",
+    "r": 4,
+    "rs": "“- A formulation and route plan, since no inhaled product is currently …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -854,8 +854,8 @@
     "i": "alopecia areata",
     "lt": 131,
     "lv": 34,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for prednisone are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“Prednisone is a systemic glucocorticoid with broad anti-inflammatory a…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -910,7 +910,7 @@
     "lt": 7,
     "lv": 7,
     "r": 4,
-    "rs": "Removed: \"A sixth license, BLA761275 (TYENNE, injection solution concentrate, Fresenius Kabi), is also…",
+    "rs": "Removed: \"All six licenses are valid, and t\"",
     "x": 0
    },
    {
@@ -1008,8 +1008,8 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Axitinib is an oral kinase inhibitor marketed in the United States as …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1019,8 +1019,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 15,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Bicalutamide is a non-steroidal androgen receptor antagonist that is m…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1042,7 +1042,7 @@
     "lt": 53,
     "lv": 41,
     "r": 5,
-    "rs": "Removed: \"Six further generic authorizations (tablets and patches) are also cancelled.\"",
+    "rs": "Removed: \"with 11 valid authorizations\"",
     "x": 0
    },
    {
@@ -1185,7 +1185,7 @@
     "lt": 25,
     "lv": 21,
     "r": 4,
-    "rs": "Removed: \"Only one is an oral tablet, and none is a nasal formulation.\"",
+    "rs": "Removed: \"with 14 valid US licenses\"",
     "x": 0
    },
    {
@@ -1305,8 +1305,8 @@
     "i": "痤瘡",
     "lt": 33,
     "lv": 21,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Miconazole is marketed in the US in several topical and vaginal forms …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1481,8 +1481,8 @@
     "i": "breast fibrocystic disease",
     "lt": 27,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: \"Of the licence records, 8 are valid and 1 (an injectable product) is cancelled\"",
+    "r": 3,
+    "rs": "“Progesterone is a natural female sex hormone (a progestogen) that is m…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1537,7 +1537,7 @@
     "lt": 73,
     "lv": 41,
     "r": 4,
-    "rs": "Removed: \"The other 10 licenses are also cancelled generic ANDAs (solution, injection, and eye-drop forms)\"",
+    "rs": "Removed: \"with 15 valid licenses in the data\"",
     "x": 0
    },
    {
@@ -1659,7 +1659,7 @@
     "lt": 190,
     "lv": 116,
     "r": 3,
-    "rs": "Removed: \"since the data lists 14 valid authorizations\"",
+    "rs": "Removed: \"with 14 valid authorizations\"",
     "x": 0
    },
    {
@@ -1680,8 +1680,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 141,
     "lv": 85,
-    "r": 2,
-    "rs": "Removed: \"The US records compiled for this report list 14 licences, and the list may be partial.\"",
+    "r": 3,
+    "rs": "“Clindamycin is a lincosamide antibacterial that is marketed in the Uni…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1692,7 +1692,7 @@
     "lt": 147,
     "lv": 75,
     "r": 4,
-    "rs": "Corrected: \"All products are oral (tablets and capsules).\"",
+    "rs": "Removed: \"with 15 valid licenses\"",
     "x": 0
    },
    {
@@ -1735,8 +1735,8 @@
     "i": "alopecia mucinosa",
     "lt": 159,
     "lv": 65,
-    "r": 5,
-    "rs": "Removed: \"No topical product is listed.\"",
+    "r": 6,
+    "rs": "“Dexamethasone is a systemic corticosteroid that is widely marketed in …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1779,8 +1779,8 @@
     "i": "vulvar inverted follicular keratosis",
     "lt": 100,
     "lv": 57,
-    "r": 2,
-    "rs": "Corrected: \"The compiled data show 18 US licence records for single-ingredient clobetasol propionate…",
+    "r": 3,
+    "rs": "“Because the licence records carry conflicting status information, the …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1791,7 +1791,7 @@
     "lt": 106,
     "lv": 57,
     "r": 4,
-    "rs": "Removed: \"given that 14 licenses are valid\"",
+    "rs": "Removed: \"with 14 valid licenses\"",
     "x": 0
    },
    {
@@ -1824,7 +1824,7 @@
     "lt": 96,
     "lv": 53,
     "r": 4,
-    "rs": "Removed: \"against the 11 valid licenses\"",
+    "rs": "Removed: \"with 11 valid US licenses\"",
     "x": 0
    },
    {
@@ -1856,8 +1856,8 @@
     "i": "disease of orbital region",
     "lt": 124,
     "lv": 51,
-    "r": 2,
-    "rs": "Corrected: \"Eleven are valid and one is cancelled; the list may be partial\"",
+    "r": 3,
+    "rs": "“Nystatin is an antifungal medicine that is already marketed in the Uni…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -1901,7 +1901,7 @@
     "lt": 128,
     "lv": 46,
     "r": 4,
-    "rs": "Removed: \"Three further cancelled records (M011 Stay Awake, 505G(a)(3) Stay Awake, and the Caffeinum pellet)…",
+    "rs": "Removed: \"with 8 valid licences\"",
     "x": 0
    },
    {
@@ -2010,8 +2010,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 56,
     "lv": 39,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Fenofibrate is a PPARα agonist marketed in the United States for lipid…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2065,8 +2065,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 52,
     "lv": 34,
-    "r": 3,
-    "rs": "Removed: \"Baclofen has 11 ANDA records in the US data; the list may be partial.\"",
+    "r": 4,
+    "rs": "“Baclofen is a GABA-B receptor agonist marketed in the United States as…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2087,8 +2087,8 @@
     "i": "acrodermatitis chronica atrophicans",
     "lt": 52,
     "lv": 34,
-    "r": 2,
-    "rs": "Corrected: \"The licence records compiled for this report list 13 single-ingredient injectable products (all…",
+    "r": 3,
+    "rs": "“Bupivacaine is an amide local anesthetic that is marketed in the Unite…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2208,8 +2208,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 130,
     "lv": 32,
-    "r": 2,
-    "rs": "Removed: \"At least 15 US licence records are listed, and the list may be partial. Of these, 14 are valid and…",
+    "r": 3,
+    "rs": "“Erythromycin is a macrolide antibiotic marketed in the United States i…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2220,7 +2220,7 @@
     "lt": 46,
     "lv": 31,
     "r": 5,
-    "rs": "Removed: \"Six further generic tablet ANDAs are also listed as cancelled.\"",
+    "rs": "Removed: \"with 11 valid licenses\"",
     "x": 0
    },
    {
@@ -2230,8 +2230,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 36,
     "lv": 31,
-    "r": 4,
-    "rs": "Corrected: \"All products are injectables (injection, injection solution, and injection solution concentrate).\"",
+    "r": 5,
+    "rs": "“Dexmedetomidine is an alpha-2 adrenergic agonist, supplied in the US a…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2340,8 +2340,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 84,
     "lv": 28,
-    "r": 2,
-    "rs": "Corrected: \"The data compiled for this report list 11 US generic (ANDA) records for single-ingredient…",
+    "r": 3,
+    "rs": "“Chlorpromazine is a phenothiazine antipsychotic marketed in the United…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2362,8 +2362,8 @@
     "i": "alopecia mucinosa",
     "lt": 99,
     "lv": 28,
-    "r": 2,
-    "rs": "Removed: \"Of the 8 licence records in the local data, 7 are valid and 1 is cancelled\"",
+    "r": 3,
+    "rs": "“Methylprednisolone is a synthetic corticosteroid with anti-inflammator…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2384,7 +2384,7 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 43,
     "lv": 27,
-    "r": 3,
+    "r": 4,
     "rs": "“all generic single-ingredient” → pointer",
     "x": 0
    },
@@ -2417,8 +2417,8 @@
     "i": "nasal cavity disease",
     "lt": 165,
     "lv": 27,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Codeine is an opioid medicine marketed in the United States as single-…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2484,7 +2484,7 @@
     "lt": 53,
     "lv": 26,
     "r": 3,
-    "rs": "Removed: \"Five more licenses (all cancelled) are on file, covering tablets, film-coated tablets and…",
+    "rs": "Removed: \"with 10 valid licenses out of 10\"",
     "x": 0
    },
    {
@@ -2527,8 +2527,8 @@
     "i": "Plasmodium falciparum malaria",
     "lt": 34,
     "lv": 25,
-    "r": 2,
-    "rs": "Corrected: \"from multiple manufacturers (11 records in the data compiled for this report; the list may be…",
+    "r": 4,
+    "rs": "“Colchicine is marketed in the United States as single-ingredient oral …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2582,8 +2582,8 @@
     "i": "acne (disease)",
     "lt": 43,
     "lv": 24,
-    "r": 2,
-    "rs": "Removed: \"All 4 listed licences are valid\"",
+    "r": 3,
+    "rs": "“Clotrimazole is a topical azole antifungal marketed in the United Stat…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2594,7 +2594,7 @@
     "lt": 52,
     "lv": 24,
     "r": 4,
-    "rs": "Removed: \"Seven further cancelled ANDAs exist (injection, solution, cream and topical solution forms).\"",
+    "rs": "Removed: \"with 12 valid US licenses\"",
     "x": 0
    },
    {
@@ -2626,8 +2626,8 @@
     "i": "paranoid personality disorder",
     "lt": 39,
     "lv": 24,
-    "r": 3,
-    "rs": "Removed: \"for these licences\"",
+    "r": 4,
+    "rs": "“Sertraline is an SSRI antidepressant that is marketed in the United St…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2649,7 +2649,7 @@
     "lt": 62,
     "lv": 23,
     "r": 4,
-    "rs": "Removed: \"Six further ANDAs (all cancelled) cover injectable forms from other manufacturers.\"",
+    "rs": "Removed: \"with 11 valid licenses\"",
     "x": 0
    },
    {
@@ -2693,7 +2693,7 @@
     "lt": 31,
     "lv": 23,
     "r": 3,
-    "rs": "Removed: \"for these entries\"",
+    "rs": "Removed: \"with 10 valid authorizations\"",
     "x": 0
    },
    {
@@ -2715,7 +2715,7 @@
     "lt": 26,
     "lv": 23,
     "r": 3,
-    "rs": "Removed: \"of the 14 valid US licenses\"",
+    "rs": "Removed: \"with 14 valid licenses\"",
     "x": 0
    },
    {
@@ -2725,8 +2725,8 @@
     "i": "thrombotic disease",
     "lt": 127,
     "lv": 23,
-    "r": 2,
-    "rs": "Removed: \"The records compiled for this report list 13 ANDAs, and the list may be partial.\"",
+    "r": 3,
+    "rs": "“Theophylline is marketed in the US as single-ingredient products.” → pointer to the Quick Overview / table",
     "x": 0
    },
    {
@@ -2758,8 +2758,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 34,
     "lv": 22,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for benazepril are not available in the data compiled for this report\"…",
+    "r": 3,
+    "rs": "“Benazepril is marketed in the United States.” → pointer to the Quick Overview / table",
     "x": 0
    },
    {
@@ -2780,8 +2780,8 @@
     "i": "acute pulmonary heart disease",
     "lt": 26,
     "lv": 22,
-    "r": 2,
-    "rs": "Removed: \"The local data list 11 US records, all currently valid, and the list may be partial\"",
+    "r": 3,
+    "rs": "“Bumetanide is a loop diuretic that is marketed in the United States as…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -2869,7 +2869,7 @@
     "lt": 27,
     "lv": 21,
     "r": 3,
-    "rs": "Removed: \"There are 11 valid authorizations\"",
+    "rs": "Removed: \"with 11 valid authorizations\"",
     "x": 0
    },
    {
@@ -3023,7 +3023,7 @@
     "lt": 35,
     "lv": 20,
     "r": 4,
-    "rs": "Removed: \"The drug is marketed in the US, and all 4 licenses are valid\"",
+    "rs": "Removed: \"with 4 valid licenses, but the available products are nasal sprays, which are not suited to…",
     "x": 0
    },
    {
@@ -3100,7 +3100,7 @@
     "lt": 30,
     "lv": 19,
     "r": 3,
-    "rs": "Removed: \"since 10 valid licenses are listed\"",
+    "rs": "Removed: \"with 10 valid authorizations for any of them\"",
     "x": 0
    },
    {
@@ -3154,8 +3154,8 @@
     "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
     "lt": 39,
     "lv": 19,
-    "r": 1,
-    "rs": "Removed: \"single-ingredient\"",
+    "r": 2,
+    "rs": "“Thiamine (vitamin B1) is marketed in the United States as injectable products…” → pointer to the Quick…",
     "x": 0
    },
    {
@@ -3177,7 +3177,7 @@
     "lt": 24,
     "lv": 18,
     "r": 4,
-    "rs": "Removed: \"Four further authorizations (extended-release capsule from Par Health; tablets from Bryant Ranch…",
+    "rs": "Removed: \"with nine valid authorizations\"",
     "x": 0
    },
    {
@@ -3188,7 +3188,7 @@
     "lt": 20,
     "lv": 18,
     "r": 5,
-    "rs": "Removed: \"since 13 licenses are shown as valid\"",
+    "rs": "Removed: \"with 13 valid US licenses\"",
     "x": 0
    },
    {
@@ -3199,7 +3199,7 @@
     "lt": 48,
     "lv": 18,
     "r": 4,
-    "rs": "Removed: \"since the drug is marketed with 8 valid licenses\"",
+    "rs": "Removed: \"with 8 valid licenses\"",
     "x": 0
    },
    {
@@ -3242,8 +3242,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 38,
     "lv": 17,
-    "r": 2,
-    "rs": "Removed: \"All 8 listed licences are valid\"",
+    "r": 3,
+    "rs": "“Dipyridamole is an antiplatelet and vasodilating drug that is currentl…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -3320,7 +3320,7 @@
     "lt": 25,
     "lv": 17,
     "r": 3,
-    "rs": "Removed: \"Only injectable forms are listed.\"",
+    "rs": "Removed: \"with 14 valid licenses in the data\"",
     "x": 0
    },
    {
@@ -3440,8 +3440,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 20,
     "lv": 15,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Bimatoprost is a prostamide F2α analog that is marketed in the United …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -3474,7 +3474,7 @@
     "lt": 16,
     "lv": 15,
     "r": 5,
-    "rs": "Removed: \"All 10 authorizations listed below are in valid status\"",
+    "rs": "Removed: \"with 10 valid US licenses\"",
     "x": 0
    },
    {
@@ -3550,8 +3550,8 @@
     "i": "liposarcoma",
     "lt": 16,
     "lv": 15,
-    "r": 2,
-    "rs": "Removed: \"All 11 licences on record are valid, and the list above shows only the first five\"",
+    "r": 3,
+    "rs": "“Sirolimus is an mTOR inhibitor that is already marketed in the United …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -3605,8 +3605,8 @@
     "i": "rectum mucinous adenocarcinoma",
     "lt": 37,
     "lv": 14,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“Carboplatin is marketed in the United States as injectable products (i…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -3661,7 +3661,7 @@
     "lt": 25,
     "lv": 14,
     "r": 4,
-    "rs": "Removed: \"of the 7 valid US licenses\"",
+    "rs": "Removed: \"with 7 valid authorizations\"",
     "x": 0
    },
    {
@@ -3672,7 +3672,7 @@
     "lt": 38,
     "lv": 14,
     "r": 4,
-    "rs": "Removed: \"(8 valid US licenses)\"",
+    "rs": "Removed: \"with 8 valid licenses\"",
     "x": 0
    },
    {
@@ -3694,7 +3694,7 @@
     "lt": 43,
     "lv": 14,
     "r": 4,
-    "rs": "Removed: \"since 8 valid licenses are listed\"",
+    "rs": "Removed: \"with 8 valid licenses\"",
     "x": 0
    },
    {
@@ -3716,7 +3716,7 @@
     "lt": 21,
     "lv": 14,
     "r": 4,
-    "rs": "Removed: \"since 6 valid licenses are listed\"",
+    "rs": "Removed: \"with 6 valid licenses\"",
     "x": 0
    },
    {
@@ -3748,7 +3748,7 @@
     "i": "atypical coarctation of aorta",
     "lt": 14,
     "lv": 13,
-    "r": 4,
+    "r": 5,
     "rs": "“marketed, 13 valid” → removed",
     "x": 0
    },
@@ -3782,7 +3782,7 @@
     "lt": 13,
     "lv": 13,
     "r": 4,
-    "rs": "Removed: \"Two further ANDAs (ANDA214646, ANDA206834) are also on record.\"",
+    "rs": "Removed: \"with 7 valid licenses\"",
     "x": 0
    },
    {
@@ -3792,8 +3792,8 @@
     "i": "paranoid personality disorder",
     "lt": 27,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "“Fluvoxamine is marketed in the United States as single-ingredient prod…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -3859,7 +3859,7 @@
     "lt": 21,
     "lv": 13,
     "r": 3,
-    "rs": "Removed: \"All 7 licenses are oral tablets\"",
+    "rs": "Removed: \"with 7 valid licenses\"",
     "x": 0
    },
    {
@@ -3892,7 +3892,7 @@
     "lt": 17,
     "lv": 12,
     "r": 4,
-    "rs": "Removed: \"given that 8 valid licenses exist\"",
+    "rs": "Removed: \"with 8 valid licenses\"",
     "x": 0
    },
    {
@@ -3925,7 +3925,7 @@
     "lt": 17,
     "lv": 12,
     "r": 4,
-    "rs": "Removed: \"(6 of 6 US licenses are valid)\"",
+    "rs": "Removed: \"with 6 of 6 licenses valid\"",
     "x": 0
    },
    {
@@ -3936,7 +3936,7 @@
     "lt": 22,
     "lv": 12,
     "r": 5,
-    "rs": "Removed: \"The remaining five licences are also cancelled\"",
+    "rs": "Removed: \"with 10 valid licenses\"",
     "x": 0
    },
    {
@@ -3947,7 +3947,7 @@
     "lt": 23,
     "lv": 12,
     "r": 3,
-    "rs": "Removed: \"since the facts list 7 valid licences\"",
+    "rs": "Removed: \"Seven licences are currently valid in the US market, and t\"",
     "x": 0
    },
    {
@@ -4001,8 +4001,8 @@
     "i": "trichotillomania",
     "lt": 15,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Ziprasidone is an atypical antipsychotic that is currently marketed in…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -4034,8 +4034,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 15,
     "lv": 11,
-    "r": 2,
-    "rs": "Removed: \"All 11 listed are valid single-ingredient products\"",
+    "r": 3,
+    "rs": "“Capecitabine is an oral chemotherapy drug (a fluoropyrimidine) that is…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -4057,7 +4057,7 @@
     "lt": 11,
     "lv": 11,
     "r": 3,
-    "rs": "Removed: \"(9 of 9 US licenses are currently valid)\"",
+    "rs": "Removed: \"with 9 of 9 licenses valid\"",
     "x": 0
    },
    {
@@ -4166,8 +4166,8 @@
     "i": "neuroblastoma",
     "lt": 21,
     "lv": 10,
-    "r": 2,
-    "rs": "Removed: \"The list may be partial; further records exist beyond those shown (NDA020541, ARIMIDEX, is also on…",
+    "r": 3,
+    "rs": "“Anastrozole is an aromatase inhibitor, a hormone-lowering drug with a …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -4200,7 +4200,7 @@
     "lt": 15,
     "lv": 10,
     "r": 4,
-    "rs": "Removed: \"All 9 authorizations are in valid status\"",
+    "rs": "Removed: \"with 9 valid US authorizations\"",
     "x": 9
    },
    {
@@ -4255,7 +4255,7 @@
     "lt": 18,
     "lv": 10,
     "r": 4,
-    "rs": "Removed: \"given that the drug is marketed with 6 valid licenses\"",
+    "rs": "Removed: \"with 6 valid licenses\"",
     "x": 0
    },
    {
@@ -4299,7 +4299,7 @@
     "lt": 14,
     "lv": 10,
     "r": 4,
-    "rs": "Removed: \"given that 9 US licenses are currently valid\"",
+    "rs": "Removed: \"with 9 valid licenses\"",
     "x": 0
    },
    {
@@ -4376,7 +4376,7 @@
     "lt": 39,
     "lv": 9,
     "r": 4,
-    "rs": "Removed: \"All six authorizations are valid\"",
+    "rs": "Removed: \"with six valid authorizations\"",
     "x": 0
    },
    {
@@ -4397,8 +4397,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 11,
     "lv": 9,
-    "r": 2,
-    "rs": "Removed: \"All 8 licences on record are valid\"",
+    "r": 3,
+    "rs": "“Icatibant is a bradykinin B2 receptor antagonist that is marketed in t…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -4408,8 +4408,8 @@
     "i": "nipple carcinoma",
     "lt": 23,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Letrozole is currently marketed in the United States, and the licence …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -4420,7 +4420,7 @@
     "lt": 10,
     "lv": 9,
     "r": 4,
-    "rs": "Removed: \"for the 8 valid US authorizations\"",
+    "rs": "Removed: \"with 8 valid authorizations\"",
     "x": 0
    },
    {
@@ -4508,7 +4508,7 @@
     "lt": 23,
     "lv": 9,
     "r": 4,
-    "rs": "Removed: \"since the compiled data lists 7 valid authorizations\"",
+    "rs": "Removed: \"with 7 valid authorizations in the compiled data\"",
     "x": 0
    },
    {
@@ -4519,7 +4519,7 @@
     "lt": 21,
     "lv": 9,
     "r": 5,
-    "rs": "Removed: \"given that the drug is marketed with seven valid licenses\"",
+    "rs": "Removed: \"with seven valid authorizations\"",
     "x": 0
    },
    {
@@ -4540,8 +4540,8 @@
     "i": "pulmonary arteriovenous malformation (disease)",
     "lt": 10,
     "lv": 8,
-    "r": 2,
-    "rs": "Corrected: \"All 9 are for single-ingredient oral film-coated tablets.\"",
+    "r": 3,
+    "rs": "“Ambrisentan is an oral endothelin receptor type A antagonist that is m…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -4750,7 +4750,7 @@
     "lt": 22,
     "lv": 8,
     "r": 3,
-    "rs": "Removed: \"Two further cancelled authorizations are not shown: QR PAIN (cream) and Sorbitol-Mannitol…",
+    "rs": "Removed: \"with 7 of 7 licenses valid\"",
     "x": 0
    },
    {
@@ -4772,7 +4772,7 @@
     "lt": 13,
     "lv": 8,
     "r": 4,
-    "rs": "Removed: \"given that the drug is marketed with five valid licenses\"",
+    "rs": "Removed: \"with five valid licenses\"",
     "x": 0
    },
    {
@@ -4838,7 +4838,7 @@
     "lt": 20,
     "lv": 8,
     "r": 4,
-    "rs": "Removed: \"(marketed, 6 valid licences)\"",
+    "rs": "Removed: \"with 6 valid licences\"",
     "x": 0
    },
    {
@@ -5222,8 +5222,8 @@
     "i": "migraine disorder",
     "lt": 17,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"Of the 5 licences listed, 3 are valid and 2 are cancelled.\"",
+    "r": 3,
+    "rs": "“Apixaban is a direct factor Xa inhibitor (an oral anticoagulant) marke…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -5255,8 +5255,8 @@
     "i": "progeria-short stature-pigmented nevi syndrome",
     "lt": 11,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“The drug is marketed in the United States as an oral tablet.” → pointer to the Quick Overview / table",
     "x": 0
    },
    {
@@ -5266,8 +5266,8 @@
     "i": "nasal cavity disease",
     "lt": 13,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“Carbinoxamine is a first-generation H1 antihistamine with anticholiner…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -5585,8 +5585,8 @@
     "i": "trichomonal vulvovaginitis",
     "lt": 10,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"All six authorizations in the local data are currently valid. This table lists the first five; the…",
+    "r": 3,
+    "rs": "“Terconazole is a topical triazole antifungal, marketed in the United S…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -5630,7 +5630,7 @@
     "lt": 21,
     "lv": 6,
     "r": 3,
-    "rs": "Removed: \"since four authorizations are listed as valid\"",
+    "rs": "Removed: \"and the data compiled for this report show four valid licenses\"",
     "x": 0
    },
    {
@@ -5717,8 +5717,8 @@
     "i": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
     "lt": 15,
     "lv": 5,
-    "r": 2,
-    "rs": "Removed: \"The local data hold 6 licence records in total, and the list above shows 5 of them\"",
+    "r": 3,
+    "rs": "“Chloroquine is an antimalarial and immunomodulatory drug that is alrea…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -5839,7 +5839,7 @@
     "lt": 48,
     "lv": 5,
     "r": 5,
-    "rs": "Removed: \"(7 of 7 licenses are valid)\"",
+    "rs": "Removed: \"with 7 of 7 licenses valid\"",
     "x": 0
    },
    {
@@ -6036,8 +6036,8 @@
     "i": "cauda equina neoplasm",
     "lt": 9,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Bleomycin is a cytotoxic antibiotic that damages tumour-cell DNA and i…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -6058,8 +6058,8 @@
     "i": "gastrin secretion abnormality",
     "lt": 9,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“Caspofungin is an echinocandin antifungal drug marketed in the United …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -6069,8 +6069,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 17,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for ceftazidime is not available in the compiled data\" replaced with a…",
+    "r": 2,
+    "rs": "“Ceftazidime is marketed in the United States as an injectable (powder …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -6169,7 +6169,7 @@
     "lt": 4,
     "lv": 4,
     "r": 4,
-    "rs": "Removed: \"given that the drug is marketed with 5 valid US authorizations of 5\"",
+    "rs": "Removed: \"with 5 valid authorizations of 5\"",
     "x": 0
    },
    {
@@ -6191,7 +6191,7 @@
     "lt": 7,
     "lv": 4,
     "r": 3,
-    "rs": "Removed: \"since 4 of 4 licenses are currently valid\"",
+    "rs": "Removed: \"with 4 of 4 US licenses valid\"",
     "x": 0
    },
    {
@@ -6355,7 +6355,7 @@
     "i": "pulmonary hypertension",
     "lt": 3,
     "lv": 3,
-    "r": 3,
+    "r": 4,
     "rs": "“marketed, all three NDAs valid” → removed; missing safety data kept",
     "x": 0
    },
@@ -6388,8 +6388,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“Atezolizumab is a PD-L1–blocking antibody that is marketed in the Unit…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -6399,7 +6399,7 @@
     "i": "endothrix infectious disease",
     "lt": 5,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "“cream and gel, all single-ingredient” → FDA data include topical creams",
     "x": 0
    },
@@ -6597,7 +6597,7 @@
     "i": "non-syndromic esophageal malformation",
     "lt": 3,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "“all three valid” → pointer",
     "x": 5
    },
@@ -6806,8 +6806,8 @@
     "i": "allergic urticaria",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Removed: \"All nine US licenses are valid, and t\"",
+    "r": 4,
+    "rs": "“In the US it is also marketed as an injectable alkalinizing agent and …” → pointer to the Quick Overview /…",
     "x": 10
    },
    {
@@ -6883,8 +6883,8 @@
     "i": "human herpesvirus 8-related tumor",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for avelumab is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "“Avelumab is an anti-PD-L1 monoclonal antibody that is marketed in the …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -6993,8 +6993,8 @@
     "i": "diabetic cataract",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Removed: \"and the US license is cancelled\"",
+    "r": 3,
+    "rs": "“Diroximel fumarate is an oral capsule marketed in the US as Vumerity, …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -7070,8 +7070,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 11,
     "lv": 2,
-    "r": 2,
-    "rs": "Removed: \"All 3 licences listed are currently valid\"",
+    "r": 3,
+    "rs": "“Flurbiprofen is a nonsteroidal anti-inflammatory drug (NSAID) that is …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -7104,7 +7104,7 @@
     "lt": 3,
     "lv": 2,
     "r": 5,
-    "rs": "Removed: \"and it is part of several subcutaneous biologic formulations\"",
+    "rs": "Removed: \"with 10 of 10 licenses valid\"",
     "x": 0
    },
    {
@@ -7158,8 +7158,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“Iopromide is an iodinated, non-ionic contrast agent marketed in the Un…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -7169,8 +7169,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "“Ioversol is an iodinated radiographic contrast agent, marketed in the …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -8170,8 +8170,8 @@
     "i": "pulmonary hypertension",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Removed: \"Clarification of the cancelled US market status\"",
+    "r": 4,
+    "rs": "“Erdafitinib is an oral pan-FGFR (FGFR1-4) tyrosine kinase inhibitor so…” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -8610,7 +8610,7 @@
     "i": "irritable bowel syndrome",
     "lt": 4,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "“only a topical cream marketed” → topical cream and solution in FDA data",
     "x": 0
    },
@@ -10051,8 +10051,8 @@
     "i": "epiglottitis",
     "lt": 1,
     "lv": 0,
-    "r": 3,
-    "rs": "Removed: \"The drug is marketed, with 3 valid US authorizations, and the safety package is incomplete\"",
+    "r": 4,
+    "rs": "“It is marketed in the US mainly as oral and dental products.” → pointer to the Quick Overview / table",
     "x": 0
    },
    {

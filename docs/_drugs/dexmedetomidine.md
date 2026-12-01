@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Dexmedetomidine is an alpha-2 adrenergic agonist, supplied in the US as an injectable product. The data compiled for this report do not include approved indication text.
+Dexmedetomidine is an alpha-2 adrenergic agonist, which has been supplied in the US as an injectable product (current status: see the Quick Overview and the table under US Market Information). The data compiled for this report do not include approved indication text.
 The TxGNN model predicts it may be effective for **Headache Disorder** (the best-supported of five predictions), with **4 clinical trials** and **7 publications** currently supporting this direction. The evidence is mostly limited to post-dural puncture headache (PDPH), a secondary headache.
+
+<!-- review:begin us-lic-20261201m-dexmedetomidine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dexmedetomidine is an alpha-2 adrenergic agonist, supplied in the US as an injectable product." Changed the present-tense statement that the drug is marketed in the US (review 2026-12-01): FDA application status changes with the weekly FDA data (Drugs@FDA, the NDC Directory and the Purple Book). The current number and status of FDA applications and NDC listings are shown in the Quick Overview and in the program-generated table under US Market Information. Source: [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/).
+
+<!-- review:end us-lic-20261201m-dexmedetomidine-1 -->
 
 ---
 
@@ -191,6 +197,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-11-06 | Removed: "All US listings are cancelled, and t" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Precedex (dexmedetomidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92b7ddaa-e45a-4b64-a802-bb5df8771dd6) |
 | 2026-11-24 | Corrected: "All products are injectables (injection, injection solution, and injection solution concentrate)." | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-01 | “Dexmedetomidine is an alpha-2 adrenergic agonist, supplied in the US a…” → pointer to the Quick Overview / table | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 
 <!-- review:end log -->
 

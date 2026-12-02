@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hypertensive (hypertension) News"
+title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hypertensive (hypertension). 7 articles, 1 related drugs."
+description: "Health news about high blood pressure (hypertension). 9 articles, 1 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
-# hypertensive (hypertension) News
+# high blood pressure (hypertension) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hypertensive (hypertension)?">
-<strong>hypertensive (hypertension)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
+<strong>high blood pressure (hypertension)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hypertensive” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “high blood pressure” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “hypertensive” and li
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [New pill lowers stubborn high blood pressure and may protect the kidneys - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQXgwNXJYZmxOamxEWHFwUEt5YlBEaVlKYXlQZlhpMXZyMlpiYUh5ekg1MGlISFRUanVVMy11anJZZHJvaG5hYlIyZkxSVl9vc2dLQUhBZ19mejN1akYyM3lGQnlzTjF3dVl5X3ZZcw?oc=5)
+
+2026-11-30
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQXgwNXJYZmxOamxEWHFwUEt5YlBEaVlKYXlQZlhpMXZyMlpiYUh5ekg1MGlISFRUanVVMy11anJZZHJvaG5hYlIyZkxSVl9vc2dLQUhBZ19mejN1akYyM3lGQnlzTjF3dVl5X3ZZcw?oc=5)
+
+---
+
+### [BP Meds May Cut Fall Risk in Older Patients](https://news.google.com/rss/articles/CBMirwFBVV95cUxQem40T2J4dkN1eVFRNk1RSUNJOGxOYVlvRW1PMG15bFhmQVRlT1hZU3o3NjM5OUE3bjhfSGZWRnkzdUZVMllTNVlOTjE5OFhnVEhFdmtUQ0ZiSzJXNFd1d2k4VUF5TFNvWjlycnZDbldDTFZ4RTg1cWtfWlZ1dHJUQmN4aXJPZ1lHOExXMVhtN0JnWGlDWklxNzhjWm9ic2NydUFmZFhFUm5fNVY2cGFF?oc=5)
+
+2026-11-30
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxQem40T2J4dkN1eVFRNk1RSUNJOGxOYVlvRW1PMG15bFhmQVRlT1hZU3o3NjM5OUE3bjhfSGZWRnkzdUZVMllTNVlOTjE5OFhnVEhFdmtUQ0ZiSzJXNFd1d2k4VUF5TFNvWjlycnZDbldDTFZ4RTg1cWtfWlZ1dHJUQmN4aXJPZ1lHOExXMVhtN0JnWGlDWklxNzhjWm9ic2NydUFmZFhFUm5fNVY2cGFF?oc=5)
+
+---
 
 ### [Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jcUw5SG13RUpIcnhsMkhFRFBORVRyc3lyV2hIRTBoZXhCOVBhbGh1b0h3Z1NIcGNqV1JJVXNmU243RmF3RndaMnU5Z0FSRHpaRjdmY1c1bGR3SFJMWk5pUQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about flu (influenza). 57 articles, 2 related drugs."
+description: "Health news about flu (influenza). 58 articles, 2 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about flu (influenza)?">
-<strong>flu (influenza)</strong> currently has <strong>57 news articles</strong> and 2 related drugs.
+<strong>flu (influenza)</strong> currently has <strong>58 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “flu” and lists the d
 </ul>
 </div>
 
-## Related News (57)
+## Related News (58)
+
+### [Ancient skulls challenge decades of thinking about human evolution - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5IQUZBNldJYnNKV2dWLXBDdlB4dHZjYUJPckt6UHhRdTVRTzExeklFejl2cmtWR0k3Yld1YjBiMFRzcENVUFJMM25QYlJ1TmJveEY3bDJmMmpFWU94YTFLTnJGVl91c254aWpGbVBaaw?oc=5)
+
+2026-12-01
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5IQUZBNldJYnNKV2dWLXBDdlB4dHZjYUJPckt6UHhRdTVRTzExeklFejl2cmtWR0k3Yld1YjBiMFRzcENVUFJMM25QYlJ1TmJveEY3bDJmMmpFWU94YTFLTnJGVl91c254aWpGbVBaaw?oc=5)
+
+---
 
 ### [Flu is rising fast across the country - NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElfTi1qUGZhYklPbUdiTVVZTTFEd2tGN0E3OGVmSVZUenFkS2lpbC02SmprTjdqX0sxSUxDSWRla1JVUzVGTTk2ekhtWFNLVW9ucjZLZTJydGwzWENUSnVhd2JCYUJCSnFaZjRrRnhYaVhQTmYxamFUTjJhdHMwM21MdTgxV00wR193?oc=5)
 

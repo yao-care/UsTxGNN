@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rutin. 8 predicted indications."
 permalink: /news/rutin/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # Rutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about Rutin?">
-<strong>Rutin</strong> currently has <strong>163 news articles</strong>, with 8 predicted indications.
+<strong>Rutin</strong> currently has <strong>167 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Rutin with the latest health
 <p><a href="{{ '/drugs/rutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (163)
+## Related News (167)
 
 ### [A popular snack habit in your teens may be linked to chronic gut diseases - New York Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTItNUZzek1hV3Y1MGp0c2FUanM3ZzRSazZET1M0Q3FDRFFPZXMwMlNVNkFrNFBWZ0c3LVdMX3RQVUd1ZXpIX2p6MVY5aGMwVUhIenFsYy1GbTBudGJVOFdBLTl2d2RnUWNhc0hqZ0NWbElWb0dUR2xLVk5UdFNOb2hLRHhHQ0hPT3pBdGFkLUJySkYwQzgxbjZ5OEo?oc=5)
 
@@ -55,6 +55,30 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxONTI
 2026-11-30 <span class="news-indication-tag">UC</span>
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFcwTTJzNEtfZDV1MzFqSUNOTXFMajlJcmFGR21SMjVST2Y0MmRnb1hHYlNvZ21sMlAxaEltUXRxTUo5NzZlWV9NaXVCaDlFRFJtaXNpVGYtd1lDLXpjcWNvQmVMYU43QWt5QmdRdjlBWTVCd1Y5ZzFvN0szaF9ZLUdPd2RhX1R4bGxaQmk0bGY2VnNyNEZHODRDc05jei1wSjFXTGluMEU?oc=5)
+
+---
+
+### [Astronomers discover an 'invincible' star that survived its own supernova explosion](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2dOZ015d1hEdldLcmt3dEQ0MzZPRFM0RHVGbUtmV0lrM0RpbFZUYUZPTGwxRF92R3lIeVJSd0ZnOGtwREhaeV9QTWFKZE9ySUNadUFvRlNtRjJSZkZwMXFiWTBLcnpsOWZpZ0ZpZmlnUlg2RjZKNll2NG05ZVhId1RZbzRpM0dQa3ZYQmh1ZGZjeHEwTlhJVXo4aTFNUWM1a2N6RmtJdWRWUm9rVExrM3pEdmVhN2g3bG9j?oc=5)
+
+2026-11-30 <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [Space](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2dOZ015d1hEdldLcmt3dEQ0MzZPRFM0RHVGbUtmV0lrM0RpbFZUYUZPTGwxRF92R3lIeVJSd0ZnOGtwREhaeV9QTWFKZE9ySUNadUFvRlNtRjJSZkZwMXFiWTBLcnpsOWZpZ0ZpZmlnUlg2RjZKNll2NG05ZVhId1RZbzRpM0dQa3ZYQmh1ZGZjeHEwTlhJVXo4aTFNUWM1a2N6RmtJdWRWUm9rVExrM3pEdmVhN2g3bG9j?oc=5)
+
+---
+
+### [Against All Expectations, Researchers Independently Control The Magnetic Spin of a Single Nucleus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZnVGRnkxVDhoV2tUXzkxb1FlaEJVYkZKbnp4R0hoTm9OWFZVQmVGdDk1U0ZYZ1VxQ1B0N012M0FFQlZsUzdhZ2tlblplekNIWFN5NmFhRDktS2Zxa09GWDVMcG42UjNfZ3g1ZEtoLWVjZFhscldNVlZzYzJhZjBUSmhHRTJ5NTZacXZWVnlGcmlzSFExTzhWaHlJSVZUZXpNX3lPYkZEMlJMQldvQjlYZmQ3SU5oTFktaGhEeWlub0x0VVU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">UC</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZnVGRnkxVDhoV2tUXzkxb1FlaEJVYkZKbnp4R0hoTm9OWFZVQmVGdDk1U0ZYZ1VxQ1B0N012M0FFQlZsUzdhZ2tlblplekNIWFN5NmFhRDktS2Zxa09GWDVMcG42UjNfZ3g1ZEtoLWVjZFhscldNVlZzYzJhZjBUSmhHRTJ5NTZacXZWVnlGcmlzSFExTzhWaHlJSVZUZXpNX3lPYkZEMlJMQldvQjlYZmQ3SU5oTFktaGhEeWlub0x0VVU?oc=5)
+
+---
+
+### [BP Meds May Cut Fall Risk in Older Patients](https://news.google.com/rss/articles/CBMirwFBVV95cUxQem40T2J4dkN1eVFRNk1RSUNJOGxOYVlvRW1PMG15bFhmQVRlT1hZU3o3NjM5OUE3bjhfSGZWRnkzdUZVMllTNVlOTjE5OFhnVEhFdmtUQ0ZiSzJXNFd1d2k4VUF5TFNvWjlycnZDbldDTFZ4RTg1cWtfWlZ1dHJUQmN4aXJPZ1lHOExXMVhtN0JnWGlDWklxNzhjWm9ic2NydUFmZFhFUm5fNVY2cGFF?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hypertensive</span> <span class="news-indication-tag">UC</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxQem40T2J4dkN1eVFRNk1RSUNJOGxOYVlvRW1PMG15bFhmQVRlT1hZU3o3NjM5OUE3bjhfSGZWRnkzdUZVMllTNVlOTjE5OFhnVEhFdmtUQ0ZiSzJXNFd1d2k4VUF5TFNvWjlycnZDbldDTFZ4RTg1cWtfWlZ1dHJUQmN4aXJPZ1lHOExXMVhtN0JnWGlDWklxNzhjWm9ic2NydUFmZFhFUm5fNVY2cGFF?oc=5)
 
 ---
 
@@ -84,7 +108,7 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeEx
 
 ### [5-minute walking habit beats a 45-minute workout if you sit all day, study finds - Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTB4dnRQOTA1X2thcGVtb0ROcTJuQTJSTnpyOXlHZXN1NEttQXdNczBuQUZ5TWlpWC14bmhycFR4ZkRpTkFhSnNmclljQ012M2VPeDdIRVo2RmNLdnQ3WXVWZThjbEY1TE5udHI4aE9SWlliekx3c2pGVWUzcG9oYUxETjRjTWNNYUFpSGx4M2lyU3F0RE5LMUYtbEFnSmRLMDZR0gGoAUFVX3lxTE54aWZnV2IxQVdfZnRfaThRZThsZ3FiVVRPQ1QwM3NCNVpyeVJ3YTlQdHVTZXM1M2M1dzFPRXZCN3JEVlJQX2RQV1A0aExvTVdIVm5ZLU5jODRRQXVJYkZpTjVjYzIxNjVtV3ZmM1BOQUtLaEhnbHhyeXRDbThVdHVERXNoc3B5VlhBYnJ6WTl2Rzgzdm5Nd1loa3gyeC1qb09HaVRqeVphSg?oc=5)
 
-2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">UC</span>
+2026-11-29 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTB4dnRQOTA1X2thcGVtb0ROcTJuQTJSTnpyOXlHZXN1NEttQXdNczBuQUZ5TWlpWC14bmhycFR4ZkRpTkFhSnNmclljQ012M2VPeDdIRVo2RmNLdnQ3WXVWZThjbEY1TE5udHI4aE9SWlliekx3c2pGVWUzcG9oYUxETjRjTWNNYUFpSGx4M2lyU3F0RE5LMUYtbEFnSmRLMDZR0gGoAUFVX3lxTE54aWZnV2IxQVdfZnRfaThRZThsZ3FiVVRPQ1QwM3NCNVpyeVJ3YTlQdHVTZXM1M2M1dzFPRXZCN3JEVlJQX2RQV1A0aExvTVdIVm5ZLU5jODRRQXVJYkZpTjVjYzIxNjVtV3ZmM1BOQUtLaEhnbHhyeXRDbThVdHVERXNoc3B5VlhBYnJ6WTl2Rzgzdm5Nd1loa3gyeC1qb09HaVRqeVphSg?oc=5)
 
@@ -175,6 +199,14 @@ Source: [The Economist](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcko
 2026-11-27 <span class="news-indication-tag">UC</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMikAFBVV95cUxONDM0OHJsY1RzanY0YUtsbmZRMVJ3dHBaVlFybk5Xam1hUVJmVlJYUlZzc0djNURhVWtYMGhvQVRiYUQ2cm9fZFd6Y1FJWE1UYWFrQ0JIcDR1d0VCZ2Q2SzcwU3E1UkRib3ZGa0RXVXYyWDZuQlBGTGE5NDE4a3NCX3cxQ2xpRlJrQmtkUnJYVmU?oc=5)
+
+---
+
+### [12 strategies to cut your risk of dementia. Take this quiz to start](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM0xwRG0zeEN4UFNLVFVtd2NfTWJzUWFDQUlmRFhLQm1CTHdRR0RtdU1BUGVsdF9jV2hiMXllYU1LNXlOSHNDVF80SnJvVWVqU2ZtQkdoekZpUjBiX1FkYXI1ZmFtbzU2alVERnp4b3J2U3cySjhkMUxGc3dKMW9GMmc?oc=5)
+
+2026-11-27 <span class="news-indication-tag">MI</span> <span class="news-indication-tag">RA</span> <span class="news-indication-tag">UC</span>
+
+Source: [NPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM0xwRG0zeEN4UFNLVFVtd2NfTWJzUWFDQUlmRFhLQm1CTHdRR0RtdU1BUGVsdF9jV2hiMXllYU1LNXlOSHNDVF80SnJvVWVqU2ZtQkdoekZpUjBiX1FkYXI1ZmFtbzU2alVERnp4b3J2U3cySjhkMUxGc3dKMW9GMmc?oc=5)
 
 ---
 

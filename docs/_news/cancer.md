@@ -3,9 +3,9 @@ layout: default
 title: "tumor (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor (cancer). 109 articles, 1 related drugs."
+description: "Health news about tumor (cancer). 120 articles, 1 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # tumor (cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about tumor (cancer)?">
-<strong>tumor (cancer)</strong> currently has <strong>109 news articles</strong> and 1 related drugs.
+<strong>tumor (cancer)</strong> currently has <strong>120 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,77 @@ This page brings together the latest health news about “tumor” and lists the
 </ul>
 </div>
 
-## Related News (109)
+## Related News (120)
+
+### [UK Man Dies From Cyanide After Eating Too Many Apricot Kernels](https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3NiemxWQndKbmt3bW1tMHE5dUVHblhXS2djUHQ3YllZSmFxS2U3bHZ4MTU5aVJNZV9fX01lcHhRc01lOXkyRWsxRHpSMjB0X2NMZlRTbUtvVnRzTG12MmFERGRCSnZscS01M3dVa0VuTFFRN0RLN1JTMzRLLWNoSnhuOXB5ZE1wT08xTHl2Nk01RG1CV3p3aw?oc=5)
+
+2026-12-01
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3NiemxWQndKbmt3bW1tMHE5dUVHblhXS2djUHQ3YllZSmFxS2U3bHZ4MTU5aVJNZV9fX01lcHhRc01lOXkyRWsxRHpSMjB0X2NMZlRTbUtvVnRzTG12MmFERGRCSnZscS01M3dVa0VuTFFRN0RLN1JTMzRLLWNoSnhuOXB5ZE1wT08xTHl2Nk01RG1CV3p3aw?oc=5)
+
+---
+
+### [Alcohol can change body’s response to cancer treatment in startling development - Fox News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnJLTmRiRE81czhhcGRjOTlFTDFrQnR6TDEtN3JzMkMtMWE3QTduQ1J2bVhNOHhJLWYyeVpmLWJuVjBRZWZNZU05U243QWZ1TDlJQkMwWkxLYmlPOGRidk1kSWc5OW5jYmh0X2VncXA1OHlNZEthLXBORDFlNnZ2QzFSZ1dISmpjMnNYUWhpMnN6SHc1LU5fMnFjdjNsVXIxM01fTUZ30gGrAUFVX3lxTE42d2FUT215VjBPQW00dDJlbXkyaERQUU92TnI2Z3lyU1g4OV9ZblNxWmx2WTBXRG1GQUhZOHc5eDdpRDRMazg5WlhhWTBxOVdYaWNmaWVERDctWHJielBraGxUYmpjTkZXOXBJZGhCd2tJQnRZQXJzRUV2SFE4THQ2OUFoNVhGZWRnLURzVFJLQTdzUDBjRW9aYzlZQmRiQVZvMTh1Y1FXc3Q3VQ?oc=5)
+
+2026-12-01
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnJLTmRiRE81czhhcGRjOTlFTDFrQnR6TDEtN3JzMkMtMWE3QTduQ1J2bVhNOHhJLWYyeVpmLWJuVjBRZWZNZU05U243QWZ1TDlJQkMwWkxLYmlPOGRidk1kSWc5OW5jYmh0X2VncXA1OHlNZEthLXBORDFlNnZ2QzFSZ1dISmpjMnNYUWhpMnN6SHc1LU5fMnFjdjNsVXIxM01fTUZ30gGrAUFVX3lxTE42d2FUT215VjBPQW00dDJlbXkyaERQUU92TnI2Z3lyU1g4OV9ZblNxWmx2WTBXRG1GQUhZOHc5eDdpRDRMazg5WlhhWTBxOVdYaWNmaWVERDctWHJielBraGxUYmpjTkZXOXBJZGhCd2tJQnRZQXJzRUV2SFE4THQ2OUFoNVhGZWRnLURzVFJLQTdzUDBjRW9aYzlZQmRiQVZvMTh1Y1FXc3Q3VQ?oc=5)
+
+---
+
+### [Scientists discover how Viagra may help stop cancer from spreading - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5oQ0lwVFIyS0gxQVBhRFd4RzR5U3JnS3FyQnhUSHZYVVM3UmVPWWVwdk5ycTFxNHN6UU95eHRVaEY2dG5Pd1ZIcGR0VTZTWlIxbks0NVlnalNOUDJYc2JzQmU2d28zUjFES19BOXR0dw?oc=5)
+
+2026-12-01
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5oQ0lwVFIyS0gxQVBhRFd4RzR5U3JnS3FyQnhUSHZYVVM3UmVPWWVwdk5ycTFxNHN6UU95eHRVaEY2dG5Pd1ZIcGR0VTZTWlIxbks0NVlnalNOUDJYc2JzQmU2d28zUjFES19BOXR0dw?oc=5)
+
+---
+
+### [Heat-based TULSA procedure offers non-surgical alternative for prostate cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWZFWHpkRU15U3RhV250VTNYZWV4SlBKRnJWWWxoY3Z3THNmbXJsb0tBdXF1cVJfb0E4cER0ZU5sdkNodms3Z2NIQmJpRVlyYzk2eDNpZkF2ZkF2VEhod2tZcUFBTzlYTTJWR1F5bFhDZDlyMVpmMTBQcUxySDFaeF9wQkFLNHFzVE53azVjb2hwNlJTMWZGYWlSc2p3WW1CZEtLbzFUWmdoRUh4TEVkVXE2bHlXY1HSAbwBQVVfeXFMUFpYNVlnY093X0VIYWg5TFRTVl9SdjQ5eXBxWl9oeDAwWUxuZEZtLXNlX21ILXFWY3gwYXRJUGJNQ1ktUG9UMThlTjZPOWVvWlM0ZF9KNDU3N0syblRtc29pLUxJMmZ5Ti1yR2xxT295VXVxQlo2VEFDSkF5cU5CRFNZUnp4bXdBTV8yVVp3c3JTVWk0d3FNYjAySm9XZEs4ajZRWUJxcWhYRlhrS3NLU2pBTHU0QlQyMVFaTEM?oc=5)
+
+2026-12-01
+
+Source: [WGN-TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWZFWHpkRU15U3RhV250VTNYZWV4SlBKRnJWWWxoY3Z3THNmbXJsb0tBdXF1cVJfb0E4cER0ZU5sdkNodms3Z2NIQmJpRVlyYzk2eDNpZkF2ZkF2VEhod2tZcUFBTzlYTTJWR1F5bFhDZDlyMVpmMTBQcUxySDFaeF9wQkFLNHFzVE53azVjb2hwNlJTMWZGYWlSc2p3WW1CZEtLbzFUWmdoRUh4TEVkVXE2bHlXY1HSAbwBQVVfeXFMUFpYNVlnY093X0VIYWg5TFRTVl9SdjQ5eXBxWl9oeDAwWUxuZEZtLXNlX21ILXFWY3gwYXRJUGJNQ1ktUG9UMThlTjZPOWVvWlM0ZF9KNDU3N0syblRtc29pLUxJMmZ5Ti1yR2xxT295VXVxQlo2VEFDSkF5cU5CRFNZUnp4bXdBTV8yVVp3c3JTVWk0d3FNYjAySm9XZEs4ajZRWUJxcWhYRlhrS3NLU2pBTHU0QlQyMVFaTEM?oc=5)
+
+---
+
+### [Vital pancreatic cancer drug supplies improve after shortage](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUF81cV9LWE1zd1cxdllabjlneFJ2aGw3SFRlak9TMk12YzFKd1J0dUZtNkxNSEUyWmVzTkVuMVVFWWgwR3kyY25CWF84RWs1b2VVUWtybjd6Z2c?oc=5)
+
+2026-12-01
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUF81cV9LWE1zd1cxdllabjlneFJ2aGw3SFRlak9TMk12YzFKd1J0dUZtNkxNSEUyWmVzTkVuMVVFWWgwR3kyY25CWF84RWs1b2VVUWtybjd6Z2c?oc=5)
+
+---
+
+### [A long-overlooked breast cancer is becoming more common - The Seattle Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazdVRWRVMTRYVGdNNU5Sakk5VjlEdjFhdFk5bE5MNW0ySWtVZkY4M0JxU0RsUkVDMG1lNUJtejFZajliZ2ZrallFU1pWM2RDeXA2emI5NmRHblBoTm9lQmxkY2I1dzZGSnJSeXR1cUc2NzBCeFh6VDE2dVdkckZuYjRXREw5TE9fc2Zlb0tPaWo1c01Tb1VDeUZ2cWZselFmTE8taUhKSmc?oc=5)
+
+2026-11-30
+
+Source: [The Seattle Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazdVRWRVMTRYVGdNNU5Sakk5VjlEdjFhdFk5bE5MNW0ySWtVZkY4M0JxU0RsUkVDMG1lNUJtejFZajliZ2ZrallFU1pWM2RDeXA2emI5NmRHblBoTm9lQmxkY2I1dzZGSnJSeXR1cUc2NzBCeFh6VDE2dVdkckZuYjRXREw5TE9fc2Zlb0tPaWo1c01Tb1VDeUZ2cWZselFmTE8taUhKSmc?oc=5)
+
+---
 
 ### [A Long-Overlooked Breast Cancer is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
 
 2026-11-30
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+---
+
+### [Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5)
+
+2026-11-30
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5)
+
+---
+
+### [Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h - The Conversation](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMF9GSHdZM3gzOGJ4Rm52ai1FWTRNemFrZGI4YkdUbXVrcmtERFdCd2hOQktWZncyeXZ3ZFFLWHVaeDRtckpFVzEtZGZ5dVBpUTNReDdvd3ZueHI2T2l2aWNHZmpwbXEzWnAzQ3JoMkY5aXBibWJ3SVpkYkxQT3o5OC14R0hOZnU4aFoxTE9tNEd0OVRMNkNNNE9WMkZXYjVUWWVVY242SE9qZnBSdHc4WVNIbm9WNGxRNjA1ZUhNZUFrQQ?oc=5)
+
+2026-11-30
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMF9GSHdZM3gzOGJ4Rm52ai1FWTRNemFrZGI4YkdUbXVrcmtERFdCd2hOQktWZncyeXZ3ZFFLWHVaeDRtckpFVzEtZGZ5dVBpUTNReDdvd3ZueHI2T2l2aWNHZmpwbXEzWnAzQ3JoMkY5aXBibWJ3SVpkYkxQT3o5OC14R0hOZnU4aFoxTE9tNEd0OVRMNkNNNE9WMkZXYjVUWWVVY242SE9qZnBSdHc4WVNIbm9WNGxRNjA1ZUhNZUFrQQ?oc=5)
 
 ---
 
@@ -48,11 +112,27 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjNv
 
 ---
 
+### [Almost 50% of Preventable Cancers Are Linked to Just Two Lifestyle Habits](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQlhpQVJLTDdCVkxMYUJNMGhfbTBrOENTRTNUQ0ZqanlwY3VWT3U1eFpqYWxzYW9rZTNEYjAwOTVOdnJOcmVJN05WTFhQMkE4SzZNMlZ1WDFCR2JXb1FQR0l6eHM2TDJzbmFNOHI1MlpCcXRoZDVLSm1waUd3T192SDhMcUtXUS1ZeGY2Y2g5UFdYQjRiempuMTE2RQ?oc=5)
+
+2026-11-30
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQlhpQVJLTDdCVkxMYUJNMGhfbTBrOENTRTNUQ0ZqanlwY3VWT3U1eFpqYWxzYW9rZTNEYjAwOTVOdnJOcmVJN05WTFhQMkE4SzZNMlZ1WDFCR2JXb1FQR0l6eHM2TDJzbmFNOHI1MlpCcXRoZDVLSm1waUd3T192SDhMcUtXUS1ZeGY2Y2g5UFdYQjRiempuMTE2RQ?oc=5)
+
+---
+
 ### [College Student Diagnosed With Lung Cancer at 20 Recalls First Symptoms: ‘The Last Thing We Were Expecting’](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWThmM3hrLURPb2tuVUZqZ3lpTjBEel9GWnZxTXVnWlFTaFk2ekU0dkVwSDFjZUJEaGVxbC1QYlU2ZXpiaUJPRHNuMVlZN1BvVHF0cExJQ0hUS1VYOUw2OWFac2xUZWJUOEMtTVJuNXNwNW1lU3JyVUlUWTdMeGQ2SUNLQWx4SEE?oc=5)
 
 2026-11-30
 
 Source: [TODAY.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWThmM3hrLURPb2tuVUZqZ3lpTjBEel9GWnZxTXVnWlFTaFk2ekU0dkVwSDFjZUJEaGVxbC1QYlU2ZXpiaUJPRHNuMVlZN1BvVHF0cExJQ0hUS1VYOUw2OWFac2xUZWJUOEMtTVJuNXNwNW1lU3JyVUlUWTdMeGQ2SUNLQWx4SEE?oc=5)
+
+---
+
+### [Patients in England could get blood test to identify their ‘mystery’ cancers - The Guardian](https://news.google.com/rss/articles/CBMifkFVX3lxTE44VTlWcmFjdnltWFA1SHF3QkxZTVY4RzVyR2J1V1J3YVBUR3JfczRERnNYcTVPZ2w0T2x2TEJwUjhjZzBvTjFQTlVnXzhLV05RSnVERUVpNUl4QXVwTGtWQmtleEpUSXdranlDdkxJRlRwbTVidmpQLUQ1OE1Udw?oc=5)
+
+2026-11-30
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMifkFVX3lxTE44VTlWcmFjdnltWFA1SHF3QkxZTVY4RzVyR2J1V1J3YVBUR3JfczRERnNYcTVPZ2w0T2x2TEJwUjhjZzBvTjFQTlVnXzhLV05RSnVERUVpNUl4QXVwTGtWQmtleEpUSXdranlDdkxJRlRwbTVidmpQLUQ1OE1Udw?oc=5)
 
 ---
 
@@ -85,6 +165,14 @@ Source: [Prevention](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXM1MF
 2026-11-29
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlhV20zZjJaOVkxRTRXQmo5VEdPUlMzMG9TWlFrbEJ1VTF3NkhtTE00dDNER05VTV9NeTNoOU9VTnhrWDhoZTlacXh6Z0RsUzVFcEZIWkh1bjFRYzZIQWxLOGVOd0RNN2Flb0JzcV9TWXhpVmE3MXdYeS1IcmE0WW9abFcwSTB2YXhLOG9lNTYwZjdxcVBnWVVONkZENkw4b2szeDA3eXpYVVZ3VFBIaW5pY240c1Aw0gGUAUFVX3lxTE1XYlVla0pET09tM2FjMVBld3NMZVFtUVNJLUxxZlZPcnd2ZWhGYldWQW5WYnRLREZvZmxXWEtyNExGUDNaZUJFVDNLZzZDLTN0bkZFUjctbFJGVjIyem56MndnVV91R1IxcDk4U2FCZGxGNXlkWXlGVVdVcVBiaDB5MV92V0FhRTBxY1hreUlYTnl3SkY?oc=5)
+
+---
+
+### [Motown legend, 69, reveals Stage 4 cancer diagnosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWFXOV9GSTZZak8wM2lLTFZ0S1k3aXpuWHhycDBoWnRuRlI3d0ljcG5pWlUtS1k1T0VrQWJpVlVYbjJ5RjJtRVFBZmw5QnE4YV9PVHZmMWVMV3NPY0Z1VVVUMHJCQzI4Y2Y1c2U2VkJpYU0yTzdYaEUwT0xfUWx1cHVhRXJZUmRFanQtenNFSzlkQVdFU3hjeUxieHF3TnRFS1JJ0gG3AUFVX3lxTE5rOTcwQzVFUkZiLXFKaUtIY3pVNS1scEt0aU5UTUZqNjg3TlExZTQyRzEzcjNxYWxKRnhZUS1FQmRWQ0RYN3A5MUNtaV9zNTUzX3VyUFo2YXVGZGVoM1BKM2F4aWpvVFFQUmlYSE9vZ2o2MTRoYXlkbnlTUzVmZkVMeDJBc2xHZV9md3FMR1dxbEwxT2dtVnBxOVpZdDRHdzNFSUhXOGhrc2F3bTlNNW0xZWNibkJsaw?oc=5)
+
+2026-11-29
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWFXOV9GSTZZak8wM2lLTFZ0S1k3aXpuWHhycDBoWnRuRlI3d0ljcG5pWlUtS1k1T0VrQWJpVlVYbjJ5RjJtRVFBZmw5QnE4YV9PVHZmMWVMV3NPY0Z1VVVUMHJCQzI4Y2Y1c2U2VkJpYU0yTzdYaEUwT0xfUWx1cHVhRXJZUmRFanQtenNFSzlkQVdFU3hjeUxieHF3TnRFS1JJ0gG3AUFVX3lxTE5rOTcwQzVFUkZiLXFKaUtIY3pVNS1scEt0aU5UTUZqNjg3TlExZTQyRzEzcjNxYWxKRnhZUS1FQmRWQ0RYN3A5MUNtaV9zNTUzX3VyUFo2YXVGZGVoM1BKM2F4aWpvVFFQUmlYSE9vZ2o2MTRoYXlkbnlTUzVmZkVMeDJBc2xHZV9md3FMR1dxbEwxT2dtVnBxOVpZdDRHdzNFSUhXOGhrc2F3bTlNNW0xZWNibkJsaw?oc=5)
 
 ---
 

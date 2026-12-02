@@ -3,9 +3,9 @@ layout: default
 title: "CAD (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about CAD (heart disease). 70 articles, 1 related drugs."
+description: "Health news about CAD (heart disease). 73 articles, 1 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 ---
 
 # CAD (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-01
 ---
 
 <p class="key-answer" data-question="What news is there about CAD (heart disease)?">
-<strong>CAD (heart disease)</strong> currently has <strong>70 news articles</strong> and 1 related drugs.
+<strong>CAD (heart disease)</strong> currently has <strong>73 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “CAD” and lists the d
 </ul>
 </div>
 
-## Related News (70)
+## Related News (73)
+
+### [Eating before bed may raise your odds of developing common disease, study finds](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UUTJTZ2FZOFczTFRNTXBEdWRiQ2JzVUVsLVQ5YzR6cGpqVVBPaExUNXJjUXNGLXNJb3RxYUlqbzNPTm0tODc0clh5NXJwLUQwd2t2NkhtN053TmxxWEM1TUFLX3pOM01HMzA0QzlKWEJBS0p5c0twRUU3QUpHc2M?oc=5)
+
+2026-12-01
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UUTJTZ2FZOFczTFRNTXBEdWRiQ2JzVUVsLVQ5YzR6cGpqVVBPaExUNXJjUXNGLXNJb3RxYUlqbzNPTm0tODc0clh5NXJwLUQwd2t2NkhtN053TmxxWEM1TUFLX3pOM01HMzA0QzlKWEJBS0p5c0twRUU3QUpHc2M?oc=5)
+
+---
+
+### [Ancient skulls challenge decades of thinking about human evolution - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5IQUZBNldJYnNKV2dWLXBDdlB4dHZjYUJPckt6UHhRdTVRTzExeklFejl2cmtWR0k3Yld1YjBiMFRzcENVUFJMM25QYlJ1TmJveEY3bDJmMmpFWU94YTFLTnJGVl91c254aWpGbVBaaw?oc=5)
+
+2026-12-01
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5IQUZBNldJYnNKV2dWLXBDdlB4dHZjYUJPckt6UHhRdTVRTzExeklFejl2cmtWR0k3Yld1YjBiMFRzcENVUFJMM25QYlJ1TmJveEY3bDJmMmpFWU94YTFLTnJGVl91c254aWpGbVBaaw?oc=5)
+
+---
+
+### [Vermont measles outbreak hits 13 cases, state’s worst since 1993 - The Boston Globe](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5)
+
+2026-11-30
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5)
+
+---
 
 ### [We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
 

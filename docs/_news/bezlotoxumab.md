@@ -1,0 +1,141 @@
+---
+layout: default
+title: "Bezlotoxumab News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to Bezlotoxumab. 10 predicted indications."
+permalink: /news/bezlotoxumab/
+last_modified_at: 2026-12-03
+---
+
+# Bezlotoxumab News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Bezlotoxumab?">
+<strong>Bezlotoxumab</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Bezlotoxumab with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>acute female pelvic peritonitis</li>
+<li>embryonic cyst of fallopian tube</li>
+<li class="indication-matched">tubal pregnancy<span class="indication-tag">📰 ectopic pregnancy</span></li>
+<li>salpingitis isthmica nodosa</li>
+<li>disease of uterine broad ligament</li>
+<li>lumbar spinal stenosis</li>
+<li>abdominal ectopic pregnancy</li>
+<li>celiac trunk compression syndrome</li>
+<li>abdominal cystic lymphangioma</li>
+<li>pelvic varices</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (5)
+
+### [The Ectopic Pregnancy Market is projected to expand at a 5.5% CAGR, reaching a value of $11.31 billion by 2030. - EIN Presswire](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWktRQVpaQTJ3NmNHa3FJWkFVS21WTmxKMHAyZEVvMVVjclh4MmFFbXhQU25QdlpxeTR4dFRibmxwOGYtakNIa1ZpLVBWSjJYUXJNSVJwVUlTWl9IQkZkWlBwTWRNVTBWa216Z2dIcldVbG9MbG5sS1NKdFUyR1g2aFZ4bVhSMkVOVmN6ZXJKSVl5WHdYSm5kdkhrNDlXUjRqTjBSU1lyR1V4UWZVM3IyM2FTTm80QjFpTHdYLVdST2FGd2xxOU1JcTVuaUtNYVJjaV9LZkIyeWMyS3NNVTVwMzdiN2J2bGVFdlE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWktRQVpaQTJ3NmNHa3FJWkFVS21WTmxKMHAyZEVvMVVjclh4MmFFbXhQU25QdlpxeTR4dFRibmxwOGYtakNIa1ZpLVBWSjJYUXJNSVJwVUlTWl9IQkZkWlBwTWRNVTBWa216Z2dIcldVbG9MbG5sS1NKdFUyR1g2aFZ4bVhSMkVOVmN6ZXJKSVl5WHdYSm5kdkhrNDlXUjRqTjBSU1lyR1V4UWZVM3IyM2FTTm80QjFpTHdYLVdST2FGd2xxOU1JcTVuaUtNYVJjaV9LZkIyeWMyS3NNVTVwMzdiN2J2bGVFdlE?oc=5)
+
+---
+
+### [After living with a tumor for 9 years due to fear of surgery, the woman unexpectedly discovered she had an ectopic pregnancy.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE03b2taZjY4U1lRMm55N055QUR5TWlKN3lZRkxKQUxBN2hnYy03c2dDaUNwRW51YXRWbTlLRnhFb3hwZk5yMVBySjZVd3pvM0JqQUI3eFd2OVlkZ3dDbDFlV2VxUnVRMVpWWVp6ZUdIY3EtSTluVXRucWlXSTEyYWM3ejRJWGdnNFV0b1VmRmZXNzdOYm9iNXVpVGdjdEcxMnU3THI?oc=5)
+
+2026-12-02 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE03b2taZjY4U1lRMm55N055QUR5TWlKN3lZRkxKQUxBN2hnYy03c2dDaUNwRW51YXRWbTlLRnhFb3hwZk5yMVBySjZVd3pvM0JqQUI3eFd2OVlkZ3dDbDFlV2VxUnVRMVpWWVp6ZUdIY3EtSTluVXRucWlXSTEyYWM3ejRJWGdnNFV0b1VmRmZXNzdOYm9iNXVpVGdjdEcxMnU3THI?oc=5)
+
+---
+
+### [Texas doctor keeps his license after facility where he works missed near-death ectopic pregnancy - Daily Mail](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtEUXRtODhTbGdYNndablQ5UzZ2QmlBSG5qMmlIM0RBclZWRGx1ajQxZEhNWDRaakg0SFBzbXg0NlJLR3c5OUhHN0UtSkp4T1owUmVsbzZ5c01DUm9qTVpJRVJKLVV4MEtVM056OGttOFZOcllxSjZyWDh2ZjhGOHc1M2FpaDg1UnlDT0ZYSS1vbl9lVHdWc01OWDAxMkl2dldJb3ZPYlA3dlJLR1RuYU5OM3hEYloyWllvVERBY05jaVEzeXV3WkxFSFoyUmVX0gHWAUFVX3lxTE1Hd1A0dU5WQzh0QzR5RDJXWXhhemRUc21VcHFSSVNlNDBldWJwRU9NT2NVWHdoMDRWVExEcUJuaWU0RUk4VEkxQzhjNjE5cWN3bWF6dmFJVGlBS3FQYVB2alVwWlZoMmExTk1uQS1LMF96cHYxLTFhRU92YXJlbFFvRjJUZ1FIa3ZwQTVzMlVER3UzWjRBTUZrUTZYRXU2TXNHNWtBcnQ5M1dKNzFzTklHMmhTeHJZeElEUUJ3bzZiSGUyN2p1clIwbjVxU0FCdjk3aDBJNkE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtEUXRtODhTbGdYNndablQ5UzZ2QmlBSG5qMmlIM0RBclZWRGx1ajQxZEhNWDRaakg0SFBzbXg0NlJLR3c5OUhHN0UtSkp4T1owUmVsbzZ5c01DUm9qTVpJRVJKLVV4MEtVM056OGttOFZOcllxSjZyWDh2ZjhGOHc1M2FpaDg1UnlDT0ZYSS1vbl9lVHdWc01OWDAxMkl2dldJb3ZPYlA3dlJLR1RuYU5OM3hEYloyWllvVERBY05jaVEzeXV3WkxFSFoyUmVX0gHWAUFVX3lxTE1Hd1A0dU5WQzh0QzR5RDJXWXhhemRUc21VcHFSSVNlNDBldWJwRU9NT2NVWHdoMDRWVExEcUJuaWU0RUk4VEkxQzhjNjE5cWN3bWF6dmFJVGlBS3FQYVB2alVwWlZoMmExTk1uQS1LMF96cHYxLTFhRU92YXJlbFFvRjJUZ1FIa3ZwQTVzMlVER3UzWjRBTUZrUTZYRXU2TXNHNWtBcnQ5M1dKNzFzTklHMmhTeHJZeElEUUJ3bzZiSGUyN2p1clIwbjVxU0FCdjk3aDBJNkE?oc=5)
+
+---
+
+### [Evers orders agencies to investigate crisis pregnancy center that allegedly missed ectopic pregnancy - Wisconsin Examiner](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1BueWNNa2lRQVNjcGtWWVQ1TzFMXzJjMXRXN3R0UVEyZENsSXdGb25rZF9mOFc1eTM5TGR1bU5PeVB5NWE1UUNTWmdsN3RiSVlUdV96d0dJQndseklhRG1GVUVNY3hTODZkUVJGa3A1YlJGZG1veXB1TnhJNE9DQzl2Uk1qUkM1bzkzdE4xX3h4bkdfTl9fYzgyVk9TZmlBUW1fNndLdlJNOHVMTGJ3SEVpem1WRk9GTEw1Wnlvb2RHUlVFQmszb0M1SjhpUC12anlIMjFYd192QQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [Wisconsin Examiner](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1BueWNNa2lRQVNjcGtWWVQ1TzFMXzJjMXRXN3R0UVEyZENsSXdGb25rZF9mOFc1eTM5TGR1bU5PeVB5NWE1UUNTWmdsN3RiSVlUdV96d0dJQndseklhRG1GVUVNY3hTODZkUVJGa3A1YlJGZG1veXB1TnhJNE9DQzl2Uk1qUkM1bzkzdE4xX3h4bkdfTl9fYzgyVk9TZmlBUW1fNndLdlJNOHVMTGJ3SEVpem1WRk9GTEw1Wnlvb2RHUlVFQmszb0M1SjhpUC12anlIMjFYd192QQ?oc=5)
+
+---
+
+### [Keralam: Woman survives cardiac arrest, massive bleeding from ectopic pregnancy after timely surgery](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1doOExtbnl2MlA5cWtLdmU2cGNoRnNhQml4TzdPMEpuR2NqcVFyRVpvbUV3TDdpUG9ZQlBKY2h5ZjN1QUVYR08zMlZBcmh2Sm10Q0VjMTRhR0o1bF9GVDZOSkR4aUNlUWdGUm12WEZfMW04UFhUMG5vWXo2U0doall0cjZvQjg0b2RFN0c4UC1VeHI0aFdqdU1SS2ppOUdsaGJzZ2l4UjZINHVOR0ZRNzllNnA5TjVzSTBzMU9HVTk2WWlycXBUT0F3U3JfUdIB0wFBVV95cUxNdWowNXRQNk9TSGxvcE01dGR5eDg1dEMzVmNKNWxVWEZ6VElaNllJZlA0Y0oxZndVSHBBSWlITVFxLUNDcHYzOUFuelk3MVRJWG1wZTdxX0FwSC0zUWxkb21Lc1dYUThxTHpOcXU5ZmxMRDJPQkxtRXIwaWpHSUF0ZjBoZTJKSDJtWlIyNnRNRHRmWFZ0OU1fY1RGTWRoV1dVd1o0SUdmU3cxUXFYU0RrZWhFMUhxYUttVkgxWkNwMnZHdHNrb0ZEaWNaWHFqYzcwa0FF?oc=5)
+
+2026-11-30 <span class="news-indication-tag">ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1doOExtbnl2MlA5cWtLdmU2cGNoRnNhQml4TzdPMEpuR2NqcVFyRVpvbUV3TDdpUG9ZQlBKY2h5ZjN1QUVYR08zMlZBcmh2Sm10Q0VjMTRhR0o1bF9GVDZOSkR4aUNlUWdGUm12WEZfMW04UFhUMG5vWXo2U0doall0cjZvQjg0b2RFN0c4UC1VeHI0aFdqdU1SS2ppOUdsaGJzZ2l4UjZINHVOR0ZRNzllNnA5TjVzSTBzMU9HVTk2WWlycXBUT0F3U3JfUdIB0wFBVV95cUxNdWowNXRQNk9TSGxvcE01dGR5eDg1dEMzVmNKNWxVWEZ6VElaNllJZlA0Y0oxZndVSHBBSWlITVFxLUNDcHYzOUFuelk3MVRJWG1wZTdxX0FwSC0zUWxkb21Lc1dYUThxTHpOcXU5ZmxMRDJPQkxtRXIwaWpHSUF0ZjBoZTJKSDJtWlIyNnRNRHRmWFZ0OU1fY1RGTWRoV1dVd1o0SUdmU3cxUXFYU0RrZWhFMUhxYUttVkgxWkNwMnZHdHNrb0ZEaWNaWHFqYzcwa0FF?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,116 @@
+---
+layout: default
+title: "Iron News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to Iron. 5 predicted indications."
+permalink: /news/iron/
+last_modified_at: 2026-12-03
+---
+
+# Iron News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Iron?">
+<strong>Iron</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Iron with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (5)</strong>:<ul>
+<li>vitamin B12- and folate-independent constitutional megaloblastic anemia</li>
+<li>non-syndromic esophageal malformation</li>
+<li>biotin metabolic disease</li>
+<li class="indication-matched">vitamin deficiency disorder<span class="indication-tag">📰 vitamin deficiency</span></li>
+<li>esophageal disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (3)
+
+### [Common vitamin linked to worse sleep, study finds - LiveNOW from FOX](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUFRVFJ0ZzgzaWhSbEZyV1JnMjFtRkJwSjJVQW8xemVHeVVmaUw1VmxEZHRhLUFScW9CeV82UTFBNUVvTGZ6aUF2b0lYMEo2b2dwSDdoVjZ2dG0zejhtNjdiTldpTkc0eUxFTmVCa0oxVUhVNE9XaDV0T0p3azIxMGdZOA?oc=5)
+
+2026-11-28 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUFRVFJ0ZzgzaWhSbEZyV1JnMjFtRkJwSjJVQW8xemVHeVVmaUw1VmxEZHRhLUFScW9CeV82UTFBNUVvTGZ6aUF2b0lYMEo2b2dwSDdoVjZ2dG0zejhtNjdiTldpTkc0eUxFTmVCa0oxVUhVNE9XaDV0T0p3azIxMGdZOA?oc=5)
+
+---
+
+### [Plenty of healthy people are low on iron. Here’s why it gets missed](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXh4Y1dVNXBFYl9fZkdXUTIyejlTVFFsUFFJT2laNGhaSlU3X0NVU29QaHdkb0N4VGFra2NPUG9jel9PWWhibXZrWFcweEdmUGNqSjV6eGl3b3BKelRWeV9BcWpaeEtsMmxicHpSaldSbFZueXdCMzdQRVZ6UkNtTTg0S0pPY2pBNl9kTnI1MlljaDI0NlBiVGhoWUNMOUtzWkpV?oc=5)
+
+2026-11-19 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXh4Y1dVNXBFYl9fZkdXUTIyejlTVFFsUFFJT2laNGhaSlU3X0NVU29QaHdkb0N4VGFra2NPUG9jel9PWWhibXZrWFcweEdmUGNqSjV6eGl3b3BKelRWeV9BcWpaeEtsMmxicHpSaldSbFZueXdCMzdQRVZ6UkNtTTg0S0pPY2pBNl9kTnI1MlljaDI0NlBiVGhoWUNMOUtzWkpV?oc=5)
+
+---
+
+### [A Study of 50,000 Children Reveals the Real Impact of Daily Iron Pills](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVZnajVhdGRKd1VRQlYzaWhzUUt0TmVNa1ByRjN4N3ZMVmVuT2w1ejdaZzZ3ejFiVUZfeDg1VDFHZVJ4Z1J0TmlhS190MnUtSG93XzhTeWh1MENpQ0prWVNWQ1UxNmgxNC1FemFSa2NycVpLMHg0b19pYWtja2huRjdtU3hXRnp2M3RMVVhBblJScExIbHJMNEREdw?oc=5)
+
+2026-11-19 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVZnajVhdGRKd1VRQlYzaWhzUUt0TmVNa1ByRjN4N3ZMVmVuT2w1ejdaZzZ3ejFiVUZfeDg1VDFHZVJ4Z1J0TmlhS190MnUtSG93XzhTeWh1MENpQ0prWVNWQ1UxNmgxNC1FemFSa2NycVpLMHg0b19pYWtja2huRjdtU3hXRnp2M3RMVVhBblJScExIbHJMNEREdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

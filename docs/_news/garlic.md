@@ -1,0 +1,111 @@
+---
+layout: default
+title: "Garlic News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to Garlic. 10 predicted indications."
+permalink: /news/garlic/
+last_modified_at: 2026-12-03
+---
+
+# Garlic News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Garlic?">
+<strong>Garlic</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Garlic with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>gastrin secretion abnormality</li>
+<li class="indication-matched">endometriosis of uterus<span class="indication-tag">📰 adenomyosis</span></li>
+<li class="indication-matched">cerebral infarction<span class="indication-tag">📰 ischemic stroke</span></li>
+<li>renal hypoplasia, bilateral</li>
+<li>multiple endocrine neoplasia</li>
+<li>renal hypoplasia (disease)</li>
+<li>gelatinous drop-like corneal dystrophy</li>
+<li>HIV infectious disease</li>
+<li>cervix endometriosis</li>
+<li>endometriosis of rectovaginal septum and vagina</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/garlic/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [Early Cardiac Surgery appears safe in patients of Infective Endocarditis complicated by Ischemic Stroke:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
+
+2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischemic stroke</span> <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “ischemic stroke” → predicted indication “cerebral infarction” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
+
+---
+
+### [How AI Diagnosed a Medical Mystery My Doctors Missed for Decades](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVBoV1QteXlwWmxpSFJXc1NIcTJmUjM4b3BxWklfZWJJLXZNSjlnYkJudkJNUGMwYkFXZXFxQWpIV0JiUXZDdzdlc0JlQzUyX3VxRUgxNnJYdHZGM0hMSUdWaTFsOXlzekVPY0JYSWJ0d3FBUGh4SHp4SEVCNno1NGhSTE9GMS1fbW5MdmZIQm9WdlJLMXN5WjFNVlJmM0x0MHo4MjJtRUlSRGJveVE?oc=5)
+
+2026-11-12 <span class="news-indication-tag">adenomyosis</span>
+
+<span class="news-basis">Link: “adenomyosis” → predicted indication “endometriosis of uterus” (L5)</span>
+
+Source: [WSJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVBoV1QteXlwWmxpSFJXc1NIcTJmUjM4b3BxWklfZWJJLXZNSjlnYkJudkJNUGMwYkFXZXFxQWpIV0JiUXZDdzdlc0JlQzUyX3VxRUgxNnJYdHZGM0hMSUdWaTFsOXlzekVPY0JYSWJ0d3FBUGh4SHp4SEVCNno1NGhSTE9GMS1fbW5MdmZIQm9WdlJLMXN5WjFNVlJmM0x0MHo4MjJtRUlSRGJveVE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

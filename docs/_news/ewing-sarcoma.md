@@ -1,0 +1,76 @@
+---
+layout: default
+title: "ewing sarcoma News"
+parent: Health News
+nav_exclude: true
+description: "Health news about ewing sarcoma. 4 articles, 8 related drugs."
+permalink: /news/ewing-sarcoma/
+last_modified_at: 2026-12-03
+---
+
+# ewing sarcoma News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about ewing sarcoma?">
+<strong>ewing sarcoma</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “ewing sarcoma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/dasatinib/' | relative_url }}">Dasatinib</a></li>
+<li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
+<li><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Doxorubicin</a></li>
+<li><a href="{{ '/drugs/duvelisib/' | relative_url }}">Duvelisib</a></li>
+<li><a href="{{ '/drugs/etoposide/' | relative_url }}">Etoposide</a></li>
+<li><a href="{{ '/drugs/venetoclax/' | relative_url }}">Venetoclax</a></li>
+<li><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Zanubrutinib</a></li>
+</ul>
+</div>
+
+## Related News (4)
+
+### [Retrospective Study Links Baseline PET Volume to Pediatric Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
+
+---
+
+### [She had to suspend her studies and give up her job. 20-year-old Oliwia is fighting Ewing sarcoma with metastases to the lungs - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
+
+2026-11-30
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
+
+---
+
+### [Higher Abdominal Adiposity on CT Linked to Longer Adult Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
+
+2026-11-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
+
+---
+
+### [How Investors Are Reacting To Inhibrx Biosciences Stock After Strong Ewing Sarcoma Data - Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnhvYnMxaGt2Y1NJaWY1VGtWczNVMGUxdUt3QXhNamt4THExTF9xTU00SEhqT2xxQ05Mb1QyR1I2dzhmV2QwX29pa1BnaEdEcmxZRk0zVTlaWExocnVtQTd3bGI3Z2FILTlocDRCQnRSSUlnQktoNlNPX1JFdUhMaFZ2Q1FoWkk3ZVZORndERUtYeVNTcXAtRlJuWnJGSC1iTi00YU04V2k?oc=5)
+
+2026-11-27
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnhvYnMxaGt2Y1NJaWY1VGtWczNVMGUxdUt3QXhNamt4THExTF9xTU00SEhqT2xxQ05Mb1QyR1I2dzhmV2QwX29pa1BnaEdEcmxZRk0zVTlaWExocnVtQTd3bGI3Z2FILTlocDRCQnRSSUlnQktoNlNPX1JFdUhMaFZ2Q1FoWkk3ZVZORndERUtYeVNTcXAtRlJuWnJGSC1iTi00YU04V2k?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

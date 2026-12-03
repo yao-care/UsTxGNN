@@ -1,0 +1,117 @@
+---
+layout: default
+title: "aids News"
+parent: Health News
+nav_exclude: true
+description: "Health news about aids. 8 articles, 9 related drugs."
+permalink: /news/aids/
+last_modified_at: 2026-12-03
+---
+
+# aids News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about aids?">
+<strong>aids</strong> currently has <strong>8 news articles</strong> and 9 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “aids” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/tinidazole/' | relative_url }}">Tinidazole</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/abacavir/' | relative_url }}">Abacavir</a></li>
+<li><a href="{{ '/drugs/dolutegravir/' | relative_url }}">Dolutegravir</a></li>
+<li><a href="{{ '/drugs/doravirine/' | relative_url }}">Doravirine</a></li>
+<li><a href="{{ '/drugs/efavirenz/' | relative_url }}">Efavirenz</a></li>
+<li><a href="{{ '/drugs/emtricitabine/' | relative_url }}">Emtricitabine</a></li>
+<li><a href="{{ '/drugs/raltegravir/' | relative_url }}">Raltegravir</a></li>
+<li><a href="{{ '/drugs/ritonavir/' | relative_url }}">Ritonavir</a></li>
+<li><a href="{{ '/drugs/zidovudine/' | relative_url }}">Zidovudine</a></li>
+</ul>
+</div>
+
+## Related News (8)
+
+### [‘Mommy, I’m going to be okay’: 19-year-old Memphis woman, mother share journey of living with HIV on World AIDS Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxPeHZiczhVZkw4WU5ZT0x2a25mLWRNZThBWUF4dE9aVjlwRHRmOUxvYzFUTXRaRDBfNFBacGwxOFdRaGR3TmFRQ0RLdHZqRDNURkdLYzd0V2FZbUxJSW1aUy1mOTJpUXVMZ253RE9fTm0xbzhkYndENkJxcWtvaXFWb3dVMEhENWRBNHpnZHpjT0FaWWU5aXpjVzlzRGxPWlV0VWl6eDU4a3BIbGh0NFJBVG91ZGZXQUJtUE1fYlkxUm41QmhMVmdLWmNsdzlyZ1piRFFGNHkySnRZZ2JoaDJTaVJLRkloMzBsLU9XSzRCYi1pQ0M4UmNweFJhUGRWcTRfckRQdWNsYUZCS0k4RVBjREJwbW02RTJVUEdoUl9kRldEekJ3MVE?oc=5)
+
+2026-12-02
+
+Source: [localmemphis.com](https://news.google.com/rss/articles/CBMipgJBVV95cUxPeHZiczhVZkw4WU5ZT0x2a25mLWRNZThBWUF4dE9aVjlwRHRmOUxvYzFUTXRaRDBfNFBacGwxOFdRaGR3TmFRQ0RLdHZqRDNURkdLYzd0V2FZbUxJSW1aUy1mOTJpUXVMZ253RE9fTm0xbzhkYndENkJxcWtvaXFWb3dVMEhENWRBNHpnZHpjT0FaWWU5aXpjVzlzRGxPWlV0VWl6eDU4a3BIbGh0NFJBVG91ZGZXQUJtUE1fYlkxUm41QmhMVmdLWmNsdzlyZ1piRFFGNHkySnRZZ2JoaDJTaVJLRkloMzBsLU9XSzRCYi1pQ0M4UmNweFJhUGRWcTRfckRQdWNsYUZCS0k4RVBjREJwbW02RTJVUEdoUl9kRldEekJ3MVE?oc=5)
+
+---
+
+### [Atlanta woman living with HIV encourages others to get tested for virus, fights misconceptions - CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3WktMNFowZ0tzTlM2ZklNR2lrODhIMFRIRzBHQWdINjJjTFVlN0l4SlVRVHFVN05fb0Q4SjFyQWwwRzRrR2dKby1qMmdlQnc1dF9sSW5SVXlRS2NUM2hhWWNxR3pfUkd3aVRYa0ZSenhZQkl4T0NhR1ZiU1lWa2lKSkJxcV9VVTdmU2d2M1h5WHdsX1c3Q2ZPNmhPR1BGZzhYeVo3empVNWhFZjBpaXh5ZV81X2ZMZXRZTG02UmJEckhPclVVbw?oc=5)
+
+2026-12-01
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3WktMNFowZ0tzTlM2ZklNR2lrODhIMFRIRzBHQWdINjJjTFVlN0l4SlVRVHFVN05fb0Q4SjFyQWwwRzRrR2dKby1qMmdlQnc1dF9sSW5SVXlRS2NUM2hhWWNxR3pfUkd3aVRYa0ZSenhZQkl4T0NhR1ZiU1lWa2lKSkJxcV9VVTdmU2d2M1h5WHdsX1c3Q2ZPNmhPR1BGZzhYeVo3empVNWhFZjBpaXh5ZV81X2ZMZXRZTG02UmJEckhPclVVbw?oc=5)
+
+---
+
+### [Kansas City man is 1 of 13 known in long-term HIV remission after transplant](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxqM1k3aU8zNzlDai1jTzE3M0xkb1FncWhoOWhaa2g0cUtZSEdmdHJWOWo2UlItakJnSFdYMWZtQVNOb25vT1R2WHBuY25KOV9YaWlRcXlIZmZvcV9vM1h2eVB2Njd1X3hvUFRHNTkyZkM1d2ptMGdhcVExVkFPejZ4QkJoUjh0MTZoeTNtdGJlaFNBcTZHMHhLSGdUaHcwbkY1UEhKOA?oc=5)
+
+2026-12-01
+
+Source: [KCTV](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxqM1k3aU8zNzlDai1jTzE3M0xkb1FncWhoOWhaa2g0cUtZSEdmdHJWOWo2UlItakJnSFdYMWZtQVNOb25vT1R2WHBuY25KOV9YaWlRcXlIZmZvcV9vM1h2eVB2Njd1X3hvUFRHNTkyZkM1d2ptMGdhcVExVkFPejZ4QkJoUjh0MTZoeTNtdGJlaFNBcTZHMHhLSGdUaHcwbkY1UEhKOA?oc=5)
+
+---
+
+### [Biomedical Prevention of HIV and Sexually Transmitted Infections: IAS-USA Recommendations](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFnSTNGWi1IcWgwTVZzSmVweFNEb2xWWWlxWGVLZGJ2bmJiU0lxaEFZZER1YjlSMGExNGNXLXRScHM3LTVzeTkyWVdQakhOS0JXbjdzU1dHdG0zQWZodjRw?oc=5)
+
+2026-12-01
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFnSTNGWi1IcWgwTVZzSmVweFNEb2xWWWlxWGVLZGJ2bmJiU0lxaEFZZER1YjlSMGExNGNXLXRScHM3LTVzeTkyWVdQakhOS0JXbjdzU1dHdG0zQWZodjRw?oc=5)
+
+---
+
+### [HIV infections rise in several countries as prevention funding falls - Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
+
+2026-12-01
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
+
+---
+
+### [We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
+
+2026-11-30
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
+
+---
+
+### [HIV infections could rise from historic lows starting next year, UN says](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc1phV2NkV1NfbGtaWTM5Rko4T3VqdEd5REdnQ0IteU5nMFlFTjhWV1ZUdThndjl5dFY1N0lIX1h2V1JicVN5RHlNb3VRLWY1bmxQcGhJengtZUxVbmwzYkFnWUEzbEM1dF9sd29hclkySXU5cUtRODlndU05REs0eEhFMGdMM091eXljeFFwVURCVWtUd2tTempZLUxQejA3c2hFUDY1NjhWd1ppc0YtRTRfa2doWmFGQV9TMTVwbDd0MU8xVlhFZXdqRU9OX2J0TTJMOA?oc=5)
+
+2026-11-24
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc1phV2NkV1NfbGtaWTM5Rko4T3VqdEd5REdnQ0IteU5nMFlFTjhWV1ZUdThndjl5dFY1N0lIX1h2V1JicVN5RHlNb3VRLWY1bmxQcGhJengtZUxVbmwzYkFnWUEzbEM1dF9sd29hclkySXU5cUtRODlndU05REs0eEhFMGdMM091eXljeFFwVURCVWtUd2tTempZLUxQejA3c2hFUDY1NjhWd1ppc0YtRTRfa2doWmFGQV9TMTVwbDd0MU8xVlhFZXdqRU9OX2J0TTJMOA?oc=5)
+
+---
+
+### [A Doctor Explains How Magnesium Interacts With Common Sleep Aids - Verywell Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1o2OU83UXNSOVZJV0c0WHBxWlRCd3gyTjJKc2UteWRMTkt1NXY5U0RFOHRzclBlR0J3eW9uRFhwUHpaRGxPRGZ3Z0JvR2NZenJiRlJ0Zl9lUElNOExWTHpibUVIczhyV0FDbjRKR2xXQkY0UklQSHIzcy16TlZyRERkbUFXZFYwc0c0Z2lR?oc=5)
+
+2026-11-18
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1o2OU83UXNSOVZJV0c0WHBxWlRCd3gyTjJKc2UteWRMTkt1NXY5U0RFOHRzclBlR0J3eW9uRFhwUHpaRGxPRGZ3Z0JvR2NZenJiRlJ0Zl9lUElNOExWTHpibUVIczhyV0FDbjRKR2xXQkY0UklQSHIzcy16TlZyRERkbUFXZFYwc0c0Z2lR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

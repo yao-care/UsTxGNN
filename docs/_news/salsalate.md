@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/salsalate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/salsalate/">
+<meta http-equiv="refresh" content="0; url=/drugs/salsalate/">
+<script>location="/drugs/salsalate/"</script>
+<a href="/drugs/salsalate/">/drugs/salsalate/</a>
+</html>

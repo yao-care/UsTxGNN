@@ -1,0 +1,128 @@
+---
+layout: default
+title: "Duvelisib News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to Duvelisib. 7 predicted indications."
+permalink: /news/duvelisib/
+last_modified_at: 2026-12-03
+---
+
+# Duvelisib News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Duvelisib?">
+<strong>Duvelisib</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Duvelisib with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (7)</strong>:<ul>
+<li>Hodgkins lymphoma</li>
+<li>myeloid leukemia</li>
+<li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
+<li>Ewing sarcoma</li>
+<li>mantle cell lymphoma</li>
+<li>ganglioneuroblastoma (disease)</li>
+<li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (4)
+
+### [Retrospective Study Links Baseline PET Volume to Pediatric Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
+
+---
+
+### [She had to suspend her studies and give up her job. 20-year-old Oliwia is fighting Ewing sarcoma with metastases to the lungs - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
+
+---
+
+### [Higher Abdominal Adiposity on CT Linked to Longer Adult Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
+
+2026-11-28 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
+
+---
+
+### [How Investors Are Reacting To Inhibrx Biosciences Stock After Strong Ewing Sarcoma Data - Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnhvYnMxaGt2Y1NJaWY1VGtWczNVMGUxdUt3QXhNamt4THExTF9xTU00SEhqT2xxQ05Mb1QyR1I2dzhmV2QwX29pa1BnaEdEcmxZRk0zVTlaWExocnVtQTd3bGI3Z2FILTlocDRCQnRSSUlnQktoNlNPX1JFdUhMaFZ2Q1FoWkk3ZVZORndERUtYeVNTcXAtRlJuWnJGSC1iTi00YU04V2k?oc=5)
+
+2026-11-27 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnhvYnMxaGt2Y1NJaWY1VGtWczNVMGUxdUt3QXhNamt4THExTF9xTU00SEhqT2xxQ05Mb1QyR1I2dzhmV2QwX29pa1BnaEdEcmxZRk0zVTlaWExocnVtQTd3bGI3Z2FILTlocDRCQnRSSUlnQktoNlNPX1JFdUhMaFZ2Q1FoWkk3ZVZORndERUtYeVNTcXAtRlJuWnJGSC1iTi00YU04V2k?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

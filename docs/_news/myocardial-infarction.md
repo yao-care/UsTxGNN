@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 9 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 10 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Woman's Sister Excluded Her Husband From Party After His Heart Attack, and People Are Outraged](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
+
+2026-12-03
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
+
+---
 
 ### [Major Study Links 99% of Heart Attacks And Strokes With Just 4 Risk Factors](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1ltelNRbFBsR1JEa2k4dEVYN0NYdjlQdi1IbDBCV1lJUFMzZXdtc1dsY0VCUjFIb1QwcVZHejJnQnhvN2FlODdkMkZkWnFTQjh2YWV1bkF1QThEWFFNYVRDN2dxTlM1cDQ0Wm1WemtyMEU2Q2hFaWFoekhueTFZYVZpeGR3ZjNKaGhjY3N3aTFfb2hneDBxV2lFeW4ybENmTC1yNi13?oc=5)
 

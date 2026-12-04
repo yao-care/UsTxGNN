@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Sotagliflozin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Sotagliflozin?">
-<strong>Sotagliflozin</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Sotagliflozin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 <p><a href="{{ '/drugs/sotagliflozin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [New AI screening program brings diabetic eye exams to rural patients](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtOdkVYR0hpVC1pNlZUdWI5ZGRDODVjd0traEZ0TVFCSkxDNFAydTFOYlFtMldLdU1VYlI2R3I3X2xIQUlEWm1Nd1NzbFM3cnFwZkpkODZCYWhXUlMyeUZuMmY3bzlvcnI1NmQ0MXFDanVnVm01UEphUXVfMmJrTVJwMzA3OG56d2Z1QnNoRlZ0Y3VaNDFOaDlzd21GNWViT3pDd3Ezb05tLWJTemlJczNwQ0c3cG8?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtOdkVYR0hpVC1pNlZUdWI5ZGRDODVjd0traEZ0TVFCSkxDNFAydTFOYlFtMldLdU1VYlI2R3I3X2xIQUlEWm1Nd1NzbFM3cnFwZkpkODZCYWhXUlMyeUZuMmY3bzlvcnI1NmQ0MXFDanVnVm01UEphUXVfMmJrTVJwMzA3OG56d2Z1QnNoRlZ0Y3VaNDFOaDlzd21GNWViT3pDd3Ezb05tLWJTemlJczNwQ0c3cG8?oc=5)
+
+---
+
+### [Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity? - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
 
 ---
 

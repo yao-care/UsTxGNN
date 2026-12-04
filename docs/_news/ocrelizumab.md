@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (6)
+
+### [Canada approves under-the-skin injection for some MS types - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlN4Tk1hNG56OGtJZnRHSzMzNkRsVVdyeWFJSTlpWnZjWHZKN2xiT3BRcGlVc0xzdE1pRUpmUTF3dm9MZHVJQ1ZBajlUOUJRaWhiZW50YzNJb3R1dXFucnBkbUs4dEpTUjJDcTBLQkROTVRieUY0RTY0TmlOM1JDWURMZ05nUkpMNUtlMTlhVEJKWksyb25FR19LYm5OaFFiN3RIemJRR3laNkU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlN4Tk1hNG56OGtJZnRHSzMzNkRsVVdyeWFJSTlpWnZjWHZKN2xiT3BRcGlVc0xzdE1pRUpmUTF3dm9MZHVJQ1ZBajlUOUJRaWhiZW50YzNJb3R1dXFucnBkbUs4dEpTUjJDcTBLQkROTVRieUY0RTY0TmlOM1JDWURMZ05nUkpMNUtlMTlhVEJKWksyb25FR19LYm5OaFFiN3RIemJRR3laNkU?oc=5)
+
+---
+
+### [Updates in Relapsing Multiple Sclerosis From MS Toronto 2026](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTRmei1ZX1U3cDFpRDgwTVZRa2h4a3gyU01OM3llVWVsQ3VzdWZMdGVBNkgzV3NIM3hsZDgwaF9aM0dWdlRhQmZFVXZGVmRsZkkxTnFJNjZ4NVY3UDNQd0NBaEdGLXluM3hiQThhV0MyU0VOaVUxSmpxb2JReTZhRkFPU1UybWVuaEdGVDQwR25odW9HUzVvUDFtaTgtSnM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTRmei1ZX1U3cDFpRDgwTVZRa2h4a3gyU01OM3llVWVsQ3VzdWZMdGVBNkgzV3NIM3hsZDgwaF9aM0dWdlRhQmZFVXZGVmRsZkkxTnFJNjZ4NVY3UDNQd0NBaEdGLXluM3hiQThhV0MyU0VOaVUxSmpxb2JReTZhRkFPU1UybWVuaEdGVDQwR25odW9HUzVvUDFtaTgtSnM?oc=5)
+
+---
+
+### [Health Canada approves Ocrevus® SC, a twice-yearly subcutaneous injection, for treating adult relapsing-remitting and primary progressive multiple sclerosis - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkZXNklrR0xlV2FBMUxOVkM1TkhGclJubVh5bDBDV0ZfamxycjlrcTJBdlFfZ3dHS1FXaE1hVElUdWlJRFN3OHBNeWJfLXZ3TmJGdUZYWU5qTUhFaW1LSXNkRkZNd1RaVmg2UGh2d2NNaEMwWENjN2JHLTlJb2NYMkpLWWhSN1k3RGc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkZXNklrR0xlV2FBMUxOVkM1TkhGclJubVh5bDBDV0ZfamxycjlrcTJBdlFfZ3dHS1FXaE1hVElUdWlJRFN3OHBNeWJfLXZ3TmJGdUZYWU5qTUhFaW1LSXNkRkZNd1RaVmg2UGh2d2NNaEMwWENjN2JHLTlJb2NYMkpLWWhSN1k3RGc?oc=5)
+
+---
+
+### [Rethinking Processing Speed as the Hallmark Cognitive Deficit in Multiple Sclerosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkczblJjamdoVUdEd2FLM3AwcV91TjFkVkZiM0N3YmtjQnFhQk4wTTdCZUl4VUc5aklBc1p2MWNZTTFEWTRTX2x5bEI5eUpVdDFKQWRVRVpIWUpPcVJDb1E5MmNGRWZkNlFkWFk0eHY2RW1ielZFTWI2azZHM3BPNGl1aDlIaUtsbDhETEVQWS1XaVdoakNN?oc=5)
+
+2026-11-28 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkczblJjamdoVUdEd2FLM3AwcV91TjFkVkZiM0N3YmtjQnFhQk4wTTdCZUl4VUc5aklBc1p2MWNZTTFEWTRTX2x5bEI5eUpVdDFKQWRVRVpIWUpPcVJDb1E5MmNGRWZkNlFkWFk0eHY2RW1ielZFTWI2azZHM3BPNGl1aDlIaUtsbDhETEVQWS1XaVdoakNN?oc=5)
+
+---
 
 ### [Woman Spent Years Believing She Had Multiple Sclerosis Due to a Misdiagnosis. She Actually Had a Rare Autoimmune Disorder](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWk5yMDAwcmZfNjRfTHljZzlnV3hYLUF6SmFac2JwYXlIb3VWU3kxdEdYS2tkRzdZTDJzc0F5NlFaMUN0OEd0M2xyWHV4eGlVTVFKRExMcTNmSGNJYmxuQ2s5c3Z2T2xmVkNQTjFwM0JzM2ttRHlSNFZWYWtxcXhLMA?oc=5)
 

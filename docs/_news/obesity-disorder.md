@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 20 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 21 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Taking Ozempic after common cancer surgery tied to lower recurrence risk - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3g2X3dsQkc4S3E4V2RocWFyNjh1OEFnV3JpVklmMXJwVkJubW9QS09KdjFYUmFqVS1nWFJDMGdseUd5cWNUenFYMHpXeHAxelZNbjlTSjA5VS15VllfbXFkcnVQLVRuV1BXTEVtbEQtcXNDSl9TbXN1SEFjZnNkTl9uWVM0UHRrZjRWQmNTTjNCNkVWcWxFb0hoVjBXeFV2TkHSAacBQVVfeXFMTXBVTVVmTkF5SDJ6VVpPQlZlQV9XaEJaZlNMb21sWHhpdnoybFpRYnd4VWFTYnVzYW8taUtpZ3VwTWI5ekEwWVlseWFPVlk2WG95ZTBBYlBIU0VxLUR1c2tNOG1GdWRkdHZabzI1aVItVHlnZlUxQWhUSzlxYUVURm5VcXc3VmJMdVd0Z0pfcWlndEk2ZkdocjUwakx3YXhOeDN4RzEyVWs?oc=5)
 
 2026-12-02
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3g2X3dsQkc4S3E4V2RocWFyNjh1OEFnV3JpVklmMXJwVkJubW9QS09KdjFYUmFqVS1nWFJDMGdseUd5cWNUenFYMHpXeHAxelZNbjlTSjA5VS15VllfbXFkcnVQLVRuV1BXTEVtbEQtcXNDSl9TbXN1SEFjZnNkTl9uWVM0UHRrZjRWQmNTTjNCNkVWcWxFb0hoVjBXeFV2TkHSAacBQVVfeXFMTXBVTVVmTkF5SDJ6VVpPQlZlQV9XaEJaZlNMb21sWHhpdnoybFpRYnd4VWFTYnVzYW8taUtpZ3VwTWI5ekEwWVlseWFPVlk2WG95ZTBBYlBIU0VxLUR1c2tNOG1GdWRkdHZabzI1aVItVHlnZlUxQWhUSzlxYUVURm5VcXc3VmJMdVd0Z0pfcWlndEk2ZkdocjUwakx3YXhOeDN4RzEyVWs?oc=5)
+
+---
+
+### [Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity? - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
+
+2026-12-01
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
 
 ---
 

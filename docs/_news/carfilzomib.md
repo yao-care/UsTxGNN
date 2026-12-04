@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Doctors warn about skin cancer detection app use - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEJLZTc5RE9fZEVha1JWUGdLTlhKcHgyb0NDRmtreU8yb0wzbnFMMkJqMnBpdWNNZXpPU3ZkcnU3YklUWjhLNnR6bWgtTEJZeFd0bTU2bThRb3NRUWdETEVtVmhHQWFLZmkxZ09IaWxvWjdIaE5SQ25hb2NQTlQzVExEdm1aeDFUZzZtUk9rONIBlAFBVV95cUxPd0FpMWZMLWlsdTJQSFdianlFSFJYcWZmYzRiMjFYeHVjUExRWUhkLVFRYVBucWNDbE9UaUlhdmk5aGR2Z2dlYVM2UTQxVGI2TXhnajFGemRUOV9JclY2NDlmZDgtVzJxM21OYmszNXpWTXVPMnhRZGI3UVdCNmstUWIxZHp4U21SVVdhX1czZGYwWEhR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEJLZTc5RE9fZEVha1JWUGdLTlhKcHgyb0NDRmtreU8yb0wzbnFMMkJqMnBpdWNNZXpPU3ZkcnU3YklUWjhLNnR6bWgtTEJZeFd0bTU2bThRb3NRUWdETEVtVmhHQWFLZmkxZ09IaWxvWjdIaE5SQ25hb2NQTlQzVExEdm1aeDFUZzZtUk9rONIBlAFBVV95cUxPd0FpMWZMLWlsdTJQSFdianlFSFJYcWZmYzRiMjFYeHVjUExRWUhkLVFRYVBucWNDbE9UaUlhdmk5aGR2Z2dlYVM2UTQxVGI2TXhnajFGemRUOV9JclY2NDlmZDgtVzJxM21OYmszNXpWTXVPMnhRZGI3UVdCNmstUWIxZHp4U21SVVdhX1czZGYwWEhR?oc=5)
+
+---
+
+### [The future of cancer treatment might be a single shot](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
+
+2026-12-03 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Vox](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
+
+---
 
 ### [Beware skin cancer screening apps, doctors warn — can have ‘life-threatening consequences’ - New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnA0N3BEekFId3pRMjQ2R0ZXeUNzVEh1MzZjODkycXlXN2RPQm1ET0IxLTRZOXprTnZOTlpOOThoNkNDWnozQ1dIR3JmWERsZDR0UWVhYm9FRUVITEszUkVqcVZmeEdVSkZrS3NEWXUzSHlSSnp0clNUclBKbTEwQk1paGxGU25DR281OUp5TG1CTUozTDk0LWpTN0lDM2hvcGVR?oc=5)
 

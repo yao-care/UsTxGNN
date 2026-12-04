@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Emtricitabine. 3 predicted indications."
 permalink: /news/emtricitabine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Emtricitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Emtricitabine?">
-<strong>Emtricitabine</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
+<strong>Emtricitabine</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Emtricitabine with the lates
 <p><a href="{{ '/drugs/emtricitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [HIV/AIDS Awareness Month: What to Know About Prevention, Testing, and Local Care - Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
+
+---
+
+### [Kili Trust bolsters ties with stakeholders in fight against HIV/ Aids - Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
+
+---
+
+### [Global Delphi Survey Backs Advanced HIV Disease Term Without Dropping AIDS](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
+
+---
 
 ### [‘Mommy, I’m going to be okay’: 19-year-old Memphis woman, mother share journey of living with HIV on World AIDS Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxPeHZiczhVZkw4WU5ZT0x2a25mLWRNZThBWUF4dE9aVjlwRHRmOUxvYzFUTXRaRDBfNFBacGwxOFdRaGR3TmFRQ0RLdHZqRDNURkdLYzd0V2FZbUxJSW1aUy1mOTJpUXVMZ253RE9fTm0xbzhkYndENkJxcWtvaXFWb3dVMEhENWRBNHpnZHpjT0FaWWU5aXpjVzlzRGxPWlV0VWl6eDU4a3BIbGh0NFJBVG91ZGZXQUJtUE1fYlkxUm41QmhMVmdLWmNsdzlyZ1piRFFGNHkySnRZZ2JoaDJTaVJLRkloMzBsLU9XSzRCYi1pQ0M4UmNweFJhUGRWcTRfckRQdWNsYUZCS0k4RVBjREJwbW02RTJVUEdoUl9kRldEekJ3MVE?oc=5)
 
@@ -84,6 +114,16 @@ Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFn
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
+
+---
+
+### [We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2fSAYwBQVVfeXFMTTlwYjF5VXJMbXBxQ3NuelY2MUlVUWd5YnlQVS1hTWhxUUZPX1dUUmFSbk81ZFRrOXVPVld5SDZ4MDN3bVNRc3R0T2dHMEpkNm92c3JrOUFXaDZhbzNVN0pQbDN3UUtDbjNXT29SbzVtX2xObHhtWUQxN1otdG5XeExuS1NmQXBIU2JLREI?oc=5)
+
+2026-11-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2fSAYwBQVVfeXFMTTlwYjF5VXJMbXBxQ3NuelY2MUlVUWd5YnlQVS1hTWhxUUZPX1dUUmFSbk81ZFRrOXVPVld5SDZ4MDN3bVNRc3R0T2dHMEpkNm92c3JrOUFXaDZhbzNVN0pQbDN3UUtDbjNXT29SbzVtX2xObHhtWUQxN1otdG5XeExuS1NmQXBIU2JLREI?oc=5)
 
 ---
 

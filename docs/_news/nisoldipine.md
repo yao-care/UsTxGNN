@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nisoldipine. 4 predicted indications."
 permalink: /news/nisoldipine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nisoldipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Nisoldipine?">
-<strong>Nisoldipine</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
+<strong>Nisoldipine</strong> currently has <strong>7 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Nisoldipine with the latest 
 <p><a href="{{ '/drugs/nisoldipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Obesity, High Blood Pressure And Other Factors May Be Driving Heart Failure In Young Adults - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
+
+2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
+
+---
+
+### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
+
+---
 
 ### [New pill lowers stubborn high blood pressure and may protect the kidneys - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQXgwNXJYZmxOamxEWHFwUEt5YlBEaVlKYXlQZlhpMXZyMlpiYUh5ekg1MGlISFRUanVVMy11anJZZHJvaG5hYlIyZkxSVl9vc2dLQUhBZ19mejN1akYyM3lGQnlzTjF3dVl5X3ZZcw?oc=5)
 

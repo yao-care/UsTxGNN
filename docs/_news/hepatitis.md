@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis. 2 articles, 2 related drugs."
+description: "Health news about hepatitis. 3 articles, 2 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # hepatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis?">
-<strong>hepatitis</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>hepatitis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “hepatitis” and lists
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
+
+2026-12-03
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
+
+---
 
 ### [Newborn hepatitis B vaccination rates dropped sharply after RFK Jr.-led confusion - The Hill](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHl4QmhTejFqRUpuTG4zN3ZOQ2trajFfRXZhUWdxdGZXRGxDM3RqbjBuSWxJUnpUb2xXTDJZQno3S21QdXFRTFlrV3dILXJYU29tNUU3bFZjQkxYRHFrRXV3aTFOVm8yekNZZnE4UXhwMHM0UnZUUHl5eHM4c1lISHVGd9IBiAFBVV95cUxOejhDS0x4cWJIQjJtTTFaazJZZVNYbzc3REJXbzV0MUJ5aDRiMnpfbTRaekY4WWJDdm5CeWp6Q0xfZlNFMk1kdnY4Wnlfa2NvSkpqYnhCc201NS1CZ1ltTnd4bV9iVVMwdTc4ZTItbTJ0dTducUo2NHlzN2lDb1phOG5Uenk3bHJL?oc=5)
 

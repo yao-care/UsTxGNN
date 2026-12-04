@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists. - The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
+
+---
 
 ### [Beyond Antiplatelets: New Directions in Secondary Stroke Prevention](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlRneWhSekwtVzRia2psbmZlV1hKbE5oSzRESC03U0hRUXlrcEg3LWdtc0dYUzRtdnNaLXZ6MnBIZXVndEI3bHhyYS1UdUdCZFEzRXFTMWF4X2drenk1S2hNQklnZzdHaS1iZVRueHc3S0ZPVV93ODJPb0k2Q1hSS1lBMmpmUnV0Q3V2dTlLRjRSSUJLOHY0VHlodw?oc=5)
 

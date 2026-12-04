@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Obesity, High Blood Pressure And Other Factors May Be Driving Heart Failure In Young Adults - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
+
+2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
+
+---
 
 ### [Woman's Sister Excluded Her Husband From Party After His Heart Attack, and People Are Outraged](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
 
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
+
+---
+
+### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "lung cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung cancer. 8 articles, 4 related drugs."
+description: "Health news about lung cancer. 9 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # lung cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about lung cancer?">
-<strong>lung cancer</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>lung cancer</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “lung cancer” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [OncLive Weekly News Quiz (12/4/2026): Did You Miss Crucial CNS Lymphoma, Endometrial, Uveal Melanoma, and Lung Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
+
+2026-12-04
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
+
+---
 
 ### [Demographics, Environmental Exposure, and Smoking Status in Lung Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
 

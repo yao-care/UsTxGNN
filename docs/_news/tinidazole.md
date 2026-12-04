@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
 
 ### [HIV/AIDS Awareness Month: What to Know About Prevention, Testing, and Local Care - Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
 
@@ -94,6 +94,16 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3
 
 ---
 
+### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
+
+---
+
 ### [Kansas City man is 1 of 13 known in long-term HIV remission after transplant](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxqM1k3aU8zNzlDai1jTzE3M0xkb1FncWhoOWhaa2g0cUtZSEdmdHJWOWo2UlItakJnSFdYMWZtQVNOb25vT1R2WHBuY25KOV9YaWlRcXlIZmZvcV9vM1h2eVB2Njd1X3hvUFRHNTkyZkM1d2ptMGdhcVExVkFPejZ4QkJoUjh0MTZoeTNtdGJlaFNBcTZHMHhLSGdUaHcwbkY1UEhKOA?oc=5)
 
 2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
@@ -121,6 +131,16 @@ Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFn
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
+
+---
+
+### [World AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
 
 ---
 

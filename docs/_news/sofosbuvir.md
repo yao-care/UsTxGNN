@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
+
+---
 
 ### [Newborn hepatitis B vaccination rates dropped sharply after RFK Jr.-led confusion - The Hill](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHl4QmhTejFqRUpuTG4zN3ZOQ2trajFfRXZhUWdxdGZXRGxDM3RqbjBuSWxJUnpUb2xXTDJZQno3S21QdXFRTFlrV3dILXJYU29tNUU3bFZjQkxYRHFrRXV3aTFOVm8yekNZZnE4UXhwMHM0UnZUUHl5eHM4c1lISHVGd9IBiAFBVV95cUxOejhDS0x4cWJIQjJtTTFaazJZZVNYbzc3REJXbzV0MUJ5aDRiMnpfbTRaekY4WWJDdm5CeWp6Q0xfZlNFMk1kdnY4Wnlfa2NvSkpqYnhCc201NS1CZ1ltTnd4bV9iVVMwdTc4ZTItbTJ0dTducUo2NHlzN2lDb1phOG5Uenk3bHJL?oc=5)
 

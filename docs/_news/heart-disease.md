@@ -3,7 +3,7 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 15 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 17 articles, 3 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>17 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [3 things to know about ultraprocessed food](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01LaUVrLVhxYzBTaUtFQ0pVSDMzVmJSdnZiNV9GanE5U2VEZmVrRkFuaWYwN0ZsRXVBT05Dc3gwZnpaS29QQ3owd1dabzhzZFRBQkdTRi16U2t3MENSR1FITjQwVzJHUE9hcGZfODBZZXpVb3ZOTXFaY1B5U1Y?oc=5)
+
+2026-12-03
+
+Source: [PBS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01LaUVrLVhxYzBTaUtFQ0pVSDMzVmJSdnZiNV9GanE5U2VEZmVrRkFuaWYwN0ZsRXVBT05Dc3gwZnpaS29QQ3owd1dabzhzZFRBQkdTRi16U2t3MENSR1FITjQwVzJHUE9hcGZfODBZZXpVb3ZOTXFaY1B5U1Y?oc=5)
+
+---
 
 ### [Global inequalities in clinical trial participation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
 
 2026-12-03
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZVZIT19lZjc0aU91clhwTjRGTEVhNjJ6ZV84V0FQeXZkcEwyTDlSb2oxb3B1cUdqaXIxUVNMOHhqb19YVk9qZWZWUGgwUjV2UkhLcGRxOU9r?oc=5)
+
+---
+
+### [Smoking increases risk of heart disease, cancer: health expert - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
+
+2026-12-02
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
 
 ---
 

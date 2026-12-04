@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <li class="indication-matched">eye disease<span class="indication-tag">📰 eye disease</span></li>
 <li class="indication-matched">vitamin deficiency disorder<span class="indication-tag">📰 vitamin deficiency</span></li>
 <li>von Hippel anomaly</li>
-<li>isolated optic neuritis</li>
+<li class="indication-matched">isolated optic neuritis<span class="indication-tag">📰 optic neuritis</span></li>
 <li>optic perineuritis</li>
 <li>chronic relapsing inflammatory optic neuropathy</li>
 <li>recurrent idiopathic neuroretinitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [First-Episode Optic Neuritis Often Signals Underlying Neurological Disease - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEpBTWdRSS1JWm5mcW5CWGdrOWN0ZnQ2OFh0NndaMXExZU1IZkcxSnpNMnNoYWxBTm81bG16c01lcG8zRnhLaGIzcFR6N0FIUUF4TUNPS1N1cUI2MExQN0xsYUlHcHdCOUR5ZWthcjE3eWpmYlo3Z0x6X3RnZS1tUDRfTEQxZWdQci1rX05IZUMxcDZCa0xMbk5GWjU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">optic neuritis</span>
+
+<span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEpBTWdRSS1JWm5mcW5CWGdrOWN0ZnQ2OFh0NndaMXExZU1IZkcxSnpNMnNoYWxBTm81bG16c01lcG8zRnhLaGIzcFR6N0FIUUF4TUNPS1N1cUI2MExQN0xsYUlHcHdCOUR5ZWthcjE3eWpmYlo3Z0x6X3RnZS1tUDRfTEQxZWdQci1rX05IZUMxcDZCa0xMbk5GWjU?oc=5)
+
+---
 
 ### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire UK](https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDVYNklMTktub01ickVhSHlET1VxVTFTNDhUNFd1TldLVU1UWEFMdTJKNFBYMVdBMDNhNjk1ZVJaLW1QVldyLU5hYUFhcnd4R3pucGlmV3RWRDhTMkFPVEljdU5Yam12dDRDV2pPczUyOHN0LTBldWk3ZzdJQmQyWldsYV9zSGxrbnp3bGs5VENrU19KMkJEQ3E0R29zWVNUODJjT2QtNlRBSF9iM3pBc3p2amhreWI3TFRGX2VlNFJKZ2gtczVORHBKUUhTM3B4aE9JMTltQkhMSmlIZGluWXF3ZzE4R0R1TkRXRTk5ZFc1eXJoZW9vZGVXUDBfRFh5ZjUzeTk3MzVydVRlanlvbXdPaXJGaEkwdXJKaGdESGZfdw?oc=5)
 
@@ -81,6 +91,16 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95c
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDJSRTZvSHBpa1ZlZzJlYldRMGEtR1lOMG96a0xfak5VVHFMX1hiajIxNkFtUzdISjRZZ3duYWVoanRndHZGVDdORDRlRHVJRFU0WEh0eWpBeG13OW01WXpXUERIV2NVbGU4MjQ0TlBYNXRvekFtblJLWGpsV2Y4THhram5BdGYtNW5oVXpFUW13N2FCbW5qOFVSaGNZNy10VUtmUFgwWTJFZngwUTM4cUtUY3R4OVJKVzRYaGhHQlh3VmNpR09BQVZOS0U?oc=5) · [Investing.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmdMWTlkbUlmQU1kRVAzZ1pfV056emt5TTJENWdEb09BQjZacXpLalpiQ0E4cU43V3dEUThVQkFQZ0g3a2hUelFXWW5CbGhKcm9wd0EzXzkwSFhCUXdraGRqZWNUbGJZMndlYmIxaDkwN3ZmVFlGQlhDTHBnd0JNR3ZwNFl3QnZmRWJCT2JKMnBScWdUcmsyWXNzLW91cjNSZFBfMjY4RGl1REo4VEQxcmtoRnc2SmJOaXdGNEZLSG9PSzQ?oc=5)
+
+---
+
+### [Retrospective Study Links First-Episode MOG-IgG Optic Neuritis to Greater Retinal Thickening](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlBoMTI5VU1kdEduVXRxelc2RGkyWUZTeklIZkhWMEx1aXJkYXJsdHF2SDA4Z0VMeUN3anhtSGtZS0NVQnQySnhKZ0tKTzBuUllZaE44OVFrRmFFUFZ4YXhraVJlX29KaHV4REtLd3o2Yk1SbTR2UjVva0hqdzAwanVSSEUyQjBmV2hRYktHUnBqTWdVTVVUV01lRVlDU01KNEU3Q09waFVUdHhrdnpKb3lmRE43c3Yx?oc=5)
+
+2026-12-02 <span class="news-indication-tag">optic neuritis</span>
+
+<span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlBoMTI5VU1kdEduVXRxelc2RGkyWUZTeklIZkhWMEx1aXJkYXJsdHF2SDA4Z0VMeUN3anhtSGtZS0NVQnQySnhKZ0tKTzBuUllZaE44OVFrRmFFUFZ4YXhraVJlX29KaHV4REtLd3o2Yk1SbTR2UjVva0hqdzAwanVSSEUyQjBmV2hRYktHUnBqTWdVTVVUV01lRVlDU01KNEU3Q09waFVUdHhrdnpKb3lmRE43c3Yx?oc=5)
 
 ---
 

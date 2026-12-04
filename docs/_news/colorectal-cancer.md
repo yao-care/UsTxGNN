@@ -3,9 +3,9 @@ layout: default
 title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colorectal cancer). 12 articles, 1 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 13 articles, 1 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # colon cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
-<strong>colon cancer (colorectal cancer)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “colon cancer” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
+
+2026-12-02
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
+
+---
 
 ### [‘I Would Have Never Guessed It Was Cancer’: 31-Year-Old Woman Shared The Subtle Signs That She Had Colon Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlhV20zZjJaOVkxRTRXQmo5VEdPUlMzMG9TWlFrbEJ1VTF3NkhtTE00dDNER05VTV9NeTNoOU9VTnhrWDhoZTlacXh6Z0RsUzVFcEZIWkh1bjFRYzZIQWxLOGVOd0RNN2Flb0JzcV9TWXhpVmE3MXdYeS1IcmE0WW9abFcwSTB2YXhLOG9lNTYwZjdxcVBnWVVONkZENkw4b2szeDA3eXpYVVZ3VFBIaW5pY240c1Aw0gGUAUFVX3lxTE1XYlVla0pET09tM2FjMVBld3NMZVFtUVNJLUxxZlZPcnd2ZWhGYldWQW5WYnRLREZvZmxXWEtyNExGUDNaZUJFVDNLZzZDLTN0bkZFUjctbFJGVjIyem56MndnVV91R1IxcDk4U2FCZGxGNXlkWXlGVVdVcVBiaDB5MV92V0FhRTBxY1hreUlYTnl3SkY?oc=5)
 

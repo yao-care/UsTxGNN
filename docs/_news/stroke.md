@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 13 articles, 1 related drugs."
+description: "Health news about stroke. 14 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists. - The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
+
+2026-12-03
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
+
+---
 
 ### [Beyond Antiplatelets: New Directions in Secondary Stroke Prevention](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlRneWhSekwtVzRia2psbmZlV1hKbE5oSzRESC03U0hRUXlrcEg3LWdtc0dYUzRtdnNaLXZ6MnBIZXVndEI3bHhyYS1UdUdCZFEzRXFTMWF4X2drenk1S2hNQklnZzdHaS1iZVRueHc3S0ZPVV93ODJPb0k2Q1hSS1lBMmpmUnV0Q3V2dTlLRjRSSUJLOHY0VHlodw?oc=5)
 

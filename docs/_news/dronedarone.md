@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,25 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists. - The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
 
-2026-12-04 <span class="news-indication-tag">stroke</span>
+2026-12-03 <span class="news-indication-tag">stroke</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
+
+---
+
+### [Lowering Blood Pressure Slashes Risk of Heart Events, Even in Healthy People](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0RidzA0eDE2eEdYR1pSMTF4Z1ZoUWtvcXhIWE9YeVA4OTRDM1VXLUxJcTFid2VJakxnUVhKODR6Q2FXOHdkVE5QYW5VQ2ZxdEljYm02d19vSFpGU056U050Uk90MHpzLWNsNHdOQ0s4VXdJTWhnSGgwQXctWEI5aWFaa3RhZ0ZKLXFldGg1S05JQW5jMXc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0RidzA0eDE2eEdYR1pSMTF4Z1ZoUWtvcXhIWE9YeVA4OTRDM1VXLUxJcTFid2VJakxnUVhKODR6Q2FXOHdkVE5QYW5VQ2ZxdEljYm02d19vSFpGU056U050Uk90MHpzLWNsNHdOQ0s4VXdJTWhnSGgwQXctWEI5aWFaa3RhZ0ZKLXFldGg1S05JQW5jMXc?oc=5)
 
 ---
 

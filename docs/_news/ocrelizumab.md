@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,15 +37,45 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [Childhood Trauma May Be Linked to Multiple Sclerosis, Study Finds - خبرگزاری آنا](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEVvYVRidUQ0ckN4eUVzSk5UbkFBa2h4ajZMQWpBT2tFYk1uOFAyNEdGMko3NGMyVDhaMGxRM3ZIQmljbGFDWVY3bFY1T25MdGZiY0dIeGUwLTFaTUpTaV9aWDM2bXllOHlpdEFzRFJISTJEQzhVRVdBRmRROTBnX0llLTZoRTZVemZsSEtBRHgxNHZLOVF6Mg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEVvYVRidUQ0ckN4eUVzSk5UbkFBa2h4ajZMQWpBT2tFYk1uOFAyNEdGMko3NGMyVDhaMGxRM3ZIQmljbGFDWVY3bFY1T25MdGZiY0dIeGUwLTFaTUpTaV9aWDM2bXllOHlpdEFzRFJISTJEQzhVRVdBRmRROTBnX0llLTZoRTZVemZsSEtBRHgxNHZLOVF6Mg?oc=5)
+
+---
 
 ### [Off-label drug equally effective in MS with 6-month or 1-year dosing - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
+
+---
+
+### [Veronica (Aism testimonial): "Multiple sclerosis research provides treatments, time, and courage" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRVByT1BKVk5MVHA5Q3JzOHpqQy11THRQZ2pWOTd1bm9XX3VTOXZkRTBBdTg4dHNndW1TMEI0akVRSS12U2V4all3cG1jaWVtOXBYUHM2NlFzZlZiY3MxM2tqS3h6dVpEcW5BYnBjZU1MX2hSTWN3NmdFWDJZVkdwbkZqYlo?oc=5)
 
 2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
 
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRVByT1BKVk5MVHA5Q3JzOHpqQy11THRQZ2pWOTd1bm9XX3VTOXZkRTBBdTg4dHNndW1TMEI0akVRSS12U2V4all3cG1jaWVtOXBYUHM2NlFzZlZiY3MxM2tqS3h6dVpEcW5BYnBjZU1MX2hSTWN3NmdFWDJZVkdwbkZqYlo?oc=5)
+
+---
+
+### [Gut–brain neural pathway influences immune cell accumulation in a multiple sclerosis model](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qRVA1R05BSl9mUGpxQXF3YkhQMGdBZWVyRmhGcTBzZ2NfSzBhVXFXa1BhN0w2SnNEdDBycUVMODdCbXo2T0kyNHFsRFF1dWJPVW9UdllVMzZmclgw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qRVA1R05BSl9mUGpxQXF3YkhQMGdBZWVyRmhGcTBzZ2NfSzBhVXFXa1BhN0w2SnNEdDBycUVMODdCbXo2T0kyNHFsRFF1dWJPVW9UdllVMzZmclgw?oc=5)
 
 ---
 
@@ -56,6 +86,16 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
+
+---
+
+### [Long-term data back safety of experimental nasal spray for MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0hhU0dfbEdJVFN4aFVvNUVZOF9kdnhHSjZuc1pGc3lUUFJGNUEwZDBuc1JXS3l0LTYyRUZ2SUdrX1BRZ2doU01RZ0E4Tm1zV1lkRExybm92c0c3MVNtQXdqSS14cWM5UVRMV05hSk1SQ0kzQ0VnOXJ3b3p0R2cwUWYzZk5Lcmo2SzZBamQ1QnN0V0VwLTBONDY1M0ZPOHdwanBqWmlKNUJEbC1od3JMVjdTTjVHbFE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0hhU0dfbEdJVFN4aFVvNUVZOF9kdnhHSjZuc1pGc3lUUFJGNUEwZDBuc1JXS3l0LTYyRUZ2SUdrX1BRZ2doU01RZ0E4Tm1zV1lkRExybm92c0c3MVNtQXdqSS14cWM5UVRMV05hSk1SQ0kzQ0VnOXJ3b3p0R2cwUWYzZk5Lcmo2SzZBamQ1QnN0V0VwLTBONDY1M0ZPOHdwanBqWmlKNUJEbC1od3JMVjdTTjVHbFE?oc=5)
 
 ---
 

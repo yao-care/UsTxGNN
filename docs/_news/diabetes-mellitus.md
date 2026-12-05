@@ -33,7 +33,7 @@ This page brings together the latest health news about “diabetes” and lists 
 
 ## Related News (23)
 
-### [Type 2 Diabetes Linked to 53% Higher Alzheimer's Risk, Major Review Finds](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+### [A Common Form of Diabetes Is Linked to Significantly Higher Alzheimer's Risk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
 
 2026-12-04
 

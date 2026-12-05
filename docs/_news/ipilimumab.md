@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [OncLive Weekly News Quiz (12/4/2026): Did You Miss Crucial CNS Lymphoma, Endometrial, Uveal Melanoma, and Lung Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
 
@@ -42,16 +42,6 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
-
----
-
-### [Doctors warn about skin cancer detection app use - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEJLZTc5RE9fZEVha1JWUGdLTlhKcHgyb0NDRmtreU8yb0wzbnFMMkJqMnBpdWNNZXpPU3ZkcnU3YklUWjhLNnR6bWgtTEJZeFd0bTU2bThRb3NRUWdETEVtVmhHQWFLZmkxZ09IaWxvWjdIaE5SQ25hb2NQTlQzVExEdm1aeDFUZzZtUk9rONIBlAFBVV95cUxPd0FpMWZMLWlsdTJQSFdianlFSFJYcWZmYzRiMjFYeHVjUExRWUhkLVFRYVBucWNDbE9UaUlhdmk5aGR2Z2dlYVM2UTQxVGI2TXhnajFGemRUOV9JclY2NDlmZDgtVzJxM21OYmszNXpWTXVPMnhRZGI3UVdCNmstUWIxZHp4U21SVVdhX1czZGYwWEhR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEJLZTc5RE9fZEVha1JWUGdLTlhKcHgyb0NDRmtreU8yb0wzbnFMMkJqMnBpdWNNZXpPU3ZkcnU3YklUWjhLNnR6bWgtTEJZeFd0bTU2bThRb3NRUWdETEVtVmhHQWFLZmkxZ09IaWxvWjdIaE5SQ25hb2NQTlQzVExEdm1aeDFUZzZtUk9rONIBlAFBVV95cUxPd0FpMWZMLWlsdTJQSFdianlFSFJYcWZmYzRiMjFYeHVjUExRWUhkLVFRYVBucWNDbE9UaUlhdmk5aGR2Z2dlYVM2UTQxVGI2TXhnajFGemRUOV9JclY2NDlmZDgtVzJxM21OYmszNXpWTXVPMnhRZGI3UVdCNmstUWIxZHp4U21SVVdhX1czZGYwWEhR?oc=5)
 
 ---
 

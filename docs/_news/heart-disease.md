@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 17 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 18 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # cardiovascular disease (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>17 news articles</strong> and 3 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [3 things to know about ultraprocessed food](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01LaUVrLVhxYzBTaUtFQ0pVSDMzVmJSdnZiNV9GanE5U2VEZmVrRkFuaWYwN0ZsRXVBT05Dc3gwZnpaS29QQ3owd1dabzhzZFRBQkdTRi16U2t3MENSR1FITjQwVzJHUE9hcGZfODBZZXpVb3ZOTXFaY1B5U1Y?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaHQ1Z3hlZV
 2026-12-02
 
 Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTJqZDZ2RXRPZ2xrZlhHakQwQ0pPWGQ2NFZsRTNsUTM0cUZYZF8yMEdZenVWMWs3WE9JV3RldWNFcGNHQVBVMFdBUUgtay11dEJYNDJsTnpPQjZROF9hT1ByOXNBQVEtSzNOemxaVlR3TXRhRE9ZYTh5QnVxSnBMQ2JHM0ozcXRvOHVJVTd1X2dHX3NPZ3Ytbw?oc=5)
+
+---
+
+### [Narrative review finds VAPB-PTPIP51 role in heart disease remains unconfirmed](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQURlZVktcm5EV19iWnpuZm5YR1FQdlk0Y2p1Wk9RQ2d6X2hXMERsQVlMd0lRSHdXenl2akZHSGg2QWRrNmtJQkdPUl9kSHlKSkR6OFhEWTNVZFBpSHA5X3VIakNzbGdSX3VnUi1UbUt4VG5kVEc1RDJ3RWJVR0kwR1N1MEJGWWF6ck9tcVlvNzNwUWFKZjJYeWxnNTJvcXNydmdVag?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQURlZVktcm5EV19iWnpuZm5YR1FQdlk0Y2p1Wk9RQ2d6X2hXMERsQVlMd0lRSHdXenl2akZHSGg2QWRrNmtJQkdPUl9kSHlKSkR6OFhEWTNVZFBpSHA5X3VIakNzbGdSX3VnUi1UbUt4VG5kVEc1RDJ3RWJVR0kwR1N1MEJGWWF6ck9tcVlvNzNwUWFKZjJYeWxnNTJvcXNydmdVag?oc=5)
 
 ---
 

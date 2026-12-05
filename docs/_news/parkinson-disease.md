@@ -1,0 +1,75 @@
+---
+layout: default
+title: "Parkinson's (parkinson disease) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about Parkinson's (parkinson disease). 4 articles, 6 related drugs."
+permalink: /news/parkinson-disease/
+last_modified_at: 2026-12-05
+---
+
+# Parkinson's (parkinson disease) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Parkinson's (parkinson disease)?">
+<strong>Parkinson's (parkinson disease)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “Parkinson's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/apomorphine/' | relative_url }}">Apomorphine</a></li>
+<li><a href="{{ '/drugs/entacapone/' | relative_url }}">Entacapone</a></li>
+<li><a href="{{ '/drugs/istradefylline/' | relative_url }}">Istradefylline</a></li>
+<li><a href="{{ '/drugs/levodopa/' | relative_url }}">Levodopa</a></li>
+<li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
+<li><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">Trihexyphenidyl</a></li>
+</ul>
+</div>
+
+## Related News (4)
+
+### [Alterity Therapeutics (ASX:ATH): Parkinson's Drug Developer Edges Closer to Late-Stage Trials - Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
+
+2026-12-04
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
+
+---
+
+### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+2026-12-03
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+---
+
+### [After favorable safety results, 2 new trials planned for Parkinson’s drug - Parkinson's News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmxNcEw3eGZKOU1xeE9oMlhqcnk4WUR5U1J4MHRtYUZYS2pzQ2xWMXZRaU9BSjVjU29UQUIyazNhdmhPR3NaS2x3ZmljS0FBamt1WVg4Tmp1NnNIdVBReDVRemlJVDI1RTZHTGU0dlJwNDg5ZTN6dm5Xb1BmLV9tbkFFT0sxa2ZCTnNGcWhCd1pFNkVPSFVKX0xVMlR0UTRGN1MwSGNuaDluSTVNNHlB?oc=5)
+
+2026-12-02
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmxNcEw3eGZKOU1xeE9oMlhqcnk4WUR5U1J4MHRtYUZYS2pzQ2xWMXZRaU9BSjVjU29UQUIyazNhdmhPR3NaS2x3ZmljS0FBamt1WVg4Tmp1NnNIdVBReDVRemlJVDI1RTZHTGU0dlJwNDg5ZTN6dm5Xb1BmLV9tbkFFT0sxa2ZCTnNGcWhCd1pFNkVPSFVKX0xVMlR0UTRGN1MwSGNuaDluSTVNNHlB?oc=5)
+
+---
+
+### [International Day of Persons with Disabilities 2026: This sports carnival in Mumbai will bring together people with Parkinson's Disease](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
+
+2026-12-02
+
+Source: [Mid-Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

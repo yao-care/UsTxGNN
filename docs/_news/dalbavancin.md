@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <li>infection-related hemolytic uremic syndrome</li>
 <li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 <li>ophthalmic herpes zoster</li>
-<li>infectious mononucleosis</li>
+<li class="indication-matched">infectious mononucleosis<span class="indication-tag">📰 mononucleosis</span></li>
 <li>orbital cellulitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Sara Dagenais Reports Her Son's Recovery From Mononucleosis](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">mononucleosis</span>
+
+<span class="news-basis">Link: “mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
+
+---
 
 ### [Dad, 36, dies days after he was prescribed antibiotics for 'swimmer's ear' despite ambulance visiting home twice - The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWRPdDNzMnFvUWNDM210eXRPR0pxXzh0NHpiUW81d0laajI2QXlQV2RfMnFwT0tiU0hxbnFTSlpMWGZhVHNNOFhRdlZtem1HSTFhOGJKR2dMSGUtWHJkaTZpaVpUd1hKZVBua09yT1QwNGsycWVhSGhOSHBIQmpXMnFxWTUzWUpnTkh6R2xkRQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 2 articles, 4 related drugs."
+description: "Health news about pneumonia. 4 articles, 4 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>pneumonia</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
+
+2026-12-03
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5) · [CIDRAP](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3lOUjdWT3JGWVotNmd4TnhzaFJybXdubnhZdmFiRGw5MkZHN1BRZlVvSjBwUko5UExLRVdoZWc2eXNqU1ZzbkszWW00QnctM3JZRTBrZWtONkY2UUptVGxKU2xhaWFtVDdzU2FyOFJoWXhWQ01VSU1LUnljVHQ2VDY3dXNjMzNEbUZWV1B0VEZRYjhnUENQZkhaVjFucDdfb0RyTGphZF9Bd0lZdnJ4WXJwQkczY2dN?oc=5)
+
+---
+
+### [Fujian Study Finds Lower Severe Pediatric Mycoplasma Pneumonia Risk in 2023](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
+
+---
 
 ### [North Texas doctors urge vigilance as flu, RSV cases climb - FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
 

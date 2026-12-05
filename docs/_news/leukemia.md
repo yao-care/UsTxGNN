@@ -1,0 +1,91 @@
+---
+layout: default
+title: "leukemia News"
+parent: Health News
+nav_exclude: true
+description: "Health news about leukemia. 6 articles, 6 related drugs."
+permalink: /news/leukemia/
+last_modified_at: 2026-12-05
+---
+
+# leukemia News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about leukemia?">
+<strong>leukemia</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “leukemia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/cladribine/' | relative_url }}">Cladribine</a></li>
+<li><a href="{{ '/drugs/dasatinib/' | relative_url }}">Dasatinib</a></li>
+<li><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Daunorubicin</a></li>
+<li><a href="{{ '/drugs/decitabine/' | relative_url }}">Decitabine</a></li>
+<li><a href="{{ '/drugs/nilotinib/' | relative_url }}">Nilotinib</a></li>
+<li><a href="{{ '/drugs/ponatinib/' | relative_url }}">Ponatinib</a></li>
+</ul>
+</div>
+
+## Related News (6)
+
+### [Single Test Could Replace a Battery of Genetic Tests for Leukemia | Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0R5N1cwdVZxcWRJNy04b2lUSk9BMXV6QnRhdjJEZDBNaDBzVG5UQ1piVU4yaVdHSTB0cDVOcGhVWE1CSThQWDVIVG9DUGRnVkRmWE5tSmJmUmZDbG5MaXRlSzduaTA1LTJ5b0U5TEkwZmxLRzg5eWZmQUgzdHdwdGVKeWpwUzhxOXNtNjhyQk9VY09Yb1JwMzQtdEhSM0Ez0gGgAUFVX3lxTFA3RHk3VzB1VnFxZEk3LThvaVRKT0ExdXpCdGF2MkRkME1oMHNUblRDWmJVTjJpV0dJMHRwNU5waFVYTUJJOFBYNUhUb0NQZGdWRGZYTm1KYmZSZkNsbkxpdGVLN25pMDUtMnlvRTlMSTBmbEtHODl5ZmZBSDN0d3B0ZUp5anBTOHE5c202OHJCT1VjT1hvUnAzNC10SFIzQTM?oc=5)
+
+2026-12-05
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0R5N1cwdVZxcWRJNy04b2lUSk9BMXV6QnRhdjJEZDBNaDBzVG5UQ1piVU4yaVdHSTB0cDVOcGhVWE1CSThQWDVIVG9DUGRnVkRmWE5tSmJmUmZDbG5MaXRlSzduaTA1LTJ5b0U5TEkwZmxLRzg5eWZmQUgzdHdwdGVKeWpwUzhxOXNtNjhyQk9VY09Yb1JwMzQtdEhSM0Ez0gGgAUFVX3lxTFA3RHk3VzB1VnFxZEk3LThvaVRKT0ExdXpCdGF2MkRkME1oMHNUblRDWmJVTjJpV0dJMHRwNU5waFVYTUJJOFBYNUhUb0NQZGdWRGZYTm1KYmZSZkNsbkxpdGVLN25pMDUtMnlvRTlMSTBmbEtHODl5ZmZBSDN0d3B0ZUp5anBTOHE5c202OHJCT1VjT1hvUnAzNC10SFIzQTM?oc=5)
+
+---
+
+### [Genome Sequencing Finds Missed Leukemia Mutations](https://news.google.com/rss/articles/CBMimgFBVV95cUxONFR2djFpeDRLWlBIWjlQUE1zVmJmb3I4MF8wMFRVZnpWbE1QRGx1Q00zaF9wLTNmVUJqdEFqUGpkbmYxbElLaTBhMGJiQ3ZYSVRCX2VRc25EUDB4b2NZNGY1V05nYVFRX3Bqc0VIN2lweF9wcjNDcENmOGstTUY2VXY1amRFSGpmZXBTQmQ3UHVKcUxXTVpnbFR3?oc=5)
+
+2026-12-04
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONFR2djFpeDRLWlBIWjlQUE1zVmJmb3I4MF8wMFRVZnpWbE1QRGx1Q00zaF9wLTNmVUJqdEFqUGpkbmYxbElLaTBhMGJiQ3ZYSVRCX2VRc25EUDB4b2NZNGY1V05nYVFRX3Bqc0VIN2lweF9wcjNDcENmOGstTUY2VXY1amRFSGpmZXBTQmQ3UHVKcUxXTVpnbFR3?oc=5)
+
+---
+
+### [Sellas Life Sciences: Two Leukemia Programs, One 24-Month Survival Median and a $172.5 Million War C - AD HOC NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWTZ5eG5OYjlXMmFEMTRNcXYyd29IRWtSOVdHT2lVYnBrVzNtcEdyVWxZQ2ZrUWpIdU9reXI1SWVDMkIyaHZRb3J2SUpDQzBadGJZZHVvRUdVQ1lMWXlXbklqNjlpd3NoVTVLSWlJSjVZczBvZXotRGVYVDFza1JTa08xLWNVUjd5dlJ2Rk9HNGUwQVlxNUgwNWFHY0NTMzhZSTV1bUxOS1FMZUxTS291X0Y2TlVpMTNsN1kwVUhseHR5MmY1a1dLczd0MXJJM0l6V2xnVmQwYk9kZFpLV1RGMFdpdGFWZHR1ZnlxaExzQWdHZm1RWWQ3Q2ZDcw?oc=5)
+
+2026-12-04
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWTZ5eG5OYjlXMmFEMTRNcXYyd29IRWtSOVdHT2lVYnBrVzNtcEdyVWxZQ2ZrUWpIdU9reXI1SWVDMkIyaHZRb3J2SUpDQzBadGJZZHVvRUdVQ1lMWXlXbklqNjlpd3NoVTVLSWlJSjVZczBvZXotRGVYVDFza1JTa08xLWNVUjd5dlJ2Rk9HNGUwQVlxNUgwNWFHY0NTMzhZSTV1bUxOS1FMZUxTS291X0Y2TlVpMTNsN1kwVUhseHR5MmY1a1dLczd0MXJJM0l6V2xnVmQwYk9kZFpLV1RGMFdpdGFWZHR1ZnlxaExzQWdHZm1RWWQ3Q2ZDcw?oc=5)
+
+---
+
+### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
+
+2026-12-04
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
+
+---
+
+### [Promote treatment from the beginning, a key challenge in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
+
+2026-12-04
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
+
+---
+
+### [SLS Stock Pops Big After Hours On Imminent Leukemia Trial Data Readout Optimism](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5)
+
+2026-12-04
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

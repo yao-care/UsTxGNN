@@ -3,9 +3,9 @@ layout: default
 title: "invasive bladder cancer (infiltrating bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about invasive bladder cancer (infiltrating bladder urothelial carcinoma). 1 articles, 2 related drugs."
+description: "Health news about invasive bladder cancer (infiltrating bladder urothelial carcinoma). 3 articles, 2 related drugs."
 permalink: /news/infiltrating-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # invasive bladder cancer (infiltrating bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about invasive bladder cancer (infiltrating bladder urothelial carcinoma)?">
-<strong>invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “invasive bladder cance
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [CG Oncology Reports Positive Phase 3 PIVOT-006 and CORE-008 Data for Cretostimogene in Non-Muscle Invasive Bladder Cancer - Quiver Quantitative](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcTVDNEZHRERSVXRIbWhzRF9seEJPRDlISHFfQkdzeDduVlRzZ2pVVWhCUmE5SE5HeUR6V05nY0hZaV9BUmppbnlGOFBOOUlzTWx5dTFURVdPV2ExMEVGVl9DNjhGcHNzei1KNjZacmhuZ1EtUUw4cXJRelFOcVNkcTBHQzNOS09vc3lIWW5YRlN5VkRVZXdiT0JZVWFfYy11VEdKbTlDSFFtck9GUkJ2VGNIZmFuX014a09IU2haWDYyTHJzMnBRR1dZbG5fZHlRWHZ3LWt2ZVNDeDl0ZGVZZ2tIYmpXUnpfOGc?oc=5)
+
+2026-12-04
+
+Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcTVDNEZHRERSVXRIbWhzRF9seEJPRDlISHFfQkdzeDduVlRzZ2pVVWhCUmE5SE5HeUR6V05nY0hZaV9BUmppbnlGOFBOOUlzTWx5dTFURVdPV2ExMEVGVl9DNjhGcHNzei1KNjZacmhuZ1EtUUw4cXJRelFOcVNkcTBHQzNOS09vc3lIWW5YRlN5VkRVZXdiT0JZVWFfYy11VEdKbTlDSFFtck9GUkJ2VGNIZmFuX014a09IU2haWDYyTHJzMnBRR1dZbG5fZHlRWHZ3LWt2ZVNDeDl0ZGVZZ2tIYmpXUnpfOGc?oc=5)
+
+---
 
 ### [Non-Muscle Invasive Bladder Cancer Market Size, Epidemiology,](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUhYX0htZlpkaUVUN0g1WGliM2puR0VRSEktVnk3SC1OZDZDd3Q1UHNEbmVEWldvMlRGd0tEaTJqY0ZLMGNCRjdwVE4zQUdxY2p1dC1sTzVsNFFsei1iZVI2OGdhazZJMjZYSVpZZHZBY3dIV2g1enRtX3A5Z1VnZ1RsU29YeFBsZ3drSmdnREtIa2J3UVlXR2huOA?oc=5)
 
 2026-12-04
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUhYX0htZlpkaUVUN0g1WGliM2puR0VRSEktVnk3SC1OZDZDd3Q1UHNEbmVEWldvMlRGd0tEaTJqY0ZLMGNCRjdwVE4zQUdxY2p1dC1sTzVsNFFsei1iZVI2OGdhazZJMjZYSVpZZHZBY3dIV2g1enRtX3A5Z1VnZ1RsU29YeFBsZ3drSmdnREtIa2J3UVlXR2huOA?oc=5)
+
+---
+
+### [Emerging bladder-sparing treatment approaches for muscle-invasive bladder cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRDhWNTRLSUI0VFZXTVdwVzNndktIeVJJZTBmYk1mMFREME9zSUFHT3N3VktKM2M0STVMMy1mbW5tbWZ6UXpGQVh4NW9DYTREeC03SlZoTEtZ?oc=5)
+
+2026-12-04
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRDhWNTRLSUI0VFZXTVdwVzNndktIeVJJZTBmYk1mMFREME9zSUFHT3N3VktKM2M0STVMMy1mbW5tbWZ6UXpGQVh4NW9DYTREeC03SlZoTEtZ?oc=5)
 
 ---
 

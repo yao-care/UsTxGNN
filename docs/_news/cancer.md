@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about oncology (cancer). 50 articles, 23 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # oncology (cancer) News
@@ -52,6 +52,22 @@ This page brings together the latest health news about “oncology” and lists 
 </div>
 
 ## Related News (50)
+
+### [WHO research agency says smoking cannabis probably causes cancer - NBC News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGdjdC05S0laNzdRWWJWaGcwMmVYRkxMNGJRZWhzbU5RNWhhRWZEQjdDWnhldjNCU0dQYkpqZW1sTjJEMjFiTnVCM0VzWVk4dmVud0JBaktSS2dqMlNQWk5iN2d3cWVEUjhvU2pKR0YtYmRic1V4WmlMQVhnZTdlSDJrYjQ5cFpWS201UmNSaFZEMk1Gdkw5Y1JNTUhyV29EZkxCV25USkQ3Rzk2ZTFGamxibVM5dk91NXYw?oc=5)
+
+2026-12-04
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGdjdC05S0laNzdRWWJWaGcwMmVYRkxMNGJRZWhzbU5RNWhhRWZEQjdDWnhldjNCU0dQYkpqZW1sTjJEMjFiTnVCM0VzWVk4dmVud0JBaktSS2dqMlNQWk5iN2d3cWVEUjhvU2pKR0YtYmRic1V4WmlMQVhnZTdlSDJrYjQ5cFpWS201UmNSaFZEMk1Gdkw5Y1JNTUhyV29EZkxCV25USkQ3Rzk2ZTFGamxibVM5dk91NXYw?oc=5)
+
+---
+
+### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+2026-12-04
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+---
 
 ### [Community Oncology Practices Expand Biomarker Testing in mBC, mNSCLC - Oncology Nursing News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzJXZ0c2UkM1dmlHVzJWdWZVNHctRnFvMTUzdFBQRk9fdmZTbGwzbGZmc3BIa3pVSjJqdWZxalNBc3NJU1lQZHB5ZE5nSXV5ZTNxMGFJeThfMDFWeUN4NW1ZcThrdmVOYmhzVG5wWm85QlM4cEdiSG4tRG1TVWdoUURUVWV3ZkRZOHduaTZWYkRmTnVXZVNzQjNOZzhhZGtPcEQxcWtR?oc=5)
 
@@ -114,6 +130,14 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUhYX0
 2026-12-04
 
 Source: [AllSci](https://news.google.com/rss/articles/CBMijAFBVV95cUxONHh3VnQtYmJtdm1LX2wyZkFFa21xaFUyZEFMd0JDUTdRSzlYZnFONmQzaXFzdWZoYWtYYmhwLUMxRFdUZzNIUmxvTDZoN25kbmdpRHY4WXlaVFhqa0tMMFRSbEZkcjlqaUdmZXROYlJXTkkwQkJwejhHc3p0YlVDY2M5QjU4dEFlaTBtUg?oc=5)
+
+---
+
+### [Deep learning for kidney cancer screening using non-contrast computed tomography](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUmN0VDNSY295U09IR0dQblJMamZQYVMybjdLT2MtcW9oclg4XzNqWWI5MFlYdmtLWnZRZUVTdWFISzJnWmN2WVBEb3FRLWtqLTVYWWtTaGEtanVtY1lN?oc=5)
+
+2026-12-04
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUmN0VDNSY295U09IR0dQblJMamZQYVMybjdLT2MtcW9oclg4XzNqWWI5MFlYdmtLWnZRZUVTdWFISzJnWmN2WVBEb3FRLWtqLTVYWWtTaGEtanVtY1lN?oc=5)
 
 ---
 
@@ -218,6 +242,14 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 2026-12-03
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2xabldQMVlwTVpWR2pIQ3g4d2gtNXlJQ01TdkpjWDR4NjcydTMxSVVjVzVhQTdBMk9DOS1zSEFHaGxKR2ZMMlNtZS0xbGk3X3dnbk54MHlRaEs0a0dCTFNNVVU3MzhUTU52MVpWdFJDUmNZNlFoYkxYZXAxeE5WaTVpSDRKV3JNSERWazNnaUY0OFNmVkhJcXBwdlpVUnNnYmVCVnBuaHBZMldwcXhob09KWQ?oc=5)
+
+---
+
+### [Single Mom, 47, Diagnosed With Stage 4 Pancreatic Cancer: ‘Not Ready to Give Up’](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVF95WUthR2xrc3FoYjV6R21ocDFnaUJrSUxvbzhrbWlDeTY4OFZJNWV6RmVDWWwzX2ZGbXNKTnlCZkt0YmRzVHhJY1l6ZG5pRUlvY3cxOVpBMDIxMzhTNk9NcDlDSW5VX2dCRUNSMDNScWJ2MWZFVEhDd2VwWkp5NG1Pcl9JU0JrMW1YZmhtOTc2Zw?oc=5)
+
+2026-12-03
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVF95WUthR2xrc3FoYjV6R21ocDFnaUJrSUxvbzhrbWlDeTY4OFZJNWV6RmVDWWwzX2ZGbXNKTnlCZkt0YmRzVHhJY1l6ZG5pRUlvY3cxOVpBMDIxMzhTNk9NcDlDSW5VX2dCRUNSMDNScWJ2MWZFVEhDd2VwWkp5NG1Pcl9JU0JrMW1YZmhtOTc2Zw?oc=5)
 
 ---
 
@@ -418,38 +450,6 @@ Source: [WKRN News 2](https://news.google.com/rss/articles/CBMid0FVX3lxTFBLTTlZe
 2026-12-01
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnJLTmRiRE81czhhcGRjOTlFTDFrQnR6TDEtN3JzMkMtMWE3QTduQ1J2bVhNOHhJLWYyeVpmLWJuVjBRZWZNZU05U243QWZ1TDlJQkMwWkxLYmlPOGRidk1kSWc5OW5jYmh0X2VncXA1OHlNZEthLXBORDFlNnZ2QzFSZ1dISmpjMnNYUWhpMnN6SHc1LU5fMnFjdjNsVXIxM01fTUZ30gGrAUFVX3lxTE42d2FUT215VjBPQW00dDJlbXkyaERQUU92TnI2Z3lyU1g4OV9ZblNxWmx2WTBXRG1GQUhZOHc5eDdpRDRMazg5WlhhWTBxOVdYaWNmaWVERDctWHJielBraGxUYmpjTkZXOXBJZGhCd2tJQnRZQXJzRUV2SFE4THQ2OUFoNVhGZWRnLURzVFJLQTdzUDBjRW9aYzlZQmRiQVZvMTh1Y1FXc3Q3VQ?oc=5)
-
----
-
-### [Researchers surprised by how strongly alcohol affects key cancer treatment](https://news.google.com/rss/articles/CBMimwFBVV95cUxONFhBV0lNdnV6azVubmt4N093cFRqLTZpWGVXNWdjTTFGOHdVX0R4TFVzTks2OWJ3dGhyaVJUSGZKaWZWOHI1T19sWkVXUlBiNER4ZTk1U2tHNnBFc1V5N0h5b1MwemVpRnFRaEZnXzVxZTdjVTNwbGstRS0xMENIaWRkbUNvOVhETWNuY21ua0tybHl1d3pFN1JBNA?oc=5)
-
-2026-12-01
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxONFhBV0lNdnV6azVubmt4N093cFRqLTZpWGVXNWdjTTFGOHdVX0R4TFVzTks2OWJ3dGhyaVJUSGZKaWZWOHI1T19sWkVXUlBiNER4ZTk1U2tHNnBFc1V5N0h5b1MwemVpRnFRaEZnXzVxZTdjVTNwbGstRS0xMENIaWRkbUNvOVhETWNuY21ua0tybHl1d3pFN1JBNA?oc=5)
-
----
-
-### [Scientists discover how Viagra may help stop cancer from spreading - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5oQ0lwVFIyS0gxQVBhRFd4RzR5U3JnS3FyQnhUSHZYVVM3UmVPWWVwdk5ycTFxNHN6UU95eHRVaEY2dG5Pd1ZIcGR0VTZTWlIxbks0NVlnalNOUDJYc2JzQmU2d28zUjFES19BOXR0dw?oc=5)
-
-2026-12-01
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5oQ0lwVFIyS0gxQVBhRFd4RzR5U3JnS3FyQnhUSHZYVVM3UmVPWWVwdk5ycTFxNHN6UU95eHRVaEY2dG5Pd1ZIcGR0VTZTWlIxbks0NVlnalNOUDJYc2JzQmU2d28zUjFES19BOXR0dw?oc=5)
-
----
-
-### [Half of all cancers linked to just two preventable habits - The Independent](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2p5QlM5cHpGMDZ4NlpUTjBseWZUMlZGc0h4OEV2OExnRVdWZDBiWVdyanQwajVvY0FtWDg4a3dXZ2Q5Vll6MWFrMVh0a2ZuWWZkeHpURWkteUhpUnlJdGt5bU1LY3ItS2tqRzJTbnQtY2Q4SzhZdjQxTDhTNnFoZ29UU2VGczhWek5DVWU2dVhIQ1FtMWdV?oc=5)
-
-2026-12-01
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2p5QlM5cHpGMDZ4NlpUTjBseWZUMlZGc0h4OEV2OExnRVdWZDBiWVdyanQwajVvY0FtWDg4a3dXZ2Q5Vll6MWFrMVh0a2ZuWWZkeHpURWkteUhpUnlJdGt5bU1LY3ItS2tqRzJTbnQtY2Q4SzhZdjQxTDhTNnFoZ29UU2VGczhWek5DVWU2dVhIQ1FtMWdV?oc=5)
-
----
-
-### [Heat-based TULSA procedure offers non-surgical alternative for prostate cancer](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWZFWHpkRU15U3RhV250VTNYZWV4SlBKRnJWWWxoY3Z3THNmbXJsb0tBdXF1cVJfb0E4cER0ZU5sdkNodms3Z2NIQmJpRVlyYzk2eDNpZkF2ZkF2VEhod2tZcUFBTzlYTTJWR1F5bFhDZDlyMVpmMTBQcUxySDFaeF9wQkFLNHFzVE53azVjb2hwNlJTMWZGYWlSc2p3WW1CZEtLbzFUWmdoRUh4TEVkVXE2bHlXY1HSAbwBQVVfeXFMUFpYNVlnY093X0VIYWg5TFRTVl9SdjQ5eXBxWl9oeDAwWUxuZEZtLXNlX21ILXFWY3gwYXRJUGJNQ1ktUG9UMThlTjZPOWVvWlM0ZF9KNDU3N0syblRtc29pLUxJMmZ5Ti1yR2xxT295VXVxQlo2VEFDSkF5cU5CRFNZUnp4bXdBTV8yVVp3c3JTVWk0d3FNYjAySm9XZEs4ajZRWUJxcWhYRlhrS3NLU2pBTHU0QlQyMVFaTEM?oc=5)
-
-2026-12-01
-
-Source: [WGN-TV](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWZFWHpkRU15U3RhV250VTNYZWV4SlBKRnJWWWxoY3Z3THNmbXJsb0tBdXF1cVJfb0E4cER0ZU5sdkNodms3Z2NIQmJpRVlyYzk2eDNpZkF2ZkF2VEhod2tZcUFBTzlYTTJWR1F5bFhDZDlyMVpmMTBQcUxySDFaeF9wQkFLNHFzVE53azVjb2hwNlJTMWZGYWlSc2p3WW1CZEtLbzFUWmdoRUh4TEVkVXE2bHlXY1HSAbwBQVVfeXFMUFpYNVlnY093X0VIYWg5TFRTVl9SdjQ5eXBxWl9oeDAwWUxuZEZtLXNlX21ILXFWY3gwYXRJUGJNQ1ktUG9UMThlTjZPOWVvWlM0ZF9KNDU3N0syblRtc29pLUxJMmZ5Ti1yR2xxT295VXVxQlo2VEFDSkF5cU5CRFNZUnp4bXdBTV8yVVp3c3JTVWk0d3FNYjAySm9XZEs4ajZRWUJxcWhYRlhrS3NLU2pBTHU0QlQyMVFaTEM?oc=5)
 
 ---
 

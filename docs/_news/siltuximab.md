@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>17 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (17)
+
+### ['I would do it again’: Montana rancher charged for removing traps that caught her dogs - The Missoulian](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTMwTWQwR3RVbS03RE5HOXF1X0RmWEIwRXRNY3lFZ0dGdTZKOTRIb3dZSWlKWGRWd3RsUjJLd0tZRjAtWTBvSk9ES3Q2LU56NkpKZ3pkLXQ4YWloTTBIZm1yb1NNSVRjY0FFSHVRc1d0YWFEVUJ3ZTFhaHNad0ZsM0tPNDlhVG1nSGxoNHE1N3NNSV9RZ1ZB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Missoulian](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTMwTWQwR3RVbS03RE5HOXF1X0RmWEIwRXRNY3lFZ0dGdTZKOTRIb3dZSWlKWGRWd3RsUjJLd0tZRjAtWTBvSk9ES3Q2LU56NkpKZ3pkLXQ4YWloTTBIZm1yb1NNSVRjY0FFSHVRc1d0YWFEVUJ3ZTFhaHNad0ZsM0tPNDlhVG1nSGxoNHE1N3NNSV9RZ1ZB?oc=5) · [The Independent Record](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOVYtaWNRNnRGZkFQbFl5OFRsWTN5T0RrekRING5vVFI3Tl9pLXZndWNqcEg2cTdSVTIzaVVVQm1EYUtzOVFkUHN3SG1zeU4tRmVxdFFZc1p1MW8yOUs5QkZxZ1JoQ014QjZUSnZhS1ExNHAyQzhkc3NmSFluT1BIU0xvdEVKRUxU?oc=5)
+
+---
+
+### [Foreclosure Bureaucracy Traps Pasco Neighborhood with Alleged Drug Den - Hernando Sun](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHZ5VG50Ykd6T3hSZTBybTFBQTZBNVJjQzFqSUhYNlZHRm1xS1dsY1FQUFJVUzFpcDVpTVJHSXNzdzM5djg0T216Qk9PN2M5RnZmT1RtWEhWWHZXY2l4c01SVlR5TEN6Y0JMeUxXcFQ1ODB3SHFPX3FDNHRsaWh3LW5hUmlzSWdla294QkpWclBDcGVnV0pRUDFHTUNPNGNYRkhsSTcyM2NkU0VVYlBR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Hernando Sun](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHZ5VG50Ykd6T3hSZTBybTFBQTZBNVJjQzFqSUhYNlZHRm1xS1dsY1FQUFJVUzFpcDVpTVJHSXNzdzM5djg0T216Qk9PN2M5RnZmT1RtWEhWWHZXY2l4c01SVlR5TEN6Y0JMeUxXcFQ1ODB3SHFPX3FDNHRsaWh3LW5hUmlzSWdla294QkpWclBDcGVnV0pRUDFHTUNPNGNYRkhsSTcyM2NkU0VVYlBR?oc=5)
+
+---
+
+### [Over 1.5 tons of waste retrieved as Bacolod deploys 72 trash traps - Panay News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM04zQk8wOElaWDE1am9HREQ4bm11c05JRnBzZnVHNVZORUVJV1pWWEprdmZBSGgwZW9SRXBoTHg2cXBhcVgwMjdaOXV5MjhNeVJENmlob2dNM2phZ2habmhkdjZVTG53QXh1REtESWdTdWEwM2hrMHM2WlJWLUNKbXNmSU81TkJ1TEhZYkZ2TmFoTW9ELXNvNg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Panay News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM04zQk8wOElaWDE1am9HREQ4bm11c05JRnBzZnVHNVZORUVJV1pWWEprdmZBSGgwZW9SRXBoTHg2cXBhcVgwMjdaOXV5MjhNeVJENmlob2dNM2phZ2habmhkdjZVTG53QXh1REtESWdTdWEwM2hrMHM2WlJWLUNKbXNmSU81TkJ1TEhZYkZ2TmFoTW9ELXNvNg?oc=5)
+
+---
+
+### [Avengers Doomsday unveils exclusive footage: Doom traps Thor on destroyed land, Watch - The Indian Express](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYVBHU3JyMWZUaDk2eTl6UklaelFsM3ZuOW9UdlJEN1dKcV9OYW9XOGFpRzNjclZUQ0ZUR2tWc0JuMFdZdEkzcU5lZ3JZSmQ5TGZ0dE43VHQ1bzFpUVlBN1phRkF5TkRaQ0FLbWNKbDlDOHh4aHpiOVJZSHRPV1FvaXFrcXJnU1UtOWRhVGI4UkFmVXdxem5uUFVYaTNUSHJrTDBFbEVYZXJnRDd6YkdVWnN6SFh0LUJwOU1GUFdGYWxRYmt1cE5BXy1HSG1qX2w0MjJGSi1peS1RRS14aDdhdlVFNWHSAesBQVVfeXFMUHZmcVFYZlhwZjNDNUJfWFlzcWtjR056UWc1eHpKUUhDNTk5bEJETlJ0enhtX2Mxbm9zd1FhSXRWR1JBWnE1dFZVRjlkaHlTc21NY2hsMDNSbVFLdklPTFJHVThUYmlJTUN0SUVLT2JVVHdfVG5fbU1CcG9GRVZhOUxxeS0xRGhKR1ROYnAybWRQb0puajRsX2N1RlZPc2IxZ2V5WE9kaFFJWG9nWFdEdl93QXBqSzByazBGeUMzQkNwaDlVdTlUcE5DbnJrZGZJeUx2bFdlaDBOMmZudUJjTDNMa2s3aS1NR200UQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYVBHU3JyMWZUaDk2eTl6UklaelFsM3ZuOW9UdlJEN1dKcV9OYW9XOGFpRzNjclZUQ0ZUR2tWc0JuMFdZdEkzcU5lZ3JZSmQ5TGZ0dE43VHQ1bzFpUVlBN1phRkF5TkRaQ0FLbWNKbDlDOHh4aHpiOVJZSHRPV1FvaXFrcXJnU1UtOWRhVGI4UkFmVXdxem5uUFVYaTNUSHJrTDBFbEVYZXJnRDd6YkdVWnN6SFh0LUJwOU1GUFdGYWxRYmt1cE5BXy1HSG1qX2w0MjJGSi1peS1RRS14aDdhdlVFNWHSAesBQVVfeXFMUHZmcVFYZlhwZjNDNUJfWFlzcWtjR056UWc1eHpKUUhDNTk5bEJETlJ0enhtX2Mxbm9zd1FhSXRWR1JBWnE1dFZVRjlkaHlTc21NY2hsMDNSbVFLdklPTFJHVThUYmlJTUN0SUVLT2JVVHdfVG5fbU1CcG9GRVZhOUxxeS0xRGhKR1ROYnAybWRQb0puajRsX2N1RlZPc2IxZ2V5WE9kaFFJWG9nWFdEdl93QXBqSzByazBGeUMzQkNwaDlVdTlUcE5DbnJrZGZJeUx2bFdlaDBOMmZudUJjTDNMa2s3aS1NR200UQ?oc=5)
+
+---
+
+### [Gaza’s Winter Rains Turn Tents Into Death Traps as Five-Year-Old Drowns - Clarion India](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1lIOEExWlI5LWt5aGVIYmRmNWF1dWlNTHRSMVA2M0FNQ20tcHNYTURsb3BTSTFncGZkQW02dVU5cDB4M2gwLVAyelRFcWU2U1E2Q0dPaGxSNS1ZM3pnQnNQUWdXckdBNHFxc0dJb250ZTZQXzZtWTAySm8zNnhxLWU3a1Q3ZWhrZjM1dU8wMWJsLWhGV2xQYUtYT0Q?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Clarion India](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1lIOEExWlI5LWt5aGVIYmRmNWF1dWlNTHRSMVA2M0FNQ20tcHNYTURsb3BTSTFncGZkQW02dVU5cDB4M2gwLVAyelRFcWU2U1E2Q0dPaGxSNS1ZM3pnQnNQUWdXckdBNHFxc0dJb250ZTZQXzZtWTAySm8zNnhxLWU3a1Q3ZWhrZjM1dU8wMWJsLWhGV2xQYUtYT0Q?oc=5)
+
+---
+
+### [In the EU, diplomats are being trained to spot spy traps following the Nvidia scandal — Politico](https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUxVdTh4bmtjS1ZVTW9tclg4aEJ6VkNudy1sQ3dxZDdMSENtMFlHMHhvLU1wVnMxeGk1QlNsZ3VGU2ZpUDdPb2RkVDBWVGJ2MWtKcm12SlRVQThXRW90Rnd3eDByNGhuVVlHVy1qRXdHNjc4UjBidkxwSlhZb093WGNRUzFValZKWm9yNWE4RW9QZGtCTnJVVGc5NnZBT1lYNlpOZ1hkMDN3WDVkTVh1ZV9EeU5hUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUxVdTh4bmtjS1ZVTW9tclg4aEJ6VkNudy1sQ3dxZDdMSENtMFlHMHhvLU1wVnMxeGk1QlNsZ3VGU2ZpUDdPb2RkVDBWVGJ2MWtKcm12SlRVQThXRW90Rnd3eDByNGhuVVlHVy1qRXdHNjc4UjBidkxwSlhZb093WGNRUzFValZKWm9yNWE4RW9QZGtCTnJVVGc5NnZBT1lYNlpOZ1hkMDN3WDVkTVh1ZV9EeU5hUQ?oc=5)
+
+---
+
+### [‘Virtual death traps’: Used car dealer jailed over ‘cynical’ campaign of customer fraud - Car Dealer Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUlnV0VGcl83bnM1dzU2V3IyLVlmSmdDdVhmZC02X1gxZ2JWUVRlbVJIV2ZlMzNzbTdNcV9VdmtLSVBIZHk2Umw0WlAxLV9zcWUyRzJTdzVLTE96TUpBNzdpUE9ZY0VUWm5GbVR5WWFEQnhkSUJGaUVLUW1ZSmFjYnlQd0pGQ1BaN0w2bHJUT3prcldicXh0cWhGUlNPWFBrQ0JrUmFYdWtBMXlqZ2twQzJpSFhCTTVRTjFiOEpB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Car Dealer Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUlnV0VGcl83bnM1dzU2V3IyLVlmSmdDdVhmZC02X1gxZ2JWUVRlbVJIV2ZlMzNzbTdNcV9VdmtLSVBIZHk2Umw0WlAxLV9zcWUyRzJTdzVLTE96TUpBNzdpUE9ZY0VUWm5GbVR5WWFEQnhkSUJGaUVLUW1ZSmFjYnlQd0pGQ1BaN0w2bHJUT3prcldicXh0cWhGUlNPWFBrQ0JrUmFYdWtBMXlqZ2twQzJpSFhCTTVRTjFiOEpB?oc=5)
+
+---
 
 ### [Bangladesh’s Economic Resilience: Four Building Blocks vs Four Adverse Traps - Daily Sun](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNU03Ujd5ZkNGbEtnTmNteDNNZkE3bnpYdnRkZ0ZUbUk3ZGFGWUVfSUJneEZRTmpYdzFOZnJRWUc2dXFsa0JlQ0lnTjJPVDlXeHc?oc=5)
 

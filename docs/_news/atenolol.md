@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Atenolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
 
 ### [Obesity, High Blood Pressure And Other Factors May Be Driving Heart Failure In Young Adults - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
 

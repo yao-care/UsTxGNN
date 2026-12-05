@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetic (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic (diabetes mellitus). 21 articles, 3 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 23 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# diabetic (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
-<strong>diabetic (diabetes mellitus)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetic” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “diabetic” and lists 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Type 2 Diabetes Linked to 53% Higher Alzheimer's Risk, Major Review Finds](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+
+2026-12-04
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+
+---
+
+### [Peanuts Linked to 11% Lower Risk of Type 2 Diabetes, Study Finds](https://news.google.com/rss/articles/CBMifEFVX3lxTE1MaDdGUlVMQUVnOWZzSUtuVzFzQzRHRHV3SnplRHlWOHpqaDctYTFpZWtZZHZGc2ZvT3hJNzFxZTJBa2xibGtrSE5yLW84eWpvcmpEMWdMUEtPNjU0T3JkV1Q3MkZ1aG40N3k3azIwd0YwS0IzN25tTkxpazE?oc=5)
+
+2026-12-03
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE1MaDdGUlVMQUVnOWZzSUtuVzFzQzRHRHV3SnplRHlWOHpqaDctYTFpZWtZZHZGc2ZvT3hJNzFxZTJBa2xibGtrSE5yLW84eWpvcmpEMWdMUEtPNjU0T3JkV1Q3MkZ1aG40N3k3azIwd0YwS0IzN25tTkxpazE?oc=5)
+
+---
 
 ### [New AI screening program brings diabetic eye exams to rural patients](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtOdkVYR0hpVC1pNlZUdWI5ZGRDODVjd0traEZ0TVFCSkxDNFAydTFOYlFtMldLdU1VYlI2R3I3X2xIQUlEWm1Nd1NzbFM3cnFwZkpkODZCYWhXUlMyeUZuMmY3bzlvcnI1NmQ0MXFDanVnVm01UEphUXVfMmJrTVJwMzA3OG56d2Z1QnNoRlZ0Y3VaNDFOaDlzd21GNWViT3pDd3Ezb05tLWJTemlJczNwQ0c3cG8?oc=5)
 

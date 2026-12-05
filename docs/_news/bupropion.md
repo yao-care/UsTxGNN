@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Bupropion News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Bupropion?">
-<strong>Bupropion</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Bupropion</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
 
 ### [Chinese brain cap boosts learning speed by 10% with painless electric currents - South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
 

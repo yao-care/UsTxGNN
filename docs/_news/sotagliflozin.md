@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Sotagliflozin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Sotagliflozin?">
-<strong>Sotagliflozin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Sotagliflozin</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 <p><a href="{{ '/drugs/sotagliflozin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Type 2 Diabetes Linked to 53% Higher Alzheimer's Risk, Major Review Finds](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+
+2026-12-04 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+
+---
+
+### [Peanuts Linked to 11% Lower Risk of Type 2 Diabetes, Study Finds](https://news.google.com/rss/articles/CBMifEFVX3lxTE1MaDdGUlVMQUVnOWZzSUtuVzFzQzRHRHV3SnplRHlWOHpqaDctYTFpZWtZZHZGc2ZvT3hJNzFxZTJBa2xibGtrSE5yLW84eWpvcmpEMWdMUEtPNjU0T3JkV1Q3MkZ1aG40N3k3azIwd0YwS0IzN25tTkxpazE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE1MaDdGUlVMQUVnOWZzSUtuVzFzQzRHRHV3SnplRHlWOHpqaDctYTFpZWtZZHZGc2ZvT3hJNzFxZTJBa2xibGtrSE5yLW84eWpvcmpEMWdMUEtPNjU0T3JkV1Q3MkZ1aG40N3k3azIwd0YwS0IzN25tTkxpazE?oc=5)
+
+---
 
 ### [New AI screening program brings diabetic eye exams to rural patients](https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtOdkVYR0hpVC1pNlZUdWI5ZGRDODVjd0traEZ0TVFCSkxDNFAydTFOYlFtMldLdU1VYlI2R3I3X2xIQUlEWm1Nd1NzbFM3cnFwZkpkODZCYWhXUlMyeUZuMmY3bzlvcnI1NmQ0MXFDanVnVm01UEphUXVfMmJrTVJwMzA3OG56d2Z1QnNoRlZ0Y3VaNDFOaDlzd21GNWViT3pDd3Ezb05tLWJTemlJczNwQ0c3cG8?oc=5)
 

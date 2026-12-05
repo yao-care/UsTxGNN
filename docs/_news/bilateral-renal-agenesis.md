@@ -3,9 +3,9 @@ layout: default
 title: "bilateral renal agenesis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bilateral renal agenesis. 1 articles, 2 related drugs."
+description: "Health news about bilateral renal agenesis. 2 articles, 2 related drugs."
 permalink: /news/bilateral-renal-agenesis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # bilateral renal agenesis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about bilateral renal agenesis?">
-<strong>bilateral renal agenesis</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>bilateral renal agenesis</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “bilateral renal agenes
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Antenatal Diagnosis of Sirenomelia Type VI Associated With Bilateral Renal Agenesis: A Case Report With Radiographic Confirmation](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU2tVaTVLeFY0WnB4QktKeTNMcUVPVjJ6NmFnd08tVG5ZeEs0bFpPSVlock05Q1pJdzRtaWd1MFRBUzZVLWJtSlBCczdOcUp4Vnp2X3dPUHQzb1FqQzVUT2xkU19pR2JrSENvYjZId1hCdXBMakRHVVBLcTZ6RDdSSGYwVFFEaEw5cE0yVm9zRVBnNVptazRGWEpYRUJJTDllX3pUemE4bV8xSVA1bnNISFAwcjBhdmxEVjFCMlhuTUxVYm9WQ1IxTWd5UjNxVjhnQ0EwTGNxU2dwOEhlanJLU3doZnpsOTR0ckhsbVdzYjlKUTQwMWRoajZzdw?oc=5)
 
 2026-11-30
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU2tVaTVLeFY0WnB4QktKeTNMcUVPVjJ6NmFnd08tVG5ZeEs0bFpPSVlock05Q1pJdzRtaWd1MFRBUzZVLWJtSlBCczdOcUp4Vnp2X3dPUHQzb1FqQzVUT2xkU19pR2JrSENvYjZId1hCdXBMakRHVVBLcTZ6RDdSSGYwVFFEaEw5cE0yVm9zRVBnNVptazRGWEpYRUJJTDllX3pUemE4bV8xSVA1bnNISFAwcjBhdmxEVjFCMlhuTUxVYm9WQ1IxTWd5UjNxVjhnQ0EwTGNxU2dwOEhlanJLU3doZnpsOTR0ckhsbVdzYjlKUTQwMWRoajZzdw?oc=5)
+
+---
+
+### [Antenatal Diagnosis of Sirenomelia Type VI Associated With Bilateral Renal Agenesis: A Case Report With Radiographic Confirmation](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
+
+2026-11-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
 
 ---
 

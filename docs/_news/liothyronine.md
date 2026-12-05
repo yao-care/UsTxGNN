@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Liothyronine. 9 predicted indications."
 permalink: /news/liothyronine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Liothyronine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Liothyronine?">
-<strong>Liothyronine</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Liothyronine</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Liothyronine with the latest
 <p><a href="{{ '/drugs/liothyronine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Antenatal Diagnosis of Sirenomelia Type VI Associated With Bilateral Renal Agenesis: A Case Report With Radiographic Confirmation](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU2tVaTVLeFY0WnB4QktKeTNMcUVPVjJ6NmFnd08tVG5ZeEs0bFpPSVlock05Q1pJdzRtaWd1MFRBUzZVLWJtSlBCczdOcUp4Vnp2X3dPUHQzb1FqQzVUT2xkU19pR2JrSENvYjZId1hCdXBMakRHVVBLcTZ6RDdSSGYwVFFEaEw5cE0yVm9zRVBnNVptazRGWEpYRUJJTDllX3pUemE4bV8xSVA1bnNISFAwcjBhdmxEVjFCMlhuTUxVYm9WQ1IxTWd5UjNxVjhnQ0EwTGNxU2dwOEhlanJLU3doZnpsOTR0ckhsbVdzYjlKUTQwMWRoajZzdw?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Liothyronine with the latest
 <span class="news-basis">Link: “bilateral renal agenesis” → predicted indication “bilateral renal agenesis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU2tVaTVLeFY0WnB4QktKeTNMcUVPVjJ6NmFnd08tVG5ZeEs0bFpPSVlock05Q1pJdzRtaWd1MFRBUzZVLWJtSlBCczdOcUp4Vnp2X3dPUHQzb1FqQzVUT2xkU19pR2JrSENvYjZId1hCdXBMakRHVVBLcTZ6RDdSSGYwVFFEaEw5cE0yVm9zRVBnNVptazRGWEpYRUJJTDllX3pUemE4bV8xSVA1bnNISFAwcjBhdmxEVjFCMlhuTUxVYm9WQ1IxTWd5UjNxVjhnQ0EwTGNxU2dwOEhlanJLU3doZnpsOTR0ckhsbVdzYjlKUTQwMWRoajZzdw?oc=5)
+
+---
+
+### [Antenatal Diagnosis of Sirenomelia Type VI Associated With Bilateral Renal Agenesis: A Case Report With Radiographic Confirmation](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">bilateral renal agenesis</span>
+
+<span class="news-basis">Link: “bilateral renal agenesis” → predicted indication “bilateral renal agenesis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
 
 ---
 

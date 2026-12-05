@@ -3,9 +3,9 @@ layout: default
 title: "flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about flu (influenza). 40 articles, 1 related drugs."
+description: "Health news about flu (influenza). 41 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about flu (influenza)?">
-<strong>flu (influenza)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>flu (influenza)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “flu” and lists the d
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Flu is rising fast across the country - NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElfTi1qUGZhYklPbUdiTVVZTTFEd2tGN0E3OGVmSVZUenFkS2lpbC02SmprTjdqX0sxSUxDSWRla1JVUzVGTTk2ekhtWFNLVW9ucjZLZTJydGwzWENUSnVhd2JCYUJCSnFaZjRrRnhYaVhQTmYxamFUTjJhdHMwM21MdTgxV00wR193?oc=5)
 
@@ -45,6 +45,14 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElf
 2026-11-30
 
 Source: [WPRI.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDBabmtvNVB4OXNVNUx4SUZKMWF0NUtoZFZkLW9VTE5OdUp3UVBFUTg2djlFb1lJdVlZMmNvOVFFVTZMNkdPdEs1aTFNTWUxdTA4clpBMDVMVXFnSV8yZDhlOGhTOUhEd3BFN2xSYzJwN2tEcnJfWWxldFQxeXhzNVoxMUpyYklMRFZmYjB5RmxIOEw0MDFERERFR3lwcDVOVkHSAacBQVVfeXFMUEVDVjJWZzBFOHBka0wweDFkcE1aSWk3RTVSdHZ2Z0JFZUxnZXoxOUk3dTZIaEt2RDRIc2hkRFZhbk92SlN4UW1ZSFpoSTRFbG5GSF9zVVBPejJ4QzZEVmttVWtEOVlxeXoyWHQ2VGE3VDJTTndvSGp3bklYU0ZvR2FrZGR1SG1oeDhqeTAzeWpUU2FTLXJOcnJpb3ktWnp3d2VjX0FWa2c?oc=5)
+
+---
+
+### [Weekly US Influenza Surveillance Report: Key Updates for Week 46, ending November 21, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kN3dYOEJ5aDRnOFFzdFFWQWhBX1NTa2diaW13WHZaamZxdVE5cDNPV2hMbkZFV3VOdGhYZ2w0elE4NFp3ZWVEWWNIekNRY2FGZWhGQ09qS2RoeFUzNW50dTFXbmxNZUNKVGc?oc=5)
+
+2026-11-30
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kN3dYOEJ5aDRnOFFzdFFWQWhBX1NTa2diaW13WHZaamZxdVE5cDNPV2hMbkZFV3VOdGhYZ2w0elE4NFp3ZWVEWWNIekNRY2FGZWhGQ09qS2RoeFUzNW50dTFXbmxNZUNKVGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [John B Sanfilippo & Son (JBSS)'s True Worth: A Complete Analysis of Its Market Value](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTh6c1lDem80LWNpeFZRc09sbDg1ajJkelZQS0UwVUxjTkRxVmR1Zzk4S3hpWmM5czhKdDVsZWRYS1FNbC1adHVPSzdTb1FfNVF3bnF1NVBhNGh4eDE1NUkxeWEzNllPSkNWRWx0Zm4zQ3l3NUFPdVNtOTZhOEVrbEt0ZVVEZW41WTYtQmZLOEhFNjFjVk9VQTN3cVZpRkt1ZVZPTFlJVWlnYjJOVlc3MC11OWpQRERW?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Sanfilippo</span>
+
+<span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTh6c1lDem80LWNpeFZRc09sbDg1ajJkelZQS0UwVUxjTkRxVmR1Zzk4S3hpWmM5czhKdDVsZWRYS1FNbC1adHVPSzdTb1FfNVF3bnF1NVBhNGh4eDE1NUkxeWEzNllPSkNWRWx0Zm4zQ3l3NUFPdVNtOTZhOEVrbEt0ZVVEZW41WTYtQmZLOEhFNjFjVk9VQTN3cVZpRkt1ZVZPTFlJVWlnYjJOVlc3MC11OWpQRERW?oc=5)
+
+---
 
 ### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
 

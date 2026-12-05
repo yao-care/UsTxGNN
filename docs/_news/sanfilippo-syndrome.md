@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "childhood dementia (sanfilippo syndrome) News"
+title: "Sanfilippo (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about childhood dementia (sanfilippo syndrome). 6 articles, 3 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 7 articles, 3 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# childhood dementia (sanfilippo syndrome) News
+# Sanfilippo (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
-<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “childhood dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Sanfilippo” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “childhood dementia” 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [John B Sanfilippo & Son (JBSS)'s True Worth: A Complete Analysis of Its Market Value](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTh6c1lDem80LWNpeFZRc09sbDg1ajJkelZQS0UwVUxjTkRxVmR1Zzk4S3hpWmM5czhKdDVsZWRYS1FNbC1adHVPSzdTb1FfNVF3bnF1NVBhNGh4eDE1NUkxeWEzNllPSkNWRWx0Zm4zQ3l3NUFPdVNtOTZhOEVrbEt0ZVVEZW41WTYtQmZLOEhFNjFjVk9VQTN3cVZpRkt1ZVZPTFlJVWlnYjJOVlc3MC11OWpQRERW?oc=5)
+
+2026-12-04
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTh6c1lDem80LWNpeFZRc09sbDg1ajJkelZQS0UwVUxjTkRxVmR1Zzk4S3hpWmM5czhKdDVsZWRYS1FNbC1adHVPSzdTb1FfNVF3bnF1NVBhNGh4eDE1NUkxeWEzNllPSkNWRWx0Zm4zQ3l3NUFPdVNtOTZhOEVrbEt0ZVVEZW41WTYtQmZLOEhFNjFjVk9VQTN3cVZpRkt1ZVZPTFlJVWlnYjJOVlc3MC11OWpQRERW?oc=5)
+
+---
 
 ### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
 

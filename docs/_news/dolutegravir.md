@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Dolutegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Dolutegravir?">
-<strong>Dolutegravir</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
+<strong>Dolutegravir</strong> currently has <strong>18 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 <p><a href="{{ '/drugs/dolutegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [World AIDS Day commemorated with Memorial Quilt - The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
+
+---
+
+### [AIDS battle being won but the deadline is upon us - Jamaica Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRldYb2ZDTTlrRjZqM3o3OE1zVGJWRTBTd2JlRU5VSHpsT0dsS1dKUU5Dc01Jb2o1eF8tTFFsMmR2SDlmOTB4bmRORlR2c2FkcjZkLU0tek4tXzh6RnUwNnRUc055cE9lNUZmYWdMNHUwb2s4S3BBbTJGOExubFl3OXFB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Jamaica Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRldYb2ZDTTlrRjZqM3o3OE1zVGJWRTBTd2JlRU5VSHpsT0dsS1dKUU5Dc01Jb2o1eF8tTFFsMmR2SDlmOTB4bmRORlR2c2FkcjZkLU0tek4tXzh6RnUwNnRUc055cE9lNUZmYWdMNHUwb2s4S3BBbTJGOExubFl3OXFB?oc=5)
+
+---
+
+### [MCB ‘Surakshit’ distt in HIV+ve, AIDS control - The Hitavada](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVBiOE1YT3ZPSk1sajdzVDl6QlBBNlJ0YlBiRGJsdnF4aDJoNjNjaGItN0hmY0pUTVBkUXNidHJqM09vazd0QlhhMG9QSnhtNElQX1BuTUFFT3pZRjhiRHF1ckFoNmItSzNnRlBmWTFVc2UxUmNpVlBUall1YmdKeVFxSV9zVjNuTVl6R09tbmRzOUxF?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Hitavada](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVBiOE1YT3ZPSk1sajdzVDl6QlBBNlJ0YlBiRGJsdnF4aDJoNjNjaGItN0hmY0pUTVBkUXNidHJqM09vazd0QlhhMG9QSnhtNElQX1BuTUFFT3pZRjhiRHF1ckFoNmItSzNnRlBmWTFVc2UxUmNpVlBUall1YmdKeVFxSV9zVjNuTVl6R09tbmRzOUxF?oc=5)
+
+---
+
+### [HIV and AIDS: What to know about testing, prevention, treatment and care](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
+
+---
 
 ### [HIV/AIDS Awareness Month: What to Know About Prevention, Testing, and Local Care - Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
 

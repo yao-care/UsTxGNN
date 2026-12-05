@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # dementia (alzheimer disease) News
@@ -32,6 +32,30 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
+### [5 Habits Neurologists Recommend to Keep Your Brain Sharp as You Age](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
+
+2026-12-04
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
+
+---
+
+### [Common Virus Linked to 44% Higher Odds of Alzheimer’s Disease, New Research Finds](https://news.google.com/rss/articles/CBMifkFVX3lxTE1tUzhmY0VpcndTbnRsWHN0YnRyeHR3eGhWaDdhM29VYUNNY080Q0R4ZllSVFhZWl9rb2ZyRFdhT3lXTHJYdGJsYjZkSTdPQ19ZX05FQlI4ZU1EUTNMYTNBWDI1SVk0SFpiaGJWWTB0ZDNIb19iUDZ1Z2d6dzhSUQ?oc=5)
+
+2026-12-04
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1tUzhmY0VpcndTbnRsWHN0YnRyeHR3eGhWaDdhM29VYUNNY080Q0R4ZllSVFhZWl9rb2ZyRFdhT3lXTHJYdGJsYjZkSTdPQ19ZX05FQlI4ZU1EUTNMYTNBWDI1SVk0SFpiaGJWWTB0ZDNIb19iUDZ1Z2d6dzhSUQ?oc=5)
+
+---
+
+### [Type 2 Diabetes Linked to 53% Higher Alzheimer's Risk, Major Review Finds](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+
+2026-12-04
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+
+---
+
 ### [The key to picking a new hobby that will benefit your brain - The Washington Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzd5RVkyZ2dzcEhVQVQ2V2ZiajduRW5rRWN1dG5pc01PQVd0VW0xd2o5dVN3Yy0yeFBBOUs4WnpDNjhnSTdXRjVCUjlJREJRX2tOSEMwSHlZMEJjZmF5eV9nTXVaMW1BT3Vvb3p0b3E0ZHAtbDRDYS11bnJWaG1QM09PZ0Y5ejhNT2RnYWtVRWV3am1abUkzSUdVQ2dBb09GVW9VRQ?oc=5)
 
 2026-12-03
@@ -40,19 +64,19 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMipAFBVV95c
 
 ---
 
-### [I’m a Hormone Expert. I Practice These 6 Habits Daily to Protect My Brain Health in Perimenopause](https://news.google.com/rss/articles/CBMiogFBVV95cUxNb28tckRlSDd3VnNkMFRLUmF6c1dBano5b3E3ZlVhYV9waGVKRTVsRFp6VEdSc3BPNVdOZGI4VnN5YzctRC1BZld2TGJLeHJtcDdBOFg1elFGMjBtdlhCRDdwbWk3ZkNkdW5yRFdheGZfcC1aeEFnZWxpaEhmbUxLaEp4WEtkbGNYV2lhakU0OUlFZDVZVmV1aWF6U0M3MEoza3c?oc=5)
-
-2026-12-03
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxNb28tckRlSDd3VnNkMFRLUmF6c1dBano5b3E3ZlVhYV9waGVKRTVsRFp6VEdSc3BPNVdOZGI4VnN5YzctRC1BZld2TGJLeHJtcDdBOFg1elFGMjBtdlhCRDdwbWk3ZkNkdW5yRFdheGZfcC1aeEFnZWxpaEhmbUxLaEp4WEtkbGNYV2lhakU0OUlFZDVZVmV1aWF6U0M3MEoza3c?oc=5)
-
----
-
 ### [Drinking A Few Cups Of This May Dramatically Lower Your Dementia Risk](https://news.google.com/rss/articles/CBMihgFBVV95cUxONndtTmp0WTk1blFtZFM3am1hd0hTNFNpOUF4TmI2OFMzbTgxVTFEUTBmWUR5SUdPX0NVVmY2TUN2d2pHZTNXRnZLNHFwa2c3YmRoSmM1eUYwSW5TMjF4LW1sMXE1bVRMdlNpQkg0M0hyN0dvUWFhSmFtM3NDazRBckhpMWF0UdIBiwFBVV95cUxNdC1oR0J1c2xXY2xyVFVOZ2k1UmZXUU1jcjk2QUZ2ZGtRUDFQam14SUxMcEtIQnRiemJnall3NVdjbFdDcWNvUzFMWkw3OTFnd0Fpdk90NmwzOF9QYnlhQzU2MXNIWDctUDhyU0ctTXlGa1JmY1dIdHhaVWl3RTJlak53ZXd2ekFuMm5Z?oc=5)
 
 2026-12-03
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMihgFBVV95cUxONndtTmp0WTk1blFtZFM3am1hd0hTNFNpOUF4TmI2OFMzbTgxVTFEUTBmWUR5SUdPX0NVVmY2TUN2d2pHZTNXRnZLNHFwa2c3YmRoSmM1eUYwSW5TMjF4LW1sMXE1bVRMdlNpQkg0M0hyN0dvUWFhSmFtM3NDazRBckhpMWF0UdIBiwFBVV95cUxNdC1oR0J1c2xXY2xyVFVOZ2k1UmZXUU1jcjk2QUZ2ZGtRUDFQam14SUxMcEtIQnRiemJnall3NVdjbFdDcWNvUzFMWkw3OTFnd0Fpdk90NmwzOF9QYnlhQzU2MXNIWDctUDhyU0ctTXlGa1JmY1dIdHhaVWl3RTJlak53ZXd2ekFuMm5Z?oc=5)
+
+---
+
+### [A Gift Guide for Everyone, No One, and Karen, Who Has Dementia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNERqMXFMUm4zOGJZTUloQy1GcTFqMU5PTmk0OGJhSGhEbVE1NFFZWkZ1ZEZMZlI5X2ExVmo2NDBhallHM3ZtQmlrWC1COUFHcTBnRHhiS1MxdWRacjZSSl9oYzNQdUxhdDVBSHRyV3pCbE5pTDJvLWUwOA?oc=5)
+
+2026-12-03
+
+Source: [Longreads](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNERqMXFMUm4zOGJZTUloQy1GcTFqMU5PTmk0OGJhSGhEbVE1NFFZWkZ1ZEZMZlI5X2ExVmo2NDBhallHM3ZtQmlrWC1COUFHcTBnRHhiS1MxdWRacjZSSl9oYzNQdUxhdDVBSHRyV3pCbE5pTDJvLWUwOA?oc=5)
 
 ---
 
@@ -72,11 +96,11 @@ Source: [Gizmodo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN
 
 ---
 
-### [5 Habits Neurologists Recommend for Long-Term Brain Health](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
+### ['My little girl, 3, has dementia and time is running out to save her' - The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
 
 2026-12-02
 
-Source: [Health.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
 
 ---
 
@@ -125,6 +149,14 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhD
 2026-11-30
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1ZFWkpmRFR6Z3BHRDUzcVZkRmliQXpOUUxGX3NDaDc4dm1oZVBmdHBDdktmTUhLZGlqcUZqVmg1ODlGV0l3aXFoS2h4QlYtTFFMYmJjakVaZlRYNlBPaUdOV2sxQ0tXdEhaX2JkR1d0Y0g3eWo2UkcwUVJRbUNydEpKOTRaWGxicUdTUEpCeFQwNjV6WXZSVk9URjdNSzVEOGZIMUwxTGrSAa4BQVVfeXFMT2hycDM4MzQxT2VubDRNdlI5Mml4dTFRNTRqbzlERkRLXzZMV0dLdXFXSkNhdk1uNFJsdGtpR01hQlJ4NkluM2EyNXlldWxlZjNTU25XcThBRWdFblp4a1BvUkZFa3NqLXpRenlwei1SX3RPU0pJdlNuajQyUFVjUVZKZDdrVWdXM1RkLWFiNDNWbzlqM0FaR29sLW5iMmZTbGhrVTdUbWFFSGxueWNR?oc=5)
+
+---
+
+### [A simple sleep hack could improve your health](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDSXF6VU5sUFROU2dZUXdXNVVlanhibWRVMHI2cWZxQUtuUUF4ZmxuNTNIRHpvbk9OY19WbFRTcjRXRkszVHpCSU10b0tTN1JQc3hFdzJybDFvSUZDbDFYRG9BWXZmSnN3dnc?oc=5)
+
+2026-11-30
+
+Source: [NPR](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDSXF6VU5sUFROU2dZUXdXNVVlanhibWRVMHI2cWZxQUtuUUF4ZmxuNTNIRHpvbk9OY19WbFRTcjRXRkszVHpCSU10b0tTN1JQc3hFdzJybDFvSUZDbDFYRG9BWXZmSnN3dnc?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9VYU
 2026-11-23
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1ZTZWw5ZzBJdXZneHNwNnpteDRTYXFmR08zWXN0MXdSa2pSb041cU1seF9malZmOTRfLW5oRXJHWGxGekVnTEdZY1k2SV9GLVRYLU9paGNKVC1Bem5RREVwaHZGbWpHNDA3UjV4aW9TTFN3QXg4dDFGZkpwN2ZGQzZhMWlLRXlRRHVPNzQ3VE1JWWVtWmhBNXRwYkFZbVo5amRr?oc=5)
-
----
-
-### [Type 2 diabetes linked to 53% higher Alzheimer’s risk, major review finds](https://news.google.com/rss/articles/CBMib0FVX3lxTFBTdUJZbmpGUVAtUVl5WGxVb0tzRVdWd1h3ZGEtaHA4Yzd5SVpRc05aY2lKVHpmVkdTd05OZzYxUHR3WFV2YndYVEFwX3ZQMllPS0ZsQTdxamdiSElXWm9MNUNCVkxkMW94ZVFWbDR1OA?oc=5)
-
-2026-11-22
-
-Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBTdUJZbmpGUVAtUVl5WGxVb0tzRVdWd1h3ZGEtaHA4Yzd5SVpRc05aY2lKVHpmVkdTd05OZzYxUHR3WFV2YndYVEFwX3ZQMllPS0ZsQTdxamdiSElXWm9MNUNCVkxkMW94ZVFWbDR1OA?oc=5)
-
----
-
-### [Two-step routine could help ward off Alzheimer’s disease: study - New York Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXdvY1dJVFd1Y2hGMm1YZVIwYmhMQVMwSVQwOGNrcFVzby1HRml2bi1LeEJnT2ZNd2FDV0J4SHRvR0RmQnNNWVpLVjFJMlBhY0tHSVoxMnlSaktWT1FyQXltMXVyaUltand2dFU3WFByMWFnVG1MYXNmVVRiSWZKRloxWHlzZ194ZUdGeEx3MF9OSE9LaEVkaw?oc=5)
-
-2026-11-22
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXdvY1dJVFd1Y2hGMm1YZVIwYmhMQVMwSVQwOGNrcFVzby1HRml2bi1LeEJnT2ZNd2FDV0J4SHRvR0RmQnNNWVpLVjFJMlBhY0tHSVoxMnlSaktWT1FyQXltMXVyaUltand2dFU3WFByMWFnVG1MYXNmVVRiSWZKRloxWHlzZ194ZUdGeEx3MF9OSE9LaEVkaw?oc=5)
-
----
-
-### [This simple habit is linked to a 33% lower risk of Alzheimer's](https://news.google.com/rss/articles/CBMib0FVX3lxTE9MSG1mMjQxOTgxVWYxSWZKakhvQUdNeHlRM0puV1d6S3ZvZnQzd2FXNElNZmpNNTM1Vm5pTjU3NFUyZno5R1lraWViTTgyX3VtemVNcGpBb2l6S3FOekNvV2l6SmQzV0xSWWJMUXhsZw?oc=5)
-
-2026-11-20
-
-Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9MSG1mMjQxOTgxVWYxSWZKakhvQUdNeHlRM0puV1d6S3ZvZnQzd2FXNElNZmpNNTM1Vm5pTjU3NFUyZno5R1lraWViTTgyX3VtemVNcGpBb2l6S3FOekNvV2l6SmQzV0xSWWJMUXhsZw?oc=5)
-
----
-
-### [Stem cells injected into brains of Alzheimer’s patients in world first - The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1lNTGI4X1Q4TDFaTGM2SllLV0VORjVpRjZtSjFIVmpRV2NIUG5GWk9xLThSVU9xU1RSb01UTDFXU2x4UVRIVWU2NkVBZlJkekVyYVB5OHZ6czRGZnJFS1pzVGVaT2RxbGkwN1Q2TVZEM0Y3NU1pTHlwTHVRN0hMN29rcXJhSThvdlFDRGdn?oc=5)
-
-2026-11-19
-
-Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1lNTGI4X1Q4TDFaTGM2SllLV0VORjVpRjZtSjFIVmpRV2NIUG5GWk9xLThSVU9xU1RSb01UTDFXU2x4UVRIVWU2NkVBZlJkekVyYVB5OHZ6czRGZnJFS1pzVGVaT2RxbGkwN1Q2TVZEM0Y3NU1pTHlwTHVRN0hMN29rcXJhSThvdlFDRGdn?oc=5)
 
 ---
 

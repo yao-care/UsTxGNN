@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Flu is rising fast across the country - NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElfTi1qUGZhYklPbUdiTVVZTTFEd2tGN0E3OGVmSVZUenFkS2lpbC02SmprTjdqX0sxSUxDSWRla1JVUzVGTTk2ekhtWFNLVW9ucjZLZTJydGwzWENUSnVhd2JCYUJCSnFaZjRrRnhYaVhQTmYxamFUTjJhdHMwM21MdTgxV00wR193?oc=5)
 
@@ -53,6 +53,16 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElf
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [WPRI.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDBabmtvNVB4OXNVNUx4SUZKMWF0NUtoZFZkLW9VTE5OdUp3UVBFUTg2djlFb1lJdVlZMmNvOVFFVTZMNkdPdEs1aTFNTWUxdTA4clpBMDVMVXFnSV8yZDhlOGhTOUhEd3BFN2xSYzJwN2tEcnJfWWxldFQxeXhzNVoxMUpyYklMRFZmYjB5RmxIOEw0MDFERERFR3lwcDVOVkHSAacBQVVfeXFMUEVDVjJWZzBFOHBka0wweDFkcE1aSWk3RTVSdHZ2Z0JFZUxnZXoxOUk3dTZIaEt2RDRIc2hkRFZhbk92SlN4UW1ZSFpoSTRFbG5GSF9zVVBPejJ4QzZEVmttVWtEOVlxeXoyWHQ2VGE3VDJTTndvSGp3bklYU0ZvR2FrZGR1SG1oeDhqeTAzeWpUU2FTLXJOcnJpb3ktWnp3d2VjX0FWa2c?oc=5)
+
+---
+
+### [Weekly US Influenza Surveillance Report: Key Updates for Week 46, ending November 21, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kN3dYOEJ5aDRnOFFzdFFWQWhBX1NTa2diaW13WHZaamZxdVE5cDNPV2hMbkZFV3VOdGhYZ2w0elE4NFp3ZWVEWWNIekNRY2FGZWhGQ09qS2RoeFUzNW50dTFXbmxNZUNKVGc?oc=5)
+
+2026-11-30 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kN3dYOEJ5aDRnOFFzdFFWQWhBX1NTa2diaW13WHZaamZxdVE5cDNPV2hMbkZFV3VOdGhYZ2w0elE4NFp3ZWVEWWNIekNRY2FGZWhGQ09qS2RoeFUzNW50dTFXbmxNZUNKVGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Ritonavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>21 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (21)
+
+### [World AIDS Day commemorated with Memorial Quilt - The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
+
+---
+
+### [AIDS battle being won but the deadline is upon us - Jamaica Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRldYb2ZDTTlrRjZqM3o3OE1zVGJWRTBTd2JlRU5VSHpsT0dsS1dKUU5Dc01Jb2o1eF8tTFFsMmR2SDlmOTB4bmRORlR2c2FkcjZkLU0tek4tXzh6RnUwNnRUc055cE9lNUZmYWdMNHUwb2s4S3BBbTJGOExubFl3OXFB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Jamaica Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRldYb2ZDTTlrRjZqM3o3OE1zVGJWRTBTd2JlRU5VSHpsT0dsS1dKUU5Dc01Jb2o1eF8tTFFsMmR2SDlmOTB4bmRORlR2c2FkcjZkLU0tek4tXzh6RnUwNnRUc055cE9lNUZmYWdMNHUwb2s4S3BBbTJGOExubFl3OXFB?oc=5)
+
+---
+
+### [MCB ‘Surakshit’ distt in HIV+ve, AIDS control - The Hitavada](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVBiOE1YT3ZPSk1sajdzVDl6QlBBNlJ0YlBiRGJsdnF4aDJoNjNjaGItN0hmY0pUTVBkUXNidHJqM09vazd0QlhhMG9QSnhtNElQX1BuTUFFT3pZRjhiRHF1ckFoNmItSzNnRlBmWTFVc2UxUmNpVlBUall1YmdKeVFxSV9zVjNuTVl6R09tbmRzOUxF?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Hitavada](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVBiOE1YT3ZPSk1sajdzVDl6QlBBNlJ0YlBiRGJsdnF4aDJoNjNjaGItN0hmY0pUTVBkUXNidHJqM09vazd0QlhhMG9QSnhtNElQX1BuTUFFT3pZRjhiRHF1ckFoNmItSzNnRlBmWTFVc2UxUmNpVlBUall1YmdKeVFxSV9zVjNuTVl6R09tbmRzOUxF?oc=5)
+
+---
+
+### [HIV and AIDS: What to know about testing, prevention, treatment and care](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
+
+---
 
 ### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
 

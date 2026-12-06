@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bacitracin. 10 predicted indications."
 permalink: /news/bacitracin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Bacitracin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Bacitracin?">
-<strong>Bacitracin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Bacitracin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bacitracin with the latest h
 <p><a href="{{ '/drugs/bacitracin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Antigenic sugars identified for Chagas disease - Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
+
+---
 
 ### [Dad, 36, dies days after he was prescribed antibiotics for 'swimmer's ear' despite ambulance visiting home twice - The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWRPdDNzMnFvUWNDM210eXRPR0pxXzh0NHpiUW81d0laajI2QXlQV2RfMnFwT0tiU0hxbnFTSlpMWGZhVHNNOFhRdlZtem1HSTFhOGJKR2dMSGUtWHJkaTZpaVpUd1hKZVBua09yT1QwNGsycWVhSGhOSHBIQmpXMnFxWTUzWUpnTkh6R2xkRQ?oc=5)
 

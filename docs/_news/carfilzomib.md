@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
 
 ### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
+
+---
+
+### [A man's routine eye exam revealed a rare disease. Doctors can't explain how he has perfect vision years later. - CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE55Q2xNc2tDbUlNVFZXTjc5OHVtWThPY3VJMDB2Q0djQW14aEQ5bDBUZGwycGYzaWZxX2prRnlvM0RpSmo1Tko1YXFQQmt2WG9kSkFfY1VwLU5PQ0lxOWVCTjB5M2Q4Mi10MW5fTUVJWTdnZmR4bXFTNjFKcw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE55Q2xNc2tDbUlNVFZXTjc5OHVtWThPY3VJMDB2Q0djQW14aEQ5bDBUZGwycGYzaWZxX2prRnlvM0RpSmo1Tko1YXFQQmt2WG9kSkFfY1VwLU5PQ0lxOWVCTjB5M2Q4Mi10MW5fTUVJWTdnZmR4bXFTNjFKcw?oc=5)
 
 ---
 
@@ -146,6 +156,16 @@ Source: [Vox](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KR
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnA0N3BEekFId3pRMjQ2R0ZXeUNzVEh1MzZjODkycXlXN2RPQm1ET0IxLTRZOXprTnZOTlpOOThoNkNDWnozQ1dIR3JmWERsZDR0UWVhYm9FRUVITEszUkVqcVZmeEdVSkZrS3NEWXUzSHlSSnp0clNUclBKbTEwQk1paGxGU25DR281OUp5TG1CTUozTDk0LWpTN0lDM2hvcGVR?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, November 30th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
+
+2026-11-30 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 8 articles, 4 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 9 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
 
@@ -103,6 +103,14 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5
 2026-12-04
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1JTa21CQTlURGNVRjdTMDNUb3htVnJEZ3ZoT2NEdExPM2lVM2RSLWs5MVZjeDMwZ0pmbnlJV2Y3V2M1OEZRcnozTFZnZmN4SU52bklGQ0UySW1xQWs5UFAxeFNPVk81Yms1aHpMak0zSTZyZUFjOGUyWGZsWXh3NElodFItbzZTWmZDN2VSTzQ4RXpsNDNuLXFnNXV0clE?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, November 30th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
+
+2026-11-30
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
 
 ---
 

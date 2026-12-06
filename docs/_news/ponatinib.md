@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ponatinib. 2 predicted indications."
 permalink: /news/ponatinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ponatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Ponatinib?">
-<strong>Ponatinib</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Ponatinib</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Ponatinib with the latest he
 <p><a href="{{ '/drugs/ponatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Single Test Could Replace a Battery of Genetic Tests for Leukemia | Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0R5N1cwdVZxcWRJNy04b2lUSk9BMXV6QnRhdjJEZDBNaDBzVG5UQ1piVU4yaVdHSTB0cDVOcGhVWE1CSThQWDVIVG9DUGRnVkRmWE5tSmJmUmZDbG5MaXRlSzduaTA1LTJ5b0U5TEkwZmxLRzg5eWZmQUgzdHdwdGVKeWpwUzhxOXNtNjhyQk9VY09Yb1JwMzQtdEhSM0Ez0gGgAUFVX3lxTFA3RHk3VzB1VnFxZEk3LThvaVRKT0ExdXpCdGF2MkRkME1oMHNUblRDWmJVTjJpV0dJMHRwNU5waFVYTUJJOFBYNUhUb0NQZGdWRGZYTm1KYmZSZkNsbkxpdGVLN25pMDUtMnlvRTlMSTBmbEtHODl5ZmZBSDN0d3B0ZUp5anBTOHE5c202OHJCT1VjT1hvUnAzNC10SFIzQTM?oc=5)
 
@@ -93,6 +93,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VW
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Stocktwits](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5)
+
+---
+
+### [Natalia Baran: ASH26 Workshop to Explore Mitochondria and Metabolism in Blood Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
 
 ---
 

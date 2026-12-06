@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # dementia (alzheimer disease) News
@@ -32,14 +32,6 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
-### [5 Habits Neurologists Recommend to Keep Your Brain Sharp as You Age](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
-
-2026-12-05
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
-
----
-
 ### [Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFAzZEJReWdXckIyTl80UWREc1VtQ2NfSm1ONllFcTVRVElOc2Y1V2pUaU9KT3c0Y0lsZjBWZ2Rhaktwd0RkMjhpT0dLbnZ5dWFGdFJpMTdHNTkxcjFQa2tRQnFtQW1zalpiRk01U3ZlMA?oc=5)
 
 2026-12-04
@@ -61,6 +53,14 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1tUzhmY0Vpc
 2026-12-04
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
+
+---
+
+### [5 Habits Neurologists Recommend to Keep Your Brain Sharp as You Age](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
+
+2026-12-04
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
 
 ---
 
@@ -157,6 +157,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdWxsVl9vMn
 2026-12-01
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhDMDA1MnZvLTVyUHlTUmpTYWJ6RVkwNXdjeU4ydTJWSldtSDRNdk93cnFSMk5TQTkxUjZmcW1iZGpTck1VblJ3eWhtbEw1b1d0UWtCSWZ0STdzMmRaZ3hSc2tHbDJUWVVoWjFoSzllWURmeHgxVmE4Tl9NbHZvczJUcjVTanZzY1lmek9GQlZVcGJiY3VaRTRJd2JvcHhuaTNQUXF2WGM?oc=5)
+
+---
+
+### [Type 2 diabetes linked to 53% higher Alzheimer's disease risk, review shows - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
+
+2026-11-30
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [The Seattle Times](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 2026-11-23
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DR0VGekl4azRaOEZURkFKN1RvT0pXdGdHUHhhRVQ0YXNHNWxqUm11Nm4talJFNmF1ZU9tckluZlVBZEtRSTktbEdJT3U2cXg1Zmw3d3RkOTczYXEwWGxr?oc=5)
-
----
-
-### [The red-flag waist size that puts you at risk of dementia - The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEF5N1JUeUVpZGdSRlpINGxBOGRudUpXVEVhd2tPYTRvR1BpZjFmVzVHQmR5MmhRZFh5V1Y3ZmR2Nlc2UjVrdEVtWHdMSjFSaFZ3WVNkTlBGWGFqeHpRRGF5Q2swU1Zkb0FaZlZicjFhMFJ1WjE0aU9yLVMxT1hhRUF3ZHFLcjM5S25sVmdnUWtKdw?oc=5)
-
-2026-11-23
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEF5N1JUeUVpZGdSRlpINGxBOGRudUpXVEVhd2tPYTRvR1BpZjFmVzVHQmR5MmhRZFh5V1Y3ZmR2Nlc2UjVrdEVtWHdMSjFSaFZ3WVNkTlBGWGFqeHpRRGF5Q2swU1Zkb0FaZlZicjFhMFJ1WjE0aU9yLVMxT1hhRUF3ZHFLcjM5S25sVmdnUWtKdw?oc=5)
 
 ---
 

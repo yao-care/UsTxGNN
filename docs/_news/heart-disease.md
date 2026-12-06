@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 18 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 19 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # cardiovascular disease (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [The 4 Biggest Early Warning Signs Before A Heart Attack](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXloVnVFeDU0OTBTYUwwUFlWSm5fd2JwbzNvbzN2TDNkRV90WmpXY010X21maXBTN3F6U3NWOHQ3MzZpenN2MjkzbEZjS3kxTGZZZmpoa2FPaXhYUHNYNlZIakRXZ3kwM1Y3X0ZyMDNUa1JYVHg0VFVhaEdnWGtBMkluM1JrbFVNaERXVHJEM3pta2hJRGs5TGpwQdIBoAFBVV95cUxNUmZESTBTb296em4tY0dvdGFzc2kwUXVTWHVVa0FyT0g4Ulp6QzlHWE5PR1B5X1Q0OXZBQm9LX29BT2FiVTdLX3Q1bWFjdDNiVU4yeEQ5dDJNc3lsdlZhNEY4VFAxTlBGdUlzMi0yVXg2OFM4SzAwVHF4TEV3dmVTZm14bFpaWW55bE5LLW8xRGpZbWU5MDlUaVpFcmtuZks4?oc=5)
+
+2026-12-05
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXloVnVFeDU0OTBTYUwwUFlWSm5fd2JwbzNvbzN2TDNkRV90WmpXY010X21maXBTN3F6U3NWOHQ3MzZpenN2MjkzbEZjS3kxTGZZZmpoa2FPaXhYUHNYNlZIakRXZ3kwM1Y3X0ZyMDNUa1JYVHg0VFVhaEdnWGtBMkluM1JrbFVNaERXVHJEM3pta2hJRGs5TGpwQdIBoAFBVV95cUxNUmZESTBTb296em4tY0dvdGFzc2kwUXVTWHVVa0FyT0g4Ulp6QzlHWE5PR1B5X1Q0OXZBQm9LX29BT2FiVTdLX3Q1bWFjdDNiVU4yeEQ5dDJNc3lsdlZhNEY4VFAxTlBGdUlzMi0yVXg2OFM4SzAwVHF4TEV3dmVTZm14bFpaWW55bE5LLW8xRGpZbWU5MDlUaVpFcmtuZks4?oc=5)
+
+---
 
 ### [3 things to know about ultraprocessed food](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01LaUVrLVhxYzBTaUtFQ0pVSDMzVmJSdnZiNV9GanE5U2VEZmVrRkFuaWYwN0ZsRXVBT05Dc3gwZnpaS29QQ3owd1dabzhzZFRBQkdTRi16U2t3MENSR1FITjQwVzJHUE9hcGZfODBZZXpVb3ZOTXFaY1B5U1Y?oc=5)
 

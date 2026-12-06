@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [First-Episode Optic Neuritis Often Signals Underlying Neurological Disease - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEpBTWdRSS1JWm5mcW5CWGdrOWN0ZnQ2OFh0NndaMXExZU1IZkcxSnpNMnNoYWxBTm81bG16c01lcG8zRnhLaGIzcFR6N0FIUUF4TUNPS1N1cUI2MExQN0xsYUlHcHdCOUR5ZWthcjE3eWpmYlo3Z0x6X3RnZS1tUDRfTEQxZWdQci1rX05IZUMxcDZCa0xMbk5GWjU?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
 
 Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEpBTWdRSS1JWm5mcW5CWGdrOWN0ZnQ2OFh0NndaMXExZU1IZkcxSnpNMnNoYWxBTm81bG16c01lcG8zRnhLaGIzcFR6N0FIUUF4TUNPS1N1cUI2MExQN0xsYUlHcHdCOUR5ZWthcjE3eWpmYlo3Z0x6X3RnZS1tUDRfTEQxZWdQci1rX05IZUMxcDZCa0xMbk5GWjU?oc=5)
+
+---
+
+### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
 
 ---
 

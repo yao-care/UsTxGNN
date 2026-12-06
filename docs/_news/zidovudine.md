@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zidovudine. 4 predicted indications."
 permalink: /news/zidovudine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Zidovudine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Zidovudine?">
-<strong>Zidovudine</strong> currently has <strong>19 news articles</strong>, with 4 predicted indications.
+<strong>Zidovudine</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Zidovudine with the latest h
 <p><a href="{{ '/drugs/zidovudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [World AIDS Day commemorated with Memorial Quilt - The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
 
@@ -145,6 +145,16 @@ Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5he
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
+
+---
+
+### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
 
 ---
 

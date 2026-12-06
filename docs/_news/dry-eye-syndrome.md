@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 1 articles, 9 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 2 articles, 9 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>2 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
+
+2026-12-02
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
+
+---
 
 ### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire UK](https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDVYNklMTktub01ickVhSHlET1VxVTFTNDhUNFd1TldLVU1UWEFMdTJKNFBYMVdBMDNhNjk1ZVJaLW1QVldyLU5hYUFhcnd4R3pucGlmV3RWRDhTMkFPVEljdU5Yam12dDRDV2pPczUyOHN0LTBldWk3ZzdJQmQyWldsYV9zSGxrbnp3bGs5VENrU19KMkJEQ3E0R29zWVNUODJjT2QtNlRBSF9iM3pBc3p2amhreWI3TFRGX2VlNFJKZ2gtczVORHBKUUhTM3B4aE9JMTltQkhMSmlIZGluWXF3ZzE4R0R1TkRXRTk5ZFc1eXJoZW9vZGVXUDBfRFh5ZjUzeTk3MzVydVRlanlvbXdPaXJGaEkwdXJKaGdESGZfdw?oc=5)
 

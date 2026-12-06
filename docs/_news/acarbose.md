@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Acarbose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Acarbose?">
-<strong>Acarbose</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Acarbose</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [A Common Form of Diabetes Is Linked to Significantly Higher Alzheimer's Risk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
 
@@ -90,6 +90,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
+
+---
+
+### [Type 2 diabetes linked to 53% higher Alzheimer's disease risk, review shows - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
+
+2026-11-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
 
 ---
 

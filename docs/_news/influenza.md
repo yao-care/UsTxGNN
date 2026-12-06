@@ -3,9 +3,9 @@ layout: default
 title: "flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about flu (influenza). 41 articles, 1 related drugs."
+description: "Health news about flu (influenza). 42 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about flu (influenza)?">
-<strong>flu (influenza)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>flu (influenza)</strong> currently has <strong>42 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “flu” and lists the d
 </ul>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Weekly US Influenza Surveillance Report: Key Updates for Week 47, ending November 28, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcmkyYWRpVkJjbWEtakxiaFYtdG10YTBzcXlXMF9YX2Fwa0Vwek1jOV95TFVOd3RXbTk3ZU9YOGw2ZVRGVVh1TkpCXzlwRTR1N0RyX0VoMy1qSzY1Sy15TklHSTRLTFVWX3c?oc=5)
+
+2026-12-04
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcmkyYWRpVkJjbWEtakxiaFYtdG10YTBzcXlXMF9YX2Fwa0Vwek1jOV95TFVOd3RXbTk3ZU9YOGw2ZVRGVVh1TkpCXzlwRTR1N0RyX0VoMy1qSzY1Sy15TklHSTRLTFVWX3c?oc=5)
+
+---
 
 ### [Flu is rising fast across the country - NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElfTi1qUGZhYklPbUdiTVVZTTFEd2tGN0E3OGVmSVZUenFkS2lpbC02SmprTjdqX0sxSUxDSWRla1JVUzVGTTk2ekhtWFNLVW9ucjZLZTJydGwzWENUSnVhd2JCYUJCSnFaZjRrRnhYaVhQTmYxamFUTjJhdHMwM21MdTgxV00wR193?oc=5)
 

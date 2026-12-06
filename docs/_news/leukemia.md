@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "leukemia News"
+title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leukemia. 6 articles, 6 related drugs."
+description: "Health news about blood cancer (leukemia). 7 articles, 6 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# leukemia News
+# blood cancer (leukemia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about leukemia?">
-<strong>leukemia</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
+<strong>blood cancer (leukemia)</strong> currently has <strong>7 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “leukemia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “blood cancer” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “leukemia” and lists 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Single Test Could Replace a Battery of Genetic Tests for Leukemia | Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0R5N1cwdVZxcWRJNy04b2lUSk9BMXV6QnRhdjJEZDBNaDBzVG5UQ1piVU4yaVdHSTB0cDVOcGhVWE1CSThQWDVIVG9DUGRnVkRmWE5tSmJmUmZDbG5MaXRlSzduaTA1LTJ5b0U5TEkwZmxLRzg5eWZmQUgzdHdwdGVKeWpwUzhxOXNtNjhyQk9VY09Yb1JwMzQtdEhSM0Ez0gGgAUFVX3lxTFA3RHk3VzB1VnFxZEk3LThvaVRKT0ExdXpCdGF2MkRkME1oMHNUblRDWmJVTjJpV0dJMHRwNU5waFVYTUJJOFBYNUhUb0NQZGdWRGZYTm1KYmZSZkNsbkxpdGVLN25pMDUtMnlvRTlMSTBmbEtHODl5ZmZBSDN0d3B0ZUp5anBTOHE5c202OHJCT1VjT1hvUnAzNC10SFIzQTM?oc=5)
 
@@ -82,6 +82,14 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VW
 2026-12-04
 
 Source: [Stocktwits](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5)
+
+---
+
+### [Natalia Baran: ASH26 Workshop to Explore Mitochondria and Metabolism in Blood Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
+
+2026-11-30
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
 
 ---
 

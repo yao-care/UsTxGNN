@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benralizumab. 5 predicted indications."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Benralizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Benralizumab?">
-<strong>Benralizumab</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Benralizumab</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Benralizumab with the latest
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
 
@@ -56,6 +56,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QW
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
+
+---
+
+### [Pneumonia prevention starts closer to home - Philstar Life](https://news.google.com/rss/articles/CBMiggFBVV95cUxNeUpmN1N5b1N3V3hSeHlJLUhMQ2I1blpBUWdvM1JjZElmNnp0dnQ2dXhJTjY5QkUwMTNLWUFCQ2RxTlM2bkNlenEzbWZEOXFELXgtbFVqVEw4NHVZT2ZYUGJteUtJRVBjcl9XZndsMW84LVZxeXFJb2dQbXVKei1CcHhn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Philstar Life](https://news.google.com/rss/articles/CBMiggFBVV95cUxNeUpmN1N5b1N3V3hSeHlJLUhMQ2I1blpBUWdvM1JjZElmNnp0dnQ2dXhJTjY5QkUwMTNLWUFCQ2RxTlM2bkNlenEzbWZEOXFELXgtbFVqVEw4NHVZT2ZYUGJteUtJRVBjcl9XZndsMW84LVZxeXFJb2dQbXVKei1CcHhn?oc=5)
 
 ---
 

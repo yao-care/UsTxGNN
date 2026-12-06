@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ziconotide?">
-<strong>Ziconotide</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Ziconotide</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,21 +35,21 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <li>open-angle glaucoma</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>primary hereditary glaucoma</li>
-<li>preeclampsia</li>
+<li class="indication-matched">preeclampsia<span class="indication-tag">📰 preeclampsia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (36)
 
-### [FDA issues vision loss warning on GLP-1 medication: HealthLink](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5)
+### [Candace Cameron Bure’s Daughter Natasha Candidly Details ‘Super Difficult’ Postpartum Preeclampsia Diagnosis](https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJUNEk1UmJhb3IxdmQwUVZhc055dzhyTjVDZ0lOUTFQY0tvc1dOeFBkb0VrOE0tQlVvVkFIcDBKNEhmZ2dVV0Z2a3VLdGk5U2tFSVFVV21zRjU4UTRRU2k5OXFtQnhESWdFVlJldTZLOEU1YlNZT0tYSWg4MkNrdG1uQWxYT2dxbEdJUWtjN0hPOG9XY3AzM2syODZUSVZkSEhscU81YjltT09PWHZEQkRSX0tQQlAyYU5Fdlo2SEtnQVpMMUFtT1pINnc?oc=5)
 
-2026-12-05 <span class="news-indication-tag">obesity</span>
+2026-12-04 <span class="news-indication-tag">preeclampsia</span>
 
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 
-Source: [KING5.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5)
+Source: [People.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJUNEk1UmJhb3IxdmQwUVZhc055dzhyTjVDZ0lOUTFQY0tvc1dOeFBkb0VrOE0tQlVvVkFIcDBKNEhmZ2dVV0Z2a3VLdGk5U2tFSVFVV21zRjU4UTRRU2k5OXFtQnhESWdFVlJldTZLOEU1YlNZT0tYSWg4MkNrdG1uQWxYT2dxbEdJUWtjN0hPOG9XY3AzM2syODZUSVZkSEhscU81YjltT09PWHZEQkRSX0tQQlAyYU5Fdlo2SEtnQVpMMUFtT1pINnc?oc=5)
 
 ---
 
@@ -60,6 +60,16 @@ Source: [KING5.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1SWDhOa2RXNGlrT3AxRFEyNFBkMllmbEctVE9XTWV6UU5hQWg4cHJIMkhTSjRfZ3JlYjVIUndFc2JEd3NNRkxEUEVtMHVJQ3Jrck45aEI3d1RXUmZDVUxUbTVfbXRhX2hRVjVWR1FRYTIydFViUDd3TWhlYjZuZDg4UmdDVmt2bS1VYlMxVVI?oc=5)
+
+---
+
+### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 
 ---
 
@@ -150,6 +160,16 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ?oc=5)
+
+---
+
+### [Preeclampsia Foundation backs Pine Bluff Promise Walk to boost maternal health awareness](https://news.google.com/rss/articles/CBMijwJBVV95cUxOakxIZzljZGpjOXREN2tHaWFFZGZqUTZQdWtaTDRFYVoxZ0pLOUpHQnlaYjdTVjNXVGZicmdfS184REh1MWU5TFVZd0NwNzAwQkFZNWZSZFppVFRPcVlVMTB4RmU5T2VyX0hlNWhPQlVkc3VtdUI0VnRHVGFWdHBUQ3NKc1Q1RGhUc0J0OTFPZzdKNXZPcUowd3NQcjBwa2lGbHFmYXdfUzlCRElYSkhFRmlIYjFPN2Z2VG9tdC1DaTg4cnNJbmV0UG0yaDUyZ3hEY3JCM0taelNnZGRZU01kUmFxZDZnM09lM2pzV25xVkNueERyQmRteXR1U2ljQjBMSVNJS3pKd0RlZURaNWUw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [KATV](https://news.google.com/rss/articles/CBMijwJBVV95cUxOakxIZzljZGpjOXREN2tHaWFFZGZqUTZQdWtaTDRFYVoxZ0pLOUpHQnlaYjdTVjNXVGZicmdfS184REh1MWU5TFVZd0NwNzAwQkFZNWZSZFppVFRPcVlVMTB4RmU5T2VyX0hlNWhPQlVkc3VtdUI0VnRHVGFWdHBUQ3NKc1Q1RGhUc0J0OTFPZzdKNXZPcUowd3NQcjBwa2lGbHFmYXdfUzlCRElYSkhFRmlIYjFPN2Z2VG9tdC1DaTg4cnNJbmV0UG0yaDUyZ3hEY3JCM0taelNnZGRZU01kUmFxZDZnM09lM2pzV25xVkNueERyQmRteXR1U2ljQjBMSVNJS3pKd0RlZURaNWUw?oc=5)
 
 ---
 

@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 
 ## Related News (50)
 
+### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+---
+
 ### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
 
 2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
@@ -130,7 +140,7 @@ Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi6gFBVV95c
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cancer</span>
+2026-12-04 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
@@ -525,16 +535,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVV
 <span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRlBpRl9XNldzRENUOF8taGN2d042aHFKSWVsSEJLR3R5ZFpzYzRveXpjWDByS3FxWDhjT3hfU1h2bXFSVFNGM044Z0kyMl9NVnpVU1Z3cTZPdTJVZ21ROXkweTRKNm1HelliTHFBcDVJSnRjaEZlUm9pQm5WdTlOLUk3ckJjOE1kRmpJV01mOXFvLW9TY1F0azVoVUdIckxKMlFmSHY0VE5ZR2FDRlhuY250aTRzYjhvczZUenM2dldreXF2?oc=5)
-
----
-
-### [Mercy celebrates the opening of its first oncology location in Northwest Arkansas - Northwest Arkansas Democrat](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWVGUGNWR0ZFNUd2M0FiUHYtQlVoWTRkd2toWkp2SHpseFF5YXRSNkQzVnlLRGlUck4taUdUdmx4UWljOEZ3ZUJRVkZ3WEdON2xVbE9MNEtQbm9CWmtFRERCT1BfNk5DTXR6di1wZ1M0OFlraURkVjR3UHJIV2pBNzV5eXVjQTMtNE5LRVRn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Northwest Arkansas Democrat-Gazette](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWVGUGNWR0ZFNUd2M0FiUHYtQlVoWTRkd2toWkp2SHpseFF5YXRSNkQzVnlLRGlUck4taUdUdmx4UWljOEZ3ZUJRVkZ3WEdON2xVbE9MNEtQbm9CWmtFRERCT1BfNk5DTXR6di1wZ1M0OFlraURkVjR3UHJIV2pBNzV5eXVjQTMtNE5LRVRn?oc=5)
 
 ---
 

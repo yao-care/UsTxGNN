@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Rifapentine?">
-<strong>Rifapentine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Rifapentine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 <p><a href="{{ '/drugs/rifapentine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQW
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
+
+---
+
+### [Tremfya: Psoriatic Arthritis Back Pain Eased in New Trial](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLURHdHlZa1RuT3o0cUlqMENkUzE3VExocHc4dFMtbUJTTnlyOV9fNTJsMDNEQkc3U2dyMHE2Z2JrNkM3bUtlT1lzQUpFUGRScFhIclFFYUU5RWdzZjdYZkhtU3ZWai1GaVVyZ01VU0hkSWk1bHVzWUVQbUZfVmx6WkNGLXYwTEk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLURHdHlZa1RuT3o0cUlqMENkUzE3VExocHc4dFMtbUJTTnlyOV9fNTJsMDNEQkc3U2dyMHE2Z2JrNkM3bUtlT1lzQUpFUGRScFhIclFFYUU5RWdzZjdYZkhtU3ZWai1GaVVyZ01VU0hkSWk1bHVzWUVQbUZfVmx6WkNGLXYwTEk?oc=5)
 
 ---
 

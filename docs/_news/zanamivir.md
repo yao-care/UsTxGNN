@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>42 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>44 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,14 +27,24 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
-<li>pyelonephritis</li>
+<li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
 <li>disorder of tyrosine metabolism</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (44)
+
+### [Iran’s influenza outbreak could be deadlier this winter as US siege bites - Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblhISlZMVjRWWGI0WXRpVmU3ZHVGZ2VoYWROQnkyaGVLbGdYQXNISzhyRUVvcTZmYUhjeGxkSmV2WlIyOVNPdXg5T0w5U2ZoeHNraWMxMXZ3TlBxMHB3SWo5SC0xbmpEUDVfeDAxUVdCV1kxSDJ0dEgxQXR2TGlZN2w1ZktyZXdVM3lham45OTBDV2RCUFRidnNSWGNDU1dfa053dHdvZjFLa3lLZnFodHM3SXA3TVXSAbwBQVVfeXFMTjZXS0VWVnlkWjF1aEJvRDdwN2FVcHc0MnI5VlJJb1U4a1lVeHR2TW8waTRudWVsZ0YwNTRlbWZ4X0QxMkF4b1Y4cjRsYnVfUlRCYnRnS193djNhVXdyblQ5aUh5UlNCSHRkb0ZtUjVzenVRdkp2YTlrT1k4cnEtZWczTkFIYUJVQVY3alUwdGRjU0RDMkdKUWcxd3BRT3I5V3hVREVyQzJlQjlhTDdqdjg1OHhHNDZrWi1GbGo?oc=5)
+
+2026-12-05 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxQblhISlZMVjRWWGI0WXRpVmU3ZHVGZ2VoYWROQnkyaGVLbGdYQXNISzhyRUVvcTZmYUhjeGxkSmV2WlIyOVNPdXg5T0w5U2ZoeHNraWMxMXZ3TlBxMHB3SWo5SC0xbmpEUDVfeDAxUVdCV1kxSDJ0dEgxQXR2TGlZN2w1ZktyZXdVM3lham45OTBDV2RCUFRidnNSWGNDU1dfa053dHdvZjFLa3lLZnFodHM3SXA3TVXSAbwBQVVfeXFMTjZXS0VWVnlkWjF1aEJvRDdwN2FVcHc0MnI5VlJJb1U4a1lVeHR2TW8waTRudWVsZ0YwNTRlbWZ4X0QxMkF4b1Y4cjRsYnVfUlRCYnRnS193djNhVXdyblQ5aUh5UlNCSHRkb0ZtUjVzenVRdkp2YTlrT1k4cnEtZWczTkFIYUJVQVY3alUwdGRjU0RDMkdKUWcxd3BRT3I5V3hVREVyQzJlQjlhTDdqdjg1OHhHNDZrWi1GbGo?oc=5)
+
+---
 
 ### [Weekly US Influenza Surveillance Report: Key Updates for Week 47, ending November 28, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcmkyYWRpVkJjbWEtakxiaFYtdG10YTBzcXlXMF9YX2Fwa0Vwek1jOV95TFVOd3RXbTk3ZU9YOGw2ZVRGVVh1TkpCXzlwRTR1N0RyX0VoMy1qSzY1Sy15TklHSTRLTFVWX3c?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <span class="news-basis">Link: “influenza” → original (approved) indication</span>
 
 Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcmkyYWRpVkJjbWEtakxiaFYtdG10YTBzcXlXMF9YX2Fwa0Vwek1jOV95TFVOd3RXbTk3ZU9YOGw2ZVRGVVh1TkpCXzlwRTR1N0RyX0VoMy1qSzY1Sy15TklHSTRLTFVWX3c?oc=5)
+
+---
+
+### [Meta-Analysis Finds Limited Support for Several Pyelonephritis Imaging Criteria](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">pyelonephritis</span>
+
+<span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
 
 ---
 

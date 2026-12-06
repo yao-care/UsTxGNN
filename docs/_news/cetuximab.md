@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <li>thyroglossal duct cyst</li>
 <li>cystic neoplasm</li>
 <li>epiglottis neoplasm</li>
-<li>pre-malignant neoplasm</li>
+<li class="indication-matched">pre-malignant neoplasm<span class="indication-tag">📰 precancerous growth</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <span class="news-basis">Link: “cetuximab” → the news mentions this drug; “colorectal cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
+
+---
+
+### [Poppin' Hyun Joon Looks Much Thinner, Credits Wife for Catching Precancerous Growth](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dxVjlzQldzdi03cVVzQ3pyWG5EUFd2aF9FMEFFeHMwNVhyZFNRTWI0SzlwZW1wcmpTVWQtM1h4ZjBndGVZZE1IUGtnekJmVXIxSXd3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">precancerous growth</span>
+
+<span class="news-basis">Link: “precancerous growth” → predicted indication “pre-malignant neoplasm” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dxVjlzQldzdi03cVVzQ3pyWG5EUFd2aF9FMEFFeHMwNVhyZFNRTWI0SzlwZW1wcmpTVWQtM1h4ZjBndGVZZE1IUGtnekJmVXIxSXd3?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 34 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 33 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>34 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>33 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,15 +32,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (34)
-
-### [FDA issues vision loss warning on GLP-1 medication: HealthLink](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5)
-
-2026-12-05
-
-Source: [KING5.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5)
-
----
+## Related News (33)
 
 ### [I’m a doctor — how to prevent going blind on a GLP-1 - New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1SWDhOa2RXNGlrT3AxRFEyNFBkMllmbEctVE9XTWV6UU5hQWg4cHJIMkhTSjRfZ3JlYjVIUndFc2JEd3NNRkxEUEVtMHVJQ3Jrck45aEI3d1RXUmZDVUxUbTVfbXRhX2hRVjVWR1FRYTIydFViUDd3TWhlYjZuZDg4UmdDVmt2bS1VYlMxVVI?oc=5)
 

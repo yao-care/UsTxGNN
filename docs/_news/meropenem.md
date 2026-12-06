@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Cefepime-Zidebactam Evidences Advantage over Meropenem for Complicated UTI - Contagion Live](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2ttUEV4SVJKeDZJRzFlWWgyTW12SV8yZDdoUUVwdEVUX3BXY1ZaNnZJdExHb3pUeWJtNWdLalVBWkpkREN5elh5YzN5MldsRzVhRE9ETlk2aHBBbW1wQk9nLVc5Xy16MnNtR01KTXhsN0Fxel9jYmZmZmhXdDVBSTBXLUNtTEtVM0NoQWxLcklnZVotSGVPRGhOdFZTeXBpWHY3cGhSREF6aHNHTlE?oc=5)
+
+2026-12-04 <span class="news-drug-tag">Meropenem</span>
+
+<span class="news-basis">Link: “meropenem” → the news mentions this drug</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2ttUEV4SVJKeDZJRzFlWWgyTW12SV8yZDdoUUVwdEVUX3BXY1ZaNnZJdExHb3pUeWJtNWdLalVBWkpkREN5elh5YzN5MldsRzVhRE9ETlk2aHBBbW1wQk9nLVc5Xy16MnNtR01KTXhsN0Fxel9jYmZmZmhXdDVBSTBXLUNtTEtVM0NoQWxLcklnZVotSGVPRGhOdFZTeXBpWHY3cGhSREF6aHNHTlE?oc=5)
+
+---
 
 ### [Lyme Disease Rewrites The Body's Immune Response, New Evidence in Mice Suggests](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM3Q1lDSVhPd2xGUlZtZlh2b1JzSjhOMHUtUG5pU3VBdHB1TUVvZkpkc2FoU000Nk9WS3BJOTJ0YURiR2JSU3BxbDRaM3Q0SzZXcEgtVEJ6aFRDV3VRLTdTSDFPcmh0bG9QSzRwQTY2dkgtbXEwZTBndFhzUklaNFVBLWNwWC12SGY2TWZzV3ZIaW1ra2dGZ25nRzF4T21Ib2xmZDVOdlN2Mmk1M0JMU1RybXZQQQ?oc=5)
 

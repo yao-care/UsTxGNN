@@ -3,9 +3,9 @@ layout: default
 title: "stroke News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stroke. 16 articles, 1 related drugs."
+description: "Health news about stroke. 17 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # stroke News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about stroke?">
-<strong>stroke</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>stroke</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “stroke” and lists th
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
+
+2026-12-04
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVdGamNLZU9iWXUtaFQ1TlZodFJmU3NwX2NJdDJBaXZUbXZWczhTSXRRaGhEczNQeFRoV2hQRVMtT2JVYzZ0aXNaWkZrVFMwdGlaLU5zXzZIS25xVEdwUlBaLVpRdHl5YktGZDV3cW5xaFJHX0RiZ2ZpVjNzY1p0TXpEZDRWb3QzV3IyUkdMbXprWDBMdjZTUEpvSEJWS3BuNzJnLWxYd1ZHOGdkMUp2akNjSEtJVjQ4OGFr?oc=5)
+
+---
+
+### [Heart Attack, Stroke Risk Seen After High Blood Pressure in Pregnancy - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
+
+2026-12-04
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
+
+---
 
 ### [Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists. - The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxORW5za3U4RV8yem03ZnpmTm1MdUh2RFBGclFoRndKVmprcy0zT0h0aVBlSXgyNm90cHJrRGVsMk0tTDA3WnNpR1Zfd2ttNlF6QThrdlMxNHJrS1VQWWh1ZU42X29aeU5GS2VuSkFaSGJ0N29sRGE4ODgyZFZsMmRmdmJ2N2pjS3RlZUE?oc=5)
 
@@ -69,14 +85,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUx
 2026-11-30
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjhrV05XN05ybWhmTGJSWEV6Xy05Z2x4dDR1TkVHb25Dc0w1YzZvbW5kbHd5VEpmMUtRdzdRZUVjQjRfV0JqdkMtU21ZTDQ4bng5Y1A1NFIzdHYzOU52SkJjZ1JtS0VQbGE0MVJIbW85SXBVdXJObHF0WXhYMF96UW5IajB5YnNDYUQwa2Z4Tm9mNng2aThvNEFILVU3MlotMWI0QXowU0FZSjZIVjFQX2hPTTA?oc=5)
-
----
-
-### [Major brain emergency could impact 20 million Americans by 2050, experts warn - Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2RYZ1FsNS0xUUpZWHFFZmNCZndzWG9TNzZjOWVmRjVTSWFNM0ZKVkJleW9hZms0b1NEYjhxQm1IRXU0TW82amNwQTkzM2hobUR6UXhjVXNoc1VwVlBEcXRsN0FoRDloVFJrMnllY2p1MXZlSEtuMkpVcmVmWEhPa3ZKWVNHOUtMV2JybTdmUkpRSEpZb0RQUUExMWlkZXdQTmJpUllsONIBrAFBVV95cUxQcFlOeDdIOTBJdE02SGVOalhyTFU2OWVpUEcwSkRra2R3d01GbUEyUGpKOTh0bHA0SUFQXzVnQm9wMDVoTnI1V29hcTVtemFfSlBPNzZXWDlsNUhqX1YteVhwNEtVMW1QWDhMdWFyMlFEQktHVDJST2NXd25vdVRBOXh2bUUta3V4ZUo1RkFxQXZLOUhOXzltRzFiSWJxcldkMFU5aWoydXpmOGNn?oc=5)
-
-2026-11-29
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2RYZ1FsNS0xUUpZWHFFZmNCZndzWG9TNzZjOWVmRjVTSWFNM0ZKVkJleW9hZms0b1NEYjhxQm1IRXU0TW82amNwQTkzM2hobUR6UXhjVXNoc1VwVlBEcXRsN0FoRDloVFJrMnllY2p1MXZlSEtuMkpVcmVmWEhPa3ZKWVNHOUtMV2JybTdmUkpRSEpZb0RQUUExMWlkZXdQTmJpUllsONIBrAFBVV95cUxQcFlOeDdIOTBJdE02SGVOalhyTFU2OWVpUEcwSkRra2R3d01GbUEyUGpKOTh0bHA0SUFQXzVnQm9wMDVoTnI1V29hcTVtemFfSlBPNzZXWDlsNUhqX1YteVhwNEtVMW1QWDhMdWFyMlFEQktHVDJST2NXd25vdVRBOXh2bUUta3V4ZUo1RkFxQXZLOUhOXzltRzFiSWJxcldkMFU5aWoydXpmOGNn?oc=5)
 
 ---
 

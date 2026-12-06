@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 
 ## Related News (50)
 
+### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+---
+
 ### [OncLive Polls Spotlight Hematologic Malignancy Abstracts to Watch at ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzJuWG1wak51R2daZmhCZlZyX21RcjdmbVlsLVRLbkh0RUwwMkVYRjQ2LUdUcGtxMjlsQmhXMjFkVkhNcjlyZkJ6MTV1R0NRZHdFM2dQT0w2UzR2UjF2UEM1Ti1TdHVxVnk2ZEFkTlo3VUdXRXJVZzhzQXBRc19hc3RjZUZ6N25sTERnakF0Q1BpUS1WbFhvZldwY2FkbVUyRGVRRVpLWVlGdw?oc=5)
 
 2026-12-05 <span class="news-indication-tag">malignancy</span>
@@ -84,7 +94,7 @@ Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi6gFBVV95c
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cancer</span>
+2026-12-04 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
@@ -529,16 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
 Source: [TODAY.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVF95WUthR2xrc3FoYjV6R21ocDFnaUJrSUxvbzhrbWlDeTY4OFZJNWV6RmVDWWwzX2ZGbXNKTnlCZkt0YmRzVHhJY1l6ZG5pRUlvY3cxOVpBMDIxMzhTNk9NcDlDSW5VX2dCRUNSMDNScWJ2MWZFVEhDd2VwWkp5NG1Pcl9JU0JrMW1YZmhtOTc2Zw?oc=5)
-
----
-
-### [J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial - Fierce Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5)
 
 ---
 

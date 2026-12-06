@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 
 ## Related News (50)
 
+### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+---
+
 ### [OncLive Polls Spotlight Hematologic Malignancy Abstracts to Watch at ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzJuWG1wak51R2daZmhCZlZyX21RcjdmbVlsLVRLbkh0RUwwMkVYRjQ2LUdUcGtxMjlsQmhXMjFkVkhNcjlyZkJ6MTV1R0NRZHdFM2dQT0w2UzR2UjF2UEM1Ti1TdHVxVnk2ZEFkTlo3VUdXRXJVZzhzQXBRc19hc3RjZUZ6N25sTERnakF0Q1BpUS1WbFhvZldwY2FkbVUyRGVRRVpLWVlGdw?oc=5)
 
 2026-12-05 <span class="news-indication-tag">malignancy</span>
@@ -105,7 +115,7 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMimgFBVV95cUxONFR2djF
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cancer</span>
+2026-12-04 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
@@ -530,16 +540,6 @@ Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dF
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEJLZTc5RE9fZEVha1JWUGdLTlhKcHgyb0NDRmtreU8yb0wzbnFMMkJqMnBpdWNNZXpPU3ZkcnU3YklUWjhLNnR6bWgtTEJZeFd0bTU2bThRb3NRUWdETEVtVmhHQWFLZmkxZ09IaWxvWjdIaE5SQ25hb2NQTlQzVExEdm1aeDFUZzZtUk9rONIBlAFBVV95cUxPd0FpMWZMLWlsdTJQSFdianlFSFJYcWZmYzRiMjFYeHVjUExRWUhkLVFRYVBucWNDbE9UaUlhdmk5aGR2Z2dlYVM2UTQxVGI2TXhnajFGemRUOV9JclY2NDlmZDgtVzJxM21OYmszNXpWTXVPMnhRZGI3UVdCNmstUWIxZHp4U21SVVdhX1czZGYwWEhR?oc=5)
-
----
-
-### [MASCC Clinical Practice Statement Guides Nutrition Symptom Management in Advanced Cancer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2xabldQMVlwTVpWR2pIQ3g4d2gtNXlJQ01TdkpjWDR4NjcydTMxSVVjVzVhQTdBMk9DOS1zSEFHaGxKR2ZMMlNtZS0xbGk3X3dnbk54MHlRaEs0a0dCTFNNVVU3MzhUTU52MVpWdFJDUmNZNlFoYkxYZXAxeE5WaTVpSDRKV3JNSERWazNnaUY0OFNmVkhJcXBwdlpVUnNnYmVCVnBuaHBZMldwcXhob09KWQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2xabldQMVlwTVpWR2pIQ3g4d2gtNXlJQ01TdkpjWDR4NjcydTMxSVVjVzVhQTdBMk9DOS1zSEFHaGxKR2ZMMlNtZS0xbGk3X3dnbk54MHlRaEs0a0dCTFNNVVU3MzhUTU52MVpWdFJDUmNZNlFoYkxYZXAxeE5WaTVpSDRKV3JNSERWazNnaUY0OFNmVkhJcXBwdlpVUnNnYmVCVnBuaHBZMldwcXhob09KWQ?oc=5)
 
 ---
 

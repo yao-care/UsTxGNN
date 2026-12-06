@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Zileuton?">
-<strong>Zileuton</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
+<strong>Zileuton</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 <p><a href="{{ '/drugs/zileuton/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Is erectile dysfunction an early warning sign of heart disease? - Rolling Out](https://news.google.com/rss/articles/CBMieEFVX3lxTE9HbXlLb2FYYzlZQnhPZXVEVWVqWU4wTGl2aUE2QTBNbXlsek9ialdVZEE0VE9vMnBpUExmbDFMd1VfRWZGLWluWEtfSUtKdG4yWE1TaVhNenE1empYVmExNEdzUVlQQm01VDFHby1ZWXFzU1pJYXpBRg?oc=5)
 
@@ -68,6 +68,16 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXloVnVF
 <span class="news-basis">Link: “coronary artery disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [Diagnostic and Interventional Cardiology](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUW43RkZza0t3V19INXdRMVhzdUs2dkNoR3lOWEkwcnhfVldtVXJUVHFocXdvcHBQY3E2RDlWXzVXSnR1ZmZJZWxsTUM2enprNEFDRS0wc3Q3dGpGSjROVTl3SXJ6Q3RmclZNczFKeWE0RC04WWh4bUdIWkJuRlh5NEllblRRQTJMU2M4dk5TaUxiMm8wc1lmSndiNjZEWEZLQUxUN3lzSkI2QkVkSlFBSVRiMUM5MmlSMXVSYW5EZXJDRTVDS25r?oc=5)
+
+---
+
+### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 
 ---
 

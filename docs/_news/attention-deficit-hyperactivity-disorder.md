@@ -3,7 +3,7 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 10 articles, 22 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 11 articles, 22 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>10 news articles</strong> and 22 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>11 news articles</strong> and 22 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,7 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [NSW GPs Expand ADHD Diagnosis Access - Oz Arab Media](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HZWc5bS0tMndJRzA0empTVFZPdm50cGdoSUdUQkMyRUh5UDBMcWxrcFR1YUJTdXRPbV9KeF85cEdUbzNkY3pJT3ZLTFhOQUpoamlQU0pXeUFVYmJJQ3ZwVDJjZmtCU3lYSmc?oc=5)
 
@@ -106,6 +106,14 @@ Source: [Leader Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yL
 2026-12-04
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
+
+---
+
+### [ADHD Is the Disorder That Never Sleeps](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpPSjFuY2Rncy1mRDM1SkEtV211YXJBbVBpRExxVTBhTlRTZlRyb0xBQV9mMzJHdDNsanpoQkJvVXl5Z1pacEIyREJyeGd0dkJ4aWc1d09oMnYzTUF6QkQ2V2JKbkpKSjN3UVV5N2YwYlR5VGU5X2ZMM3gwWjgzSQ?oc=5)
+
+2026-12-03
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpPSjFuY2Rncy1mRDM1SkEtV211YXJBbVBpRExxVTBhTlRTZlRyb0xBQV9mMzJHdDNsanpoQkJvVXl5Z1pacEIyREJyeGd0dkJ4aWc1d09oMnYzTUF6QkQ2V2JKbkpKSjN3UVV5N2YwYlR5VGU5X2ZMM3gwWjgzSQ?oc=5)
 
 ---
 

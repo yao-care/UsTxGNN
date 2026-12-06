@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Fluvoxamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Fluvoxamine?">
-<strong>Fluvoxamine</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Fluvoxamine</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Lancs Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJqS1A2aGlPUzhmWEk1WDU4c3JnUGJEeEEtUlhHMmZVazFWdTNndGNJVGl1WU5xeFdMRTBxTjFzWlhaMmtJT1F1TkZkdDkzSVFpUDRsQ2tyREF1UVY2Zk9ZLTVOVGdDdEJ2eW9XOVcyRUR4MVZicFlieklXcVlFVWdzbHh6Qm9vMWc1RVFwZzFJd9IBlwFBVV95cUxPVDNjSzNjcmVWck1ZdGY2OGlkR2x0NjB6V2RsaFdBcXRpR08yTzdjMHpqZS1yRTd3YnFUam5xaFJtYnh1dWRmR1d4cUFGS0JaNjBRelZFaUJXVVFoWWQxSUh4ZG93OXlDc1BXc2pvMjVKNnN3bHlhR0pESWtSVFFlUHl0a2dzLWRvUUZKaWw2OF9mdTFyX3VF?oc=5)
 
@@ -70,6 +70,16 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc
 <span class="news-basis">Link: “nervousness” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
+
+---
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
 ---
 

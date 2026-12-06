@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <li>extrapyramidal and movement disease</li>
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
-<li>lingual-facial-buccal dyskinesia</li>
+<li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
@@ -162,6 +162,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdE
 
 ---
 
+### [Thousands to join groundbreaking dementia blood test study involving London - London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
+
+---
+
 ### [What is childhood dementia? New treatments are giving families hope - USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
 
 2026-12-01 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
@@ -212,6 +222,16 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cU
 
 ---
 
+### [How Tardive Dyskinesia Impacts Daily Productivity - Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
+
+2026-11-30 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
+
+---
+
 ### [Most Americans mistake two major dementia warning signs for normal parts of aging - Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1ZFWkpmRFR6Z3BHRDUzcVZkRmliQXpOUUxGX3NDaDc4dm1oZVBmdHBDdktmTUhLZGlqcUZqVmg1ODlGV0l3aXFoS2h4QlYtTFFMYmJjakVaZlRYNlBPaUdOV2sxQ0tXdEhaX2JkR1d0Y0g3eWo2UkcwUVJRbUNydEpKOTRaWGxicUdTUEpCeFQwNjV6WXZSVk9URjdNSzVEOGZIMUwxTGrSAa4BQVVfeXFMT2hycDM4MzQxT2VubDRNdlI5Mml4dTFRNTRqbzlERkRLXzZMV0dLdXFXSkNhdk1uNFJsdGtpR01hQlJ4NkluM2EyNXlldWxlZjNTU25XcThBRWdFblp4a1BvUkZFa3NqLXpRenlwei1SX3RPU0pJdlNuajQyUFVjUVZKZDdrVWdXM1RkLWFiNDNWbzlqM0FaR29sLW5iMmZTbGhrVTdUbWFFSGxueWNR?oc=5)
 
 2026-11-30 <span class="news-indication-tag">dementia</span>
@@ -239,6 +259,16 @@ Source: [NPR](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDS
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
+
+---
+
+### [Will we ever understand dementia? - DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN0xhN3l1dklTWHplNS01ME53R1VfSjl5Yk9CY3pLejM1Z0hCVThTcEJaTndxUHdrd0pyeWhLZUc0emJIa3htcUktYklVN2pRYTdoczY4eEctVUZheE0zUE5MRVY4MDFScXRJUTTSAYABQVVfeXFMTktnWGdvYjQ2VkZXZEUzZFdsUXllMlM5QlVjRERRRGxSSEJmd0gwZF8tS01vY3ZGWlFmMEhjUWVrZHBveXk3cFZwZXAxRW9selJ2WjI1Z0M2UnJNM2NOb1RqSjN3dmhnOTJlWHpOaThJSUk1U0E3OHBfVW00MWdtb3I?oc=5)
+
+2026-11-30 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN0xhN3l1dklTWHplNS01ME53R1VfSjl5Yk9CY3pLejM1Z0hCVThTcEJaTndxUHdrd0pyeWhLZUc0emJIa3htcUktYklVN2pRYTdoczY4eEctVUZheE0zUE5MRVY4MDFScXRJUTTSAYABQVVfeXFMTktnWGdvYjQ2VkZXZEUzZFdsUXllMlM5QlVjRERRRGxSSEJmd0gwZF8tS01vY3ZGWlFmMEhjUWVrZHBveXk3cFZwZXAxRW9selJ2WjI1Z0M2UnJNM2NOb1RqSjN3dmhnOTJlWHpOaThJSUk1U0E3OHBfVW00MWdtb3I?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHRWUmR6
 <span class="news-basis">Link: “alzheimer disease” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
-
----
-
-### [‘Miracle': Missing Maryland man with Alzheimer's found playing piano in Philadelphia - NBC4 Washington](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsOURrYUlZbjdJaUducXJOdFg4WFFwYnhqVi1VQTdhc0xwaHZNajdoNURrdmpwWHF3UkNOZVJ6WmhMdE5rckdxV3JDYkJCanFJRFQ1dnRYMFhzdTlTMWg4bUFaMkNsZ1p0V0VHcXVJOTZUWkJndVNBdDdPY2VrVm1JUXlLUmMyM0haMUE5M1dGaDdIbDRjSE9od01IVU5HajBCTm5seVphT0gzU011SmxMS2Q0ZkNMRGxuU1dXNjBIaVBfZXN1cUlSZl9zNm9m0gHYAUFVX3lxTE1kRGNybi1ZR1NONl9UdjhDb3VFS3UyeUNEcW9hdW05X3BJd1FWRzRGNFNneGMzakpiY2lvS0w3cHpsZGFyQmZPQ01icGZiY21NUi14ZWVpMkVMVjNyX0xkbEZ6WjlDSXUtSkxsanlhTnBaekZTcHBqbmtYTTB3TG04UU1OQzlBd1prTEE1czREWWZ3Zy1RSVpBb1pGNGwtTXEzR0dxU1pqOHpHeENFY2JnNG9HRFFETVFHN3ZkVlVJeDhoelR5aTFabkY3VGM3eEk1RHdOM0VQWA?oc=5)
-
-2026-11-24 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsOURrYUlZbjdJaUducXJOdFg4WFFwYnhqVi1VQTdhc0xwaHZNajdoNURrdmpwWHF3UkNOZVJ6WmhMdE5rckdxV3JDYkJCanFJRFQ1dnRYMFhzdTlTMWg4bUFaMkNsZ1p0V0VHcXVJOTZUWkJndVNBdDdPY2VrVm1JUXlLUmMyM0haMUE5M1dGaDdIbDRjSE9od01IVU5HajBCTm5seVphT0gzU011SmxMS2Q0ZkNMRGxuU1dXNjBIaVBfZXN1cUlSZl9zNm9m0gHYAUFVX3lxTE1kRGNybi1ZR1NONl9UdjhDb3VFS3UyeUNEcW9hdW05X3BJd1FWRzRGNFNneGMzakpiY2lvS0w3cHpsZGFyQmZPQ01icGZiY21NUi14ZWVpMkVMVjNyX0xkbEZ6WjlDSXUtSkxsanlhTnBaekZTcHBqbmtYTTB3TG04UU1OQzlBd1prTEE1czREWWZ3Zy1RSVpBb1pGNGwtTXEzR0dxU1pqOHpHeENFY2JnNG9HRFFETVFHN3ZkVlVJeDhoelR5aTFabkY3VGM3eEk1RHdOM0VQWA?oc=5)
-
----
-
-### [When a WA gun owner showed early signs of dementia - The Seattle Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmhvSk1xVHZHOW94NFhXS3hET0RWWUxYOFJ2bVp4bTNuV2Q4XzdKRWhwTGJVVG5JR0wwSWVxNnlYQ0JMbGRhcjJhVHY3Ri1ndnNpS3pPMWVYam54c1E2V2pzejczU3NBWFRhOFFXRG9iSXhpaFhJRnAxQVFOMUlRSWU1VzZ2aHl2c1BBUjVR?oc=5)
-
-2026-11-23 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [The Seattle Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmhvSk1xVHZHOW94NFhXS3hET0RWWUxYOFJ2bVp4bTNuV2Q4XzdKRWhwTGJVVG5JR0wwSWVxNnlYQ0JMbGRhcjJhVHY3Ri1ndnNpS3pPMWVYam54c1E2V2pzejczU3NBWFRhOFFXRG9iSXhpaFhJRnAxQVFOMUlRSWU1VzZ2aHl2c1BBUjVR?oc=5)
-
----
-
-### [Biophysical brain twins map the phenotype–expotype architecture of ageing and dementia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DR0VGekl4azRaOEZURkFKN1RvT0pXdGdHUHhhRVQ0YXNHNWxqUm11Nm4talJFNmF1ZU9tckluZlVBZEtRSTktbEdJT3U2cXg1Zmw3d3RkOTczYXEwWGxr?oc=5)
-
-2026-11-23 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DR0VGekl4azRaOEZURkFKN1RvT0pXdGdHUHhhRVQ0YXNHNWxqUm11Nm4talJFNmF1ZU9tckluZlVBZEtRSTktbEdJT3U2cXg1Zmw3d3RkOTczYXEwWGxr?oc=5)
 
 ---
 

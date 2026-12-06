@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
 
 ### [The 4 Biggest Early Warning Signs Before A Heart Attack](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXloVnVFeDU0OTBTYUwwUFlWSm5fd2JwbzNvbzN2TDNkRV90WmpXY010X21maXBTN3F6U3NWOHQ3MzZpenN2MjkzbEZjS3kxTGZZZmpoa2FPaXhYUHNYNlZIakRXZ3kwM1Y3X0ZyMDNUa1JYVHg0VFVhaEdnWGtBMkluM1JrbFVNaERXVHJEM3pta2hJRGs5TGpwQdIBoAFBVV95cUxNUmZESTBTb296em4tY0dvdGFzc2kwUXVTWHVVa0FyT0g4Ulp6QzlHWE5PR1B5X1Q0OXZBQm9LX29BT2FiVTdLX3Q1bWFjdDNiVU4yeEQ5dDJNc3lsdlZhNEY4VFAxTlBGdUlzMi0yVXg2OFM4SzAwVHF4TEV3dmVTZm14bFpaWW55bE5LLW8xRGpZbWU5MDlUaVpFcmtuZks4?oc=5)
 
@@ -69,6 +69,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1o
 
 ---
 
+### [Groundbreaking AI technology that predicts heart attack risk approved for NHS use](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTNNRVZJOTAwTmgtSnp2aDVweHY4S1pRaVNXc3RpMGdic3JlbG9QdGlKSklvWGUxajNNUzVjY0RxM0t1MUVOWjFGNUdnSklfa0xGMS1nNVJHZHprbHJzNFlsczAxcmszU3ZBczJ3Mzc3Q2dudm5VQVplZm8walM1WmIyUEJBckxWNi1XNzNLcFNLanZKYXFaQXJOdkdxSUg2amg0VUZfUlAxcnhVVUNjaTlwMUJwYnNzUkVV?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [SelectScience](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTNNRVZJOTAwTmgtSnp2aDVweHY4S1pRaVNXc3RpMGdic3JlbG9QdGlKSklvWGUxajNNUzVjY0RxM0t1MUVOWjFGNUdnSklfa0xGMS1nNVJHZHprbHJzNFlsczAxcmszU3ZBczJ3Mzc3Q2dudm5VQVplZm8walM1WmIyUEJBckxWNi1XNzNLcFNLanZKYXFaQXJOdkdxSUg2amg0VUZfUlAxcnhVVUNjaTlwMUJwYnNzUkVV?oc=5)
+
+---
+
 ### [Woman's Sister Excluded Her Husband From Party After His Heart Attack, and People Are Outraged](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
 
 2026-12-03 <span class="news-indication-tag">heart attack</span>
@@ -76,6 +86,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1o
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
+
+---
+
+### [Cardio Diagnostics Awarded Japan Patent, Advancing Global Expansion of AI-Driven Heart Attack Risk Test - Business Wire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUWxpY00xNW5xZ1o5bnhTTEdKZ05kVHpzdmFFLVllQzVXNVVteC1HdXBhMmNLMHJHUHZ4WTB5UGRodWFNVjJleEZVak9UOTJ5R0EzMmFxNFFuTDBUSm9lY2M3QWN4bkY5S19rSllMZWx3QS14d21PRFZQLTkxOVJ2SVZwUVh5SFo4N0dPdTNRdzRuUXVyMkl0MGdnMEZvZU8zcldZTFBIVmpYQi01NnFPNGNCSVpoQXJ4M0MwX2Y5WGc2VGt5UnFXUGM2SE5acnFCdkRQN3ZlcVNiZHhLUjZWRC1LLUp3djFhSGoyZFVyTWo?oc=5)
+
+2026-12-02 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUWxpY00xNW5xZ1o5bnhTTEdKZ05kVHpzdmFFLVllQzVXNVVteC1HdXBhMmNLMHJHUHZ4WTB5UGRodWFNVjJleEZVak9UOTJ5R0EzMmFxNFFuTDBUSm9lY2M3QWN4bkY5S19rSllMZWx3QS14d21PRFZQLTkxOVJ2SVZwUVh5SFo4N0dPdTNRdzRuUXVyMkl0MGdnMEZvZU8zcldZTFBIVmpYQi01NnFPNGNCSVpoQXJ4M0MwX2Y5WGc2VGt5UnFXUGM2SE5acnFCdkRQN3ZlcVNiZHhLUjZWRC1LLUp3djFhSGoyZFVyTWo?oc=5)
 
 ---
 

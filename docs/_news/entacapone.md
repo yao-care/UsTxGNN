@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [The surprising food waste you’re throwing out that could prevent Parkinson’s: study - New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYldjN1dLRmN0Z3Blci14cmtHaTEtd1g2WVo3VEt0MGwzVG1neHdwUUhkMjl3Qmk3dXUyckYyLXFiY2kwZTJlWkdhSkRuenFfSjl3VEtDTjNnczVnanNFeXVUOEdlbXBuaGNSckV4eUtmeFRiRk9TWDdJeEt5bjFTTGlyTFB2QUUwZUtKM1d5RTRrN2NQbFY4eGhWbEtlR1A0ZHFr?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYldjN1dLRmN0Z3Blci14cmtHaTEtd1g2WVo3VEt0MGwzVG1neHdwUUhkMjl3Qmk3dXUyckYyLXFiY2kwZTJlWkdhSkRuenFfSjl3VEtDTjNnczVnanNFeXVUOEdlbXBuaGNSckV4eUtmeFRiRk9TWDdJeEt5bjFTTGlyTFB2QUUwZUtKM1d5RTRrN2NQbFY4eGhWbEtlR1A0ZHFr?oc=5)
+
+---
 
 ### [Alterity Therapeutics (ASX:ATH): Parkinson's Drug Developer Edges Closer to Late-Stage Trials - Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
 

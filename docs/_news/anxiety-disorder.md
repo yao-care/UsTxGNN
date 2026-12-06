@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 10 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 11 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>11 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Lancs Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJqS1A2aGlPUzhmWEk1WDU4c3JnUGJEeEEtUlhHMmZVazFWdTNndGNJVGl1WU5xeFdMRTBxTjFzWlhaMmtJT1F1TkZkdDkzSVFpUDRsQ2tyREF1UVY2Zk9ZLTVOVGdDdEJ2eW9XOVcyRUR4MVZicFlieklXcVlFVWdzbHh6Qm9vMWc1RVFwZzFJd9IBlwFBVV95cUxPVDNjSzNjcmVWck1ZdGY2OGlkR2x0NjB6V2RsaFdBcXRpR08yTzdjMHpqZS1yRTd3YnFUam5xaFJtYnh1dWRmR1d4cUFGS0JaNjBRelZFaUJXVVFoWWQxSUh4ZG93OXlDc1BXc2pvMjVKNnN3bHlhR0pESWtSVFFlUHl0a2dzLWRvUUZKaWw2OF9mdTFyX3VF?oc=5)
 
@@ -57,6 +57,14 @@ Source: [Lancs Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJqS1
 2026-12-04
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
 ---
 

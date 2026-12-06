@@ -3,7 +3,7 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 20 articles, 8 related drugs."
+description: "Health news about AIDS (HIV infection). 21 articles, 8 related drugs."
 permalink: /news/hiv-infection/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>20 news articles</strong> and 8 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>21 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [World AIDS Day commemorated with Memorial Quilt - The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
 
@@ -180,6 +180,14 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFV
 2026-11-30
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
+
+---
+
+### [World AIDS Day : Why stigma remains a problem despite progress in prevention, treatment - The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
+
+2026-11-30
+
+Source: [The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
 
 ---
 

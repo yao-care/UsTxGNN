@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiovascular disease (heart disease) News"
+title: "coronary artery disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 19 articles, 3 related drugs."
+description: "Health news about coronary artery disease (heart disease). 24 articles, 3 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-06
 ---
 
-# cardiovascular disease (heart disease) News
+# coronary artery disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about coronary artery disease (heart disease)?">
+<strong>coronary artery disease (heart disease)</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “coronary artery disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (19)
+## Related News (24)
+
+### [Is erectile dysfunction an early warning sign of heart disease? - Rolling Out](https://news.google.com/rss/articles/CBMieEFVX3lxTE9HbXlLb2FYYzlZQnhPZXVEVWVqWU4wTGl2aUE2QTBNbXlsek9ialdVZEE0VE9vMnBpUExmbDFMd1VfRWZGLWluWEtfSUtKdG4yWE1TaVhNenE1empYVmExNEdzUVlQQm01VDFHby1ZWXFzU1pJYXpBRg?oc=5)
+
+2026-12-05
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMieEFVX3lxTE9HbXlLb2FYYzlZQnhPZXVEVWVqWU4wTGl2aUE2QTBNbXlsek9ialdVZEE0VE9vMnBpUExmbDFMd1VfRWZGLWluWEtfSUtKdG4yWE1TaVhNenE1empYVmExNEdzUVlQQm01VDFHby1ZWXFzU1pJYXpBRg?oc=5)
+
+---
 
 ### [The 4 Biggest Early Warning Signs Before A Heart Attack](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXloVnVFeDU0OTBTYUwwUFlWSm5fd2JwbzNvbzN2TDNkRV90WmpXY010X21maXBTN3F6U3NWOHQ3MzZpenN2MjkzbEZjS3kxTGZZZmpoa2FPaXhYUHNYNlZIakRXZ3kwM1Y3X0ZyMDNUa1JYVHg0VFVhaEdnWGtBMkluM1JrbFVNaERXVHJEM3pta2hJRGs5TGpwQdIBoAFBVV95cUxNUmZESTBTb296em4tY0dvdGFzc2kwUXVTWHVVa0FyT0g4Ulp6QzlHWE5PR1B5X1Q0OXZBQm9LX29BT2FiVTdLX3Q1bWFjdDNiVU4yeEQ5dDJNc3lsdlZhNEY4VFAxTlBGdUlzMi0yVXg2OFM4SzAwVHF4TEV3dmVTZm14bFpaWW55bE5LLW8xRGpZbWU5MDlUaVpFcmtuZks4?oc=5)
 
@@ -40,11 +48,43 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXloVnVF
 
 ---
 
+### [Study: Mammogram Notification Can Help Detect Previously Undiagnosed Coronary Artery Disease - Diagnostic and Interventional Cardiology](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUW43RkZza0t3V19INXdRMVhzdUs2dkNoR3lOWEkwcnhfVldtVXJUVHFocXdvcHBQY3E2RDlWXzVXSnR1ZmZJZWxsTUM2enprNEFDRS0wc3Q3dGpGSjROVTl3SXJ6Q3RmclZNczFKeWE0RC04WWh4bUdIWkJuRlh5NEllblRRQTJMU2M4dk5TaUxiMm8wc1lmSndiNjZEWEZLQUxUN3lzSkI2QkVkSlFBSVRiMUM5MmlSMXVSYW5EZXJDRTVDS25r?oc=5)
+
+2026-12-04
+
+Source: [Diagnostic and Interventional Cardiology](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUW43RkZza0t3V19INXdRMVhzdUs2dkNoR3lOWEkwcnhfVldtVXJUVHFocXdvcHBQY3E2RDlWXzVXSnR1ZmZJZWxsTUM2enprNEFDRS0wc3Q3dGpGSjROVTl3SXJ6Q3RmclZNczFKeWE0RC04WWh4bUdIWkJuRlh5NEllblRRQTJMU2M4dk5TaUxiMm8wc1lmSndiNjZEWEZLQUxUN3lzSkI2QkVkSlFBSVRiMUM5MmlSMXVSYW5EZXJDRTVDS25r?oc=5)
+
+---
+
+### [Mammogram Notification May Help Detect Previously Undiagnosed Coronary Artery Disease - The ASCO Post](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWV9nSjhReXRmRFhhSmtWczcxZXJkVFN6ZXQ3WWhNTTlaZ0s1ZHNVMWZ6cXBYZndEeXF4SXBMSG9uSjlyMGZaOEFyLUlMUmlXNHZXbVM2eGgzNjVXdjBOQUF3cmNwby1vR1h4VEhlb3o5aHBJcnpmN3JEVV8yUGpBYkoxeS1neldLT2NucmQxLUlmd3E4a0NqWVUwaVpkSmxxQTZYWlBwU3lSRU41czJWZ1YtQU9jeHU1bHRIbTEtS3BuY3YyV0Q1Wmpta1hsd1ozbmdv?oc=5)
+
+2026-12-04
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWV9nSjhReXRmRFhhSmtWczcxZXJkVFN6ZXQ3WWhNTTlaZ0s1ZHNVMWZ6cXBYZndEeXF4SXBMSG9uSjlyMGZaOEFyLUlMUmlXNHZXbVM2eGgzNjVXdjBOQUF3cmNwby1vR1h4VEhlb3o5aHBJcnpmN3JEVV8yUGpBYkoxeS1neldLT2NucmQxLUlmd3E4a0NqWVUwaVpkSmxxQTZYWlBwU3lSRU41czJWZ1YtQU9jeHU1bHRIbTEtS3BuY3YyV0Q1Wmpta1hsd1ozbmdv?oc=5)
+
+---
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+---
+
 ### [3 things to know about ultraprocessed food](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01LaUVrLVhxYzBTaUtFQ0pVSDMzVmJSdnZiNV9GanE5U2VEZmVrRkFuaWYwN0ZsRXVBT05Dc3gwZnpaS29QQ3owd1dabzhzZFRBQkdTRi16U2t3MENSR1FITjQwVzJHUE9hcGZfODBZZXpVb3ZOTXFaY1B5U1Y?oc=5)
 
 2026-12-03
 
 Source: [PBS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01LaUVrLVhxYzBTaUtFQ0pVSDMzVmJSdnZiNV9GanE5U2VEZmVrRkFuaWYwN0ZsRXVBT05Dc3gwZnpaS29QQ3owd1dabzhzZFRBQkdTRi16U2t3MENSR1FITjQwVzJHUE9hcGZfODBZZXpVb3ZOTXFaY1B5U1Y?oc=5)
+
+---
+
+### [Hidden Heart Disease May Leave Warning Signs in Your Neck and Legs](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWc3VHpEZ3VzRWpkMmhiS01LZXBaUmFFZDlKZ0lCblc3bnNqVWlaU3ZscWlja1dsLU5SaUo1SVFPMGR1blhudm5kN1NMTnpoMHdtM21Rel9TcFFNT0xKYWhJSW5Ld0FRa3VMR2tHX2diYkdHelgwOGdYTUM4MG1SU0gzdGVBVHBsMDdLWmFMSG45ZUhEMHk4?oc=5)
+
+2026-12-03
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWc3VHpEZ3VzRWpkMmhiS01LZXBaUmFFZDlKZ0lCblc3bnNqVWlaU3ZscWlja1dsLU5SaUo1SVFPMGR1blhudm5kN1NMTnpoMHdtM21Rel9TcFFNT0xKYWhJSW5Ld0FRa3VMR2tHX2diYkdHelgwOGdYTUM4MG1SU0gzdGVBVHBsMDdLWmFMSG45ZUhEMHk4?oc=5)
 
 ---
 

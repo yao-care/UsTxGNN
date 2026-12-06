@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propofol. 5 predicted indications."
 permalink: /news/propofol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Propofol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Propofol?">
-<strong>Propofol</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
+<strong>Propofol</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Propofol with the latest hea
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
 
@@ -76,6 +76,16 @@ Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L4)</span>
 
 Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
+
+---
+
+### [A Case of Iatrogenic Propofol Withdrawal Syndrome During Recovery From Cryptococcal Meningitis](https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0FkWUVvQ0RyNXdaYUk3cEVqR3JkS0l3NWp3dGt0ZjN3cEc1eC12dFVZMWhnSkcweTVEUXZEeEpnNkhvb3NhQkxSbEI5eTc0VGpOX0dodW1lRjdLUWZjZjRhZnJWYVgxTmtRaHhuRXRpQTV1Vms3XzRTcVhrX05kc1pHSXZsc3ZSOEd5elZ1UWJYbzJmNFliYUtQejc1ZVk4ZVZiTGlKUmVLX2hVS3Z3V2VHVWYxNTVfVWdwS09oRHNvZFpHUVZBN3lOWXFxUQ?oc=5)
+
+2026-11-29 <span class="news-drug-tag">Propofol</span> <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “propofol” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0FkWUVvQ0RyNXdaYUk3cEVqR3JkS0l3NWp3dGt0ZjN3cEc1eC12dFVZMWhnSkcweTVEUXZEeEpnNkhvb3NhQkxSbEI5eTc0VGpOX0dodW1lRjdLUWZjZjRhZnJWYVgxTmtRaHhuRXRpQTV1Vms3XzRTcVhrX05kc1pHSXZsc3ZSOEd5elZ1UWJYbzJmNFliYUtQejc1ZVk4ZVZiTGlKUmVLX2hVS3Z3V2VHVWYxNTVfVWdwS09oRHNvZFpHUVZBN3lOWXFxUQ?oc=5)
 
 ---
 

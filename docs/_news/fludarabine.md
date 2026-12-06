@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <li>myelodysplastic syndrome</li>
 <li>unclassified myelodysplastic syndrome</li>
 <li>partial deletion of the long arm of chromosome 5</li>
-<li>diabetic nephropathy</li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Diabetic kidney disease: Guidelines offer more ways to prevent progression - Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
+
+---
 
 ### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
 
@@ -264,16 +274,6 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGdjdC05
 
 ---
 
-### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
-
----
-
 ### [Community Oncology Practices Expand Biomarker Testing in mBC, mNSCLC - Oncology Nursing News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzJXZ0c2UkM1dmlHVzJWdWZVNHctRnFvMTUzdFBQRk9fdmZTbGwzbGZmc3BIa3pVSjJqdWZxalNBc3NJU1lQZHB5ZE5nSXV5ZTNxMGFJeThfMDFWeUN4NW1ZcThrdmVOYmhzVG5wWm85QlM4cEdiSG4tRG1TVWdoUURUVWV3ZkRZOHduaTZWYkRmTnVXZVNzQjNOZzhhZGtPcEQxcWtR?oc=5)
 
 2026-12-04 <span class="news-indication-tag">oncology</span>
@@ -444,6 +444,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRD
 
 ---
 
+### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+---
+
 ### [Dr Chung on Valuing AI Tools and Accounting for Data Uncertainty in Oncology](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFlTzZZeXhJcFRBa3pJSExhSlBsNVZvWllURmozTXp1ZXYwd1pjV1pyWlYyZ0hzYUVBZFhqQ2l5ZmtpRnlsbFFvR19SNldLbnFxcnFKdXRMWTNEUEtCWmp2b1ozczRPbGlGZ0tmMGtsM3JNQUMzS1JhazNqMWtNR1ZkcXZfT0NJbHJRdWhhaWxrUFRJUDlVYmVBWVJzLXRRanV4MHpmOG0?oc=5)
 
 2026-12-04 <span class="news-indication-tag">oncology</span>
@@ -531,16 +541,6 @@ Source: [PBS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01La
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RlZYcHg4NmRJSlg2UXpkSkhjd1EzMUgxQ1BnVGI3bHlNYXlyMC13NlNnZVlUZG9PQ01nYlNrZ1Y2WElmdTd5LU9jelhnMmtWNld4UUpyTlBtZWM5UUN5cHo3TEh4Zw?oc=5)
-
----
-
-### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
 
 ---
 

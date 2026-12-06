@@ -192,16 +192,6 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGdjdC05
 
 ---
 
-### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
-
----
-
 ### [Community Oncology Practices Expand Biomarker Testing in mBC, mNSCLC - Oncology Nursing News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRzJXZ0c2UkM1dmlHVzJWdWZVNHctRnFvMTUzdFBQRk9fdmZTbGwzbGZmc3BIa3pVSjJqdWZxalNBc3NJU1lQZHB5ZE5nSXV5ZTNxMGFJeThfMDFWeUN4NW1ZcThrdmVOYmhzVG5wWm85QlM4cEdiSG4tRG1TVWdoUURUVWV3ZkRZOHduaTZWYkRmTnVXZVNzQjNOZzhhZGtPcEQxcWtR?oc=5)
 
 2026-12-04 <span class="news-indication-tag">oncology</span>
@@ -399,6 +389,16 @@ Source: [Healthcare IT News](https://news.google.com/rss/articles/CBMiuwFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRDhWNTRLSUI0VFZXTVdwVzNndktIeVJJZTBmYk1mMFREME9zSUFHT3N3VktKM2M0STVMMy1mbW5tbWZ6UXpGQVh4NW9DYTREeC03SlZoTEtZ?oc=5)
+
+---
+
+### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L3)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
 
 ---
 

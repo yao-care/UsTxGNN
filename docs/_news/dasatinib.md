@@ -213,16 +213,6 @@ Source: [NBC News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGdjdC05
 
 ---
 
-### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
-
----
-
 ### [Sellas Life Sciences: Two Leukemia Programs, One 24-Month Survival Median and a $172.5 Million War C - AD HOC NEWS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWTZ5eG5OYjlXMmFEMTRNcXYyd29IRWtSOVdHT2lVYnBrVzNtcEdyVWxZQ2ZrUWpIdU9reXI1SWVDMkIyaHZRb3J2SUpDQzBadGJZZHVvRUdVQ1lMWXlXbklqNjlpd3NoVTVLSWlJSjVZczBvZXotRGVYVDFza1JTa08xLWNVUjd5dlJ2Rk9HNGUwQVlxNUgwNWFHY0NTMzhZSTV1bUxOS1FMZUxTS291X0Y2TlVpMTNsN1kwVUhseHR5MmY1a1dLczd0MXJJM0l6V2xnVmQwYk9kZFpLV1RGMFdpdGFWZHR1ZnlxaExzQWdHZm1RWWQ3Q2ZDcw?oc=5)
 
 2026-12-04 <span class="news-indication-tag">leukemia</span>
@@ -420,6 +410,16 @@ Source: [Healthcare IT News](https://news.google.com/rss/articles/CBMiuwFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRDhWNTRLSUI0VFZXTVdwVzNndktIeVJJZTBmYk1mMFREME9zSUFHT3N3VktKM2M0STVMMy1mbW5tbWZ6UXpGQVh4NW9DYTREeC03SlZoTEtZ?oc=5)
+
+---
+
+### [A Long-Overlooked Breast Cancer Is Becoming More Common - The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ05sVlJ0WHVkbVQyd24tM3cxY3EwcFRvcUs0YXY1YmJVRENGd2IyTUNqcnhXWnUwOFlnaTh6WmVuUEFtSDhTS0N0ZG9YRF9Qalhwb01TMkhXWG5lSHpLSGNfemtfbGtTRW5zeVF0dVBTM19ELTQzUGNEQlNubmNGZDg4cktyNkla?oc=5)
 
 ---
 

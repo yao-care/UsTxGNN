@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <li>primary cutaneous T-cell lymphoma</li>
 <li>cystic teratoma</li>
 <li>spinal cord dermoid cyst</li>
-<li>dermoid cyst of ovary</li>
+<li class="indication-matched">dermoid cyst of ovary<span class="indication-tag">📰 ovarian teratoma</span></li>
 <li>disease of orbital part of eye adnexa</li>
 <li class="indication-matched">eye disease<span class="indication-tag">📰 eye disease</span></li>
 <li>disease of orbital region</li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
 
@@ -89,6 +89,16 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95c
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDJSRTZvSHBpa1ZlZzJlYldRMGEtR1lOMG96a0xfak5VVHFMX1hiajIxNkFtUzdISjRZZ3duYWVoanRndHZGVDdORDRlRHVJRFU0WEh0eWpBeG13OW01WXpXUERIV2NVbGU4MjQ0TlBYNXRvekFtblJLWGpsV2Y4THhram5BdGYtNW5oVXpFUW13N2FCbW5qOFVSaGNZNy10VUtmUFgwWTJFZngwUTM4cUtUY3R4OVJKVzRYaGhHQlh3VmNpR09BQVZOS0U?oc=5) · [Investing.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmdMWTlkbUlmQU1kRVAzZ1pfV056emt5TTJENWdEb09BQjZacXpLalpiQ0E4cU43V3dEUThVQkFQZ0g3a2hUelFXWW5CbGhKcm9wd0EzXzkwSFhCUXdraGRqZWNUbGJZMndlYmIxaDkwN3ZmVFlGQlhDTHBnd0JNR3ZwNFl3QnZmRWJCT2JKMnBScWdUcmsyWXNzLW91cjNSZFBfMjY4RGl1REo4VEQxcmtoRnc2SmJOaXdGNEZLSG9PSzQ?oc=5)
+
+---
+
+### [Case Report Profiles Rare Gastrointestinal-Type Adenocarcinoma in an Ovarian Teratoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMzJpTk1DNmdTcGxURXpYUDNjUFZSRHBvM0RBd3lMVE5GZkw2djE2Y05zSFJEeFM4ZUhsYXNoNU5uVkFmZ3hIaFR3THRTQjhNSU9kRnlfUDg0eGhYbmpuT29DVTZBa3VybURkZy13Y2VIMFRDR2pQanBybmkzTmZRa2lwaXNXZGhPZ1dUVEJ2OGZqQjQ1bjNOSlphQlRLNTItVjNlcHVSbFlKTURpNkdv?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ovarian teratoma</span>
+
+<span class="news-basis">Link: “ovarian teratoma” → predicted indication “dermoid cyst of ovary” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMzJpTk1DNmdTcGxURXpYUDNjUFZSRHBvM0RBd3lMVE5GZkw2djE2Y05zSFJEeFM4ZUhsYXNoNU5uVkFmZ3hIaFR3THRTQjhNSU9kRnlfUDg0eGhYbmpuT29DVTZBa3VybURkZy13Y2VIMFRDR2pQanBybmkzTmZRa2lwaXNXZGhPZ1dUVEJ2OGZqQjQ1bjNOSlphQlRLNTItVjNlcHVSbFlKTURpNkdv?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 12 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 13 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Scientists uncover new clues to repairing nerve damage in multiple sclerosis - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE95QWJZZXFIbmdBTlpKcFBNa3RuWDlWclpQZkx4ZWdtbzFwNmUzZHZmYVA3cXRNVWs0Wk9kb2FHN0QyVlMwMnpFNEJiMDdQUXZyWWMtM0lqWEdPNVVpbEVrbm92X1I3U3NMNmFPMWltYw?oc=5)
+
+2026-12-05
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE95QWJZZXFIbmdBTlpKcFBNa3RuWDlWclpQZkx4ZWdtbzFwNmUzZHZmYVA3cXRNVWs0Wk9kb2FHN0QyVlMwMnpFNEJiMDdQUXZyWWMtM0lqWEdPNVVpbEVrbm92X1I3U3NMNmFPMWltYw?oc=5)
+
+---
 
 ### [Childhood Trauma May Be Linked to Multiple Sclerosis, Study Finds - خبرگزاری آنا](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEVvYVRidUQ0ckN4eUVzSk5UbkFBa2h4ajZMQWpBT2tFYk1uOFAyNEdGMko3NGMyVDhaMGxRM3ZIQmljbGFDWVY3bFY1T25MdGZiY0dIeGUwLTFaTUpTaV9aWDM2bXllOHlpdEFzRFJISTJEQzhVRVdBRmRROTBnX0llLTZoRTZVemZsSEtBRHgxNHZLOVF6Mg?oc=5)
 

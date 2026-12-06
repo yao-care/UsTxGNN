@@ -42,13 +42,13 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
-### [Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFAzZEJReWdXckIyTl80UWREc1VtQ2NfSm1ONllFcTVRVElOc2Y1V2pUaU9KT3c0Y0lsZjBWZ2Rhaktwd0RkMjhpT0dLbnZ5dWFGdFJpMTdHNTkxcjFQa2tRQnFtQW1zalpiRk01U3ZlMA?oc=5)
+### [Science Suggests These Foods May Help Reduce Your Risk of Cognitive Decline](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
 
-2026-12-04 <span class="news-indication-tag">dementia</span>
+2026-12-06 <span class="news-indication-tag">cognitive decline</span>
 
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFAzZEJReWdXckIyTl80UWREc1VtQ2NfSm1ONllFcTVRVElOc2Y1V2pUaU9KT3c0Y0lsZjBWZ2Rhaktwd0RkMjhpT0dLbnZ5dWFGdFJpMTdHNTkxcjFQa2tRQnFtQW1zalpiRk01U3ZlMA?oc=5)
+Source: [EatingWell](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
 
 ---
 
@@ -69,16 +69,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1tUzhmY0Vpc
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
-
----
-
-### [5 Habits Neurologists Recommend to Keep Your Brain Sharp as You Age](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc2hfMW4yQ0l3NzI3RkRQMWpRT0VsaVR0WHQxZHhPbUxqYTJBcS01UmFkYjFIbW8wM0NCLTE2ekxacHJlc3NNbUFPcVJqOGJlVTBlSGcwN3paNEt2UUhDc0J0eDg0NEVPZDVWOVR3?oc=5)
 
 ---
 
@@ -539,6 +529,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHRWUmR6
 <span class="news-basis">Link: “alzheimer disease” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
+
+---
+
+### [‘Miracle': Missing Maryland man with Alzheimer's found playing piano in Philadelphia - NBC4 Washington](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsOURrYUlZbjdJaUducXJOdFg4WFFwYnhqVi1VQTdhc0xwaHZNajdoNURrdmpwWHF3UkNOZVJ6WmhMdE5rckdxV3JDYkJCanFJRFQ1dnRYMFhzdTlTMWg4bUFaMkNsZ1p0V0VHcXVJOTZUWkJndVNBdDdPY2VrVm1JUXlLUmMyM0haMUE5M1dGaDdIbDRjSE9od01IVU5HajBCTm5seVphT0gzU011SmxMS2Q0ZkNMRGxuU1dXNjBIaVBfZXN1cUlSZl9zNm9m0gHYAUFVX3lxTE1kRGNybi1ZR1NONl9UdjhDb3VFS3UyeUNEcW9hdW05X3BJd1FWRzRGNFNneGMzakpiY2lvS0w3cHpsZGFyQmZPQ01icGZiY21NUi14ZWVpMkVMVjNyX0xkbEZ6WjlDSXUtSkxsanlhTnBaekZTcHBqbmtYTTB3TG04UU1OQzlBd1prTEE1czREWWZ3Zy1RSVpBb1pGNGwtTXEzR0dxU1pqOHpHeENFY2JnNG9HRFFETVFHN3ZkVlVJeDhoelR5aTFabkY3VGM3eEk1RHdOM0VQWA?oc=5)
+
+2026-11-24 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsOURrYUlZbjdJaUducXJOdFg4WFFwYnhqVi1VQTdhc0xwaHZNajdoNURrdmpwWHF3UkNOZVJ6WmhMdE5rckdxV3JDYkJCanFJRFQ1dnRYMFhzdTlTMWg4bUFaMkNsZ1p0V0VHcXVJOTZUWkJndVNBdDdPY2VrVm1JUXlLUmMyM0haMUE5M1dGaDdIbDRjSE9od01IVU5HajBCTm5seVphT0gzU011SmxMS2Q0ZkNMRGxuU1dXNjBIaVBfZXN1cUlSZl9zNm9m0gHYAUFVX3lxTE1kRGNybi1ZR1NONl9UdjhDb3VFS3UyeUNEcW9hdW05X3BJd1FWRzRGNFNneGMzakpiY2lvS0w3cHpsZGFyQmZPQ01icGZiY21NUi14ZWVpMkVMVjNyX0xkbEZ6WjlDSXUtSkxsanlhTnBaekZTcHBqbmtYTTB3TG04UU1OQzlBd1prTEE1czREWWZ3Zy1RSVpBb1pGNGwtTXEzR0dxU1pqOHpHeENFY2JnNG9HRFFETVFHN3ZkVlVJeDhoelR5aTFabkY3VGM3eEk1RHdOM0VQWA?oc=5)
 
 ---
 

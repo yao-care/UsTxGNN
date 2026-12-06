@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Pazopanib with the latest he
 
 ## Related News (50)
 
+### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
+
+---
+
 ### [OncLive Polls Spotlight Hematologic Malignancy Abstracts to Watch at ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzJuWG1wak51R2daZmhCZlZyX21RcjdmbVlsLVRLbkh0RUwwMkVYRjQ2LUdUcGtxMjlsQmhXMjFkVkhNcjlyZkJ6MTV1R0NRZHdFM2dQT0w2UzR2UjF2UEM1Ti1TdHVxVnk2ZEFkTlo3VUdXRXJVZzhzQXBRc19hc3RjZUZ6N25sTERnakF0Q1BpUS1WbFhvZldwY2FkbVUyRGVRRVpLWVlGdw?oc=5)
 
 2026-12-05 <span class="news-indication-tag">malignancy</span>
@@ -82,7 +92,7 @@ Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi6gFBVV95c
 
 ### [Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0hIbUtpLWVETFVMaEhwalpBTU9VeUlrRHFVNFh4bWFVRnFQQnlZR21OQUtkMWxrS0FiM0lrazdGT3JlVVlDYWg4WWhWQUROeE1XTUtla09xQWVZMWREYnlzOFlaZ3kyX1FnREVxR3hjUGlQNVVIamtWYzU4Zkh6ZS0wSFUtcmE0TjRNQnhn?oc=5)
 
-2026-12-04 <span class="news-indication-tag">cancer</span>
+2026-12-04 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
@@ -527,16 +537,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3l
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [KELO-AM](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWN2bmxsbjNpemNqcjFGejY5ckRwU05tTzVsX3RHY3JTTUk4ZjBraG9oTVBGWHJBN1R4OTl5dUFaVThTdmpjdE5fWGVEMFF5RmIySlZLbTZza0xkdTBMZ0RhSDQzaWF4aW1jbzJBaEFNS1pERHBOSURtSlM0LUNMWEFTbXJVSV9fOHE1OEZoY3BqZWI2VVNSS3E3MXZkMEhoaG5OS3ktVGo0R2M?oc=5)
-
----
-
-### [Pascale Institute Honored for Excellence in Bladder Cancer Care - Il Mattino](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGF3YVZMcEt3SkVDd3hZNmJIXy1JZW9LWVZXTVp0OFl3eWxTYjl0OG5QV203SVRNSllSZ1dTUUpXTUVxLXpub0FmSVBXYjJ2VU5yLXppV29QRGFBUU5vUURHRW5ZRFAzcU9wSnlqazBoaTU2czVfa25XWE51d1IyVkFLTjItemVaMnFpX1d3LXNvUnlRc2VVZnc1MXBMb0JoSE9Fb194SdIBrAFBVV95cUxOdnNmMno2cThyaVhmMFZtSk41eDNWU01wMkZlelE0OTNTWEd3aFp0dVNnVnFvdkIwa3N5aGhFUkhaMUp2N1p4SmFDeEFDNjNuNGluRFJnUENqa0RtYkJvdmVnYlAwRlZrTEs2OF9XTUlnYkZHM1NvUnZpVDhyUTlpa2hXSnN2ekp3SHpnWWFVQWN0SXotR3FsQ2NZV18xTUtTLVJTQ2lWNVpZVmR5?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGF3YVZMcEt3SkVDd3hZNmJIXy1JZW9LWVZXTVp0OFl3eWxTYjl0OG5QV203SVRNSllSZ1dTUUpXTUVxLXpub0FmSVBXYjJ2VU5yLXppV29QRGFBUU5vUURHRW5ZRFAzcU9wSnlqazBoaTU2czVfa25XWE51d1IyVkFLTjItemVaMnFpX1d3LXNvUnlRc2VVZnc1MXBMb0JoSE9Fb194SdIBrAFBVV95cUxOdnNmMno2cThyaVhmMFZtSk41eDNWU01wMkZlelE0OTNTWEd3aFp0dVNnVnFvdkIwa3N5aGhFUkhaMUp2N1p4SmFDeEFDNjNuNGluRFJnUENqa0RtYkJvdmVnYlAwRlZrTEs2OF9XTUlnYkZHM1NvUnZpVDhyUTlpa2hXSnN2ekp3SHpnWWFVQWN0SXotR3FsQ2NZV18xTUtTLVJTQ2lWNVpZVmR5?oc=5)
 
 ---
 

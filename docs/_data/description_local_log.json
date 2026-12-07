@@ -162,9 +162,9 @@
       "date": "2026-11-19"
     },
     "aripiprazole": {
-      "tail": "In the US: 46 FDA applications (31 active)",
+      "tail": "In the US: 46 FDA applications (32 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "aripiprazole_lauroxil": {
       "tail": "In the US: 2 FDA applications (2 active)",
@@ -412,9 +412,9 @@
       "date": "2026-11-19"
     },
     "carisoprodol": {
-      "tail": "In the US: 36 FDA applications (14 active)",
+      "tail": "In the US: 36 FDA applications (13 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "carvedilol": {
       "tail": "In the US: 21 FDA applications (14 active)",
@@ -667,9 +667,9 @@
       "date": "2026-11-19"
     },
     "dalbavancin": {
-      "tail": "In the US: 6 FDA applications (6 active)",
+      "tail": "In the US: 7 FDA applications (7 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "dalteparin": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -757,9 +757,9 @@
       "date": "2026-11-19"
     },
     "dexmethylphenidate": {
-      "tail": "In the US: 24 FDA applications (18 active)",
+      "tail": "In the US: 24 FDA applications (17 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "dexpanthenol": {
       "tail": "In the US: 14 FDA applications (6 active), plus 2 OTC monograph/unapproved NDC listings",
@@ -1462,9 +1462,9 @@
       "date": "2026-11-19"
     },
     "lansoprazole": {
-      "tail": "In the US: 41 FDA applications (26 active)",
+      "tail": "In the US: 41 FDA applications (25 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "laronidase": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -1637,14 +1637,14 @@
       "date": "2026-11-19"
     },
     "melphalan": {
-      "tail": "In the US: 24 FDA applications (15 active)",
+      "tail": "In the US: 24 FDA applications (14 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "memantine": {
-      "tail": "In the US: 52 FDA applications (34 active)",
+      "tail": "In the US: 52 FDA applications (33 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "mepivacaine": {
       "tail": "In the US: 21 FDA applications (6 active)",
@@ -1867,9 +1867,9 @@
       "date": "2026-11-19"
     },
     "nevirapine": {
-      "tail": "In the US: 27 FDA applications (10 active)",
+      "tail": "In the US: 27 FDA applications (9 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-23"
+      "date": "2026-12-07"
     },
     "nicardipine": {
       "tail": "In the US: 30 FDA applications (20 active)",
@@ -2072,9 +2072,9 @@
       "date": "2026-11-19"
     },
     "phenylephrine": {
-      "tail": "In the US: 58 FDA applications (41 active), plus 1456 OTC monograph/unapproved NDC listings",
+      "tail": "In the US: 59 FDA applications (42 active), plus 1456 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "pimecrolimus": {
       "tail": "In the US: 3 FDA applications (3 active)",
@@ -2142,9 +2142,9 @@
       "date": "2026-11-19"
     },
     "potassium_chloride": {
-      "tail": "In the US: 285 FDA applications (145 active), plus 172 OTC monograph/unapproved NDC listings",
+      "tail": "In the US: 286 FDA applications (146 active), plus 172 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "potassium_iodide": {
       "tail": "In the US: 6 FDA applications (3 active), plus 169 OTC monograph/unapproved NDC listings",
@@ -6843,6 +6843,76 @@
       "date": "2026-11-30",
       "from": "\"Verapamil: predicted new indication Obsolete bundle branch block (evidence level L5). In the US: 79 FDA applications (29 active)\"",
       "to": "\"Verapamil: predicted new indication Obsolete bundle branch block (evidence level L5). In the US: 80 FDA applications (30 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/aripiprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Aripiprazole: predicted new indication Gaze palsy, familial horizontal, with progressive scoliosis (evidence level L5). In the US: 46 FDA applications (31 active)\"",
+      "to": "\"Aripiprazole: predicted new indication Gaze palsy, familial horizontal, with progressive scoliosis (evidence level L5). In the US: 46 FDA applications (32 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/carisoprodol.md",
+      "date": "2026-12-07",
+      "from": "\"Carisoprodol: predicted new indication insomnia (disease) (evidence level L5). In the US: 36 FDA applications (14 active)\"",
+      "to": "\"Carisoprodol: predicted new indication insomnia (disease) (evidence level L5). In the US: 36 FDA applications (13 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dalbavancin.md",
+      "date": "2026-12-07",
+      "from": "\"Dalbavancin: predicted new indication Postinfectious vasculitis (evidence level L5). In the US: 6 FDA applications (6 active)\"",
+      "to": "\"Dalbavancin: predicted new indication Postinfectious vasculitis (evidence level L5). In the US: 7 FDA applications (7 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexmethylphenidate.md",
+      "date": "2026-12-07",
+      "from": "\"Dexmethylphenidate: predicted new indication Specific developmental disorder (evidence level L5). In the US: 24 FDA applications (18 active)\"",
+      "to": "\"Dexmethylphenidate: predicted new indication Specific developmental disorder (evidence level L5). In the US: 24 FDA applications (17 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lansoprazole.md",
+      "date": "2026-12-07",
+      "from": "\"Lansoprazole: predicted new indication Duodenal obstruction (evidence level L5). In the US: 41 FDA applications (26 active)\"",
+      "to": "\"Lansoprazole: predicted new indication Duodenal obstruction (evidence level L5). In the US: 41 FDA applications (25 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/melphalan.md",
+      "date": "2026-12-07",
+      "from": "\"Melphalan: predicted new indication Female breast carcinoma (evidence level L5). In the US: 24 FDA applications (15 active)\"",
+      "to": "\"Melphalan: predicted new indication Female breast carcinoma (evidence level L5). In the US: 24 FDA applications (14 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/memantine.md",
+      "date": "2026-12-07",
+      "from": "\"Memantine: predicted new indication Pulmonary hypertension (evidence level L5). In the US: 52 FDA applications (34 active)\"",
+      "to": "\"Memantine: predicted new indication Pulmonary hypertension (evidence level L5). In the US: 52 FDA applications (33 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nevirapine.md",
+      "date": "2026-12-07",
+      "from": "\"Nevirapine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In the US: 27 FDA applications (10 active)\"",
+      "to": "\"Nevirapine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In the US: 27 FDA applications (9 active)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenylephrine.md",
+      "date": "2026-12-07",
+      "from": "\"Phenylephrine: predicted new indication Nasal cavity disease (evidence level L3). In the US: 58 FDA applications (41 active), plus 1456 OTC monograph/unapproved NDC listings\"",
+      "to": "\"Phenylephrine: predicted new indication Nasal cavity disease (evidence level L3). In the US: 59 FDA applications (42 active), plus 1456 OTC monograph/unapproved NDC listings\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/potassium_chloride.md",
+      "date": "2026-12-07",
+      "from": "\"Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). In the US: 285 FDA applications (145 active), plus 172 OTC monograph/unapproved NDC listings\"",
+      "to": "\"Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). In the US: 286 FDA applications (146 active), plus 172 OTC monograph/unapproved NDC listings\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

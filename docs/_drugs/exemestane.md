@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "EXEMESTANE"
 predicted_indications: ["antithrombin deficiency type 2", "amenorrhea (disease)", "factor 5 excess with spontaneous thrombosis", "heparin cofactor 2 deficiency", "thrombophilia", "migraine disorder", "migraine with brainstem aura"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Exemestane: predicted new indication Antithrombin deficiency type 2 (evidence level L5). Approved use: Not available in the compiled data"
 ---
 
@@ -50,8 +50,8 @@ There are **0 clinical trials** and **5 publications** (1 cohort study, 4 review
 | Predicted New Indication | Amenorrhea (the top-ranked prediction is antithrombin deficiency type 2, which has no evidence at all) |
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 9 of 12) |
-| Number of FDA Applications | 12 (active: 9) |
+| US Market Status | Marketed (active FDA-approved applications: 8 of 12) |
+| Number of FDA Applications | 12 (active: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -92,7 +92,7 @@ Currently no related clinical trials registered.
 | ANDA202602 | EXEMESTANE | ZYDUS PHARMS | Tablet; oral | Valid |
 | ANDA203315 | EXEMESTANE | RISING | Tablet; oral | Valid |
 | ANDA209208 | EXEMESTANE | UPSHER SMITH LABS | Tablet; oral | Valid |
-| ANDA210323 | EXEMESTANE | CIPLA | Tablet; oral | Valid |
+| ANDA210323 | EXEMESTANE | CIPLA | Tablet; oral | Discontinued in Drugs@FDA |
 
 Showing 5 of 12 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 

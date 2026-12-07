@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 595
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "DEXMETHYLPHENIDATE"
 predicted_indications: ["specific developmental disorder", "faciodigitogenital syndrome", "chondromyxoid fibroma", "multiple system atrophy", "variably protease-sensitive prionopathy", "manic bipolar affective disorder", "trichotillomania", "cerebellar ataxia", "autosomal dominant cerebellar ataxia", "postural orthostatic tachycardia syndrome"]
-description: "Dexmethylphenidate: predicted new indication Specific developmental disorder (evidence level L5). In the US: 24 FDA applications (18 active)"
+description: "Dexmethylphenidate: predicted new indication Specific developmental disorder (evidence level L5). In the US: 24 FDA applications (17 active)"
 ---
 
 # Dexmethylphenidate
@@ -50,8 +50,8 @@ but **no clinical trials** and **no publications** currently support this predic
 | Predicted New Indication | Specific developmental disorder |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 18 of 24) |
-| Number of FDA Applications | 24 (active: 18) |
+| US Market Status | Marketed (active FDA-approved applications: 17 of 24) |
+| Number of FDA Applications | 24 (active: 17) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -830,8 +830,8 @@
     "u": "/drugs/phenylephrine/",
     "l": "L3",
     "i": "nasal cavity disease",
-    "lt": 58,
-    "lv": 41,
+    "lt": 59,
+    "lv": 42,
     "r": 3,
     "rs": "Removed: \"with 12 valid US licenses\"",
     "x": 0
@@ -1348,7 +1348,7 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 27,
-    "lv": 10,
+    "lv": 9,
     "r": 2,
     "rs": "Removed: \"All nine authorizations are generic applications (ANDA) with cancelled status\"",
     "x": 0
@@ -1424,8 +1424,8 @@
     "u": "/drugs/potassium-chloride/",
     "l": "L4",
     "i": "renal tubular acidosis",
-    "lt": 285,
-    "lv": 145,
+    "lt": 286,
+    "lv": 146,
     "r": 3,
     "rs": "Removed: \"with 15 valid authorizations in the data\"",
     "x": 0
@@ -2114,17 +2114,6 @@
     "x": 0
    },
    {
-    "t": "Memantine",
-    "u": "/drugs/memantine/",
-    "l": "L5",
-    "i": "pulmonary hypertension",
-    "lt": 52,
-    "lv": 34,
-    "r": 3,
-    "rs": "Removed: \"with 13 valid licenses\"",
-    "x": 0
-   },
-   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -2180,6 +2169,17 @@
     "x": 0
    },
    {
+    "t": "Memantine",
+    "u": "/drugs/memantine/",
+    "l": "L5",
+    "i": "pulmonary hypertension",
+    "lt": 52,
+    "lv": 33,
+    "r": 3,
+    "rs": "Removed: \"with 13 valid licenses\"",
+    "x": 0
+   },
+   {
     "t": "Risperidone",
     "u": "/drugs/risperidone/",
     "l": "L5",
@@ -2188,6 +2188,17 @@
     "lv": 33,
     "r": 4,
     "rs": "Removed: \"with 10 valid licenses\"",
+    "x": 0
+   },
+   {
+    "t": "Aripiprazole",
+    "u": "/drugs/aripiprazole/",
+    "l": "L5",
+    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
+    "lt": 46,
+    "lv": 32,
+    "r": 5,
+    "rs": "Removed: \"with 11 valid licenses\"",
     "x": 0
    },
    {
@@ -2210,17 +2221,6 @@
     "lv": 32,
     "r": 3,
     "rs": "“Erythromycin is a macrolide antibiotic marketed in the United States i…” → pointer to the Quick Overview /…",
-    "x": 0
-   },
-   {
-    "t": "Aripiprazole",
-    "u": "/drugs/aripiprazole/",
-    "l": "L5",
-    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
-    "lt": 46,
-    "lv": 31,
-    "r": 5,
-    "rs": "Removed: \"with 11 valid licenses\"",
     "x": 0
    },
    {
@@ -2488,17 +2488,6 @@
     "x": 0
    },
    {
-    "t": "Lansoprazole",
-    "u": "/drugs/lansoprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 41,
-    "lv": 26,
-    "r": 3,
-    "rs": "Removed: \"Five more authorizations (all cancelled, 10 in total) are on record and not listed here\"",
-    "x": 0
-   },
-   {
     "t": "Lisinopril",
     "u": "/drugs/lisinopril/",
     "l": "L5",
@@ -2518,6 +2507,17 @@
     "lv": 26,
     "r": 2,
     "rs": "Removed: \"12 valid licenses are on the market in this country, and n\"",
+    "x": 0
+   },
+   {
+    "t": "Rivaroxaban",
+    "u": "/drugs/rivaroxaban/",
+    "l": "L5",
+    "i": "rheumatoid arthritis",
+    "lt": 30,
+    "lv": 26,
+    "r": 4,
+    "rs": "Removed: \"with 9 valid licenses\"",
     "x": 0
    },
    {
@@ -2543,22 +2543,22 @@
     "x": 0
    },
    {
+    "t": "Lansoprazole",
+    "u": "/drugs/lansoprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 41,
+    "lv": 25,
+    "r": 3,
+    "rs": "Removed: \"Five more authorizations (all cancelled, 10 in total) are on record and not listed here\"",
+    "x": 0
+   },
+   {
     "t": "Oxybutynin",
     "u": "/drugs/oxybutynin/",
     "l": "L5",
     "i": "restless legs syndrome",
     "lt": 43,
-    "lv": 25,
-    "r": 4,
-    "rs": "Removed: \"with 9 valid licenses\"",
-    "x": 0
-   },
-   {
-    "t": "Rivaroxaban",
-    "u": "/drugs/rivaroxaban/",
-    "l": "L5",
-    "i": "rheumatoid arthritis",
-    "lt": 29,
     "lv": 25,
     "r": 4,
     "rs": "Removed: \"with 9 valid licenses\"",
@@ -3170,17 +3170,6 @@
     "x": 0
    },
    {
-    "t": "Dexmethylphenidate",
-    "u": "/drugs/dexmethylphenidate/",
-    "l": "L5",
-    "i": "specific developmental disorder",
-    "lt": 24,
-    "lv": 18,
-    "r": 4,
-    "rs": "Removed: \"with nine valid authorizations\"",
-    "x": 0
-   },
-   {
     "t": "Prucalopride",
     "u": "/drugs/prucalopride/",
     "l": "L5",
@@ -3233,6 +3222,17 @@
     "lv": 17,
     "r": 3,
     "rs": "Removed: \"with 13 valid licenses\"",
+    "x": 0
+   },
+   {
+    "t": "Dexmethylphenidate",
+    "u": "/drugs/dexmethylphenidate/",
+    "l": "L5",
+    "i": "specific developmental disorder",
+    "lt": 24,
+    "lv": 17,
+    "r": 4,
+    "rs": "Removed: \"with nine valid authorizations\"",
     "x": 0
    },
    {
@@ -3511,17 +3511,6 @@
     "x": 0
    },
    {
-    "t": "Melphalan",
-    "u": "/drugs/melphalan/",
-    "l": "L5",
-    "i": "female breast carcinoma",
-    "lt": 24,
-    "lv": 15,
-    "r": 3,
-    "rs": "Removed: \"since both NDAs are cancelled\"",
-    "x": 0
-   },
-   {
     "t": "Metoclopramide",
     "u": "/drugs/metoclopramide/",
     "l": "L5",
@@ -3610,17 +3599,6 @@
     "x": 0
    },
    {
-    "t": "Carisoprodol",
-    "u": "/drugs/carisoprodol/",
-    "l": "L5",
-    "i": "insomnia (disease)",
-    "lt": 36,
-    "lv": 14,
-    "r": 2,
-    "rs": "Corrected: \"Carisoprodol has six single-ingredient US licence records in the data compiled for this report\"",
-    "x": 0
-   },
-   {
     "t": "Carvedilol",
     "u": "/drugs/carvedilol/",
     "l": "L5",
@@ -3673,6 +3651,17 @@
     "lv": 14,
     "r": 4,
     "rs": "Removed: \"with 8 valid licenses\"",
+    "x": 0
+   },
+   {
+    "t": "Melphalan",
+    "u": "/drugs/melphalan/",
+    "l": "L5",
+    "i": "female breast carcinoma",
+    "lt": 24,
+    "lv": 14,
+    "r": 3,
+    "rs": "Removed: \"since both NDAs are cancelled\"",
     "x": 0
    },
    {
@@ -3753,6 +3742,17 @@
     "x": 0
    },
    {
+    "t": "Carisoprodol",
+    "u": "/drugs/carisoprodol/",
+    "l": "L5",
+    "i": "insomnia (disease)",
+    "lt": 36,
+    "lv": 13,
+    "r": 2,
+    "rs": "Corrected: \"Carisoprodol has six single-ingredient US licence records in the data compiled for this report\"",
+    "x": 0
+   },
+   {
     "t": "Denosumab",
     "u": "/drugs/denosumab/",
     "l": "L5",
@@ -3794,17 +3794,6 @@
     "lv": 13,
     "r": 3,
     "rs": "“Fluvoxamine is marketed in the United States as single-ingredient prod…” → pointer to the Quick Overview /…",
-    "x": 0
-   },
-   {
-    "t": "Icosapent Ethyl",
-    "u": "/drugs/icosapent-ethyl/",
-    "l": "L5",
-    "i": "hemoglobinopathy",
-    "lt": 13,
-    "lv": 13,
-    "r": 5,
-    "rs": "Corrected: \"All 10 authorizations below are listed as valid.\"",
     "x": 0
    },
    {
@@ -3937,6 +3926,17 @@
     "lv": 12,
     "r": 5,
     "rs": "Removed: \"with 10 valid licenses\"",
+    "x": 0
+   },
+   {
+    "t": "Icosapent Ethyl",
+    "u": "/drugs/icosapent-ethyl/",
+    "l": "L5",
+    "i": "hemoglobinopathy",
+    "lt": 13,
+    "lv": 12,
+    "r": 5,
+    "rs": "Corrected: \"All 10 authorizations below are listed as valid.\"",
     "x": 0
    },
    {
@@ -4215,17 +4215,6 @@
     "x": 0
    },
    {
-    "t": "Leflunomide",
-    "u": "/drugs/leflunomide/",
-    "l": "L5",
-    "i": "brachydactyly-syndactyly syndrome",
-    "lt": 13,
-    "lv": 10,
-    "r": 3,
-    "rs": "Removed: \"with 9 valid licenses\"",
-    "x": 0
-   },
-   {
     "t": "Mexiletine",
     "u": "/drugs/mexiletine/",
     "l": "L5",
@@ -4358,17 +4347,6 @@
     "x": 0
    },
    {
-    "t": "Exemestane",
-    "u": "/drugs/exemestane/",
-    "l": "L5",
-    "i": "antithrombin deficiency type 2",
-    "lt": 12,
-    "lv": 9,
-    "r": 2,
-    "rs": "Removed: \"All 7 listings are cancelled\"",
-    "x": 0
-   },
-   {
     "t": "Fentanyl",
     "u": "/drugs/fentanyl/",
     "l": "L5",
@@ -4399,6 +4377,17 @@
     "lv": 9,
     "r": 3,
     "rs": "“Icatibant is a bradykinin B2 receptor antagonist that is marketed in t…” → pointer to the Quick Overview /…",
+    "x": 0
+   },
+   {
+    "t": "Leflunomide",
+    "u": "/drugs/leflunomide/",
+    "l": "L5",
+    "i": "brachydactyly-syndactyly syndrome",
+    "lt": 13,
+    "lv": 9,
+    "r": 3,
+    "rs": "Removed: \"with 9 valid licenses\"",
     "x": 0
    },
    {
@@ -4641,6 +4630,17 @@
     "lv": 8,
     "r": 2,
     "rs": "Removed: \"Two further cancelled authorisations are not shown: NDA220200 (Avopef, Avyxa Pharma) and ANDA074983…",
+    "x": 0
+   },
+   {
+    "t": "Exemestane",
+    "u": "/drugs/exemestane/",
+    "l": "L5",
+    "i": "antithrombin deficiency type 2",
+    "lt": 12,
+    "lv": 8,
+    "r": 2,
+    "rs": "Removed: \"All 7 listings are cancelled\"",
     "x": 0
    },
    {
@@ -4916,6 +4916,17 @@
     "lv": 7,
     "r": 2,
     "rs": "Removed: \"All five authorizations are valid, and no approved indication text is recorded for them\"",
+    "x": 0
+   },
+   {
+    "t": "Dalbavancin",
+    "u": "/drugs/dalbavancin/",
+    "l": "L5",
+    "i": "postinfectious vasculitis",
+    "lt": 7,
+    "lv": 7,
+    "r": 2,
+    "rs": "Removed: \"he US license records are all cancelled, and t\"",
     "x": 0
    },
    {
@@ -5301,17 +5312,6 @@
     "lv": 6,
     "r": 3,
     "rs": "Removed: \"All five authorizations are listed as valid in the data compiled for this report\"",
-    "x": 0
-   },
-   {
-    "t": "Dalbavancin",
-    "u": "/drugs/dalbavancin/",
-    "l": "L5",
-    "i": "postinfectious vasculitis",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"he US license records are all cancelled, and t\"",
     "x": 0
    },
    {

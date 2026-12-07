@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "MEMANTINE"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
-last_modified_at: 2026-11-24
-description: "Memantine: predicted new indication Pulmonary hypertension (evidence level L5). In the US: 52 FDA applications (34 active)"
+last_modified_at: 2026-12-08
+description: "Memantine: predicted new indication Pulmonary hypertension (evidence level L5). In the US: 52 FDA applications (33 active)"
 ---
 
 # Memantine
@@ -52,8 +52,8 @@ The evidence is real but modest in quality: the only Phase 3 trial is small (33 
 | Predicted New Indication | Pulmonary hypertension |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L5 (rests on one completed Phase 3 trial; quality is modest) |
-| US Market Status | Marketed (active FDA-approved applications: 34 of 52) |
-| Number of FDA Applications | 52 (active: 34) |
+| US Market Status | Marketed (active FDA-approved applications: 33 of 52) |
+| Number of FDA Applications | 52 (active: 33) |
 | Recommended Decision | Hold (research question; larger placebo-controlled trials are needed) |
 
 ## Why is This Prediction Reasonable?

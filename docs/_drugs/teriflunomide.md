@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 1214
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Teriflunomide: known uses and market status in the United States; currently no new candidate indication"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ All candidates produced by the TxGNN model for Teriflunomide that can be traced 
 | New predicted indications | None (all traceable model candidates are known uses) |
 | Known uses among model candidates | 1 |
 | Evidence level | Not applicable |
-| US Market Status | Marketed (active FDA-approved applications: 14 of 20) |
-| Number of FDA Applications | 20 (active: 14) |
+| US Market Status | Marketed (active FDA-approved applications: 13 of 20) |
+| Number of FDA Applications | 20 (active: 13) |
 
 ## Known uses among the model's candidates
 
@@ -76,7 +76,7 @@ All candidates produced by the TxGNN model for Teriflunomide that can be traced 
 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
-| ANDA209555 | TERIFLUNOMIDE | NATCO | Tablet; oral | Valid |
+| ANDA209555 | TERIFLUNOMIDE | NATCO | Tablet; oral | Discontinued in Drugs@FDA |
 | ANDA209572 | TERIFLUNOMIDE | ALEMBIC | Tablet; oral | Valid |
 | ANDA209598 | TERIFLUNOMIDE | HETERO LABS LTD V | Tablet; oral | Valid |
 | ANDA209623 | TERIFLUNOMIDE | MSN | Tablet; oral | Valid |

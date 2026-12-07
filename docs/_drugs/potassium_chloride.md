@@ -7,8 +7,8 @@ evidence_level: L4
 indication_count: 1
 monitor_inn: "POTASSIUM CHLORIDE"
 predicted_indications: ["renal tubular acidosis"]
-last_modified_at: 2026-12-01
-description: "Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). In the US: 285 FDA applications (145 active), plus 172 OTC monograph/unapproved NDC listings"
+last_modified_at: 2026-12-08
+description: "Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). In the US: 286 FDA applications (146 active), plus 172 OTC monograph/unapproved NDC listings"
 ---
 
 # Potassium Chloride
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be useful for **Renal Tubular Acidosis**, but th
 | Predicted New Indication | Renal tubular acidosis |
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 145 of 285; OTC monograph / unapproved listings: 172) |
-| Number of FDA Applications | 285 (active: 145) |
+| US Market Status | Marketed (active FDA-approved applications: 146 of 286; OTC monograph / unapproved listings: 172) |
+| Number of FDA Applications | 286 (active: 146) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -99,10 +99,10 @@ The data contain no approved-indication text. The main ones are:
 | ANDA074726 | KLOR-CON M10 | UPSHER SMITH LABS | Tablet, extended release; oral | Valid |
 | ANDA075604 | POTASSIUM CHLORIDE | ACTAVIS LABS FL INC | Tablet, extended release; oral | Valid |
 | ANDA076368 | POTASSIUM CHLORIDE | ADARE PHARMS INC | Tablet, extended release; oral | Valid |
-| ANDA077419 | POTASSIUM CHLORIDE | ACTAVIS LABS FL INC | Capsule, extended release; oral | Valid |
+| ANDA077419 | POTASSIUM CHLORIDE | ACTAVIS LABS FL INC | Capsule, extended release; oral | Discontinued in Drugs@FDA |
 | ANDA080205 | POTASSIUM CHLORIDE | HOSPIRA | Injectable; injection | Valid |
 
-Showing 5 of 457 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 458 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

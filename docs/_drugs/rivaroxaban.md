@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "RIVAROXABAN"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Rivaroxaban: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not available in the compiled data"
 ---
 
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **rheumatoid arthritis**, but t
 | Predicted New Indication | Rheumatoid arthritis |
 | TxGNN Prediction Score | 0.9957 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 25 of 29) |
-| Number of FDA Applications | 29 (active: 25) |
+| US Market Status | Marketed (active FDA-approved applications: 26 of 30) |
+| Number of FDA Applications | 30 (active: 26) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -90,7 +90,7 @@ Currently no related clinical trials registered.
 | ANDA208544 | RIVAROXABAN | AUROBINDO PHARMA LTD | Tablet; oral | Valid |
 | ANDA208546 | RIVAROXABAN | MSN | Tablet; oral | Valid |
 
-Showing 5 of 29 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 30 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

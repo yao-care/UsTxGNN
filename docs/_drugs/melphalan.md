@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 896
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "MELPHALAN"
 predicted_indications: ["female breast carcinoma", "rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma"]
-description: "Melphalan: predicted new indication Female breast carcinoma (evidence level L5). In the US: 24 FDA applications (15 active)"
+description: "Melphalan: predicted new indication Female breast carcinoma (evidence level L5). In the US: 24 FDA applications (14 active)"
 ---
 
 # Melphalan
@@ -49,8 +49,8 @@ with **7 clinical trials** (4 of them completed Phase 1/2 or Phase 2 studies tha
 | Predicted New Indication | Female breast carcinoma |
 | TxGNN Prediction Score | 0.9967 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 15 of 24) |
-| Number of FDA Applications | 24 (active: 15) |
+| US Market Status | Marketed (active FDA-approved applications: 14 of 24) |
+| Number of FDA Applications | 24 (active: 14) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -88,7 +88,7 @@ The evidence has important limits. In the supporting trials, melphalan is almost
 | ANDA090270 | MELPHALAN HYDROCHLORIDE | MYLAN INSTITUTIONAL | Injectable; injection | Valid |
 | ANDA090303 | MELPHALAN HYDROCHLORIDE | HIKMA | Injectable; injection | Valid |
 | ANDA201379 | MELPHALAN HYDROCHLORIDE | SAGENT PHARMS INC | Injectable; injection | Valid |
-| ANDA203393 | MELPHALAN HYDROCHLORIDE | FRESENIUS KABI USA | Injectable; injection | Valid |
+| ANDA203393 | MELPHALAN HYDROCHLORIDE | FRESENIUS KABI USA | Injectable; injection | Discontinued in Drugs@FDA |
 | ANDA203655 | MELPHALAN HYDROCHLORIDE | DR REDDYS | Injectable; injection | Valid |
 
 Showing 5 of 24 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).

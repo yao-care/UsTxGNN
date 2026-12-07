@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ICOSAPENT ETHYL"
 predicted_indications: ["hemoglobinopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Icosapent Ethyl: predicted new indication Hemoglobinopathy (evidence level L5). Approved use: Hypertriglyceridemia"
 ---
 
@@ -50,8 +50,8 @@ but currently there are **0 clinical trials** and **0 publications** supporting 
 | Predicted New Indication | Hemoglobinopathy |
 | TxGNN Prediction Score | 0.9909 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 13 of 13) |
-| Number of FDA Applications | 13 (active: 13) |
+| US Market Status | Marketed (active FDA-approved applications: 12 of 13) |
+| Number of FDA Applications | 13 (active: 12) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

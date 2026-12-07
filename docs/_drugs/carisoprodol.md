@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "CARISOPRODOL"
 predicted_indications: ["insomnia (disease)"]
-last_modified_at: 2026-11-24
-description: "Carisoprodol: predicted new indication insomnia (disease) (evidence level L5). In the US: 36 FDA applications (14 active)"
+last_modified_at: 2026-12-08
+description: "Carisoprodol: predicted new indication insomnia (disease) (evidence level L5). In the US: 36 FDA applications (13 active)"
 ---
 
 # Carisoprodol
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **insomnia (disease)**, but **n
 | Predicted New Indication | insomnia (disease) |
 | TxGNN Prediction Score | 0.9902 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 14 of 36) |
-| Number of FDA Applications | 36 (active: 14) |
+| US Market Status | Marketed (active FDA-approved applications: 13 of 36) |
+| Number of FDA Applications | 36 (active: 13) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

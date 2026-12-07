@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 835
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "LANSOPRAZOLE"
 predicted_indications: ["duodenal obstruction"]
-description: "Lansoprazole: predicted new indication Duodenal obstruction (evidence level L5). In the US: 41 FDA applications (26 active)"
+description: "Lansoprazole: predicted new indication Duodenal obstruction (evidence level L5). In the US: 41 FDA applications (25 active)"
 ---
 
 # Lansoprazole
@@ -49,8 +49,8 @@ but currently there are **0 clinical trials** and only **1 general review articl
 | Predicted New Indication | Duodenal obstruction |
 | TxGNN Prediction Score | 0.9968 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 26 of 41) |
-| Number of FDA Applications | 41 (active: 26) |
+| US Market Status | Marketed (active FDA-approved applications: 25 of 41) |
+| Number of FDA Applications | 41 (active: 25) |
 | Recommended Decision | Hold |
 
 A second prediction, **duodenal obstruction** (score 0.9968), was also generated. It has no trials or literature (Evidence Level L5) and no clear mechanistic link, so it is not pursued further here.
@@ -87,7 +87,7 @@ Currently no related clinical trials registered.
 | ANDA090763 | LANSOPRAZOLE | MYLAN PHARMS INC | Capsule, delayed rel pellets; oral | Valid |
 | ANDA091269 | LANSOPRAZOLE | DR REDDYS LABS LTD | Capsule, delayed rel pellets; oral | Valid |
 | ANDA200816 | LANSOPRAZOLE | ZYDUS PHARMS | Tablet, orally disintegrating, delayed release; oral | Valid |
-| ANDA201921 | LANSOPRAZOLE | NATCO PHARMA LTD | Capsule, delayed rel pellets; oral | Valid |
+| ANDA201921 | LANSOPRAZOLE | NATCO PHARMA LTD | Capsule, delayed rel pellets; oral | Discontinued in Drugs@FDA |
 
 Showing 5 of 41 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 

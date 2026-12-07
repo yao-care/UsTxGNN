@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 1042
 evidence_level: L3
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 monitor_inn: "PHENYLEPHRINE"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
-description: "Phenylephrine: predicted new indication Nasal cavity disease (evidence level L3). In the US: 58 FDA applications (41 active), plus 1456 OTC monograph/unapproved NDC listings"
+description: "Phenylephrine: predicted new indication Nasal cavity disease (evidence level L3). In the US: 59 FDA applications (42 active), plus 1456 OTC monograph/unapproved NDC listings"
 ---
 
 # Phenylephrine
@@ -52,8 +52,8 @@ This is largely an extension of existing indications, and the evidence is still 
 | Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L3 |
-| US Market Status | Marketed (active FDA-approved applications: 41 of 58; OTC monograph / unapproved listings: 1456) |
-| Number of FDA Applications | 58 (active: 41) |
+| US Market Status | Marketed (active FDA-approved applications: 42 of 59; OTC monograph / unapproved listings: 1456) |
+| Number of FDA Applications | 59 (active: 42) |
 | Recommended Decision | Hold |
 
 ---
@@ -106,7 +106,7 @@ The records contain no approved-indication text. Main entries:
 | ANDA210025 | PHENYLEPHRINE HYDROCHLORIDE | PH HEALTH | Solution; intravenous | Valid |
 | ANDA210333 | PHENYLEPHRINE HYDROCHLORIDE | MEITHEAL | Solution; intravenous | Valid |
 
-Showing 5 of 1514 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 1515 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

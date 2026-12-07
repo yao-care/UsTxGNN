@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "DALBAVANCIN"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "otitis externa", "ophthalmic herpes zoster", "infectious mononucleosis", "orbital cellulitis"]
-last_modified_at: 2026-11-24
-description: "Dalbavancin: predicted new indication Postinfectious vasculitis (evidence level L5). In the US: 6 FDA applications (6 active)"
+last_modified_at: 2026-12-08
+description: "Dalbavancin: predicted new indication Postinfectious vasculitis (evidence level L5). In the US: 7 FDA applications (7 active)"
 ---
 
 # Dalbavancin
@@ -50,8 +50,8 @@ but currently **0 clinical trials** and **0 publications** support this directio
 | Predicted New Indication | Postinfectious vasculitis |
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 6 of 6) |
-| Number of FDA Applications | 6 (active: 6) |
+| US Market Status | Marketed (active FDA-approved applications: 7 of 7) |
+| Number of FDA Applications | 7 (active: 7) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -94,7 +94,7 @@ Currently no related literature available.
 | ANDA219465 | DALBAVANCIN HYDROCHLORIDE | TEVA PHARMS INC | Powder; intravenous | Valid |
 | ANDA219604 | DALBAVANCIN HYDROCHLORIDE | BE PHARMS | Powder; intravenous | Valid |
 
-Showing 5 of 6 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 7 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

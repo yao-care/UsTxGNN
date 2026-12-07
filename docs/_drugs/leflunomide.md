@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "LEFLUNOMIDE"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-08
 description: "Leflunomide: predicted new indication Brachydactyly-Syndactyly Syndrome (evidence level L5). Approved use: Rheumatoid arthritis"
 ---
 
@@ -50,8 +50,8 @@ but currently **0 clinical trials** and **0 publications** support this directio
 | Predicted New Indication | Brachydactyly-Syndactyly Syndrome |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 10 of 13) |
-| Number of FDA Applications | 13 (active: 10) |
+| US Market Status | Marketed (active FDA-approved applications: 9 of 13) |
+| Number of FDA Applications | 13 (active: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -83,7 +83,7 @@ Currently no related literature available.
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
 | ANDA077086 | LEFLUNOMIDE | HERITAGE | Tablet; oral | Valid |
-| ANDA077087 | LEFLUNOMIDE | FOSUN WANBANG | Tablet; oral | Valid |
+| ANDA077087 | LEFLUNOMIDE | FOSUN WANBANG | Tablet; oral | Discontinued in Drugs@FDA |
 | ANDA077090 | LEFLUNOMIDE | APOTEX | Tablet; oral | Valid |
 | ANDA091369 | LEFLUNOMIDE | ALEMBIC PHARMS LTD | Tablet; oral | Valid |
 | ANDA211863 | LEFLUNOMIDE | LUPIN | Tablet; oral | Valid |

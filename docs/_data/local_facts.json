@@ -17,8 +17,8 @@
   "drugs_none_current": 21,
   "drugs_without_data": 60,
   "drugs_partial": 0,
-  "items_total": 19585,
-  "items_current": 9959
+  "items_total": 19589,
+  "items_current": 9954
  },
  "reviews": {
   "records": 2612,
@@ -39,8 +39,8 @@
    "t": "Potassium Chloride",
    "u": "/drugs/potassium-chloride/",
    "l": "L4",
-   "lt": 285,
-   "lv": 145,
+   "lt": 286,
+   "lv": 146,
    "r": 3,
    "i": "renal tubular acidosis"
   },
@@ -243,7 +243,7 @@
    "u": "/drugs/aripiprazole/",
    "l": "L5",
    "lt": 46,
-   "lv": 31,
+   "lv": 32,
    "r": 5,
    "i": "gaze palsy, familial horizontal, with progressive scoliosis"
   },

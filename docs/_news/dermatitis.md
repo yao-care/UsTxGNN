@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis. 3 articles, 7 related drugs."
+description: "Health news about dermatitis. 4 articles, 7 related drugs."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis?">
-<strong>dermatitis</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
+<strong>dermatitis</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
+
+---
 
 ### [Rethinking Atopic Dermatitis Through the Lens of Type 2 Inflammation - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTJHSUFIV3VTelRmeDJLMTFuZDRMOGlkQjlBcjJGMGVuREE4clM0dTVYYU1SUjh4Z0Y4ZmtFMEJVT1hsc211NHd4WjlIQmYwQ3d2MkFrVm1rWGZTQmYwbEdpN2QtclRhLXhFMllpdEdtNDhTTERSVFV1b0I3YVlacWFkNnRDb0g3UnoydTFrSF9KNjhaa094b1J1R3JBUXI3b2JPWFpqN3RjUQ?oc=5)
 

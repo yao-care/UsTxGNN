@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Donepezil News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [EatingWell](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
+
+---
+
+### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHRWUmR6
 <span class="news-basis">Link: “alzheimer disease” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
-
----
-
-### [‘Miracle': Missing Maryland man with Alzheimer's found playing piano in Philadelphia - NBC4 Washington](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsOURrYUlZbjdJaUducXJOdFg4WFFwYnhqVi1VQTdhc0xwaHZNajdoNURrdmpwWHF3UkNOZVJ6WmhMdE5rckdxV3JDYkJCanFJRFQ1dnRYMFhzdTlTMWg4bUFaMkNsZ1p0V0VHcXVJOTZUWkJndVNBdDdPY2VrVm1JUXlLUmMyM0haMUE5M1dGaDdIbDRjSE9od01IVU5HajBCTm5seVphT0gzU011SmxMS2Q0ZkNMRGxuU1dXNjBIaVBfZXN1cUlSZl9zNm9m0gHYAUFVX3lxTE1kRGNybi1ZR1NONl9UdjhDb3VFS3UyeUNEcW9hdW05X3BJd1FWRzRGNFNneGMzakpiY2lvS0w3cHpsZGFyQmZPQ01icGZiY21NUi14ZWVpMkVMVjNyX0xkbEZ6WjlDSXUtSkxsanlhTnBaekZTcHBqbmtYTTB3TG04UU1OQzlBd1prTEE1czREWWZ3Zy1RSVpBb1pGNGwtTXEzR0dxU1pqOHpHeENFY2JnNG9HRFFETVFHN3ZkVlVJeDhoelR5aTFabkY3VGM3eEk1RHdOM0VQWA?oc=5)
-
-2026-11-24 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsOURrYUlZbjdJaUducXJOdFg4WFFwYnhqVi1VQTdhc0xwaHZNajdoNURrdmpwWHF3UkNOZVJ6WmhMdE5rckdxV3JDYkJCanFJRFQ1dnRYMFhzdTlTMWg4bUFaMkNsZ1p0V0VHcXVJOTZUWkJndVNBdDdPY2VrVm1JUXlLUmMyM0haMUE5M1dGaDdIbDRjSE9od01IVU5HajBCTm5seVphT0gzU011SmxMS2Q0ZkNMRGxuU1dXNjBIaVBfZXN1cUlSZl9zNm9m0gHYAUFVX3lxTE1kRGNybi1ZR1NONl9UdjhDb3VFS3UyeUNEcW9hdW05X3BJd1FWRzRGNFNneGMzakpiY2lvS0w3cHpsZGFyQmZPQ01icGZiY21NUi14ZWVpMkVMVjNyX0xkbEZ6WjlDSXUtSkxsanlhTnBaekZTcHBqbmtYTTB3TG04UU1OQzlBd1prTEE1czREWWZ3Zy1RSVpBb1pGNGwtTXEzR0dxU1pqOHpHeENFY2JnNG9HRFFETVFHN3ZkVlVJeDhoelR5aTFabkY3VGM3eEk1RHdOM0VQWA?oc=5)
 
 ---
 

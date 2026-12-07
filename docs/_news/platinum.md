@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Platinum. 10 predicted indications."
 permalink: /news/platinum/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Platinum News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Platinum with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Narrative review finds uneven clinical maturity across pancreatic cancer non-coding RNAs](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+---
 
 ### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm8
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [WJAC](https://news.google.com/rss/articles/CBMihgFBVV95cUxOeE9pNFp1YUFGRDNQckdEVDgyMG9ObDV1SXJjLVppd1V1STl1aG50WUtqejdTX1czYmZLVm9JdWJJdXFaN3kwOGxyMEUtMVJNX2pPYU0taHBmRlJxX05Sb0Z5NTItVlRZR1pTUmctZ19wSzN5WExfYUJMelZtc2w4Q1JfLTNoUQ?oc=5)
-
----
-
-### [Gemcitabine Intravesical System Shows Durable Disease Control in Bladder Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3lkZXpMdEpqRXZMU0xoeDZCS0tuQ2xMZ2oyQ1AtbmZZUm96U3pLX1gxMkFnYnlGTXJlZjl6N245MndGdS1uZ2tieHhidTh2SzVFMDJtLTc1WFFWOWxuV3JpXzdxQQ?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Gemcitabine</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2); “bladder cancer” → predicted indication “urinary bladder carcinoma” (L1)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3lkZXpMdEpqRXZMU0xoeDZCS0tuQ2xMZ2oyQ1AtbmZZUm96U3pLX1gxMkFnYnlGTXJlZjl6N245MndGdS1uZ2tieHhidTh2SzVFMDJtLTc1WFFWOWxuV3JpXzdxQQ?oc=5)
 
 ---
 

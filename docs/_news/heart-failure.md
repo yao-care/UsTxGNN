@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 5 articles, 2 related drugs."
+description: "Health news about heart failure. 7 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Heavier, Fewer Reps Lower Blood Pressure in Heart Failure Exercise](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHBfMlI3RmQtVFc1bS1JaTFVTjJpR2ZNNTBNZzA0NFQ0bE1ROW1JcmpobEd5ZEQtRHN1TUJNSkt1OW5SSURKUzhycklaUHhaZUcwam1NVUxCNWs5RURyakFpc0hqWllwR2ZkdmZsZ0VuTHo2akdzZDUtN1d5cUJNZk00bDZvaF9HcFlLd1BJS3YydGVy?oc=5)
+
+2026-12-07
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHBfMlI3RmQtVFc1bS1JaTFVTjJpR2ZNNTBNZzA0NFQ0bE1ROW1JcmpobEd5ZEQtRHN1TUJNSkt1OW5SSURKUzhycklaUHhaZUcwam1NVUxCNWs5RURyakFpc0hqWllwR2ZkdmZsZ0VuTHo2akdzZDUtN1d5cUJNZk00bDZvaF9HcFlLd1BJS3YydGVy?oc=5)
+
+---
+
+### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
+
+2026-12-06
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
+
+---
 
 ### [‘Exciting times’: stem-cell treatments for heart failure show promise](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzbkZRQm1sRk1meDIxQjduenVOUnNHTDh0OTNqNXoyMjlNUkFNWk5UOFpRS3NyTzlRYlkwNnFkOUkxR1lSbkhQR3F1ZXUzRDM4dmNxQ2oxRFdPQ0NmMFdF?oc=5)
 

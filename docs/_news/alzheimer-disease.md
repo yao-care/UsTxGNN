@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cognitive decline (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # cognitive decline (alzheimer disease) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “cognitive decline” a
 2026-12-06
 
 Source: [EatingWell](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
+
+---
+
+### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
+
+2026-12-04
+
+Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGp
 2026-11-24
 
 Source: [NBC4 Washington](https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0JsOURrYUlZbjdJaUducXJOdFg4WFFwYnhqVi1VQTdhc0xwaHZNajdoNURrdmpwWHF3UkNOZVJ6WmhMdE5rckdxV3JDYkJCanFJRFQ1dnRYMFhzdTlTMWg4bUFaMkNsZ1p0V0VHcXVJOTZUWkJndVNBdDdPY2VrVm1JUXlLUmMyM0haMUE5M1dGaDdIbDRjSE9od01IVU5HajBCTm5seVphT0gzU011SmxMS2Q0ZkNMRGxuU1dXNjBIaVBfZXN1cUlSZl9zNm9m0gHYAUFVX3lxTE1kRGNybi1ZR1NONl9UdjhDb3VFS3UyeUNEcW9hdW05X3BJd1FWRzRGNFNneGMzakpiY2lvS0w3cHpsZGFyQmZPQ01icGZiY21NUi14ZWVpMkVMVjNyX0xkbEZ6WjlDSXUtSkxsanlhTnBaekZTcHBqbmtYTTB3TG04UU1OQzlBd1prTEE1czREWWZ3Zy1RSVpBb1pGNGwtTXEzR0dxU1pqOHpHeENFY2JnNG9HRFFETVFHN3ZkVlVJeDhoelR5aTFabkY3VGM3eEk1RHdOM0VQWA?oc=5)
-
----
-
-### [When a WA gun owner showed early signs of dementia - The Seattle Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmhvSk1xVHZHOW94NFhXS3hET0RWWUxYOFJ2bVp4bTNuV2Q4XzdKRWhwTGJVVG5JR0wwSWVxNnlYQ0JMbGRhcjJhVHY3Ri1ndnNpS3pPMWVYam54c1E2V2pzejczU3NBWFRhOFFXRG9iSXhpaFhJRnAxQVFOMUlRSWU1VzZ2aHl2c1BBUjVR?oc=5)
-
-2026-11-23
-
-Source: [The Seattle Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmhvSk1xVHZHOW94NFhXS3hET0RWWUxYOFJ2bVp4bTNuV2Q4XzdKRWhwTGJVVG5JR0wwSWVxNnlYQ0JMbGRhcjJhVHY3Ri1ndnNpS3pPMWVYam54c1E2V2pzejczU3NBWFRhOFFXRG9iSXhpaFhJRnAxQVFOMUlRSWU1VzZ2aHl2c1BBUjVR?oc=5)
 
 ---
 

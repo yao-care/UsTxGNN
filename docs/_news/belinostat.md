@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Belinostat. 3 predicted indications."
 permalink: /news/belinostat/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Belinostat News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Belinostat with the latest h
 </div>
 
 ## Related News (50)
+
+### [Narrative review finds uneven clinical maturity across pancreatic cancer non-coding RNAs](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+---
 
 ### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
 
@@ -524,16 +534,6 @@ Source: [PBS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01La
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RlZYcHg4NmRJSlg2UXpkSkhjd1EzMUgxQ1BnVGI3bHlNYXlyMC13NlNnZVlUZG9PQ01nYlNrZ1Y2WElmdTd5LU9jelhnMmtWNld4UUpyTlBtZWM5UUN5cHo3TEh4Zw?oc=5)
-
----
-
-### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofarabine. 8 predicted indications."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Clofarabine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Narrative review finds uneven clinical maturity across pancreatic cancer non-coding RNAs](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+---
 
 ### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
 
@@ -529,16 +539,6 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2xabldQMVlwTVpWR2pIQ3g4d2gtNXlJQ01TdkpjWDR4NjcydTMxSVVjVzVhQTdBMk9DOS1zSEFHaGxKR2ZMMlNtZS0xbGk3X3dnbk54MHlRaEs0a0dCTFNNVVU3MzhUTU52MVpWdFJDUmNZNlFoYkxYZXAxeE5WaTVpSDRKV3JNSERWazNnaUY0OFNmVkhJcXBwdlpVUnNnYmVCVnBuaHBZMldwcXhob09KWQ?oc=5)
-
----
-
-### [Single Mom, 47, Diagnosed With Stage 4 Pancreatic Cancer: ‘Not Ready to Give Up’](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVF95WUthR2xrc3FoYjV6R21ocDFnaUJrSUxvbzhrbWlDeTY4OFZJNWV6RmVDWWwzX2ZGbXNKTnlCZkt0YmRzVHhJY1l6ZG5pRUlvY3cxOVpBMDIxMzhTNk9NcDlDSW5VX2dCRUNSMDNScWJ2MWZFVEhDd2VwWkp5NG1Pcl9JU0JrMW1YZmhtOTc2Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L1)</span>
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVF95WUthR2xrc3FoYjV6R21ocDFnaUJrSUxvbzhrbWlDeTY4OFZJNWV6RmVDWWwzX2ZGbXNKTnlCZkt0YmRzVHhJY1l6ZG5pRUlvY3cxOVpBMDIxMzhTNk9NcDlDSW5VX2dCRUNSMDNScWJ2MWZFVEhDd2VwWkp5NG1Pcl9JU0JrMW1YZmhtOTc2Zw?oc=5)
 
 ---
 

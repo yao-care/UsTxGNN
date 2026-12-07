@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Lenalidomide News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [Narrative review finds uneven clinical maturity across pancreatic cancer non-coding RNAs](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGVWWkNYVWRnT0FWNW0xbEVJdVhjRXFjRFI1S1pSQ0d0UFZRMGVNbVFrbW10NEhZc1NlcGxPcWtNUmZDRTdPOFJzU3F6OTNMdjI3eFVELVZTSUY0T2FRUzFfQTkxaWx4UzFFOUJvaXI1bTRKVHhwNzVQcDJDNzNGeXRSeUNaaG5JQlRKTUNzNklPSDU1MUpVQmE2YWNubTVqMzRrRGtjQXByM01maUlPX3FNSQ?oc=5)
+
+---
 
 ### [Smoking cannabis probably causes cancer, WHO says - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzlDbDZlS0owdk5CWHBWMlVFUDROMTI1UG51MHNrRzVCSWZJNzJqRG9zeE9sdkZ6d1h4MndsREdZWlhaUm55VXVTMm9nRDNtZk9UQ0dlUmc1T2hpcVB2RjlEWFliRUlvZ3Zmc3pDN2ZLWEhUdEpxZG5HWDhxYWQzUHhMbS1mZGRGdjN0UnlfRTctYVlkRmticUludkRUbmhRbHNXdEpHa3c?oc=5)
 
@@ -525,16 +535,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVVQcXF5ckJ6UWc2cUNPMXQwZGtsaUc0cV9ENnhWOEdNYzJ0SUI4LUhEall6T0g5MUt0UVJtVmhIWVlRalJtc3plUm1MTW80REJWa2pUd29oS0k1YUhPVC1EQW1qMFhRVjRGd1RxcDdjVF9wQUVYTVFYU1VGV1oyUQ?oc=5)
-
----
-
-### [The evolving clinical trial landscape: Five key areas of oncology research - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRlBpRl9XNldzRENUOF8taGN2d042aHFKSWVsSEJLR3R5ZFpzYzRveXpjWDByS3FxWDhjT3hfU1h2bXFSVFNGM044Z0kyMl9NVnpVU1Z3cTZPdTJVZ21ROXkweTRKNm1HelliTHFBcDVJSnRjaEZlUm9pQm5WdTlOLUk3ckJjOE1kRmpJV01mOXFvLW9TY1F0azVoVUdIckxKMlFmSHY0VE5ZR2FDRlhuY250aTRzYjhvczZUenM2dldreXF2?oc=5)
-
-2026-12-04 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMixAFBVV95cUxPRlBpRl9XNldzRENUOF8taGN2d042aHFKSWVsSEJLR3R5ZFpzYzRveXpjWDByS3FxWDhjT3hfU1h2bXFSVFNGM044Z0kyMl9NVnpVU1Z3cTZPdTJVZ21ROXkweTRKNm1HelliTHFBcDVJSnRjaEZlUm9pQm5WdTlOLUk3ckJjOE1kRmpJV01mOXFvLW9TY1F0azVoVUdIckxKMlFmSHY0VE5ZR2FDRlhuY250aTRzYjhvczZUenM2dldreXF2?oc=5)
 
 ---
 

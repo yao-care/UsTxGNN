@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Spironolactone. 2 predicted indications."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Spironolactone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Spironolactone?">
-<strong>Spironolactone</strong> currently has <strong>19 news articles</strong>, with 2 predicted indications.
+<strong>Spironolactone</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Spironolactone with the late
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Heavier, Fewer Reps Lower Blood Pressure in Heart Failure Exercise](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHBfMlI3RmQtVFc1bS1JaTFVTjJpR2ZNNTBNZzA0NFQ0bE1ROW1JcmpobEd5ZEQtRHN1TUJNSkt1OW5SSURKUzhycklaUHhaZUcwam1NVUxCNWs5RURyakFpc0hqWllwR2ZkdmZsZ0VuTHo2akdzZDUtN1d5cUJNZk00bDZvaF9HcFlLd1BJS3YydGVy?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHBfMlI3RmQtVFc1bS1JaTFVTjJpR2ZNNTBNZzA0NFQ0bE1ROW1JcmpobEd5ZEQtRHN1TUJNSkt1OW5SSURKUzhycklaUHhaZUcwam1NVUxCNWs5RURyakFpc0hqWllwR2ZkdmZsZ0VuTHo2akdzZDUtN1d5cUJNZk00bDZvaF9HcFlLd1BJS3YydGVy?oc=5)
+
+---
+
+### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
+
+---
 
 ### [‘Exciting times’: stem-cell treatments for heart failure show promise](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzbkZRQm1sRk1meDIxQjduenVOUnNHTDh0OTNqNXoyMjlNUkFNWk5UOFpRS3NyTzlRYlkwNnFkOUkxR1lSbkhQR3F1ZXUzRDM4dmNxQ2oxRFdPQ0NmMFdF?oc=5)
 

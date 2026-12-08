@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Chlorthalidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorthalidone?">
-<strong>Chlorthalidone</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Chlorthalidone</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 <p><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Common Contaminants in Our Food Are Linked to Diabetes And Heart Disease, Major Study Finds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
+
+---
 
 ### [FDA accepts application for potential new inhaled treatment for PAH - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
 

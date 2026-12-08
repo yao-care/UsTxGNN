@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [An Existing Blood Cancer Drug Slowed a Rare Childhood Brain Tumor in Mice—But It Has Not Been Tested as an ATRT Treatment in Children - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJRdmpWeW1ZVG9Hekw5eFRrc1hhNTNYN3I4cUp1R3pFQzcwNHQ0Q1BVYXJnMmttMGhNOUYxVkx6OU1ha0Z6UXVDVHRnWGwtSHEyal80M0NsMURrR0t4NzBubE5TY2NHbFdGeF8xRGZreXZSUXhiVGJTTWNtaWlqYjh1cDd6RldTT1J3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span> <span class="news-indication-tag">ATRT</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJRdmpWeW1ZVG9Hekw5eFRrc1hhNTNYN3I4cUp1R3pFQzcwNHQ0Q1BVYXJnMmttMGhNOUYxVkx6OU1ha0Z6UXVDVHRnWGwtSHEyal80M0NsMURrR0t4NzBubE5TY2NHbFdGeF8xRGZreXZSUXhiVGJTTWNtaWlqYjh1cDd6RldTT1J3?oc=5)
+
+---
+
+### [Teen Who Survived Leukemia Makes Medical History by Undergoing the First Pediatric Robotic-Assisted Double Lung Transplant (Exclusive) - Yahoo News Canada](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnRqR1J1ZWVobTRVUk5uSFFnblV2Y2N2ZHAyZk9VdTlCVmhnN1I1ZzhmeTdITjNDYTVlWTBjUHlRMFFNZ3dvWFBJSTZoQU5KV2V6MmY4SUNtUzNLWUs5QUx6czdoaS01SlhLNWVRZW5XQTFqcXFzM1ptVWkwWWxITC1KYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnRqR1J1ZWVobTRVUk5uSFFnblV2Y2N2ZHAyZk9VdTlCVmhnN1I1ZzhmeTdITjNDYTVlWTBjUHlRMFFNZ3dvWFBJSTZoQU5KV2V6MmY4SUNtUzNLWUs5QUx6czdoaS01SlhLNWVRZW5XQTFqcXFzM1ptVWkwWWxITC1KYw?oc=5)
+
+---
 
 ### [Single Test Could Replace a Battery of Genetic Tests for Leukemia | Newswise](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0R5N1cwdVZxcWRJNy04b2lUSk9BMXV6QnRhdjJEZDBNaDBzVG5UQ1piVU4yaVdHSTB0cDVOcGhVWE1CSThQWDVIVG9DUGRnVkRmWE5tSmJmUmZDbG5MaXRlSzduaTA1LTJ5b0U5TEkwZmxLRzg5eWZmQUgzdHdwdGVKeWpwUzhxOXNtNjhyQk9VY09Yb1JwMzQtdEhSM0Ez0gGgAUFVX3lxTFA3RHk3VzB1VnFxZEk3LThvaVRKT0ExdXpCdGF2MkRkME1oMHNUblRDWmJVTjJpV0dJMHRwNU5waFVYTUJJOFBYNUhUb0NQZGdWRGZYTm1KYmZSZkNsbkxpdGVLN25pMDUtMnlvRTlMSTBmbEtHODl5ZmZBSDN0d3B0ZUp5anBTOHE5c202OHJCT1VjT1hvUnAzNC10SFIzQTM?oc=5)
 

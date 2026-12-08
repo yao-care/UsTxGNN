@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Besifloxacin. 8 predicted indications."
 permalink: /news/besifloxacin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Besifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Besifloxacin?">
-<strong>Besifloxacin</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Besifloxacin</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Besifloxacin with the latest
 <p><a href="{{ '/drugs/besifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Chagas disease diagnosis depends on clinical scenario and region, review finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
+
+---
 
 ### [Antigenic sugars identified for Chagas disease - Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
 

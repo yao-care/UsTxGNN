@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Istradefylline. 1 predicted indications."
 permalink: /news/istradefylline/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Istradefylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Istradefylline?">
-<strong>Istradefylline</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Istradefylline</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Istradefylline with the late
 <p><a href="{{ '/drugs/istradefylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Parkinson's Link With Gut Bacteria Suggests Unexpected, Simple Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUm4xQjF6SFg4N2NITlN6eDJFdUxXQzR6NkE3VS1XelFIMW01MHRsSTFSdXZlR3RpbENSUnlBc181ckxSN1JlV3pRdGtDR0JBX1NyOG9oWmFhQkwwTzFjSUlxdWRjQXhxYnFIbjRwS1ZQWGNnT1htTnV5WmdEUWxzb3hxME56cmtYbm1TRHJuZXk0c3lnTHZkTzd3bW1GQnlk?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUm4xQjF6SFg4N2NITlN6eDJFdUxXQzR6NkE3VS1XelFIMW01MHRsSTFSdXZlR3RpbENSUnlBc181ckxSN1JlV3pRdGtDR0JBX1NyOG9oWmFhQkwwTzFjSUlxdWRjQXhxYnFIbjRwS1ZQWGNnT1htTnV5WmdEUWxzb3hxME56cmtYbm1TRHJuZXk0c3lnTHZkTzd3bW1GQnlk?oc=5)
+
+---
 
 ### [The surprising food waste you’re throwing out that could prevent Parkinson’s: study - New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYldjN1dLRmN0Z3Blci14cmtHaTEtd1g2WVo3VEt0MGwzVG1neHdwUUhkMjl3Qmk3dXUyckYyLXFiY2kwZTJlWkdhSkRuenFfSjl3VEtDTjNnczVnanNFeXVUOEdlbXBuaGNSckV4eUtmeFRiRk9TWDdJeEt5bjFTTGlyTFB2QUUwZUtKM1d5RTRrN2NQbFY4eGhWbEtlR1A0ZHFr?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>46,XY disorder of sex development</li>
 <li>necrobiosis lipoidica</li>
-<li>nephrotic syndrome</li>
+<li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
 <li>iris disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHJmaTcwNFpFMG1DbDFGUVBZR1RsMXVxTkU5UWpKUkt5RUlmNDN1c1pQWnRYb3JkMlpkem1IQ2NCR2pjZkYwdTd0Wk5TdjhobWUxQl9TWUd1Q2t4WGxsYVRkUWJDUldpaUZrc1NEZF8tZTViOHJSSVZJWm1SVnNYTUJMMkZqZjlmY3pNM0tQZWFNYUM3U2pwNnJQUzg0UWRWT0FQOThSaUwxTkd0SUI3WDZZTUZsWXhM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHJmaTcwNFpFMG1DbDFGUVBZR1RsMXVxTkU5UWpKUkt5RUlmNDN1c1pQWnRYb3JkMlpkem1IQ2NCR2pjZkYwdTd0Wk5TdjhobWUxQl9TWUd1Q2t4WGxsYVRkUWJDUldpaUZrc1NEZF8tZTViOHJSSVZJWm1SVnNYTUJMMkZqZjlmY3pNM0tQZWFNYUM3U2pwNnJQUzg0UWRWT0FQOThSaUwxTkd0SUI3WDZZTUZsWXhM?oc=5)
+
+---
 
 ### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzZxSEdlQWRoWlFxVDFVYTZldThITTBvRU1PRHljd1hURFhXU1ZtVjdUVHhjQUdRRVRUZWdrSGNWZHpLVnhiVTEwQkN5RzlxOVYySFMteVZhV1I5ZnJPYlE5VktadTEwZEFTbENDWTRBRzA0OU5fNFh6QllHck5lZjd5RFB2NW1DNUlGR05hWklEWFNHOW11cGUxUXh4S3lw?oc=5)
 

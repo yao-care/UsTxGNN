@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Donepezil News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [EatingWell](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
+
+---
+
+### [Aging brain: Whole foods may best support brain health - Medical News Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEJ2WlFkVVNmSFgxM0dMUlZfU2lhNmVwUkxwVTMtOVdUeEVVRjZiVG1mREl1Q2ZFMzR1ZnlkSlJCTWFzNDVzb0tfZEtQLTh1YlJ0dVdfa3FtR0tRWU5jRXJxeFZQT3dtdkMwSEREM3JwdG1ZLUtzWjE3YkpjOWF2SUlfb29SVlhlZm1lbmJMc2JVX0RYRFotOVlvQzNycm4x?oc=5)
+
+2026-12-06 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEJ2WlFkVVNmSFgxM0dMUlZfU2lhNmVwUkxwVTMtOVdUeEVVRjZiVG1mREl1Q2ZFMzR1ZnlkSlJCTWFzNDVzb0tfZEtQLTh1YlJ0dVdfa3FtR0tRWU5jRXJxeFZQT3dtdkMwSEREM3JwdG1ZLUtzWjE3YkpjOWF2SUlfb29SVlhlZm1lbmJMc2JVX0RYRFotOVlvQzNycm4x?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMie0FVX3lxTFBMYUF0QjIxQ
 <span class="news-basis">Link: “alzheimer disease” → original (approved) indication</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHRWUmR6anpuM1dQZXp1cWlicnNLZU5kUV9kSjZITXFpcXpoTFpKVjBpd2JfcE5LVWxsb3pSeElEbm5jeVhWUG1SbXhxd1hwMlZYVS12NnlBT3FNcjNCbXhTNWs0UEpzTUxtT0ZYdTJDd0lyNF9lRENEdGlQWDEyY3VieDFHVkVkTExqcktZd2lhTzlJMDJoVG1qYmlUQXdxazhYckZMTDlfUlVn0gGyAUFVX3lxTE5DNFJzU0MyQWpPb3cxNUp1Y1FWVWsxUy1oQ1ZqRUtEbzFPRl9WNktFbjdEaTFDUUczNXpvZEtydG9YdlZFNWNyOFptQkYwMkhXSkNXZ1F2QmRrZ2d2VjNKRkJiMl9lNTRlSnpXNHlzcFNKd0ZnOURXdE1xM1d0elVkWUJ6Vl9JVWRGOEc1QTlnQXktamNva0ZVS3JidVB0dTh1WFM0RXZEX0FnMVBmUzFRUFE?oc=5)
-
----
-
-### [Neurologist reveals how a common chronic illness silently accelerates Alzheimer's risk](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
-
-2026-11-24 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">alzheimer disease</span>
-
-<span class="news-basis">Link: “alzheimer disease” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
 
 ---
 

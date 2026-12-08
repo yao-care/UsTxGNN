@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "warts (common wart) News"
+title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 4 articles, 1 related drugs."
+description: "Health news about wart (common wart). 8 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# warts (common wart) News
+# wart (common wart) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about wart (common wart)?">
+<strong>wart (common wart)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “warts” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “wart” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [Dutch Authorities Ban Potato Cultivation on Five Plots for at Least 20 Years After Potato Wart Finds](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLU9YMDQ5bEFsS3FBd3dUc28tZ1JGWV8zc1RFRllnR2NHeHBXQXoxZFkyNlk3TU9WNldXZmV5ZThvekZTcHdGbWNTWUQtUW80dm5lMUlScWJYNnoxQUVDelA4OGpxSWJMcVVpbzBhX0F4YkM0R1lqdFZPSTE3T1Qyc1dxbTlkMGFkU1RqbW1iOU5FUHNNVUFSVUlqUGVibmktRTBKanY2ZUtrbXU4U0RkSEtNdm9LbkpqUVFyaw?oc=5)
+
+2026-12-08
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLU9YMDQ5bEFsS3FBd3dUc28tZ1JGWV8zc1RFRllnR2NHeHBXQXoxZFkyNlk3TU9WNldXZmV5ZThvekZTcHdGbWNTWUQtUW80dm5lMUlScWJYNnoxQUVDelA4OGpxSWJMcVVpbzBhX0F4YkM0R1lqdFZPSTE3T1Qyc1dxbTlkMGFkU1RqbW1iOU5FUHNNVUFSVUlqUGVibmktRTBKanY2ZUtrbXU4U0RkSEtNdm9LbkpqUVFyaw?oc=5)
+
+---
+
+### [Boox Picco Review: This Is the Tiny E-Reader to Buy, Warts and All](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NYW5VQVNkTVp0ZXk1c3hDY1FTQzBMVEVzWXA2VEhYeFBka1dSdnhDRzFfRHhPNFg0MDM3ZjBWZUMxc2N4bFdBNVVrUDIyRzFsX1JoVTEwemphUlZZ?oc=5)
+
+2026-12-07
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NYW5VQVNkTVp0ZXk1c3hDY1FTQzBMVEVzWXA2VEhYeFBka1dSdnhDRzFfRHhPNFg0MDM3ZjBWZUMxc2N4bFdBNVVrUDIyRzFsX1JoVTEwemphUlZZ?oc=5)
+
+---
+
+### [Genital Warts Market Forecast to 2030: Size, Growth Rate, Trends, and Analysis - EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
+
+2026-12-07
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
+
+---
+
+### [Y&R's Cane Ashby Made An Off The Books Call And The Wart Man Might Have Answered - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
+
+2026-12-06
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
+
+---
 
 ### [Local Author Paul Feist Launches New Humour Book, Warts and All, at Bracebridge Library - South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
 

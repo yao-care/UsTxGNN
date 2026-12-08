@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Perphenazine?">
-<strong>Perphenazine</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Perphenazine</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <p><a href="{{ '/drugs/perphenazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [New federal telehealth rule could make it easier for Nevadans to access ADHD and anxiety medications - KTNV Las Vegas](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3BQUXhZWnViSTRuSzNLSUZ4U215R2JjNHVXblN6MzdxazQ4Ti1oVmRTTF9ucTdvLVM5R09JVUtMZU1LQnRkSGt6SVhrS2NlRUpmOGZlQ3cyZWJfalZIYlFBelZ5Y3FnckZ3cm9fQ2JxUmVKd0JOMU12SHlVaXdwSE1aWXpBajVxTkZMN2NKVG83YlFnaTU2aU1uRUZCNklXVkdIZGFUbk1lTHNyamRqNGYybS14OENTd1duLTF4WjFVTElZ?oc=5)
 
@@ -100,6 +100,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMG
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

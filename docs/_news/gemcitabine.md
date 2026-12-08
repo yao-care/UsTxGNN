@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemcitabine. 8 predicted indications."
 permalink: /news/gemcitabine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Gemcitabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Gemcitabine?">
-<strong>Gemcitabine</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Gemcitabine</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Gemcitabine with the latest 
 <p><a href="{{ '/drugs/gemcitabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Cretostimogene Plus Gemcitabine Yields Durable Event-Free Survival in BCG-Exposed or -Unresponsive NMIBC](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblVsMzE1SE5ycWNHa0RJVFUwNldseXlQZ2k2V3NxbFI1SnJvd0hMY2xNYkVsa1ctMk9ZNUYxdkxTYWk4bURqbnNQUFZwRG5tcTd6bURrNnhTY0tvZDlIblJzSU1fbW1IbVZJNDQxeHVXTzJaUzFsZFY4dTlCYUM1RXhFU0pzenI2RVhJZEloazZnbHdvN2Z5X01DSnZGbE04ZktPX2dkRjJUNWZLMlk3cXRpTlNzZUNIdTlNSzNEVXE?oc=5)
+
+2026-12-05 <span class="news-drug-tag">Gemcitabine</span> <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “gemcitabine” → the news mentions this drug</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblVsMzE1SE5ycWNHa0RJVFUwNldseXlQZ2k2V3NxbFI1SnJvd0hMY2xNYkVsa1ctMk9ZNUYxdkxTYWk4bURqbnNQUFZwRG5tcTd6bURrNnhTY0tvZDlIblJzSU1fbW1IbVZJNDQxeHVXTzJaUzFsZFY4dTlCYUM1RXhFU0pzenI2RVhJZEloazZnbHdvN2Z5X01DSnZGbE04ZktPX2dkRjJUNWZLMlk3cXRpTlNzZUNIdTlNSzNEVXE?oc=5)
+
+---
 
 ### [Gemcitabine Intravesical System Shows Durable Disease Control in Bladder Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3lkZXpMdEpqRXZMU0xoeDZCS0tuQ2xMZ2oyQ1AtbmZZUm96U3pLX1gxMkFnYnlGTXJlZjl6N245MndGdS1uZ2tieHhidTh2SzVFMDJtLTc1WFFWOWxuV3JpXzdxQQ?oc=5)
 

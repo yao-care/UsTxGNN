@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>35 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (35)
+
+### [Millions with high blood pressure may have an overlooked, curable health condition - Fox News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkxWSk5MVy1RM2JHNHl4WGgtb1ZDOWZqcGV3LXR6MzNKa0ZxVEhwOWNOSk1Kazg0Skp4TS1Yck9pMFdxYWlhR2FOcTVwVDNkenE3MmhGSl9BLVNuSmZGX1NaMzZod0tVd0tqMGgtY3JwdS1Kb2ZYdVZ4OXloZy1Ua2d0RTRjVXZJUDBVRWQ3WlZ5REdiUVFnaC1IMNIBoAFBVV95cUxOWS1RRDczMVhQM3pSNEs4OXhnSmlTRTJqU05BVGtERFluVnRoSWVRN2Jpdkw4QW9KNHllZEFhWTlLM2RRQldpLS15bGtZUTJCdnhyUUROY3dIRXo0blBTQzIxMkFMMHVLeWQ5dkMtcmpYcXdLU3k5aTdBd21CSm1idllrUnlDZTc3ZTZaLWg4UGlBb2pzdElmUDZfd0M5SERt?oc=5)
+
+2026-12-08 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkxWSk5MVy1RM2JHNHl4WGgtb1ZDOWZqcGV3LXR6MzNKa0ZxVEhwOWNOSk1Kazg0Skp4TS1Yck9pMFdxYWlhR2FOcTVwVDNkenE3MmhGSl9BLVNuSmZGX1NaMzZod0tVd0tqMGgtY3JwdS1Kb2ZYdVZ4OXloZy1Ua2d0RTRjVXZJUDBVRWQ3WlZ5REdiUVFnaC1IMNIBoAFBVV95cUxOWS1RRDczMVhQM3pSNEs4OXhnSmlTRTJqU05BVGtERFluVnRoSWVRN2Jpdkw4QW9KNHllZEFhWTlLM2RRQldpLS15bGtZUTJCdnhyUUROY3dIRXo0blBTQzIxMkFMMHVLeWQ5dkMtcmpYcXdLU3k5aTdBd21CSm1idllrUnlDZTc3ZTZaLWg4UGlBb2pzdElmUDZfd0M5SERt?oc=5)
+
+---
+
+### [Chemicals in everyday foods linked to cardiovascular disease](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
+
+---
 
 ### [Common Contaminants in Our Food Are Linked to Diabetes And Heart Disease, Major Study Finds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
 
@@ -46,6 +66,26 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
+
+---
+
+### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Potassium</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
+
+---
+
+### [Heart attack and stroke risk can be detected up to 30 years in advance, study finds - The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
 
 ---
 

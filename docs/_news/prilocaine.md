@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <li>manic bipolar affective disorder</li>
 <li>bronchitis</li>
 <li>migraine disorder</li>
-<li class="indication-matched">neuralgia<span class="indication-tag">📰 nerve pain</span></li>
+<li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
 <li>migraine with brainstem aura</li>
 <li>atopic eczema</li>
 <li>allergic asthma</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Millions Live With Nerve Pain That Today's Drugs Barely Touch. A Newly Patented, Non-Opioid Pill Aims to Change That](https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZVZzNNRWVJREJZZUZhSklMYWlIbGE5UzlwandOTUllY2R3eXZJanh2VFZfU0N5LVNRN3hUckx3R1E5RnB6TWlJSllXVHRWLTd5blRuaDJ1bkE2QTAtQzVHemp1cHZsNGF5X216SGQxZjdncWV1M3dqRFljaFBsQ203enk4MktJRXlqODBMQTVhNzBZWXJ2OEJvWGFrMU9yR1doX09WbUlvM3lZNUVfaWJxeWtpWW5JTExVNzRCNHdpejR1MkVOUTJUWUVTbHVDRlNzTTJHelY5T1hRQ3ZiRkRvTUlUcm1qZzVHWXc5cw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
 
 Source: [Barchart.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZVZzNNRWVJREJZZUZhSklMYWlIbGE5UzlwandOTUllY2R3eXZJanh2VFZfU0N5LVNRN3hUckx3R1E5RnB6TWlJSllXVHRWLTd5blRuaDJ1bkE2QTAtQzVHemp1cHZsNGF5X216SGQxZjdncWV1M3dqRFljaFBsQ203enk4MktJRXlqODBMQTVhNzBZWXJ2OEJvWGFrMU9yR1doX09WbUlvM3lZNUVfaWJxeWtpWW5JTExVNzRCNHdpejR1MkVOUTJUWUVTbHVDRlNzTTJHelY5T1hRQ3ZiRkRvTUlUcm1qZzVHWXc5cw?oc=5)
+
+---
+
+### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

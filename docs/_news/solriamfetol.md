@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Solriamfetol?">
-<strong>Solriamfetol</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Solriamfetol</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [New federal telehealth rule could make it easier for Nevadans to access ADHD and anxiety medications - KTNV Las Vegas](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3BQUXhZWnViSTRuSzNLSUZ4U215R2JjNHVXblN6MzdxazQ4Ti1oVmRTTF9ucTdvLVM5R09JVUtMZU1LQnRkSGt6SVhrS2NlRUpmOGZlQ3cyZWJfalZIYlFBelZ5Y3FnckZ3cm9fQ2JxUmVKd0JOMU12SHlVaXdwSE1aWXpBajVxTkZMN2NKVG83YlFnaTU2aU1uRUZCNklXVkdIZGFUbk1lTHNyamRqNGYybS14OENTd1duLTF4WjFVTElZ?oc=5)
 
@@ -101,6 +101,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMm
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
+
+---
+
+### [Schools give extra time and frequent breaks to children with ADHD. More and more research casts doubt on whether accommodations work - The Hechinger Report](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uRFg1VGVIV2VxRFpuOEVWMXN2QUdmSUxFMHBaMXFfZERUVkl2cVdQUmtab3lHZlk4ZE1YYXVRaTctVExzRnBwXy1vbEtkTVlURVdGN3V1Mk01cldFNjUzZGdzVHlHVVNPaGxIeXJB?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Hechinger Report](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uRFg1VGVIV2VxRFpuOEVWMXN2QUdmSUxFMHBaMXFfZERUVkl2cVdQUmtab3lHZlk4ZE1YYXVRaTctVExzRnBwXy1vbEtkTVlURVdGN3V1Mk01cldFNjUzZGdzVHlHVVNPaGxIeXJB?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cognitive decline (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cognitive decline (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-08
 ---
 
-# cognitive decline (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cognitive decline (alzheimer disease)?">
-<strong>cognitive decline (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cognitive decline” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “cognitive decline” a
 </div>
 
 ## Related News (50)
+
+### [4 over-the-counter meds that could increase your dementia risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2ZYZXMxb0hiQndmVk91NjlpbGh1WXpPdFRRR0NkMFZidEpsS1VpdlRkZFRhNm11c3p2cWJVQzE3REg3Z0Q1UDRqalZCZHJfdi02WU9Oc3d1cXd5Tk5fSWhKSGZlMEd5LVVjR0d2WmtETnEzVGx5cEJjajNwTnhaY1hUUE9xMnJOb3FqcjBXYlo4RjZ4UjBfaUFwNA?oc=5)
+
+2026-12-08
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2ZYZXMxb0hiQndmVk91NjlpbGh1WXpPdFRRR0NkMFZidEpsS1VpdlRkZFRhNm11c3p2cWJVQzE3REg3Z0Q1UDRqalZCZHJfdi02WU9Oc3d1cXd5Tk5fSWhKSGZlMEd5LVVjR0d2WmtETnEzVGx5cEJjajNwTnhaY1hUUE9xMnJOb3FqcjBXYlo4RjZ4UjBfaUFwNA?oc=5)
+
+---
 
 ### [Science Suggests These Foods May Help Reduce Your Risk of Cognitive Decline](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
 
@@ -421,14 +429,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMie0FVX3lxTFBMYUF0QjIxQ
 2026-11-24
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHRWUmR6anpuM1dQZXp1cWlicnNLZU5kUV9kSjZITXFpcXpoTFpKVjBpd2JfcE5LVWxsb3pSeElEbm5jeVhWUG1SbXhxd1hwMlZYVS12NnlBT3FNcjNCbXhTNWs0UEpzTUxtT0ZYdTJDd0lyNF9lRENEdGlQWDEyY3VieDFHVkVkTExqcktZd2lhTzlJMDJoVG1qYmlUQXdxazhYckZMTDlfUlVn0gGyAUFVX3lxTE5DNFJzU0MyQWpPb3cxNUp1Y1FWVWsxUy1oQ1ZqRUtEbzFPRl9WNktFbjdEaTFDUUczNXpvZEtydG9YdlZFNWNyOFptQkYwMkhXSkNXZ1F2QmRrZ2d2VjNKRkJiMl9lNTRlSnpXNHlzcFNKd0ZnOURXdE1xM1d0elVkWUJ6Vl9JVWRGOEc1QTlnQXktamNva0ZVS3JidVB0dTh1WFM0RXZEX0FnMVBmUzFRUFE?oc=5)
-
----
-
-### [Neurologist reveals how a common chronic illness silently accelerates Alzheimer's risk](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
-
-2026-11-24
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
 
 ---
 

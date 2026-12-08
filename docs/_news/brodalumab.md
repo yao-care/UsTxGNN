@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Retinitis Pigmentosa: Early Diagnosis Can Help Preserve Vision In Inherited Eye Disease Cases - Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+---
 
 ### [First-Episode Optic Neuritis Often Signals Underlying Neurological Disease - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEpBTWdRSS1JWm5mcW5CWGdrOWN0ZnQ2OFh0NndaMXExZU1IZkcxSnpNMnNoYWxBTm81bG16c01lcG8zRnhLaGIzcFR6N0FIUUF4TUNPS1N1cUI2MExQN0xsYUlHcHdCOUR5ZWthcjE3eWpmYlo3Z0x6X3RnZS1tUDRfTEQxZWdQci1rX05IZUMxcDZCa0xMbk5GWjU?oc=5)
 

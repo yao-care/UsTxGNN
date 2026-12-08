@@ -3,9 +3,9 @@ layout: default
 title: "eye disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye disease. 5 articles, 5 related drugs."
+description: "Health news about eye disease. 6 articles, 5 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # eye disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about eye disease?">
-<strong>eye disease</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
+<strong>eye disease</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “eye disease” and lis
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Retinitis Pigmentosa: Early Diagnosis Can Help Preserve Vision In Inherited Eye Disease Cases - Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+2026-12-05
+
+Source: [Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
+
+---
 
 ### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amifampridine. 2 predicted indications."
 permalink: /news/amifampridine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Amifampridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Amifampridine?">
-<strong>Amifampridine</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Amifampridine</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ This page combines the AI-predicted indications for Amifampridine with the lates
 <p><a href="{{ '/drugs/amifampridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (15)
+
+### [Glaucoma Device Study’s 24-Month Results Rest on Only 19 of 29 Patients, Letter Warns](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
+
+---
+
+### [ViaLase Announces Positive Five-Year Results From First-in-Human Trial of Novel FLIGHT Procedure in Glaucoma](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXY2d2lvNEpROENTWVZrSEpWTFhVZVB4SDRzaFZubmh5UmI4eTBrMU9EU0dYTl9HNHZ5UjBiU2I0aG9QaHZHV2tUTW5lbEd5dkQyaW5TYTFFck9sZDRJXzlOQWtWc0pBQkxEZndzTUtZN3F1dVUtRGRmd0Ftc3B0N1cyaE9aOUJ4ODBqb1JFbGtFY3RLSWFDVndjSWFWdkFJbWgzTzg1ai1xTTdsR3ozV1BvQmZ0RU02N2d5YUdIblVJVHhLd2I3WlVWeVZSZXhIbVp0ZkcwdEZuaHI5R3lsY0Jn?oc=5)
+
+---
+
+### [ViaLase Reports Sustained IOP Reduction at 5 Years Following Incision-Free Glaucoma Procedure](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3E2LTBhRVNxWkZqbi1VRDFEYVdxVm1nLUxYdWZjTlo5QmVkdHJqU0JZSVV4aUtlWndhSTZnVFJ4NHdCcXpTWE9aUGRhTEdNck5OR1dpLXoxYk9GUmtPVGJ1bDZIWWQtT1VuMEVSTDJ2RWNCWlREUEpmd1lmSm5NSVJJOXFjRGVvSFVqQWt2U2MwdDY5Y3h5QUR5TWxKc2QxMHQ1MUdFaEtGTUl5b3dWUlFscWlPdERDcGh3?oc=5)
+
+---
+
+### [Genetic Score Improves Glaucoma Risk Prediction](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFiYXViZWZxX0FpeVhCSTZaODFUX0FMQ1lETDFfWkJYdUJ1UXpldU5fb3hER1VYc1c5aDhsVzI5VVl0V0NZQnBWRUFGbE5mcmx3YjVIVEVUOTQzNGloM0xRVlF4VmY3TWxyeVk1SWJ4RGM5WTU0MEhaSS1RbHQ1bUo2MTc2THBDYmhRMFBLdXh3OWM?oc=5)
+
+---
+
+### [Genetic test sharpens glaucoma risk prediction - NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [NZ Optics](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHNyaE1kUlVIQ09KQVl1WEhOX2NJeHk2bUg1WjV6QVFLX3hhNERFUjZYTHVRTkNsMFpTSjhCOXZzcU1lR0owMDkxRmZ2aWpyZ3BXcEx0R1R4V19NWnN6RGlXdjNPZmljaXJBNnFPOGtoZGJsaEJ1RzBqZElnYW1JdVFvRkZWZTJnNW9nMw?oc=5)
+
+---
 
 ### [The Glaucoma Market Is Projected to Grow to $10.62 Billion by 2030](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmphdU5QQjIxZHBPYmdfYjBORjRFNmJwQWFNZDVHTGpVRkhWQjBUaVRaWWZXM2x3Smx1aU9lU05BeEE3M2c2aW56eUc0U3BUN044WHluTUhoX2Nyb3hsMG82OFkza3N0bTBtWGVTUEVBZ1hOSjR2RmRPVE4yeTFJdlNEbkxTSW0waUZ6ODU1bnFFbkJUYU1qVzdFaXU1MktpamdR?oc=5)
 

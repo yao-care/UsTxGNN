@@ -3,9 +3,9 @@ layout: default
 title: "nicotine addiction (nicotine dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nicotine addiction (nicotine dependence). 3 articles, 1 related drugs."
+description: "Health news about nicotine addiction (nicotine dependence). 6 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # nicotine addiction (nicotine dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about nicotine addiction (nicotine dependence)?">
-<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “nicotine addiction” 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Barnsley pupils explore the risks of smoking, vaping and nicotine addiction through live theatre performance - Barnsley Council](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS0zU05GbEltaWdFUkJ0MDhLRV9jdmE3UXkyWDlZcTJncFpHbFA2NlFTdVAyQ1FDcDlGWTZ4RGY4NXhKdGMxOHVsdFc2NjRoUlFNeUZZazhQSE9jcF9VUlQ5M3ZnNGhKQXc5Mk5BOEJoNU9HTDVDWUZTLVVlaWxpaUtMNDV6QnZKU080UHVlUzRZUDNocGFxb1NyMlNpSGhvQnBURUROODgzWVdkN2VXd0tjZ1RGQUxLM3lKNFNGMUFXcEF6dlRoU2VtWG9kVUlxSXNpUngyQVU?oc=5)
+
+2026-12-08
+
+Source: [Barnsley Council](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS0zU05GbEltaWdFUkJ0MDhLRV9jdmE3UXkyWDlZcTJncFpHbFA2NlFTdVAyQ1FDcDlGWTZ4RGY4NXhKdGMxOHVsdFc2NjRoUlFNeUZZazhQSE9jcF9VUlQ5M3ZnNGhKQXc5Mk5BOEJoNU9HTDVDWUZTLVVlaWxpaUtMNDV6QnZKU080UHVlUzRZUDNocGFxb1NyMlNpSGhvQnBURUROODgzWVdkN2VXd0tjZ1RGQUxLM3lKNFNGMUFXcEF6dlRoU2VtWG9kVUlxSXNpUngyQVU?oc=5)
+
+---
+
+### [The Most Definitive and Unnecessarily Extensive Exposé of Robert Pattinson’s Nicotine Addiction - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+2026-12-07
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjY4VHZaaENYd1FYRFM5enJCTEtCUWpuSGNjUmQ2NU9YN3d2dGd1Q29FY1hpZVM4RXFhZi02NlduOG5MSDgteDJjbXptMmJpRWtGYWxBak96WENHckZld21DMVBScmg1WUU4Y3lvcHBtRTFLTGRwd1J5bURFRE5ERlZ4Ny1iT0JCTmtTN1k4RHVGR3BoTU01a1ptMUVwc004Qy1OcnVDQllrdVBSLWpwalVWQ2Zpc0xwUzZEQWtrY3lCOG9MV1NjT1c3cVBYOUFlaFNIczg5ZWxVbFptaWtVT2ZjVDJLY1pDZC1zNzVNUFU5UQ?oc=5)
+
+---
+
+### [John Dicey Launches ‘That Quit Smoking Guy’ to Help People Break Free From Nicotine Addiction - MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1FNZVRXeTVOWWZuRmxDcW1xXzJaZU5hREtMZG0xcjZoTkpxZTFfQUh4RE5DSHB1MnVWM0NJRmJteFR1SmNNUXJkN2l5d0RqU3hvb09JdXkwb01Ka3E1d2dacldySUY5b0Y1anpxS0l3T3Jud1dRajJXY0xXNGN0UWE0S2Q2Z1NWakRQNkVkck1vZFpMUk5fN1Rrd3RwOG1vcTZvNG1JOUIwaHBxMlRuaFpLT2p1UVd0NkM3VXBDeWxwcGF5RWlGQm0ySmpiQUZOYTkzYV9rWndVWHp1Qy12MzNxZk50T1VRX3c?oc=5)
+
+2026-12-05
+
+Source: [MetroWest Daily News](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1FNZVRXeTVOWWZuRmxDcW1xXzJaZU5hREtMZG0xcjZoTkpxZTFfQUh4RE5DSHB1MnVWM0NJRmJteFR1SmNNUXJkN2l5d0RqU3hvb09JdXkwb01Ka3E1d2dacldySUY5b0Y1anpxS0l3T3Jud1dRajJXY0xXNGN0UWE0S2Q2Z1NWakRQNkVkck1vZFpMUk5fN1Rrd3RwOG1vcTZvNG1JOUIwaHBxMlRuaFpLT2p1UVd0NkM3VXBDeWxwcGF5RWlGQm0ySmpiQUZOYTkzYV9rWndVWHp1Qy12MzNxZk50T1VRX3c?oc=5)
+
+---
 
 ### [Building a Stronger African Response to Tobacco Use and Nicotine Addiction - Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
 

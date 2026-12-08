@@ -3,9 +3,9 @@ layout: default
 title: "dry eye (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 7 articles, 9 related drugs."
+description: "Health news about dry eye (dry eye syndrome). 9 articles, 9 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # dry eye (dry eye syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>7 news articles</strong> and 9 related drugs.
+<strong>dry eye (dry eye syndrome)</strong> currently has <strong>9 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Review finds blood-derived eye products best supported in severe dry eye](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOM3lxZHo5ZFM5eGNHWThCMHhmOEI3RW1CdFNjNkFrOE1zaVVCVDRhbFNJMVRCSzhMOUJuNGhydUN0MnFESXo2RW5CMVFXMWxIbHI3RW1mN3gwOV9lSVpuYzU2WlpNVXVHak4tRHZDc3RYWU5IaUtlVklBZ24xTVRtclQ2RVMwMDRNaWNTa1dCaHZTQVoyUXlTSGdwNGJfUQ?oc=5)
+
+---
+
+### [R&D Day Highlights Advances in Precision Dry Eye Treatment and Eye-to-Brain Neuroprotection - The Manila Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1FrNmljXzJpQXdpWUo4d3R5U0docVhvVFhtT0VGcFczOVBQMDZNRFFMTDVUVGZOdS0zMy1SVXRDUEZTanMzaGxDeGJWZlA0ZlRmaUxVSzByM0hUVWw0ajBucm9RZU9hQ0VNRmE3TlNCaVUzbmR6NU9sTlp3OEZmcXo0dG9lWUZzalBISlZsdFk3Z0EySnJhUXZ3Nld1a1g2ODlSVHpScEVMUlAzVDRzR1FmU2dIekJvdDdZVGdhU1Y3SmJhT0VudVlOMk5hTVh0V01vR1l1M3JweG9GYmdkQllHcDh5dVltbElsdG5tYjlKRWY4Nng00gH8AUFVX3lxTE5maGVWR2w3U3JsMFZjRnZiekJydFEtVTFXWF84WHBVRXpWaU9fMXpsa2tuOGNOcUVlay1wZS1JYjVvaDFuYi1QT3pHeHU4cnljamdHUlVpNDQ2Mklwb1FSanFUWXRzbkQ1MEhvRUQyYmlkZUp6cjV2SzhpRXphdWtWcE1oNzhEMjZNUVRWczlydkw5NzZhYS1VN0lHWkxOb1hlQWh1dF9QeHF5X1BfUXMtcXZlWk5obF96SVBjeHl5dTJQWnBKbU9VWEdpUWd1Y3NYZC00ZHNFTGxURWkyVlhNQWdiOW5VLTdQU2RrSHBDN0JCQldkN2RDU2x4Rg?oc=5)
+
+2026-12-08
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN1FrNmljXzJpQXdpWUo4d3R5U0docVhvVFhtT0VGcFczOVBQMDZNRFFMTDVUVGZOdS0zMy1SVXRDUEZTanMzaGxDeGJWZlA0ZlRmaUxVSzByM0hUVWw0ajBucm9RZU9hQ0VNRmE3TlNCaVUzbmR6NU9sTlp3OEZmcXo0dG9lWUZzalBISlZsdFk3Z0EySnJhUXZ3Nld1a1g2ODlSVHpScEVMUlAzVDRzR1FmU2dIekJvdDdZVGdhU1Y3SmJhT0VudVlOMk5hTVh0V01vR1l1M3JweG9GYmdkQllHcDh5dVltbElsdG5tYjlKRWY4Nng00gH8AUFVX3lxTE5maGVWR2w3U3JsMFZjRnZiekJydFEtVTFXWF84WHBVRXpWaU9fMXpsa2tuOGNOcUVlay1wZS1JYjVvaDFuYi1QT3pHeHU4cnljamdHUlVpNDQ2Mklwb1FSanFUWXRzbkQ1MEhvRUQyYmlkZUp6cjV2SzhpRXphdWtWcE1oNzhEMjZNUVRWczlydkw5NzZhYS1VN0lHWkxOb1hlQWh1dF9QeHF5X1BfUXMtcXZlWk5obF96SVBjeHl5dTJQWnBKbU9VWEdpUWd1Y3NYZC00ZHNFTGxURWkyVlhNQWdiOW5VLTdQU2RrSHBDN0JCQldkN2RDU2x4Rg?oc=5)
+
+---
 
 ### [Over Half of Indonesian Community Survey Participants Report Symptomatic Dry Eye](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzgyWXJ6NGRRZUpqMW9NbFpzbDR3WDNWVUw2b3c0LW9IaXlZMmNKZk83cHlpbVV2cXE1YkpuOWUwcjBzVnF6S2htWmtQTjloaWRvUk1Lejc2ZDNPV1ZOWmZqR2ZMdnMwVjZZTHhGQzk4VnlaLWZ6OE1NX1NSeXJQUV83V2g0dWxRR2dJeFNCLWtReXpyeWs4X0NlWnJaYlN3dzJSM3RlX0o?oc=5)
 

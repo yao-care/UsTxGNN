@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (18)
 
 ### [An Existing Blood Cancer Drug Slowed a Rare Childhood Brain Tumor in Mice—But It Has Not Been Tested as an ATRT Treatment in Children - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJRdmpWeW1ZVG9Hekw5eFRrc1hhNTNYN3I4cUp1R3pFQzcwNHQ0Q1BVYXJnMmttMGhNOUYxVkx6OU1ha0Z6UXVDVHRnWGwtSHEyal80M0NsMURrR0t4NzBubE5TY2NHbFdGeF8xRGZreXZSUXhiVGJTTWNtaWlqYjh1cDd6RldTT1J3?oc=5)
 
@@ -54,6 +54,46 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJ
 
 ---
 
+### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
+
+2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
+
+---
+
+### [Experimental mRNA vaccine shrinks neuroblastoma tumors by 70% in preclinical tests](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Periskopi](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
+
+---
+
+### [Sharing Lily’s Story on International Neuroblastoma Awareness Day - Alex's Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GSmRwMzZUVlBESTN0Ym9zSEo2aU8zaWVWV0k4T1hmODdtREd4ME9ySXBHNmI0Vm1iNEJjQ0tpNlZxQ2RTdFRTdTdxZE41QW9KNVpTX041LWlqek4wczZSeW8xY0NNUDhzUWNvTVQ3ZTRETEZVV2Qtbw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GSmRwMzZUVlBESTN0Ym9zSEo2aU8zaWVWV0k4T1hmODdtREd4ME9ySXBHNmI0Vm1iNEJjQ0tpNlZxQ2RTdFRTdTdxZE41QW9KNVpTX041LWlqek4wczZSeW8xY0NNUDhzUWNvTVQ3ZTRETEZVV2Qtbw?oc=5)
+
+---
+
+### [Teen Who Survived Leukemia Makes Medical History by Undergoing the First Pediatric Robotic-Assisted Double Lung Transplant (Exclusive)](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RsZE1oUXA2aUJtUHd5V3djcjR1U3VsZVpPQzk4NmRiYzNaOGYwMGRET3ZXUkx6MTNrTnlJaUtTM0huZVF2MlV0ZGtKODE1b2NvbU9oOFhwUVVrMFR2cjFRZFBOVFd6WkdxN21LdU9MTzJBeFk2ZTFHbzlnUmFUZnk5V29FaDhMUlBYbUtKTm1BSU42SlpqN0FXbw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RsZE1oUXA2aUJtUHd5V3djcjR1U3VsZVpPQzk4NmRiYzNaOGYwMGRET3ZXUkx6MTNrTnlJaUtTM0huZVF2MlV0ZGtKODE1b2NvbU9oOFhwUVVrMFR2cjFRZFBOVFd6WkdxN21LdU9MTzJBeFk2ZTFHbzlnUmFUZnk5V29FaDhMUlBYbUtKTm1BSU42SlpqN0FXbw?oc=5)
+
+---
+
 ### [Teen Who Survived Leukemia Makes Medical History by Undergoing the First Pediatric Robotic-Assisted Double Lung Transplant (Exclusive) - Yahoo News Canada](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnRqR1J1ZWVobTRVUk5uSFFnblV2Y2N2ZHAyZk9VdTlCVmhnN1I1ZzhmeTdITjNDYTVlWTBjUHlRMFFNZ3dvWFBJSTZoQU5KV2V6MmY4SUNtUzNLWUs5QUx6czdoaS01SlhLNWVRZW5XQTFqcXFzM1ptVWkwWWxITC1KYw?oc=5)
 
 2026-12-06 <span class="news-indication-tag">leukemia</span>
@@ -61,6 +101,36 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJ
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnRqR1J1ZWVobTRVUk5uSFFnblV2Y2N2ZHAyZk9VdTlCVmhnN1I1ZzhmeTdITjNDYTVlWTBjUHlRMFFNZ3dvWFBJSTZoQU5KV2V6MmY4SUNtUzNLWUs5QUx6czdoaS01SlhLNWVRZW5XQTFqcXFzM1ptVWkwWWxITC1KYw?oc=5)
+
+---
+
+### [Community rallies for Allie (6) in neuroblastoma battle as GoFundMe nears €65k - Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVtY3F2TC1qUlg1dmdQcl9Ec21abDlKZDNYSVlLT3EzNEgwUXJPXzktc21EUW5SRTl0VkFfWEZsMlQtVUtPWE1UVC1hR3lrdFQ1RFA5TnR3TGltZ0VQUFdzcGJXSEh4ekdGTW1lUkR5dzV0Ni1ZWG14THUyVFlJUUdyX1FpRlFUeFp6UTNR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVtY3F2TC1qUlg1dmdQcl9Ec21abDlKZDNYSVlLT3EzNEgwUXJPXzktc21EUW5SRTl0VkFfWEZsMlQtVUtPWE1UVC1hR3lrdFQ1RFA5TnR3TGltZ0VQUFdzcGJXSEh4ekdGTW1lUkR5dzV0Ni1ZWG14THUyVFlJUUdyX1FpRlFUeFp6UTNR?oc=5)
+
+---
+
+### [Mesenchymal Cell State Preserves STING Immune Signaling in Chemoresistant Neuroblastoma Models](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW0tQ2JDMjdUZnVmNjNZdHNqd2QtYmpTcE1ORUw1U3VFV1VpNWVkdURZaEd5RlRwclRiWGdvQkRMR1lJWkJIcU9nMDhEbVNRQm9hcUFzU3JuOHdMbnc0Z1VWOElzeVJNSlZPOHFFeGR0ZG9WWURNeHdtMWR2WmhKNWk1Ny1Yalg1UkEyWUdkMG1udGk5ZU03SElrbWlPN3A1cEg3RzF4QWxMLU5FMGF2MHFFZUVFaXoweUMw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW0tQ2JDMjdUZnVmNjNZdHNqd2QtYmpTcE1ORUw1U3VFV1VpNWVkdURZaEd5RlRwclRiWGdvQkRMR1lJWkJIcU9nMDhEbVNRQm9hcUFzU3JuOHdMbnc0Z1VWOElzeVJNSlZPOHFFeGR0ZG9WWURNeHdtMWR2WmhKNWk1Ny1Yalg1UkEyWUdkMG1udGk5ZU03SElrbWlPN3A1cEg3RzF4QWxMLU5FMGF2MHFFZUVFaXoweUMw?oc=5)
+
+---
+
+### [Will Shipley gave $10,000 in 2022 to the hospital that treated his fellow Charlotte native Isabella Santos, who died of neuroblastoma at 7; he's now raising $250,000 more for CHOP - Athlon Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWY0MXBrQ1dDczFUc2pPQmR6TWdyUGJ2ZjN5THBfZzBqVGd2aFZWZmJmZHppSHgwdkJKcTlVbnRZRmV2emoxTkNtbHBpSXF3a1NSLWtwbDBURFRYTnFNWFByXzJwb0otVk10WVFIZUNKMmx4TTdwMlJaemdPMnh6dm9qc3lyTWxLNzFIZlFkcllwcndhRnhodjRB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Athlon Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWY0MXBrQ1dDczFUc2pPQmR6TWdyUGJ2ZjN5THBfZzBqVGd2aFZWZmJmZHppSHgwdkJKcTlVbnRZRmV2emoxTkNtbHBpSXF3a1NSLWtwbDBURFRYTnFNWFByXzJwb0otVk10WVFIZUNKMmx4TTdwMlJaemdPMnh6dm9qc3lyTWxLNzFIZlFkcllwcndhRnhodjRB?oc=5)
 
 ---
 

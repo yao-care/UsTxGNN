@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasterone. 10 predicted indications."
 permalink: /news/prasterone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Prasterone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Prasterone?">
-<strong>Prasterone</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Prasterone</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prasterone with the latest h
 <p><a href="{{ '/drugs/prasterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Roche’s Gazyva/Gazyvaro advances across lupus spectrum as FDA approves new SLE treatment - Indian Pharma Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTXBtUGNfRGdKZUd3MkJCcDNWYTRfbmpMTjBFNFFzUnFlN0dMM0hCLS1IU2tJMFpCMHdLY0xHZWx4RW1fa19jcHNEaHdiTlg1M1NaWXVmRTRDNzU3ZHpKazd2dkdvbnkzZ0pabkdiMzVpdFBhZzRQS3RRVXItMzUyV1ZydG9GUXV1NzFOUnlsSi1jakFNWTVKcDB6WmtBVzhSTUNIc2ItWmdtM242bko5cDI3M2xVMzktOUpFZmFtdzNYTmNxSlJFSGln0gHYAUFVX3lxTE5XT0lxQjRKd2JmbE5tNVpUdFY4aXhaZWJSekdlVjY2R1VfRVNJVmhWY1g2b0liTkxlSGt4ZlJmSEtwVWVjM1NOV1RuejNHZEJ6MU1yZGloZU9tcVhDRDNwQndRZTMxbXF6Rk1qbW5BODFRVGhWX0cxMFNjemZtS2xZSjZqVW0yZS1ObUhMa0xWVThBT1dGbEN2d0JjMF9KSC0xaHc3LU1ucl8yTUVMcFZtSFhWdkRqSElVYTN0ejMyMEpjTWZpeDY0bjVaX001elVVakhYcVlMRg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTXBtUGNfRGdKZUd3MkJCcDNWYTRfbmpMTjBFNFFzUnFlN0dMM0hCLS1IU2tJMFpCMHdLY0xHZWx4RW1fa19jcHNEaHdiTlg1M1NaWXVmRTRDNzU3ZHpKazd2dkdvbnkzZ0pabkdiMzVpdFBhZzRQS3RRVXItMzUyV1ZydG9GUXV1NzFOUnlsSi1jakFNWTVKcDB6WmtBVzhSTUNIc2ItWmdtM242bko5cDI3M2xVMzktOUpFZmFtdzNYTmNxSlJFSGln0gHYAUFVX3lxTE5XT0lxQjRKd2JmbE5tNVpUdFY4aXhaZWJSekdlVjY2R1VfRVNJVmhWY1g2b0liTkxlSGt4ZlJmSEtwVWVjM1NOV1RuejNHZEJ6MU1yZGloZU9tcVhDRDNwQndRZTMxbXF6Rk1qbW5BODFRVGhWX0cxMFNjemZtS2xZSjZqVW0yZS1ObUhMa0xWVThBT1dGbEN2d0JjMF9KSC0xaHc3LU1ucl8yTUVMcFZtSFhWdkRqSElVYTN0ejMyMEpjTWZpeDY0bjVaX001elVVakhYcVlMRg?oc=5)
+
+---
 
 ### [Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus - Fierce Pharma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma) News"
+title: "NMIBC (non-invasive bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma). 3 articles, 2 related drugs."
+description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 6 articles, 2 related drugs."
 permalink: /news/non-invasive-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
-# non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma) News
+# NMIBC (non-invasive bladder urothelial carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma)?">
-<strong>non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about NMIBC (non-invasive bladder urothelial carcinoma)?">
+<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “non-muscle invasive bladder cancer” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “NMIBC” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “non-muscle invasive bl
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Cretostimogene Improves 12-Month RFS vs Surveillance in Intermediate-Risk NMIBC](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnZsdmRwbllteG9RU1BaaFNPLUhxYkJndE9JSTg5ME5PUHJyQ0FMR1VDUll4X2QwNXdvQ1M0bXE2TWJYRkR0MUJmQmY3QUpSS3UwMkM2UFVNWUpCcVNyMzRQQm5ySkNkZ3dMbTJPd3VleUtFY1lYLU9acE8wLUY0UVdIRzFXekVGT2dUS2FYOFZISHNCbUE0THpkcDZSN1RRM3Y4NXhCbXhCcmVqY0YtSWpXUnA?oc=5)
+
+2026-12-07
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnZsdmRwbllteG9RU1BaaFNPLUhxYkJndE9JSTg5ME5PUHJyQ0FMR1VDUll4X2QwNXdvQ1M0bXE2TWJYRkR0MUJmQmY3QUpSS3UwMkM2UFVNWUpCcVNyMzRQQm5ySkNkZ3dMbTJPd3VleUtFY1lYLU9acE8wLUY0UVdIRzFXekVGT2dUS2FYOFZISHNCbUE0THpkcDZSN1RRM3Y4NXhCbXhCcmVqY0YtSWpXUnA?oc=5)
+
+---
+
+### [AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2QtQ3JYcVNvakVXRno3LUpTZ3Vua3N1bFc3Z0RsX2h4X0pmdFpaeVItZ2dESnlDeWNMV20tZVVKeTZpMmlwdEJtQnBtcEpsNkdUNDQzUDdsN1NNelVZQnZpMGwzVUVrT2gzU2NmWnZBWWRSUm04X1lQT0pBUG5VTW5uX0wtbXNud0dmQ015WFY4TkdETGRuVDNrZkdWZE5Ndi1La3RhckZWYjE3NmxOZFVZcUFkb1J5TFpheWRB?oc=5)
+
+2026-12-05
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2QtQ3JYcVNvakVXRno3LUpTZ3Vua3N1bFc3Z0RsX2h4X0pmdFpaeVItZ2dESnlDeWNMV20tZVVKeTZpMmlwdEJtQnBtcEpsNkdUNDQzUDdsN1NNelVZQnZpMGwzVUVrT2gzU2NmWnZBWWRSUm04X1lQT0pBUG5VTW5uX0wtbXNud0dmQ015WFY4TkdETGRuVDNrZkdWZE5Ndi1La3RhckZWYjE3NmxOZFVZcUFkb1J5TFpheWRB?oc=5)
+
+---
+
+### [Cretostimogene Plus Gemcitabine Yields Durable Event-Free Survival in BCG-Exposed or -Unresponsive NMIBC](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblVsMzE1SE5ycWNHa0RJVFUwNldseXlQZ2k2V3NxbFI1SnJvd0hMY2xNYkVsa1ctMk9ZNUYxdkxTYWk4bURqbnNQUFZwRG5tcTd6bURrNnhTY0tvZDlIblJzSU1fbW1IbVZJNDQxeHVXTzJaUzFsZFY4dTlCYUM1RXhFU0pzenI2RVhJZEloazZnbHdvN2Z5X01DSnZGbE04ZktPX2dkRjJUNWZLMlk3cXRpTlNzZUNIdTlNSzNEVXE?oc=5)
+
+2026-12-05
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblVsMzE1SE5ycWNHa0RJVFUwNldseXlQZ2k2V3NxbFI1SnJvd0hMY2xNYkVsa1ctMk9ZNUYxdkxTYWk4bURqbnNQUFZwRG5tcTd6bURrNnhTY0tvZDlIblJzSU1fbW1IbVZJNDQxeHVXTzJaUzFsZFY4dTlCYUM1RXhFU0pzenI2RVhJZEloazZnbHdvN2Z5X01DSnZGbE04ZktPX2dkRjJUNWZLMlk3cXRpTlNzZUNIdTlNSzNEVXE?oc=5)
+
+---
 
 ### [CG Oncology Reports Positive Phase 3 PIVOT-006 and CORE-008 Data for Cretostimogene in Non-Muscle Invasive Bladder Cancer - Quiver Quantitative](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcTVDNEZHRERSVXRIbWhzRF9seEJPRDlISHFfQkdzeDduVlRzZ2pVVWhCUmE5SE5HeUR6V05nY0hZaV9BUmppbnlGOFBOOUlzTWx5dTFURVdPV2ExMEVGVl9DNjhGcHNzei1KNjZacmhuZ1EtUUw4cXJRelFOcVNkcTBHQzNOS09vc3lIWW5YRlN5VkRVZXdiT0JZVWFfYy11VEdKbTlDSFFtck9GUkJ2VGNIZmFuX014a09IU2haWDYyTHJzMnBRR1dZbG5fZHlRWHZ3LWt2ZVNDeDl0ZGVZZ2tIYmpXUnpfOGc?oc=5)
 

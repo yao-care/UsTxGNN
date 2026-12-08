@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Ziconotide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ziconotide?">
-<strong>Ziconotide</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Ziconotide</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (44)
+
+### [Harbour BioMed Names Philip Just Larsen as Obesity, Metabolic Scientific Advisor - Contract Pharma](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2loZ0NNelQ5MzRVVnMza3ByWndBWHdnQ0pGb3JHcl9WdW5vdUVsb3ptR0tOaldmOWJYd1JwZ21oSDdIWXpWczZ5ZkQ1ZEhzcWxHdXdKSG0yYlpZRC00Ul9mOTVoWlMxT2w0d3hQSm5rQ1JJN1BnZXpPRUotUC1ZR1VPd0c1VXJRb0pFVmdNUkZyLWdia0JhTFhvc05GRTB3WlZKRVBweTBDcHhMY1Q3dnVSU2NQSTdJNEZjWGZuSGVhN28?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Contract Pharma](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2loZ0NNelQ5MzRVVnMza3ByWndBWHdnQ0pGb3JHcl9WdW5vdUVsb3ptR0tOaldmOWJYd1JwZ21oSDdIWXpWczZ5ZkQ1ZEhzcWxHdXdKSG0yYlpZRC00Ul9mOTVoWlMxT2w0d3hQSm5rQ1JJN1BnZXpPRUotUC1ZR1VPd0c1VXJRb0pFVmdNUkZyLWdia0JhTFhvc05GRTB3WlZKRVBweTBDcHhMY1Q3dnVSU2NQSTdJNEZjWGZuSGVhN28?oc=5)
+
+---
+
+### [Eli Lilly Looks to Expand Obesity Market Positioning: Report](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWpDMExFSW5uMG1PbUdudG1la0NYdVNxaFc0aGttNHdjVXEwQnVGTnM3UUxmTV9PNG8wSXRVNWRhM2pkdW9HdHZ4cVNjc3g2Rjg0bWV1X1BtODAxNW9KTUdhMFVFY2pWWklkMU5IaUhHZTBSZGxlN1l6QldUd2d3am85Q19XZFA1?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [PharmExec.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWpDMExFSW5uMG1PbUdudG1la0NYdVNxaFc0aGttNHdjVXEwQnVGTnM3UUxmTV9PNG8wSXRVNWRhM2pkdW9HdHZ4cVNjc3g2Rjg0bWV1X1BtODAxNW9KTUdhMFVFY2pWWklkMU5IaUhHZTBSZGxlN1l6QldUd2d3am85Q19XZFA1?oc=5)
+
+---
+
+### [Beyond the Scales: Sarcopenic Obesity in the GLP-1 Era](https://news.google.com/rss/articles/CBMilwFBVV95cUxQanloclowZHUzWGRWVW1QLW5rTEdtS3M1cy1RY0VsRDd1Y0duRjRUZ1NhOTRsNHlTV3l6LUQ1NlFrZ0tKMkhhQzBGYlQ4T0w1cTFrM0oxR2N1dkhuOUJIaXhBcHhHM1kwcUhpbS1lNE16RTRtWlFFNTViVnpIVTA1bUFqR01acXJnMmx3VUlmaXpnR1VfN01R?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMilwFBVV95cUxQanloclowZHUzWGRWVW1QLW5rTEdtS3M1cy1RY0VsRDd1Y0duRjRUZ1NhOTRsNHlTV3l6LUQ1NlFrZ0tKMkhhQzBGYlQ4T0w1cTFrM0oxR2N1dkhuOUJIaXhBcHhHM1kwcUhpbS1lNE16RTRtWlFFNTViVnpIVTA1bUFqR01acXJnMmx3VUlmaXpnR1VfN01R?oc=5)
+
+---
+
+### [Pharmalittle: We're reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3JiSmRlMnM5MURJa2U1TTNnRFlNQVFtbVpDWm0zUVJ6X3VWQzV3WE1UREVDNURVYjlDTEJmbzdqRkhIYlliWXJjT3ZsOHBkUF80Um1TcUFoZXhCQTh3VjV6eEpKM2pHVHJianBlMWdYSGx0YThmamJELTg0b21jeG9PamwxeGs4dHVKQno4Q0xwRzBfQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [STAT](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3JiSmRlMnM5MURJa2U1TTNnRFlNQVFtbVpDWm0zUVJ6X3VWQzV3WE1UREVDNURVYjlDTEJmbzdqRkhIYlliWXJjT3ZsOHBkUF80Um1TcUFoZXhCQTh3VjV6eEpKM2pHVHJianBlMWdYSGx0YThmamJELTg0b21jeG9PamwxeGs4dHVKQno4Q0xwRzBfQQ?oc=5)
+
+---
+
+### [Lilly to take monthly obesity shot brenipatide into phase 3 next year](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlmVlRfdFpGbkdpNnRVUERBZ1pxaktwbmZlcE8xUndjblByN3FWb2w4eWpORndqU25ZMHo3Q2xpYnVWbktlWGg2cUJTRlRCTTVScWw4Um1leTFnRFl2VkN2endZb3FyamVNUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlmVlRfdFpGbkdpNnRVUERBZ1pxaktwbmZlcE8xUndjblByN3FWb2w4eWpORndqU25ZMHo3Q2xpYnVWbktlWGg2cUJTRlRCTTVScWw4Um1leTFnRFl2VkN2endZb3FyamVNUQ?oc=5)
+
+---
+
+### [Palatin's MC4R Expertise Stands Out as KKR and Blackstone Back Rare Obesity (NASDAQ: PTN)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
+
+---
+
+### [Lilly's retatrutide beats Zepbound in head-to-head obesity trial, with BLA incoming - The Pharma Letter](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWl3RHdvS2V0dEUtT2NwT1VNQkpFd2JON1hjVEtGWElkNVpINGFBRW9WMlczaTBGUEo2amlFOUdRUTJPMjY0MTZ1YlpQcDZJMkJVTHQ5S2V0MXBZb2Y3UUptZUpBRF8yMk9MNEtUdU5ZSkZ6UFFMRXZqUFdfbFlwWkY2cGNjeFM2Y2pac1ZnZ2RqOF9laWtwcm5lSUliTFRxRXhWOG03RXNRRVdqck04T29vUm1pR2l3bS00cThFQnNZa1k?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWl3RHdvS2V0dEUtT2NwT1VNQkpFd2JON1hjVEtGWElkNVpINGFBRW9WMlczaTBGUEo2amlFOUdRUTJPMjY0MTZ1YlpQcDZJMkJVTHQ5S2V0MXBZb2Y3UUptZUpBRF8yMk9MNEtUdU5ZSkZ6UFFMRXZqUFdfbFlwWkY2cGNjeFM2Y2pac1ZnZ2RqOF9laWtwcm5lSUliTFRxRXhWOG03RXNRRVdqck04T29vUm1pR2l3bS00cThFQnNZa1k?oc=5)
+
+---
+
+### [High-Sensitivity Cardiac Troponin T and Mortality in Adults With Obesity and Low N-Terminal Pro-B-Type Natriuretic Peptide](https://news.google.com/rss/articles/CBMijAJBVV95cUxNTjUtXzZraFpPT3Q5OUd1LW5ESEtlSUJYYXRwTGxrNGtBTGRyc1J6aElDSExEc1NaNy1PSV9pQ3JUOGtXaVBIVFo0SW9kUEtxRVBXb3EwcXFVSEVPSzVQckhCV0laRHRuNFhqd2M3Rk1VdGhjTl9aVzc3ckRXY002cVFjTzlTb1lQVXlOb3JJb1VYYUllbHpOTXBicTB4WW91YmI1bXZ6U09rZlFhRDZrSFB4MU9leXVEbzZxbXdpMTdsdFotVG5yc3BqZ2xQN1RGMXhwbWVnS3Z2X3hKWXMxMERaWWU4Q1hheWZXd2E5akpOSmtTMVU3T3pGd01CclpMc2JSVHhJWU94MGUy?oc=5)
+
+2026-12-08 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijAJBVV95cUxNTjUtXzZraFpPT3Q5OUd1LW5ESEtlSUJYYXRwTGxrNGtBTGRyc1J6aElDSExEc1NaNy1PSV9pQ3JUOGtXaVBIVFo0SW9kUEtxRVBXb3EwcXFVSEVPSzVQckhCV0laRHRuNFhqd2M3Rk1VdGhjTl9aVzc3ckRXY002cVFjTzlTb1lQVXlOb3JJb1VYYUllbHpOTXBicTB4WW91YmI1bXZ6U09rZlFhRDZrSFB4MU9leXVEbzZxbXdpMTdsdFotVG5yc3BqZ2xQN1RGMXhwbWVnS3Z2X3hKWXMxMERaWWU4Q1hheWZXd2E5akpOSmtTMVU3T3pGd01CclpMc2JSVHhJWU94MGUy?oc=5)
+
+---
 
 ### [Candace Cameron Bure’s Daughter Natasha Candidly Details ‘Super Difficult’ Postpartum Preeclampsia Diagnosis](https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJUNEk1UmJhb3IxdmQwUVZhc055dzhyTjVDZ0lOUTFQY0tvc1dOeFBkb0VrOE0tQlVvVkFIcDBKNEhmZ2dVV0Z2a3VLdGk5U2tFSVFVV21zRjU4UTRRU2k5OXFtQnhESWdFVlJldTZLOEU1YlNZT0tYSWg4MkNrdG1uQWxYT2dxbEdJUWtjN0hPOG9XY3AzM2syODZUSVZkSEhscU81YjltT09PWHZEQkRSX0tQQlAyYU5Fdlo2SEtnQVpMMUFtT1pINnc?oc=5)
 

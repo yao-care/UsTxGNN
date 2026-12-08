@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
+
+---
 
 ### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHJmaTcwNFpFMG1DbDFGUVBZR1RsMXVxTkU5UWpKUkt5RUlmNDN1c1pQWnRYb3JkMlpkem1IQ2NCR2pjZkYwdTd0Wk5TdjhobWUxQl9TWUd1Q2t4WGxsYVRkUWJDUldpaUZrc1NEZF8tZTViOHJSSVZJWm1SVnNYTUJMMkZqZjlmY3pNM0tQZWFNYUM3U2pwNnJQUzg0UWRWT0FQOThSaUwxTkd0SUI3WDZZTUZsWXhM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [FAD NEWS: NOMA: A new creative neighbourhood for Abu Dhabi unveiled. - FAD Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pc0FCbUtzODNYVFFSdVpLU3hWLWpFTjhyUWJvTU0tdjJmTjRFT21iMkpPMUZaWnJtV0wzQlh0OGtQM3RrcnlscXpydzliUG03cmtUa2ZOcXNIaV9fSUZHTVl6ZGV0VU04eEVYSGpCRnN1d2VCX0xTRllra2hyQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [FAD Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pc0FCbUtzODNYVFFSdVpLU3hWLWpFTjhyUWJvTU0tdjJmTjRFT21iMkpPMUZaWnJtV0wzQlh0OGtQM3RrcnlscXpydzliUG03cmtUa2ZOcXNIaV9fSUZHTVl6ZGV0VU04eEVYSGpCRnN1d2VCX0xTRllra2hyQQ?oc=5)
+
+---
+
+### [Ayingasali imishanguzo noma kujatshulwe - OwezeMpilo](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjNHRjhtcFNBc2VWTWFQSEkwQjZrNTY0VkY3Q2VlVW9fa2RjVzdsQ2QyNlNRNmdQLWlpQjVlWU9FZW5BXzdBc3J0b09oQmVPOUZfT25QTXFaRDhMQ2prNEVyOEJPSkZITENaZllMNlpZR3NSa2F5Rk5kTy1Dd3E1MVFDd0lVVkZsZkNqbnRvZFAtRmpOb3F6ZzBR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Isolezwe](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjNHRjhtcFNBc2VWTWFQSEkwQjZrNTY0VkY3Q2VlVW9fa2RjVzdsQ2QyNlNRNmdQLWlpQjVlWU9FZW5BXzdBc3J0b09oQmVPOUZfT25QTXFaRDhMQ2prNEVyOEJPSkZITENaZllMNlpZR3NSa2F5Rk5kTy1Dd3E1MVFDd0lVVkZsZkNqbnRvZFAtRmpOb3F6ZzBR?oc=5)
+
+---
+
+### [This Morning in Driving Dangerously – NoMa](https://news.google.com/rss/articles/CBMifEFVX3lxTE13ODFpblQ4UmlpMi0yVG82Z2dIenFBelVMR3o5czFQdVpNSklUUEFYUHZZYzE1bnhuOVBWZnU5bU1vamFuVlRwQ3dSb0o5NTlGYnZGR0oySHlLNS1BbG1iQ2RBRkx1SzRaN1Y1c3ZZV2ViWS1SNVhMSGU0ZHg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [PoPville](https://news.google.com/rss/articles/CBMifEFVX3lxTE13ODFpblQ4UmlpMi0yVG82Z2dIenFBelVMR3o5czFQdVpNSklUUEFYUHZZYzE1bnhuOVBWZnU5bU1vamFuVlRwQ3dSb0o5NTlGYnZGR0oySHlLNS1BbG1iQ2RBRkx1SzRaN1Y1c3ZZV2ViWS1SNVhMSGU0ZHg?oc=5)
+
+---
+
+### [Driver runs over pedestrian, crashes into gate in NoMa DUI](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlJ2VlRTLTdZVmpKdWNZSDhGVkt4cV80Z1J4dVoxZnJRd0k1RVlUUG9VM0ZBVUpTck13MlZKWWhqa0dXdW56S1ktS192aFd3OE42WkVCVXFVNkhuVnNkTThkdTF1WjNvX2N0X3c1RVlTalVxMm5wWGhmYkNOcjREVGtHWUZ1R29fV2h4cUtjM2lCQVFGWi1iLUY4empRZnh5Q2RDZDhWVHA1dmVmeWVWY0xXTVRHNEJWZ0k2X2lSOEx1V19TR2pnSTFn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [WUSA9](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlJ2VlRTLTdZVmpKdWNZSDhGVkt4cV80Z1J4dVoxZnJRd0k1RVlUUG9VM0ZBVUpTck13MlZKWWhqa0dXdW56S1ktS192aFd3OE42WkVCVXFVNkhuVnNkTThkdTF1WjNvX2N0X3c1RVlTalVxMm5wWGhmYkNOcjREVGtHWUZ1R29fV2h4cUtjM2lCQVFGWi1iLUY4empRZnh5Q2RDZDhWVHA1dmVmeWVWY0xXTVRHNEJWZ0k2X2lSOEx1V19TR2pnSTFn?oc=5)
+
+---
+
+### [PHOTOS: Greenville celebrates Chanukah on Main at NOMA Square](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3VRQzNIM3dMX2VRdlZBYk91RUd1V21mOEpRNVZHdldMSk9tZEdlSEFFckFsWDBYMlVhZ0pFOE1DT0pNWEpuTUVjeUdkamtibVJWeVJQRzhOaTJoWE5GTkNIY21EOVVqTFktVUdfMm9nM1ZNb3hlbDktb3FGdlBWVzBUR2RINHZyZTJmdkx1aGsyb2VLSllheUp5MA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3VRQzNIM3dMX2VRdlZBYk91RUd1V21mOEpRNVZHdldMSk9tZEdlSEFFckFsWDBYMlVhZ0pFOE1DT0pNWEpuTUVjeUdkamtibVJWeVJQRzhOaTJoWE5GTkNIY21EOVVqTFktVUdfMm9nM1ZNb3hlbDktb3FGdlBWVzBUR2RINHZyZTJmdkx1aGsyb2VLSllheUp5MA?oc=5)
+
+---
 
 ### [Noma](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRG54aE44dmNMaUVnczJ5d1gzTGNZRUZXay13NHlNbkE4bHUxbU5uS2o2YWlXVlR3VzJkaERNaUd5dDRCZ0liMXh0YUlUa2pWZTlLZg?oc=5)
 

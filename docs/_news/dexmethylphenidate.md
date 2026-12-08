@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexmethylphenidate. 10 predicted indications."
 permalink: /news/dexmethylphenidate/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Dexmethylphenidate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Dexmethylphenidate?">
-<strong>Dexmethylphenidate</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Dexmethylphenidate</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dexmethylphenidate with the 
 <li class="indication-matched">multiple system atrophy<span class="indication-tag">📰 multiple system atrophy</span></li>
 <li>variably protease-sensitive prionopathy</li>
 <li>manic bipolar affective disorder</li>
-<li>trichotillomania</li>
+<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>cerebellar ataxia</li>
 <li>autosomal dominant cerebellar ataxia</li>
 <li>postural orthostatic tachycardia syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dexmethylphenidate with the 
 <p><a href="{{ '/drugs/dexmethylphenidate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Multiple System Atrophy Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnZ0bTVwNHZLWThIWVNQeHBKRENLQWdYTi1pRi1CZDVaUEN2WkJuSFpCY1ZOcUppRUZfUmY0VTFZQ2dDZURsRjYzanBRVG8wdDZVWWJRXzE2b0ZZdVhvZ1VuczhJb3NKWFA2bUFBVVpMRHhHV3FoR1dTOUQyLVB5NXRqSmFySTg4Z1Rqdy02UnpnMFdxY0dUSw?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CV
 <span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
+
+---
+
+### [Trichotillomania Linked to Higher Hospital Use](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
 
 ---
 

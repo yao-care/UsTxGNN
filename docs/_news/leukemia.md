@@ -3,7 +3,7 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 9 articles, 6 related drugs."
+description: "Health news about blood cancer (leukemia). 10 articles, 6 related drugs."
 permalink: /news/leukemia/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,21 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [An Existing Blood Cancer Drug Slowed a Rare Childhood Brain Tumor in Mice—But It Has Not Been Tested as an ATRT Treatment in Children - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJRdmpWeW1ZVG9Hekw5eFRrc1hhNTNYN3I4cUp1R3pFQzcwNHQ0Q1BVYXJnMmttMGhNOUYxVkx6OU1ha0Z6UXVDVHRnWGwtSHEyal80M0NsMURrR0t4NzBubE5TY2NHbFdGeF8xRGZreXZSUXhiVGJTTWNtaWlqYjh1cDd6RldTT1J3?oc=5)
 
 2026-12-08
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJRdmpWeW1ZVG9Hekw5eFRrc1hhNTNYN3I4cUp1R3pFQzcwNHQ0Q1BVYXJnMmttMGhNOUYxVkx6OU1ha0Z6UXVDVHRnWGwtSHEyal80M0NsMURrR0t4NzBubE5TY2NHbFdGeF8xRGZreXZSUXhiVGJTTWNtaWlqYjh1cDd6RldTT1J3?oc=5)
+
+---
+
+### [Teen Who Survived Leukemia Makes Medical History by Undergoing the First Pediatric Robotic-Assisted Double Lung Transplant (Exclusive)](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RsZE1oUXA2aUJtUHd5V3djcjR1U3VsZVpPQzk4NmRiYzNaOGYwMGRET3ZXUkx6MTNrTnlJaUtTM0huZVF2MlV0ZGtKODE1b2NvbU9oOFhwUVVrMFR2cjFRZFBOVFd6WkdxN21LdU9MTzJBeFk2ZTFHbzlnUmFUZnk5V29FaDhMUlBYbUtKTm1BSU42SlpqN0FXbw?oc=5)
+
+2026-12-06
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2RsZE1oUXA2aUJtUHd5V3djcjR1U3VsZVpPQzk4NmRiYzNaOGYwMGRET3ZXUkx6MTNrTnlJaUtTM0huZVF2MlV0ZGtKODE1b2NvbU9oOFhwUVVrMFR2cjFRZFBOVFd6WkdxN21LdU9MTzJBeFk2ZTFHbzlnUmFUZnk5V29FaDhMUlBYbUtKTm1BSU42SlpqN0FXbw?oc=5)
 
 ---
 

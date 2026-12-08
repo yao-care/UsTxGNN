@@ -3,7 +3,7 @@ layout: default
 title: "nephrotic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nephrotic syndrome. 1 articles, 2 related drugs."
+description: "Health news about nephrotic syndrome. 2 articles, 2 related drugs."
 permalink: /news/nephrotic-syndrome/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about nephrotic syndrome?">
-<strong>nephrotic syndrome</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>nephrotic syndrome</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “nephrotic syndrome” 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
+
+2026-12-07
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
+
+---
 
 ### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHJmaTcwNFpFMG1DbDFGUVBZR1RsMXVxTkU5UWpKUkt5RUlmNDN1c1pQWnRYb3JkMlpkem1IQ2NCR2pjZkYwdTd0Wk5TdjhobWUxQl9TWUd1Q2t4WGxsYVRkUWJDUldpaUZrc1NEZF8tZTViOHJSSVZJWm1SVnNYTUJMMkZqZjlmY3pNM0tQZWFNYUM3U2pwNnJQUzg0UWRWT0FQOThSaUwxTkd0SUI3WDZZTUZsWXhM?oc=5)
 

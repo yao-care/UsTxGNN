@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Entacapone News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 
 ### [Parkinson's Link With Gut Bacteria Suggests Unexpected, Simple Treatment](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUm4xQjF6SFg4N2NITlN6eDJFdUxXQzR6NkE3VS1XelFIMW01MHRsSTFSdXZlR3RpbENSUnlBc181ckxSN1JlV3pRdGtDR0JBX1NyOG9oWmFhQkwwTzFjSUlxdWRjQXhxYnFIbjRwS1ZQWGNnT1htTnV5WmdEUWxzb3hxME56cmtYbm1TRHJuZXk0c3lnTHZkTzd3bW1GQnlk?oc=5)
 
-2026-12-07 <span class="news-indication-tag">Parkinson's</span>
+2026-12-09 <span class="news-indication-tag">Parkinson's</span>
 
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 

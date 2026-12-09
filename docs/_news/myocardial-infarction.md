@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 17 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 19 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [5 heart attack and stroke red flags may appear decades before an emergency - Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBtd1IyR3NHWmRSUUw3b3BFLTJDQ1ZXdlB6djQ3bk4yd3cwWFU0dVM2SjRVdmRieVdsMW5aNEhPNmFOMXZ4TDktd040eHh2Yk1IUWJNeC1HTmZjZUhQeUxieFpEM2hiQi1UUHV5bHJvYmNxNVpkaDQ4TlVLNngyN1pvQ29fQ2I3R1k3UHFJWExUYUpnX1NlOFAyWlHSAaQBQVVfeXFMTVhUNTNiOUx0NTdBTkkyVUZKRHdHX0I1MEJzODFlX05rTG1fTF9pSlNLT3E1TnA3RU1xVXo1a1pRNUdUdllkZktoNkNPS0dOZ2VJbXg0ejYxaG5jeVdxZWp4QXdHME9hR1FTOU9tTmhzZEI3bWpQa1JUSFBkQlo0ZDlpTkVsd0ttNWMzYldjZDhCWkl5Z01ka3BKS0FRS1dNVGc2X08?oc=5)
+
+2026-12-08
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBtd1IyR3NHWmRSUUw3b3BFLTJDQ1ZXdlB6djQ3bk4yd3cwWFU0dVM2SjRVdmRieVdsMW5aNEhPNmFOMXZ4TDktd040eHh2Yk1IUWJNeC1HTmZjZUhQeUxieFpEM2hiQi1UUHV5bHJvYmNxNVpkaDQ4TlVLNngyN1pvQ29fQ2I3R1k3UHFJWExUYUpnX1NlOFAyWlHSAaQBQVVfeXFMTVhUNTNiOUx0NTdBTkkyVUZKRHdHX0I1MEJzODFlX05rTG1fTF9pSlNLT3E1TnA3RU1xVXo1a1pRNUdUdllkZktoNkNPS0dOZ2VJbXg0ejYxaG5jeVdxZWp4QXdHME9hR1FTOU9tTmhzZEI3bWpQa1JUSFBkQlo0ZDlpTkVsd0ttNWMzYldjZDhCWkl5Z01ka3BKS0FRS1dNVGc2X08?oc=5)
+
+---
+
+### [James Gandolfini Cause of Death: The Sopranos Star’s Fatal Heart Attack in Rome Aged 51](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEltWjlYWnZRUDRacmpHSnNEWVFMdzM3YmxhYWZxM21CNmJfOGFXRGtZb2x2UXZ3eFR2em5sZndCYmhoRVJrOVN0bUZ1cE9nNzZqNnp6bDRIVWgxSWVrZ0ZvVHJ0aEsyOTVWXzljcmR5ejhQZ1JWR2J5Vi1VZWJOUzBtNXJ5dFE2MkNCWGFFOTUwRi1SZDdydy0xd09CZXZhbHJZSFNOMmFfaHJERTdOMQ?oc=5)
+
+2026-12-08
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdEltWjlYWnZRUDRacmpHSnNEWVFMdzM3YmxhYWZxM21CNmJfOGFXRGtZb2x2UXZ3eFR2em5sZndCYmhoRVJrOVN0bUZ1cE9nNzZqNnp6bDRIVWgxSWVrZ0ZvVHJ0aEsyOTVWXzljcmR5ejhQZ1JWR2J5Vi1VZWJOUzBtNXJ5dFE2MkNCWGFFOTUwRi1SZDdydy0xd09CZXZhbHJZSFNOMmFfaHJERTdOMQ?oc=5)
+
+---
 
 ### [Heart attack and stroke risk can be detected up to 30 years in advance, study finds - The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
 

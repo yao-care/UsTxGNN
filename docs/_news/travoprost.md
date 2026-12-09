@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
+
+---
+
+### [Millions with high blood pressure may have an undiagnosed, potentially curable condition - New York Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEVlTHQzNzBNeE1qamNtamxzb29HS1ptZXNtcWs1d2NNMF9TQ3pqRGZrUERXeENFS001OENUWDRzNUFoQjU0RHlpVUYtX3F2eDNFa3ZreTJRdW56LTBUeG1aSWJHWkZXVTFCVkVaUHJRUnNvQ3lCWkY1ZmxNcXQyaVJYaS1ZVWw3UmVlVzliNWRsa2NyQ2VES3ItcTVvcVNkLUcyR2lsSlR3LUZPajROZ3N3N1E5YlFYZVBoYWp3eTVpVnM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEVlTHQzNzBNeE1qamNtamxzb29HS1ptZXNtcWs1d2NNMF9TQ3pqRGZrUERXeENFS001OENUWDRzNUFoQjU0RHlpVUYtX3F2eDNFa3ZreTJRdW56LTBUeG1aSWJHWkZXVTFCVkVaUHJRUnNvQ3lCWkY1ZmxNcXQyaVJYaS1ZVWw3UmVlVzliNWRsa2NyQ2VES3ItcTVvcVNkLUcyR2lsSlR3LUZPajROZ3N3N1E5YlFYZVBoYWp3eTVpVnM?oc=5)
+
+---
+
+### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart condition</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+---
 
 ### [Glaucoma Device Study’s 24-Month Results Rest on Only 19 of 29 Patients, Letter Warns](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
 

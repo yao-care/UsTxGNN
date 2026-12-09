@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Marquay Collins Cause of Death: The Enlarged Heart That Took TikTok’s ‘Marquay the GOAT’ at 24 - The Union Star](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGZaZmFmQktKWndJTDdNY2gwMFBvTWVzUDMzTmtYc2g5el8zR0dmbXpsLWQ3TXJrX1ZGV1R5TXZ3dmExd0RZQnFfYjR3dWFieUt4ZDJlU3p5dlFLWHhfanMwdGRDalR3aW9TdDV5NkxCMUQxNzg4VTlKTnREV1ZDUHRwMF9WdjJaczRoOWRZWkY4RW9pMGtXXzBOenJUSWNRYXEtVGFzZFdFcEdKTGt3dWl4RHl5WmpBMTlIVQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">enlarged heart</span>
+
+<span class="news-basis">Link: “enlarged heart” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGZaZmFmQktKWndJTDdNY2gwMFBvTWVzUDMzTmtYc2g5el8zR0dmbXpsLWQ3TXJrX1ZGV1R5TXZ3dmExd0RZQnFfYjR3dWFieUt4ZDJlU3p5dlFLWHhfanMwdGRDalR3aW9TdDV5NkxCMUQxNzg4VTlKTnREV1ZDUHRwMF9WdjJaczRoOWRZWkY4RW9pMGtXXzBOenJUSWNRYXEtVGFzZFdFcEdKTGt3dWl4RHl5WmpBMTlIVQ?oc=5)
+
+---
 
 ### [Sustained Wide-Complex Tachycardia as the Initial Presentation of Arrhythmogenic Right Ventricular Cardiomyopathy in an Adolescent: A Case Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ear infection (infectious otitis media) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ear infection (infectious otitis media). 2 articles, 7 related drugs."
+description: "Health news about ear infection (infectious otitis media). 3 articles, 7 related drugs."
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # ear infection (infectious otitis media) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about ear infection (infectious otitis media)?">
-<strong>ear infection (infectious otitis media)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
+<strong>ear infection (infectious otitis media)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “ear infection” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Over 100,000 streams of our Christmas album in just ONE WEEK! Thank you all so much! ❤️ Jack saw the doctor today and has a double ear infection. 😢 Hopefully his new medication will have him feeling better soon. Thank you for all the kind words! 🎶 Here i - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswNBVV95cUxNd2kzeXJlSXY4UVN3YkRFOEJBdHpGRm9YUGowZTg5dXFIM3g5VEk1RC1qb29vRDdkdHhEN09DYzUwdHk0by1wSGZzRV85amlLb0hVbDFwd1o2aU83NnlZRmtRX1RIRGxmaFFRYkV2WnJZSlE3aVRWNW5lTzNSWlpBemdpT3dlaVZPeERhZXFNeXRWNFVnTlVUMGhUWnZ6LXFvYU9zSlp0VUlUTWxtY3hoS08xRk01WkVGZFN3Q2R3MERyX0ZJOUtHUUtMWndTdjBtX1BnSEI4OTY1ZDZ4ZUJkdWtoeU16NVh1QWpiUFpsZmwtbXVncWtpaUgyWmZnb1pBbFdIZTNULTBPVk9UUU1fTzBiN096V092R2R0THQxSWt0SjJsRjNmWWUxZ2tjVE5wano5MXozTnNHRTdQVHpaOXhWbG5Rd1FYSHJrQWlseFl6bU9JUTZpZmhZd2VTLTZNMlpwVTRRVTZHOGduSmltT0drOWxuT2VyTG91dmpYTnZ2bWNJdFNmU2xaamRLa2czWmdsMHVlcG1BSkxEZHRRMnpMWjZicVZ6c3ppRFRFbnMzMEE?oc=5)
+
+2026-12-07
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswNBVV95cUxNd2kzeXJlSXY4UVN3YkRFOEJBdHpGRm9YUGowZTg5dXFIM3g5VEk1RC1qb29vRDdkdHhEN09DYzUwdHk0by1wSGZzRV85amlLb0hVbDFwd1o2aU83NnlZRmtRX1RIRGxmaFFRYkV2WnJZSlE3aVRWNW5lTzNSWlpBemdpT3dlaVZPeERhZXFNeXRWNFVnTlVUMGhUWnZ6LXFvYU9zSlp0VUlUTWxtY3hoS08xRk01WkVGZFN3Q2R3MERyX0ZJOUtHUUtMWndTdjBtX1BnSEI4OTY1ZDZ4ZUJkdWtoeU16NVh1QWpiUFpsZmwtbXVncWtpaUgyWmZnb1pBbFdIZTNULTBPVk9UUU1fTzBiN096V092R2R0THQxSWt0SjJsRjNmWWUxZ2tjVE5wano5MXozTnNHRTdQVHpaOXhWbG5Rd1FYSHJrQWlseFl6bU9JUTZpZmhZd2VTLTZNMlpwVTRRVTZHOGduSmltT0drOWxuT2VyTG91dmpYTnZ2bWNJdFNmU2xaamRLa2czWmdsMHVlcG1BSkxEZHRRMnpMWjZicVZ6c3ppRFRFbnMzMEE?oc=5)
+
+---
 
 ### [Ear Infection Market Poised for Significant Growth at a 7.1% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbG9UaXBJRFg4RDl4MmRfX05aZmE0R2pTZE1VaERJV0Q0bUI2VHJnRlpDeGVQajhWMTFQM3ZQZ3g4VkVQYUlUM1pwS0p1UkZnMlpwSDRRcUJDQTM0enFlUDVrek4yTFhJdTR2MlJVTkswdVphUW1PRWZ5TlFFNGcxeURMNHlHb0tweHZvb0tsUlZkb295dDl2c294b1E3X3BlaW9FSWdLTllUVkN0UTd0WXN0X3pMQjNkSjgw?oc=5)
 

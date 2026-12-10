@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [ChatGPT spots signs of stroke during tech support chat, sends man to Jerusalem hospital - The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YcUFZMVlES003Mm02NTg4R0dFbnBudHhOeF9KUTdFVUFwU0txV1U3U2RwOVdnOWJlZTN0OWJCV3hCR3NwUFhXV01Td0FaRjJ6SG9Od1EwMFV0alZQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YcUFZMVlES003Mm02NTg4R0dFbnBudHhOeF9KUTdFVUFwU0txV1U3U2RwOVdnOWJlZTN0OWJCV3hCR3NwUFhXV01Td0FaRjJ6SG9Od1EwMFV0alZQ?oc=5)
+
+---
 
 ### [ChatGPT saves man after spotting stroke symptoms during conversation about his computer](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zM3NyOEFMaFlpNkViTERLUkdZeFpHRWtlNWZob0ZyYWhxdHZaN2l3c0RpRTU0LUhackRVREduQTJVQmlzU1F6dGsyelRaN2NHRXQ3STNNSEZncm5vUmlWZ1U4ODBmWXJFVHc?oc=5)
 

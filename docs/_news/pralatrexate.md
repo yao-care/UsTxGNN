@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pralatrexate. 10 predicted indications."
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Pralatrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Pralatrexate?">
-<strong>Pralatrexate</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Pralatrexate</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,93 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <li>pleural sarcomatoid mesothelioma</li>
 <li>malignant peritoneal mesothelioma</li>
 <li>well differentiated papillary mesothelioma</li>
-<li>pleural mesothelioma</li>
+<li class="indication-matched">pleural mesothelioma<span class="indication-tag">📰 mesothelioma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pralatrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (9)
+
+### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
+
+---
+
+### [Vivace bags $140M for mesothelioma drug’s phase III take-off - BioWorld News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkhWczJWeDREbzZSUWRES2FCYXZPNnNnMjRyUHl6Qm41eEVoTlEzSno4NTdLTnBtYzRkZzg2VVVLRllWcExOYjdCbXNxOWxRdTFTNTkxYThRODhrdzRmYTRqM1ZWTXpRNzQxMDFQbUF2X3gtLXNMYVBXdE1IcUxETHQyX0E1SjY1QTNxeUxVQXNjeUxKUlJwQnpmNFowM20z?oc=5)
+
+2026-12-09 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkhWczJWeDREbzZSUWRES2FCYXZPNnNnMjRyUHl6Qm41eEVoTlEzSno4NTdLTnBtYzRkZzg2VVVLRllWcExOYjdCbXNxOWxRdTFTNTkxYThRODhrdzRmYTRqM1ZWTXpRNzQxMDFQbUF2X3gtLXNMYVBXdE1IcUxETHQyX0E1SjY1QTNxeUxVQXNjeUxKUlJwQnpmNFowM20z?oc=5)
+
+---
+
+### [Vivace secures $140m for Phase III sTEADfast mesothelioma study - Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmJEaG15VmdQLXdNTEE2TkcxRzVoV1djeTBLaVJ2U0VUckZVY3I5eEJ0MmlOWTRQWDdkQlNQM2pMUmVSQnlIUGhzTE9sdmFtS0xVd1hHSF92bVRTN1pvV1BLSkNfQUhsMmw5dllwdGV3TGJ4VWo1UGtVWXVMNVZ2UXVzQkhnMnNVQnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmJEaG15VmdQLXdNTEE2TkcxRzVoV1djeTBLaVJ2U0VUckZVY3I5eEJ0MmlOWTRQWDdkQlNQM2pMUmVSQnlIUGhzTE9sdmFtS0xVd1hHSF92bVRTN1pvV1BLSkNfQUhsMmw5dllwdGV3TGJ4VWo1UGtVWXVMNVZ2UXVzQkhnMnNVQnc?oc=5)
+
+---
+
+### [Vivace Therapeutics Raises $140 Million In Series E To Advance Mesothelioma Drug Into Phase 3 - Pulse 2.0](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlVuN0h6cUZLOVc5ek1NQk5PODQwTE4wMS1FVEtsWUgtSmZSLUNiQ0VxMXNvdUxaMFBGc0R0ZlV4SE0tcURjMVpqcUJCVFBLZnR0VUNURElDZ0hpeTNjNExQb2FqX1c1UXA1bTJrcFNoVlBFeHVCRHJNOVduX3Q2cl9kbENsc19GLXZXOHJYY2FOeUM3dkx3NVluQ05HYjd3aHdxVFZjQk5wbUFfTjQ4REZR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlVuN0h6cUZLOVc5ek1NQk5PODQwTE4wMS1FVEtsWUgtSmZSLUNiQ0VxMXNvdUxaMFBGc0R0ZlV4SE0tcURjMVpqcUJCVFBLZnR0VUNURElDZ0hpeTNjNExQb2FqX1c1UXA1bTJrcFNoVlBFeHVCRHJNOVduX3Q2cl9kbENsc19GLXZXOHJYY2FOeUM3dkx3NVluQ05HYjd3aHdxVFZjQk5wbUFfTjQ4REZR?oc=5)
+
+---
+
+### [Vivace Therapeutics Closes $140 Million Series E to Advance Mesothelioma Treatment](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWJMa2dFbV9YOWM3aFlSSG0tSGtqX05oSHM3LTZWaGpBdk1MMFVmc2prTFl0eU5CYU1rbU1Gd2ZmeW1aYTZsWnQyUVctX3c4M3hsdFRNMXJKay1CR0t3Zmp2Vzh3dmQyaUZMNmhsQjZ1OW8tVlNobzBFbkt5SjRQdGs4SkdRQ0ZUelgyUElsTVhVU2JLN0VtNDNGeWpBRmhWRVE4aF9BTGtDb2ItVkdnLWxXTTVyTXBwSjNVOA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [citybiz](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWJMa2dFbV9YOWM3aFlSSG0tSGtqX05oSHM3LTZWaGpBdk1MMFVmc2prTFl0eU5CYU1rbU1Gd2ZmeW1aYTZsWnQyUVctX3c4M3hsdFRNMXJKay1CR0t3Zmp2Vzh3dmQyaUZMNmhsQjZ1OW8tVlNobzBFbkt5SjRQdGs4SkdRQ0ZUelgyUElsTVhVU2JLN0VtNDNGeWpBRmhWRVE4aF9BTGtDb2ItVkdnLWxXTTVyTXBwSjNVOA?oc=5)
+
+---
+
+### [Study Shows Chemotherapy Duration Shapes Mesothelioma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+---
+
+### [Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">malignant pleural mesothelioma</span> <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+---
+
+### [Alternative CAR Therapies Emerging for Mesothelioma - Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uUHQ4NUdIM0F3cnFDa3VTc19rem9Jb1o4QTk5VUo4UHg3RENKTEJIOWsybmJtNGJJQlpCeEpBTENycF9YNWdqMC04RlNFTlhWYkQ5djVBSE1LbVROenpUQ25kV0NIZjRCcW54bnllTkNFemtqQ0VLU2ZyVQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma Guide](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uUHQ4NUdIM0F3cnFDa3VTc19rem9Jb1o4QTk5VUo4UHg3RENKTEJIOWsybmJtNGJJQlpCeEpBTENycF9YNWdqMC04RlNFTlhWYkQ5djVBSE1LbVROenpUQ25kV0NIZjRCcW54bnllTkNFemtqQ0VLU2ZyVQ?oc=5)
+
+---
 
 ### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 23 articles, 9 related drugs."
+description: "Health news about aids. 24 articles, 9 related drugs."
 permalink: /news/aids/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>23 news articles</strong> and 9 related drugs.
+<strong>aids</strong> currently has <strong>24 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Researchers Track Soaring HIV Deaths After USAID Cuts](https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFZNF93QzhpMmVFZldpRGtKdUVZQURBamNtXzROY05JM0Z4QkdBbFJpZTFPdWZCdkwyTFBrOGlzZGNzejRCeWxOeEMwSDhvX3NxZnBBVm1QRmRPeHpNNTh5dmhZMFpJWEVZOEVvQ29hNjFwOGZUc3dwVTJRV0lhdDNFcFB4azM5UktkVW1R?oc=5)
+
+2026-12-10
+
+Source: [Newser](https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFZNF93QzhpMmVFZldpRGtKdUVZQURBamNtXzROY05JM0Z4QkdBbFJpZTFPdWZCdkwyTFBrOGlzZGNzejRCeWxOeEMwSDhvX3NxZnBBVm1QRmRPeHpNNTh5dmhZMFpJWEVZOEVvQ29hNjFwOGZUc3dwVTJRV0lhdDNFcFB4azM5UktkVW1R?oc=5)
+
+---
 
 ### [It's the first study to gauge what actually happened with HIV deaths after USAID cuts](https://news.google.com/rss/articles/CBMickFVX3lxTE1HTHZ4Zl9zNzBDYllPNm9yWk1sYVAtcTBGcEtSWEhrcm9tZlduSDM4TXRPcXliZEtHMm8zbEc4aFJOV2ExdzFOQ2htZk9ybkdKVzg3RUR0aEZPT0swcGJMR2Y4Qm5PMXJMR3RpWk5WQzlSUQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Lubiprostone?">
-<strong>Lubiprostone</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Lubiprostone</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ This page combines the AI-predicted indications for Lubiprostone with the latest
 <li>kyphoscoliotic heart disease</li>
 <li>Raynaud disease</li>
 <li>pulmonary hypertension, primary, autosomal recessive</li>
-<li>phaeochromocytoma</li>
+<li class="indication-matched">phaeochromocytoma<span class="indication-tag">📰 pheochromocytoma</span></li>
 <li>peripheral vascular disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lubiprostone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Growth of the Pheochromocytoma Market Driven by Technological Advancements and Industry Development](https://news.google.com/rss/articles/CBMingFBVV95cUxQYnc3R2ZXNnpTT1c2eUl6T05weG1Yd0duX2hSbGZDOGZhM3A2OUJRbmxmekN4VEsyakxjaUQ3eXFmY3dydGswdGVJVXhqVm9FdEY0RVFnNVhoX2J2R0JvVFN0WnpSU21iSkx0VHZua1hGX3E4UVFVVW5QQzgybzNBbF8tR3dJb1BQUGVOR202ZlVRX09IVjg0OVhtVG1lQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQYnc3R2ZXNnpTT1c2eUl6T05weG1Yd0duX2hSbGZDOGZhM3A2OUJRbmxmekN4VEsyakxjaUQ3eXFmY3dydGswdGVJVXhqVm9FdEY0RVFnNVhoX2J2R0JvVFN0WnpSU21iSkx0VHZua1hGX3E4UVFVVW5QQzgybzNBbF8tR3dJb1BQUGVOR202ZlVRX09IVjg0OVhtVG1lQQ?oc=5)
+
+---
+
+### [Review proposes risk-tailored framework for pheochromocytoma and paraganglioma surgery](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3VnRm1UNkd0YjdTZFF4YlBIcExFYWVYRmEyb2xqcmVSS2F5Z2tQcU1tdUJuYThyLThUdnk0NDlFMjU3X2s4M3Bja1AwSXBxazNMZkoxMUdjZDlVR3JrUDRNTHMtZkQ2MkptTTVBM2txd3RIOG94cU5fNzVzSDdzNXkyOGFuVHFERjJtdkktb282dUttcHZJNElWaXJiMnZGaG5LU3NGVFVONUdQS3RNbQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3VnRm1UNkd0YjdTZFF4YlBIcExFYWVYRmEyb2xqcmVSS2F5Z2tQcU1tdUJuYThyLThUdnk0NDlFMjU3X2s4M3Bja1AwSXBxazNMZkoxMUdjZDlVR3JrUDRNTHMtZkQ2MkptTTVBM2txd3RIOG94cU5fNzVzSDdzNXkyOGFuVHFERjJtdkktb282dUttcHZJNElWaXJiMnZGaG5LU3NGVFVONUdQS3RNbQ?oc=5)
+
+---
 
 ### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 

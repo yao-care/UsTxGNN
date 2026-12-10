@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plecanatide. 10 predicted indications."
 permalink: /news/plecanatide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Plecanatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Plecanatide?">
-<strong>Plecanatide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Plecanatide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,33 @@ This page combines the AI-predicted indications for Plecanatide with the latest 
 <li class="indication-matched">vascular disease<span class="indication-tag">📰 vascular disease</span></li>
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
-<li>phaeochromocytoma</li>
+<li class="indication-matched">phaeochromocytoma<span class="indication-tag">📰 pheochromocytoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/plecanatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Growth of the Pheochromocytoma Market Driven by Technological Advancements and Industry Development](https://news.google.com/rss/articles/CBMingFBVV95cUxQYnc3R2ZXNnpTT1c2eUl6T05weG1Yd0duX2hSbGZDOGZhM3A2OUJRbmxmekN4VEsyakxjaUQ3eXFmY3dydGswdGVJVXhqVm9FdEY0RVFnNVhoX2J2R0JvVFN0WnpSU21iSkx0VHZua1hGX3E4UVFVVW5QQzgybzNBbF8tR3dJb1BQUGVOR202ZlVRX09IVjg0OVhtVG1lQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQYnc3R2ZXNnpTT1c2eUl6T05weG1Yd0duX2hSbGZDOGZhM3A2OUJRbmxmekN4VEsyakxjaUQ3eXFmY3dydGswdGVJVXhqVm9FdEY0RVFnNVhoX2J2R0JvVFN0WnpSU21iSkx0VHZua1hGX3E4UVFVVW5QQzgybzNBbF8tR3dJb1BQUGVOR202ZlVRX09IVjg0OVhtVG1lQQ?oc=5)
+
+---
+
+### [Review proposes risk-tailored framework for pheochromocytoma and paraganglioma surgery](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3VnRm1UNkd0YjdTZFF4YlBIcExFYWVYRmEyb2xqcmVSS2F5Z2tQcU1tdUJuYThyLThUdnk0NDlFMjU3X2s4M3Bja1AwSXBxazNMZkoxMUdjZDlVR3JrUDRNTHMtZkQ2MkptTTVBM2txd3RIOG94cU5fNzVzSDdzNXkyOGFuVHFERjJtdkktb282dUttcHZJNElWaXJiMnZGaG5LU3NGVFVONUdQS3RNbQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3VnRm1UNkd0YjdTZFF4YlBIcExFYWVYRmEyb2xqcmVSS2F5Z2tQcU1tdUJuYThyLThUdnk0NDlFMjU3X2s4M3Bja1AwSXBxazNMZkoxMUdjZDlVR3JrUDRNTHMtZkQ2MkptTTVBM2txd3RIOG94cU5fNzVzSDdzNXkyOGFuVHFERjJtdkktb282dUttcHZJNElWaXJiMnZGaG5LU3NGVFVONUdQS3RNbQ?oc=5)
+
+---
 
 ### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 

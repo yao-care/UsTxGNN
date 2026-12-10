@@ -3,9 +3,9 @@ layout: default
 title: "Crohn's disease (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Crohn's disease (inflammatory bowel disease). 1 articles, 3 related drugs."
+description: "Health news about Crohn's disease (inflammatory bowel disease). 2 articles, 3 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-10
 ---
 
 # Crohn's disease (inflammatory bowel disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Crohn's disease (inflammatory bowel disease)?">
-<strong>Crohn's disease (inflammatory bowel disease)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>Crohn's disease (inflammatory bowel disease)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “Crohn's disease” and
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Popular salty snacks linked to 32% higher risk of chronic bowel disease - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOY1JsMUg3dUVpM3VkcEFqT2pvUVFCbXJCLXZ6T2ROUHZYcWRmZzBXaUZvOVUwMTlXSFdHdlowZHZFeFR3TVR1WGtDTE1acUV1dEJoMDE1MDNaWkRTclVrbzh0ZFVOMUV2aklDLVVvZw?oc=5)
+
+2026-12-09
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOY1JsMUg3dUVpM3VkcEFqT2pvUVFCbXJCLXZ6T2ROUHZYcWRmZzBXaUZvOVUwMTlXSFdHdlowZHZFeFR3TVR1WGtDTE1acUV1dEJoMDE1MDNaWkRTclVrbzh0ZFVOMUV2aklDLVVvZw?oc=5)
+
+---
 
 ### [Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
 

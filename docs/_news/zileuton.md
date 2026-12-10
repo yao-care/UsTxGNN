@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Zileuton?">
-<strong>Zileuton</strong> currently has <strong>36 news articles</strong>, with 7 predicted indications.
+<strong>Zileuton</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 <p><a href="{{ '/drugs/zileuton/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)
+
+2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5); “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)
+
+---
+
+### [Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW43RlN3ZUtieWswQ3Y2OURyVkVQMUFBM2VDTGtwRm0tSG1CWm1qUXhuRnVDSzBaTnRzUlNyNXBDTHhrUF9XamFQaTBnTXB1c0ExcWxaQ1dJZGJwWm9TZHV4T3BBMkZSU1Yxd0F3UlJpTUNFMmQwWWRVU2tMX001WHBHR2E?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Pravastatin</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW43RlN3ZUtieWswQ3Y2OURyVkVQMUFBM2VDTGtwRm0tSG1CWm1qUXhuRnVDSzBaTnRzUlNyNXBDTHhrUF9XamFQaTBnTXB1c0ExcWxaQ1dJZGJwWm9TZHV4T3BBMkZSU1Yxd0F3UlJpTUNFMmQwWWRVU2tMX001WHBHR2E?oc=5)
+
+---
 
 ### [Statins for Primary Cardiovascular Disease Prevention in Men](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
 
@@ -53,7 +73,7 @@ Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44
 
 ### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
 
-2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
+2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
 
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5); “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
 

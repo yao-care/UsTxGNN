@@ -3,7 +3,7 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 36 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 38 articles, 3 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>36 news articles</strong> and 3 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>38 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)
+
+2026-12-10
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)
+
+---
+
+### [Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW43RlN3ZUtieWswQ3Y2OURyVkVQMUFBM2VDTGtwRm0tSG1CWm1qUXhuRnVDSzBaTnRzUlNyNXBDTHhrUF9XamFQaTBnTXB1c0ExcWxaQ1dJZGJwWm9TZHV4T3BBMkZSU1Yxd0F3UlJpTUNFMmQwWWRVU2tMX001WHBHR2E?oc=5)
+
+2026-12-09
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW43RlN3ZUtieWswQ3Y2OURyVkVQMUFBM2VDTGtwRm0tSG1CWm1qUXhuRnVDSzBaTnRzUlNyNXBDTHhrUF9XamFQaTBnTXB1c0ExcWxaQ1dJZGJwWm9TZHV4T3BBMkZSU1Yxd0F3UlJpTUNFMmQwWWRVU2tMX001WHBHR2E?oc=5)
+
+---
 
 ### [Statins for Primary Cardiovascular Disease Prevention in Men](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
 

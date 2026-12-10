@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benralizumab. 5 predicted indications."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Benralizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Benralizumab?">
-<strong>Benralizumab</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Benralizumab</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,87 @@ This page combines the AI-predicted indications for Benralizumab with the latest
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (17)
+
+### [Meet the magician behind one of the world’s lowest-priced pneumonia vaccines](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGZyakFCZE5XLUFLazdJTEUyT3pGbXNHZTI5WkJ2d0gtTk5JdDg5bDlrbzF4N1U1SVRRRjFOUGtWZGJFbkJ6b2FhdEdpUldvVHdha1kxdW90d1FXdzl1N0FCTTFkb0c4QzJBZDFKM1RYOVp1TVZrTDFwZF9XVUk5eC1LcU5ZOHNXem5ET1g0cTE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Teknovation.biz](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGZyakFCZE5XLUFLazdJTEUyT3pGbXNHZTI5WkJ2d0gtTk5JdDg5bDlrbzF4N1U1SVRRRjFOUGtWZGJFbkJ6b2FhdEdpUldvVHdha1kxdW90d1FXdzl1N0FCTTFkb0c4QzJBZDFKM1RYOVp1TVZrTDFwZF9XVUk5eC1LcU5ZOHNXem5ET1g0cTE?oc=5)
+
+---
+
+### [Man with pneumonia has difficulty breathing, Fredericksburg VA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmZmdW1SRmMtbkFNVzlFaGFmQUVpclBqcmVEdE11OXdNV24weE83Z3ZQbnVGVGNXd29iSXpWWTh1WUpTTzRuTllraWJQUXNqQUlENzZhUFB5TEtMeFdkQjNiV1hxRXhwMktJbm10bmQ2UU5EZGpuTHlqTjBnNm1JSl9zQ2lwODY4UDU3SkhpN0x3UzVrYW9SNHRJLW0xczg1a0pzZS12R3hDeC1aZ0x2ZkFEVTlJOWli?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmZmdW1SRmMtbkFNVzlFaGFmQUVpclBqcmVEdE11OXdNV24weE83Z3ZQbnVGVGNXd29iSXpWWTh1WUpTTzRuTllraWJQUXNqQUlENzZhUFB5TEtMeFdkQjNiV1hxRXhwMktJbm10bmQ2UU5EZGpuTHlqTjBnNm1JSl9zQ2lwODY4UDU3SkhpN0x3UzVrYW9SNHRJLW0xczg1a0pzZS12R3hDeC1aZ0x2ZkFEVTlJOWli?oc=5)
+
+---
+
+### [Pneumonia and respiratory illness prevention - CTV News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0NIUGh4MVhmNktGNVdYMTdmNW9DS1dQLXE4X2hJeDR1Y0F5TW91QTBmVHFzOEExQWVZYzNFYVk0VThYY0IyRTFubkRicDZYVV9YajhVeXFnNlRjN1g4MXZMbUxvbDdEang0QkFHMmVMbl9JT3B2OE5uTFlSOHRtQ3NJU0FseG9LM1IyT1RnMDJ0c1Fnd2RNSXhn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0NIUGh4MVhmNktGNVdYMTdmNW9DS1dQLXE4X2hJeDR1Y0F5TW91QTBmVHFzOEExQWVZYzNFYVk0VThYY0IyRTFubkRicDZYVV9YajhVeXFnNlRjN1g4MXZMbUxvbDdEang0QkFHMmVMbl9JT3B2OE5uTFlSOHRtQ3NJU0FseG9LM1IyT1RnMDJ0c1Fnd2RNSXhn?oc=5)
+
+---
+
+### [Watch out for pneumonia this winter especially if you are over 65 years old.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDRFVWs1T01SMm04N2l5SjFYUW1sWFo5dmRoWkpJWEV0eUt5Q25ZWGdEbWlyV0JPVHpGN0pmZGFNcDdBdXR5RzA4U3Z0eUJOM2VNZVlVcm12NlFnNkwzQm5QenVsR2xvU0RzNzJPbXBUSXdSOGl6MWFZVy10eHI1YkFRbkhzeXVPNF90a0cyZEkxQS1zY3JFLTQ3RE5ZRFBCckM5djZSWi1tN0ZIMW1QRzJuMy1uS3c2?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [KIVI-TV](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDRFVWs1T01SMm04N2l5SjFYUW1sWFo5dmRoWkpJWEV0eUt5Q25ZWGdEbWlyV0JPVHpGN0pmZGFNcDdBdXR5RzA4U3Z0eUJOM2VNZVlVcm12NlFnNkwzQm5QenVsR2xvU0RzNzJPbXBUSXdSOGl6MWFZVy10eHI1YkFRbkhzeXVPNF90a0cyZEkxQS1zY3JFLTQ3RE5ZRFBCckM5djZSWi1tN0ZIMW1QRzJuMy1uS3c2?oc=5)
+
+---
+
+### [Ask the Doctor - Pneumonia Treatment: What If It Doesn’t Go Away?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbG5OYnhIeVAyeFlBRWJBaUJLV0tLQlVhbms1MmxqV0d2UU5JRzRXeWpqd0Rxd1VDdGs2dW9ta2tFbjEtNFRXZVZ2LWxabURna3VtTTRFRWQ3RWVrWXpkbVJqVWRHR21lb29maXZ4OGhfaUc4MVB1dTgybFphUVV3OFhKY1AxbXVIWHJjOWVBYTZpbjFjSndlZ0cxTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [WNDU](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbG5OYnhIeVAyeFlBRWJBaUJLV0tLQlVhbms1MmxqV0d2UU5JRzRXeWpqd0Rxd1VDdGs2dW9ta2tFbjEtNFRXZVZ2LWxabURna3VtTTRFRWQ3RWVrWXpkbVJqVWRHR21lb29maXZ4OGhfaUc4MVB1dTgybFphUVV3OFhKY1AxbXVIWHJjOWVBYTZpbjFjSndlZ0cxTQ?oc=5)
+
+---
+
+### [EID Journal: Molecular and Serologic Evidence of Alphacoronavirus CCoV-HuPn-2018 in Patients with Pneumonia and Healthy Persons, Sarawak, Malaysia - Avian Flu Diary](https://news.google.com/rss/articles/CBMihgFBVV95cUxPblZ3ZGc3eG9keDQwbVhaOXVrU093X0ROTzhHenVWcU9KV3R6WGNCaF9IcWVDQWowZjFYZXRyZU8zQzg1NFNBdFh3cjh4WnQtR0htc0FVMEFrQ1EwaEs4cFQ4WU13anl5d2VFdk4xREFXUEJocVRuYnhlbjY1Ni1zMzNHWHhSZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Avian Flu Diary](https://news.google.com/rss/articles/CBMihgFBVV95cUxPblZ3ZGc3eG9keDQwbVhaOXVrU093X0ROTzhHenVWcU9KV3R6WGNCaF9IcWVDQWowZjFYZXRyZU8zQzg1NFNBdFh3cjh4WnQtR0htc0FVMEFrQ1EwaEs4cFQ4WU13anl5d2VFdk4xREFXUEJocVRuYnhlbjY1Ni1zMzNHWHhSZw?oc=5)
+
+---
+
+### [Growth in Pneumonia Cases Drives Demand for Advanced](https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0NTTmxhcG0wSURuZUdtVV93NURPd295Q3lhdkszTHJSLUZYR0xhRFUtd3FLQjFTUVg0QXpUaUVXS0RTeGJ4WFEzazlOVWsxbnVmN0l4MmMzcWxmLVNWZWdwTXBQWWNLMUFqWFBJMkZ0VHRidndxZkxhWXoyaUJCeUx2cE5neU1TSE1SUnpmREFkZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0NTTmxhcG0wSURuZUdtVV93NURPd295Q3lhdkszTHJSLUZYR0xhRFUtd3FLQjFTUVg0QXpUaUVXS0RTeGJ4WFEzazlOVWsxbnVmN0l4MmMzcWxmLVNWZWdwTXBQWWNLMUFqWFBJMkZ0VHRidndxZkxhWXoyaUJCeUx2cE5neU1TSE1SUnpmREFkZw?oc=5)
+
+---
+
+### [A $0 Pneumonia Shot Most Adults 50 to 64 Haven’t Gotten. 5 Things to Know - Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5)
+
+---
 
 ### [US Adults Continuing Tralokinumab Reported 52-Week Atopic Dermatitis Improvements in Uncontrolled Cohort](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjNYU0M4RC1YUjgxZjhKT2ZKVjYtY1ZLeHpjY3ZydnRVRlNNU1RfM1JZd2FrSmhscUxoSWFlQlY5Y1NqcC1zbGdFcURSRWxIOG01NEpzaEhaQWtNMnFpQlJ3NUl2bFVfRmF6bHFmRm1McjhFMW9rbkRzc2JZS1U5bllpdzhDN1hRRUZBd2s2OW1KaFJ2aGtnWkQwS0ZJOTFsU1ZncmFoRkpKakxrNHlnWVpGdkhUQUVEYVhHUmNyU0ZlME5McEhaYw?oc=5)
 

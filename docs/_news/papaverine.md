@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <li>non-inflammatory vasculopathy</li>
 <li>vascular ectasia</li>
 <li>fibrocartilaginous embolism</li>
-<li>venous thromboembolism</li>
+<li class="indication-matched">venous thromboembolism<span class="indication-tag">📰 venous thromboembolism</span></li>
 <li>vascular insufficiency disorder</li>
 <li>angiodysplasia</li>
 <li>Raynaud disease</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">venous thromboembolism</span>
+
+<span class="news-basis">Link: “venous thromboembolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+---
 
 ### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 

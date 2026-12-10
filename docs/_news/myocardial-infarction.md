@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart attack (myocardial infarction). 19 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # heart attack (myocardial infarction) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “heart attack” and li
 </div>
 
 ## Related News (19)
+
+### [5 heart attack and stroke red flags may appear decades before an emergency](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMEFwZVU3ck52eG4wSWlSaFYwZUQzSEVtWkYyVXZDbUMtZTROWk9LRl9GdERIc2hqSi1xMjlHSVIzUXdYRXVSVnNuSk4zRkdkQVZsMHRoS20xT0lSRU15clJZYzlOaS1XdjRISWt4cFJtMmVkRlh2SA?oc=5)
+
+2026-12-08
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMEFwZVU3ck52eG4wSWlSaFYwZUQzSEVtWkYyVXZDbUMtZTROWk9LRl9GdERIc2hqSi1xMjlHSVIzUXdYRXVSVnNuSk4zRkdkQVZsMHRoS20xT0lSRU15clJZYzlOaS1XdjRISWt4cFJtMmVkRlh2SA?oc=5)
+
+---
 
 ### [5 heart attack and stroke red flags may appear decades before an emergency - Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBtd1IyR3NHWmRSUUw3b3BFLTJDQ1ZXdlB6djQ3bk4yd3cwWFU0dVM2SjRVdmRieVdsMW5aNEhPNmFOMXZ4TDktd040eHh2Yk1IUWJNeC1HTmZjZUhQeUxieFpEM2hiQi1UUHV5bHJvYmNxNVpkaDQ4TlVLNngyN1pvQ29fQ2I3R1k3UHFJWExUYUpnX1NlOFAyWlHSAaQBQVVfeXFMTVhUNTNiOUx0NTdBTkkyVUZKRHdHX0I1MEJzODFlX05rTG1fTF9pSlNLT3E1TnA3RU1xVXo1a1pRNUdUdllkZktoNkNPS0dOZ2VJbXg0ejYxaG5jeVdxZWp4QXdHME9hR1FTOU9tTmhzZEI3bWpQa1JUSFBkQlo0ZDlpTkVsd0ttNWMzYldjZDhCWkl5Z01ka3BKS0FRS1dNVGc2X08?oc=5)
 
@@ -173,14 +181,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJ
 2026-11-11
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVnlCNDUyRzZKZC16b09zQWFxdi1vd0RZQjNVeFltbzhlMzVOVHo4dWFyRTVSaFltazV4b0JDNEQ1M3pmZWl1d0ROMkNBWm9fTWNlbXI0WXdDYkJWYkhYR2p5YU13S3hTMlNUZU1OMXV0cHNkRjNDd0YydU4wdWljTE1vUmRtdUhMUF9odFMwekZSUjZLY3NUZmhYZjRkam1ZaGfSAacBQVVfeXFMTjJNZlV4UXFDdkNqQmR6WGtMMVJIeDA1RFk2X1RObDI1R2hBZElPd0hqVktPTEJERzJ1QU9hQVEwSjljWjdfZ2tzWTNXTHJFQlRGTWpaWnhHajhBZnhabHFMQzNkU085NE4wQjZxX29MSHQtTUs0QVpqS09UampnMjloZV82SWJfVGdsa1d1STRGbmU4V2N0MnFQWUlpV0ljTXhrdXJCdWM?oc=5)
-
----
-
-### [Energy drinks linked to heart attacks, cardiac arrest in young adults, per study](https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2ticWIwc0J0Tm1OQXVWX19QZ3pkeUk5dE1rXzQ2MnN2a0dreUdodG5BcS1tek1qZTVGWVZvSll6S3JWVjZRMWVud01BTHIzcl9JRWNuR3BlYTNPam45ckRDNDk3eHNBMGduQm1PTXRyNFhZRnNsa2xzcm9Ic2pTNEJwbnB3Z1paSGhId1dRNDJyS3Bja0VGU0I5XzVBWldXWTgwYUtGTE9MSHlJMThjTjViRnR1UdIBygFBVV95cUxNOTlReWhuamZXNTlvVHB1TWp0Um4zR1JjUGxkSzlRc1FqNDhwUGRDaVZvNVUtU3VFTV9CbTNmY1NtenhISWMtYjJRaTY2OVVBVWlZRkNCcERPTTRVSDFvUVBBY05udG9BekgxXzZpc1g1eXRLX2FwWEdhQnptMmtLOEJmd0JqaTgzRjBBQ1VwLXhwOTRROUw4MGZ1OXdpQUxZN3lBN2ZnTUtNak8xek5Ub09nN1NRbEVfeDMwRjcyRklDaHRaZVREalBB?oc=5)
-
-2026-11-09
-
-Source: [AL.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2ticWIwc0J0Tm1OQXVWX19QZ3pkeUk5dE1rXzQ2MnN2a0dreUdodG5BcS1tek1qZTVGWVZvSll6S3JWVjZRMWVud01BTHIzcl9JRWNuR3BlYTNPam45ckRDNDk3eHNBMGduQm1PTXRyNFhZRnNsa2xzcm9Ic2pTNEJwbnB3Z1paSGhId1dRNDJyS3Bja0VGU0I5XzVBWldXWTgwYUtGTE9MSHlJMThjTjViRnR1UdIBygFBVV95cUxNOTlReWhuamZXNTlvVHB1TWp0Um4zR1JjUGxkSzlRc1FqNDhwUGRDaVZvNVUtU3VFTV9CbTNmY1NtenhISWMtYjJRaTY2OVVBVWlZRkNCcERPTTRVSDFvUVBBY05udG9BekgxXzZpc1g1eXRLX2FwWEdhQnptMmtLOEJmd0JqaTgzRjBBQ1VwLXhwOTRROUw4MGZ1OXdpQUxZN3lBN2ZnTUtNak8xek5Ub09nN1NRbEVfeDMwRjcyRklDaHRaZVREalBB?oc=5)
 
 ---
 

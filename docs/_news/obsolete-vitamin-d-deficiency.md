@@ -3,9 +3,9 @@ layout: default
 title: "vitamin D deficiency (obsolete vitamin d deficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 1 articles, 2 related drugs."
+description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 3 articles, 2 related drugs."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-10
 ---
 
 # vitamin D deficiency (obsolete vitamin d deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin D deficiency (obsolete vitamin d deficiency)?">
-<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about â€œvitamin D deficiencyâ€
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Fresh herring is healthier than sardines: Scientists have identified the fish that is best at addressing vitamin D deficiency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkl6ZDd1cGVJbi1KR3NyZDdSMzhzU254UjZtVUhSaFB5NXRNTElRUHRlV015dmpDTUFhWV90MHNFRnNwWG1SZVZ3cFZwSzFnTW96aFBhaThBeHNid2NKSjNrMG5NaEZ2QzhGc2hIR3ZJZmEzSHlpbUV5bTBmWGNZWG5jbWFDU2pKSUpmcG1MQV9vbnBkdTNhVXBMSktQVWc?oc=5)
+
+2026-12-09
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkl6ZDd1cGVJbi1KR3NyZDdSMzhzU254UjZtVUhSaFB5NXRNTElRUHRlV015dmpDTUFhWV90MHNFRnNwWG1SZVZ3cFZwSzFnTW96aFBhaThBeHNid2NKSjNrMG5NaEZ2QzhGc2hIR3ZJZmEzSHlpbUV5bTBmWGNZWG5jbWFDU2pKSUpmcG1MQV9vbnBkdTNhVXBMSktQVWc?oc=5)
+
+---
+
+### [Sunscreen can lead to vitamin D deficiency! 431 thousand cases calculated in Australia](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmxSOXJZdnlTaWptUk5SNkVhcE5wamQzclVCemNCekRqWm9SNG9KTlpKT1RRVkQ2U1hyYWEyaGkyV0dmUHczVFZnYWNDWnNkTHVPUmp2cXIyazdta3RFeGlWYk1wTnJoa3FLY3FEeVBpZUJSM2JIN0NyVEJoOXY0bTZHTFVEUQ?oc=5)
+
+2026-12-08
+
+Source: [Haberler.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmxSOXJZdnlTaWptUk5SNkVhcE5wamQzclVCemNCekRqWm9SNG9KTlpKT1RRVkQ2U1hyYWEyaGkyV0dmUHczVFZnYWNDWnNkTHVPUmp2cXIyazdta3RFeGlWYk1wTnJoa3FLY3FEeVBpZUJSM2JIN0NyVEJoOXY0bTZHTFVEUQ?oc=5)
+
+---
 
 ### [Summer vitamin D levels may say more about your health than in winter](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFlqNjBSa29wT3BtbmhzZ1JXUkZYelo0VGhVLXNZaFgzcnk1dzBTcDgxaXdOLUhLYkM0VVZGSzZPNDlzR1Zmazc3ekNwTDkyZXNiOXREWkNZWnFjUmNsR2c5MFU1b1Baa1d3cVhGUTRLWHJxaVBhNnpKYWk4aVljMWNIelZDT3l1WlZ3UXhMM05haG9EQV9sVUVHUGd3Mk5vOEh4MDJZUl9oZ1pZR1I2c01hWFdXY3VXbnNFYXVB?oc=5)
 

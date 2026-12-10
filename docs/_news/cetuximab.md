@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [Over 1 million Americans unknowingly carry a gene that raises cancer risk, experts warn - Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm9ncVA0dWxHLVNGMlRKXzlFengteXU5Vm5nODJOYU9jNEgyc3RObnpkQU1hTFg4M2RsT0lqQ3hXTkpCZVZSN2tFcmhYTm5tbGxTc3ltZ3VZakgwU1k3TWtxWFZsNVdYTFpPT3NkdXN3U05zMTZLOGJQUkJuLTNVb2tuZGcyS2xxMmtMWDhjNmlEYUJHLXZZQ1N6TGJ2cmZvdTVZZXJMUXJOQWFfVElMZkN30gG3AUFVX3lxTE1idUk0WE5CWVNYSjVXa1pBSVpmTHpfVGxzZlNUWUpYWHRSWm9lLVg1S19zaVdXd1F0TVZHd0VLbnh4Y2VKdUM5TXJPZU1ISF80cEdrX3Q1UENwbnFsa3otVXlZUE1JdU5sSHdfVUdMa1ktVUtzc2lYZlBLRkZaMzlwckFJdXlOR09uTEVKYkQxR19qTWY2eWRkQnFQcGhtcXN0NTBBdVRjZWpyNldLZ2VPckVFRmhtMA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm9ncVA0dWxHLVNGMlRKXzlFengteXU5Vm5nODJOYU9jNEgyc3RObnpkQU1hTFg4M2RsT0lqQ3hXTkpCZVZSN2tFcmhYTm5tbGxTc3ltZ3VZakgwU1k3TWtxWFZsNVdYTFpPT3NkdXN3U05zMTZLOGJQUkJuLTNVb2tuZGcyS2xxMmtMWDhjNmlEYUJHLXZZQ1N6TGJ2cmZvdTVZZXJMUXJOQWFfVElMZkN30gG3AUFVX3lxTE1idUk0WE5CWVNYSjVXa1pBSVpmTHpfVGxzZlNUWUpYWHRSWm9lLVg1S19zaVdXd1F0TVZHd0VLbnh4Y2VKdUM5TXJPZU1ISF80cEdrX3Q1UENwbnFsa3otVXlZUE1JdU5sSHdfVUdMa1ktVUtzc2lYZlBLRkZaMzlwckFJdXlOR09uTEVKYkQxR19qTWY2eWRkQnFQcGhtcXN0NTBBdVRjZWpyNldLZ2VPckVFRmhtMA?oc=5)
+
+---
+
+### [I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
+
+---
 
 ### [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
 

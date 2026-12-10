@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Donepezil News
@@ -41,6 +41,36 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Short bursts of activity linked to lower risk of dementia: Study - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0IzT0pOZWhuQk4tb0lRS0M4Q3MxbnYxWXFWbGdHQjlicFRjRDBhdmNXRW1JRHJJbjA2RTNSY1R4cC1xUDlnRF9ocmFqckhIVDBpVG5tdFFQLThYSGRYRTd1bkRmZTNGN1pkdV9PbGMycVdCVkdKSTQ5RXRsYlBlLUUzc251WmFLWTVGT2RSM3lrWWE1RWNOckRvc21lOU9jUVZBQzJhckotZ9IBrwFBVV95cUxPbUpWY09jZUVBNGItVTk5OHhnTExyRGJIZjBZcGxRT1plMU9wVUY5SVFaWGZnSWRYZHhRTEFONlJtVU42RGU5bDJ1MDNQTlpUTThBbGtzTE9Cc2JFNHV2R1cwQTNkSVFFTkJVVmtGWXYyLVpFMkhIbFB2SHFoSXJkMTdUWWlrQnItN2pydWstakRWRW05dVhqdVFqa3RtdEJYbHRoOTJyTkFlbU04T2lj?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0IzT0pOZWhuQk4tb0lRS0M4Q3MxbnYxWXFWbGdHQjlicFRjRDBhdmNXRW1JRHJJbjA2RTNSY1R4cC1xUDlnRF9ocmFqckhIVDBpVG5tdFFQLThYSGRYRTd1bkRmZTNGN1pkdV9PbGMycVdCVkdKSTQ5RXRsYlBlLUUzc251WmFLWTVGT2RSM3lrWWE1RWNOckRvc21lOU9jUVZBQzJhckotZ9IBrwFBVV95cUxPbUpWY09jZUVBNGItVTk5OHhnTExyRGJIZjBZcGxRT1plMU9wVUY5SVFaWGZnSWRYZHhRTEFONlJtVU42RGU5bDJ1MDNQTlpUTThBbGtzTE9Cc2JFNHV2R1cwQTNkSVFFTkJVVmtGWXYyLVpFMkhIbFB2SHFoSXJkMTdUWWlrQnItN2pydWstakRWRW05dVhqdVFqa3RtdEJYbHRoOTJyTkFlbU04T2lj?oc=5)
+
+---
+
+### [Man facing triple Alzheimer’s risk practices 5 key steps to protect brain - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjllYlMxT3FjanBfWmhJdWtTa2FCUkVPUkt5bGpRSDhBTklFRm5LM2hoOFhJVGM5cDJodlN0MERvakU5ZXJNZU9XV1RWb1k2Q0o0a0FNdVRHM1p5TjRQZFpFU2M5NldDbjNVTEl1eHl3Y3l6S3pSSXdVUU4zQ1JYU3J2RGJaNEJoSWlmal9rUU5DM0J3TmtpbDI3WXo1dTZkNXfSAacBQVVfeXFMTTdwcHlSTkJIbHZhUWlFenRKTmZXenV5VXNrVnJIX3h0RllyQUpDdGt1djdiSk4xVENkdmpjdEZCalJfTE5JM2hOMkh6a2dSS2h0TzY1cFJaMF9DZVAwclZvMnRncGlLcDZHR2ZBRUVDU0lhX1hrVnNMVFk2eHExTHpSV3N2TzJXTXBiMnl1a0J1Z1cyOXNMbXg2ZkRUYldRMTVlN2RCQXM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjllYlMxT3FjanBfWmhJdWtTa2FCUkVPUkt5bGpRSDhBTklFRm5LM2hoOFhJVGM5cDJodlN0MERvakU5ZXJNZU9XV1RWb1k2Q0o0a0FNdVRHM1p5TjRQZFpFU2M5NldDbjNVTEl1eHl3Y3l6S3pSSXdVUU4zQ1JYU3J2RGJaNEJoSWlmal9rUU5DM0J3TmtpbDI3WXo1dTZkNXfSAacBQVVfeXFMTTdwcHlSTkJIbHZhUWlFenRKTmZXenV5VXNrVnJIX3h0RllyQUpDdGt1djdiSk4xVENkdmpjdEZCalJfTE5JM2hOMkh6a2dSS2h0TzY1cFJaMF9DZVAwclZvMnRncGlLcDZHR2ZBRUVDU0lhX1hrVnNMVFk2eHExTHpSV3N2TzJXTXBiMnl1a0J1Z1cyOXNMbXg2ZkRUYldRMTVlN2RCQXM?oc=5)
+
+---
+
+### [Label-free imaging uncovers biological steps linking HSV-1 to neurodegeneration](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWI3eDVqbkg5dTVFZlJVSENXaE1mMFd4QTNxU3BXRlNBNmg1X21Yamg4TUtNWF83Z1FLZlhaamJkODFUdDQ4V2ZkQjl0ZW56b1RzLUhKSHNNZlVNWFRCWkcyUTh4RjlBQmUyNTlmSlRFZnRsa0JYWDdzc0VUZ1FGSVZwMHBUTmxTNWRVRlMzTHhJQ3JkUmhKQjB6cXYxcjZTa3dPejZZcUZIS3BGNzhZVTVwZ2RTNWdYNDk4QjQ1NmRWX2FiYXc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWI3eDVqbkg5dTVFZlJVSENXaE1mMFd4QTNxU3BXRlNBNmg1X21Yamg4TUtNWF83Z1FLZlhaamJkODFUdDQ4V2ZkQjl0ZW56b1RzLUhKSHNNZlVNWFRCWkcyUTh4RjlBQmUyNTlmSlRFZnRsa0JYWDdzc0VUZ1FGSVZwMHBUTmxTNWRVRlMzTHhJQ3JkUmhKQjB6cXYxcjZTa3dPejZZcUZIS3BGNzhZVTVwZ2RTNWdYNDk4QjQ1NmRWX2FiYXc?oc=5)
+
+---
 
 ### [4 over-the-counter meds that could increase your dementia risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2ZYZXMxb0hiQndmVk91NjlpbGh1WXpPdFRRR0NkMFZidEpsS1VpdlRkZFRhNm11c3p2cWJVQzE3REg3Z0Q1UDRqalZCZHJfdi02WU9Oc3d1cXd5Tk5fSWhKSGZlMEd5LVVjR0d2WmtETnEzVGx5cEJjajNwTnhaY1hUUE9xMnJOb3FqcjBXYlo4RjZ4UjBfaUFwNA?oc=5)
 
@@ -509,36 +539,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMijAJBVV95cUxOOEs
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3FTOTZWZkVacjVTTl9WZ2I4emxuZlI0YncxTkhUZ1ZDTzFzNF80SERUMVpVdkNMcVRfVThDSmVaZ1BoUkdLZGJWb3lOUzZ5ejJzMkFvaWp4Y3RoVFJTQWZrdzYtam9fenlxQkU0c3VjRllTUWM0U29iQU83eHhWQlBFa1NoZGc?oc=5)
-
----
-
-### [Wife of Man Diagnosed With 2 Types of Dementia Recalls First Symptoms: ‘It Wasn’t Obvious’](https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3lSZGU3TE9ITTY3MFNiblB6T1RnUk5NdkcxcTBRZ0d2cjBaanRHbU96UGpISElteUNmU0tkUzVLZUR4OWNDSUNrNUpMZVlLTTh5ZWM3b3VjM21hRkdlVUsxWW5tNno2RkljRHVDOFRFeV96emxMcWZqSnBsQnVERnRHYS0?oc=5)
-
-2026-11-24 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3lSZGU3TE9ITTY3MFNiblB6T1RnUk5NdkcxcTBRZ0d2cjBaanRHbU96UGpISElteUNmU0tkUzVLZUR4OWNDSUNrNUpMZVlLTTh5ZWM3b3VjM21hRkdlVUsxWW5tNno2RkljRHVDOFRFeV96emxMcWZqSnBsQnVERnRHYS0?oc=5)
-
----
-
-### [Scientists Identify Body Type Linked to Alzheimer’s-Related Brain Changes](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT09YNHd1UUdRclkxMkwtOHZtR1ZPdGxqNUFXQllXaWc4RzFaTk1xYkJWLWdmTVhNeXlHazB5QTR6UEZJdzMxdkdrVjNOUksyUFExb3d6Qk9lX1puYThfeHVCRmo0VkVNLWxSMk1FZWFGR3pRd0ZOaVBySi04b3JDVEtSNTNxVy13cmE1Njh5UWVfc3Q1a2Q3eXRZMFA5THJLT1E2RFBB?oc=5)
-
-2026-11-24 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Newsweek](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT09YNHd1UUdRclkxMkwtOHZtR1ZPdGxqNUFXQllXaWc4RzFaTk1xYkJWLWdmTVhNeXlHazB5QTR6UEZJdzMxdkdrVjNOUksyUFExb3d6Qk9lX1puYThfeHVCRmo0VkVNLWxSMk1FZWFGR3pRd0ZOaVBySi04b3JDVEtSNTNxVy13cmE1Njh5UWVfc3Q1a2Q3eXRZMFA5THJLT1E2RFBB?oc=5)
-
----
-
-### [3 common drugs older adults might be overusing](https://news.google.com/rss/articles/CBMie0FVX3lxTFBMYUF0QjIxQ2tQenVZWmd0Z3lFcGs4dm1KUU96LTNrdDhIbXlVTGNTRHZfNUhmc3llYzJhc1VPNzM4Ri1iR3hrLU16LWV0SXpkZmRsdDAycENrWkRJNW93LWNMZTJDTlA1dGY0Y0Z1X0U1Um1Cc3B4NFotOA?oc=5)
-
-2026-11-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMie0FVX3lxTFBMYUF0QjIxQ2tQenVZWmd0Z3lFcGs4dm1KUU96LTNrdDhIbXlVTGNTRHZfNUhmc3llYzJhc1VPNzM4Ri1iR3hrLU16LWV0SXpkZmRsdDAycENrWkRJNW93LWNMZTJDTlA1dGY0Y0Z1X0U1Um1Cc3B4NFotOA?oc=5)
 
 ---
 

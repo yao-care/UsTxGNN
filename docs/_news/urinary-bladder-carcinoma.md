@@ -3,9 +3,9 @@ layout: default
 title: "bladder cancer (urinary bladder carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder cancer (urinary bladder carcinoma). 19 articles, 3 related drugs."
+description: "Health news about bladder cancer (urinary bladder carcinoma). 20 articles, 3 related drugs."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # bladder cancer (urinary bladder carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about bladder cancer (urinary bladder carcinoma)?">
-<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
+<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “bladder cancer” and 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Metastatic Seeding Patterns and Tumor Evolution from the Bladder Cancer Rapid Autopsy Program - Andrew Hsieh](https://news.google.com/rss/articles/CBMilAJBVV95cUxOejd3MUJoUW9hbHBJQzRXX2w1WFVBTmJfNGRJRlVHOTRFLVpmTlNoOFdRUnZYRnEyazdoVzlYRVJqbDNQYjdwYlpDMXRTTDdvOTY0LWVTR0NRVTdweUpxQ3I0SXJwci1XLUZSZTNqUDhUZlB4T1pxTFZ5VmJKOEtSYk5NeGtrbWtKR1E5QkVEamVDdERSekFwekpwVGllcjhnR0NPM0tzNmtFMjJscjhzMHdCRUNVa2VqOWFyWXdacmRRQ2NVbHNMdHhJYlZtSk5uX2NzanNHOFVIRDdEeEhOTHc2bWhUbnlfZWxaTGY5aTdubVZzbUxyQURKNVd2TWYxOC1iZGMyNDJzQVZXZUtObVJHaEg?oc=5)
+
+2026-12-10
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMilAJBVV95cUxOejd3MUJoUW9hbHBJQzRXX2w1WFVBTmJfNGRJRlVHOTRFLVpmTlNoOFdRUnZYRnEyazdoVzlYRVJqbDNQYjdwYlpDMXRTTDdvOTY0LWVTR0NRVTdweUpxQ3I0SXJwci1XLUZSZTNqUDhUZlB4T1pxTFZ5VmJKOEtSYk5NeGtrbWtKR1E5QkVEamVDdERSekFwekpwVGllcjhnR0NPM0tzNmtFMjJscjhzMHdCRUNVa2VqOWFyWXdacmRRQ2NVbHNMdHhJYlZtSk5uX2NzanNHOFVIRDdEeEhOTHc2bWhUbnlfZWxaTGY5aTdubVZzbUxyQURKNVd2TWYxOC1iZGMyNDJzQVZXZUtObVJHaEg?oc=5)
+
+---
 
 ### [J&J's treatment delays bladder cancer return in late-stage trial](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSXBmTDhBQXNTQjh1MWJkMzlITzJ5ZWxZOU9rZUpodTZEaUlYT2xjc0tpWGZTdWRjZERjNlFOb1BieTEwaXEwOUNDLUVGczJyX1pjSENTUVpmVXh0RFBUZ01vbmFWOGo5cDFReUxwdmp4NUNFcEwtYWhDTmRORWl6OFVNV3dlR3huaHlIMzVDOWZFb3VZNEc5RU1uX1BJbTBWdnJPTlBvN05hTkdqR0ZvNWNjUzhPY2tJR0U3RjNHWkM5djYzTHRqbkV5TlV3UnE2MWJDS0RXUWxiUW8ya3Bv0gHkAUFVX3lxTFA3bUQ3WFdRUDRmcnVfTnlmQjlNV3FXZHlGNVltZmt2ZjRWc1IxVFRZNmJEMm1KYjMwd3FNMUp2OUMwcmZiVkl3aDB2d01iQ1UzYnBpbVBTWDNrLWN3RnVIcUhLdDluZWZVUC1uMkdHNm5lQUxxSTN0OHlCbHc0YkhLZGFaMTlYY2hyNUhqZ3F1T1kza2htOUtJR3Fqa214cWszYkdkUi1YaF9hZUc2QUsySUZ6UFJJTE04MFBSNTlyd0E1R3BqdVFLTnV0ZVE0dHVWSkxaS1JWTVNqb2hCN2NwWHdJRQ?oc=5)
 

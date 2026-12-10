@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart condition (heart disease) News"
+title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart condition (heart disease). 34 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 36 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# heart condition (heart disease) News
+# cardiovascular disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart condition (heart disease)?">
-<strong>heart condition (heart disease)</strong> currently has <strong>34 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>36 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart condition” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart condition” and
 </ul>
 </div>
 
-## Related News (34)
+## Related News (36)
+
+### [Statins for Primary Cardiovascular Disease Prevention in Men](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
+
+2026-12-09
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
+
+---
 
 ### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
 
@@ -93,6 +101,14 @@ Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Yc2dNUG1MSnZE
 2026-12-06
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEl2T3g5ZUVNTE9HejZrU3FwUXpzaXY0bkRnUkw4OFZLTnYzWXZnMl9naTlaYkE4ZzFMNkFQR083Tzdzb0tWZzdoampTS0ZNdUhzWHh3RzhuSkZpTS1SUGhrbnctWlo1SDlQSDVnUnJXQ3EzdTltbjN4bHhDSFBYcEp30gGWAUFVX3lxTFBCX2JJalYwR0UzVzl1LU1PY2dmLU95cmJPWVg2MnZTTXFFSmZqQndfX2NrMWs1Sy11MzR1OW1tTjhJS2hiVDF0Y0YtYzNjcXBFV0xpdElCR2hZM2NlYm9DazVvZUhfV1c5bFdOVHBZSDY0Vm5yQkZoaUJfNXF3SkYtcEszVHd2bnJSYzd5VkJfaEpPLWdrUQ?oc=5)
+
+---
+
+### [Three Inflammatory Blood Biomarkers Linked to Prevalent Cardiovascular Disease in LMM-AO](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc085ak5QZFJlSnphZ0pqYnlGZnh0VV9PYXdUUWUzVjk5djdOX011cmp2d3hrMm4xd2hzbHB3LXFBdDJhU1dyNmxSTUtJOWV2alI1MnZpR0FuUlFueV9OVjZ2Y2w2QXFkeDVUQzdYMDJENXE5c3ZleVpBWXdZU01lRHJLYXc2bjF0ZUhORWFEaGpKTEU3c2tsWmcxYWRWcVVjVUpkb0drcXY2UzJieV9fNjF2OA?oc=5)
 
 ---
 

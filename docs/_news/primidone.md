@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Primidone. 3 predicted indications."
 permalink: /news/primidone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Primidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Primidone?">
-<strong>Primidone</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Primidone</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Primidone with the latest he
 <p><a href="{{ '/drugs/primidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [UCB data at 2026 AES annual meeting demonstrate commitment to advancing care and addressing unmet need in developmental and epileptic encephalopathies (DEEs) and epilepsy - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxNZkJFZkUzUjhwTzZRb2VNQWdURTlHU1I5dlQxTEhVY3VOeWRUMG9UTjJGcDVGVkRJZ1VwWHphellHWVZoYzA3NXRoTHpfUWw4Y05pbFlMOGZnOVotOXVZZHY4TmVNd1E3eHhCaHNaSHc3YnJoNzZYMFBEeGFjR0JyVmlhVC1NbWsyVmFjYlByZmVMcEwzcS1pVC14WmpfUWJfMEJPLUk3VENOSnl4ci1PWkgzVzdsUlJlbExXMG81ZEtPeUU1a0Q3amhta3JTNjBrMjFfN2p5MWJ0M3hCdG4tZ3hINHBpM1djdklpTkFXSnRqZnZtZWd5dnNtUy1ZbFQ0X3RPMC1ZZU9FVEpxcFpRX3duUmJFSzhTc1kzTjJldXhMdDREVUV6TGFCQ24zQjhGMFhzOExRaUw1aTRGT2NFM3ZWaHJRbXM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxNZkJFZkUzUjhwTzZRb2VNQWdURTlHU1I5dlQxTEhVY3VOeWRUMG9UTjJGcDVGVkRJZ1VwWHphellHWVZoYzA3NXRoTHpfUWw4Y05pbFlMOGZnOVotOXVZZHY4TmVNd1E3eHhCaHNaSHc3YnJoNzZYMFBEeGFjR0JyVmlhVC1NbWsyVmFjYlByZmVMcEwzcS1pVC14WmpfUWJfMEJPLUk3VENOSnl4ci1PWkgzVzdsUlJlbExXMG81ZEtPeUU1a0Q3amhta3JTNjBrMjFfN2p5MWJ0M3hCdG4tZ3hINHBpM1djdklpTkFXSnRqZnZtZWd5dnNtUy1ZbFQ0X3RPMC1ZZU9FVEpxcFpRX3duUmJFSzhTc1kzTjJldXhMdDREVUV6TGFCQ24zQjhGMFhzOExRaUw1aTRGT2NFM3ZWaHJRbXM?oc=5)
+
+---
 
 ### [NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - PR Newswire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 22 articles, 8 related drugs."
+description: "Health news about AIDS (HIV infection). 23 articles, 8 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # AIDS (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>22 news articles</strong> and 8 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>23 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [It's the first study to gauge what actually happened with HIV deaths after USAID cuts](https://news.google.com/rss/articles/CBMickFVX3lxTE1HTHZ4Zl9zNzBDYllPNm9yWk1sYVAtcTBGcEtSWEhrcm9tZlduSDM4TXRPcXliZEtHMm8zbEc4aFJOV2ExdzFOQ2htZk9ybkdKVzg3RUR0aEZPT0swcGJMR2Y4Qm5PMXJMR3RpWk5WQzlSUQ?oc=5)
+
+2026-12-09
+
+Source: [NPR](https://news.google.com/rss/articles/CBMickFVX3lxTE1HTHZ4Zl9zNzBDYllPNm9yWk1sYVAtcTBGcEtSWEhrcm9tZlduSDM4TXRPcXliZEtHMm8zbEc4aFJOV2ExdzFOQ2htZk9ybkdKVzg3RUR0aEZPT0swcGJMR2Y4Qm5PMXJMR3RpWk5WQzlSUQ?oc=5)
+
+---
 
 ### [World AIDS Day commemorated with Memorial Quilt - The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
 

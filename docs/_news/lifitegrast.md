@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lifitegrast. 6 predicted indications."
 permalink: /news/lifitegrast/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Lifitegrast News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lifitegrast?">
-<strong>Lifitegrast</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Lifitegrast</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Lifitegrast with the latest 
 <p><a href="{{ '/drugs/lifitegrast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
+
+---
 
 ### [EZH2-mediated Notch pathway activation exacerbates diabetic retinopathy by inducing cellular senescence and inflammation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05NFBWSDB1MjN5cThrX05zRGdPRGJFUTdnZGZIdVJnMlpGZHRnRmNCUExjSktXNE9qWWJpRm8zNlREWnlDSWlwQlEwZF94LVp4Zlh1VDNDdkZ1dTZsa0o0?oc=5)
 

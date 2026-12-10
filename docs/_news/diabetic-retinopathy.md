@@ -3,9 +3,9 @@ layout: default
 title: "diabetic retinopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic retinopathy. 1 articles, 18 related drugs."
+description: "Health news about diabetic retinopathy. 2 articles, 18 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # diabetic retinopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic retinopathy?">
-<strong>diabetic retinopathy</strong> currently has <strong>1 news articles</strong> and 18 related drugs.
+<strong>diabetic retinopathy</strong> currently has <strong>2 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about â€œdiabetic retinopathyâ€
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
+
+2026-12-07
+
+Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
+
+---
 
 ### [EZH2-mediated Notch pathway activation exacerbates diabetic retinopathy by inducing cellular senescence and inflammation](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05NFBWSDB1MjN5cThrX05zRGdPRGJFUTdnZGZIdVJnMlpGZHRnRmNCUExjSktXNE9qWWJpRm8zNlREWnlDSWlwQlEwZF94LVp4Zlh1VDNDdkZ1dTZsa0o0?oc=5)
 

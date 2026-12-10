@@ -1,8 +1,29 @@
 {
-  "last_updated": "2026-12-10T23:32:43.100654+00:00",
+  "last_updated": "2026-12-10T23:40:07.318246+00:00",
   "total_count": 1137,
-  "matched_count": 1001,
+  "matched_count": 1003,
   "news": [
+    {
+      "id": "be35a5dad595",
+      "title": "Up to 5 Years of Real-World Effectiveness and Safety of Brodalumab in",
+      "published": "2026-12-10T23:28:18+00:00",
+      "summary": "Up to 5 Years of Real-World Effectiveness and Safety of Brodalumab in&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmdTVm5BUl9xUjl6ejJBb2c1S1pXZzlCajFxVTh2R0M0MHVvZnEwLUhKUDVDaEdoLTFVQ3VSX2JZNnFBMnJEak9kVzhfNnQ5WVBGNmdIZ3VUQ1drdkV2MmRyNG8yZFZuSWFVOUJrMHo3NDZtWlNwd1FTZjlLczB5SDJqTGk0LTlSMmJfQi0wMUpGV1FxamZhWjgwN2Z0eEhMOXU3VWlacnV4cDdKRXJOaU1xSEtTSlpHVTA3WDk1eTBrb3FWMmZUZGNoOVlmcGNnWTJuTVJGRHJuZ2dXUWc5Q0s1WXpKZGhSc3dHR0lzVUZUWThEVU4tWjYxTko?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "drug",
+          "slug": "brodalumab",
+          "keyword": "brodalumab",
+          "name": "Brodalumab",
+          "url": "/drugs/brodalumab/"
+        }
+      ]
+    },
     {
       "id": "663f4d5074b9",
       "title": "Updated 2026 guidelines map infection prevention for patients with cancer",
@@ -52,7 +73,7 @@
       "id": "355ea0583be5",
       "title": "St. Paul school officials report measles infection within district - Star Tribune",
       "published": "2026-12-10T22:22:38+00:00",
-      "summary": "St. Paul school officials report measles infection within district&nbsp;&nbsp;Star TribuneMeasles exposure reported at Mall of America day before Thanksgiving&nbsp;&nbsp;FOX 9 Minneapolis-St. PaulMeasles exposure reported within St. Paul Schools&nbsp;&nbsp;5 EYEWITNESS NEWSMinnesota measles cases surge past 300, with disease now identified in St. Paul schools&nbsp;&nbsp;Bring Me The NewsMDH warns of possible measles exposure at MOA&nbsp;&nbsp;kare11.com",
+      "summary": "St. Paul school officials report measles infection within district&nbsp;&nbsp;Star TribuneMeasles exposure reported at Mall of America day before Thanksgiving&nbsp;&nbsp;FOX 9 Minneapolis-St. PaulMeasles case identified in St. Paul Public Schools community&nbsp;&nbsp;MPR NewsMDH warns of possible measles exposure at MOA&nbsp;&nbsp;kare11.comMinnesota measles cases surge past 300, with disease now identified in St. Paul schools&nbsp;&nbsp;Bring Me The News",
       "sources": [
         {
           "name": "Star Tribune",
@@ -691,6 +712,19 @@
       "matched_keywords": []
     },
     {
+      "id": "6f903284032d",
+      "title": "4 Best Breakfast Foods for Healthy Aging",
+      "published": "2026-12-10T11:00:00+00:00",
+      "summary": "4 Best Breakfast Foods for Healthy Aging&nbsp;&nbsp;EatingWell",
+      "sources": [
+        {
+          "name": "EatingWell",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LR2hXZndES1FZYTNEUk1NR0k5cUc2TDZ1NTlNc2stMlZuWVpyZHZZSWJLTGZVTmRtai1kaXItVW96RjJLWDZXUFNMVFVUdkR1Nmd6YXRNLUppdl91X0FlM3V6dEtrTXo3d1NEUG9HSzl5Y0o4a3R6U1d2aUQyTkk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "22859d0db715",
       "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
       "published": "2026-12-10T11:00:00+00:00",
@@ -1188,19 +1222,6 @@
       ]
     },
     {
-      "id": "c8ab90550e37",
-      "title": "Alumis submits envudeucitinib NDA to FDA, to reduce workforce by one-third",
-      "published": "2026-12-09T21:30:20+00:00",
-      "summary": "Alumis submits envudeucitinib NDA to FDA, to reduce workforce by one-third&nbsp;&nbsp;TipRanks",
-      "sources": [
-        {
-          "name": "TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFVWZy1tMmxYMktyUmdIVmhkZ2gwVnBhbDNYOU11LVJjdjVMUFVCNndyc0xOSXlRWW9zTDlEaTFNWXBtQ1JTeXByZVZWb0RMMUJJRFZ5VmpjQnpJMWc5WGZOOWtBNFRSOVNyYmM3WENhMHhBcFlDQ2JJRDRrQjZoa1N6YUlCdXg5cC1fazVDYkl1Y2xrazRSdGpqS08tWEEzUmhCVXJSOXdfSlplX2QwcnBjX3RWbUpYNzA5OHQ3MzI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "0edee8818cf3",
       "title": "Can We Trust Medical Research? Kay Dickersin Resolved to Find Out. - The New York Times",
       "published": "2026-12-09T21:15:08+00:00",
@@ -1260,11 +1281,6 @@
           "type": "indication",
           "name": "colorectal cancer",
           "keyword": "colorectal cancer"
-        },
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia"
         }
       ]
     },
@@ -1306,6 +1322,30 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "08f11756565a",
+      "title": "High blood pressure rewires the immune system to drive heart disease",
+      "published": "2026-12-09T19:35:00+00:00",
+      "summary": "High blood pressure rewires the immune system to drive heart disease&nbsp;&nbsp;News-MedicalAngiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression&nbsp;&nbsp;NatureAngiotensin II Trains Mouse Bone Marrow via Dectin-1 and Accelerates Atherosclerosis&nbsp;&nbsp;Bioengineer.orgHigh Blood Pressure Leaves Lasting Immune Changes&nbsp;&nbsp;Reporteri.netHypertension creates immune memory that promotes atherosclerosis — News-Medical&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension"
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "heart disease"
+        }
+      ]
     },
     {
       "id": "de19e6a22c0a",
@@ -1871,7 +1911,7 @@
       "id": "1b829a6d894d",
       "title": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease",
       "published": "2026-12-09T09:00:15+00:00",
-      "summary": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease&nbsp;&nbsp;CNNThe chemicals in processed and packaged foods that may affect your heart health&nbsp;&nbsp;News-MedicalChemical contaminants in food: New study confirms health risks&nbsp;&nbsp;Le Monde.frChemicals in everyday foods linked to cardiovascular disease&nbsp;&nbsp;Euronews.com'Natural' Food Dyes and Heart Risks; 'Medicare for All' Plan; Hospital Cyberattacks&nbsp;&nbsp;MedPage Today",
+      "summary": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease&nbsp;&nbsp;CNNThe chemicals in processed and packaged foods that may affect your heart health&nbsp;&nbsp;News-MedicalChemical contaminants in food: New study confirms health risks&nbsp;&nbsp;Le Monde.frChemicals in everyday foods linked to cardiovascular disease&nbsp;&nbsp;Euronews'Natural' Food Dyes and Heart Risks; 'Medicare for All' Plan; Hospital Cyberattacks&nbsp;&nbsp;MedPage Today",
       "sources": [
         {
           "name": "CNN",
@@ -1888,16 +1928,6 @@
           "type": "indication",
           "name": "cardiovascular disease",
           "keyword": "cardiovascular disease"
-        },
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension"
         }
       ]
     },
@@ -2349,19 +2379,6 @@
         {
           "name": "Ophthalmology Times",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTy1saTJpNHBaVFJFckFDemZGVEFGRGI3WWd1OVJRQjN3NTloZVdNbWQ5WWdWSXVqQXIybUdOcC1ObDZkcVIyLTRYdDdfU0tJbHp1TW9QNXpfSWEwZFNzRlgyMWtHbURUYzlFY25uTGtOZmNmLTZxeW5oUlFOazd6MWF4aGpsSlpaY0dYNlZXbGFpRThoS05pcnpfV3JtRG9SZUx3ZzF6d0lWUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e7aecef67c7a",
-      "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB - The New York Times",
-      "published": "2026-12-08T10:00:31+00:00",
-      "summary": "Cough Into This iPad and A.I. Will Tell You if You Have TB&nbsp;&nbsp;The New York TimesCough Into This iPad and AI Will Tell You if You Have TB&nbsp;&nbsp;The Seattle TimesHow statistical AI is transforming disease surveillance and public-health preparedness – and Oluwatobi Akinbode’s contribution&nbsp;&nbsp;TechCabal",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Zd1J5enVIV3I4akxXZU5Cbmdob0VzV3BKeDU3bVJ1VXNTQXoxRG9SOC1qQk91ZG9DRVVqWEctdVFaNUhPV2VreFVfZ0xkNWRjaTNubWJINTd6RVQ5aldBbGVCbWQxeVE0TjdlUEU5YWtxaHF4bUwtQXYxZnQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2911,19 +2928,6 @@
         {
           "name": "Chosunbiz",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWlJPQkxNajFJUGpOdHkzYUlxZFYxaTZTd0FQZU5HTG05d0hndFJjX250Tm9LZlVwWTdtbmYzdl9POHZ2RzFfVEdsRzh0NUlFLUg4ZVVDakt6QkdqcXgtbXRqX0J4RlM4SDA4bmtSc0huWGxnV3dBQXN2S2RFeUIyT195WlZWUjFz0gGcAUFVX3lxTE5yRWs1TklLUGUwWGFZVVhZQ3NxS3ZwZTNOQ0o4SlE0ZDB1djd6b3BYOVp2VVVHRmdYVjZ6bG1pUXk2X1hYTTZwN0xVdzFLUFV3NjRYR2JZVVNXeE10MTVENGJpQ3V2bGpuLTNkcFlWY2FIeDNFTkpZUlZiNmdVQURZWHdsWkZpVjVVYkJ1Q3FkbXZmdDR4VmUtVGE4dQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b3af041b9cd1",
-      "title": "How are biodiversity changes known? Exploring plural knowledge systems in York & North Yorkshire - University of York",
-      "published": "2026-12-04T07:39:48+00:00",
-      "summary": "How are biodiversity changes known? Exploring plural knowledge systems in York & North Yorkshire&nbsp;&nbsp;University of York",
-      "sources": [
-        {
-          "name": "University of York",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0ZvbkJ6WnVJTVdJdWYzNHpCZU1HS3Fzc2k2TlN0SmhOdmVSRUFqOFNIZW45OHltYmxpU2prcmlVQlBrU01mYnIwT1JVWkpWQWpWSDdObHEyZ3lnTGRVSDJlM0lfT25fNFNFM3NmTm1LMUJNZ0tYMEFpVUliN09GLXNqUWZvMUtQUmNlLTNhSDJxR29KRVRkLVlNcTV2N2U1ODRVdDl1dVNmSU00b0otVU56M05XQ1U?oc=5"
         }
       ],
       "matched_keywords": []

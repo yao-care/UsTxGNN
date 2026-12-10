@@ -3,7 +3,7 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 38 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 39 articles, 3 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>38 news articles</strong> and 3 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>39 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)
 
@@ -45,6 +45,14 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cU
 2026-12-09
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW43RlN3ZUtieWswQ3Y2OURyVkVQMUFBM2VDTGtwRm0tSG1CWm1qUXhuRnVDSzBaTnRzUlNyNXBDTHhrUF9XamFQaTBnTXB1c0ExcWxaQ1dJZGJwWm9TZHV4T3BBMkZSU1Yxd0F3UlJpTUNFMmQwWWRVU2tMX001WHBHR2E?oc=5)
+
+---
+
+### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
+
+2026-12-09
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
 ---
 

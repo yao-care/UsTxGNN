@@ -1,15 +1,15 @@
 {
   "source": "us_news",
-  "fetched_at": "2026-12-10T23:29:42.769877+00:00",
+  "fetched_at": "2026-12-10T23:36:48.961257+00:00",
   "total_fetched": 140,
   "unique_count": 140,
-  "health_related_count": 85,
+  "health_related_count": 86,
   "news": [
     {
       "id": "355ea0583be5",
       "title": "St. Paul school officials report measles infection within district - Star Tribune",
       "published": "2026-12-10T22:22:38+00:00",
-      "summary": "St. Paul school officials report measles infection within district&nbsp;&nbsp;Star TribuneMeasles exposure reported at Mall of America day before Thanksgiving&nbsp;&nbsp;FOX 9 Minneapolis-St. PaulMeasles exposure reported within St. Paul Schools&nbsp;&nbsp;5 EYEWITNESS NEWSMinnesota measles cases surge past 300, with disease now identified in St. Paul schools&nbsp;&nbsp;Bring Me The NewsMDH warns of possible measles exposure at MOA&nbsp;&nbsp;kare11.com",
+      "summary": "St. Paul school officials report measles infection within district&nbsp;&nbsp;Star TribuneMeasles exposure reported at Mall of America day before Thanksgiving&nbsp;&nbsp;FOX 9 Minneapolis-St. PaulMeasles case identified in St. Paul Public Schools community&nbsp;&nbsp;MPR NewsMDH warns of possible measles exposure at MOA&nbsp;&nbsp;kare11.comMinnesota measles cases surge past 300, with disease now identified in St. Paul schools&nbsp;&nbsp;Bring Me The News",
       "sources": [
         {
           "name": "Star Tribune",
@@ -230,6 +230,18 @@
         {
           "name": "Reuters",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeF93a1hkdHBmbW9ScGZQZm1ZVmxpMDBJR0lMSTAyOUE4UG1SczZ6N09tWGRWYUlVU2o0ZG9fckRSOExVSjh4VjBHbXBXYVNYWm9wekZXY20xMUVUaTBJN2ZsMzdLM053VVpSQjc4WEh1a0FldW1uSlRYVDUybEVINjQxNUZrdEg4MncyS3ZXdFNjdGt1NEVCMVQ0cjFnaVdjOXZwNV9xVGtySl8xdFduTThOb2tpejViV0lIcVdNSkRQdjhBQnN5Mk5oNWRIQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6f903284032d",
+      "title": "4 Best Breakfast Foods for Healthy Aging - EatingWell",
+      "published": "2026-12-10T11:00:00+00:00",
+      "summary": "4 Best Breakfast Foods for Healthy Aging&nbsp;&nbsp;EatingWell",
+      "sources": [
+        {
+          "name": "EatingWell",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LR2hXZndES1FZYTNEUk1NR0k5cUc2TDZ1NTlNc2stMlZuWVpyZHZZSWJLTGZVTmRtai1kaXItVW96RjJLWDZXUFNMVFVUdkR1Nmd6YXRNLUppdl91X0FlM3V6dEtrTXo3d1NEUG9HSzl5Y0o4a3R6U1d2aUQyTkk?oc=5"
         }
       ]
     },
@@ -534,6 +546,18 @@
       ]
     },
     {
+      "id": "08f11756565a",
+      "title": "High blood pressure rewires the immune system to drive heart disease - News-Medical",
+      "published": "2026-12-09T19:35:00+00:00",
+      "summary": "High blood pressure rewires the immune system to drive heart disease&nbsp;&nbsp;News-MedicalAngiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression&nbsp;&nbsp;NatureAngiotensin II Trains Mouse Bone Marrow via Dectin-1 and Accelerates Atherosclerosis&nbsp;&nbsp;Bioengineer.orgHigh Blood Pressure Leaves Lasting Immune Changes&nbsp;&nbsp;Reporteri.netHypertension creates immune memory that promotes atherosclerosis — News-Medical&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b35ed5387c39",
       "title": "These Ultra-Processed Foods Are Linked to Faster Biological Aging - Healthline",
       "published": "2026-12-09T19:10:08+00:00",
@@ -789,7 +813,7 @@
       "id": "1b829a6d894d",
       "title": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease - CNN",
       "published": "2026-12-09T09:00:15+00:00",
-      "summary": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease&nbsp;&nbsp;CNNThe chemicals in processed and packaged foods that may affect your heart health&nbsp;&nbsp;News-MedicalChemical contaminants in food: New study confirms health risks&nbsp;&nbsp;Le Monde.frChemicals in everyday foods linked to cardiovascular disease&nbsp;&nbsp;Euronews.com'Natural' Food Dyes and Heart Risks; 'Medicare for All' Plan; Hospital Cyberattacks&nbsp;&nbsp;MedPage Today",
+      "summary": "‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease&nbsp;&nbsp;CNNThe chemicals in processed and packaged foods that may affect your heart health&nbsp;&nbsp;News-MedicalChemical contaminants in food: New study confirms health risks&nbsp;&nbsp;Le Monde.frChemicals in everyday foods linked to cardiovascular disease&nbsp;&nbsp;Euronews'Natural' Food Dyes and Heart Risks; 'Medicare for All' Plan; Hospital Cyberattacks&nbsp;&nbsp;MedPage Today",
       "sources": [
         {
           "name": "CNN",
@@ -926,18 +950,6 @@
         {
           "name": "ScienceAlert",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1J3N0pBWUQ1SmVMRTZyWGp1LXBkVEtVZW5yQXpBdFBIVWxRQ2VrVnZjZHhQazE3MzR5YnRxWWNlWF9RY0FTbnFJUWpGM3FuZi1BWm9DT1dMQ0xSdkV5LUtrTTdkOWtTVE5XNjFneHhodzBQQ3dXbDc5M2xwN091aGJhSmhad0ZuM1ZSNUVhSTFCZGJEcnROOVhVMk5YNUNLTzI4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e7aecef67c7a",
-      "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB - The New York Times",
-      "published": "2026-12-08T10:00:31+00:00",
-      "summary": "Cough Into This iPad and A.I. Will Tell You if You Have TB&nbsp;&nbsp;The New York TimesCough Into This iPad and AI Will Tell You if You Have TB&nbsp;&nbsp;The Seattle TimesHow statistical AI is transforming disease surveillance and public-health preparedness – and Oluwatobi Akinbode’s contribution&nbsp;&nbsp;TechCabal",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Zd1J5enVIV3I4akxXZU5Cbmdob0VzV3BKeDU3bVJ1VXNTQXoxRG9SOC1qQk91ZG9DRVVqWEctdVFaNUhPV2VreFVfZ0xkNWRjaTNubWJINTd6RVQ5aldBbGVCbWQxeVE0TjdlUEU5YWtxaHF4bUwtQXYxZnQ?oc=5"
         }
       ]
     },

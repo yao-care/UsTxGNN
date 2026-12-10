@@ -176,7 +176,7 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dz
 
 ### [Over 1 million Americans unknowingly carry a gene that raises cancer risk, experts warn - Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm9ncVA0dWxHLVNGMlRKXzlFengteXU5Vm5nODJOYU9jNEgyc3RObnpkQU1hTFg4M2RsT0lqQ3hXTkpCZVZSN2tFcmhYTm5tbGxTc3ltZ3VZakgwU1k3TWtxWFZsNVdYTFpPT3NkdXN3U05zMTZLOGJQUkJuLTNVb2tuZGcyS2xxMmtMWDhjNmlEYUJHLXZZQ1N6TGJ2cmZvdTVZZXJMUXJOQWFfVElMZkN30gG3AUFVX3lxTE1idUk0WE5CWVNYSjVXa1pBSVpmTHpfVGxzZlNUWUpYWHRSWm9lLVg1S19zaVdXd1F0TVZHd0VLbnh4Y2VKdUM5TXJPZU1ISF80cEdrX3Q1UENwbnFsa3otVXlZUE1JdU5sSHdfVUdMa1ktVUtzc2lYZlBLRkZaMzlwckFJdXlOR09uTEVKYkQxR19qTWY2eWRkQnFQcGhtcXN0NTBBdVRjZWpyNldLZ2VPckVFRmhtMA?oc=5)
 
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">leukemia</span>
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 

@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:29:48.103189+00:00",
-  "count": 110,
+  "fetched_at": "2026-12-10T23:36:55.230320+00:00",
+  "count": 109,
   "queries": [
     "peripheral vascular disease",
     "peritoneal mesothelioma",
@@ -730,19 +730,6 @@
       "query": "phobias"
     },
     {
-      "id": "b3af041b9cd1",
-      "title": "How are biodiversity changes known? Exploring plural knowledge systems in York & North Yorkshire - University of York",
-      "published": "2026-12-04T07:39:48+00:00",
-      "summary": "How are biodiversity changes known? Exploring plural knowledge systems in York & North Yorkshire&nbsp;&nbsp;University of York",
-      "sources": [
-        {
-          "name": "University of York",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0ZvbkJ6WnVJTVdJdWYzNHpCZU1HS3Fzc2k2TlN0SmhOdmVSRUFqOFNIZW45OHltYmxpU2prcmlVQlBrU01mYnIwT1JVWkpWQWpWSDdObHEyZ3lnTGRVSDJlM0lfT25fNFNFM3NmTm1LMUJNZ0tYMEFpVUliN09GLXNqUWZvMUtQUmNlLTNhSDJxR29KRVRkLVlNcTV2N2U1ODRVdDl1dVNmSU00b0otVU56M05XQ1U?oc=5"
-        }
-      ],
-      "query": "phobias"
-    },
-    {
       "id": "97dac0a1521a",
       "title": "Apple probes MacBook Pro OLED display issue after user complaints - NewsBytes",
       "published": "2026-12-08T07:15:16+00:00",
@@ -780,6 +767,19 @@
         }
       ],
       "query": "pituitary cancer"
+    },
+    {
+      "id": "be35a5dad595",
+      "title": "Up to 5 Years of Real-World Effectiveness and Safety of Brodalumab in - Bioengineer.org",
+      "published": "2026-12-10T23:28:18+00:00",
+      "summary": "Up to 5 Years of Real-World Effectiveness and Safety of Brodalumab in&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmdTVm5BUl9xUjl6ejJBb2c1S1pXZzlCajFxVTh2R0M0MHVvZnEwLUhKUDVDaEdoLTFVQ3VSX2JZNnFBMnJEak9kVzhfNnQ5WVBGNmdIZ3VUQ1drdkV2MmRyNG8yZFZuSWFVOUJrMHo3NDZtWlNwd1FTZjlLczB5SDJqTGk0LTlSMmJfQi0wMUpGV1FxamZhWjgwN2Z0eEhMOXU3VWlacnV4cDdKRXJOaU1xSEtTSlpHVTA3WDk1eTBrb3FWMmZUZGNoOVlmcGNnWTJuTVJGRHJuZ2dXUWc5Q0s1WXpKZGhSc3dHR0lzVUZUWThEVU4tWjYxTko?oc=5"
+        }
+      ],
+      "query": "plaque psoriasis"
     },
     {
       "id": "299a362ae28e",
@@ -894,19 +894,6 @@
         {
           "name": "Investing.com India",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXItLWlZZ0JHY1JqOG9ZQUpYcEpmSE9Cc21GbS1qWWREWUZFYTIzMnA4bVZuV0JCdXJfWFFTZndpdEtxSWdfMzRSODNac2x1bk53SW5HajFnNEFFNFk5X0lIY2FRT2lzdFBjMkNaQ2hQWjZqQ0EzaVBBbmItcWFhdDM5LVdKZUhmdWtva0ZReDVwa3lRaTBVY29oWlc1clJKSFR1enlJVnBZaC1aR0tVX0ZRUXhuUU8yaUxZdEdsdw?oc=5"
-        }
-      ],
-      "query": "plaque psoriasis"
-    },
-    {
-      "id": "c8ab90550e37",
-      "title": "Alumis submits envudeucitinib NDA to FDA, to reduce workforce by one-third - TipRanks",
-      "published": "2026-12-09T21:30:20+00:00",
-      "summary": "Alumis submits envudeucitinib NDA to FDA, to reduce workforce by one-third&nbsp;&nbsp;TipRanks",
-      "sources": [
-        {
-          "name": "TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFVWZy1tMmxYMktyUmdIVmhkZ2gwVnBhbDNYOU11LVJjdjVMUFVCNndyc0xOSXlRWW9zTDlEaTFNWXBtQ1JTeXByZVZWb0RMMUJJRFZ5VmpjQnpJMWc5WGZOOWtBNFRSOVNyYmM3WENhMHhBcFlDQ2JJRDRrQjZoa1N6YUlCdXg5cC1fazVDYkl1Y2xrazRSdGpqS08tWEEzUmhCVXJSOXdfSlplX2QwcnBjX3RWbUpYNzA5OHQ3MzI?oc=5"
         }
       ],
       "query": "plaque psoriasis"

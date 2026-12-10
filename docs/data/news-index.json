@@ -1,7 +1,27 @@
 {
-  "generated": "2026-12-10T23:32:43.411864+00:00",
-  "count": 1001,
+  "generated": "2026-12-10T23:40:07.666147+00:00",
+  "count": 1003,
   "news": [
+    {
+      "id": "be35a5dad595",
+      "title": "Up to 5 Years of Real-World Effectiveness and Safety of Brodalumab in",
+      "published": "2026-12-10T23:28:18+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmdTVm5BUl9xUjl6ejJBb2c1S1pXZzlCajFxVTh2R0M0MHVvZnEwLUhKUDVDaEdoLTFVQ3VSX2JZNnFBMnJEak9kVzhfNnQ5WVBGNmdIZ3VUQ1drdkV2MmRyNG8yZFZuSWFVOUJrMHo3NDZtWlNwd1FTZjlLczB5SDJqTGk0LTlSMmJfQi0wMUpGV1FxamZhWjgwN2Z0eEhMOXU3VWlacnV4cDdKRXJOaU1xSEtTSlpHVTA3WDk1eTBrb3FWMmZUZGNoOVlmcGNnWTJuTVJGRHJuZ2dXUWc5Q0s1WXpKZGhSc3dHR0lzVUZUWThEVU4tWjYxTko?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "brodalumab",
+          "name": "Brodalumab",
+          "slug": "brodalumab",
+          "url": "/drugs/brodalumab/"
+        }
+      ]
+    },
     {
       "id": "663f4d5074b9",
       "title": "Updated 2026 guidelines map infection prevention for patients with cancer",
@@ -1235,12 +1255,37 @@
           "name": "colorectal cancer",
           "keyword": "colorectal cancer",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "08f11756565a",
+      "title": "High blood pressure rewires the immune system to drive heart disease",
+      "published": "2026-12-09T19:35:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
         },
         {
           "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
-          "related_drugs": []
+          "name": "heart disease",
+          "keyword": "heart disease",
+          "related_drugs": [
+            {
+              "slug": "zileuton",
+              "name": "Zileuton",
+              "url": "/drugs/zileuton/"
+            }
+          ]
         }
       ]
     },
@@ -1959,18 +2004,6 @@
               "url": "/drugs/zileuton/"
             }
           ]
-        },
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
         }
       ]
     },

@@ -3,9 +3,9 @@ layout: default
 title: "epilepsy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about epilepsy. 2 articles, 5 related drugs."
+description: "Health news about epilepsy. 3 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # epilepsy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about epilepsy?">
-<strong>epilepsy</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>epilepsy</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “epilepsy” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yUi1tWHRvMkRqd2JRSDFidTZkb2otN2U4YURtODVmR0VLaWs4aExNWi1xX01fMnF4WmFvclVnLVNQN0JBNG5LSXNmTllRTzBZLVA5RW5iSVdvb0k1SFNMbA?oc=5)
+
+2026-12-10
+
+Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yUi1tWHRvMkRqd2JRSDFidTZkb2otN2U4YURtODVmR0VLaWs4aExNWi1xX01fMnF4WmFvclVnLVNQN0JBNG5LSXNmTllRTzBZLVA5RW5iSVdvb0k1SFNMbA?oc=5)
+
+---
 
 ### [UCB data at 2026 AES annual meeting demonstrate commitment to advancing care and addressing unmet need in developmental and epileptic encephalopathies (DEEs) and epilepsy - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxNZkJFZkUzUjhwTzZRb2VNQWdURTlHU1I5dlQxTEhVY3VOeWRUMG9UTjJGcDVGVkRJZ1VwWHphellHWVZoYzA3NXRoTHpfUWw4Y05pbFlMOGZnOVotOXVZZHY4TmVNd1E3eHhCaHNaSHc3YnJoNzZYMFBEeGFjR0JyVmlhVC1NbWsyVmFjYlByZmVMcEwzcS1pVC14WmpfUWJfMEJPLUk3VENOSnl4ci1PWkgzVzdsUlJlbExXMG81ZEtPeUU1a0Q3amhta3JTNjBrMjFfN2p5MWJ0M3hCdG4tZ3hINHBpM1djdklpTkFXSnRqZnZtZWd5dnNtUy1ZbFQ0X3RPMC1ZZU9FVEpxcFpRX3duUmJFSzhTc1kzTjJldXhMdDREVUV6TGFCQ24zQjhGMFhzOExRaUw1aTRGT2NFM3ZWaHJRbXM?oc=5)
 

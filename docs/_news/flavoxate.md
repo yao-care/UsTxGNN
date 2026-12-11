@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flavoxate. 8 predicted indications."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Flavoxate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Flavoxate?">
-<strong>Flavoxate</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Flavoxate</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Flavoxate with the latest he
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+---
+
+### [Study: Genetic Predispositions for ADHD, Autism, and Depression Linked to Lifelong Outcomes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+---
 
 ### [Peptic Ulcer Market Expansion Fueled by Rising Industry Utilization](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpab0d0dVlFWTVsMDh0ZnpUWi1NOWJQQ045OG1VakExYUt1djlzamJJTmZsN3RSVVpwYTljckhxZFQzTk9iV2t6cTVjLVgwZm51U2FwY3BzTHlIWjNRX2dlNHExbFZGV0tiODAzdTVZbmZ5cDJpVmtFSWgzclJhbGFNV3VfSmRjc2ZyNDhmZjZPTTE0Zmc?oc=5)
 

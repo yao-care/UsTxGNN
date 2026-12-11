@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Enalaprilat. 1 predicted indications."
 permalink: /news/enalaprilat/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Enalaprilat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Enalaprilat?">
-<strong>Enalaprilat</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Enalaprilat</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 <p><a href="{{ '/drugs/enalaprilat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
+
+---
+
+### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
 
 ---
 
@@ -82,6 +92,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkxWSk5M
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+---
+
+### [Can Hormone Therapy Help With All Kinds of Health Conditions? - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
 
 ---
 
@@ -312,16 +332,6 @@ Source: [Health.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcVh6Y3
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdjJHWE1XQjAwQVhYVVQzZERjOThmMjJFRlBFazdoWTBJa3JIdmljNDlKOTlYS0ljYTEwZ0JJX1FFX1JsdGdNWnAtTk80Qkc5WFFOTkMySXMxMnpaQ2JsUG5NVktEVkhr?oc=5)
-
----
-
-### [6 Foods That Lower Blood Pressure Better Than Pomegranate Juice](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnJ4ZUxNa01FclhiSFRkTXhvNUhrU25oX3U5aWdFYzJTZ3NycnZmWHdoQlljWjBjN1Bianl6ZzNCMGdad2Q4XzE5YUxjVGptSDZYd2JNeUxFeWtubjJYQjdfOE0wVnVjcEh5Sk8wYWpETWJFT2h1OVhldDU0VjdNZGN1aXVUU29WR1VTeFVNMWNkdjhndnc?oc=5)
-
-2026-11-11 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnJ4ZUxNa01FclhiSFRkTXhvNUhrU25oX3U5aWdFYzJTZ3NycnZmWHdoQlljWjBjN1Bianl6ZzNCMGdad2Q4XzE5YUxjVGptSDZYd2JNeUxFeWtubjJYQjdfOE0wVnVjcEh5Sk8wYWpETWJFT2h1OVhldDU0VjdNZGN1aXVUU29WR1VTeFVNMWNkdjhndnc?oc=5)
 
 ---
 

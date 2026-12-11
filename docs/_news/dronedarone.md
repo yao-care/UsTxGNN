@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead - Digital Trends](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnlUYVNWbFhoSlhxaWRiNXNBdjlLMllNRnJubEtzVlN3VkRkdkw1Z2I4c1lqaXowTjVMS3JHajdvYVNaTlVzMG9udHhkbFJkNWZNeUI2Vzh4ZE5aQnNZLXBJRkw5UUN5cUtyRkNqb3pPYlNsREl5Ty1nMXRIc2N5R1VmM3VnTmxQZUxaenU1YnVNYWpnclh2MU11VWM4UkNlaDM5X21YUlowSzhmbEZUSVRoQ011UlpVQnRWNzJTZnNFMVcyT0ZMZHQ4ZHVjMklQTHc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Digital Trends](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnlUYVNWbFhoSlhxaWRiNXNBdjlLMllNRnJubEtzVlN3VkRkdkw1Z2I4c1lqaXowTjVMS3JHajdvYVNaTlVzMG9udHhkbFJkNWZNeUI2Vzh4ZE5aQnNZLXBJRkw5UUN5cUtyRkNqb3pPYlNsREl5Ty1nMXRIc2N5R1VmM3VnTmxQZUxaenU1YnVNYWpnclh2MU11VWM4UkNlaDM5X21YUlowSzhmbEZUSVRoQ011UlpVQnRWNzJTZnNFMVcyT0ZMZHQ4ZHVjMklQTHc?oc=5)
+
+---
 
 ### [ChatGPT spots signs of stroke during tech support chat, sends man to Jerusalem hospital - The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YcUFZMVlES003Mm02NTg4R0dFbnBudHhOeF9KUTdFVUFwU0txV1U3U2RwOVdnOWJlZTN0OWJCV3hCR3NwUFhXV01Td0FaRjJ6SG9Od1EwMFV0alZQ?oc=5)
 
@@ -90,6 +100,16 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMEFwZVU3c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBtd1IyR3NHWmRSUUw3b3BFLTJDQ1ZXdlB6djQ3bk4yd3cwWFU0dVM2SjRVdmRieVdsMW5aNEhPNmFOMXZ4TDktd040eHh2Yk1IUWJNeC1HTmZjZUhQeUxieFpEM2hiQi1UUHV5bHJvYmNxNVpkaDQ4TlVLNngyN1pvQ29fQ2I3R1k3UHFJWExUYUpnX1NlOFAyWlHSAaQBQVVfeXFMTVhUNTNiOUx0NTdBTkkyVUZKRHdHX0I1MEJzODFlX05rTG1fTF9pSlNLT3E1TnA3RU1xVXo1a1pRNUdUdllkZktoNkNPS0dOZ2VJbXg0ejYxaG5jeVdxZWp4QXdHME9hR1FTOU9tTmhzZEI3bWpQa1JUSFBkQlo0ZDlpTkVsd0ttNWMzYldjZDhCWkl5Z01ka3BKS0FRS1dNVGc2X08?oc=5)
+
+---
+
+### [Can Hormone Therapy Help With All Kinds of Health Conditions? - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
 
 ---
 
@@ -270,16 +290,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWpLN3Rz
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU8xTnloOFJoNDVCWWI4bWdfV0tjOFRwX1BYUllxNUhFOVlSRUFuR0w0Z0pKYzMwWUY5a1daWllYV0x2RnoxSlI0OUJxM0Q5UXJIN1UtNTMtbmY5QXU4V1NjWVlzLXVTTWE0R0l5Sm5WdzRjQTNUb0hNZjRVU3NGZURiVjZsaGdSV21ud1NwMzd1azNobThYQUFDRWlwN2tzbzVCWGozaGRaRnhKc1JWY1VWdHhtUl84bXFrQ0pSdm9CRFdybU13RUdjSTQ3djRmOHlLZQ?oc=5)
-
----
-
-### [Common heart pill under scrutiny for older patients as study weighs risks of stopping - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVnlCNDUyRzZKZC16b09zQWFxdi1vd0RZQjNVeFltbzhlMzVOVHo4dWFyRTVSaFltazV4b0JDNEQ1M3pmZWl1d0ROMkNBWm9fTWNlbXI0WXdDYkJWYkhYR2p5YU13S3hTMlNUZU1OMXV0cHNkRjNDd0YydU4wdWljTE1vUmRtdUhMUF9odFMwekZSUjZLY3NUZmhYZjRkam1ZaGfSAacBQVVfeXFMTjJNZlV4UXFDdkNqQmR6WGtMMVJIeDA1RFk2X1RObDI1R2hBZElPd0hqVktPTEJERzJ1QU9hQVEwSjljWjdfZ2tzWTNXTHJFQlRGTWpaWnhHajhBZnhabHFMQzNkU085NE4wQjZxX29MSHQtTUs0QVpqS09UampnMjloZV82SWJfVGdsa1d1STRGbmU4V2N0MnFQWUlpV0ljTXhrdXJCdWM?oc=5)
-
-2026-11-11 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVnlCNDUyRzZKZC16b09zQWFxdi1vd0RZQjNVeFltbzhlMzVOVHo4dWFyRTVSaFltazV4b0JDNEQ1M3pmZWl1d0ROMkNBWm9fTWNlbXI0WXdDYkJWYkhYR2p5YU13S3hTMlNUZU1OMXV0cHNkRjNDd0YydU4wdWljTE1vUmRtdUhMUF9odFMwekZSUjZLY3NUZmhYZjRkam1ZaGfSAacBQVVfeXFMTjJNZlV4UXFDdkNqQmR6WGtMMVJIeDA1RFk2X1RObDI1R2hBZElPd0hqVktPTEJERzJ1QU9hQVEwSjljWjdfZ2tzWTNXTHJFQlRGTWpaWnhHajhBZnhabHFMQzNkU085NE4wQjZxX29MSHQtTUs0QVpqS09UampnMjloZV82SWJfVGdsa1d1STRGbmU4V2N0MnFQWUlpV0ljTXhrdXJCdWM?oc=5)
 
 ---
 

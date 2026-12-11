@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 10 articles, 3 related drugs."
+description: "Health news about depression. 13 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
+
+2026-12-10
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
+
+---
+
+### [Comorbid anxiety and depression linked to highest odds of COVID-19 vaccine hesitancy in Canadian survey analysis](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEJxZGh4Y1EyRTdqc0ZDRnplSENhREZ5cUpHOWk5b1J3Wm5ybGNTSjJydXUzTXo0MlhFVkl0LWpZcFpzQWRnem5TV1ltRnppQ1J5cFRCZ2V2N1E2Zl9RRzd0Wk8wY0VraWJOcUZyMVVPMWZvTF9MeVI0TUpTSGljeU04R3VCOFA5SENlTW9CcGE4dGJULVUwMW03WGoxLVUyWjVjSmZpSmFNeC1HTkFSc3BJNUtzWUtOdmdLLUdaZ0JWM2R3ejJFMWwxbmNOWTVvZXg0?oc=5)
+
+2026-12-10
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEJxZGh4Y1EyRTdqc0ZDRnplSENhREZ5cUpHOWk5b1J3Wm5ybGNTSjJydXUzTXo0MlhFVkl0LWpZcFpzQWRnem5TV1ltRnppQ1J5cFRCZ2V2N1E2Zl9RRzd0Wk8wY0VraWJOcUZyMVVPMWZvTF9MeVI0TUpTSGljeU04R3VCOFA5SENlTW9CcGE4dGJULVUwMW03WGoxLVUyWjVjSmZpSmFNeC1HTkFSc3BJNUtzWUtOdmdLLUdaZ0JWM2R3ejJFMWwxbmNOWTVvZXg0?oc=5)
+
+---
+
+### [Study: Genetic Predispositions for ADHD, Autism, and Depression Linked to Lifelong Outcomes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+2026-12-09
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+---
 
 ### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 

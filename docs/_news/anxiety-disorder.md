@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 13 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 16 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>13 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>16 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,31 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [Wayne State study could change how we think about and treat anxiety - WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
+
+2026-12-11
+
+Source: [WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
+
+---
+
+### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
+
+2026-12-10
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
+
+---
+
+### [Comorbid anxiety and depression linked to highest odds of COVID-19 vaccine hesitancy in Canadian survey analysis](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEJxZGh4Y1EyRTdqc0ZDRnplSENhREZ5cUpHOWk5b1J3Wm5ybGNTSjJydXUzTXo0MlhFVkl0LWpZcFpzQWRnem5TV1ltRnppQ1J5cFRCZ2V2N1E2Zl9RRzd0Wk8wY0VraWJOcUZyMVVPMWZvTF9MeVI0TUpTSGljeU04R3VCOFA5SENlTW9CcGE4dGJULVUwMW03WGoxLVUyWjVjSmZpSmFNeC1HTkFSc3BJNUtzWUtOdmdLLUdaZ0JWM2R3ejJFMWwxbmNOWTVvZXg0?oc=5)
+
+2026-12-10
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEJxZGh4Y1EyRTdqc0ZDRnplSENhREZ5cUpHOWk5b1J3Wm5ybGNTSjJydXUzTXo0MlhFVkl0LWpZcFpzQWRnem5TV1ltRnppQ1J5cFRCZ2V2N1E2Zl9RRzd0Wk8wY0VraWJOcUZyMVVPMWZvTF9MeVI0TUpTSGljeU04R3VCOFA5SENlTW9CcGE4dGJULVUwMW03WGoxLVUyWjVjSmZpSmFNeC1HTkFSc3BJNUtzWUtOdmdLLUdaZ0JWM2R3ejJFMWwxbmNOWTVvZXg0?oc=5)
+
+---
 
 ### [New federal telehealth rule could make it easier for Nevadans to access ADHD and anxiety medications - KTNV Las Vegas](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3BQUXhZWnViSTRuSzNLSUZ4U215R2JjNHVXblN6MzdxazQ4Ti1oVmRTTF9ucTdvLVM5R09JVUtMZU1LQnRkSGt6SVhrS2NlRUpmOGZlQ3cyZWJfalZIYlFBelZ5Y3FnckZ3cm9fQ2JxUmVKd0JOMU12SHlVaXdwSE1aWXpBajVxTkZMN2NKVG83YlFnaTU2aU1uRUZCNklXVkdIZGFUbk1lTHNyamRqNGYybS14OENTd1duLTF4WjFVTElZ?oc=5)
 

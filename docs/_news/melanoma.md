@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 8 articles, 3 related drugs."
+description: "Health news about melanoma. 9 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Scientists discover a way to kill cancer cells by making them consume more sugar - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NGFCNGxCZTBLVzJuMmg0WUU0akl6S0tkamlfdXRxeU1sZEVIWS1mWFBFQ2dIdTgtQnZZcHFCUWx3ZTMyMS1OajJLUmZFQ1NBRmdiSmlGcndOS19fdHJqNGhGMHRKNkhqREpVOG1yRQ?oc=5)
+
+2026-12-10
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE93NGFCNGxCZTBLVzJuMmg0WUU0akl6S0tkamlfdXRxeU1sZEVIWS1mWFBFQ2dIdTgtQnZZcHFCUWx3ZTMyMS1OajJLUmZFQ1NBRmdiSmlGcndOS19fdHJqNGhGMHRKNkhqREpVOG1yRQ?oc=5)
+
+---
 
 ### [Exploratory Study Finds No Birdshot Uveitis IgG Signature Against Selected Melanoma Peptides](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
 

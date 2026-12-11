@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Droperidol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Droperidol?">
-<strong>Droperidol</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Droperidol</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+---
+
+### [Study: Genetic Predispositions for ADHD, Autism, and Depression Linked to Lifelong Outcomes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+---
 
 ### [New federal telehealth rule could make it easier for Nevadans to access ADHD and anxiety medications - KTNV Las Vegas](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3BQUXhZWnViSTRuSzNLSUZ4U215R2JjNHVXblN6MzdxazQ4Ti1oVmRTTF9ucTdvLVM5R09JVUtMZU1LQnRkSGt6SVhrS2NlRUpmOGZlQ3cyZWJfalZIYlFBelZ5Y3FnckZ3cm9fQ2JxUmVKd0JOMU12SHlVaXdwSE1aWXpBajVxTkZMN2NKVG83YlFnaTU2aU1uRUZCNklXVkdIZGFUbk1lTHNyamRqNGYybS14OENTd1duLTF4WjFVTElZ?oc=5)
 

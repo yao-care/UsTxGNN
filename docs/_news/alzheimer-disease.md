@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # dementia (alzheimer disease) News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “dementia” and lists 
 </div>
 
 ## Related News (50)
+
+### [Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5)
+
+2026-12-11
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5)
+
+---
+
+### [5 Minutes of Movement Tied to Half the Dementia Risk](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl9lYUV2Slg2QlNqZXZ6V2tXUmJINzVvQjNIN25JbF9kVWJtOTlDU1BCRnJMN2tneVRieG0zcFRGTmljSkdUNVJxQmJHUGQ0MmxjWE00R0hPNzcwaHk2d215eGFkMzBwckp2SFVHdDZxZ1YxNGNJa0FRLUZfMzUyS0ZiQ3RUWE93TzQ1ck9qeDh1cA?oc=5)
+
+2026-12-09
+
+Source: [Newser](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl9lYUV2Slg2QlNqZXZ6V2tXUmJINzVvQjNIN25JbF9kVWJtOTlDU1BCRnJMN2tneVRieG0zcFRGTmljSkdUNVJxQmJHUGQ0MmxjWE00R0hPNzcwaHk2d215eGFkMzBwckp2SFVHdDZxZ1YxNGNJa0FRLUZfMzUyS0ZiQ3RUWE93TzQ1ck9qeDh1cA?oc=5)
+
+---
 
 ### [Expert facing triple Alzheimer’s risk practices 6 key habits to protect brain - New York Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdvOGVHcVp3Qjg3MVRxcURPUkY1aC1SUm9zemQ5ZGpIc3RVMXh0UmtKamdlNkVFNjBYYmpINjJlWGFKbnU3cDRrckdaV3N2YnFZV3Z4MFNyNjNfT2xvQ3VqMEpEQVdFTmVnV3FZdll0am9JRlBnOUg4c2lIXzU5WFRSSV9yeVBUUzF3SjNJeDE2MXhBWmJLUEUzS2xxcTQ0SDZZaDlHdGJlZUx1dHlPY21EQlU?oc=5)
 
@@ -413,22 +429,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMinwFBVV95cUxN
 2026-11-25
 
 Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WQnVwWGZqV3FwRkJzQTZBY0daR2xJMDQycGpqZGNfaGtVbE5Nd1I1SXVIOVJ4R0NQUnAzQktVT3kyTW5mUjI1alNpN0gtdWlXX0V1ZG05T1JZc05va1dhM083OTdvYnhiUGNnRGg1MA?oc=5)
-
----
-
-### [Later-born generations have better memory and lose it more slowly](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMTVNTnp5ZGF4WnJsWmNFdVlVdkxZcmlCZEw1Ym4xbTI0ZDdnaGMyTTc4NjdSc0RpblZTbEJzTDg3QlZHaUEyaUhDbmdmYWlYbmcwNXk5a0pCM0o1NjJr?oc=5)
-
-2026-11-25
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMTVNTnp5ZGF4WnJsWmNFdVlVdkxZcmlCZEw1Ym4xbTI0ZDdnaGMyTTc4NjdSc0RpblZTbEJzTDg3QlZHaUEyaUhDbmdmYWlYbmcwNXk5a0pCM0o1NjJr?oc=5)
-
----
-
-### [Elderly Alzheimer-stricken pianist crosses 2 states searching for childhood home — and ends up on random Philly street with a piano in the yard - New York Post](https://news.google.com/rss/articles/CBMijAJBVV95cUxOOEsxOXNQNFZZQUdqOFlvR29rRFg2SFJZQ0V1T21OZUdiUTFvdVg5dUJ5YVp0MDRneERfaTNqa1hqcGtFRmF3WDJuZlU5My02YjM1RVZmQklmZ0RWSXo0Uk9CeVhkZmZSajF3ZzJRMmZuLVV5aGlzaXYtZ3lhT1BNMU1fcktKVjhLb0RRS0ZnbmRuSkxNVUVpdVFacnVkU09TcDFudDlTaGs3dDlMYXE5eDFfVEYyeFB2RXV3OXhXMG1Qa2syUDZoSDVubDZieTNreUxKcnFQdEpyc2Q2dnVVMS1ZUTcybEdUQktsenZXOEVoSEdTMU02UFk3Y3NwMVYxRk5WQlZSbGhVWEFj?oc=5)
-
-2026-11-25
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMijAJBVV95cUxOOEsxOXNQNFZZQUdqOFlvR29rRFg2SFJZQ0V1T21OZUdiUTFvdVg5dUJ5YVp0MDRneERfaTNqa1hqcGtFRmF3WDJuZlU5My02YjM1RVZmQklmZ0RWSXo0Uk9CeVhkZmZSajF3ZzJRMmZuLVV5aGlzaXYtZ3lhT1BNMU1fcktKVjhLb0RRS0ZnbmRuSkxNVUVpdVFacnVkU09TcDFudDlTaGs3dDlMYXE5eDFfVEYyeFB2RXV3OXhXMG1Qa2syUDZoSDVubDZieTNreUxKcnFQdEpyc2Q2dnVVMS1ZUTcybEdUQktsenZXOEVoSEdTMU02UFk3Y3NwMVYxRk5WQlZSbGhVWEFj?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNUFtVy15Ykt5N3p5STlzZ0lOSTJaMWtEbVhEcU01cTYwa2Fad1JnelVQN2x3Tkd2QkcwSXhJQjEySFhUcjB5ajNMRk5qeUl0UkMtYV9KTXhTdUNIYTJj?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Canakinumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNUFtVy15Ykt5N3p5STlzZ0lOSTJaMWtEbVhEcU01cTYwa2Fad1JnelVQN2x3Tkd2QkcwSXhJQjEySFhUcjB5ajNMRk5qeUl0UkMtYV9KTXhTdUNIYTJj?oc=5)
+
+---
 
 ### [America’s deadliest cancer is hitting one unexpected group harder than ever](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZG1EdkxidzMwR1JmeEo3TUx0Q0d0Tm5TaVF1ajFNbUdqQ0tzYzB5UHR0Qk5ZWjJ4ZGltQXlXb3pGQXZaZ0JvcUx2UVlQQ3lUWXBGdVBLTmxMY2Fud1ZSOU9ubEc3TFpyZ3c2dEQtNmRhMkxuSGMzd1dYeEhJVEZqRzRvNlZJMmc?oc=5)
 

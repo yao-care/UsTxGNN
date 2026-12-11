@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenytoin. 3 predicted indications."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Phenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Phenytoin?">
-<strong>Phenytoin</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Phenytoin</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Phenytoin with the latest he
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yUi1tWHRvMkRqd2JRSDFidTZkb2otN2U4YURtODVmR0VLaWs4aExNWi1xX01fMnF4WmFvclVnLVNQN0JBNG5LSXNmTllRTzBZLVA5RW5iSVdvb0k1SFNMbA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yUi1tWHRvMkRqd2JRSDFidTZkb2otN2U4YURtODVmR0VLaWs4aExNWi1xX01fMnF4WmFvclVnLVNQN0JBNG5LSXNmTllRTzBZLVA5RW5iSVdvb0k1SFNMbA?oc=5)
+
+---
 
 ### [UCB data at 2026 AES annual meeting demonstrate commitment to advancing care and addressing unmet need in developmental and epileptic encephalopathies (DEEs) and epilepsy - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxNZkJFZkUzUjhwTzZRb2VNQWdURTlHU1I5dlQxTEhVY3VOeWRUMG9UTjJGcDVGVkRJZ1VwWHphellHWVZoYzA3NXRoTHpfUWw4Y05pbFlMOGZnOVotOXVZZHY4TmVNd1E3eHhCaHNaSHc3YnJoNzZYMFBEeGFjR0JyVmlhVC1NbWsyVmFjYlByZmVMcEwzcS1pVC14WmpfUWJfMEJPLUk3VENOSnl4ci1PWkgzVzdsUlJlbExXMG81ZEtPeUU1a0Q3amhta3JTNjBrMjFfN2p5MWJ0M3hCdG4tZ3hINHBpM1djdklpTkFXSnRqZnZtZWd5dnNtUy1ZbFQ0X3RPMC1ZZU9FVEpxcFpRX3duUmJFSzhTc1kzTjJldXhMdDREVUV6TGFCQ24zQjhGMFhzOExRaUw1aTRGT2NFM3ZWaHJRbXM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "lung cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung cancer. 11 articles, 4 related drugs."
+description: "Health news about lung cancer. 12 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # lung cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about lung cancer?">
-<strong>lung cancer</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
+<strong>lung cancer</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “lung cancer” and lis
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNUFtVy15Ykt5N3p5STlzZ0lOSTJaMWtEbVhEcU01cTYwa2Fad1JnelVQN2x3Tkd2QkcwSXhJQjEySFhUcjB5ajNMRk5qeUl0UkMtYV9KTXhTdUNIYTJj?oc=5)
+
+2026-12-10
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNUFtVy15Ykt5N3p5STlzZ0lOSTJaMWtEbVhEcU01cTYwa2Fad1JnelVQN2x3Tkd2QkcwSXhJQjEySFhUcjB5ajNMRk5qeUl0UkMtYV9KTXhTdUNIYTJj?oc=5)
+
+---
 
 ### [America’s deadliest cancer is hitting one unexpected group harder than ever](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZG1EdkxidzMwR1JmeEo3TUx0Q0d0Tm5TaVF1ajFNbUdqQ0tzYzB5UHR0Qk5ZWjJ4ZGltQXlXb3pGQXZaZ0JvcUx2UVlQQ3lUWXBGdVBLTmxMY2Fud1ZSOU9ubEc3TFpyZ3c2dEQtNmRhMkxuSGMzd1dYeEhJVEZqRzRvNlZJMmc?oc=5)
 

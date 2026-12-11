@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pravastatin. 6 predicted indications."
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Pravastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Pravastatin?">
-<strong>Pravastatin</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Pravastatin</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW43RlN3ZUtieWswQ3Y2OURyVkVQMUFBM2VDTGtwRm0tSG1CWm1qUXhuRnVDSzBaTnRzUlNyNXBDTHhrUF9XamFQaTBnTXB1c0ExcWxaQ1dJZGJwWm9TZHV4T3BBMkZSU1Yxd0F3UlJpTUNFMmQwWWRVU2tMX001WHBHR2E?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 <span class="news-basis">Link: “pravastatin” → the news mentions this drug</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW43RlN3ZUtieWswQ3Y2OURyVkVQMUFBM2VDTGtwRm0tSG1CWm1qUXhuRnVDSzBaTnRzUlNyNXBDTHhrUF9XamFQaTBnTXB1c0ExcWxaQ1dJZGJwWm9TZHV4T3BBMkZSU1Yxd0F3UlJpTUNFMmQwWWRVU2tMX001WHBHR2E?oc=5)
+
+---
+
+### [Benefit of statins lasts decades for people at risk of heart disease, study finds](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1doNVJUSFc3bS1NS2lXTmNVWHctQ3c2VzhicHhtY2xCaVFXc2NyN1VhT3VDd3lWaVpoMDRqSWZubDZNei1Ncm00aXB5RHJWNzBuLTYzUlpUTEJJM2dNWlJFWkhQMmt4NzhYUEtBVlpmT2pfVzVucGpmWks2Nnd5WlBSS3ZubTNwd09GTWRFcXREaWNGVFRkcTRFM2RRR1NucWlEdU9uTXVzbFBMdFJ1clhpZ1hEXzRZMzlpVEE0Z0JzU1hCc2pCM1ZVZ21rNEY1OExuNG13?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Pravastatin</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “pravastatin” → the news mentions this drug</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1doNVJUSFc3bS1NS2lXTmNVWHctQ3c2VzhicHhtY2xCaVFXc2NyN1VhT3VDd3lWaVpoMDRqSWZubDZNei1Ncm00aXB5RHJWNzBuLTYzUlpUTEJJM2dNWlJFWkhQMmt4NzhYUEtBVlpmT2pfVzVucGpmWks2Nnd5WlBSS3ZubTNwd09GTWRFcXREaWNGVFRkcTRFM2RRR1NucWlEdU9uTXVzbFBMdFJ1clhpZ1hEXzRZMzlpVEE0Z0JzU1hCc2pCM1ZVZ21rNEY1OExuNG13?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 14 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 16 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (16)
+
+### [Brain Cells Turn Against Myelin in MS, and It’s Reversible - Neuroscience News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFppNlVkX0JVby04Y1l3TDRnb09KSG9uNmhzN3ZfdzJlZlAzUTJyZ3o2WnVWZnEwcldPNnVrSC1nWmdkRkV3X25ITjdEeFI2VlNNNldwSXJJa0tnLXE3OUk2MmRFUzBqX3lSek5jcGtTUGhHdVNxanJTMGhPaUIzWG1hT3l6bWtSemc?oc=5)
+
+2026-12-09
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFppNlVkX0JVby04Y1l3TDRnb09KSG9uNmhzN3ZfdzJlZlAzUTJyZ3o2WnVWZnEwcldPNnVrSC1nWmdkRkV3X25ITjdEeFI2VlNNNldwSXJJa0tnLXE3OUk2MmRFUzBqX3lSek5jcGtTUGhHdVNxanJTMGhPaUIzWG1hT3l6bWtSemc?oc=5)
+
+---
 
 ### [FGF induces reversible oligodendrocyte disease states and myelin damage](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tV05KcEN4RFF3V0FYeHFaUkNxY2lMM3pNNEY1Z0tOd0EycnI0QmpOdThQMU5PX1NEVXJ0MjlOUTgzdHlVYUt0ejFNUWVBZmtUcmhBQ05lQmJNemRIb2Rj?oc=5)
 
 2026-12-09
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tV05KcEN4RFF3V0FYeHFaUkNxY2lMM3pNNEY1Z0tOd0EycnI0QmpOdThQMU5PX1NEVXJ0MjlOUTgzdHlVYUt0ejFNUWVBZmtUcmhBQ05lQmJNemRIb2Rj?oc=5)
+
+---
+
+### [Exercise Linked to Lower Relapse Risk in Multiple Sclerosis, Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVJwUFYzWUJFY1p0TmE5TEpLazJscE02azRBNW5iM3c1anpxY2NtczRjTHl4SlVYR2JMbC1Pd19tT3BBZXBZMDZCWlg0UHhZTlB2X1NONURkYTA2OHhhSU9lVmNrWEVTbWZmNURPY0lPYXVaNXFrcGZtSjU3aGFLekZsbFRvdjIzT0lnd05B?oc=5)
+
+2026-12-09
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVJwUFYzWUJFY1p0TmE5TEpLazJscE02azRBNW5iM3c1anpxY2NtczRjTHl4SlVYR2JMbC1Pd19tT3BBZXBZMDZCWlg0UHhZTlB2X1NONURkYTA2OHhhSU9lVmNrWEVTbWZmNURPY0lPYXVaNXFrcGZtSjU3aGFLekZsbFRvdjIzT0lnd05B?oc=5)
 
 ---
 

@@ -78,6 +78,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN
 
 ---
 
+### [ASH 2026 | Top abstracts: What’s hot in lymphoma and CLL? - Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29SeWhCYndfbFJGdnhnN09uWTF5cWVkcjdhOEhVUE1jZktWby1fZE1jeXltdDFfaV8weHV2bUdXU2NyenFaVVA4SDFiSTh1LWR0a3FVRDBDYjJiSkdaVGNaY0tmbEUzZlpMYTJTUDVZVDFIWDdiaUhpRmRqRS0tVkF3WkpKSm9UckRHcVo2UkJMU1JPa1ZtZ1hqZF8?oc=5)
+
+---
+
 ### [Veterans Face Long-Term Cancer Risks From Asbestos](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaERhZjZzQmJ3SGxKZUNxMGNsT1ozZG5oYUVNdXY3bmVhUjlZZnN1blo5Tl9lNDBCb2t0WHB1Qng2S3hwNnJPVC16RTEwTTNPMnh4RzZfb1hmNGw4UWRCb2hsR1pGcGppMlZTQ0MwT19hYXJPMFlDOHprMW5pVUFqNQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cancer</span>
@@ -525,16 +535,6 @@ Source: [Forbes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTWpYdVFvWD
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTFRZUtZMndtb1hhVEIwMkl0eG8xUDZTdy1vaFhIOVg1eVBvUThXZ2dzRW9IWjMzNWNEdHpWVjlKU2d5V2o4dGhQaVZtVlJIcVNDOUpTSENBRlRTSFdVWmtnTHhkYmZDbmt6bXRabVFXUUZYT0lvamEwVEVwOUR1a1hTMl9WZGVXU2ZLLTRXVElyV1pSaEQ0VjRzWDZPdVk?oc=5)
-
----
-
-### [Genetic Score Sharpens PSA-Based Prostate Cancer Screening](https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBBeWNkV01mc09qSkkwNU42VlFvelRnWlBVTS1XT2hGT09lYXpQdngxNmlscmZsTVdVWmJmQUlBZnNOZTBaU2RyOE9RUjQzbEY2THZ5NTNfaU4xaTU4QXFmbFZzTlJQUlJmSDRNYmxZTTFNd1hUdjVPeFlQdjFQbXlrbjlrbjk5cEUyM2hCbTBhdnU2ZzNHVkNjbFBoTG9XUklfZW5OUW9VSDg1?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBBeWNkV01mc09qSkkwNU42VlFvelRnWlBVTS1XT2hGT09lYXpQdngxNmlscmZsTVdVWmJmQUlBZnNOZTBaU2RyOE9RUjQzbEY2THZ5NTNfaU4xaTU4QXFmbFZzTlJQUlJmSDRNYmxZTTFNd1hUdjVPeFlQdjFQbXlrbjlrbjk5cEUyM2hCbTBhdnU2ZzNHVkNjbFBoTG9XUklfZW5OUW9VSDg1?oc=5)
 
 ---
 

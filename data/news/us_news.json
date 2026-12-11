@@ -1,9 +1,9 @@
 {
   "source": "us_news",
-  "fetched_at": "2026-12-11T15:44:27.524354+00:00",
+  "fetched_at": "2026-12-11T15:52:18.128526+00:00",
   "total_fetched": 140,
   "unique_count": 140,
-  "health_related_count": 77,
+  "health_related_count": 76,
   "news": [
     {
       "id": "5880e434a664",
@@ -117,7 +117,7 @@
       "id": "ca80c72ee476",
       "title": "CWD confirmed in wild deer in 2 new Minnesota deer permit areas - Alexandria Echo Press",
       "published": "2026-12-10T23:07:59+00:00",
-      "summary": "CWD confirmed in wild deer in 2 new Minnesota deer permit areas&nbsp;&nbsp;Alexandria Echo PressChronic Wasting Disease found in deer near Montevideo&nbsp;&nbsp;Willmar RadioCWD Confirmed in Chippewa and Todd County Bucks&nbsp;&nbsp;WJONMinnesota DNR confirms two positive CWD tests in previously unexposed areas&nbsp;&nbsp;KTTC | Rochester, MNCWD confirmed in wild deer in 2 new Minnesota permit areas near Montevideo and Osakis&nbsp;&nbsp;Valley News Live",
+      "summary": "CWD confirmed in wild deer in 2 new Minnesota deer permit areas&nbsp;&nbsp;Alexandria Echo PressChronic Wasting Disease found in deer near Montevideo&nbsp;&nbsp;Willmar RadioCWD Confirmed in Chippewa and Todd County Bucks&nbsp;&nbsp;WJONCWD confirmed in wild deer in 2 new Minnesota permit areas near Montevideo and Osakis&nbsp;&nbsp;Valley News LiveMinnesota DNR confirms two positive CWD tests in previously unexposed areas&nbsp;&nbsp;KTTC | Rochester, MN",
       "sources": [
         {
           "name": "Alexandria Echo Press",
@@ -150,14 +150,14 @@
       ]
     },
     {
-      "id": "40ddfc0c128a",
-      "title": "Bear meat salad landed man in ICU with parasitic worms - FOX21 News Colorado",
-      "published": "2026-12-10T20:55:34+00:00",
-      "summary": "Bear meat salad landed man in ICU with parasitic worms&nbsp;&nbsp;FOX21 News ColoradoCalifornia Man Contracts Brain Worms After Eating Undercooked Bear Meat&nbsp;&nbsp;People.comMan Hospitalized With Lung Failure After Eating Tainted Bear Meat&nbsp;&nbsp;GizmodoUndercooked bear meat leaves California man fighting to breathe in ICU&nbsp;&nbsp;Fox NewsMan's Bear-Meat Salad Lands Him in ICU&nbsp;&nbsp;Newser",
+      "id": "09487b6da554",
+      "title": "Bear meat salad landed man in ICU with parasitic worms - WSPA 7News",
+      "published": "2026-12-10T20:55:46+00:00",
+      "summary": "Bear meat salad landed man in ICU with parasitic worms&nbsp;&nbsp;WSPA 7NewsCalifornia Man Contracts Brain Worms After Eating Undercooked Bear Meat&nbsp;&nbsp;People.comMan Hospitalized With Lung Failure After Eating Tainted Bear Meat&nbsp;&nbsp;GizmodoUndercooked bear meat leaves California man fighting to breathe in ICU&nbsp;&nbsp;Fox NewsMan's Bear-Meat Salad Lands Him in ICU&nbsp;&nbsp;Newser",
       "sources": [
         {
-          "name": "FOX21 News Colorado",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjFFQmhwM3hidjZLd0JrUTRlVi0zTkx3dFFFaG8wdVY3WEp2T1pCdVVjV2pDZGJ5TmtsZW1HUlZaOXVVZVQwQU5rRzJtb25OZmoxNlhzQTgySHRpV2t6TF9QYzZZRUllQWpiOVB4Zk9FdF9nYzZyR29Fcmkzd2FvZHctem8tS3BqS1MtU0JYQdIBlAFBVV95cUxPemxUNnhHZXZ6eWRqQzBOUGlINjI2Ny12bkM1VU8zbkhCM3AxTTlINE0yYVFqcS1VeXpSU1FUR0l0NG14RVhkSnZjeHlpLTFYYUVNcl9iYzBPRzNLdlNPRXZuZjlpUHlFbzI2R0hfSVhhZnRTQnladFViQjgyV01TUC14bUpjWXctd1BpeUpIUlg5QXJh?oc=5"
+          "name": "WSPA 7News",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGtOWkozcmRWN3hPME9HSXdrZjF3M1ZpcmlNNV9oZTZrNHZnaTZXU2hVMjNybjRmSGpXTEFQTGZSUHZQTEZzZjRabzdFS3gyeFNDVnF5R0h5VDkwM2ZLYU12QUc0RDRvNjlHMXhOU1AzYUlzTk91MmlabUdUdnpKYTJyU0gtcjE40gGOAUFVX3lxTE1veGFzMmVCRVRUM20yOG1mVUZjV05GcUNOTEJDNDhLUWRnVVIxWFFKc2tyT0k2LWx2QnhqenFydXpTREZmeXdHV3JPVkxrc3kxSDRUTHQzVTNsQXZRLTFNa3J6Wl95d0dIendyZ1VHNXhMTGMxRGpDSHVxMDk5WWg3WVJmNlVleV9PaXg3RlE?oc=5"
         }
       ]
     },
@@ -177,7 +177,7 @@
       "id": "e4bb25331099",
       "title": "2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease - professional.heart.org",
       "published": "2026-12-10T19:23:58+00:00",
-      "summary": "2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease&nbsp;&nbsp;professional.heart.orgDrinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say&nbsp;&nbsp;The New York TimesNew heart health guidance takes a harder line on this kind of drinking&nbsp;&nbsp;San Francisco Chronicle6 Things Everyone Should Know About the New Heart Disease Prevention Guidelines&nbsp;&nbsp;Health.comPreventing heart disease means acting across a lifetime, guidelines say in a ma",
+      "summary": "2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease&nbsp;&nbsp;professional.heart.orgDrinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say&nbsp;&nbsp;The New York TimesNew Heart Health Guidelines: 6 Things to Know&nbsp;&nbsp;AARPNew heart health guidance takes a harder line on this kind of drinking&nbsp;&nbsp;San Francisco Chronicle6 Things Everyone Should Know About the New Heart Disease Prevention Guidelines&nbsp;&nbsp;Health.com",
       "sources": [
         {
           "name": "professional.heart.org",
@@ -201,7 +201,7 @@
       "id": "097fcbbea0a1",
       "title": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead - Digital Trends",
       "published": "2026-12-10T19:20:31+00:00",
-      "summary": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead&nbsp;&nbsp;Digital TrendsChatGPT spots man is having stroke in chat about tech support&nbsp;&nbsp;BBCChatGPT catches warning sign of man’s deadly condition — during conversation about computer problems&nbsp;&nbsp;New York PostA world first? ChatGPT spotted signs of a stroke during a routine conversation&nbsp;&nbsp;Israel National NewsChatGPT saves man after spotting stroke symptoms during conversatio",
+      "summary": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead&nbsp;&nbsp;Digital TrendsChatGPT spots man is having stroke in chat about tech support&nbsp;&nbsp;BBCChatGPT catches warning sign of man’s deadly condition — during conversation about computer problems&nbsp;&nbsp;New York PostChatGPT Detects Elderly Man Is Having Stroke Mid-Conversation: 'Call Ambulance Right Now'&nbsp;&nbsp;NDTVA world first? ChatGPT spotted signs of a stroke during a routine conver",
       "sources": [
         {
           "name": "Digital Trends",
@@ -318,6 +318,18 @@
       ]
     },
     {
+      "id": "4c79b5d745ae",
+      "title": "Milky Way's superbubbles may explain the Radcliffe Wave and help sculpt our galaxy - Phys.org",
+      "published": "2026-12-10T17:30:04+00:00",
+      "summary": "Milky Way's superbubbles may explain the Radcliffe Wave and help sculpt our galaxy&nbsp;&nbsp;Phys.orgSuperbubble breakout shapes the Milky Way and the Radcliffe Wave&nbsp;&nbsp;NatureChinese scientists build high-precision 3D map of Milky Way dust&nbsp;&nbsp;China Daily Global EditionThe solar system is surrounded by 30 giant holes created by star explosions, study finds&nbsp;&nbsp;South China Morning PostSuperbubbles May Explain the Radcliffe Wave&nbsp;&nbsp;Technology Org",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0lOSDdKTDlMdmtHbEJZU3AtWVNBcnRDU0FIWFJ6NkNINzU1V0l1MjhRSUtOT3NiUURSeVZVdmV1MmRGb3FlWHpydFZNMHNtT3ZyNmRoeEdVN29MVFVoQUlJS0g4elFIUHRYYU5BaTJRSG53RzFBMHd5a3BUMy00Ti1uRQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "c6aba7344141",
       "title": "5 wild deer confirmed with Chronic Wasting Disease in Western NY among 680 deer sampled - Syracuse.com",
       "published": "2026-12-10T17:21:00+00:00",
@@ -374,18 +386,6 @@
         {
           "name": "Science Daily",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93NGFCNGxCZTBLVzJuMmg0WUU0akl6S0tkamlfdXRxeU1sZEVIWS1mWFBFQ2dIdTgtQnZZcHFCUWx3ZTMyMS1OajJLUmZFQ1NBRmdiSmlGcndOS19fdHJqNGhGMHRKNkhqREpVOG1yRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "eb65bd8cc62c",
-      "title": "Doctors Share The Biggest Tell-Tale Signs You Have The Flu And Not Just A Cold - HuffPost",
-      "published": "2026-12-10T12:00:18+00:00",
-      "summary": "Doctors Share The Biggest Tell-Tale Signs You Have The Flu And Not Just A Cold&nbsp;&nbsp;HuffPostRising flu cases prompt doctors to highlight differences in common symptoms&nbsp;&nbsp;95.5 WSBThe Earliest Flu Symptoms Can Be Some of the Easiest to Miss&nbsp;&nbsp;Yahoo Lifestyle CanadaSan Antonio Primary Care Physician Urges Adults Not to Mistake Flu for a Cold This Winter&nbsp;&nbsp;openPR.comSeasonal flu: symptoms, who is at risk and how to prevent it (WHO)&nbsp;&nbsp;Head Topics",
-      "sources": [
-        {
-          "name": "HuffPost",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN284MktWMGwtSk5XN1RacUctNmpWRjdvZEViTVh4SWMzdE1QQ3hiV3lpUm82SGNJRERJVnVNZ1hwbDcxUjIzd3dlakIyR1BmR1VEbWRDbFdYZ252eUExdzl5N0hrUmRWWGxtZnR3RDEyZldnYXByRnV2Y21lY0ZOaFFOVS1rSFdlbkVHSGRrT0I4b1Q2OERudVcwRkk1VlJf0gGmAUFVX3lxTE1fSHVoWmdReGctQTY2VEI4cHctaGZBOXpzakRzeEowaUVlMEJrUnJ6NnVBOU1ycjJ0ZEhqckZfUjVPUDFId1B4RkFzRFlOSFJ6QWs3STRYNm9FRTExSVVyS0Jta0Q4cWJXaDF4dFpQeW9zRHd0VkZQeU1LVlRBRUtHOXo3NVcybHhLdGlJd3lmTG1BMnh0X3ZQaUFNWEQ3cm1DQXhFanc?oc=5"
         }
       ]
     },
@@ -498,6 +498,18 @@
       ]
     },
     {
+      "id": "da0f0b85ca1b",
+      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts - Science Daily",
+      "published": "2026-12-10T01:16:09+00:00",
+      "summary": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts&nbsp;&nbsp;Science DailyAI Scan of 400,000 Reddit Posts Flags Menstrual Changes and Chills Among GLP-1 Users, but Cause Is Unproven&nbsp;&nbsp;Medical DailyAI finds potentially underreported symptoms of weight-loss drugs on Reddit — ScienceDaily&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xSHZKMWRrUkx1dTNrY0NkWDlUbnpndjdzZTlRUDhKSXFqSlVDYjhoa1VoaDgzeGxxWkJaWUFyVElCTkNhNGJaT0JMQThrTmZueENuYlhzUjlqUGRpX2w3WEM4RG5zODJ2UEdmR2dxRQ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "beb2a22ea4db",
       "title": "Doctors across Piedmont Triad see rise in respiratory illnesses beyond COVID, flu - FOX8 WGHP",
       "published": "2026-12-09T23:37:48+00:00",
@@ -542,18 +554,6 @@
         {
           "name": "Martha Stewart",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0ZFhHdTNUcGdONGNlQ3RhQ2hRN2FZMkdwZ1ZRdE9OT3BWbE9OSUlXc0oxMWVRMXVMVFZ4bXItV05sZVRCcjJFSEJiakJfWS1pS1dZUzUwRDQxWHM1bUh2V21pd290VFJnbDZ2OGdaTlY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "816ee336e9ce",
-      "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave - Nature",
-      "published": "2026-12-09T21:58:04+00:00",
-      "summary": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave&nbsp;&nbsp;NatureMilky Way's superbubbles may explain the Radcliffe Wave and help sculpt our galaxy&nbsp;&nbsp;Phys.orgChinese scientists build high-precision 3D map of Milky Way dust&nbsp;&nbsp;China Daily Global EditionThe solar system is surrounded by 30 giant holes created by star explosions, study finds&nbsp;&nbsp;South China Morning PostSuperbubbles May Explain the Radcliffe Wave&nbsp;&nbsp;Technology Org",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KWXl5ZUlBSXpzdVpFczN4Zko0YVcwaktaLW5DNUZoX1d3RWJ4WEpHVjFFSUFwYVdMVHJyd3JnRjFtUlRMcUUyeEE0VjhMSXNmUEdPRDkyTHkwNURJMDg4?oc=5"
         }
       ]
     },
@@ -621,7 +621,7 @@
       "id": "ef2e35516359",
       "title": "5 Minutes of Movement Tied to Half the Dementia Risk - Newser",
       "published": "2026-12-09T18:41:00+00:00",
-      "summary": "5 Minutes of Movement Tied to Half the Dementia Risk&nbsp;&nbsp;NewserThe Science Behind Why Walking is Good for Your Memory&nbsp;&nbsp;National GeographicShort Bursts of Movement Could Lower Dementia Risk&nbsp;&nbsp;Yahoo HealthFive minutes of vigorous activity a day linked to 50% lower risk of dementia&nbsp;&nbsp;The Guardian​Forget 10,000 steps; just THIS amount of time climbing the stairs each day could slash dementia risk by 50%, study finds​&nbsp;&nbsp;The Times of India",
+      "summary": "5 Minutes of Movement Tied to Half the Dementia Risk&nbsp;&nbsp;NewserThe Science Behind Why Walking is Good for Your Memory&nbsp;&nbsp;National GeographicShort Bursts of Movement Could Lower Dementia Risk&nbsp;&nbsp;Yahoo HealthFive minutes of vigorous activity a day linked to 50% lower risk of dementia&nbsp;&nbsp;The GuardianJust 4.5 minutes of vigorous daily movement linked to 50% lower dementia risk&nbsp;&nbsp;News-Medical",
       "sources": [
         {
           "name": "Newser",
@@ -638,18 +638,6 @@
         {
           "name": "New York Post",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdE8wSWU3VUNiS1g2VGVLTThWdFdzVVQwS0VhLWUtYVlVbDNuOW9kVFpxMVA0Ym4yeWpsWlRHampVampvU29HWkIxdnZVVERsTVFfUEJ6Mld0azZzdnlaODhsT0JmbVhWanpnTDZFMHh2UzMzNnRNLTdwVEFSWTBWSWs4WW1pb3pmMEY1QnRRSi1Fa3E2Szd1YllNemRPOVAxZVE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "34310938b060",
-      "title": "Expert facing triple Alzheimer’s risk practices 6 key habits to protect brain - New York Post",
-      "published": "2026-12-09T18:02:00+00:00",
-      "summary": "Expert facing triple Alzheimer’s risk practices 6 key habits to protect brain&nbsp;&nbsp;New York Post3 Things to Do Every Week If You Have a Genetically Higher Risk of Dementia&nbsp;&nbsp;EatingWellNearly half of dementia cases may be preventable. These 4 everyday habits protect against cognitive decline&nbsp;&nbsp;Fast CompanyHot Takes: How Avoiding 3 Things During Middle Age Could Be Linked To Dementia Prevention&nbsp;&nbsp;New York University'I'm a neurosurgeon and to avoid dementia I do the",
-      "sources": [
-        {
-          "name": "New York Post",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdvOGVHcVp3Qjg3MVRxcURPUkY1aC1SUm9zemQ5ZGpIc3RVMXh0UmtKamdlNkVFNjBYYmpINjJlWGFKbnU3cDRrckdaV3N2YnFZV3Z4MFNyNjNfT2xvQ3VqMEpEQVdFTmVnV3FZdll0am9JRlBnOUg4c2lIXzU5WFRSSV9yeVBUUzF3SjNJeDE2MXhBWmJLUEUzS2xxcTQ0SDZZaDlHdGJlZUx1dHlPY21EQlU?oc=5"
         }
       ]
     },
@@ -681,7 +669,7 @@
       "id": "b23349fda9e9",
       "title": "High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure - Nature",
       "published": "2026-12-09T16:40:46+00:00",
-      "summary": "High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure&nbsp;&nbsp;NatureStanford And SLAC Push Nickelate Superconductivity With Diamond Pressure&nbsp;&nbsp;Quantum ZeitgeistPressure enables higher temperature superconductivity in nickelate material&nbsp;&nbsp;Stanford School of Humanities and SciencesTwo quantum clues could crack the mystery of high-temperature superconductivity&nbsp;&nbsp;Science DailyUS researchers report high-temperature superconductivity in nickelate",
+      "summary": "High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure&nbsp;&nbsp;NaturePressure pushes nickelates toward a key milestone&nbsp;&nbsp;Stanford ReportStanford And SLAC Push Nickelate Superconductivity With Diamond Pressure&nbsp;&nbsp;Quantum ZeitgeistTwo quantum clues could crack the mystery of high-temperature superconductivity&nbsp;&nbsp;Science DailyUS researchers report high-temperature superconductivity in nickelate membranes under pressure — Nature&nbsp;&nbsp;UA.NEWS",
       "sources": [
         {
           "name": "Nature",
@@ -825,7 +813,7 @@
       "id": "059fee24db89",
       "title": "Gobi Desert fossils reveal multiple velociraptor species - Phys.org",
       "published": "2026-12-08T00:20:08+00:00",
-      "summary": "Gobi Desert fossils reveal multiple velociraptor species&nbsp;&nbsp;Phys.orgThere Were More Types of Velociraptors Than We Previously Thought&nbsp;&nbsp;The New York TimesStony Brook University team finds three additional dino species from skulls&nbsp;&nbsp;NewsdayStony Brook-led Study: Multiple Species of the Fearsome Velociraptor Existed&nbsp;&nbsp;SBU NewsVelociraptor May Actually Be Four Different Species&nbsp;&nbsp;Sci.News",
+      "summary": "Gobi Desert fossils reveal multiple velociraptor species&nbsp;&nbsp;Phys.orgThe Velociraptors Are Multiplying. Run.&nbsp;&nbsp;The New York TimesStony Brook University team finds three additional dino species from skulls&nbsp;&nbsp;NewsdayStony Brook-led Study: Multiple Species of the Fearsome Velociraptor Existed&nbsp;&nbsp;SBU NewsVelociraptor May Actually Be Four Different Species&nbsp;&nbsp;Sci.News",
       "sources": [
         {
           "name": "Phys.org",

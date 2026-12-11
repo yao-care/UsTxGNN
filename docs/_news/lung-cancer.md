@@ -3,7 +3,7 @@ layout: default
 title: "lung cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung cancer. 12 articles, 4 related drugs."
+description: "Health news about lung cancer. 13 articles, 4 related drugs."
 permalink: /news/lung-cancer/
 last_modified_at: 2026-12-11
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about lung cancer?">
-<strong>lung cancer</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
+<strong>lung cancer</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “lung cancer” and lis
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kNUFtVy15Ykt5N3p5STlzZ0lOSTJaMWtEbVhEcU01cTYwa2Fad1JnelVQN2x3Tkd2QkcwSXhJQjEySFhUcjB5ajNMRk5qeUl0UkMtYV9KTXhTdUNIYTJj?oc=5)
 
@@ -56,6 +56,14 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZG1Edkxid
 2026-12-07
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkdnVVV1VUY0Smg3SmFBaTlKYVMtakdwTFZiQ25XZzFobE5IblkzZ0RfMXB2YmgxakJFOGZqWGlIb0JhSk9YYjBRWHA0enljSkR6MWIxcDItUnduTGR5THdoTC1tMzBla3hXMExhdDlkNFJjR3hJTHBWYWdhU3l3eXQ1VWxlUVpDTXhwVWpSNzk5VGphNjE3ZlpaMjRuZWPSAaQBQVVfeXFMUGFjTzk2dEVmRHNEQzdpOFdUS0FXUWl3QWg3SFFfVWxIb3pvRE1VN1lVdVFON29WRW5LUkVEOHh4elR4ZExrbHFDSUo2SGtZdFdfMmxsWGpPV2cxNm5pR0lkTjZGRlhJbzFMQjZIQWNIZHBaRTByWGZxeGVYVlptT1gxdUwwNWZUSk1KM0R2WFpSdHluZjlxTUlLS1BZNWpHdVROY1E?oc=5)
+
+---
+
+### [Lung Cancer Survivor - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMifkFVX3lxTE10TFlVd1d4VlpUeENxWjJmSzdmQzM4YUhwM0V0bjZYMmNKNWJTazlEck1tUE5BWU9td3dfdE1yMGZySEIwa3pBMFJ5ZkRXdUlaUW4wLTR5NFUzUFA1dEFmNjJnMG5YRmhzMTYzbzVMN0luYTFYUFh1YlF1ejRPZw?oc=5)
+
+2026-12-07
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMifkFVX3lxTE10TFlVd1d4VlpUeENxWjJmSzdmQzM4YUhwM0V0bjZYMmNKNWJTazlEck1tUE5BWU9td3dfdE1yMGZySEIwa3pBMFJ5ZkRXdUlaUW4wLTR5NFUzUFA1dEFmNjJnMG5YRmhzMTYzbzVMN0luYTFYUFh1YlF1ejRPZw?oc=5)
 
 ---
 

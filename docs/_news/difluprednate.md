@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Patients with gout develop joint deformities and adrenal insufficiency due to self-medication.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU9Lamt3TFlVdmpjakJ6cDlkM1VsQWE3bXAwYXRRMnVSTVROcFJXb0RZTGhYRDZqUk42aDlDcll4Y1hLTWhiRWt1eXIxV2p5aWJBNWVnT0tJYkphdE5hcFdsclBVdjBkTkNOOVhlU3RvTmxxV29vY2xqM3d6eWt2VmZuVGtUeGZ4UExuYjc5YnE5LWdzcnUyMVItNA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU9Lamt3TFlVdmpjakJ6cDlkM1VsQWE3bXAwYXRRMnVSTVROcFJXb0RZTGhYRDZqUk42aDlDcll4Y1hLTWhiRWt1eXIxV2p5aWJBNWVnT0tJYkphdE5hcFdsclBVdjBkTkNOOVhlU3RvTmxxV29vY2xqM3d6eWt2VmZuVGtUeGZ4UExuYjc5YnE5LWdzcnUyMVItNA?oc=5)
+
+---
+
+### [Recognizing Adrenal Insufficiency After a Steroid Taper](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTm5YV2VxQnFPcFRLYkZHUkZqQXlYejFKTW5ZbkIyYlVSNkVBRmNZQzlsdnZUY0RYRU02enZRbV9kb3g5VENRU0hsOHRHWl95NjM0ZWE0YjJ3RHVDckFyM19EOWg4MU9pT1d3U3NjdklJdGNfM0I0UUZRTWJjZnhzNU8zMFFZbzNLRy01Yy1hMmlEejVq?oc=5)
+
+2026-12-09 <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTm5YV2VxQnFPcFRLYkZHUkZqQXlYejFKTW5ZbkIyYlVSNkVBRmNZQzlsdnZUY0RYRU02enZRbV9kb3g5VENRU0hsOHRHWl95NjM0ZWE0YjJ3RHVDckFyM19EOWg4MU9pT1d3U3NjdklJdGNfM0I0UUZRTWJjZnhzNU8zMFFZbzNLRy01Yy1hMmlEejVq?oc=5)
+
+---
+
+### [Dual-Release Hydrocortisone Linked to Lower Infection Rates in Adrenal Insufficiency Cohort](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmFUUUIyeHZKNDlLdWpjMkRkTUhNYW03b25DeGhJOUpYb1FlQXBBT2hVcXVZVDBsanpFeHU0MlZEWlRYSWt0WVRROXdULTIzbmV3OTBuSUxnNVh0WHRiVU9DZ2NqV1ZlYWMtM0F6UFJQS2VxazFOa05wMzZmbUxGMTUwaWUxYVhRbXZZeUV2ak1wdFZoYW5EYnVUWFExU0JBX2ZkRjh0VkFNVVhRbHMxTlIyaXBfSXc?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Hydrocortisone</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmFUUUIyeHZKNDlLdWpjMkRkTUhNYW03b25DeGhJOUpYb1FlQXBBT2hVcXVZVDBsanpFeHU0MlZEWlRYSWt0WVRROXdULTIzbmV3OTBuSUxnNVh0WHRiVU9DZ2NqV1ZlYWMtM0F6UFJQS2VxazFOa05wMzZmbUxGMTUwaWUxYVhRbXZZeUV2ak1wdFZoYW5EYnVUWFExU0JBX2ZkRjh0VkFNVVhRbHMxTlIyaXBfSXc?oc=5)
+
+---
 
 ### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
 

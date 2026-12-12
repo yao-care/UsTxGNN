@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 42 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 43 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>42 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>43 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [Natural Ozempic alternative sparks weight loss without side effects, research finds - Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00M3lxa1REb0dZdGpTMHpFeE5JdjRYcXNoeXVLSXFRWWlNV1paS2xvTmJuVzhYa2JUWTMtVGZTb3RmbzkxcmQ1T3c5dV9yLWNVMk13dWVldTNSaWpYZFpWRHhhN2ZPYkxSMEw0b2Y2R21lU3VOcEVxWFNHWE1BNkg5Z3R1aHF0bElBUU5jNm9CTlJmcGdzYlZHWXlfSTlWRlZaUHZNbVRxR0Jmendjc9IBuAFBVV95cUxPQUtfQlQ0cFNPVEI0aUlVby1LTzNwVXZReG0tLWlIZzV0TUdyS2hhMmU5TDEwMk5IV2RuMUotR2VPNTF1R0daOVlBUm9WLUNDejNtTl9PYnl3TEdXTm1YZVdiUzdOYkdBbkh1a3lXbEo3THNFZko4aWtZY2dtV0Z6YWFkY1pNbEVyRC1Ib3dWVWlSUU5lYlBjYlBzbW9uRGRmZW1QYTBWaGpMU2NDTEs3bnQ3cS1rbXlO?oc=5)
 
@@ -47,6 +47,14 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00
 2026-12-11
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNy0zaF9NVGlWamowV0xIZDVVSmJXTlZaS2pQNHg5MUt1OGVUQlZudVRDaFd0Tm5iWTN3X3dhRW1aU0JSUmFfd3NsUDBPclJxM1dCR0ZwQThncnpEMFE4TzdoRDlaSnpoWlF4NjdaZThMNzJRNVNFWjQydGF1Vll4NHpneGlTTnNIeHJqeVdwZFZ2cnhnRU9zYzBkOGJQbmE5VGc?oc=5)
+
+---
+
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
 
 ---
 

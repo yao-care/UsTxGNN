@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Spironolactone. 2 predicted indications."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Spironolactone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Spironolactone?">
-<strong>Spironolactone</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
+<strong>Spironolactone</strong> currently has <strong>29 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Spironolactone with the late
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
@@ -93,16 +93,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkxWSk5M
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
----
-
-### [Can Hormone Therapy Help With All Kinds of Health Conditions? - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
 
 ---
 

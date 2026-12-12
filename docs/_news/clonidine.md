@@ -74,6 +74,16 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNy0zaF9NVGl
 
 ---
 
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+---
+
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
 2026-12-09 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
@@ -531,16 +541,6 @@ Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
 
 Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
----
-
-### [New pill lowers stubborn high blood pressure and may protect the kidneys - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQXgwNXJYZmxOamxEWHFwUEt5YlBEaVlKYXlQZlhpMXZyMlpiYUh5ekg1MGlISFRUanVVMy11anJZZHJvaG5hYlIyZkxSVl9vc2dLQUhBZ19mejN1akYyM3lGQnlzTjF3dVl5X3ZZcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQXgwNXJYZmxOamxEWHFwUEt5YlBEaVlKYXlQZlhpMXZyMlpiYUh5ekg1MGlISFRUanVVMy11anJZZHJvaG5hYlIyZkxSVl9vc2dLQUhBZ19mejN1akYyM3lGQnlzTjF3dVl5X3ZZcw?oc=5)
 
 ---
 

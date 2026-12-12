@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Istradefylline?">
-<strong>Istradefylline</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Istradefylline</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,17 +33,7 @@ This page combines the AI-predicted indications for Istradefylline with the late
 <p><a href="{{ '/drugs/istradefylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
-
-### [Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5)
-
----
+## Related News (8)
 
 ### [Study Finds Stress Signs in Amygdala Nerve Cells in Parkinson's Patients](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXFkSXVseFRCVVZBRWtobEhIMlpGNklMdzE2Rzl3bWVzM2JuUHVJd09ObVk4b3dCdDhobEJWdGFmSXM1UUhrZTFuX0lsSXdCaXBHdDVzSDdSbHRGc3UwX2RxRUgyOTlwV0lzN2txWHY3M0hVQjB2SExhUmFNTUZiX2p1Mi04LUp0ekE?oc=5)
 

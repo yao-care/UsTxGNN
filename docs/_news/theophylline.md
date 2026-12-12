@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>5 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+---
 
 ### [Michigan flu activity jumps from low to high in just 14 days on CDC dashboard - WXYZ Channel 7](https://news.google.com/rss/articles/CBMipgFBVV95cUxNODRBMTc4a0dVQWVSUlhwYkktNzhVclJ0UWVFVzJIZHJQWElta0s4NUplRWxVYWFVRWdrZjh1bGdIeUx1UV9qMV9JZDZqXzg1MGNEX0tuTUY3T3AyNk1EYlhZU2R2SFU5QTFjQXlfZWhfcjdpTkFaNjA3ZkNOS1lUZGNuMTkwQ0VPcjZQa1NRSDZ5VzZLUHVtYWhkOEdSVnhKaUJpU1dn?oc=5)
 
@@ -47,6 +57,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [WXYZ Channel 7](https://news.google.com/rss/articles/CBMipgFBVV95cUxNODRBMTc4a0dVQWVSUlhwYkktNzhVclJ0UWVFVzJIZHJQWElta0s4NUplRWxVYWFVRWdrZjh1bGdIeUx1UV9qMV9JZDZqXzg1MGNEX0tuTUY3T3AyNk1EYlhZU2R2SFU5QTFjQXlfZWhfcjdpTkFaNjA3ZkNOS1lUZGNuMTkwQ0VPcjZQa1NRSDZ5VzZLUHVtYWhkOEdSVnhKaUJpU1dn?oc=5)
+
+---
+
+### [Asthma affects millions worldwide, WHO stresses timely diagnosis and proper treatment - Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0JsWG55RHhNN2x6ZVRKaGQ1cXlLMGNOcVlUdDJWd0hickVRWEJKOXBhMGhuOTZsU0ZqOTE3NTcxN0owNFUxTUlkTE54ZzkzcThBQkJaUWpzRElTNDVGbFJ3MF9haUxxWHprWHpkbGpsQklldWZtOURaVmFhZ2pzSE1SS0V3S29ZOUVnVXB3bnU0UHBxdk82cnVyTGljRGtwRHVfbmZZN1k0b3M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0JsWG55RHhNN2x6ZVRKaGQ1cXlLMGNOcVlUdDJWd0hickVRWEJKOXBhMGhuOTZsU0ZqOTE3NTcxN0owNFUxTUlkTE54ZzkzcThBQkJaUWpzRElTNDVGbFJ3MF9haUxxWHprWHpkbGpsQklldWZtOURaVmFhZ2pzSE1SS0V3S29ZOUVnVXB3bnU0UHBxdk82cnVyTGljRGtwRHVfbmZZN1k0b3M?oc=5)
 
 ---
 

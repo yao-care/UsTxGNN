@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 20 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 19 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Redefining myocardial infarction: what the new definition means for women - FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
 
@@ -53,14 +53,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBt
 2026-12-08
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMEFwZVU3ck52eG4wSWlSaFYwZUQzSEVtWkYyVXZDbUMtZTROWk9LRl9GdERIc2hqSi1xMjlHSVIzUXdYRXVSVnNuSk4zRkdkQVZsMHRoS20xT0lSRU15clJZYzlOaS1XdjRISWt4cFJtMmVkRlh2SA?oc=5)
-
----
-
-### [Can Hormone Therapy Help With All Kinds of Health Conditions? - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
-
-2026-12-08
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
 
 ---
 

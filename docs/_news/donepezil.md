@@ -44,7 +44,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ### [Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5)
 
-2026-12-11 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Parkinson's</span>
+2026-12-11 <span class="news-indication-tag">dementia</span>
 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 

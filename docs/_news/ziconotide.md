@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Ziconotide?">
-<strong>Ziconotide</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Ziconotide</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [Natural Ozempic alternative sparks weight loss without side effects, research finds - Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00M3lxa1REb0dZdGpTMHpFeE5JdjRYcXNoeXVLSXFRWWlNV1paS2xvTmJuVzhYa2JUWTMtVGZTb3RmbzkxcmQ1T3c5dV9yLWNVMk13dWVldTNSaWpYZFpWRHhhN2ZPYkxSMEw0b2Y2R21lU3VOcEVxWFNHWE1BNkg5Z3R1aHF0bElBUU5jNm9CTlJmcGdzYlZHWXlfSTlWRlZaUHZNbVRxR0Jmendjc9IBuAFBVV95cUxPQUtfQlQ0cFNPVEI0aUlVby1LTzNwVXZReG0tLWlIZzV0TUdyS2hhMmU5TDEwMk5IV2RuMUotR2VPNTF1R0daOVlBUm9WLUNDejNtTl9PYnl3TEdXTm1YZVdiUzdOYkdBbkh1a3lXbEo3THNFZko4aWtZY2dtV0Z6YWFkY1pNbEVyRC1Ib3dWVWlSUU5lYlBjYlBzbW9uRGRmZW1QYTBWaGpMU2NDTEs3bnQ3cS1rbXlO?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNy0zaF9NVGlWamowV0xIZDVVSmJXTlZaS2pQNHg5MUt1OGVUQlZudVRDaFd0Tm5iWTN3X3dhRW1aU0JSUmFfd3NsUDBPclJxM1dCR0ZwQThncnpEMFE4TzdoRDlaSnpoWlF4NjdaZThMNzJRNVNFWjQydGF1Vll4NHpneGlTTnNIeHJqeVdwZFZ2cnhnRU9zYzBkOGJQbmE5VGc?oc=5)
+
+---
+
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
 
 ---
 

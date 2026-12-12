@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Erdafitinib?">
-<strong>Erdafitinib</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Erdafitinib</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,24 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 <li>kyphoscoliotic heart disease</li>
 <li>amenorrhea (disease)</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 amyotrophic lateral sclerosis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [A key protein opens new avenues for amyotrophic lateral sclerosis research - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">amyotrophic lateral sclerosis</span>
+
+<span class="news-basis">Link: “amyotrophic lateral sclerosis” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTFQdF96SVpfaFRYc2p3MUtyWEdXWEwxallvVWRtNGY4QXVzc0ItcnZKR0o1UkxsbksyMU1zYzZfdk9mWXBwN05JRUE0UmUtUEtrendtRXZaSjFNVDA5UEh5ckxnbkxocW41UG5Ic2x1bzdfUGZrb1Z0VjczYXdpYl9nckZwMDNvUWNV?oc=5)
+
+---
 
 ### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 

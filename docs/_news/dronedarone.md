@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [ChatGPT Spots Signs Of A Stroke While Helping A Man Fix His PC, Potentially Saving His Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjFaXzZjLVpuMzMtbHFGaXhiT2FLb0xzalRKUUVQejB2ZDYzMUZ5VVJtN0JQVWM1MzcxWnVuclhzZV9iZHRkMmktYXNXamRJcUFURnkxbldzcDNzOVdfbkM1T2RzQ3ZUX2dIWGFwaFhmb3dUNTI0dUxSSDJkY1k4MEdaYmpVTkdfbkhwemNzZG1TY1ZIQWI0bGFvNGlCVnlrN3JGMFBCVUFyUDNoR292Yl930gG3AUFVX3lxTE5iSmdFTVBEb3pQbVpWWDVjMTNobXo2VnRLdElIVHkxZ1VaU0JJUFNWWDJuTEhQRldQNmZHQ0szV0t4RDBUckRBcEZfSnFvUmoxTDh6N3AyYWdnUV8ydDVSQmhPTUtTbHl5YVJWdHdYcmZSQ0Q3MGtOVXZqM3lfM0s5ZDNsem5xT1NuS2hvSFctd0drTVJITzNIMi0waEdQLW5pOVBiek1lak5qS3pacHoxM2xQTUhaQQ?oc=5)
 
@@ -110,16 +110,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBt
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMEFwZVU3ck52eG4wSWlSaFYwZUQzSEVtWkYyVXZDbUMtZTROWk9LRl9GdERIc2hqSi1xMjlHSVIzUXdYRXVSVnNuSk4zRkdkQVZsMHRoS20xT0lSRU15clJZYzlOaS1XdjRISWt4cFJtMmVkRlh2SA?oc=5)
-
----
-
-### [Can Hormone Therapy Help With All Kinds of Health Conditions? - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTV1R1NSOGt3VVRDQ21PSENvVHpFN1VPOTU4QmticEt4dlk1aWdRVlpCWl9DWndxaE1DdUp3V3FXeHVwc2JzX2ZOX24zeWJ3REh6Yzg4RWVxSDdoMDd4cHotLUd2VlpfNDN5Uk1zdnYyMVREb1ozaklYdXZqWkFFaXo0dHZXdTdKenNmOXVlVkRYVXpjdWQ2SFVn?oc=5)
 
 ---
 

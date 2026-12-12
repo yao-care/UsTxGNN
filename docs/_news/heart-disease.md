@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart condition (heart disease) News"
+title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart condition (heart disease). 42 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 43 articles, 3 related drugs."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-12
 ---
 
-# heart condition (heart disease) News
+# cardiovascular disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart condition (heart disease)?">
-<strong>heart condition (heart disease)</strong> currently has <strong>42 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>43 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart condition” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “heart condition” and
 </ul>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
 
 2026-12-11
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
+
+---
+
+### [New Heart Guidelines Reject Booze Benefits, Flag Cannabis](https://news.google.com/rss/articles/CBMingFBVV95cUxNdHRjRHBUSmtxeVBxaFpVUUJfdDVGWUNpSXZaSWFTY3k4WkJHWVhSYTN0dWhBeTNIbFNuV1VpRnlFVk56Sm5fampaR0J4eElGYUNid0V1dzE5LVF5Q3lsUTc3Vm9VNE11S0NXbE5RVjFjTFo4YkhHTTkwSV9BNFdWVW1McVY3b1pDNkhEN0Q5dE1ZQ2x4X1VBZlVNX1hSdw?oc=5)
+
+2026-12-11
+
+Source: [Newser](https://news.google.com/rss/articles/CBMingFBVV95cUxNdHRjRHBUSmtxeVBxaFpVUUJfdDVGWUNpSXZaSWFTY3k4WkJHWVhSYTN0dWhBeTNIbFNuV1VpRnlFVk56Sm5fampaR0J4eElGYUNid0V1dzE5LVF5Q3lsUTc3Vm9VNE11S0NXbE5RVjFjTFo4YkhHTTkwSV9BNFdWVW1McVY3b1pDNkhEN0Q5dE1ZQ2x4X1VBZlVNX1hSdw?oc=5)
 
 ---
 

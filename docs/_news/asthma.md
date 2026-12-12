@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 1 articles, 2 related drugs."
+description: "Health news about asthma. 3 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+2026-12-10
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
+
+---
 
 ### [Michigan flu activity jumps from low to high in just 14 days on CDC dashboard - WXYZ Channel 7](https://news.google.com/rss/articles/CBMipgFBVV95cUxNODRBMTc4a0dVQWVSUlhwYkktNzhVclJ0UWVFVzJIZHJQWElta0s4NUplRWxVYWFVRWdrZjh1bGdIeUx1UV9qMV9JZDZqXzg1MGNEX0tuTUY3T3AyNk1EYlhZU2R2SFU5QTFjQXlfZWhfcjdpTkFaNjA3ZkNOS1lUZGNuMTkwQ0VPcjZQa1NRSDZ5VzZLUHVtYWhkOEdSVnhKaUJpU1dn?oc=5)
 
 2026-12-08
 
 Source: [WXYZ Channel 7](https://news.google.com/rss/articles/CBMipgFBVV95cUxNODRBMTc4a0dVQWVSUlhwYkktNzhVclJ0UWVFVzJIZHJQWElta0s4NUplRWxVYWFVRWdrZjh1bGdIeUx1UV9qMV9JZDZqXzg1MGNEX0tuTUY3T3AyNk1EYlhZU2R2SFU5QTFjQXlfZWhfcjdpTkFaNjA3ZkNOS1lUZGNuMTkwQ0VPcjZQa1NRSDZ5VzZLUHVtYWhkOEdSVnhKaUJpU1dn?oc=5)
+
+---
+
+### [Asthma affects millions worldwide, WHO stresses timely diagnosis and proper treatment - Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0JsWG55RHhNN2x6ZVRKaGQ1cXlLMGNOcVlUdDJWd0hickVRWEJKOXBhMGhuOTZsU0ZqOTE3NTcxN0owNFUxTUlkTE54ZzkzcThBQkJaUWpzRElTNDVGbFJ3MF9haUxxWHprWHpkbGpsQklldWZtOURaVmFhZ2pzSE1SS0V3S29ZOUVnVXB3bnU0UHBxdk82cnVyTGljRGtwRHVfbmZZN1k0b3M?oc=5)
+
+2026-12-08
+
+Source: [Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0JsWG55RHhNN2x6ZVRKaGQ1cXlLMGNOcVlUdDJWd0hickVRWEJKOXBhMGhuOTZsU0ZqOTE3NTcxN0owNFUxTUlkTE54ZzkzcThBQkJaUWpzRElTNDVGbFJ3MF9haUxxWHprWHpkbGpsQklldWZtOURaVmFhZ2pzSE1SS0V3S29ZOUVnVXB3bnU0UHBxdk82cnVyTGljRGtwRHVfbmZZN1k0b3M?oc=5)
 
 ---
 

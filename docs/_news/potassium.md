@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Potassium. 5 predicted indications."
 permalink: /news/potassium/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Potassium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Potassium?">
-<strong>Potassium</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Potassium</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Potassium with the latest he
 <p><a href="{{ '/drugs/potassium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Emergency guidance details empiric calcium and potassium management for severe hyperkalemia](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZllkNW1WQ0ZFVlJvUkhoelhicWpndVJ4OEg0Ym45TE56M205cDlwVTExajJMX2ZFdTBCTTZ5SHBIcGZQeUF1cy1kZl9VYk5uS25IRUFYRUxpMnVYTkc0bVRKbkhuSW50TjBLN05MdTFrVTRmeHBUdlZzTGFia2FaeDZNVlNVbjJadHpKRGFQQll1OUhuWFNEVzFFVExFMjRLZEx0YkZzVkFlTnlLYnpxRnN1VHZyakE?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Potassium</span>
+
+<span class="news-basis">Link: “potassium” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZllkNW1WQ0ZFVlJvUkhoelhicWpndVJ4OEg0Ym45TE56M205cDlwVTExajJMX2ZFdTBCTTZ5SHBIcGZQeUF1cy1kZl9VYk5uS25IRUFYRUxpMnVYTkc0bVRKbkhuSW50TjBLN05MdTFrVTRmeHBUdlZzTGFia2FaeDZNVlNVbjJadHpKRGFQQll1OUhuWFNEVzFFVExFMjRLZEx0YkZzVkFlTnlLYnpxRnN1VHZyakE?oc=5)
+
+---
 
 ### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
 

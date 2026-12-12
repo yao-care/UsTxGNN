@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (32)
+
+### [Danish Interviews Trace Life After Severe Childhood Leukemia Toxicities](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3RoTUtSSE12VHRaX2NvU214RTBncEV1eXNkU3RtR2xFQUY3QUlBdFNUNUhKZVExZU5ZeXBhdk1qU3FweURZRENkTkczTmU5WDQ1MDZ5dUZZVURudDM0d1pJWk1PYWtVd0k0RTZ0MmpYd2szaGRVWDk4ZTNicE4ycXI5NDZBdWotUFBqWEszdkl6ZTFtV1pXZXpIZGg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3RoTUtSSE12VHRaX2NvU214RTBncEV1eXNkU3RtR2xFQUY3QUlBdFNUNUhKZVExZU5ZeXBhdk1qU3FweURZRENkTkczTmU5WDQ1MDZ5dUZZVURudDM0d1pJWk1PYWtVd0k0RTZ0MmpYd2szaGRVWDk4ZTNicE4ycXI5NDZBdWotUFBqWEszdkl6ZTFtV1pXZXpIZGg?oc=5)
+
+---
+
+### [Boy’s achy legs and tiredness turn out to be aggressive leukemia](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQekVScklPTktsSVpDdVltaXd4cU1iQ05Ib05ESDd2dGRuY1NlTUNvcG4wa3ZBd2dTMTRFV2ZlN18xMHVla19ZT1JKTkFFME5SLUhZYTl5ODE2OTJjTjItbmpTZzNnTm91N2dtSEh0alRqNTVwMW9zRDlrVW9OdTlPNHRWV3ZRc3FHb1d5ZGJ2MGREMGdwNmlJUFQ5c3lZdnZBY3VzRHFCX3NGaTI0MXpCdE9PcEVNZ1MzYXJ0a3VGT1RrU0ZsaXV6bzBNV0IxV3gwT241UzFXVnJnODhZY2lmdHdnR1RPV2VVVVp2bjlabms1S0ZWcGgxTmZRY3Q3dEtBRmZvMWo5Y1did0lOS0hPS1hhbW1yaDNfZjMyZDBTOWZ3amp6RUlQTTBvOUpaSzcyU2p6VmFLSlNFanY2UW9HNWJxQzJnbkpxRk5fU2UxQjJsRXc2VjFTUWRVRk5vc3J6am4wZzh2aHRuUGZvQUh0aQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Newsbug.info](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQekVScklPTktsSVpDdVltaXd4cU1iQ05Ib05ESDd2dGRuY1NlTUNvcG4wa3ZBd2dTMTRFV2ZlN18xMHVla19ZT1JKTkFFME5SLUhZYTl5ODE2OTJjTjItbmpTZzNnTm91N2dtSEh0alRqNTVwMW9zRDlrVW9OdTlPNHRWV3ZRc3FHb1d5ZGJ2MGREMGdwNmlJUFQ5c3lZdnZBY3VzRHFCX3NGaTI0MXpCdE9PcEVNZ1MzYXJ0a3VGT1RrU0ZsaXV6bzBNV0IxV3gwT241UzFXVnJnODhZY2lmdHdnR1RPV2VVVVp2bjlabms1S0ZWcGgxTmZRY3Q3dEtBRmZvMWo5Y1did0lOS0hPS1hhbW1yaDNfZjMyZDBTOWZ3amp6RUlQTTBvOUpaSzcyU2p6VmFLSlNFanY2UW9HNWJxQzJnbkpxRk5fU2UxQjJsRXc2VjFTUWRVRk5vc3J6am4wZzh2aHRuUGZvQUh0aQ?oc=5)
+
+---
+
+### [Samantha Busch, KBM part of special playset build for 3-year-old batting leukemia - FOX8 WGHP](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZjhvb1M2c2RzWUdrQlR4WHR0RndKQW55TXB5V2hnLWtLaGJYSHJTM0dQbER1SDdhTDdsQm4tV1NFMGdZMXkxRlJEaTZITUpWMTIwNnlXZDlfSEZ6Y2k2Z29OejYxNF9kWG9MbmdaM3lFdkRyb1FPTUxYVk9ILU43V3J2MUs0TlpGc1ctUDkwNTUwOTBUU1lWS2FGeXZrOXFodVg4Tk5meUVmMUd0NXN5RtIBsAFBVV95cUxPZjhvb1M2c2RzWUdrQlR4WHR0RndKQW55TXB5V2hnLWtLaGJYSHJTM0dQbER1SDdhTDdsQm4tV1NFMGdZMXkxRlJEaTZITUpWMTIwNnlXZDlfSEZ6Y2k2Z29OejYxNF9kWG9MbmdaM3lFdkRyb1FPTUxYVk9ILU43V3J2MUs0TlpGc1ctUDkwNTUwOTBUU1lWS2FGeXZrOXFodVg4Tk5meUVmMUd0NXN5Rg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [FOX8 WGHP](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZjhvb1M2c2RzWUdrQlR4WHR0RndKQW55TXB5V2hnLWtLaGJYSHJTM0dQbER1SDdhTDdsQm4tV1NFMGdZMXkxRlJEaTZITUpWMTIwNnlXZDlfSEZ6Y2k2Z29OejYxNF9kWG9MbmdaM3lFdkRyb1FPTUxYVk9ILU43V3J2MUs0TlpGc1ctUDkwNTUwOTBUU1lWS2FGeXZrOXFodVg4Tk5meUVmMUd0NXN5RtIBsAFBVV95cUxPZjhvb1M2c2RzWUdrQlR4WHR0RndKQW55TXB5V2hnLWtLaGJYSHJTM0dQbER1SDdhTDdsQm4tV1NFMGdZMXkxRlJEaTZITUpWMTIwNnlXZDlfSEZ6Y2k2Z29OejYxNF9kWG9MbmdaM3lFdkRyb1FPTUxYVk9ILU43V3J2MUs0TlpGc1ctUDkwNTUwOTBUU1lWS2FGeXZrOXFodVg4Tk5meUVmMUd0NXN5Rg?oc=5)
+
+---
+
+### [Priothera raises $90M Series B to take leukemia drug through Phase 3 - European Biotechnology Magazine](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEhaWTdkTjU4WFRha2dLMmk3MXlhT0ZFTmF1elMwT250SC1RUDIyTVk4M0tDT1Q1RGM3dDM0SFU0OG42TW9oZ3ZmNkJWcUpXTUVndEpEaGdzN19KRnVsQlo1X1pFa01GS3BIeWlyUDI0WTZUUTJELVNrU0ZBMzFBbVdMek9DS2c4X2d2SmFYOEptbVdOSHBPUjhQTjdValdGZ1hfVGs4bU13NXdqeWowVFgyd1I5dw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [European Biotechnology Magazine](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEhaWTdkTjU4WFRha2dLMmk3MXlhT0ZFTmF1elMwT250SC1RUDIyTVk4M0tDT1Q1RGM3dDM0SFU0OG42TW9oZ3ZmNkJWcUpXTUVndEpEaGdzN19KRnVsQlo1X1pFa01GS3BIeWlyUDI0WTZUUTJELVNrU0ZBMzFBbVdMek9DS2c4X2d2SmFYOEptbVdOSHBPUjhQTjdValdGZ1hfVGs4bU13NXdqeWowVFgyd1I5dw?oc=5)
+
+---
 
 ### [Blood Cancer Therapies New and Expanded Approvals - Pharmacy Practice News](https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1loLWNMbWlEWFN2VHVBd0FlLWZoVHJYUHR1TUN3VlhQMFUzaU5tQURfNy1aZ1hSakRQa0dwSWU0OFNULWhVTUFpVk5wdm5TVGx6aEplTldIUnM0eEpmVUNqY3Q5c0ZwNFFOUTFvY3Y2ZTVqSFJFOXdzbGFDd3NrV2xabzZSQk81UWlWcnpsVWlsWG1EdnNfaURXaXBsWV9aUFFUM1BKTFRSbXQwU1JOdWE1ODVyWlZyOUtFNGw0OA?oc=5)
 
@@ -51,6 +91,36 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1loLWNMbWlEWFN2VHVBd0FlLWZoVHJYUHR1TUN3VlhQMFUzaU5tQURfNy1aZ1hSakRQa0dwSWU0OFNULWhVTUFpVk5wdm5TVGx6aEplTldIUnM0eEpmVUNqY3Q5c0ZwNFFOUTFvY3Y2ZTVqSFJFOXdzbGFDd3NrV2xabzZSQk81UWlWcnpsVWlsWG1EdnNfaURXaXBsWV9aUFFUM1BKTFRSbXQwU1JOdWE1ODVyWlZyOUtFNGw0OA?oc=5)
+
+---
+
+### [Parents’ Stress Linked to Missed Chemotherapy Doses in Children With Leukemia, Roswell Park Study Reveals - Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSHBVY1UtRlQ3VTk1Z2RFajNzWWpBTHYtbWYzT0lTTHdYLWRzakFHb2U3QUVYV2FvSmpjLXRDWTZEaHNFMnE2OVZIaGNabU52T1c3c2l3Qm9kdzVNelpSbzNUVlJxakZackstd0ExbmNiQ0czYnh1cEEta1Jrc3R3b0V5bWtQTHh3eGVxY2V2UnZsTkEtOVV4YXpTalBVa3Jjck5rQnlxc0JKVWowWmlvdjNnVExPVVNFTEExQWVrSjlpc2lmVnFXV2o2bTBGaXlIdkJoMDJWNVVibTNCVzNoZm5TWXRCZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Roswell Park Comprehensive Cancer Center](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSHBVY1UtRlQ3VTk1Z2RFajNzWWpBTHYtbWYzT0lTTHdYLWRzakFHb2U3QUVYV2FvSmpjLXRDWTZEaHNFMnE2OVZIaGNabU52T1c3c2l3Qm9kdzVNelpSbzNUVlJxakZackstd0ExbmNiQ0czYnh1cEEta1Jrc3R3b0V5bWtQTHh3eGVxY2V2UnZsTkEtOVV4YXpTalBVa3Jjck5rQnlxc0JKVWowWmlvdjNnVExPVVNFTEExQWVrSjlpc2lmVnFXV2o2bTBGaXlIdkJoMDJWNVVibTNCVzNoZm5TWXRCZw?oc=5)
+
+---
+
+### [The pain in his little legs was so severe that he couldn’t walk. 4-year-old Tymuś is fighting leukemia, and his family needs our help - Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YZklKa19UcUJKQl9WRW42YTcxSmFaT05kaC1BS25QV0NnV2hpd3VQdTlXaERoN2dPQlUxNlZ2bTNFa1B5eEJXb1V3WVVOZTJHeWhHaWRPVEFVRFVUaUVLX3FxZHp4VDhYbTdOalMxQ1BiVXc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMic0FVX3lxTE1YZklKa19UcUJKQl9WRW42YTcxSmFaT05kaC1BS25QV0NnV2hpd3VQdTlXaERoN2dPQlUxNlZ2bTNFa1B5eEJXb1V3WVVOZTJHeWhHaWRPVEFVRFVUaUVLX3FxZHp4VDhYbTdOalMxQ1BiVXc?oc=5)
+
+---
+
+### [Leukemia tore the family apart just before Frank’s baby sister was born. After two years of treatment, 8-year-old Franek needs our help - Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE82WEdGQjkxN0lLR1BkdmgyWXBJSzBsMlhFLW5lckN6UC1GOHFZR3cydERMbXhqeHg1WUFBcE1PWjAtZDdmLXM4a0VXZExZWVJWc1k0R29DalNZVFlQMXhwTGdabEJleEU4aU96c2V6dzFBUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE82WEdGQjkxN0lLR1BkdmgyWXBJSzBsMlhFLW5lckN6UC1GOHFZR3cydERMbXhqeHg1WUFBcE1PWjAtZDdmLXM4a0VXZExZWVJWc1k0R29DalNZVFlQMXhwTGdabEJleEU4aU96c2V6dzFBUQ?oc=5)
 
 ---
 
@@ -71,6 +141,16 @@ Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMibEFVX3lxTFBmemVMTW1WUXBrV21VcXhrTkVoanQ2djhDQnkzOHpQNHAzUXVWUjhDQ1psU3ZaRzJQVnFOTkZZTXpOdjlSNTQxanVVLVFJRENkdF9uTGY5UXUtcGpNb1Jqa2dxOTZ0MWNybHV1aw?oc=5)
+
+---
+
+### [Leukemia put my plans on hold. Help me get better and fulfill my dreams! - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRS1hcmdsLWdFUGNMRTB6NDkxZElTU0NQYU05ZHdZRi01NkZnRlV1M09NU1cyMU5uZ0lxNi1OdFF2TGZ1SERjOGtLNDFaZWRheERrT0h0VWdJZktjQU04UUFNMFptdlBJemJNV0tB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRS1hcmdsLWdFUGNMRTB6NDkxZElTU0NQYU05ZHdZRi01NkZnRlV1M09NU1cyMU5uZ0lxNi1OdFF2TGZ1SERjOGtLNDFaZWRheERrT0h0VWdJZktjQU04UUFNMFptdlBJemJNV0tB?oc=5)
 
 ---
 
@@ -111,6 +191,26 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmk
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Periskopi](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
+
+---
+
+### [How common is leukemia at 23? Rare. Here is what it means when leukemia resists treatment](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVI3TVpQWW9TNFRld2lIaTVqYWVfMFVWZ0ViS1pqcnNsd2hkNjdEUDBYY2cxb0Jzc2JySVFlRWhKYWx4UWFmdVMwMVMzVmxHeloydXlwY3U2VnM3TVQ0RjdMdm5EcGhjNktiNnR1bXkzRHB6SEk5THh3d1BJZUs2MjcxSy1MVjJrZGNBVkJ3ZkhnUWVWZTNHYlpyeDBaZG5IRjY3QVp2WEpsUTlXemx4LVJ0ZnNRMG8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVI3TVpQWW9TNFRld2lIaTVqYWVfMFVWZ0ViS1pqcnNsd2hkNjdEUDBYY2cxb0Jzc2JySVFlRWhKYWx4UWFmdVMwMVMzVmxHeloydXlwY3U2VnM3TVQ0RjdMdm5EcGhjNktiNnR1bXkzRHB6SEk5THh3d1BJZUs2MjcxSy1MVjJrZGNBVkJ3ZkhnUWVWZTNHYlpyeDBaZG5IRjY3QVp2WEpsUTlXemx4LVJ0ZnNRMG8?oc=5)
+
+---
+
+### [Can bubble tea cause leukemia? What is known after Dan Thy's death](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHl2aEI1YXh3Vzh0TDhCeGNxTkNWVlRnRkZ3R05kMVp6WFdfSXpsYW9JMHhUTUNvR0hOb2pTdFlrZkFsTjFYRkVqTWdLemtQNF9DNHgxRDZsUlpYZWJQQlZ3R1A3RDlHSjdWanloUDVWOE02Z2FtMXMtZndrbnd6bXB6WXFOdWFXNzN4cUtJTGVUZXRjdzRN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHl2aEI1YXh3Vzh0TDhCeGNxTkNWVlRnRkZ3R05kMVp6WFdfSXpsYW9JMHhUTUNvR0hOb2pTdFlrZkFsTjFYRkVqTWdLemtQNF9DNHgxRDZsUlpYZWJQQlZ3R1A3RDlHSjdWanloUDVWOE02Z2FtMXMtZndrbnd6bXB6WXFOdWFXNzN4cUtJTGVUZXRjdzRN?oc=5)
 
 ---
 

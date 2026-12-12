@@ -1,9 +1,9 @@
 {
   "source": "us_news",
-  "fetched_at": "2026-12-12T08:25:50.796503+00:00",
+  "fetched_at": "2026-12-12T09:57:00.008554+00:00",
   "total_fetched": 140,
   "unique_count": 140,
-  "health_related_count": 83,
+  "health_related_count": 81,
   "news": [
     {
       "id": "f938ffc8c3e0",
@@ -26,6 +26,18 @@
         {
           "name": "Science Daily",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43cHpSZ05IamYyTTZxQldkMTdqYjdRSGlGZ0psVVhLTzVIQ3R3a0ZzRWNSaDVJX2pmRk1UQ3dQd1d2MG04enhzTkRHdDdwcVptQnpPUGk3TTZwNmI1S25vdVVod241RjZBOFZTemluUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "197bf481039e",
+      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests - The New York Times",
+      "published": "2026-12-11T23:01:38+00:00",
+      "summary": "Carrier Snails Actively Choose What to Collect, a New Study Suggests&nbsp;&nbsp;The New York TimesSnails are picky about how to decorate their shells&nbsp;&nbsp;Popular ScienceDeep-sea carrier snails pick their shell decorations, and different species favor different finds&nbsp;&nbsp;Phys.orgCarrier snails are picky decorators&nbsp;&nbsp;Science NewsSea Snails Seek Shells On The Sea Floor&nbsp;&nbsp;Defector",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKT2ZqdlhzNWhEOWZHQ2lhNk5uRVNXd0E2cXE2Smg3Y2dIQWZ5d19MUWJjNnU4dDNEbDMyZ2hfUDVMYktiRndYVWF6OXltU1U0MnhGU2hiUFk4NDhULXRKNjhmMXJtVlVNak96Y1lSeENJVlV1d2xJamtUQQ?oc=5"
         }
       ]
     },
@@ -117,7 +129,7 @@
       "id": "0ad87fca5b9f",
       "title": "Health group on edge after 40% dengue case surge in Andean countries - Yahoo",
       "published": "2026-12-11T17:26:44+00:00",
-      "summary": "Health group on edge after 40% dengue case surge in Andean countries&nbsp;&nbsp;YahooCases of dengue increase by 40 percent in Andean countries, including Peru&nbsp;&nbsp;Al JazeeraDengue cases surge in Andes as El Niño threatens broader region&nbsp;&nbsp;ReutersEL NINO ALERT&nbsp;&nbsp;Trinidad Express NewspapersPeru Dengue&nbsp;&nbsp;The Herald Journal",
+      "summary": "Health group on edge after 40% dengue case surge in Andean countries&nbsp;&nbsp;YahooCases of dengue increase by 40 percent in Andean countries, including Peru&nbsp;&nbsp;Al JazeeraDengue cases surge in Andes as El Niño threatens broader region&nbsp;&nbsp;ReutersPeru dengue deaths surge amid El Niño–fueled heat and rain&nbsp;&nbsp;Medical XpressPeru Dengue&nbsp;&nbsp;The Herald Journal",
       "sources": [
         {
           "name": "Yahoo",
@@ -146,18 +158,6 @@
         {
           "name": "WRAL",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlJzQkZwVEc1bGNDR0M3b2dSSUNWSWN6b0ZGZVpJNWZUaDRtWkpvMUhFVURrM280eHZnMS1vSi1reXYtVHFKNWtSZzJpczJiNllaWUJ3cUNOSlFtZnZCRmJrRWZlUzJobXRSaElmTlpPUWFBeTc5QnAwSlVwWjdmNlI4UFA3ZTVGd2RuOElPd01ySl9zbFdVUjZnamxhcjRXVWR6WXpB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5e554e79ab2c",
-      "title": "10 hospitalized as flea-borne typhus outbreaks reported in Los Angeles - KTLA",
-      "published": "2026-12-11T16:39:28+00:00",
-      "summary": "10 hospitalized as flea-borne typhus outbreaks reported in Los Angeles&nbsp;&nbsp;KTLAOutbreak of flea-borne disease typhus in Los Angeles sickens 11&nbsp;&nbsp;Daily MailFlea-borne typhus is spreading in L.A. Symptoms and how to stay safe&nbsp;&nbsp;USA TodayFlea-borne typhus — Los Angeles Outbreak Leads to 10 Hospitalizations&nbsp;&nbsp;The Korea DailyHealth Officials Report Flea-Borne Typhus Outbreaks in Two LA Neighborhoods&nbsp;&nbsp;MyNewsLA.com",
-      "sources": [
-        {
-          "name": "KTLA",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTllTRVNwNTdKLUFkUTF3UVZiNGh5TVBIMURSakdvRl9nMTk1MktURFlJbDFGSlYzaXZxV2VDWndCMDdtVk1EcnVvRTJBVmdlUXU3WmtuVnJGb1M5SmVnclVkdm1ZVHlrUHRRQTFlWV8wQmdsWTBQdkcwcENjbWk0RUwzeU9tZkdISU5vYy1XYWt0Nm1pLWNZQy1fRnlPX3lIeGlVcGRUQdIBrAFBVV95cUxNVHlGNC1NX2RkMDA3blp0WFpuTjUwTDhQMDc1YWdzVXpVN2lHTW1DZEpFLVlVSGN4ZlBMZlpfanRYMVFpQWJ2TXJVbUNmZkFhVFBfLTZaZE1DejlObTl5Ri14NnFZLUhGSTRzaGxzSmpDZ2tBSzduOVljU21tNG9Da1JYcS1ZM3ZVcFBRQkVEY1AwdlFpcTR2LVVhbWs3VVpCVHpQSUc3ajR3YUFI?oc=5"
         }
       ]
     },
@@ -237,7 +237,7 @@
       "id": "d7365b7c4053",
       "title": "The Number-1 Way to Prevent Painful Kidney Stones, According to Urologists - Prevention",
       "published": "2026-12-11T13:32:56+00:00",
-      "summary": "The Number-1 Way to Prevent Painful Kidney Stones, According to Urologists&nbsp;&nbsp;PreventionHow does water prevent kidney stones?&nbsp;&nbsp;Minute Mirror",
+      "summary": "The Number-1 Way to Prevent Painful Kidney Stones, According to Urologists&nbsp;&nbsp;PreventionTwo extra cups of water? Kidney stone risk lowered without daily 3L fluid intake: JAMA study&nbsp;&nbsp;AusDoc",
       "sources": [
         {
           "name": "Prevention",
@@ -258,18 +258,6 @@
       ]
     },
     {
-      "id": "7510b7317ca3",
-      "title": "New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment - The New York Times",
-      "published": "2026-12-11T13:15:05+00:00",
-      "summary": "New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment&nbsp;&nbsp;The New York TimesSABCS 2026: Is Stopping HER2-Targeted Therapy Possible for Select Patients With HER2-Positive Metastatic Breast Cancer?&nbsp;&nbsp;The ASCO PostThe women who stopped treating their breast cancer — and stayed well&nbsp;&nbsp;The Detroit NewsWhy some people with Stage 4 breast cancer might be able to safely stop treatment&nbsp;&nbsp;The Boston GlobeSelected breast cancer patients may safely",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmdxY0ZscHptR3ZiSHh6RHFfcmFmZUlLXzBHbXh4a0YtbzhXbVpadHRsdWpsMjJfYVpJTW1zZExHNGNtc05oVWlkQm1jSEJ3OFJsTVNwNEs3YmhTTmFqVklYYlVrelBudkhOYUtoZ0tVQmktWFNUSWVwemxNbEdXTngtbGVrV2tSdkRjTA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "32d0822f4d23",
       "title": "ChatGPT Spots Signs Of A Stroke While Helping A Man Fix His PC, Potentially Saving His Life - Wccftech",
       "published": "2026-12-11T11:54:59+00:00",
@@ -278,6 +266,18 @@
         {
           "name": "Wccftech",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjFaXzZjLVpuMzMtbHFGaXhiT2FLb0xzalRKUUVQejB2ZDYzMUZ5VVJtN0JQVWM1MzcxWnVuclhzZV9iZHRkMmktYXNXamRJcUFURnkxbldzcDNzOVdfbkM1T2RzQ3ZUX2dIWGFwaFhmb3dUNTI0dUxSSDJkY1k4MEdaYmpVTkdfbkhwemNzZG1TY1ZIQWI0bGFvNGlCVnlrN3JGMFBCVUFyUDNoR292Yl930gG3AUFVX3lxTE5iSmdFTVBEb3pQbVpWWDVjMTNobXo2VnRLdElIVHkxZ1VaU0JJUFNWWDJuTEhQRldQNmZHQ0szV0t4RDBUckRBcEZfSnFvUmoxTDh6N3AyYWdnUV8ydDVSQmhPTUtTbHl5YVJWdHdYcmZSQ0Q3MGtOVXZqM3lfM0s5ZDNsem5xT1NuS2hvSFctd0drTVJITzNIMi0waEdQLW5pOVBiek1lak5qS3pacHoxM2xQTUhaQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d69de5a2caf8",
+      "title": "New Heart Guidelines Reject Booze Benefits, Flag Cannabis - Newser",
+      "published": "2026-12-11T11:32:00+00:00",
+      "summary": "New Heart Guidelines Reject Booze Benefits, Flag Cannabis&nbsp;&nbsp;NewserDrinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say&nbsp;&nbsp;The New York Times2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease&nbsp;&nbsp;professional.heart.orgNew Heart Health Guidelines: 6 Things to Know&nbsp;&nbsp;AARPNew heart health guidance takes a harder line on this kind of drinking&nbsp;&nbsp;San Francisco Chronicle",
+      "sources": [
+        {
+          "name": "Newser",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdHRjRHBUSmtxeVBxaFpVUUJfdDVGWUNpSXZaSWFTY3k4WkJHWVhSYTN0dWhBeTNIbFNuV1VpRnlFVk56Sm5fampaR0J4eElGYUNid0V1dzE5LVF5Q3lsUTc3Vm9VNE11S0NXbE5RVjFjTFo4YkhHTTkwSV9BNFdWVW1McVY3b1pDNkhEN0Q5dE1ZQ2x4X1VBZlVNX1hSdw?oc=5"
         }
       ]
     },
@@ -294,18 +294,6 @@
       ]
     },
     {
-      "id": "b89392cfb27d",
-      "title": "Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia - ScienceAlert",
-      "published": "2026-12-11T11:04:37+00:00",
-      "summary": "Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia&nbsp;&nbsp;ScienceAlertThis Common Daytime Habit Was Linked To A Higher Dementia Risk&nbsp;&nbsp;MindBodyGreenOlder adults who move less and sleep poorly show nearly twice the dementia risk&nbsp;&nbsp;Medical XpressHow Sleep May Help Prevent Dementia: Four Evidence-Based Habits for Brain Health&nbsp;&nbsp;헬스조선JAMA study links erratic sleep and activity to double dementia risk&nbsp;&nbsp;MLQ.ai",
-      "sources": [
-        {
-          "name": "ScienceAlert",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5"
-        }
-      ]
-    },
-    {
       "id": "09d0ba8981c0",
       "title": "How much warming would tip Antarctica's largest ice shelves? - Oceanographic Magazine",
       "published": "2026-12-11T10:09:02+00:00",
@@ -314,18 +302,6 @@
         {
           "name": "Oceanographic Magazine",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTGdpSXdac1F3SjVzMkpVZ09GM2xINGRabFBNV3Zkd2VFR0ozSUlhbGdvX3JGSGlRMHdCVEpPN1pCVWo2QndwX1VGMVEzeHo4bVFTNEtuQXJybkc4czgzS0EtUjhyamhJLVdDb19fQWp4MVlMX09qSl9OcUE0Tkd3WUhKNEQzSHRnR09oeV8xNDNBYUN0Ujk1MEN3OUZSQTA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "197bf481039e",
-      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests - The New York Times",
-      "published": "2026-12-11T10:01:50+00:00",
-      "summary": "Carrier Snails Actively Choose What to Collect, a New Study Suggests&nbsp;&nbsp;The New York TimesSnails are picky about how to decorate their shells&nbsp;&nbsp;Popular ScienceDeep-sea carrier snails pick their shell decorations, and different species favor different finds&nbsp;&nbsp;Phys.orgCarrier snails are picky decorators&nbsp;&nbsp;Science NewsSea Snails Seek Shells On The Sea Floor&nbsp;&nbsp;Defector",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKT2ZqdlhzNWhEOWZHQ2lhNk5uRVNXd0E2cXE2Smg3Y2dIQWZ5d19MUWJjNnU4dDNEbDMyZ2hfUDVMYktiRndYVWF6OXltU1U0MnhGU2hiUFk4NDhULXRKNjhmMXJtVlVNak96Y1lSeENJVlV1d2xJamtUQQ?oc=5"
         }
       ]
     },
@@ -354,10 +330,22 @@
       ]
     },
     {
+      "id": "404e72d04d61",
+      "title": "Why some people with Stage 4 breast cancer might be able to safely stop treatment - The Boston Globe",
+      "published": "2026-12-11T09:35:00+00:00",
+      "summary": "Why some people with Stage 4 breast cancer might be able to safely stop treatment&nbsp;&nbsp;The Boston GlobeNew Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment&nbsp;&nbsp;The New York TimesSABCS 2026: Is Stopping HER2-Targeted Therapy Possible for Select Patients With HER2-Positive Metastatic Breast Cancer?&nbsp;&nbsp;The ASCO PostThe women who stopped treating their breast cancer — and stayed well&nbsp;&nbsp;The Detroit NewsSelected breast cancer patients may safely",
+      "sources": [
+        {
+          "name": "The Boston Globe",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "cb5c9f6393cf",
       "title": "Scientists Identify 3 Key Risk Factors For The World's Leading Cause of Disability - ScienceAlert",
       "published": "2026-12-11T09:04:37+00:00",
-      "summary": "Scientists Identify 3 Key Risk Factors For The World's Leading Cause of Disability&nbsp;&nbsp;ScienceAlertLow Back Pain Hits Women Harder Than Men. But Why?&nbsp;&nbsp;The New York TimesNearly 1 in 10 People Live With Lower Back Pain. How to Find Relief&nbsp;&nbsp;HealthlineDoctor says one group is far more prone to crippling spine issues, fueled by daily habits&nbsp;&nbsp;YahooDisabling back pain suffered by one group more than others — and everyday mistakes worsen it&nbsp;&nbsp;Fox News",
+      "summary": "Scientists Identify 3 Key Risk Factors For The World's Leading Cause of Disability&nbsp;&nbsp;ScienceAlertLow Back Pain Hits Women Harder Than Men. But Why?&nbsp;&nbsp;The New York TimesLower Back Pain Is the World’s No. 1 Cause of Disability. And It’s Much Worse for Women&nbsp;&nbsp;ZME ScienceNearly 1 in 10 People Live With Lower Back Pain. How to Find Relief&nbsp;&nbsp;Healthline635 Million People Have Low Back Pain: Here's Why With Tips For Prevention&nbsp;&nbsp;U.S. News & World Report",
       "sources": [
         {
           "name": "ScienceAlert",
@@ -450,6 +438,18 @@
       ]
     },
     {
+      "id": "fe8555c6fc6e",
+      "title": "Undercooked bear meat leaves California man fighting to breathe in ICU - Fox News",
+      "published": "2026-12-10T22:05:23+00:00",
+      "summary": "Undercooked bear meat leaves California man fighting to breathe in ICU&nbsp;&nbsp;Fox NewsBear meat salad landed man in ICU with parasitic worms&nbsp;&nbsp;KRON4California Man Contracts Brain Worms After Eating Undercooked Bear Meat&nbsp;&nbsp;People.comMan Hospitalized With Lung Failure After Eating Tainted Bear Meat&nbsp;&nbsp;GizmodoNot All Hunting Hazards Have Teeth and Claws&nbsp;&nbsp;Montana Outdoor",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUFtRlQ3QW53SzQ0cVpkLTNFX0p6bHZnYmd4WjBsQmpndjEya0ZJdkxISFR0WWZaSDBHRW1PUlBOb0hSUVNyODBmTGVwVnRJQ0VveTRhNmVWR3hzSlpUZm02OF9pNDJBNUJMM2h0VVI2SFdwY3h5dmc3bHlGSnFkUGhnOXRIRXFOMjFPeG5WdVd3dllZTWRadUNvUdIBoAFBVV95cUxNOUVXZTVQelQ4aVFxWWQ0SWtkNXZEaUVwRDVLZllIcTBfd0QzV3FXbUQwRUwya2VTQ3Q4bWh5WnNqbUk4enFPM0RjZG9yVENQamFRN2x1NHRRcHVfaVF2VWFvZ3VtQllwTHVpMzhrc0xYMGd0M2FESE95YW5RbUsyZWktdXQ1THVCaGlXbFc1NXE2VENmNXVvSmgyMGhudWJG?oc=5"
+        }
+      ]
+    },
+    {
       "id": "70dcffd1ef34",
       "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question - Space",
       "published": "2026-12-10T22:00:00+00:00",
@@ -486,22 +486,10 @@
       ]
     },
     {
-      "id": "e4bb25331099",
-      "title": "2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease - professional.heart.org",
-      "published": "2026-12-10T19:23:58+00:00",
-      "summary": "2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease&nbsp;&nbsp;professional.heart.orgDrinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say&nbsp;&nbsp;The New York TimesNew Heart Health Guidelines: 6 Things to Know&nbsp;&nbsp;AARPNew heart health guidance takes a harder line on this kind of drinking&nbsp;&nbsp;San Francisco ChroniclePreventing heart disease means acting across a lifetime, guidelines say in a major shift&nbsp;&nbsp;STAT",
-      "sources": [
-        {
-          "name": "professional.heart.org",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0lYQXV3WUkyZnBhemp6MGZiYzhiYVJMVm1GbWlTSkl0WExtaHl1cjlLSnZlZ2VMMnRmOW10TUUwb2dnaktSeTFDT3ZnX2R3NHFxcmxla084MGZZRmtzcHhBREdXSFNVOUIzc0ItUWpoTVBERGtXb0d2djBoSFA5T2VESklzRHpuX3JveVNobk9VSzdJOThwYU12Vm9NbklRNjYyRV8yREJHTXJQc2dyQkpZUQ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "e2784ae31da0",
       "title": "Do you need a second MMR vaccine dose? An age-by-age, risk-based guide for adults - CIDRAP",
       "published": "2026-12-10T18:07:15+00:00",
-      "summary": "Do you need a second MMR vaccine dose? An age-by-age, risk-based guide for adults&nbsp;&nbsp;CIDRAPSee more headlines & perspectives on Google News",
+      "summary": "Do you need a second MMR vaccine dose? An age-by-age, risk-based guide for adults&nbsp;&nbsp;CIDRAPDoctors: Adults vaccinated against measles before 1989 may need another dose&nbsp;&nbsp;WRGBOpinion | Measles is back. Do you need another vaccine dose?&nbsp;&nbsp;The Washington PostDear Doctor: I got all my childhood shots. How do I know if I'm still protected from measles?&nbsp;&nbsp;OregonLive.comDunn County: Do you need another MMR shot?&nbsp;&nbsp;La Crosse Tribune",
       "sources": [
         {
           "name": "CIDRAP",
@@ -594,18 +582,6 @@
       ]
     },
     {
-      "id": "e8b03d62c8c7",
-      "title": "The Surprising Food You Should Eat More of As You Age, According to Research - EatingWell",
-      "published": "2026-12-10T10:04:42+00:00",
-      "summary": "The Surprising Food You Should Eat More of As You Age, According to Research&nbsp;&nbsp;EatingWell",
-      "sources": [
-        {
-          "name": "EatingWell",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yVENJeUs4ZTU3czVSbmdQcFFTS1hCTkhUWUhNbTUzWm12U1NxYXpwSG1Tc3hsX2hMLV9NbllMbldUY2VmSEVOTXBPOUQyRllUNlp2QmRiaFVSekRaT0RiTExPeVBnSW9aSWd5TGd2Ty1MYWtXVl94Qg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "1ce3991aceea",
       "title": "CVS: Testing underway after patient with possible measles symptoms visits Carmel clinic - WTHR",
       "published": "2026-12-10T09:07:00+00:00",
@@ -614,6 +590,18 @@
         {
           "name": "WTHR",
           "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOaUh2ZVFXbGx0cWI4aUJncHZZUkpMZWk4MUZXaG5CR1hUeXlmNmwtSXlnZ1dlaW5KUHJJbFBTLVVhcTJtTFRHOWZqdlVkazFwMklFbnpacjhZLVJjZ3k2LWJzcHpVeGx6LXktTVQtVTBiSTlkNlNsSUZpN0k4a3E0LW41TktTdEwwQzBpVmNRZnMzeFNVMHZIdW0tVFFLRWU5SWZ3Q25ERlpFVVdNM3lsOVVxQ3haRjdTWjVUbEtkamVVSVpxSDhqTVd5TlNHNFRCNkJFYXRsT3MtNXIwNXJtYXZzWkItcFk5X0pXaEx2LXBfWWVWZEFKX1p1RUctN1FHcU9LSUlQTEp6UzNycU1Mc3NHVGlxb21VYzAzYWU4TWE4UmlCRVJYUi1hNEs?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e8b03d62c8c7",
+      "title": "The Surprising Food You Should Eat More of As You Age, According to Research - EatingWell",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "The Surprising Food You Should Eat More of As You Age, According to Research&nbsp;&nbsp;EatingWell",
+      "sources": [
+        {
+          "name": "EatingWell",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yVENJeUs4ZTU3czVSbmdQcFFTS1hCTkhUWUhNbTUzWm12U1NxYXpwSG1Tc3hsX2hMLV9NbllMbldUY2VmSEVOTXBPOUQyRllUNlp2QmRiaFVSekRaT0RiTExPeVBnSW9aSWd5TGd2Ty1MYWtXVl94Qg?oc=5"
         }
       ]
     },
@@ -666,6 +654,18 @@
       ]
     },
     {
+      "id": "ff35126661a1",
+      "title": "Brain Cells Turn Against Myelin in MS, and It’s Reversible - Neuroscience News",
+      "published": "2026-12-09T23:25:21+00:00",
+      "summary": "Brain Cells Turn Against Myelin in MS, and It’s Reversible&nbsp;&nbsp;Neuroscience NewsJekyll-and-Hyde cells could be key to new MS treatments, Stanford Medicine-led research finds&nbsp;&nbsp;Stanford MedicineFGF induces reversible oligodendrocyte disease states and myelin damage&nbsp;&nbsp;NatureScientists uncover new clues to repairing nerve damage in multiple sclerosis&nbsp;&nbsp;Science DailyReview Frames MS Repair as Rebuilding the Axon–Myelin Unit&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Neuroscience News",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFppNlVkX0JVby04Y1l3TDRnb09KSG9uNmhzN3ZfdzJlZlAzUTJyZ3o2WnVWZnEwcldPNnVrSC1nWmdkRkV3X25ITjdEeFI2VlNNNldwSXJJa0tnLXE3OUk2MmRFUzBqX3lSek5jcGtTUGhHdVNxanJTMGhPaUIzWG1hT3l6bWtSemc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "a0c41841d5bb",
       "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice - Nature",
       "published": "2026-12-09T23:05:03+00:00",
@@ -686,18 +686,6 @@
         {
           "name": "Martha Stewart",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0ZFhHdTNUcGdONGNlQ3RhQ2hRN2FZMkdwZ1ZRdE9OT3BWbE9OSUlXc0oxMWVRMXVMVFZ4bXItV05sZVRCcjJFSEJiakJfWS1pS1dZUzUwRDQxWHM1bUh2V21pd290VFJnbDZ2OGdaTlY?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "87ea97946c6c",
-      "title": "FGF induces reversible oligodendrocyte disease states and myelin damage - Nature",
-      "published": "2026-12-09T21:58:08+00:00",
-      "summary": "FGF induces reversible oligodendrocyte disease states and myelin damage&nbsp;&nbsp;NatureJekyll-and-Hyde cells could be key to new MS treatments, Stanford Medicine-led research finds&nbsp;&nbsp;Stanford MedicineBrain Cells Turn Against Myelin in MS, and It’s Reversible&nbsp;&nbsp;Neuroscience NewsScientists uncover new clues to repairing nerve damage in multiple sclerosis&nbsp;&nbsp;Science DailyReview Frames MS Repair as Rebuilding the Axon–Myelin Unit&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tV05KcEN4RFF3V0FYeHFaUkNxY2lMM3pNNEY1Z0tOd0EycnI0QmpOdThQMU5PX1NEVXJ0MjlOUTgzdHlVYUt0ejFNUWVBZmtUcmhBQ05lQmJNemRIb2Rj?oc=5"
         }
       ]
     },
@@ -870,18 +858,6 @@
       ]
     },
     {
-      "id": "1959313ff219",
-      "title": "China’s Tianwen-2 scoops up sample from Earth’s ‘quasi-moon’ - CNN",
-      "published": "2026-12-08T20:32:29+00:00",
-      "summary": "China’s Tianwen-2 scoops up sample from Earth’s ‘quasi-moon’&nbsp;&nbsp;CNNChina’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa&nbsp;&nbsp;Sky & TelescopeWatch a Chinese Spacecraft Scoop Up Bits of an Asteroid&nbsp;&nbsp;The New York TimesWatch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)&nbsp;&nbsp;SpaceChinese Probe Collects Sample From Rocky Asteroid — So What's Next?&nbsp;&nbsp;Universe Today",
-      "sources": [
-        {
-          "name": "CNN",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG03THVxak9obHhjTmE5WXlhakhZS1NrQ2dwMEJpS1FoNmZyMURqeEk1Y01ObDlZa2hxVmtFQTNGa2JtNnUzMTRRNWlnVVBPU2dsQVpwUlFpR1NjUThYekxlY1JCQ2VNeUEzRnR2YUcxSHgxN05hYU5uaUZ3bG1yUg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "eccdd2201fa9",
       "title": "Team finds potentially deadly tickborne virus in Illinois - University of Illinois Urbana-Champaign",
       "published": "2026-12-08T14:12:08+00:00",
@@ -921,7 +897,7 @@
       "id": "8e83391d0b65",
       "title": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer - Nature",
       "published": "2026-12-07T18:10:24+00:00",
-      "summary": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer&nbsp;&nbsp;NatureWe can't wait a year for break-through cancer drug&nbsp;&nbsp;YahooPancreatic cancer pill doubles survival times in trials&nbsp;&nbsp;The Naked ScientistsMayo Clinic Q&amp;A: How a new drug may help people with pancreatic cancer&nbsp;&nbsp;The Seattle TimesRutland family calls for urgent access to life-extending cancer drug to save dad&nbsp;&nbsp;Oakham Nub News",
+      "summary": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer&nbsp;&nbsp;NatureDaraxonrasib Study: New Hope for Advanced Pancreatic Cancer&nbsp;&nbsp;Euro Weekly News",
       "sources": [
         {
           "name": "Nature",
@@ -950,6 +926,18 @@
         {
           "name": "The Washington Post",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUc3T2twemdNOUJ5WTJYa19mRFlxZjZHR0o5M3FvTzBLcnFNWGpWcEJGaTZfMXdVX1JERWkxQUxuczR1WFEzamtsSWN6TGdjaEY3dnY2Q1lVSllQRXVRWHgwbDRyRG9tN0RmbzQyRWRaTnY5THpRYjZOMnpJVVViYVYwTVpjdVl3VlZtRDd1WDVSQmtpTFJJSEg3bjRuN3hxdDNtTUdR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a08e397f5823",
+      "title": "Staying fit with age - The Economist",
+      "published": "2026-12-07T10:51:23+00:00",
+      "summary": "Staying fit with age&nbsp;&nbsp;The EconomistA GP Reveals The 3 Things They Do Every Day For A Longer, Healthier Life&nbsp;&nbsp;HuffPost UKI’m a doctor – over 50s will stay active for longer with 6 tiny changes&nbsp;&nbsp;Daily ExpressThree Midlife Habits That Could Have An Impact On How Long You Live, According To A Study&nbsp;&nbsp;Yahoo News UK",
+      "sources": [
+        {
+          "name": "The Economist",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKWm5UZW5WOHFIcV9QYXZKNnpVLWY2NWFxakQ2YzhBR2V2UXZJZ0tzSWs0OGxLTjQzVWhsLU9aSjNiYWI1QWNhNExNaWVibEpPanZ3S2lLRHJwMXFGZEFHMExzdFliQm4yVEtWMTBEZHV3UzA?oc=5"
         }
       ]
     },
@@ -986,18 +974,6 @@
         {
           "name": "Newsweek",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb29pM3FSZjJRZFBNajRtVWQ5MDg3aWlfaW5QWHY1alpKMnF6Zm9WaEdjSW5JM2tNRG9jNmJlQnJIOEdIVTQxeGdJLUlreTJjTzVUOERnSG9yTThtR3BSZzlWTTRVX2VYSDB6RHFLUjBIVGRTQ05OUHRjd0tOVE5iZlVGanpjaFFUUVpIaHFzb0poM3kzeVJWMW9XQVZISzY1SXF3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2486d44e601c",
-      "title": "CDC issues long-awaited measles alert as outbreaks widen - The Washington Post",
-      "published": "2026-12-05T23:45:50+00:00",
-      "summary": "CDC issues long-awaited measles alert as outbreaks widen&nbsp;&nbsp;The Washington PostRFK Jr. says US ‘committed to regaining measles elimination status’&nbsp;&nbsp;The HillOpinion | Measles is back. Do you need another vaccine dose?&nbsp;&nbsp;The Washington PostSix governors: ‘The federal government has abdicated its responsibility’ on measles&nbsp;&nbsp;STATDunn County Health Department shares information on MMR ‘booster’ shot&nbsp;&nbsp;WEAU",
-      "sources": [
-        {
-          "name": "The Washington Post",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmFDVF8yU3Uyakh0OTZzbTBBdVFmbjdDYjl2Y180YVNIWnJTTVFuVVdQbE1DVnFhWkpXQTZMT1gwQ2Jya2JqV3FBN0Z4bVdEYjFBZGQwbjVhanVUS0dIdDR2U1ZWeVJvdy1RS3NpNU1sRUJiSkNIT3duZmpKQmhlTnhOejBwLXBSVUljV3hQRHEyX2ZZdkVJWEhleXlvVmtOck5wdzhR?oc=5"
         }
       ]
     }

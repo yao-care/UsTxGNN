@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mepolizumab. 5 predicted indications."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Mepolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Mepolizumab?">
-<strong>Mepolizumab</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Mepolizumab</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Mepolizumab with the latest 
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Meet the magician behind one of the world’s lowest-priced pneumonia vaccines](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGZyakFCZE5XLUFLazdJTEUyT3pGbXNHZTI5WkJ2d0gtTk5JdDg5bDlrbzF4N1U1SVRRRjFOUGtWZGJFbkJ6b2FhdEdpUldvVHdha1kxdW90d1FXdzl1N0FCTTFkb0c4QzJBZDFKM1RYOVp1TVZrTDFwZF9XVUk5eC1LcU5ZOHNXem5ET1g0cTE?oc=5)
 
@@ -106,6 +106,16 @@ Source: [Avian Flu Diary](https://news.google.com/rss/articles/CBMihgFBVV95cUxPb
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0NTTmxhcG0wSURuZUdtVV93NURPd295Q3lhdkszTHJSLUZYR0xhRFUtd3FLQjFTUVg0QXpUaUVXS0RTeGJ4WFEzazlOVWsxbnVmN0l4MmMzcWxmLVNWZWdwTXBQWWNLMUFqWFBJMkZ0VHRidndxZkxhWXoyaUJCeUx2cE5neU1TSE1SUnpmREFkZw?oc=5)
+
+---
+
+### [Protect yourself against pneumonia - Antelope Valley Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEppR2I4TlpLZ1ppMlVmLV9GeTR3VllEdFh2N284d0FLMnY3X3U4THBPVUlHTnk1OUhSTVFfb01najctRGxTQloxeUxDZnQ1X2V2d3lSUkFISjFFbDNTWDVvRzI1QWFoV2dsT21HWHhaOWJjSl85T2g2QXVHVkxXeFBWaDR0bjV4WlFFV2VVSkpZNWxHcXhQd3ZUVVNsV3hTUngyRVhrWnRhUEdsQnFBMU56WXExM0hnRjZndw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Antelope Valley Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEppR2I4TlpLZ1ppMlVmLV9GeTR3VllEdFh2N284d0FLMnY3X3U4THBPVUlHTnk1OUhSTVFfb01najctRGxTQloxeUxDZnQ1X2V2d3lSUkFISjFFbDNTWDVvRzI1QWFoV2dsT21HWHhaOWJjSl85T2g2QXVHVkxXeFBWaDR0bjV4WlFFV2VVSkpZNWxHcXhQd3ZUVVNsV3hTUngyRVhrWnRhUEdsQnFBMU56WXExM0hnRjZndw?oc=5)
 
 ---
 

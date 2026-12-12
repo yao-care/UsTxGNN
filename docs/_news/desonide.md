@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <li>polyp of ureter</li>
 <li>polyp of vulva</li>
 <li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
-<li>neoplastic polyp</li>
+<li class="indication-matched">neoplastic polyp<span class="indication-tag">📰 adenoma</span></li>
 <li>epulis</li>
 <li>uterine polyp</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Giant villous adenoma of the sigmoid colon: an unusual cause of homogeneous, segmental bowel wall thickening - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYTNpelRtWDBZbGdJaXE5ZjFNRWlPU190WE9ieGNvU3hqUWJ5SUExZGZNMm4xSy1MNlJvVnJVSG5MOWJkdDhTTGxCMF9nbVBxZkQzdGVrZUE3eUpubHZVR25fc2xUN1pZMmxfbWo2VE1GdTBxVEU5dllOeFQ0QlVIZlIxQ1BZN2ZUeGJYdDZJbUU3VFBnWEtiaWR4NGRXQnJ3M0VvWlY4UmFXcFJEMDQ1dHVEWXVXcmhqTTc0MFVrVjBUT2Y3VHJCbG41ZExrMGh6SWdXTE1iR1QteTBoMG1qNTg1UTRadw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">adenoma</span>
+
+<span class="news-basis">Link: “adenoma” → predicted indication “neoplastic polyp” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYTNpelRtWDBZbGdJaXE5ZjFNRWlPU190WE9ieGNvU3hqUWJ5SUExZGZNMm4xSy1MNlJvVnJVSG5MOWJkdDhTTGxCMF9nbVBxZkQzdGVrZUE3eUpubHZVR25fc2xUN1pZMmxfbWo2VE1GdTBxVEU5dllOeFQ0QlVIZlIxQ1BZN2ZUeGJYdDZJbUU3VFBnWEtiaWR4NGRXQnJ3M0VvWlY4UmFXcFJEMDQ1dHVEWXVXcmhqTTc0MFVrVjBUT2Y3VHJCbG41ZExrMGh6SWdXTE1iR1QteTBoMG1qNTg1UTRadw?oc=5)
+
+---
 
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 

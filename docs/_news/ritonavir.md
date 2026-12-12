@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Ritonavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>27 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>35 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,15 +35,75 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (35)
 
-### [Researchers Track Soaring HIV Deaths After USAID Cuts](https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFZNF93QzhpMmVFZldpRGtKdUVZQURBamNtXzROY05JM0Z4QkdBbFJpZTFPdWZCdkwyTFBrOGlzZGNzejRCeWxOeEMwSDhvX3NxZnBBVm1QRmRPeHpNNTh5dmhZMFpJWEVZOEVvQ29hNjFwOGZUc3dwVTJRV0lhdDNFcFB4azM5UktkVW1R?oc=5)
+### [Lake Charles sorority, clinic to host HIV and AIDS event - KPLC 7 News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkY1WGNjUW5tenVKUllXMXRuN3NQR0hDcW1zSG45azNObzN3Y2xZSEE0V3o0SHAyN0ZwTEZ2WE95S0laTVhSQUkxbHdQU3YwQlYyeVhzb1dRdWVEa1dOYkZEQk52NUxJX2VOaHZlTTFaUkRCU3A1eEhWc3hoa2RFSU53cVcydzhKMHc0Z0RRUV9sSlR3SVE?oc=5)
 
-2026-12-10 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+2026-12-12 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
 
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
-Source: [Newser](https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFZNF93QzhpMmVFZldpRGtKdUVZQURBamNtXzROY05JM0Z4QkdBbFJpZTFPdWZCdkwyTFBrOGlzZGNzejRCeWxOeEMwSDhvX3NxZnBBVm1QRmRPeHpNNTh5dmhZMFpJWEVZOEVvQ29hNjFwOGZUc3dwVTJRV0lhdDNFcFB4azM5UktkVW1R?oc=5)
+Source: [KPLC 7 News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkY1WGNjUW5tenVKUllXMXRuN3NQR0hDcW1zSG45azNObzN3Y2xZSEE0V3o0SHAyN0ZwTEZ2WE95S0laTVhSQUkxbHdQU3YwQlYyeVhzb1dRdWVEa1dOYkZEQk52NUxJX2VOaHZlTTFaUkRCU3A1eEhWc3hoa2RFSU53cVcydzhKMHc0Z0RRUV9sSlR3SVE?oc=5) · [KPLC 7 News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjFZbWZfNEVyRnBjMHdJMVNleTNRZFlHOEpQNy1xUjFWcnpSNVY3RGt5aE5uSzlHVmJ5UjRQVTN5SU43UTdCWHFvVUdmQ1pldnlad1Nrb3diT01JRW5FaXJCTWxqOWJHdFdWMzJ4RFRjQXV4RDVtMWZCN25mZzZuUEhQM1k3eXhyUWRV0gGfAUFVX3lxTE1tM1p3cko2YVVHOWlWTnpOQTFpNE9TZTFscVhQUEpoLXpzYVpmemppVzJKREI2RGdydEpiSlBiWnBZeUh5Wm9ZTDBLM1d1QjZDOTVzVVhPUWkzQVFDeER0bjI5ZEViMlJsNk1oUnVyU19sNzI3Z2l6SDVPRENYV1BUeUtNYlVZbmltSGtZR1lvUkdCVm5SV0t6dDhfd1h6NA?oc=5) · [KPLC 7 News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHRFM2pIU3B6RDNPMHlyUzdvdGhuYUpyTkNTMDg3cU9YNWJKcWY5TjZ2bXBOODkyNk95YnhZVUMxbHFDY2piaUpsdzcxMDBNMzZ4aVFXZFNka3pHWVhkNDFPUExaNTZ1ZGlpZzNCcERLaW1Cbk45Q0MzbjB0RTFLTF9BRmRBdHEwUHNLREduXzlTRkk?oc=5)
+
+---
+
+### [Red Cross aids four after Gouverneur fire](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbDhGWVQtUmM0WkdYRG9yRnFBZzBNZkpSVEZIUkFhcW80X0xuQWthSS1Cd1ZGYm1PdlNvV3ZPbEZpZGREV2NkXzVoZEdBM3JkV1Q4WmFfWFl2VlNnVEpNWTg3MThDdy12TEt5YjV6eThIdmRWQjF0LU5GcTEtQk9Zd19MTUFfblNqVUwzdDI5MV96N2hGeE1wMHdLUzRMekd4ZjBsWGdUZmJ6cEtsY3ZPNWNUWVZCaU9GT2dIZk44bFczNGl3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [nny360.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbDhGWVQtUmM0WkdYRG9yRnFBZzBNZkpSVEZIUkFhcW80X0xuQWthSS1Cd1ZGYm1PdlNvV3ZPbEZpZGREV2NkXzVoZEdBM3JkV1Q4WmFfWFl2VlNnVEpNWTg3MThDdy12TEt5YjV6eThIdmRWQjF0LU5GcTEtQk9Zd19MTUFfblNqVUwzdDI5MV96N2hGeE1wMHdLUzRMekd4ZjBsWGdUZmJ6cEtsY3ZPNWNUWVZCaU9GT2dIZk44bFczNGl3?oc=5)
+
+---
+
+### [US cuts to HIV funds could lead to 200,000 AIDS deaths, more cervical cancer in Kenya, analysis finds](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWERIbmcyUm8wZzNPVVpWZ2Q4RDRTWTdaVWNzRzVDTDF4SUF0MFNQdDc0cTByQ1lHMUpjZ3lqcGRNRkY0NWNtWDNydFk1Z1pWLXd4VVhQYnc4QVVXZkJSeS1wV08wWGYzTDdYUnFHdW44emNXNWN1RVZ2RFNzMDA5dU1VU2tWbUpubS1PWUNyUExzUVpjSl9rZ2ZETW1XUkhfdGdqNG5vZHRENGtVS1JwVXNNVXdJVkNsY1lfVWRJM1JhZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWERIbmcyUm8wZzNPVVpWZ2Q4RDRTWTdaVWNzRzVDTDF4SUF0MFNQdDc0cTByQ1lHMUpjZ3lqcGRNRkY0NWNtWDNydFk1Z1pWLXd4VVhQYnc4QVVXZkJSeS1wV08wWGYzTDdYUnFHdW44emNXNWN1RVZ2RFNzMDA5dU1VU2tWbUpubS1PWUNyUExzUVpjSl9rZ2ZETW1XUkhfdGdqNG5vZHRENGtVS1JwVXNNVXdJVkNsY1lfVWRJM1JhZw?oc=5)
+
+---
+
+### [Remembrance and Solidarity on World AIDS Day - Whitman Wire](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZTM2MXdiY0FFV1BkaWs5WXFndEw4R2N0RG5oSnFVaWVXNkRLT0VrWFkwMjNIUDJYcTZtdy1BQ25nYm9yS0JnVEdpSER3RzZFUWoya0JzSnJDUG9PaUJOZi02WUF2blNFYUM3U013WU1qdnB2dkJfd3k3OEZYQ1hwY2duMHQ2Mng3MEpXWVRB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Whitman Wire](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZTM2MXdiY0FFV1BkaWs5WXFndEw4R2N0RG5oSnFVaWVXNkRLT0VrWFkwMjNIUDJYcTZtdy1BQ25nYm9yS0JnVEdpSER3RzZFUWoya0JzSnJDUG9PaUJOZi02WUF2blNFYUM3U013WU1qdnB2dkJfd3k3OEZYQ1hwY2duMHQ2Mng3MEpXWVRB?oc=5)
+
+---
+
+### [Daveigh Chase Cause of Death: AIDS at 35 - The Union Star](https://news.google.com/rss/articles/CBMieEFVX3lxTE53OWRGWmFldHdjamFaR2VSZnpGb0xlaEdHdXg0ZGpIYTQ4VENCdDk0YWQ2T0Vnbi1WSDhURlhtREJGU3JSelk1TXFJbWlaY204bHpWdkhjMkwtQWlsclRJMkw4X1luLVlWazFuR2tTNlZOSHVjWko4WA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMieEFVX3lxTE53OWRGWmFldHdjamFaR2VSZnpGb0xlaEdHdXg0ZGpIYTQ4VENCdDk0YWQ2T0Vnbi1WSDhURlhtREJGU3JSelk1TXFJbWlaY204bHpWdkhjMkwtQWlsclRJMkw4X1luLVlWazFuR2tTNlZOSHVjWko4WA?oc=5)
+
+---
+
+### [Survey finds many adults struggle with sleep, nearly half report sleeping better with sleep aids - American Academy of Sleep Medicine | AASM](https://news.google.com/rss/articles/CBMiswFBVV95cUxORnUyamZmc1VzSG01dmh4OUI3eWpucmRmNVJlRlZUYWR4UjJuT3U5MDgwUWxnOS1IUmlya3I1LVdRV1BBU3BVY3lMSFpYWHdPZjRqX0h5NHlCbTR5bmM3cEEwOU5pLUxmRmNyQmZxeDNfYnBoQ2xiV0FVbFlRVFBwZ0toVE5NVnpydFUxcndGVU11b2Z5SzZPeE11Q1FLVmxpZnJyVUM5YzJMOEtiNzF0UEJuQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [American Academy of Sleep Medicine | AASM](https://news.google.com/rss/articles/CBMiswFBVV95cUxORnUyamZmc1VzSG01dmh4OUI3eWpucmRmNVJlRlZUYWR4UjJuT3U5MDgwUWxnOS1IUmlya3I1LVdRV1BBU3BVY3lMSFpYWHdPZjRqX0h5NHlCbTR5bmM3cEEwOU5pLUxmRmNyQmZxeDNfYnBoQ2xiV0FVbFlRVFBwZ0toVE5NVnpydFUxcndGVU11b2Z5SzZPeE11Q1FLVmxpZnJyVUM5YzJMOEtiNzF0UEJuQQ?oc=5)
+
+---
+
+### [Inside the Elton John AIDS Foundation - Smiley Movement](https://news.google.com/rss/articles/CBMidEFVX3lxTE1WWkRoOG94TzF0QjhWa3F3Qm81dHRTLTVDRXJxTnBvQUUtbkFQOUN2Qi1jQnVlSnFFbWNlRmd1cHptQUtFMDRfMmVQVHBLYTNjdW5uWVpQYkRvWjZ6c2hnZ1BOek1QS0xha19RWnY3X2dvVXpk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Smiley Movement](https://news.google.com/rss/articles/CBMidEFVX3lxTE1WWkRoOG94TzF0QjhWa3F3Qm81dHRTLTVDRXJxTnBvQUUtbkFQOUN2Qi1jQnVlSnFFbWNlRmd1cHptQUtFMDRfMmVQVHBLYTNjdW5uWVpQYkRvWjZ6c2hnZ1BOek1QS0xha19RWnY3X2dvVXpk?oc=5)
 
 ---
 
@@ -54,6 +114,26 @@ Source: [Newser](https://news.google.com/rss/articles/CBMijgFBVV95cUxORVFZNF93Qz
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [NPR](https://news.google.com/rss/articles/CBMickFVX3lxTE1HTHZ4Zl9zNzBDYllPNm9yWk1sYVAtcTBGcEtSWEhrcm9tZlduSDM4TXRPcXliZEtHMm8zbEc4aFJOV2ExdzFOQ2htZk9ybkdKVzg3RUR0aEZPT0swcGJMR2Y4Qm5PMXJMR3RpWk5WQzlSUQ?oc=5)
+
+---
+
+### [Cerebral Toxoplasmosis As the Initial Presentation of Advanced HIV Infection in an Elderly Patient: A Case Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">toxoplasmosis</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5)
+
+---
+
+### [Worcesteria: Victories, work unfinished highlight World AIDS Day event - Worcester Magazine](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVmRocmVXMERISXl5QldrNTVJbUdMSzI3b2FnRjYzWW9Qclgtb003QmFQblVvb3Y0RGhJOVJMM05FVklyWEpzQWs5bmRsdG9ZSDJaMWVhWmpTdWJhelR5X3RDY3UxVThNeGFnNXFEeFBsemxuUENLVlZxTTJic0ZWV1dfUEl3UG9hbVpvVmxaWjhPVXpIdWVrU2hqN01NZ1ZLN2xuSzNleWNiN0h3UjBiTGd0Y1pwRklKWExJOUFEZVdwUUFTNlBvOXcwZ3ZEdVdKZXFpRWhMdDRfVWN3VWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Worcester Magazine](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVmRocmVXMERISXl5QldrNTVJbUdMSzI3b2FnRjYzWW9Qclgtb003QmFQblVvb3Y0RGhJOVJMM05FVklyWEpzQWs5bmRsdG9ZSDJaMWVhWmpTdWJhelR5X3RDY3UxVThNeGFnNXFEeFBsemxuUENLVlZxTTJic0ZWV1dfUEl3UG9hbVpvVmxaWjhPVXpIdWVrU2hqN01NZ1ZLN2xuSzNleWNiN0h3UjBiTGd0Y1pwRklKWExJOUFEZVdwUUFTNlBvOXcwZ3ZEdVdKZXFpRWhMdDRfVWN3VWc?oc=5)
 
 ---
 

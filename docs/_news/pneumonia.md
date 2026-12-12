@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 13 articles, 4 related drugs."
+description: "Health news about pneumonia. 14 articles, 4 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
+<strong>pneumonia</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Meet the magician behind one of the world’s lowest-priced pneumonia vaccines](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGZyakFCZE5XLUFLazdJTEUyT3pGbXNHZTI5WkJ2d0gtTk5JdDg5bDlrbzF4N1U1SVRRRjFOUGtWZGJFbkJ6b2FhdEdpUldvVHdha1kxdW90d1FXdzl1N0FCTTFkb0c4QzJBZDFKM1RYOVp1TVZrTDFwZF9XVUk5eC1LcU5ZOHNXem5ET1g0cTE?oc=5)
 
@@ -95,6 +95,14 @@ Source: [Avian Flu Diary](https://news.google.com/rss/articles/CBMihgFBVV95cUxPb
 2026-12-10
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0NTTmxhcG0wSURuZUdtVV93NURPd295Q3lhdkszTHJSLUZYR0xhRFUtd3FLQjFTUVg0QXpUaUVXS0RTeGJ4WFEzazlOVWsxbnVmN0l4MmMzcWxmLVNWZWdwTXBQWWNLMUFqWFBJMkZ0VHRidndxZkxhWXoyaUJCeUx2cE5neU1TSE1SUnpmREFkZw?oc=5)
+
+---
+
+### [Protect yourself against pneumonia - Antelope Valley Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEppR2I4TlpLZ1ppMlVmLV9GeTR3VllEdFh2N284d0FLMnY3X3U4THBPVUlHTnk1OUhSTVFfb01najctRGxTQloxeUxDZnQ1X2V2d3lSUkFISjFFbDNTWDVvRzI1QWFoV2dsT21HWHhaOWJjSl85T2g2QXVHVkxXeFBWaDR0bjV4WlFFV2VVSkpZNWxHcXhQd3ZUVVNsV3hTUngyRVhrWnRhUEdsQnFBMU56WXExM0hnRjZndw?oc=5)
+
+2026-12-08
+
+Source: [Antelope Valley Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEppR2I4TlpLZ1ppMlVmLV9GeTR3VllEdFh2N284d0FLMnY3X3U4THBPVUlHTnk1OUhSTVFfb01najctRGxTQloxeUxDZnQ1X2V2d3lSUkFISjFFbDNTWDVvRzI1QWFoV2dsT21HWHhaOWJjSl85T2g2QXVHVkxXeFBWaDR0bjV4WlFFV2VVSkpZNWxHcXhQd3ZUVVNsV3hTUngyRVhrWnRhUEdsQnFBMU56WXExM0hnRjZndw?oc=5)
 
 ---
 

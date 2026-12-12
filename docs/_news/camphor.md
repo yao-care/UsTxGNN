@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+---
 
 ### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+---
+
+### [Girl, 13, with Tourette's 'put in isolation' at school over racist tic](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Metro.co.uk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxNanZUYVFqWkpaRUhKOGEzbWhWRHhVUjhEQ29VbXlvcTREVTkwUUFWTEx1UUtBNHVLblNDNVo5X0R2Q1VadDByQlc5Z3FVN0lTN1E1VzRpMms5WGNUWGVWbElRVFdvTWRjeWUwWFowVWI4azRkOVFNemVGdHhncm5LSTNwSUZBb3M?oc=5)
 
 ---
 
@@ -170,16 +190,6 @@ Source: [People.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTE
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [LiveWire Calgary](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5)
-
----
-
-### [Trying Tourette's device tested by Lewis Capaldi was the best day of my life](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uS3Q5eUtVR2pFMUVaUE90ZGdmc0YyTzZoQkNfM0ttX1BUTlY4WjNpRUpjX2tZa1c2bExTcWdTRlYxc2ZGUzVmSXBFd1VqMUpwUWk0V3phX0F3VUU?oc=5)
-
-2026-11-12 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uS3Q5eUtVR2pFMUVaUE90ZGdmc0YyTzZoQkNfM0ttX1BUTlY4WjNpRUpjX2tZa1c2bExTcWdTRlYxc2ZGUzVmSXBFd1VqMUpwUWk0V3phX0F3VUU?oc=5)
 
 ---
 

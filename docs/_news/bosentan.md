@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Bosentan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Bosentan?">
-<strong>Bosentan</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
+<strong>Bosentan</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
@@ -359,16 +359,6 @@ Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qNnNTYV
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcVh6Y3kycnlfMjVKOUtKX3ZkVVRkejU3czJkUUxhMDBJcVBXemZqbkhTdzZLdGRMN2tWV3Nyb21GWkdvcnBEeGx2d2JqcXpPd2NLdmZrZXdrUXFWSFpVRDhQYXpVSm9QWnhWYlJzV1lpeWdyZVd4QmpTREc?oc=5)
-
----
-
-### [New weight-loss drug wipes out chronic knee pain in some patients, researchers say - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkJSQlJhZVhsX3Flbm1oVkpqQTV6aXJEbEZ4ejNmVDQyaWpwYm85RkRWaUh0ZWh2UW85dDBOeXhvRG1lWTIyQnBjSVNfVVVhX0ozeW5ONzVoQ1VxUDE3dDFMYUJlRHRMRTE5am5BRDRjUXVqcXVHeEtUd2pFY3pEeWM0emN1ak1aQlVENDdEbHRXLUJ0bUh0ODRMVFXSAaIBQVVfeXFMT3pUVm5tSkNvemRKcFBpaWpFNmdBWmhySVZhbUNTdktCbGR3VUg4bVFQTlBOODkwYXpXN2lwYV9YX29KSG9LWFRaYlMzMmV1V2xsVlR4bTNOd25yUDBWVUJITXpOMGk5TXdKWE4wMEkyZTlOMWVTTHlkc0UybEhlR3FZbkJNRXI2dHc1QWgyU1JCVHRNU0IwRTBTdlJOenNaZ1Z3?oc=5)
-
-2026-11-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkJSQlJhZVhsX3Flbm1oVkpqQTV6aXJEbEZ4ejNmVDQyaWpwYm85RkRWaUh0ZWh2UW85dDBOeXhvRG1lWTIyQnBjSVNfVVVhX0ozeW5ONzVoQ1VxUDE3dDFMYUJlRHRMRTE5am5BRDRjUXVqcXVHeEtUd2pFY3pEeWM0emN1ak1aQlVENDdEbHRXLUJ0bUh0ODRMVFXSAaIBQVVfeXFMT3pUVm5tSkNvemRKcFBpaWpFNmdBWmhySVZhbUNTdktCbGR3VUg4bVFQTlBOODkwYXpXN2lwYV9YX29KSG9LWFRaYlMzMmV1V2xsVlR4bTNOd25yUDBWVUJITXpOMGk5TXdKWE4wMEkyZTlOMWVTTHlkc0UybEhlR3FZbkJNRXI2dHc1QWgyU1JCVHRNU0IwRTBTdlJOenNaZ1Z3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procainamide. 10 predicted indications."
 permalink: /news/procainamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Procainamide News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Procainamide with the latest
 </div>
 
 ## Related News (18)
+
+### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
+
+---
+
+### [Girl, 13, with Tourette's 'put in isolation' at school over racist tic](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Metro.co.uk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxNanZUYVFqWkpaRUhKOGEzbWhWRHhVUjhEQ29VbXlvcTREVTkwUUFWTEx1UUtBNHVLblNDNVo5X0R2Q1VadDByQlc5Z3FVN0lTN1E1VzRpMms5WGNUWGVWbElRVFdvTWRjeWUwWFowVWI4azRkOVFNemVGdHhncm5LSTNwSUZBb3M?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
 
@@ -201,26 +221,6 @@ Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdWVx
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGlSUEZzRTc1TTc3ZmF5NDVZb0tNTlE4QWd3a2pvVGhJaDYtblZwM1lkT1ZtdUtfV25SUk10Ri1HQ05wblpkTlVGMXBTajAtM09NbG1LYmVXd21pTUt2QWY3enJqNVZFeVl4SnJOZU5rRVpQM1BNWVZZcXotRS1TVVliV3ZkVkUyQU1NUDB6N2ZqeFRsTk1fNWdiVGZCR0Yw?oc=5)
-
----
-
-### [Trying Tourette's device tested by Lewis Capaldi was the best day of my life](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uS3Q5eUtVR2pFMUVaUE90ZGdmc0YyTzZoQkNfM0ttX1BUTlY4WjNpRUpjX2tZa1c2bExTcWdTRlYxc2ZGUzVmSXBFd1VqMUpwUWk0V3phX0F3VUU?oc=5)
-
-2026-11-12 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uS3Q5eUtVR2pFMUVaUE90ZGdmc0YyTzZoQkNfM0ttX1BUTlY4WjNpRUpjX2tZa1c2bExTcWdTRlYxc2ZGUzVmSXBFd1VqMUpwUWk0V3phX0F3VUU?oc=5)
-
----
-
-### [New weight-loss drug wipes out chronic knee pain in some patients, researchers say - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkJSQlJhZVhsX3Flbm1oVkpqQTV6aXJEbEZ4ejNmVDQyaWpwYm85RkRWaUh0ZWh2UW85dDBOeXhvRG1lWTIyQnBjSVNfVVVhX0ozeW5ONzVoQ1VxUDE3dDFMYUJlRHRMRTE5am5BRDRjUXVqcXVHeEtUd2pFY3pEeWM0emN1ak1aQlVENDdEbHRXLUJ0bUh0ODRMVFXSAaIBQVVfeXFMT3pUVm5tSkNvemRKcFBpaWpFNmdBWmhySVZhbUNTdktCbGR3VUg4bVFQTlBOODkwYXpXN2lwYV9YX29KSG9LWFRaYlMzMmV1V2xsVlR4bTNOd25yUDBWVUJITXpOMGk5TXdKWE4wMEkyZTlOMWVTTHlkc0UybEhlR3FZbkJNRXI2dHc1QWgyU1JCVHRNU0IwRTBTdlJOenNaZ1Z3?oc=5)
-
-2026-11-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkJSQlJhZVhsX3Flbm1oVkpqQTV6aXJEbEZ4ejNmVDQyaWpwYm85RkRWaUh0ZWh2UW85dDBOeXhvRG1lWTIyQnBjSVNfVVVhX0ozeW5ONzVoQ1VxUDE3dDFMYUJlRHRMRTE5am5BRDRjUXVqcXVHeEtUd2pFY3pEeWM0emN1ak1aQlVENDdEbHRXLUJ0bUh0ODRMVFXSAaIBQVVfeXFMT3pUVm5tSkNvemRKcFBpaWpFNmdBWmhySVZhbUNTdktCbGR3VUg4bVFQTlBOODkwYXpXN2lwYV9YX29KSG9LWFRaYlMzMmV1V2xsVlR4bTNOd25yUDBWVUJITXpOMGk5TXdKWE4wMEkyZTlOMWVTTHlkc0UybEhlR3FZbkJNRXI2dHc1QWgyU1JCVHRNU0IwRTBTdlJOenNaZ1Z3?oc=5)
 
 ---
 

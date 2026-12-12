@@ -3,9 +3,9 @@ layout: default
 title: "eczema (atopic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eczema (atopic dermatitis). 12 articles, 1 related drugs."
+description: "Health news about eczema (atopic dermatitis). 13 articles, 1 related drugs."
 permalink: /news/atopic-dermatitis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # eczema (atopic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about eczema (atopic dermatitis)?">
-<strong>eczema (atopic dermatitis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>eczema (atopic dermatitis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “eczema” and lists th
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis | Science - The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
 
 2026-12-10
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0NqWXY5SS1DQko3ejhPZnV6SldNM0pqZW1nWDRmc0NCVmQ2RHRkNjNtX282Zm1RdEwwbEJ5b2piWFpVQU5EWnZjMGNmYU83UkVyWWxKT2RCTklWdmJnVmY4RTdUT000UU5jSmU2TTd6N1l5clVYTmZfbnR4aTFweXZqUGZiSWJwRDlzd19HOUJWVzU5S3lQWmhPZkV1ZmVpZTBjRGdWRVAxN0NsVWNjSGhOc3JWUQ?oc=5)
+
+---
+
+### [Scientists discover hidden skin structures causing recurring eczema flare-ups](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
+
+2026-12-10
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
 
 ---
 

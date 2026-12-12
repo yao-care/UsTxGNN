@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease. 5 articles, 4 related drugs."
+description: "Health news about cardiovascular disease. 6 articles, 4 related drugs."
 permalink: /news/cardiovascular-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # cardiovascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease?">
-<strong>cardiovascular disease</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
+<strong>cardiovascular disease</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0lYQXV3WUkyZnBhemp6MGZiYzhiYVJMVm1GbWlTSkl0WExtaHl1cjlLSnZlZ2VMMnRmOW10TUUwb2dnaktSeTFDT3ZnX2R3NHFxcmxla084MGZZRmtzcHhBREdXSFNVOUIzc0ItUWpoTVBERGtXb0d2djBoSFA5T2VESklzRHpuX3JveVNobk9VSzdJOThwYU12Vm9NbklRNjYyRV8yREJHTXJQc2dyQkpZUQ?oc=5)
 
@@ -45,6 +45,14 @@ Source: [professional.heart.org](https://news.google.com/rss/articles/CBMiswFBVV
 2026-12-10
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)
+
+---
+
+### [Statins for Primary Cardiovascular Disease Prevention in Men](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
+
+2026-12-09
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
 
 ---
 

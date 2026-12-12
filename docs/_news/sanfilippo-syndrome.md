@@ -3,9 +3,9 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 7 articles, 3 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 13 articles, 3 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Sanfilippo (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (7)
+## Related News (13)
+
+### [Denali Therapeutics stock clears primary endpoint in Sanfilippo trial](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGdFd29ibVl6TlFQazRYVE1RVV9rNjBGbi1vNXBtejRDdEs2SDdCbzBWUTNjZzkwUm9yMW1rdG9XNTNvZVl1V2hnUU44anNfT0IwWkxnWWRsN1JWWlJJNmxqM2MzQ3RSY28ycWFLUWRqUjFBeGFFbl96UkJPcnRGOXo1U3ZDc1NKam5ScVd4MlI5R3pmUUROcGhYVkpXNHRHWlpuMHdQeE9CTU5oX1ZOVU5sdDZjSk9Qc1BFZTVRS083NnZYVkJWZnl4bnQ?oc=5)
+
+2026-12-11
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGdFd29ibVl6TlFQazRYVE1RVV9rNjBGbi1vNXBtejRDdEs2SDdCbzBWUTNjZzkwUm9yMW1rdG9XNTNvZVl1V2hnUU44anNfT0IwWkxnWWRsN1JWWlJJNmxqM2MzQ3RSY28ycWFLUWRqUjFBeGFFbl96UkJPcnRGOXo1U3ZDc1NKam5ScVd4MlI5R3pmUUROcGhYVkpXNHRHWlpuMHdQeE9CTU5oX1ZOVU5sdDZjSk9Qc1BFZTVRS083NnZYVkJWZnl4bnQ?oc=5)
+
+---
+
+### [Growth in the Sanfilippo Syndrome Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjNjWWFsNTNNNFZEVkgyTmQtYllHMmZqOXhNS08tbWtlNFhSRmZSVm5mY1hCUHkzU3JwR2RISFFQLWc4Wkt6Q2pYZGRCVC0xTnZpUWhsZE9YVU9xWllTSmFxekJBWGo5akgtcy13ckNvSi1scTh1eHBYUDBubVRSTzJnWkxUZWg1UHZndWtld3VaNEFSamk4NA?oc=5)
+
+---
+
+### [Zafinofusp Alfa Meets Primary Biomarker End Point in Phase 1/2 Study for Sanfilippo Syndrome Type A](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
+
+2026-12-09
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDNCZzhpVU1YX0ZBTmgxdnRwdDVGM3hVY3FybGdKV25xVFJkY180MUhWZEZqTnRYUGVldlY1RDJPR1ROUUhBTkI4ZTB4U1dQMS1IeU5HNGdjNU9NRFRvMFVNak5JQWxpNFhhaVNNTVh0RktsX0pDYzZPdElySnE1RE9sYUZ4VWhVR2s5QXoySFA5Z3NkbnpnejM1bDBlZ3d1a0JuYTRTREFvSEFkeGwwOTFudHlDUWktV0U5RGhnbkRINGxZT2c?oc=5)
+
+---
+
+### [DNLI's Sanfilippo Syndrome Drug Meets Primary Goal in Phase I/II Study - Yahoo Finance](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXROTFNIcld0bjhNOGVOUWVhMDJhV2R0VGkySTJacEdUazVKOWh1RFZMUF9yYmRpODVXSk13amx0b2c5WFpmajJDRGQxckFtUDNHc2Ntakxpb2FkR3EwZUZwRXRtLWdlSHpMR3hzbWlYLTdEQXZjVG9JMk9NZ0ZtdHZSV29ZLTYxYVE?oc=5)
+
+2026-12-08
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXROTFNIcld0bjhNOGVOUWVhMDJhV2R0VGkySTJacEdUazVKOWh1RFZMUF9yYmRpODVXSk13amx0b2c5WFpmajJDRGQxckFtUDNHc2Ntakxpb2FkR3EwZUZwRXRtLWdlSHpMR3hzbWlYLTdEQXZjVG9JMk9NZ0ZtdHZSV29ZLTYxYVE?oc=5)
+
+---
+
+### [Denali cues up 2027 filing for Sanfilippo type A therapy](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk1Xei1uTVZtNkRqMXBrMk1TblhlTHFpMS13U3dZejdkSWFKMEg5VWk0enpGQWk1djhrRzNFY05yZFJDczg5cHdFeHFralJPR0F6V0dTOW1jZUd5N1pCSEZOb1N6Y0VreGRocnZBdm55LUx5ZnVBR2l0aUg1ci0xRW5DZw?oc=5)
+
+2026-12-08
+
+Source: [pharmaphorum](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk1Xei1uTVZtNkRqMXBrMk1TblhlTHFpMS13U3dZejdkSWFKMEg5VWk0enpGQWk1djhrRzNFY05yZFJDczg5cHdFeHFralJPR0F6V0dTOW1jZUd5N1pCSEZOb1N6Y0VreGRocnZBdm55LUx5ZnVBR2l0aUg1ci0xRW5DZw?oc=5)
+
+---
+
+### [Denali eyes 2027 filing for Sanfilippo drug after pivotal readout - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+2026-12-07
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VVW5PYU5EVlhjdGtvcDVYMlJ0TjYtU29VcEdSWlk5S2lRelVHdnhtb3hObE13Y0gtVUltdWFjZE5ndDhnYmhadHFacXoyVkxTTTE4?oc=5)
+
+---
 
 ### [John B Sanfilippo & Son (JBSS)'s True Worth: A Complete Analysis of Its Market Value](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTh6c1lDem80LWNpeFZRc09sbDg1ajJkelZQS0UwVUxjTkRxVmR1Zzk4S3hpWmM5czhKdDVsZWRYS1FNbC1adHVPSzdTb1FfNVF3bnF1NVBhNGh4eDE1NUkxeWEzNllPSkNWRWx0Zm4zQ3l3NUFPdVNtOTZhOEVrbEt0ZVVEZW41WTYtQmZLOEhFNjFjVk9VQTN3cVZpRkt1ZVZPTFlJVWlnYjJOVlc3MC11OWpQRERW?oc=5)
 

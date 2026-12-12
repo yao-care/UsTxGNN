@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>46 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>47 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Weekly US Influenza Surveillance Report: Key Updates for Week 48, ending December 5, 2026 - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE04N0RaVFkybkVzNDJDbVl2UzAwcTF5Q0NqZndBVEg3aG9lWTd5TkhSUjZ6d3NJVUJEcTJHZmE5VmRnem9WdWdQTWY0aFdKUUZySHFNSUNxa0pZV3FJeDNTX2NpUHY0WmN3b2c?oc=5)
+
+2026-12-11 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE04N0RaVFkybkVzNDJDbVl2UzAwcTF5Q0NqZndBVEg3aG9lWTd5TkhSUjZ6d3NJVUJEcTJHZmE5VmRnem9WdWdQTWY0aFdKUUZySHFNSUNxa0pZV3FJeDNTX2NpUHY0WmN3b2c?oc=5)
+
+---
 
 ### [Michigan flu activity jumps from low to high in just 14 days on CDC dashboard - WXYZ Channel 7](https://news.google.com/rss/articles/CBMipgFBVV95cUxNODRBMTc4a0dVQWVSUlhwYkktNzhVclJ0UWVFVzJIZHJQWElta0s4NUplRWxVYWFVRWdrZjh1bGdIeUx1UV9qMV9JZDZqXzg1MGNEX0tuTUY3T3AyNk1EYlhZU2R2SFU5QTFjQXlfZWhfcjdpTkFaNjA3ZkNOS1lUZGNuMTkwQ0VPcjZQa1NRSDZ5VzZLUHVtYWhkOEdSVnhKaUJpU1dn?oc=5)
 

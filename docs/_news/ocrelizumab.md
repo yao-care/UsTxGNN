@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Drivers of the Relapsing-Remitting Multiple Sclerosis Market:](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">relapsing-remitting multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+---
 
 ### [Brain Cells Turn Against Myelin in MS, and It’s Reversible - Neuroscience News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFppNlVkX0JVby04Y1l3TDRnb09KSG9uNmhzN3ZfdzJlZlAzUTJyZ3o2WnVWZnEwcldPNnVrSC1nWmdkRkV3X25ITjdEeFI2VlNNNldwSXJJa0tnLXE3OUk2MmRFUzBqX3lSek5jcGtTUGhHdVNxanJTMGhPaUIzWG1hT3l6bWtSemc?oc=5)
 
@@ -66,6 +76,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tV05KcEN4RF
 <span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVJwUFYzWUJFY1p0TmE5TEpLazJscE02azRBNW5iM3c1anpxY2NtczRjTHl4SlVYR2JMbC1Pd19tT3BBZXBZMDZCWlg0UHhZTlB2X1NONURkYTA2OHhhSU9lVmNrWEVTbWZmNURPY0lPYXVaNXFrcGZtSjU3aGFLekZsbFRvdjIzT0lnd05B?oc=5)
+
+---
+
+### [FDA grants first marketing authorization for neurofilament light chain blood test to Siemens Healthineers for use in multiple sclerosis](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGpzUnZPVWhZczd0NGl6ZHZjVkhDUGR0TXRGQVJPa3FUd0FyOEMwcVJjVDJiVnBfRkhxVHVWSGhqLV9LRUFhUjJKZWp4bno1S0dWbjV1bVRFdS0tWFBzOWxucEY0dTU4NzNXZDhhYXJoM19WZlhEcUNtZEVka3d6OFRNTkVtc3RSaWdPSWlkRjF4S0RPbmNUQTFORmtIM2JOUjYweHFMS0hqWnlGY1NyWXVoOU0yMDRXSHpWVkV6dkJ6bGdJc1NaMDFmTjJaa3EzZ3dhdFNQQ29ZZHhKbDMxRVRuWkFGQ0tFckw2MU9PMXlHLWlOVVlUOXBwOXZ6OVEtLW0ydW80YWFxaHJkNS1haQ?oc=5)
 
 ---
 

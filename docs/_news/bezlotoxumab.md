@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bezlotoxumab. 10 predicted indications."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-12
 ---
 
 # Bezlotoxumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <li>salpingitis isthmica nodosa</li>
 <li>disease of uterine broad ligament</li>
 <li>lumbar spinal stenosis</li>
-<li>abdominal ectopic pregnancy</li>
+<li class="indication-matched">abdominal ectopic pregnancy<span class="indication-tag">📰 abdominal ectopic pregnancy</span></li>
 <li>celiac trunk compression syndrome</li>
 <li>abdominal cystic lymphangioma</li>
 <li>pelvic varices</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ectopic pregnancy</span> <span class="news-indication-tag">abdominal ectopic pregnancy</span>
+
+<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5); “abdominal ectopic pregnancy” → predicted indication “abdominal ectopic pregnancy” (L5)</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
+
+---
 
 ### [The Ectopic Pregnancy Market is projected to expand at a 5.5% CAGR, reaching a value of $11.31 billion by 2030. - EIN Presswire](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWktRQVpaQTJ3NmNHa3FJWkFVS21WTmxKMHAyZEVvMVVjclh4MmFFbXhQU25QdlpxeTR4dFRibmxwOGYtakNIa1ZpLVBWSjJYUXJNSVJwVUlTWl9IQkZkWlBwTWRNVTBWa216Z2dIcldVbG9MbG5sS1NKdFUyR1g2aFZ4bVhSMkVOVmN6ZXJKSVl5WHdYSm5kdkhrNDlXUjRqTjBSU1lyR1V4UWZVM3IyM2FTTm80QjFpTHdYLVdST2FGd2xxOU1JcTVuaUtNYVJjaV9LZkIyeWMyS3NNVTVwMzdiN2J2bGVFdlE?oc=5)
 

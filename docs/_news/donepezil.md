@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Donepezil News
@@ -102,6 +102,16 @@ Source: [StudyFinds](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QcUZoeU
 
 ---
 
+### [Five minutes of vigorous activity a day linked to 50% lower risk of dementia - The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngyV0ozWExtZ2UyMlZyVGNBNkRUTVFNd3VKNnBBOTR5Yi1ab3k4MWE3TXpvblpuaWh6SlE3NWNYdVk2UXMyTEpidGRnYnlLLU40eHMzbDlodXlKR19YbU8yblAzVHc0MVNNV3Rhdi1XLV84TUxUT1Vqdl9nX1RBZmN1STBTdDhDNVlBYkMyLXljeTdycUdxU3FR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngyV0ozWExtZ2UyMlZyVGNBNkRUTVFNd3VKNnBBOTR5Yi1ab3k4MWE3TXpvblpuaWh6SlE3NWNYdVk2UXMyTEpidGRnYnlLLU40eHMzbDlodXlKR19YbU8yblAzVHc0MVNNV3Rhdi1XLV84TUxUT1Vqdl9nX1RBZmN1STBTdDhDNVlBYkMyLXljeTdycUdxU3FR?oc=5)
+
+---
+
 ### [Label-free imaging uncovers biological steps linking HSV-1 to neurodegeneration](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWI3eDVqbkg5dTVFZlJVSENXaE1mMFd4QTNxU3BXRlNBNmg1X21Yamg4TUtNWF83Z1FLZlhaamJkODFUdDQ4V2ZkQjl0ZW56b1RzLUhKSHNNZlVNWFRCWkcyUTh4RjlBQmUyNTlmSlRFZnRsa0JYWDdzc0VUZ1FGSVZwMHBUTmxTNWRVRlMzTHhJQ3JkUmhKQjB6cXYxcjZTa3dPejZZcUZIS3BGNzhZVTVwZ2RTNWdYNDk4QjQ1NmRWX2FiYXc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">Alzheimer's</span>
@@ -129,6 +139,16 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2Z
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [EatingWell](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
+
+---
+
+### [Five health conditions may be mistaken for old age - or Alzheimer's - The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNESU5xd0I1dG9QWURrVkdaQ0tFRXAxX0twdXJJS3BzanR4SzVLemdveU5uNFF2eUI2X2RaVndZaXBoUzFfNU5JQ29kd25nVF95dGJJYkhGNS1ENnRQZE5HVF9nSmE4aWQ0QlUwYlpFaVptTmZUZlBZR3VjcE9seE42dmdnS2dTUFZVWTNza9IBlAFBVV95cUxNNGx2dmExaE4tTl9pRlZjT05LYjZWZ1ZqcndxUlJ1MTFUVUtCOWhGOE5YT3NUYjhuMWRCN0hSVEZjWldzTkYtX1pBdnZEWjNoSlRYUEU0TnA0bFh1ZjBWMWRHaHFCQkg4VGxUV3Fqc0NhLU03QWtST1kwUkdlbDk4ckVCTVdWSW1rRE5BLWRFM0l1ekpY?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNESU5xd0I1dG9QWURrVkdaQ0tFRXAxX0twdXJJS3BzanR4SzVLemdveU5uNFF2eUI2X2RaVndZaXBoUzFfNU5JQ29kd25nVF95dGJJYkhGNS1ENnRQZE5HVF9nSmE4aWQ0QlUwYlpFaVptTmZUZlBZR3VjcE9seE42dmdnS2dTUFZVWTNza9IBlAFBVV95cUxNNGx2dmExaE4tTl9pRlZjT05LYjZWZ1ZqcndxUlJ1MTFUVUtCOWhGOE5YT3NUYjhuMWRCN0hSVEZjWldzTkYtX1pBdnZEWjNoSlRYUEU0TnA0bFh1ZjBWMWRHaHFCQkg4VGxUV3Fqc0NhLU03QWtST1kwUkdlbDk4ckVCTVdWSW1rRE5BLWRFM0l1ekpY?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdkJf
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcE1IUFZOc2pYUmw5akpJQmwtZ1VVa2VxNjRjNm56eTZUZXQ5aUEyVTMxalBXMVJyazd6dXNia0NmLVRwMm8teTltXzlhSEUyVVQyNWtvaGF4OW5mODNVMF9wQU1FZi1yWWM2RkpaLXFXVktVQzNFaFRKR2RJNkdUTjloRklTc2gwMDMxLWpELV9HX3Yz?oc=5)
-
----
-
-### [Scientists Sent Miniature Human Brains Into Space to Study Alzheimer's](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFhsbGpTNjRVWjVxbkROX3habmZQX2syWHMwSDA5NkZ6TThjNllXRGFNZ3lDa3F4Tjd5anQ4NW1fSjJWTm9aVi1DQWpQcmF0dTI4dlpBbWVFam8yWEFwVWd5NjA3cmJnT1JxVG1uS2NXNWhPR1g0eG52OEtfakRtaml2ZjUtMU5rdDNMdnljT3VhUVktRXNCdXpZaDh4bkFaaUNRZGs3TFR3T1kxM0pieFJXbGVjaHJWeHVaRg?oc=5)
-
-2026-11-25 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFhsbGpTNjRVWjVxbkROX3habmZQX2syWHMwSDA5NkZ6TThjNllXRGFNZ3lDa3F4Tjd5anQ4NW1fSjJWTm9aVi1DQWpQcmF0dTI4dlpBbWVFam8yWEFwVWd5NjA3cmJnT1JxVG1uS2NXNWhPR1g0eG52OEtfakRtaml2ZjUtMU5rdDNMdnljT3VhUVktRXNCdXpZaDh4bkFaaUNRZGs3TFR3T1kxM0pieFJXbGVjaHJWeHVaRg?oc=5)
-
----
-
-### [Alzheimer’s drug targets tau protein in promising clinical trial - The Conversation](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnIyTVVocXZLWXZEREJoU0pQbXlKUjBvOXM3OU5zTDM3RkFBWXZockRFVU9MVlNoXzBBdDZpR3RQZUhxYVlvckllUEUxM3E3aVBOOVRMVm1PaW03TXdyRnJEX09ucXQ4WGJMZm1Ia3QxWktfWFZIQm9CenZkaHM4enAtTk92c1A2VVoxWkUtRWxReXd0WjdNX25JenZYQjg?oc=5)
-
-2026-11-25 <span class="news-indication-tag">cognitive decline</span>
-
-<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnIyTVVocXZLWXZEREJoU0pQbXlKUjBvOXM3OU5zTDM3RkFBWXZockRFVU9MVlNoXzBBdDZpR3RQZUhxYVlvckllUEUxM3E3aVBOOVRMVm1PaW03TXdyRnJEX09ucXQ4WGJMZm1Ia3QxWktfWFZIQm9CenZkaHM4enAtTk92c1A2VVoxWkUtRWxReXd0WjdNX25JenZYQjg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pralatrexate. 10 predicted indications."
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Pralatrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Pralatrexate?">
-<strong>Pralatrexate</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Pralatrexate</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <p><a href="{{ '/drugs/pralatrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Drivers of the Relapsing-Remitting Multiple Sclerosis Market:](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">relapsing-remitting multiple sclerosis</span>
+
+<span class="news-basis">Link: “relapsing-remitting multiple sclerosis” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+---
 
 ### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
 
@@ -101,6 +111,16 @@ Source: [citybiz](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWJMa2dFb
 <span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
 
 Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG5CVGVnTEN6TVRLWmtYZnljNnA1ZVJBYV91MVhNZWR1b3hqU0QtdVBIbENpUHlud0R4NUdqVHJyLThYemlOakxGVUI5VEM3ZlRUZEpDNzFsTEYxV1JDcC1GUWh6emZFMlFQb2xEM2p5MFMzWHN5czJkang3ai1mRHRFT2ZYNmdqZXdJRVQwYlduUnNpbGZRY2RBRnotNDhyakQ3S2JrWmlGUQ?oc=5)
+
+---
+
+### [Annual Rituximab Matches 6-Monthly Dosing in RRMS](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
+
+2026-12-08 <span class="news-indication-tag">RRMS</span>
+
+<span class="news-basis">Link: “RRMS” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
 
 ---
 

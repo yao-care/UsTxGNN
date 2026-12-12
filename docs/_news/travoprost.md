@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (43)
+
+### [Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making - مكتب أبوظبي الإعلامي](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYlFobDFWd2RKQmRtSWJ0d0owTEZjS3NwWUItWHhlUXZBRURmNkNSMWJ5cnZvWU50LWRWU3kxcUd3eVEyTmFLbHBYX1BNZXVVTDJlLVlMX216bmR5Wm51NHNQWGhnRjJPV3J5Z0tVbXVMOXBMVEdaV3g4SU16SmdsSmg3ZXVqOE1jdjZZbmFHdHBuVDZlZ3E1U0tReHg5cHVxbXFfYUVwclpwOEdjS3FDWVEtOUUwX3R2V2ZnYUpHbDQtaExhcVBpVkdScXVNcXAwU0FNT3AxMGViYnp4cnBxZ3FYU0hmYm50SWFHa2RSWTVMYk5qNVdZNGZEN2I1TlpKblhxaGxvQnRnMnZZc1VEX04tVzNxOGc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [مكتب أبوظبي الإعلامي](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYlFobDFWd2RKQmRtSWJ0d0owTEZjS3NwWUItWHhlUXZBRURmNkNSMWJ5cnZvWU50LWRWU3kxcUd3eVEyTmFLbHBYX1BNZXVVTDJlLVlMX216bmR5Wm51NHNQWGhnRjJPV3J5Z0tVbXVMOXBMVEdaV3g4SU16SmdsSmg3ZXVqOE1jdjZZbmFHdHBuVDZlZ3E1U0tReHg5cHVxbXFfYUVwclpwOEdjS3FDWVEtOUUwX3R2V2ZnYUpHbDQtaExhcVBpVkdScXVNcXAwU0FNT3AxMGViYnp4cnBxZ3FYU0hmYm50SWFHa2RSWTVMYk5qNVdZNGZEN2I1TlpKblhxaGxvQnRnMnZZc1VEX04tVzNxOGc?oc=5)
+
+---
+
+### [Community Corner: Broadway actor Michael James Scott returns as host of SCAD’s Holiday Spectacular](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzRMWmxUTmJXQm9CTW1SdUZLLTMzNkpxak9tSVZDbGYzZmJCN3NXWGFDbmJrblNJQWdsamZmZUZtc1ZjTFlOWFZUY0xsRUNfaGg1WkFMTXVMdC1tb0tNWmFTMk0yay12VEdfRUIyOW9ORE5vRGpuZERjTm5ydGRUbWJ2WXNJQ3NfcEhWa0dQVlp1X0VSQ0x0dkN4MEhrUlA3R042elRhYmlUenE2Ull2anBDYnVQbg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzRMWmxUTmJXQm9CTW1SdUZLLTMzNkpxak9tSVZDbGYzZmJCN3NXWGFDbmJrblNJQWdsamZmZUZtc1ZjTFlOWFZUY0xsRUNfaGg1WkFMTXVMdC1tb0tNWmFTMk0yay12VEdfRUIyOW9ORE5vRGpuZERjTm5ydGRUbWJ2WXNJQ3NfcEhWa0dQVlp1X0VSQ0x0dkN4MEhrUlA3R042elRhYmlUenE2Ull2anBDYnVQbg?oc=5)
+
+---
 
 ### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-12
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [BioMarin's POMBILITI® (cipaglucosidase alfa-atga) + OPFOLDA® (miglustat) Receive U.S. Food and Drug Administration Approval to Expand Treatment to Adolescents 12 Years of Age and Older With Late-Onset Pompe Disease - PR Newswire](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUpNUHdhRzhZeG5fZkxfTXlITE5BNWVRcVk5enlhamFPdVpHWVQwSEN5bDIzZ0JUUmUxM1lBUy16WlRtVllwUXBfRlJ4NmtJR2dpcTdGaHdCei1tNzNnNnhDX3d6Qnl5SE5ybFBPNE9heURhcFhZb1Vsc1NYYzZ0Z0NqdnR4NElFdEs3MHlOd1Mzbk12YThDRU1INm9yVjd2TGtQSmEzdG5jU1FoTWZTZlJBVG8zY0h0eTBEQTBPNl9iY3hXaVJjSDdWQlJvaUdFNU1OTGpMc19EYWp0OXhuV1FzTmtsX0lvMlVucGl2XzE3S0VGSU11RzlmNFJ6OWhFN1NBLTVFLXd3ek9XZlZyVjFzOV9mdlRKUnJjZTdOZFBsbUdzUjh6U29PV2xOWXF0TGtLQjhmMWJzZUEwYkNWdUlqcHUwMHRXMkwyM29sRHVQaTdic0RfLWR5UVNEUVdJbG40SlVoVzJiNXJZczBIZ29LUFhOYVk?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Miglustat</span> <span class="news-indication-tag">Pompe disease</span>
+
+<span class="news-basis">Link: “miglustat” → the news mentions this drug</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUpNUHdhRzhZeG5fZkxfTXlITE5BNWVRcVk5enlhamFPdVpHWVQwSEN5bDIzZ0JUUmUxM1lBUy16WlRtVllwUXBfRlJ4NmtJR2dpcTdGaHdCei1tNzNnNnhDX3d6Qnl5SE5ybFBPNE9heURhcFhZb1Vsc1NYYzZ0Z0NqdnR4NElFdEs3MHlOd1Mzbk12YThDRU1INm9yVjd2TGtQSmEzdG5jU1FoTWZTZlJBVG8zY0h0eTBEQTBPNl9iY3hXaVJjSDdWQlJvaUdFNU1OTGpMc19EYWp0OXhuV1FzTmtsX0lvMlVucGl2XzE3S0VGSU11RzlmNFJ6OWhFN1NBLTVFLXd3ek9XZlZyVjFzOV9mdlRKUnJjZTdOZFBsbUdzUjh6U29PV2xOWXF0TGtLQjhmMWJzZUEwYkNWdUlqcHUwMHRXMkwyM29sRHVQaTdic0RfLWR5UVNEUVdJbG40SlVoVzJiNXJZczBIZ29LUFhOYVk?oc=5)
+
+---
 
 ### [X-linked Ichthyosis: Cutaneous Manifestations and Diagnostic Considerations](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFpNUHpMaDZ2bFpMT3ZUc0lWODk2RGZpemFkWkxPOU5iYjQyTlJXWU5nUUMxSHFuM1NyRVN3aXdaZVNYWXlWczJMdWczOUdsQzJNWUxoRko4ZEFWUnZoU2RQMmVYM2J3RElNdWJyLVBMMlpkMFFZTWpBYk5iWDRHQUtjVnVUSnAxVUZWY2lLTWJDUC1vb0l5QUNVNnN6ZEZlZnpQQWpuQmlvOHUtUEZhdnJENA?oc=5)
 

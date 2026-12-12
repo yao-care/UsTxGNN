@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "relapsing-remitting multiple sclerosis News"
+title: "RRMS (relapsing-remitting multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about relapsing-remitting multiple sclerosis. 1 articles, 6 related drugs."
+description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 3 articles, 6 related drugs."
 permalink: /news/relapsing-remitting-multiple-sclerosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
-# relapsing-remitting multiple sclerosis News
+# RRMS (relapsing-remitting multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about relapsing-remitting multiple sclerosis?">
-<strong>relapsing-remitting multiple sclerosis</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about RRMS (relapsing-remitting multiple sclerosis)?">
+<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “relapsing-remitting multiple sclerosis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “RRMS” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,7 +35,23 @@ This page brings together the latest health news about “relapsing-remitting mu
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Drivers of the Relapsing-Remitting Multiple Sclerosis Market:](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+---
+
+### [Annual Rituximab Matches 6-Monthly Dosing in RRMS](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
+
+2026-12-08
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHc4cDE0MkpLLXdxYVp5eFRXdGZORUtOUms5a3N0T3pOWG1NQzFQZGQycUxEQkFiX0JRLS10STFFUUVSMWU1Z1hMYmI2ME9fQ2JCblpVYktQT1V2VVJYOTFHRGptVm04cERPdVFFRVJtSUVVa2RaU1BrckFhdm0wREVRMXBQdEI5LTViM05zWW9KOUlzS0xfdkUwNHF1dGp0alZzMWF3Nm5tX0MycjdN?oc=5)
+
+---
 
 ### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 

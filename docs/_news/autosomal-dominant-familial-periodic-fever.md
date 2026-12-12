@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 17 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 27 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (17)
+## Related News (27)
+
+### [Spend $100 to save $20? Holiday shopping traps that cost you more - WCPO 9 News](https://news.google.com/rss/articles/CBMivAFBVV95cUxORWZfSW92MUJQYjdzREhqcHJDVV9LbE45SllYN212ZGZyYTVwVFBQcllReExWWWJENkg1NmIxb1k0eHJFZU80NWNYZlByTlp1dldmSU45Sk1NVEVISVRKekZDVC0xV2dHT19XcldfcFQ3cTc1SUFud2FJRjFSN0dnZkozbFNRaFNfdHF5N3FEWU5tdkpCTVJ1Z0lyazRDTDc1b0ZNX0hlWWNESkplM2Jub2d3ZVhvQ2FQWjZpZw?oc=5)
+
+2026-12-11
+
+Source: [WCPO 9 News](https://news.google.com/rss/articles/CBMivAFBVV95cUxORWZfSW92MUJQYjdzREhqcHJDVV9LbE45SllYN212ZGZyYTVwVFBQcllReExWWWJENkg1NmIxb1k0eHJFZU80NWNYZlByTlp1dldmSU45Sk1NVEVISVRKekZDVC0xV2dHT19XcldfcFQ3cTc1SUFud2FJRjFSN0dnZkozbFNRaFNfdHF5N3FEWU5tdkpCTVJ1Z0lyazRDTDc1b0ZNX0hlWWNESkplM2Jub2d3ZVhvQ2FQWjZpZw?oc=5)
+
+---
+
+### [Camera Traps Estimate Densities of Two Himalayan Bear Species](https://news.google.com/rss/articles/CBMijwFBVV95cUxORXRzbjJmcjdad3dSTktqdG05OTFPNTZQdmJ6VU1YWVc4X3E4bV9NVllqbGZ0QmhQVmdscTBSREtDQnJPbzZmQXphNkxfUGRVc28xc3VXalhmeWlxeWpvLWVoX0lWSGw0WUV6Tjg0dnZLcjBGRlJFdVJjcDdNX2VpTEVMWTJHQkhzdEhrSnl1aw?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxORXRzbjJmcjdad3dSTktqdG05OTFPNTZQdmJ6VU1YWVc4X3E4bV9NVllqbGZ0QmhQVmdscTBSREtDQnJPbzZmQXphNkxfUGRVc28xc3VXalhmeWlxeWpvLWVoX0lWSGw0WUV6Tjg0dnZLcjBGRlJFdVJjcDdNX2VpTEVMWTJHQkhzdEhrSnl1aw?oc=5)
+
+---
+
+### [Trash traps collect more than 70 pounds of litter in waterways flowing into Flint River](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWFNVk1relY3MV9XcHd0QnU2QjV2S2JaV3dxMmU5UV9OTHl6UjN4bjBZR1phMV83YjRpZFpxX0JGUU8zWTdJdWlQckZQaTNPZTZlRVZYRzYybEh1cllkeUVqRlJHbDN3Z0hxWDU0V1BkV1JsSWpyUkN4Z3NkbVR2ZHBCY3lCa0JYQWUzS09heXBlY3pkUnZ6TlhpTzlvWE95bTh2QUF3UHhUSHh6MW5TemJCVWhVM0dTZ1ZNYQ?oc=5)
+
+2026-12-11
+
+Source: [WALB.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWFNVk1relY3MV9XcHd0QnU2QjV2S2JaV3dxMmU5UV9OTHl6UjN4bjBZR1phMV83YjRpZFpxX0JGUU8zWTdJdWlQckZQaTNPZTZlRVZYRzYybEh1cllkeUVqRlJHbDN3Z0hxWDU0V1BkV1JsSWpyUkN4Z3NkbVR2ZHBCY3lCa0JYQWUzS09heXBlY3pkUnZ6TlhpTzlvWE95bTh2QUF3UHhUSHh6MW5TemJCVWhVM0dTZ1ZNYQ?oc=5)
+
+---
+
+### [Washington log truck crash traps car with 1 woman, 4 children inside](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmhudEpQekJGVVZabHpVMDBrU3dzMkRRNnFPZGZwN25BTko3YjBOejQ1ZFZQYTlmN3N1SDEtMzNMb2NpTmpDNFBZeDJUSzJYZHhhdmJSRURhWk1VSkFkR1BKRnVwQlJ2bW1aUC00eFZraFl0MFQ2UTdrVkdDdk1ONno0YlcxSFJWNlhsRXd2eE5XejJYeTBxbG1BOGF1d2xpTXVEOdIBqgFBVV95cUxQM3dRd2ROR0dOemRXbDlKSl9qTmVDRkxzbkJ0dVIzRVp1SWpzOU9QY2NKcDJFdHNxVll3RTNMNDVGTUljYzI0ZnVnWmdLZ28tVDl2LVd6OHpqeEg5d0hIc1d5NkI3SFlMalQ2VUNLa19sMjJaQ2RBVGRXc1BlU3ZFUjdFY2NTQ052dTNuXzRLem9EUmRNeTZib2w3X0pBSHRrNjlYbE9kM0dGZw?oc=5)
+
+2026-12-11
+
+Source: [KOIN.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmhudEpQekJGVVZabHpVMDBrU3dzMkRRNnFPZGZwN25BTko3YjBOejQ1ZFZQYTlmN3N1SDEtMzNMb2NpTmpDNFBZeDJUSzJYZHhhdmJSRURhWk1VSkFkR1BKRnVwQlJ2bW1aUC00eFZraFl0MFQ2UTdrVkdDdk1ONno0YlcxSFJWNlhsRXd2eE5XejJYeTBxbG1BOGF1d2xpTXVEOdIBqgFBVV95cUxQM3dRd2ROR0dOemRXbDlKSl9qTmVDRkxzbkJ0dVIzRVp1SWpzOU9QY2NKcDJFdHNxVll3RTNMNDVGTUljYzI0ZnVnWmdLZ28tVDl2LVd6OHpqeEg5d0hIc1d5NkI3SFlMalQ2VUNLa19sMjJaQ2RBVGRXc1BlU3ZFUjdFY2NTQ052dTNuXzRLem9EUmRNeTZib2w3X0pBSHRrNjlYbE9kM0dGZw?oc=5)
+
+---
+
+### [Original Ghostbusters: Legion Cover Art Traps $4,000 at Auction - Ghostbusters News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1pERVhFREhIRFRIYUVJSnFhbDBZM2FfVkxvZ3hCckkwTTVid0VtODAwQi0zSVdJUTNMR000dUg1TThpbEE3dXVhS1Z1b0dEQ0pteWZYTjJacURNcm0wWFFfR2owb2lzR1JiT0laMU14cVlLTW53NDZGaUN2ejdleVlSQUZmbmdWeGJCUzROVTZGdzBKYk9FeGxRUTFidU1hbEhr?oc=5)
+
+2026-12-11
+
+Source: [Ghostbusters News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1pERVhFREhIRFRIYUVJSnFhbDBZM2FfVkxvZ3hCckkwTTVid0VtODAwQi0zSVdJUTNMR000dUg1TThpbEE3dXVhS1Z1b0dEQ0pteWZYTjJacURNcm0wWFFfR2owb2lzR1JiT0laMU14cVlLTW53NDZGaUN2ejdleVlSQUZmbmdWeGJCUzROVTZGdzBKYk9FeGxRUTFidU1hbEhr?oc=5)
+
+---
+
+### [Subscription-Canceling App Rocket Money Fined Over Alleged Subscription Traps](https://news.google.com/rss/articles/CBMifkFVX3lxTE5tODUyaHNMZkNxX3N3MDRWVEdvMlNjWFdpMFZJdlE5VXExVVROTDFnajl6STA5bkNyemFQTXQ5S1Zqa2FoMVdqSFNkU2tybHJLenFPM3NhVVNNaDlFWjZYX3ZLUTRMcEg2MnVHc3ROb3Q0akY3NmpXLVhabGVCdw?oc=5)
+
+2026-12-11
+
+Source: [Forbes](https://news.google.com/rss/articles/CBMifkFVX3lxTE5tODUyaHNMZkNxX3N3MDRWVEdvMlNjWFdpMFZJdlE5VXExVVROTDFnajl6STA5bkNyemFQTXQ5S1Zqa2FoMVdqSFNkU2tybHJLenFPM3NhVVNNaDlFWjZYX3ZLUTRMcEg2MnVHc3ROb3Q0akY3NmpXLVhabGVCdw?oc=5)
+
+---
+
+### ['It Was Literally Stalking Us': Shark Traps Teenage Girls on Floating Pontoon for 2 Hours in Australia (Video) - SURFER Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qdlpudHh5bHhsT1BKTlY5VndldnlXRmp0Nno1aWxlcS1tcVdBRkJZYldFZW9tb2tOWkNoU1JOSXp4NlZjM2t6YzdpVjJFQUlWQlVIT1VGYzNYM3FxckZha2lfUE1ZaXBkNFAyTG1kcVJmV2RrcDNXbg?oc=5)
+
+2026-12-11
+
+Source: [SURFER Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qdlpudHh5bHhsT1BKTlY5VndldnlXRmp0Nno1aWxlcS1tcVdBRkJZYldFZW9tb2tOWkNoU1JOSXp4NlZjM2t6YzdpVjJFQUlWQlVIT1VGYzNYM3FxckZha2lfUE1ZaXBkNFAyTG1kcVJmV2RrcDNXbg?oc=5)
+
+---
+
+### [Trapping Laws in North Carolina: Licenses, Seasons, Traps, and Penalties - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeU9lVi0xRW40aXA5OWdaeTVyZjhpZGFFdUkyak50aUdPcU1OZ0hBQkFVTDY0YTVJNEJXbWRWaFBCdG03TmI3LUdjNDhaU0tDWUNoYmRDT3V6eEJkamF2NDFrVnp0T0Ezd29pd0ZOOFJPUXRPbFVKNTlwYXFPUlVKZDRpS1AtZ01CLVFUQ2VON3BWYmNGSWZ2U0dLSERHRlpYMEtJZF9TXzVpVUp5VlRIaFRGTmxpQXp2ZVpEZ2JWejM4N3dQalpQcm5RVXZCM3Vj?oc=5)
+
+2026-12-11
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeU9lVi0xRW40aXA5OWdaeTVyZjhpZGFFdUkyak50aUdPcU1OZ0hBQkFVTDY0YTVJNEJXbWRWaFBCdG03TmI3LUdjNDhaU0tDWUNoYmRDT3V6eEJkamF2NDFrVnp0T0Ezd29pd0ZOOFJPUXRPbFVKNTlwYXFPUlVKZDRpS1AtZ01CLVFUQ2VON3BWYmNGSWZ2U0dLSERHRlpYMEtJZF9TXzVpVUp5VlRIaFRGTmxpQXp2ZVpEZ2JWejM4N3dQalpQcm5RVXZCM3Vj?oc=5)
+
+---
+
+### [Can you avoid spending traps this holiday season?](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQV9HQWd3VHVNWDZGWlZCTVhCSVhPTGVaVGFuNVZ3YXUzazZGQllMcUgtRUwwajRIalVlNjJBcjRuN1d0LWNDN0w1UTE1cU5meXRTU2dWdVpyd2tvc1dna3IzRWpnNWw0S2ZGaWRoNjJIbi13UDNkM1hiRWVKdVNLMXdsZzFvbkNWak5UMg?oc=5)
+
+2026-12-11
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQV9HQWd3VHVNWDZGWlZCTVhCSVhPTGVaVGFuNVZ3YXUzazZGQllMcUgtRUwwajRIalVlNjJBcjRuN1d0LWNDN0w1UTE1cU5meXRTU2dWdVpyd2tvc1dna3IzRWpnNWw0S2ZGaWRoNjJIbi13UDNkM1hiRWVKdVNLMXdsZzFvbkNWak5UMg?oc=5)
+
+---
+
+### [US quantum breakthrough traps electron waves in strange 2D metal for the first time](https://news.google.com/rss/articles/CBMingFBVV95cUxOaUlZOWRaT3puZWVkbUVzeVB6Q0MwVmxnZmJueXVFNEhRSHRFUjJpS0hNcE9KaGEzMTNFSHJ0bFBGc0l0OGhDYS05dTVEZ3VsdWJneGdsWnF1TEEwUG5UY3lmNFNVc2pyWUFqemNBaEt6RUpiSTFiNEE3ZHhLSWFOUlpPMmNDLWJYa1hqRVp0XzBhR3Y1WHVUamp4YUxTdw?oc=5)
+
+2026-12-11
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMingFBVV95cUxOaUlZOWRaT3puZWVkbUVzeVB6Q0MwVmxnZmJueXVFNEhRSHRFUjJpS0hNcE9KaGEzMTNFSHJ0bFBGc0l0OGhDYS05dTVEZ3VsdWJneGdsWnF1TEEwUG5UY3lmNFNVc2pyWUFqemNBaEt6RUpiSTFiNEE3ZHhLSWFOUlpPMmNDLWJYa1hqRVp0XzBhR3Y1WHVUamp4YUxTdw?oc=5)
+
+---
 
 ### ['I would do it again’: Montana rancher charged for removing traps that caught her dogs - The Missoulian](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTMwTWQwR3RVbS03RE5HOXF1X0RmWEIwRXRNY3lFZ0dGdTZKOTRIb3dZSWlKWGRWd3RsUjJLd0tZRjAtWTBvSk9ES3Q2LU56NkpKZ3pkLXQ4YWloTTBIZm1yb1NNSVRjY0FFSHVRc1d0YWFEVUJ3ZTFhaHNad0ZsM0tPNDlhVG1nSGxoNHE1N3NNSV9RZ1ZB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mexiletine. 10 predicted indications."
 permalink: /news/mexiletine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Mexiletine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Mexiletine?">
-<strong>Mexiletine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Mexiletine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Mexiletine with the latest h
 <li>Ambras type hypertrichosis universalis congenita</li>
 <li>malformation syndrome with odontal and/or periodontal component</li>
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
-<li>migraine disorder</li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>isolated genetic hair shaft abnormality</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li>migraine with brainstem aura</li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Mexiletine with the latest h
 <p><a href="{{ '/drugs/mexiletine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
+
+---
+
+### [History of Migraines, Smoking Tied to Increased Early Stroke Risk in Women - Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
+
+---
+
+### [Best Mattress for Migraines of 2026: 12 Top Picks From 40+ Tested Mattresses](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUtEdWVTR08zWlRwRE9Kc2dnbW4wNzYzekhpT0Q0Vmx6NDZwaGVnMFh1QXpwdzltNUE5NHVpdE1yRFBGaklfeWpFTy1mRkx3emFBNUduMVFHZHlvMFV5d3hXeTNRNV9oOUMwbVNzSXVH?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [eachnight](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUtEdWVTR08zWlRwRE9Kc2dnbW4wNzYzekhpT0Q0Vmx6NDZwaGVnMFh1QXpwdzltNUE5NHVpdE1yRFBGaklfeWpFTy1mRkx3emFBNUduMVFHZHlvMFV5d3hXeTNRNV9oOUMwbVNzSXVH?oc=5)
+
+---
 
 ### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 

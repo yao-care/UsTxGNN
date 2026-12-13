@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Methsuximide?">
-<strong>Methsuximide</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Methsuximide</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methsuximide with the latest
 <p><a href="{{ '/drugs/methsuximide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Insomnia Health Risks: 5 Expert Sleep Strategies - Daily Beirut](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2c0c0VSZ0w0SGdBbXloWGMzdjk4VW85OUhjbGFxYWxZWTN3WERNMndRV0dMQjktS2ZfX21vWVRtc3NJNEtuSFlrTkkzSnpnekMyM19iY3JiVGo1TGpoSWI0bDdGQklhemRteVlwbWpqV2U1dEd6ZWhCS0kyLVN6TVpJSUdORUNSalVkbGlYVmxUZmlycUVob0J3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2c0c0VSZ0w0SGdBbXloWGMzdjk4VW85OUhjbGFxYWxZWTN3WERNMndRV0dMQjktS2ZfX21vWVRtc3NJNEtuSFlrTkkzSnpnekMyM19iY3JiVGo1TGpoSWI0bDdGQklhemRteVlwbWpqV2U1dEd6ZWhCS0kyLVN6TVpJSUdORUNSalVkbGlYVmxUZmlycUVob0J3?oc=5)
+
+---
 
 ### [The Molecular Night Shift: Cloud-Clone Maps the Biology Behind Sleeplessness - EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
 

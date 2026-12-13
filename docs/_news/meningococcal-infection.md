@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 4 articles, 3 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 6 articles, 3 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about â€œmeningococcal diseaseâ
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Proactive prevention of meningococcal disease helps prevent its spread in the community.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+2026-12-13
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUXl1dVZxQlp2Rnc4aW93dVd1V3JQMjZPVUYtVmZ4SnU1TjdhTC00ckM4WnhHN0xzMDFOUUVVb0lnUko1SWtXXzVvaC1wdmg3TXVpRnBoaDBlbWhzd1U3SVdsYnNJdUZKTWlraFpjci1JdWxTZDA5azdJSWJCMmo3cWh6RFBHeE1KdXFiQkJKc1dsWUt2WDZtNks?oc=5)
+
+---
+
+### [Growth in the Meningococcal Disease Vaccine Market Fueled by Shifts in Industry Demand](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+2026-12-08
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
+
+---
 
 ### [Two New Cases of Rare, Serious Bacterial Infection Reported in Maine - Newsradio WGAN |](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXJvaUQwOXc2VXZhNlJoZmR2QkZGZllHU1VoSXVfb2lrZzNyekZjaHVQU3Z3WXFzYTVobktfU3lzRHAwQjhfb3hSa3J4b1lRYTNlOEc4V2tPbGlBelMzMTV3Y2FiLTczZHloYThvR2R0MU1vTkJVZHlVcTluZFBYS3RqUGVNMi1mamZFdDJoem9iaW8xTWlYa1dvSkp0dw?oc=5)
 

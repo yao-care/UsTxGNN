@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
 
 ### [Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4dERCUnNieDdyakxhNjVKUXhxQmtKQVhkYUVCWl85dU9ZTzBPRE1Jd3lqNWRGbFhVVzY2VHVnUkxucWFzbUpWVzFGdEJ0S0lBLTRKdGg2Smk1NFJzVDB3cnVKZUpyQzVfWlU1NXNlaWNkQw?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Futurism](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4dERCUnNieDdyakxhNjVKUXhxQmtKQVhkYUVCWl85dU9ZTzBPRE1Jd3lqNWRGbFhVVzY2VHVnUkxucWFzbUpWVzFGdEJ0S0lBLTRKdGg2Smk1NFJzVDB3cnVKZUpyQzVfWlU1NXNlaWNkQw?oc=5)
+
+---
+
+### [History of Migraines, Smoking Tied to Increased Early Stroke Risk in Women - Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
 
 ---
 
@@ -70,6 +80,16 @@ Source: [Wccftech](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjFaXzZj
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Digital Trends](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnlUYVNWbFhoSlhxaWRiNXNBdjlLMllNRnJubEtzVlN3VkRkdkw1Z2I4c1lqaXowTjVMS3JHajdvYVNaTlVzMG9udHhkbFJkNWZNeUI2Vzh4ZE5aQnNZLXBJRkw5UUN5cUtyRkNqb3pPYlNsREl5Ty1nMXRIc2N5R1VmM3VnTmxQZUxaenU1YnVNYWpnclh2MU11VWM4UkNlaDM5X21YUlowSzhmbEZUSVRoQ011UlpVQnRWNzJTZnNFMVcyT0ZMZHQ4ZHVjMklQTHc?oc=5)
+
+---
+
+### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
 
 ---
 

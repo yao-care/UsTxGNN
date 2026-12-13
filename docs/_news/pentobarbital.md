@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pentobarbital?">
-<strong>Pentobarbital</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
+<strong>Pentobarbital</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Pentobarbital with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
-<li>manic bipolar affective disorder</li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
 <li>obsolete hypertelorism (disease)</li>
@@ -41,15 +41,15 @@ This page combines the AI-predicted indications for Pentobarbital with the lates
 <p><a href="{{ '/drugs/pentobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
 
-### [Natural Ozempic alternative sparks weight loss without side effects, research finds - Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00M3lxa1REb0dZdGpTMHpFeE5JdjRYcXNoeXVLSXFRWWlNV1paS2xvTmJuVzhYa2JUWTMtVGZTb3RmbzkxcmQ1T3c5dV9yLWNVMk13dWVldTNSaWpYZFpWRHhhN2ZPYkxSMEw0b2Y2R21lU3VOcEVxWFNHWE1BNkg5Z3R1aHF0bElBUU5jNm9CTlJmcGdzYlZHWXlfSTlWRlZaUHZNbVRxR0Jmendjc9IBuAFBVV95cUxPQUtfQlQ0cFNPVEI0aUlVby1LTzNwVXZReG0tLWlIZzV0TUdyS2hhMmU5TDEwMk5IV2RuMUotR2VPNTF1R0daOVlBUm9WLUNDejNtTl9PYnl3TEdXTm1YZVdiUzdOYkdBbkh1a3lXbEo3THNFZko4aWtZY2dtV0Z6YWFkY1pNbEVyRC1Ib3dWVWlSUU5lYlBjYlBzbW9uRGRmZW1QYTBWaGpMU2NDTEs3bnQ3cS1rbXlO?oc=5)
+### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 
-2026-12-11 <span class="news-indication-tag">obesity</span>
+2026-12-12 <span class="news-indication-tag">manic episode</span>
 
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
-Source: [Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00M3lxa1REb0dZdGpTMHpFeE5JdjRYcXNoeXVLSXFRWWlNV1paS2xvTmJuVzhYa2JUWTMtVGZTb3RmbzkxcmQ1T3c5dV9yLWNVMk13dWVldTNSaWpYZFpWRHhhN2ZPYkxSMEw0b2Y2R21lU3VOcEVxWFNHWE1BNkg5Z3R1aHF0bElBUU5jNm9CTlJmcGdzYlZHWXlfSTlWRlZaUHZNbVRxR0Jmendjc9IBuAFBVV95cUxPQUtfQlQ0cFNPVEI0aUlVby1LTzNwVXZReG0tLWlIZzV0TUdyS2hhMmU5TDEwMk5IV2RuMUotR2VPNTF1R0daOVlBUm9WLUNDejNtTl9PYnl3TEdXTm1YZVdiUzdOYkdBbkh1a3lXbEo3THNFZko4aWtZY2dtV0Z6YWFkY1pNbEVyRC1Ib3dWVWlSUU5lYlBjYlBzbW9uRGRmZW1QYTBWaGpMU2NDTEs3bnQ3cS1rbXlO?oc=5)
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 
 ---
 
@@ -60,6 +60,26 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
+
+---
+
+### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Lumateperone</span> <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [Early and late intermittent fasting go toe-to-toe in a 12-week weight-loss trial - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnNyZkhJMnFUQWZSdUFuMWUtWmxYNDhfOUNLOWZMZWtIc0kyNUZuTXVoRzFoMmNTaml3NXFOLU5jZTBDYUNxWHNxMFB5RVZoVC15QWd0TGRmc2NKNHg4SXpkZ2F0dFhVOXk4WFI0Q3QwRThwbjMyVmRhVWlTQ1AzY05mQ3B2QQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnNyZkhJMnFUQWZSdUFuMWUtWmxYNDhfOUNLOWZMZWtIc0kyNUZuTXVoRzFoMmNTaml3NXFOLU5jZTBDYUNxWHNxMFB5RVZoVC15QWd0TGRmc2NKNHg4SXpkZ2F0dFhVOXk4WFI0Q3QwRThwbjMyVmRhVWlTQ1AzY05mQ3B2QQ?oc=5)
 
 ---
 

@@ -34,19 +34,19 @@ This page brings together the latest health news about “obesity” and lists t
 
 ## Related News (43)
 
-### [Natural Ozempic alternative sparks weight loss without side effects, research finds - Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00M3lxa1REb0dZdGpTMHpFeE5JdjRYcXNoeXVLSXFRWWlNV1paS2xvTmJuVzhYa2JUWTMtVGZTb3RmbzkxcmQ1T3c5dV9yLWNVMk13dWVldTNSaWpYZFpWRHhhN2ZPYkxSMEw0b2Y2R21lU3VOcEVxWFNHWE1BNkg5Z3R1aHF0bElBUU5jNm9CTlJmcGdzYlZHWXlfSTlWRlZaUHZNbVRxR0Jmendjc9IBuAFBVV95cUxPQUtfQlQ0cFNPVEI0aUlVby1LTzNwVXZReG0tLWlIZzV0TUdyS2hhMmU5TDEwMk5IV2RuMUotR2VPNTF1R0daOVlBUm9WLUNDejNtTl9PYnl3TEdXTm1YZVdiUzdOYkdBbkh1a3lXbEo3THNFZko4aWtZY2dtV0Z6YWFkY1pNbEVyRC1Ib3dWVWlSUU5lYlBjYlBzbW9uRGRmZW1QYTBWaGpMU2NDTEs3bnQ3cS1rbXlO?oc=5)
-
-2026-12-11
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00M3lxa1REb0dZdGpTMHpFeE5JdjRYcXNoeXVLSXFRWWlNV1paS2xvTmJuVzhYa2JUWTMtVGZTb3RmbzkxcmQ1T3c5dV9yLWNVMk13dWVldTNSaWpYZFpWRHhhN2ZPYkxSMEw0b2Y2R21lU3VOcEVxWFNHWE1BNkg5Z3R1aHF0bElBUU5jNm9CTlJmcGdzYlZHWXlfSTlWRlZaUHZNbVRxR0Jmendjc9IBuAFBVV95cUxPQUtfQlQ0cFNPVEI0aUlVby1LTzNwVXZReG0tLWlIZzV0TUdyS2hhMmU5TDEwMk5IV2RuMUotR2VPNTF1R0daOVlBUm9WLUNDejNtTl9PYnl3TEdXTm1YZVdiUzdOYkdBbkh1a3lXbEo3THNFZko4aWtZY2dtV0Z6YWFkY1pNbEVyRC1Ib3dWVWlSUU5lYlBjYlBzbW9uRGRmZW1QYTBWaGpMU2NDTEs3bnQ3cS1rbXlO?oc=5)
-
----
-
 ### [LG Household & Health Care: “OHUI Ampoule Improves Skin Elasticity by Up to 14% After Obesity Treatment”](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
 
 2026-12-11
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
+
+---
+
+### [Early and late intermittent fasting go toe-to-toe in a 12-week weight-loss trial - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnNyZkhJMnFUQWZSdUFuMWUtWmxYNDhfOUNLOWZMZWtIc0kyNUZuTXVoRzFoMmNTaml3NXFOLU5jZTBDYUNxWHNxMFB5RVZoVC15QWd0TGRmc2NKNHg4SXpkZ2F0dFhVOXk4WFI0Q3QwRThwbjMyVmRhVWlTQ1AzY05mQ3B2QQ?oc=5)
+
+2026-12-10
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnNyZkhJMnFUQWZSdUFuMWUtWmxYNDhfOUNLOWZMZWtIc0kyNUZuTXVoRzFoMmNTaml3NXFOLU5jZTBDYUNxWHNxMFB5RVZoVC15QWd0TGRmc2NKNHg4SXpkZ2F0dFhVOXk4WFI0Q3QwRThwbjMyVmRhVWlTQ1AzY05mQ3B2QQ?oc=5)
 
 ---
 

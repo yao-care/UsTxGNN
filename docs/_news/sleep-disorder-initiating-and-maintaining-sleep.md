@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sleeplessness (sleep disorder, initiating and maintaining sleep) News"
+title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 2 articles, 5 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 3 articles, 5 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
 last_modified_at: 2026-12-13
 ---
 
-# sleeplessness (sleep disorder, initiating and maintaining sleep) News
+# insomnia (sleep disorder, initiating and maintaining sleep) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sleeplessness (sleep disorder, initiating and maintaining sleep)?">
-<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sleeplessness” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “insomnia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “sleeplessness” and l
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Insomnia Health Risks: 5 Expert Sleep Strategies - Daily Beirut](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2c0c0VSZ0w0SGdBbXloWGMzdjk4VW85OUhjbGFxYWxZWTN3WERNMndRV0dMQjktS2ZfX21vWVRtc3NJNEtuSFlrTkkzSnpnekMyM19iY3JiVGo1TGpoSWI0bDdGQklhemRteVlwbWpqV2U1dEd6ZWhCS0kyLVN6TVpJSUdORUNSalVkbGlYVmxUZmlycUVob0J3?oc=5)
+
+2026-12-11
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2c0c0VSZ0w0SGdBbXloWGMzdjk4VW85OUhjbGFxYWxZWTN3WERNMndRV0dMQjktS2ZfX21vWVRtc3NJNEtuSFlrTkkzSnpnekMyM19iY3JiVGo1TGpoSWI0bDdGQklhemRteVlwbWpqV2U1dEd6ZWhCS0kyLVN6TVpJSUdORUNSalVkbGlYVmxUZmlycUVob0J3?oc=5)
+
+---
 
 ### [The Molecular Night Shift: Cloud-Clone Maps the Biology Behind Sleeplessness - EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
 

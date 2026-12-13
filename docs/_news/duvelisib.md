@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duvelisib. 7 predicted indications."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Duvelisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Duvelisib?">
-<strong>Duvelisib</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Duvelisib</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukaemia</span></li>
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>Ewing sarcoma</li>
-<li>mantle cell lymphoma</li>
+<li class="indication-matched">mantle cell lymphoma<span class="indication-tag">📰 mantle cell lymphoma</span></li>
 <li>ganglioneuroblastoma (disease)</li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
 </ul></li>
@@ -39,7 +39,57 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (12)
+
+### [A Chemo-Free Combination Beats Chemotherapy as the First Treatment for Mantle Cell Lymphoma | Jerry Cards](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1Q3dpOXpCQlpQWmYyVWJqSVJXQ0c1d1FZX3Y5Yl9DSDEzLWlWbUJCUHlJMlI1UFozR1NZ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1Q3dpOXpCQlpQWmYyVWJqSVJXQ0c1d1FZX3Y5Yl9DSDEzLWlWbUJCUHlJMlI1UFozR1NZ?oc=5)
+
+---
+
+### [Brukinsa Cuts Mantle Cell Lymphoma Progression Risk 43% in Phase 3 Trial (ONC)](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWdUMjVoTjRURVdiT0J6U3BIYUtManF6Q1FsT1luemFfU2pRRTRGM19MYU1GOVZwSUVEdTFBaHZodXlBNkxkd25jOWd6QnVjeVQtcWUzbm9JQTN5cklHMVpqWDQxVFNCX2l3UzdCZURtWklpYllqY21sS2RMMmJ3RkJWbHpIeUV5U2IwNHF6WmZYbk5YMlNEVFU1SW5oazMxOFNmS1lnWnJjT0dMdnZkcFdCekE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWdUMjVoTjRURVdiT0J6U3BIYUtManF6Q1FsT1luemFfU2pRRTRGM19MYU1GOVZwSUVEdTFBaHZodXlBNkxkd25jOWd6QnVjeVQtcWUzbm9JQTN5cklHMVpqWDQxVFNCX2l3UzdCZURtWklpYllqY21sS2RMMmJ3RkJWbHpIeUV5U2IwNHF6WmZYbk5YMlNEVFU1SW5oazMxOFNmS1lnWnJjT0dMdnZkcFdCekE?oc=5)
+
+---
+
+### [Zanubrutinib Plus Rituximab Cuts Progression or Death Risk 43% in Mantle Cell Lymphoma Trial](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDEtdHIzNkk3VkZ1ZGRSa1JXYlBEdGo0TWt1cDdvVzFEemhIRWRpMldJVDZUT1VvSnVsaWpFV1QzV2hFMVVSMmRyTE9LSEp3VEJGX2JFbGxuaHp2X2VyRkdvYUZzOEUwLXZSSlEzajJRVmtsVHVCQXJiczZIMFJtVmc5bFY1S0FOQTRSbWVYQ0tsdw?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDEtdHIzNkk3VkZ1ZGRSa1JXYlBEdGo0TWt1cDdvVzFEemhIRWRpMldJVDZUT1VvSnVsaWpFV1QzV2hFMVVSMmRyTE9LSEp3VEJGX2JFbGxuaHp2X2VyRkdvYUZzOEUwLXZSSlEzajJRVmtsVHVCQXJiczZIMFJtVmc5bFY1S0FOQTRSbWVYQ0tsdw?oc=5)
+
+---
+
+### [Chemo-Free Regimen Touted as 'New Global Standard' in Mantle Cell Lymphoma - MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkNQR0hQalAzR1ZSeWZGR080V3Fnb2tNUXhGaFkwdGMteE1adGl6TTZXcHNvQ3VPcVdRSkpHeklRTl9DUkVlWVJzWmZSQW82UWN0RXNhckxsNEJYX0JodWdxeEViNG1QOVlBMV9FV1o4OGs?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkNQR0hQalAzR1ZSeWZGR080V3Fnb2tNUXhGaFkwdGMteE1adGl6TTZXcHNvQ3VPcVdRSkpHeklRTl9DUkVlWVJzWmZSQW82UWN0RXNhckxsNEJYX0JodWdxeEViNG1QOVlBMV9FV1o4OGs?oc=5)
+
+---
+
+### [Conquer Cancer Young Investigator Award in Mantle Cell Lymphoma 2027](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tcHZJdjRYOFlqaDQyX3lqcmdzS1Y2VER1R2ZPLVBpd01MVW9uNUwwWXpSQUZMQW5YTzk1MmJwRVJTd0ItOFVKcmxGSk54ZUQxSl9iZGx6RHA2RFBObGhodzliT2Nadw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tcHZJdjRYOFlqaDQyX3lqcmdzS1Y2VER1R2ZPLVBpd01MVW9uNUwwWXpSQUZMQW5YTzk1MmJwRVJTd0ItOFVKcmxGSk54ZUQxSl9iZGx6RHA2RFBObGhodzliT2Nadw?oc=5)
+
+---
 
 ### [Genomics of acute myeloid leukemia at diagnosis and remission](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUTM2bFhET1JFNXVWVk9RYVV6OWlDZlJUaEtMcTgyRHZidE9Fb2g2amhpV0w5SVlvSmVMUzQxWWFCTzVvRWktMi1EWXB1OWtzTTVtQlNSN21B?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Benralizumab?">
-<strong>Benralizumab</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
+<strong>Benralizumab</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Benralizumab with the latest
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Thirteen Psittacosis Pneumonia Cases Lacked Reported Bird Contact](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2xnRHk5aFBrTW9xOHIxaGlqcnNVMkVEb1I0SjV5TVpLaG5sZXkzcDgxVm5Ta1c2UVpkME9XOGNPVkhwV0l1d2pnUGxlaGFrWTZqSUN0YWRXOU5QbTdiMWd3ZWtlVkdGdWpnYWpZTmFxSHhoRENSSklRSmJNZUkzazJqNXpXZkp3b1BiOHNITC1JeHVz?oc=5)
+
+2026-12-12 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2xnRHk5aFBrTW9xOHIxaGlqcnNVMkVEb1I0SjV5TVpLaG5sZXkzcDgxVm5Ta1c2UVpkME9XOGNPVkhwV0l1d2pnUGxlaGFrWTZqSUN0YWRXOU5QbTdiMWd3ZWtlVkdGdWpnYWpZTmFxSHhoRENSSklRSmJNZUkzazJqNXpXZkp3b1BiOHNITC1JeHVz?oc=5)
+
+---
 
 ### [Child Still Itching Despite Medication... Consider ‘This Condition’ Instead of Atopic Dermatitis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
 

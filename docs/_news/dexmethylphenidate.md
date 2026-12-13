@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexmethylphenidate. 10 predicted indications."
 permalink: /news/dexmethylphenidate/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Dexmethylphenidate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Dexmethylphenidate?">
-<strong>Dexmethylphenidate</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Dexmethylphenidate</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Dexmethylphenidate with the 
 <li>chondromyxoid fibroma</li>
 <li class="indication-matched">multiple system atrophy<span class="indication-tag">📰 multiple system atrophy</span></li>
 <li>variably protease-sensitive prionopathy</li>
-<li>manic bipolar affective disorder</li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>cerebellar ataxia</li>
 <li>autosomal dominant cerebellar ataxia</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexmethylphenidate with the 
 <p><a href="{{ '/drugs/dexmethylphenidate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
+
+---
 
 ### [This 11-Piece Cookware Set Is the Price of One All-Clad, and It Cooks ‘Just Like Those Fancy Pots and Pans’](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGxQbnduMWJLQTlVNDlmWXVjd1ZlQWwzUjVnaDZKd3lmYUU0Wk0xNkNOeGxVNmk2TjRRTFAxQ0xZYTNJbFc3dkEyM3R5OHNoeHlBTXBnYmhHYUJyYXd4dGZGT21sWG0yU3FBTU9OVGxwYlF6VTRIekQ2ZDdtejFGYWl5NEQ?oc=5)
 
@@ -131,6 +141,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNN
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [NHL.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1FFblUyaUZleWk0NUhHNHQ1THF1OFlKeFY0LVl1ZG5zbU95Z2hpQkFzSXgyMDdHNlYzYXd6MHpPMllCRXJTZm45Vk5UU1g0R19GQk9vOVBSSzlNSUJjTm1jTm9TS2MtQkJaZXlUYTRXXzR3RF9MbzZXc2xoWDZLTGpDWVpWTV9fYi1OTjJNbmg?oc=5)
+
+---
+
+### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Lumateperone</span> <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 
 ---
 

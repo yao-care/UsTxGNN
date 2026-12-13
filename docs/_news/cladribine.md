@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Cladribine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Cladribine?">
-<strong>Cladribine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
+<strong>Cladribine</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [Beyond Traditional Chemotherapy: Four Phase 3 Trials Explore New Treatment Strategies in Lymphoma and Chronic Lymphocytic Leukemia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmtCMHZneEQ5bGd3V2dsTjRUZGpWb3VWOXZRbkU3UVZmaGM3anQ4eFpQQVUxMWJOamVJbEV1TWU4cFNRZjlFSjVoeE5fSHU4c2lGbm40RWp4bkR0cWVSYXpkU3NHeVFfdFd1OXZWM3AwUzBWNUJMZUs4N25SZ0I3VWtpRzBDeXliRUZvUF9kMkNfR1hFMm82UUZ4WG9kdlZmeEljTGJ3TnJFNGRGWHNSQUhURGlNTThiTG5oeEdKdW9vdkdLV1NvZHRxQnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Onco'Zine](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmtCMHZneEQ5bGd3V2dsTjRUZGpWb3VWOXZRbkU3UVZmaGM3anQ4eFpQQVUxMWJOamVJbEV1TWU4cFNRZjlFSjVoeE5fSHU4c2lGbm40RWp4bkR0cWVSYXpkU3NHeVFfdFd1OXZWM3AwUzBWNUJMZUs4N25SZ0I3VWtpRzBDeXliRUZvUF9kMkNfR1hFMm82UUZ4WG9kdlZmeEljTGJ3TnJFNGRGWHNSQUhURGlNTThiTG5oeEdKdW9vdkdLV1NvZHRxQnc?oc=5)
+
+---
 
 ### [Danish Interviews Trace Life After Severe Childhood Leukemia Toxicities](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3RoTUtSSE12VHRaX2NvU214RTBncEV1eXNkU3RtR2xFQUY3QUlBdFNUNUhKZVExZU5ZeXBhdk1qU3FweURZRENkTkczTmU5WDQ1MDZ5dUZZVURudDM0d1pJWk1PYWtVd0k0RTZ0MmpYd2szaGRVWDk4ZTNicE4ycXI5NDZBdWotUFBqWEszdkl6ZTFtV1pXZXpIZGg?oc=5)
 
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3RoTUtSSE12VHRaX2NvU214RTBncEV1eXNkU3RtR2xFQUY3QUlBdFNUNUhKZVExZU5ZeXBhdk1qU3FweURZRENkTkczTmU5WDQ1MDZ5dUZZVURudDM0d1pJWk1PYWtVd0k0RTZ0MmpYd2szaGRVWDk4ZTNicE4ycXI5NDZBdWotUFBqWEszdkl6ZTFtV1pXZXpIZGg?oc=5)
+
+---
+
+### [MD Anderson Blood Cancer Studies at 2026 ASH Meeting](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
 
 ---
 

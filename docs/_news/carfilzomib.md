@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>36 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>43 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (43)
 
 ### [At ASH, Myeloma Trials Test Whether MRD Gains Translate Into Lasting Benefit - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2Z5cGN5RDJGeGJjcUtOeTh0NFhxa2hoTWQ2V1FRSHRielptVlI5S3ZBVExRYWk2QThvMHc0bm42Z0VCYWQ2NnJCMU8xQl9TV2hUeXpxeXRhSG9hSkg1MUl4UFVWbGtYTklOUjJocE05SnIzeTd0Y1lnZXhKdjJJOG5rZFlsVVJFYWlDWVRyN2xNNG1BQzR4TS1RZ1VNZ1dIeHlZ?oc=5)
 
@@ -59,6 +59,26 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPc
 
 ---
 
+### [Read News and Stories about advanced cutaneous melanoma](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EQjZfUzVpdnpucW1mX1NQUWFwNHJ3UTZhVC1yNnpaRHFaeEMzVUVYbnh5OElMUFZGYUZ2TktQSWhvUGJpZXc1OHRCWXVCdm9PYm05V0U2bzc5eDQ2akw3eGRxaw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EQjZfUzVpdnpucW1mX1NQUWFwNHJ3UTZhVC1yNnpaRHFaeEMzVUVYbnh5OElMUFZGYUZ2TktQSWhvUGJpZXc1OHRCWXVCdm9PYm05V0U2bzc5eDQ2akw3eGRxaw?oc=5)
+
+---
+
+### [Reprogramming Immune Cells to Overcome Immunotherapy Resistance in Melanoma - Melanoma Research Foundation](https://news.google.com/rss/articles/CBMic0FVX3lxTFBJTUdKSEktQW5VVHNLTjdaYWpOSkIweVRMU1ZFVko4R3B5TXduMUxtd3VxUzN4UUk5NzFMRzFmZzJDNV9yNjVJVmRMYVJfbGhkUWl3cTFSanVJcXhVcnFUSkZIbnR3MjVSQ3ZIY20zSkV2bTA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTFBJTUdKSEktQW5VVHNLTjdaYWpOSkIweVRMU1ZFVko4R3B5TXduMUxtd3VxUzN4UUk5NzFMRzFmZzJDNV9yNjVJVmRMYVJfbGhkUWl3cTFSanVJcXhVcnFUSkZIbnR3MjVSQ3ZIY20zSkV2bTA?oc=5)
+
+---
+
 ### [AQUILA Final Analysis: Daratumumab Improves Overall Survival in High-Risk Smoldering Multiple Myeloma](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5)
 
 2026-12-12 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">smoldering multiple myeloma</span>
@@ -66,6 +86,56 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPc
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5)
+
+---
+
+### [In 2000, Freddie Freeman's mother died of melanoma when he was 10 years old; 20 years later, he won NL MVP with 28 first-place votes - Athlon Sports](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSFUwc3NQaU52d2JoNjl0RDdFV2xkVWF6aXAxaTQ2bG9fdEFIVk5wdEZEcWYwdTdud1pGdHg4TFE0NV9abnQ2LTQxQUpYenFDbW1qcVR6bGZ6cEtCcWhIYXRzeXB0cXVFVGdnM2NGelM5aHU1OHowOHRzeEs3eHE1b2R5Qkpsc0NodUpHQUVFc3FyZUViU1I1R1hEUk5lREN0cnVkbXdOdHQ5V05NaTNvZ20xcWVMVzZiZzhqVTVZNXNUVE9jZzJUdDlZRlJ6cXVuMmt1eFJqR1lCWGdxcFV5WFhLVFJkR2VkRnE5aFJvYWIwQXllX3pwc1RWRDFEQzV4YVZTbVpmbFA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Athlon Sports](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSFUwc3NQaU52d2JoNjl0RDdFV2xkVWF6aXAxaTQ2bG9fdEFIVk5wdEZEcWYwdTdud1pGdHg4TFE0NV9abnQ2LTQxQUpYenFDbW1qcVR6bGZ6cEtCcWhIYXRzeXB0cXVFVGdnM2NGelM5aHU1OHowOHRzeEs3eHE1b2R5Qkpsc0NodUpHQUVFc3FyZUViU1I1R1hEUk5lREN0cnVkbXdOdHQ5V05NaTNvZ20xcWVMVzZiZzhqVTVZNXNUVE9jZzJUdDlZRlJ6cXVuMmt1eFJqR1lCWGdxcFV5WFhLVFJkR2VkRnE5aFJvYWIwQXllX3pwc1RWRDFEQzV4YVZTbVpmbFA?oc=5)
+
+---
+
+### [MRNA Stock Heads For Its Best Ever Day After Melanoma Therapy Meets Primary Goal](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3VmbldUU3h6S09tLWVZSzUzRkVUSnNsbHNldzRpYXV6LWJCTWRFWXZqNS1vUlh4YlQ1LWNXLThLb0p3QU11Qkh3VjdvM3VLUXhJUUZWX255ZzRieEpRRFpBbUJCVXEwUE1TZTE2Nm1qdFpPT3o5bUMzU0FEZ2hJcEszcHlUSExYa1NBQ0JENVU2U0ZoN19ZRVBNamRPN2diSjQ2Q0MxMkxLV0k4aHkxcTdxTXg3RWo5OHRUZy1taGNzWnJnS25EZkRVLWszTHhiZ1I2dl9GV2ZRUVhS?oc=5)
+
+2026-12-12 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3VmbldUU3h6S09tLWVZSzUzRkVUSnNsbHNldzRpYXV6LWJCTWRFWXZqNS1vUlh4YlQ1LWNXLThLb0p3QU11Qkh3VjdvM3VLUXhJUUZWX255ZzRieEpRRFpBbUJCVXEwUE1TZTE2Nm1qdFpPT3o5bUMzU0FEZ2hJcEszcHlUSExYa1NBQ0JENVU2U0ZoN19ZRVBNamRPN2diSjQ2Q0MxMkxLV0k4aHkxcTdxTXg3RWo5OHRUZy1taGNzWnJnS25EZkRVLWszTHhiZ1I2dl9GV2ZRUVhS?oc=5)
+
+---
+
+### [IL-6 and monocyte counts linked to anti-PD-1 non-response in advanced melanoma](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUx3S0RHR1NKQ3ExQ0dpa1A5eFlvbndXYnBCaE9lY25qN0JwdnNleXQ2VkJUYVVyZ2pzUHZ5NGRRTUNkV1M2QXBmVV80RW81ZjRjaXNHSlB5YkIxR1NTQ255ZGxnUHBFVUJlVWx2dkIzaFMzUnZIbVlsTFM2UVlJZjNQYkdnYWZxR1o3Vnk2aE1CTmVjdjFWSi1BemRUdkFaX3pyRDd3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUx3S0RHR1NKQ3ExQ0dpa1A5eFlvbndXYnBCaE9lY25qN0JwdnNleXQ2VkJUYVVyZ2pzUHZ5NGRRTUNkV1M2QXBmVV80RW81ZjRjaXNHSlB5YkIxR1NTQ255ZGxnUHBFVUJlVWx2dkIzaFMzUnZIbVlsTFM2UVlJZjNQYkdnYWZxR1o3Vnk2aE1CTmVjdjFWSi1BemRUdkFaX3pyRDd3?oc=5)
+
+---
+
+### [Immunotherapy Responses Lasted Longer in a Melanoma Brain Metastasis Cohort](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJuZXlLUXJwN1VoY2JnUzZRY003YUJ0Q0ZEZlZDQWZrUWc4Tmotc2lYT0lNTkRGUXI0eHZRWVA1UWo3YnZwbE5uMkJTakZuQzY5dW1fbFFycFV3UTZYSlB5YmlEckhNVVk0QkdtLUdVcndNLWtkZlFCMTRRZVczajUtblA4N0FYdER2SjNaYXpISzRSZE1WTUxnVzN3cnUwZnc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJuZXlLUXJwN1VoY2JnUzZRY003YUJ0Q0ZEZlZDQWZrUWc4Tmotc2lYT0lNTkRGUXI0eHZRWVA1UWo3YnZwbE5uMkJTakZuQzY5dW1fbFFycFV3UTZYSlB5YmlEckhNVVk0QkdtLUdVcndNLWtkZlFCMTRRZVczajUtblA4N0FYdER2SjNaYXpISzRSZE1WTUxnVzN3cnUwZnc?oc=5)
+
+---
+
+### [Dutch Cohort Maps Mucosal Melanoma Mutations, Spread and Survival](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMW9mNHhhaFNZTGYwbjltMlBQWVR1QURKUkJYNXJxMFc0Y3NFVjVXNEpfMTdrN1dFRk00RGxTbWVzWTdsblFIa2ZHV0ZWTjBkdy0xNW55dzZ2X3NoeVdwcmdlMHZBWHNscnJ2UTZnZGh1UEo1MVFRMjN2bmI3WjgzdG5QdV9pYkItdm01T0NibHJpcG8?oc=5)
+
+2026-12-12 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMW9mNHhhaFNZTGYwbjltMlBQWVR1QURKUkJYNXJxMFc0Y3NFVjVXNEpfMTdrN1dFRk00RGxTbWVzWTdsblFIa2ZHV0ZWTjBkdy0xNW55dzZ2X3NoeVdwcmdlMHZBWHNscnJ2UTZnZGh1UEo1MVFRMjN2bmI3WjgzdG5QdV9pYkItdm01T0NibHJpcG8?oc=5)
 
 ---
 

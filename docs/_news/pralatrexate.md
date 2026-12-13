@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pralatrexate. 10 predicted indications."
 permalink: /news/pralatrexate/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Pralatrexate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Pralatrexate?">
-<strong>Pralatrexate</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Pralatrexate</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <p><a href="{{ '/drugs/pralatrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [New Living Guide to Mesothelioma Helps Patients and Families Understand the Disease -- Humpleby & Strauss, P.C.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXV6T2ZoQlJ0cXg4bHZmdGtCREVGeDRad2RrSUk5WWtPY2prdGNucjAzYWRKOFNrQlVhZXloTVZjTnpXOTBuWXhuOVhXSmFSZXo1TzYyOXItdmVLbWE2RUlZaXlnOGVRRWZmRnFfaTZFbHBMVVYtRk1vZUh0UHF1cUhQbGhQenI3NUFUbG5yejlxV3lkWUxGVkFEYjRrOVdWbWpqX2t3RjR2VjZ5cGRnYzYzaEloYUNGbEpN?oc=5)
+
+2026-12-12 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [PRLog](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXV6T2ZoQlJ0cXg4bHZmdGtCREVGeDRad2RrSUk5WWtPY2prdGNucjAzYWRKOFNrQlVhZXloTVZjTnpXOTBuWXhuOVhXSmFSZXo1TzYyOXItdmVLbWE2RUlZaXlnOGVRRWZmRnFfaTZFbHBMVVYtRk1vZUh0UHF1cUhQbGhQenI3NUFUbG5yejlxV3lkWUxGVkFEYjRrOVdWbWpqX2t3RjR2VjZ5cGRnYzYzaEloYUNGbEpN?oc=5)
+
+---
+
+### [Georgia Power Loses Bid to Shift Blame in Mesothelioma Case](https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5)
+
+---
 
 ### [Drivers of the Relapsing-Remitting Multiple Sclerosis Market:](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
 
@@ -51,6 +71,26 @@ This page combines the AI-predicted indications for Pralatrexate with the latest
 <span class="news-basis">Link: “relapsing-remitting multiple sclerosis” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
+
+---
+
+### [AdAlta Limited (ASX:1AD) Receives Supportive FDA Pre-IND Feedback for EW-001 CAR-T Phase 1 Trial in Mesothelioma](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRUppMkREX0xQbnZFM19BOEduTlFCeWtFam1vUzFLazl2RWhHYktaS2FYWDBScjMwYW1RVXQ4YTdjdWpJVTFTaHVvUW91U3h5Z09lMDdWUThaVmFMRjZvVklYQ25xUnZyZmVLQS1sVTl3akFXWXhBb1FPRmlaaW9CWnRtSkQ0NVA3SkZBRTJKZ245ZzA0b1BFN3c1RmFLVkJ4bENpREsyTUE1clBESE05cGFnNDJvUXJDeVk2UjRZWjBnSzlTc3lrLTJwQlZUSmE1ZmNfVHRYcDFGdGNYSmZXRHN3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRUppMkREX0xQbnZFM19BOEduTlFCeWtFam1vUzFLazl2RWhHYktaS2FYWDBScjMwYW1RVXQ4YTdjdWpJVTFTaHVvUW91U3h5Z09lMDdWUThaVmFMRjZvVklYQ25xUnZyZmVLQS1sVTl3akFXWXhBb1FPRmlaaW9CWnRtSkQ0NVA3SkZBRTJKZ245ZzA0b1BFN3c1RmFLVkJ4bENpREsyTUE1clBESE05cGFnNDJvUXJDeVk2UjRZWjBnSzlTc3lrLTJwQlZUSmE1ZmNfVHRYcDFGdGNYSmZXRHN3?oc=5)
+
+---
+
+### [$140 Million in Series E Financing to Advance Mesothelioma Treatment Development - Vivace Therapeutics](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → predicted indication “pleural mesothelioma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
 
 ---
 

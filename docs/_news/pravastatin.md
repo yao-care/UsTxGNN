@@ -62,7 +62,7 @@ Source: [Reuters](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1doNVJUS
 
 ### [Statins for Primary Cardiovascular Disease Prevention in Men](https://news.google.com/rss/articles/CBMib0FVX3lxTE45UTVidk9fSTZTSHVza0VGTDMyQ2pTT0RNLV9jVGI5TW1IQkxXZVRQbk5qUTFxT0djYXg3eHE5QlVPdUFoUmVUMnRzaVVyWWpZaXhLV3lsTnItMzdLVmR4Y1YyQW9Fa1Awa1hBQWJkYw?oc=5)
 
-2026-12-09 <span class="news-drug-tag">Pravastatin</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
+2026-12-09 <span class="news-drug-tag">Pravastatin</span> <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">cardiovascular disease</span>
 
 <span class="news-basis">Link: “pravastatin” → the news mentions this drug</span>
 

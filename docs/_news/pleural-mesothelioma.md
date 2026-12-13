@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 8 articles, 1 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 12 articles, 1 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [New Living Guide to Mesothelioma Helps Patients and Families Understand the Disease -- Humpleby & Strauss, P.C.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXV6T2ZoQlJ0cXg4bHZmdGtCREVGeDRad2RrSUk5WWtPY2prdGNucjAzYWRKOFNrQlVhZXloTVZjTnpXOTBuWXhuOVhXSmFSZXo1TzYyOXItdmVLbWE2RUlZaXlnOGVRRWZmRnFfaTZFbHBMVVYtRk1vZUh0UHF1cUhQbGhQenI3NUFUbG5yejlxV3lkWUxGVkFEYjRrOVdWbWpqX2t3RjR2VjZ5cGRnYzYzaEloYUNGbEpN?oc=5)
+
+2026-12-12
+
+Source: [PRLog](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXV6T2ZoQlJ0cXg4bHZmdGtCREVGeDRad2RrSUk5WWtPY2prdGNucjAzYWRKOFNrQlVhZXloTVZjTnpXOTBuWXhuOVhXSmFSZXo1TzYyOXItdmVLbWE2RUlZaXlnOGVRRWZmRnFfaTZFbHBMVVYtRk1vZUh0UHF1cUhQbGhQenI3NUFUbG5yejlxV3lkWUxGVkFEYjRrOVdWbWpqX2t3RjR2VjZ5cGRnYzYzaEloYUNGbEpN?oc=5)
+
+---
+
+### [Georgia Power Loses Bid to Shift Blame in Mesothelioma Case](https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5)
+
+2026-12-11
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5)
+
+---
+
+### [AdAlta Limited (ASX:1AD) Receives Supportive FDA Pre-IND Feedback for EW-001 CAR-T Phase 1 Trial in Mesothelioma](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRUppMkREX0xQbnZFM19BOEduTlFCeWtFam1vUzFLazl2RWhHYktaS2FYWDBScjMwYW1RVXQ4YTdjdWpJVTFTaHVvUW91U3h5Z09lMDdWUThaVmFMRjZvVklYQ25xUnZyZmVLQS1sVTl3akFXWXhBb1FPRmlaaW9CWnRtSkQ0NVA3SkZBRTJKZ245ZzA0b1BFN3c1RmFLVkJ4bENpREsyTUE1clBESE05cGFnNDJvUXJDeVk2UjRZWjBnSzlTc3lrLTJwQlZUSmE1ZmNfVHRYcDFGdGNYSmZXRHN3?oc=5)
+
+2026-12-10
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRUppMkREX0xQbnZFM19BOEduTlFCeWtFam1vUzFLazl2RWhHYktaS2FYWDBScjMwYW1RVXQ4YTdjdWpJVTFTaHVvUW91U3h5Z09lMDdWUThaVmFMRjZvVklYQ25xUnZyZmVLQS1sVTl3akFXWXhBb1FPRmlaaW9CWnRtSkQ0NVA3SkZBRTJKZ245ZzA0b1BFN3c1RmFLVkJ4bENpREsyTUE1clBESE05cGFnNDJvUXJDeVk2UjRZWjBnSzlTc3lrLTJwQlZUSmE1ZmNfVHRYcDFGdGNYSmZXRHN3?oc=5)
+
+---
+
+### [$140 Million in Series E Financing to Advance Mesothelioma Treatment Development - Vivace Therapeutics](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
+
+2026-12-09
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
+
+---
 
 ### [Complete Response Without Surgery Reported in Pleural Mesothelioma Patient - Mesothelioma Guide](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUVTOGVqUTNmOHk5UWZrWFFSNmZLclZiSGdtVVhfeWMtNmhESFBySmJ4VjQtMFJNN29ybGViM0lnSER3OGw1QlRfNGhwTVE5aEZRMDdfbmRRRzl5X3RIdTRCZWhQa0xlVFJwd0F0aDB0NDBlVVFKOXJwd3kzb3l5a1VMMlFYaG9ud0Nr?oc=5)
 

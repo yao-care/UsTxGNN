@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Obiltoxaximab. 8 predicted indications."
 permalink: /news/obiltoxaximab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Obiltoxaximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Obiltoxaximab?">
-<strong>Obiltoxaximab</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Obiltoxaximab</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Obiltoxaximab with the lates
 <p><a href="{{ '/drugs/obiltoxaximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+2026-12-12 <span class="news-indication-tag">otitis externa</span>
+
+<span class="news-basis">Link: “otitis externa” → predicted indication “otitis externa” (L5)</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+---
 
 ### [Chagas disease diagnosis depends on clinical scenario and region, review finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
 

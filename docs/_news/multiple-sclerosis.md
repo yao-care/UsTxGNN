@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 18 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 19 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells - Science | AAAS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdzc1a0pDOGg5SVNlOUl5djdCbmFEc3VmRGdqSVlwSkNEa29DTEp0dHlqVXFKdlJTelNFRFZqQldoT0ItNkRLUmdYX055Ym1wMk9CQXk1MVpzc19FQkpON0JqcnE?oc=5)
+
+2026-12-11
+
+Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdzc1a0pDOGg5SVNlOUl5djdCbmFEc3VmRGdqSVlwSkNEa29DTEp0dHlqVXFKdlJTelNFRFZqQldoT0ItNkRLUmdYX055Ym1wMk9CQXk1MVpzc19FQkpON0JqcnE?oc=5)
+
+---
 
 ### [Drivers of the Relapsing-Remitting Multiple Sclerosis Market:](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUdJNy1IVUh1UTJiQ3NPODdUQjF2Rm90a0NZSHd0Qi1PNWxLa1JvcGZtVnZmX2Z0SWJwYmRqMHdmZnFuSVNpdmNXOWxtVE1tNFdIT1pXVTlBSGR0UGU3aHktYTUwOTl2VVBtY1RkTmpITHF5VVVGUnI4V2pqV2FGS0JBZnNlSVZUbHYyb2M2NFhyMWFoUGJLWE1lUmQ?oc=5)
 

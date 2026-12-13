@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteamine. 8 predicted indications."
 permalink: /news/cysteamine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Cysteamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteamine?">
-<strong>Cysteamine</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Cysteamine</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Cysteamine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies</li>
-<li>exocrine pancreatic insufficiency</li>
+<li class="indication-matched">exocrine pancreatic insufficiency<span class="indication-tag">📰 exocrine pancreatic insufficiency</span></li>
 <li>free sialic acid storage disease</li>
 <li>Hurler syndrome</li>
 <li>Steel syndrome</li>
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Cysteamine with the latest h
 <p><a href="{{ '/drugs/cysteamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Pancreatic Insufficiency Linked to Severe Edema in One Case](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSW1aYXJKTXlXU3RvZ2t5MllmQS1PUGsxQktuMWNNeXRXTF9Yeldhc1M5THljaDNrcWlxSjNrZk00QUZQLVZHSXItcU9Cd1hzQUM5eWVrM01qSFpSR2p5UUFmRlQ1Y21IM0JiOExmSFF5aGtwWkVoaXd0NG1ZSm9sMjl5SHlwdzRhVWpOZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">pancreatic insufficiency</span>
+
+<span class="news-basis">Link: “pancreatic insufficiency” → predicted indication “exocrine pancreatic insufficiency” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSW1aYXJKTXlXU3RvZ2t5MllmQS1PUGsxQktuMWNNeXRXTF9Yeldhc1M5THljaDNrcWlxSjNrZk00QUZQLVZHSXItcU9Cd1hzQUM5eWVrM01qSFpSR2p5UUFmRlQ1Y21IM0JiOExmSFF5aGtwWkVoaXd0NG1ZSm9sMjl5SHlwdzRhVWpOZw?oc=5)
+
+---
+
+### [Exocrine Pancreatic Insufficiency (EPI) Treatment Market Set for Steady Growth at 6.2% CAGR Through 2035 - Market.us Media](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnplMk5hdHhKSVVYMDhpYkFtUEE2TnJuNUprOG1YNlpFNGVRaVRUWmo3VThZTjY2YXR3RW1HZVdVUGtFRGttbWlnQjltQjFsc2VFTl9vd1RHTklFcnJQdVR3ejlMOWFUY3lVS0pUemJpQnlBall3bG03SXFBYlE3WDFZUDd3azlmMWhxVQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">exocrine pancreatic insufficiency</span>
+
+<span class="news-basis">Link: “exocrine pancreatic insufficiency” → predicted indication “exocrine pancreatic insufficiency” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnplMk5hdHhKSVVYMDhpYkFtUEE2TnJuNUprOG1YNlpFNGVRaVRUWmo3VThZTjY2YXR3RW1HZVdVUGtFRGttbWlnQjltQjFsc2VFTl9vd1RHTklFcnJQdVR3ejlMOWFUY3lVS0pUemJpQnlBall3bG03SXFBYlE3WDFZUDd3azlmMWhxVQ?oc=5)
+
+---
 
 ### [Venglustat Approval Reframes Treatment Goals in Gaucher Disease Type 3](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlV5YVR5S2ltM1lBQ1VCT29GUmxkZFdJLWJTaUFPaWp6UWZibXFEZkpMMDdHaDdOOXZCbzRsbTk4Ui1lb2lfajY0N3V0RktXX1ZTa3kyTjRnUVZSVTRaTVBIVnJCTUthLUZtZm1uNmJkTzgzT1FEZENldk56NUJ3YnJRV3lhcnZVOTBqbnhQUkNLdHBQc3RFSEZUdXZUMXE1ZG9KVA?oc=5)
 

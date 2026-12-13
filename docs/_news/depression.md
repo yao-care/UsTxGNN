@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 13 articles, 3 related drugs."
+description: "Health news about depression. 16 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (16)
 
 ### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
 
@@ -55,6 +55,30 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa
 2026-12-09
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+---
+
+### [Gan Mi-yeon Opens Up About Panic Disorder and Depression](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
+
+2026-12-09
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
+
+---
+
+### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
+
+2026-12-08
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
+
+---
+
+### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
+
+2026-12-08
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
 
 ---
 

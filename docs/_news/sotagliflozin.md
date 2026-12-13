@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Sotagliflozin News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 </div>
 
 ## Related News (50)
+
+### [UT San Antonio faculty help shape international recommendations for diabetes-related nerve damage - UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
+
+---
+
+### [Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUcxQnp3am9fMWZVc0o4WmN6SzU5QTZPTndBYUVnU0dOSE52emNUNkJYck5CbXRqdU9nQ2RfZzZ4ZlVZeTRTYWYzVmFCNHJwVzBfcEZUUi1PX2tjWGFRUHU1M1YzMzVWdjc4cFl6Zw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUcxQnp3am9fMWZVc0o4WmN6SzU5QTZPTndBYUVnU0dOSE52emNUNkJYck5CbXRqdU9nQ2RfZzZ4ZlVZeTRTYWYzVmFCNHJwVzBfcEZUUi1PX2tjWGFRUHU1M1YzMzVWdjc4cFl6Zw?oc=5)
+
+---
 
 ### [GLP-1s Are Changing How Much We Eat — But Are We Getting What We Need?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnNpM0t3WFlnYnloajl1LUswTlhteDJlbHJ5OUZVSkhVY2R6RlkyT09ZRExtZkFkWjU5Yl90eGR3cHRxazNWMHVlaWRnVndDY0t1NmFHRFZUcUZxNkhTaGNicEhudEhhYUpQMThzVWdkYm5PWjdtWU9RSm52TVJXZWNRM3MzZC1HUTNETjVPbXhMd00xZmc0b0hyZ3NlLUlsWGdjdGFCZTFhdkE?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWnJLM1VHMTI2blZqbmkxTmFobTFtbXBPY3JCZkxZLW43bnJxWGFOLXNjbmZuRkg5WlJPT2hMQmlLQjZ2a3pyVFllaDZDaUlhZHBGRjNQZmJ1RUhVMmszUGJqdExVaHJhcXJZZF9yQWxjUU9QOC1pN3RyaXhsMGRMeWp0ZFhPQzY1NzRiNjM5TWhYQQ?oc=5)
-
----
-
-### [TOI Medithon: Why managing diabetes means looking beyond blood sugar, from heart health and obesity to ki - The Times of India](https://news.google.com/rss/articles/CBMiugJBVV95cUxOZjlEMWJGV2V5VlFEaFJ1VzQ0Nmt5OHRhSVlHMUZ4NFFZMXVMeTdXd2k2b1U1TGFseGdoVVJWemR0MDdBVG5tYmZnNTI0aGtDdllqdFZaWUxiMTNCQWE2a18tZXJiLUhPSzlQWF9OV2w3dVNzeG8xcjNqUV9EODZWOEV4eDl0ZmpwM3ZjbmQ0TTFLcmY2aVltWlZxTElKUFNwVnFzRm12UEotTUhtSW1KbkVPWjFxSWloLXRiZkhnMlFOUElDWmg1WG4wYVhzb3I3dXdyVkpVb0hBWG9fUUhpeWc4bVdVd0xlRmV0dlZxNXVDTkUxUUhEWVJucUhuYmNEQnVvU0w3TjZmNU5jXzYwWUdmX04yc0FKemd3dHBOdXNyelZrZFlvTjZaUGlOd0tMbWpkbFR3QmtZUdIBvwJBVV95cUxOTkJpVUdNVTNERHB0eURuN3lLX05tN3BmZ013MjFoQUJnR1FrOGM5OFVBU1pvdHF3amU5b3pXMlhVZ0ZfUXhJWnVTWk1WMkZENkZDd084S1dpbkQzVEk2Zm1GMl84a1JnMnVkdV9LMjRVNjhvWVBkMFFnZmpZLVppck5CSDRBbHdWSGh2aUhEQ0hhSmpMUjNRWUdZbm9MclZmT243RUFXUG8wTkhiTUNNVUg0dWZHQW9neVBCZ2dzNS1BeEZXTjhRQzRUendKX29zSUQ1bVZNSnRxMFB5LWZjdk03V1RUS0JSYm9nQzlOczladG05aW5VN2VQNTF6Y3VsbC1zaVVLRTZQRnBFbF9QNHNJa1p6UUJjQ3k4RlhDelJ6ZURaWG0wLVhSUDRhN3ZiMi14aEpCblFQUFM2V25F?oc=5)
-
-2026-11-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiugJBVV95cUxOZjlEMWJGV2V5VlFEaFJ1VzQ0Nmt5OHRhSVlHMUZ4NFFZMXVMeTdXd2k2b1U1TGFseGdoVVJWemR0MDdBVG5tYmZnNTI0aGtDdllqdFZaWUxiMTNCQWE2a18tZXJiLUhPSzlQWF9OV2w3dVNzeG8xcjNqUV9EODZWOEV4eDl0ZmpwM3ZjbmQ0TTFLcmY2aVltWlZxTElKUFNwVnFzRm12UEotTUhtSW1KbkVPWjFxSWloLXRiZkhnMlFOUElDWmg1WG4wYVhzb3I3dXdyVkpVb0hBWG9fUUhpeWc4bVdVd0xlRmV0dlZxNXVDTkUxUUhEWVJucUhuYmNEQnVvU0w3TjZmNU5jXzYwWUdmX04yc0FKemd3dHBOdXNyelZrZFlvTjZaUGlOd0tMbWpkbFR3QmtZUdIBvwJBVV95cUxOTkJpVUdNVTNERHB0eURuN3lLX05tN3BmZ013MjFoQUJnR1FrOGM5OFVBU1pvdHF3amU5b3pXMlhVZ0ZfUXhJWnVTWk1WMkZENkZDd084S1dpbkQzVEk2Zm1GMl84a1JnMnVkdV9LMjRVNjhvWVBkMFFnZmpZLVppck5CSDRBbHdWSGh2aUhEQ0hhSmpMUjNRWUdZbm9MclZmT243RUFXUG8wTkhiTUNNVUg0dWZHQW9neVBCZ2dzNS1BeEZXTjhRQzRUendKX29zSUQ1bVZNSnRxMFB5LWZjdk03V1RUS0JSYm9nQzlOczladG05aW5VN2VQNTF6Y3VsbC1zaVVLRTZQRnBFbF9QNHNJa1p6UUJjQ3k4RlhDelJ6ZURaWG0wLVhSUDRhN3ZiMi14aEpCblFQUFM2V25F?oc=5)
-
----
-
-### [A glucose-powered artificial neuroimmune axis for metabolic control](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzYXNQdjhBQ2dXY3JuckJ6Yk1zbjNjeGY5dmhoMnJjNDBRZXQ0ZHB6X29kcGUwd25GVmw2UVJsMXFQYXgzN3JCcVF2dkFhd2NCdWRHcWZ6Uk82cEtlamxv?oc=5)
-
-2026-11-18 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzYXNQdjhBQ2dXY3JuckJ6Yk1zbjNjeGY5dmhoMnJjNDBRZXQ0ZHB6X29kcGUwd25GVmw2UVJsMXFQYXgzN3JCcVF2dkFhd2NCdWRHcWZ6Uk82cEtlamxv?oc=5)
 
 ---
 

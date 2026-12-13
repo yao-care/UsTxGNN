@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omadacycline. 9 predicted indications."
 permalink: /news/omadacycline/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Omadacycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Omadacycline?">
-<strong>Omadacycline</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Omadacycline</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omadacycline with the latest
 <p><a href="{{ '/drugs/omadacycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+2026-12-12 <span class="news-indication-tag">otitis externa</span>
+
+<span class="news-basis">Link: “otitis externa” → predicted indication “otitis externa” (L5)</span>
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+---
 
 ### [Dad, 36, dies days after he was prescribed antibiotics for 'swimmer's ear' despite ambulance visiting home twice - The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWRPdDNzMnFvUWNDM210eXRPR0pxXzh0NHpiUW81d0laajI2QXlQV2RfMnFwT0tiU0hxbnFTSlpMWGZhVHNNOFhRdlZtem1HSTFhOGJKR2dMSGUtWHJkaTZpaVpUd1hKZVBua09yT1QwNGsycWVhSGhOSHBIQmpXMnFxWTUzWUpnTkh6R2xkRQ?oc=5)
 

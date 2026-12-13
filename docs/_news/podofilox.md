@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Podofilox. 9 predicted indications."
 permalink: /news/podofilox/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Podofilox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Podofilox?">
-<strong>Podofilox</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Podofilox</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <li>herpes zoster</li>
 <li>benign neoplasm of tongue</li>
 <li>benign neoplasm of hypopharynx</li>
-<li>cystic neoplasm</li>
+<li class="indication-matched">cystic neoplasm<span class="indication-tag">📰 cystic neoplasm</span></li>
 <li>mesenchymoma</li>
 <li>nasal cavity inverting papilloma</li>
 <li>tumor of testis and paratestis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <p><a href="{{ '/drugs/podofilox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">cystic neoplasm</span>
+
+<span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+---
 
 ### [Genital Warts Market Forecast to 2030: Size, Growth Rate, Trends, and Analysis - EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
 

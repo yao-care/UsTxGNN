@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">myelitis</span> <span class="news-indication-tag">optic neuritis</span>
+
+<span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+---
 
 ### [Up to 5 Years of Real-World Effectiveness and Safety of Brodalumab in](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmdTVm5BUl9xUjl6ejJBb2c1S1pXZzlCajFxVTh2R0M0MHVvZnEwLUhKUDVDaEdoLTFVQ3VSX2JZNnFBMnJEak9kVzhfNnQ5WVBGNmdIZ3VUQ1drdkV2MmRyNG8yZFZuSWFVOUJrMHo3NDZtWlNwd1FTZjlLczB5SDJqTGk0LTlSMmJfQi0wMUpGV1FxamZhWjgwN2Z0eEhMOXU3VWlacnV4cDdKRXJOaU1xSEtTSlpHVTA3WDk1eTBrb3FWMmZUZGNoOVlmcGNnWTJuTVJGRHJuZ2dXUWc5Q0s1WXpKZGhSc3dHR0lzVUZUWThEVU4tWjYxTko?oc=5)
 

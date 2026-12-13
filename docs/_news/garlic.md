@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Garlic. 10 predicted indications."
 permalink: /news/garlic/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Garlic News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Garlic?">
-<strong>Garlic</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Garlic</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Garlic with the latest healt
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>gastrin secretion abnormality</li>
-<li class="indication-matched">endometriosis of uterus<span class="indication-tag">📰 adenomyosis</span></li>
+<li>endometriosis of uterus</li>
 <li class="indication-matched">cerebral infarction<span class="indication-tag">📰 ischemic stroke</span></li>
 <li>renal hypoplasia, bilateral</li>
 <li>multiple endocrine neoplasia</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Garlic with the latest healt
 <p><a href="{{ '/drugs/garlic/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [Early Cardiac Surgery appears safe in patients of Infective Endocarditis complicated by Ischemic Stroke:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
 
@@ -51,16 +51,6 @@ This page combines the AI-predicted indications for Garlic with the latest healt
 <span class="news-basis">Link: “ischemic stroke” → predicted indication “cerebral infarction” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
-
----
-
-### [How AI Diagnosed a Medical Mystery My Doctors Missed for Decades](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVBoV1QteXlwWmxpSFJXc1NIcTJmUjM4b3BxWklfZWJJLXZNSjlnYkJudkJNUGMwYkFXZXFxQWpIV0JiUXZDdzdlc0JlQzUyX3VxRUgxNnJYdHZGM0hMSUdWaTFsOXlzekVPY0JYSWJ0d3FBUGh4SHp4SEVCNno1NGhSTE9GMS1fbW5MdmZIQm9WdlJLMXN5WjFNVlJmM0x0MHo4MjJtRUlSRGJveVE?oc=5)
-
-2026-11-12 <span class="news-indication-tag">adenomyosis</span>
-
-<span class="news-basis">Link: “adenomyosis” → predicted indication “endometriosis of uterus” (L5)</span>
-
-Source: [WSJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVBoV1QteXlwWmxpSFJXc1NIcTJmUjM4b3BxWklfZWJJLXZNSjlnYkJudkJNUGMwYkFXZXFxQWpIV0JiUXZDdzdlc0JlQzUyX3VxRUgxNnJYdHZGM0hMSUdWaTFsOXlzekVPY0JYSWJ0d3FBUGh4SHp4SEVCNno1NGhSTE9GMS1fbW5MdmZIQm9WdlJLMXN5WjFNVlJmM0x0MHo4MjJtRUlSRGJveVE?oc=5)
 
 ---
 

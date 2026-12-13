@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 31 articles, 9 related drugs."
+description: "Health news about aids. 32 articles, 9 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>31 news articles</strong> and 9 related drugs.
+<strong>aids</strong> currently has <strong>32 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+2026-12-12
+
+Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
 
 ### [Lake Charles sorority, clinic to host HIV and AIDS event - KPLC 7 News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkY1WGNjUW5tenVKUllXMXRuN3NQR0hDcW1zSG45azNObzN3Y2xZSEE0V3o0SHAyN0ZwTEZ2WE95S0laTVhSQUkxbHdQU3YwQlYyeVhzb1dRdWVEa1dOYkZEQk52NUxJX2VOaHZlTTFaUkRCU3A1eEhWc3hoa2RFSU53cVcydzhKMHc0Z0RRUV9sSlR3SVE?oc=5)
 

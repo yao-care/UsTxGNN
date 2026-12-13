@@ -3,9 +3,9 @@ layout: default
 title: "swimmer's ear (otitis externa) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about swimmer's ear (otitis externa). 3 articles, 15 related drugs."
+description: "Health news about swimmer's ear (otitis externa). 4 articles, 15 related drugs."
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # swimmer's ear (otitis externa) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about swimmer's ear (otitis externa)?">
-<strong>swimmer's ear (otitis externa)</strong> currently has <strong>3 news articles</strong> and 15 related drugs.
+<strong>swimmer's ear (otitis externa)</strong> currently has <strong>4 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “swimmer's ear” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Otitis externa ear drop suspension back in stock - Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+2026-12-12
+
+Source: [Vet Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUpGQjdmR0xsTWJoVXdSUTRYQ1RkNFBJU3ZyRXB0ZS1GdThiMENfU19FVld2RmdGRHVmQ0g3c1d1ZFBjVkFGUjFCUHF2RFZ0bW1ROTRXQWEtV0I4cUpxQVpMUkNiWHQzcmNVNkU0MXJPVXgwc2dPbWpsc1hLZmFWZ2tDVDNOSzFnZzFnSGtZOF9LREZBZUdTcEpBclhSYTBVOTFv?oc=5)
+
+---
 
 ### [Dad, 36, dies days after he was prescribed antibiotics for 'swimmer's ear' despite ambulance visiting home twice - The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWRPdDNzMnFvUWNDM210eXRPR0pxXzh0NHpiUW81d0laajI2QXlQV2RfMnFwT0tiU0hxbnFTSlpMWGZhVHNNOFhRdlZtem1HSTFhOGJKR2dMSGUtWHJkaTZpaVpUd1hKZVBua09yT1QwNGsycWVhSGhOSHBIQmpXMnFxWTUzWUpnTkh6R2xkRQ?oc=5)
 

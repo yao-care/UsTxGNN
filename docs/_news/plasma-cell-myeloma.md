@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 13 articles, 4 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 25 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,55 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (13)
+## Related News (25)
+
+### [At ASH, Myeloma Trials Test Whether MRD Gains Translate Into Lasting Benefit - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2Z5cGN5RDJGeGJjcUtOeTh0NFhxa2hoTWQ2V1FRSHRielptVlI5S3ZBVExRYWk2QThvMHc0bm42Z0VCYWQ2NnJCMU8xQl9TV2hUeXpxeXRhSG9hSkg1MUl4UFVWbGtYTklOUjJocE05SnIzeTd0Y1lnZXhKdjJJOG5rZFlsVVJFYWlDWVRyN2xNNG1BQzR4TS1RZ1VNZ1dIeHlZ?oc=5)
+
+2026-12-12
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2Z5cGN5RDJGeGJjcUtOeTh0NFhxa2hoTWQ2V1FRSHRielptVlI5S3ZBVExRYWk2QThvMHc0bm42Z0VCYWQ2NnJCMU8xQl9TV2hUeXpxeXRhSG9hSkg1MUl4UFVWbGtYTklOUjJocE05SnIzeTd0Y1lnZXhKdjJJOG5rZFlsVVJFYWlDWVRyN2xNNG1BQzR4TS1RZ1VNZ1dIeHlZ?oc=5)
+
+---
+
+### [Daratumumab Improves OS in High-Risk Smoldering Myeloma in Final AQUILA Analysis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPcFBFUEZiWWxUY0NYRTREVzUzVjFCS2t1UXB1Wkpta1FZZ1FKeFowMzNWaHZZLS1zcDlES2stSC05dl8wUDJrLUphM0g3Wm9zM0J2aXFjb1h0TzQ1VV9EbTFlQngwclRUQzZETTFZal8wOVZZWklsOWxRYVNYRm9wRFFuQW1BbnRQVm1RQXdUdGkzMEJtRWRHczFVM09yNXV4bVM5Yy13ZGc?oc=5)
+
+2026-12-12
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPcFBFUEZiWWxUY0NYRTREVzUzVjFCS2t1UXB1Wkpta1FZZ1FKeFowMzNWaHZZLS1zcDlES2stSC05dl8wUDJrLUphM0g3Wm9zM0J2aXFjb1h0TzQ1VV9EbTFlQngwclRUQzZETTFZal8wOVZZWklsOWxRYVNYRm9wRFFuQW1BbnRQVm1RQXdUdGkzMEJtRWRHczFVM09yNXV4bVM5Yy13ZGc?oc=5)
+
+---
+
+### [AQUILA Final Analysis: Daratumumab Improves Overall Survival in High-Risk Smoldering Multiple Myeloma](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5)
+
+2026-12-12
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5)
+
+---
+
+### [ASH 2026 Myeloma Preview: Bispecifics, CAR T, and Long-Term Data Headline Abstracts - Targeted Oncology](https://news.google.com/rss/articles/CBMigAFBVV95cUxNa3lyY3hQU0FNS1pEbXhwUDRfZkM0YlptMGxyUW9XTkw5cV9aSjMxYmlsdXpxclAzNVRiclEtbGpHQUZ0eXFRWW5VakJwSDV3TmJVR0Z6SUhGbE1YNEVJa3M0RkRIZU1wVXI1M0otQ09IY3ZURHNaY3pfMnR1OXJNag?oc=5)
+
+2026-12-11
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMigAFBVV95cUxNa3lyY3hQU0FNS1pEbXhwUDRfZkM0YlptMGxyUW9XTkw5cV9aSjMxYmlsdXpxclAzNVRiclEtbGpHQUZ0eXFRWW5VakJwSDV3TmJVR0Z6SUhGbE1YNEVJa3M0RkRIZU1wVXI1M0otQ09IY3ZURHNaY3pfMnR1OXJNag?oc=5)
+
+---
+
+### [FDA OKs Talquetamab Combos in Early-Line R/R Multiple Myeloma](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVzFPdlNxTmhyZWhEVTBoM21pajNFZWNqV09XQWZiZk9POUFmalZRMnZhWW5Bc0FTZ2U5LXc1OUtwc05GbXA2Wm9VOE9BenZ5VVdHT0pxYmZhQzRmMXZYYk5lRDctTVNHS2JEbkZRZ1ZtbnZjU3BhaEtBczQtOXZBSHgza203Yjl4bzB2N2xObk5KZC01NFNkNDM1U090YzlpbGRibVpLZXpfa2hj?oc=5)
+
+2026-12-11
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVzFPdlNxTmhyZWhEVTBoM21pajNFZWNqV09XQWZiZk9POUFmalZRMnZhWW5Bc0FTZ2U5LXc1OUtwc05GbXA2Wm9VOE9BenZ5VVdHT0pxYmZhQzRmMXZYYk5lRDctTVNHS2JEbkZRZ1ZtbnZjU3BhaEtBczQtOXZBSHgza203Yjl4bzB2N2xObk5KZC01NFNkNDM1U090YzlpbGRibVpLZXpfa2hj?oc=5)
+
+---
+
+### [FDA Approves Teclistamab Monotherapy in R/R Multiple Myeloma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3pWRExDbkttNm5ZbDM2NkFlTDk3by1xbUQ5RzRBdmd2bWNIYjhLN0MzOHRLbnZrTVIzVkw4cmcyLXQtNFFtallzV2xscElpazU2cFc0VzV4cHo2SmhYcGhjdEZEYjRaWXBRNDM0end1aUs3eTkxMlc5d0JuYXM1ZEthVjBDZGlQZENvbS1nTkFOVDVseDk2Qy1qV3BDWDNsZGx1R1NGMTljWHM?oc=5)
+
+2026-12-10
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3pWRExDbkttNm5ZbDM2NkFlTDk3by1xbUQ5RzRBdmd2bWNIYjhLN0MzOHRLbnZrTVIzVkw4cmcyLXQtNFFtallzV2xscElpazU2cFc0VzV4cHo2SmhYcGhjdEZEYjRaWXBRNDM0end1aUs3eTkxMlc5d0JuYXM1ZEthVjBDZGlQZENvbS1nTkFOVDVseDk2Qy1qV3BDWDNsZGx1R1NGMTljWHM?oc=5)
+
+---
 
 ### [New study uncovers potential weakness in drug-resistant myeloma - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaXhkd3B2V1J3azEwZ0NGV2ZRZDJxckROazNDemNtcjRBNWg3bHkwbEFER1JxN1hmcFN6azRpU19wM0ZYUndvbE5WRG9NNEdVMTZoWmt4SkpWZl9NSk1lSXVzTjJ2OUl4TUxnR0FfU0pRMGIwbTV1X3hIRHo0QkkwVkgyWXpZZEswSm5UV3dMYw?oc=5)
 
@@ -50,11 +98,43 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaX
 
 ---
 
+### [Radiotherapy Relieves Pain in Myeloma-Related Fractures](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVFtam9aY1RCZFB4RHNXUWgtek1nVV9iSlp6MEFoWGF6QzlBVlczSTJxMm03WEZlbG9YUFVQc0pNUjRhUWtFYmdXT3haS0tZdmFnRWtjbmc4U2lHbWxxSGxha3BURmpvZVlQOWdYTTUxZjVueVpwRWl4d1FibDZHbnpDVGF0WE9OaU1qdnpaYmNFZ3ZLQlBiUkVEMEhfcXhUdUQ3bVBwc1ZHR1lB?oc=5)
+
+2026-12-10
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVFtam9aY1RCZFB4RHNXUWgtek1nVV9iSlp6MEFoWGF6QzlBVlczSTJxMm03WEZlbG9YUFVQc0pNUjRhUWtFYmdXT3haS0tZdmFnRWtjbmc4U2lHbWxxSGxha3BURmpvZVlQOWdYTTUxZjVueVpwRWl4d1FibDZHbnpDVGF0WE9OaU1qdnpaYmNFZ3ZLQlBiUkVEMEhfcXhUdUQ3bVBwc1ZHR1lB?oc=5)
+
+---
+
+### [International Myeloma Working Group Criteria: Diagnostic, Staging, and Response Standards](https://news.google.com/rss/articles/CBMiekFVX3lxTFA5R1A3eDh6TEJMLW5YMzU0Z05yQm84cm54aUFRSnh0aEJkZlpGSnNpQk9YN2tCcW1uNDM5bkVuMTlTN211TlFTV3pqajJqR0xEVjlKeWlFX0E1cU9jLVR4cFRKQ0llVUw4VjFveXhDc2ZoejVibHI2eENn?oc=5)
+
+2026-12-10
+
+Source: [CASRAI](https://news.google.com/rss/articles/CBMiekFVX3lxTFA5R1A3eDh6TEJMLW5YMzU0Z05yQm84cm54aUFRSnh0aEJkZlpGSnNpQk9YN2tCcW1uNDM5bkVuMTlTN211TlFTV3pqajJqR0xEVjlKeWlFX0E1cU9jLVR4cFRKQ0llVUw4VjFveXhDc2ZoejVibHI2eENn?oc=5)
+
+---
+
 ### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
 
 2026-12-09
 
 Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+---
+
+### [10 Myeloma Studies at ASH Worth Your Attention](https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzZCQXdzTnQ0NHFBbG50all4N2N5aFVaLUo4cWFNV05PZmdvLWthTTN5MlM4NkFIRVdrVkR6aHM5YW1YX08ybGFzclNjQnVhRGF1cHBLUGY5a2lvYmdUWTZxS0NXQTN5RlBfckluWnVYUHM4Zk12M2Zxb1NNLWdjUGFyY1YzbVNZNU9HZ3c5RHFlclFnUlVBUw?oc=5)
+
+2026-12-09
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzZCQXdzTnQ0NHFBbG50all4N2N5aFVaLUo4cWFNV05PZmdvLWthTTN5MlM4NkFIRVdrVkR6aHM5YW1YX08ybGFzclNjQnVhRGF1cHBLUGY5a2lvYmdUWTZxS0NXQTN5RlBfckluWnVYUHM4Zk12M2Zxb1NNLWdjUGFyY1YzbVNZNU9HZ3c5RHFlclFnUlVBUw?oc=5)
+
+---
+
+### [Dr Nadeem on Daratumumab and Immunotherapy in Smoldering Myeloma - Targeted Oncology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHFBWmhjdkY1d2hKSXdENE5fT1V4SjhFUXh0QkxTTEdVVFZUajJrNkJsU0tSUkdFaEZuN2FDT050OUVjLWs3UmZrcEhvbGVpZzR1WWNMMFpqUFVaRDh1UWg4UWpQXy1KdE16d3J0a2lIaDFGenJwSUd5NkdqbkRkdV9XNm0tN2NBcGMwUEt6ZVBHVU1ZWWNHRGhVOVExSmZ6WTdwMW9aQQ?oc=5)
+
+2026-12-08
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHFBWmhjdkY1d2hKSXdENE5fT1V4SjhFUXh0QkxTTEdVVFZUajJrNkJsU0tSUkdFaEZuN2FDT050OUVjLWs3UmZrcEhvbGVpZzR1WWNMMFpqUFVaRDh1UWg4UWpQXy1KdE16d3J0a2lIaDFGenJwSUd5NkdqbkRkdV9XNm0tN2NBcGMwUEt6ZVBHVU1ZWWNHRGhVOVExSmZ6WTdwMW9aQQ?oc=5)
 
 ---
 
@@ -71,6 +151,22 @@ Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSU
 2026-12-07
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISldQOVZRTEtIbkdKQkotUV9qcFJrZ0JPUS1KS0dNWXlfX2YzLUpSV3U2UmpMaWZwdVRNY1lEV0VmLU1rWlo1VmJuQzlSSGljcUFTZWxCMzNDNzd3TWhJMU10WHlzWDRQRkU3bzZR?oc=5)
+
+---
+
+### [8 Multiple Myeloma Studies Patients Should Know at ASH 2026 - Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME0yakUzQUt6VDFwTlZ1NmM5dXE5amdER3hsbWMxSnRXeXZGWkh6UzNqR1dZRUJDcC1JeUF2VUxiRk5ZMVlDVjZIVDNKRzNGMGNGZVN6dk9tclE5WEthTzFINFo5TnpISDBzNkZMMTdjajluNVFUMktRZ210V2dzbEwtbEVHb01INlZPM2J6QVRCZ2Fj?oc=5)
+
+2026-12-07
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME0yakUzQUt6VDFwTlZ1NmM5dXE5amdER3hsbWMxSnRXeXZGWkh6UzNqR1dZRUJDcC1JeUF2VUxiRk5ZMVlDVjZIVDNKRzNGMGNGZVN6dk9tclE5WEthTzFINFo5TnpISDBzNkZMMTdjajluNVFUMktRZ210V2dzbEwtbEVHb01INlZPM2J6QVRCZ2Fj?oc=5)
+
+---
+
+### [The evidence reshaping multiple myeloma care ahead of ASH 2026 - Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
+
+2026-12-07
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
 
 ---
 

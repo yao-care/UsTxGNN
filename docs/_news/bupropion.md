@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Bupropion?">
-<strong>Bupropion</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Bupropion</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Magnesium for Sleep? It May Just Produce 'Expensive Urine'](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Newser](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
+
+---
 
 ### [Wayne State study could change how we think about and treat anxiety - WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
 
@@ -201,6 +211,26 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMm
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
+
+---
+
+### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+---
+
+### [BrainsWay Announces FDA Clearance Expanding Deep TMS Indications to Treat Major Depression and Comorbid PTSD Symptoms - The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
 
 ---
 
@@ -511,26 +541,6 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMihwFBVV95cU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [CNN](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlZmSFNFam9VWHVlZVlSNGRLMFJIcFBTM1o1WWpEZFJRRFdtSzhJMC1IZElrenpXSHhpMDVweTlPODMwOC02QkFlQ29abDl5VjVsdGhfMWNzWmpkcmZZSEc0VTNEVGtSWlNLbFlTSms3M3FsTm1qV0NjbElFZVRxMXJKSU9jb3MwX3c?oc=5)
-
----
-
-### [Scientists compared antidepressants over the long term. Three drugs stood out](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdEJaMW80eXY2VmNEZUtxUXlWbGJkTFR5RDNzdmtpOHA5VGhFX3hlNTQ4YndnbF9VUmNJMGNLUHU5Z0lvdVpxSEcwcFdSMlBzN1NfRUdnVDRYQUJIT2QwV1lRZlYtTlczcXAxZzQzQk8xVVBpTThvS2JZbDIzZTJ3aDdKTG5ZdmZldG1FYXQtMGo0blRJckFmOWRPS0hQbzBaY2V6TmROMkFid3U1NGtTLTNReUlFUGJEbWNDZ9IB0AFBVV95cUxQcndGaWZ6d1RiTVVZNHhnMDg5aDNhWnRTaDlxTXM1VFZHeWpVVjRUbnhnOWpvbndFZjFWRUo5MEtKX0JOVVBoSm5lUU1vMDRncV8xN1E3YXAzbEJEQnUyVzZ0d3c3RElBZHBRa29PdFpISG1nVm1CNDhVMzFsWkFoX0JpemEzaFZwZ1p2YTBuQmNjTEliMjd1WlBlU2xBQUc5d0E5NDA3U0NuTkZRUmp0WEhzMFpLNTBLejJya2JmNVg3dG5Da2xPSF9GS1VVZl9f?oc=5)
-
-2026-11-15 <span class="news-drug-tag">Duloxetine</span> <span class="news-drug-tag">Fluoxetine</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Cleveland.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdEJaMW80eXY2VmNEZUtxUXlWbGJkTFR5RDNzdmtpOHA5VGhFX3hlNTQ4YndnbF9VUmNJMGNLUHU5Z0lvdVpxSEcwcFdSMlBzN1NfRUdnVDRYQUJIT2QwV1lRZlYtTlczcXAxZzQzQk8xVVBpTThvS2JZbDIzZTJ3aDdKTG5ZdmZldG1FYXQtMGo0blRJckFmOWRPS0hQbzBaY2V6TmROMkFid3U1NGtTLTNReUlFUGJEbWNDZ9IB0AFBVV95cUxQcndGaWZ6d1RiTVVZNHhnMDg5aDNhWnRTaDlxTXM1VFZHeWpVVjRUbnhnOWpvbndFZjFWRUo5MEtKX0JOVVBoSm5lUU1vMDRncV8xN1E3YXAzbEJEQnUyVzZ0d3c3RElBZHBRa29PdFpISG1nVm1CNDhVMzFsWkFoX0JpemEzaFZwZ1p2YTBuQmNjTEliMjd1WlBlU2xBQUc5d0E5NDA3U0NuTkZRUmp0WEhzMFpLNTBLejJya2JmNVg3dG5Da2xPSF9GS1VVZl9f?oc=5)
-
----
-
-### [Common ADHD classroom accommodations may not help students succeed, study finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3gzTGlTZWNWdjZzNkMyT0JIbjFlc2F2cmxlbkI2RFd0QTM4VGtvSXI4SElRZHVBbjZKekx0NE52dkE3Uld4V2FWSUNLd2p4Q3Q2YXRtRGJfZmFDY1kwdGNDbXJjZ0NxV21Bc2NUUC13elRIRXhhVjV0ZnRHYmtRVjduNFRaM1k?oc=5)
-
-2026-11-13 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3gzTGlTZWNWdjZzNkMyT0JIbjFlc2F2cmxlbkI2RFd0QTM4VGtvSXI4SElRZHVBbjZKekx0NE52dkE3Uld4V2FWSUNLd2p4Q3Q2YXRtRGJfZmFDY1kwdGNDbXJjZ0NxV21Bc2NUUC13elRIRXhhVjV0ZnRHYmtRVjduNFRaM1k?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Telavancin?">
-<strong>Telavancin</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Telavancin</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,24 @@ This page combines the AI-predicted indications for Telavancin with the latest h
 <li>septicemic plague</li>
 <li>premalignant hematological system disease</li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
-<li>monoclonal gammopathy</li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
 <li>congenital hematological disorder</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/telavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">monoclonal gammopathy</span>
+
+<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
 
 ### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Ustekinumab?">
-<strong>Ustekinumab</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Ustekinumab</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (36)
 
 ### [Osteoarthritis Review Maps How Joint Forces Shape Disease](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa
 
 ---
 
+### [Topical Neo-A improved psoriasis-like lesions in mice](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGVQMVdmYl8zOWI2S2JCTUJ3ZHVRamlXV0JoVWstWV9SbkZkcWxldVBmNVd3anpMYzVMLXNPSF9FX3pYZVlqQ2NDREZ5aEt1MnRoRGJLQk9GRXZGS2ZMcXF2XzZ2eHJqWUtDYk9yTVFCcXZKNTZPMmVaZ2QxMTNmaGhOYTY?oc=5)
+
+2026-12-12 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGVQMVdmYl8zOWI2S2JCTUJ3ZHVRamlXV0JoVWstWV9SbkZkcWxldVBmNVd3anpMYzVMLXNPSF9FX3pYZVlqQ2NDREZ5aEt1MnRoRGJLQk9GRXZGS2ZMcXF2XzZ2eHJqWUtDYk9yTVFCcXZKNTZPMmVaZ2QxMTNmaGhOYTY?oc=5)
+
+---
+
 ### [CUHK pioneers Hong Kong’s first hip replacement approach combining 3D printing and robotic technology Elevating precision and durability in complex hip osteoarthritis - CUHK Communications and Public Relations Office](https://news.google.com/rss/articles/CBMizgJBVV95cUxQRWFiVnFZaUNyZjBhNkR4Qmx1V1plRThJQUZtck5feHZVZnhRcVRkQXlJWnAteXFyeHpZbEdWT1ZTS09HTTNKblhESC1SX0x1Qm5EZTZHcVpESmI3V2ZvYXpBWklrU1pKem5DLTE3U0NYYWdjeWU2c3FnM1NIemRHRmJZQUNOWUQzNHpYUk1vRTVoZy1BaFJVNFNkbU1xZXNkTEUzdWpGSDN1d2pWd3pXaUwxYy1rNl9hbTNFZTVwSTl5VXk1QnJDbFZlSVo2ZHNhT05fT1hEOFdiR1pNQ1N4TlBlSkZyd1M1eVVIcy0wYm44Q2VsdHNJek5LTUNlX0xuU1AwQ0hyVGp6cGctYW5pd2YtcUkwemY1Wll1NTFzaVphLWYzR0M2eExnQkVBeTh1NFhtQUxCX1NwQlRYanRXWndtSVhrWW8xbFFuZlhR?oc=5)
 
 2026-12-12 <span class="news-indication-tag">osteoarthritis</span>
@@ -71,6 +81,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [CUHK Communications and Public Relations Office](https://news.google.com/rss/articles/CBMizgJBVV95cUxQRWFiVnFZaUNyZjBhNkR4Qmx1V1plRThJQUZtck5feHZVZnhRcVRkQXlJWnAteXFyeHpZbEdWT1ZTS09HTTNKblhESC1SX0x1Qm5EZTZHcVpESmI3V2ZvYXpBWklrU1pKem5DLTE3U0NYYWdjeWU2c3FnM1NIemRHRmJZQUNOWUQzNHpYUk1vRTVoZy1BaFJVNFNkbU1xZXNkTEUzdWpGSDN1d2pWd3pXaUwxYy1rNl9hbTNFZTVwSTl5VXk1QnJDbFZlSVo2ZHNhT05fT1hEOFdiR1pNQ1N4TlBlSkZyd1M1eVVIcy0wYm44Q2VsdHNJek5LTUNlX0xuU1AwQ0hyVGp6cGctYW5pd2YtcUkwemY1Wll1NTFzaVphLWYzR0M2eExnQkVBeTh1NFhtQUxCX1NwQlRYanRXWndtSVhrWW8xbFFuZlhR?oc=5)
+
+---
+
+### [Vitiligo: When a Society Turns a Normal Skin Condition to a Social Problem](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXVkX2pPX3p6T3pLekxSbFhYWXFFeW1fRFU3RURzQlBSeUU4YlNSU0VwZWVweFJ6ZmotOFVTWVZ4QmxoRGloY19NYlJzWks4bG5zNXJ0Z29PVEtPXzhVY1I1TExGdHp1VFVkQmI1U3BEemJOUUI0N29mMkc2WTNHZTUyZ3BlY2IxWUZrT3l2LWV2enhnV2lCVkpoNHRmMzNraHRHcnF2NlZHU21sUTNB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → original (approved) indication</span>
+
+Source: [Countercurrents](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXVkX2pPX3p6T3pLekxSbFhYWXFFeW1fRFU3RURzQlBSeUU4YlNSU0VwZWVweFJ6ZmotOFVTWVZ4QmxoRGloY19NYlJzWks4bG5zNXJ0Z29PVEtPXzhVY1I1TExGdHp1VFVkQmI1U3BEemJOUUI0N29mMkc2WTNHZTUyZ3BlY2IxWUZrT3l2LWV2enhnV2lCVkpoNHRmMzNraHRHcnF2NlZHU21sUTNB?oc=5)
 
 ---
 
@@ -91,6 +111,26 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb2hwRjlhN1JWWld0NzloMm50TklycE0tRXBsTGFQbFc0aWNaUGhjZnRPLWVwbUhBSk5EMU9CZ1BzZmN2RFFkYzlTcw?oc=5)
+
+---
+
+### [Simone Biles reveals her years long silent battle with a frustrating skin condition: “I Googled it!”](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → original (approved) indication</span>
+
+Source: [https://latination.com/](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
+
+---
+
+### [Early Biologic Treatment for Psoriasis Linked to Faster Skin Clearance in Tokyo Study](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOTBoSTR1WkthcEFaRzBWZ0xieGM3cFBnaFBNZWI1cy1LNFRzcTlqZTlOTXdiNjJiVG5xWGYzQkxOMkRQdGhwelBsRlVSazFJeF91TWVEUEdtVHNWdy1ySUxVWU1aNU5LTGhNMjNlSmFSdXh1bTV2alp3WWVlTGVDNlctbXhrXzZVckMzdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxPOTBoSTR1WkthcEFaRzBWZ0xieGM3cFBnaFBNZWI1cy1LNFRzcTlqZTlOTXdiNjJiVG5xWGYzQkxOMkRQdGhwelBsRlVSazFJeF91TWVEUEdtVHNWdy1ySUxVWU1aNU5LTGhNMjNlSmFSdXh1bTV2alp3WWVlTGVDNlctbXhrXzZVckMzdw?oc=5)
 
 ---
 
@@ -161,6 +201,16 @@ Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articl
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGJwSXF0cmxILXVra28yS01XTlJESXlzcXJnbnFlTmdxZTJDZzZWTVc4TEFERXUtdWk3dFExdEdrWjVkazFFNTk4UmZEVGdDRm5leG81cnVXWGVieVpHMkxWZ3pLZG9VUjdReU5GSElpQmN2dEhJQmROYUxMbVFJSlZKM1REMGR1bWZKbFR3Ym54VF9UZHJLUnRR?oc=5)
+
+---
+
+### [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZjZQcHktYVpVOGszcGU3eUFOSmxWLXVTNGp0dlotZ1NyM0RaRGliczBhd2lMUWVlUmI2RFZ6TjI1aFU3QlR5X0dwRkI1TXAyeXNQT3FkZHFN?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eczema</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45eGU5NzFRZjZQcHktYVpVOGszcGU3eUFOSmxWLXVTNGp0dlotZ1NyM0RaRGliczBhd2lMUWVlUmI2RFZ6TjI1aFU3QlR5X0dwRkI1TXAyeXNQT3FkZHFN?oc=5)
 
 ---
 

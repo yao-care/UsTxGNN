@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>47 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (47)
+
+### [Magnesium for Sleep? It May Just Produce 'Expensive Urine'](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Newser](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
+
+---
 
 ### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
 
@@ -239,6 +249,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMm
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
+
+---
+
+### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 ---
 

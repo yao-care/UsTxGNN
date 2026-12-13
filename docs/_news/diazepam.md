@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
 
 ### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
 
@@ -61,6 +61,16 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
+
+---
+
+### [The Molecular Night Shift: Cloud-Clone Maps the Biology Behind Sleeplessness - EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
+
+2026-12-09 <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “sleeplessness” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
 
 ---
 
@@ -121,6 +131,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMm
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
+
+---
+
+### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about obesity (obesity disorder). 43 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # obesity (obesity disorder) News
@@ -42,11 +42,11 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDd2My00
 
 ---
 
-### [Natural Ozempic alternative sparks weight loss without side effects, research finds](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNy0zaF9NVGlWamowV0xIZDVVSmJXTlZaS2pQNHg5MUt1OGVUQlZudVRDaFd0Tm5iWTN3X3dhRW1aU0JSUmFfd3NsUDBPclJxM1dCR0ZwQThncnpEMFE4TzdoRDlaSnpoWlF4NjdaZThMNzJRNVNFWjQydGF1Vll4NHpneGlTTnNIeHJqeVdwZFZ2cnhnRU9zYzBkOGJQbmE5VGc?oc=5)
+### [LG Household & Health Care: “OHUI Ampoule Improves Skin Elasticity by Up to 14% After Obesity Treatment”](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
 
 2026-12-11
 
-Source: [Yahoo](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNy0zaF9NVGlWamowV0xIZDVVSmJXTlZaS2pQNHg5MUt1OGVUQlZudVRDaFd0Tm5iWTN3X3dhRW1aU0JSUmFfd3NsUDBPclJxM1dCR0ZwQThncnpEMFE4TzdoRDlaSnpoWlF4NjdaZThMNzJRNVNFWjQydGF1Vll4NHpneGlTTnNIeHJqeVdwZFZ2cnhnRU9zYzBkOGJQbmE5VGc?oc=5)
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
 
 ---
 

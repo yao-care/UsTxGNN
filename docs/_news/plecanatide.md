@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plecanatide. 10 predicted indications."
 permalink: /news/plecanatide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Plecanatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Plecanatide?">
-<strong>Plecanatide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Plecanatide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Plecanatide with the latest 
 <p><a href="{{ '/drugs/plecanatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making - مكتب أبوظبي الإعلامي](https://news.google.com/rss/articles/CBMilwJBVV95cUxOYlFobDFWd2RKQmRtSWJ0d0owTEZjS3NwWUItWHhlUXZBRURmNkNSMWJ5cnZvWU50LWRWU3kxcUd3eVEyTmFLbHBYX1BNZXVVTDJlLVlMX216bmR5Wm51NHNQWGhnRjJPV3J5Z0tVbXVMOXBMVEdaV3g4SU16SmdsSmg3ZXVqOE1jdjZZbmFHdHBuVDZlZ3E1U0tReHg5cHVxbXFfYUVwclpwOEdjS3FDWVEtOUUwX3R2V2ZnYUpHbDQtaExhcVBpVkdScXVNcXAwU0FNT3AxMGViYnp4cnBxZ3FYU0hmYm50SWFHa2RSWTVMYk5qNVdZNGZEN2I1TlpKblhxaGxvQnRnMnZZc1VEX04tVzNxOGc?oc=5)
 
@@ -61,6 +61,16 @@ Source: [مكتب أبوظبي الإعلامي](https://news.google.com/rss/art
 <span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzRMWmxUTmJXQm9CTW1SdUZLLTMzNkpxak9tSVZDbGYzZmJCN3NXWGFDbmJrblNJQWdsamZmZUZtc1ZjTFlOWFZUY0xsRUNfaGg1WkFMTXVMdC1tb0tNWmFTMk0yay12VEdfRUIyOW9ORE5vRGpuZERjTm5ydGRUbWJ2WXNJQ3NfcEhWa0dQVlp1X0VSQ0x0dkN4MEhrUlA3R042elRhYmlUenE2Ull2anBDYnVQbg?oc=5)
+
+---
+
+### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
 
 ---
 

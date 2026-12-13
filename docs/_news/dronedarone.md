@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (28)
+
+### [Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4dERCUnNieDdyakxhNjVKUXhxQmtKQVhkYUVCWl85dU9ZTzBPRE1Jd3lqNWRGbFhVVzY2VHVnUkxucWFzbUpWVzFGdEJ0S0lBLTRKdGg2Smk1NFJzVDB3cnVKZUpyQzVfWlU1NXNlaWNkQw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Futurism](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4dERCUnNieDdyakxhNjVKUXhxQmtKQVhkYUVCWl85dU9ZTzBPRE1Jd3lqNWRGbFhVVzY2VHVnUkxucWFzbUpWVzFGdEJ0S0lBLTRKdGg2Smk1NFJzVDB3cnVKZUpyQzVfWlU1NXNlaWNkQw?oc=5)
+
+---
 
 ### [ChatGPT Spots Signs Of A Stroke While Helping A Man Fix His PC, Potentially Saving His Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjFaXzZjLVpuMzMtbHFGaXhiT2FLb0xzalRKUUVQejB2ZDYzMUZ5VVJtN0JQVWM1MzcxWnVuclhzZV9iZHRkMmktYXNXamRJcUFURnkxbldzcDNzOVdfbkM1T2RzQ3ZUX2dIWGFwaFhmb3dUNTI0dUxSSDJkY1k4MEdaYmpVTkdfbkhwemNzZG1TY1ZIQWI0bGFvNGlCVnlrN3JGMFBCVUFyUDNoR292Yl930gG3AUFVX3lxTE5iSmdFTVBEb3pQbVpWWDVjMTNobXo2VnRLdElIVHkxZ1VaU0JJUFNWWDJuTEhQRldQNmZHQ0szV0t4RDBUckRBcEZfSnFvUmoxTDh6N3AyYWdnUV8ydDVSQmhPTUtTbHl5YVJWdHdYcmZSQ0Q3MGtOVXZqM3lfM0s5ZDNsem5xT1NuS2hvSFctd0drTVJITzNIMi0waEdQLW5pOVBiek1lak5qS3pacHoxM2xQTUhaQQ?oc=5)
 
@@ -93,6 +103,16 @@ Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTF
 
 ---
 
+### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
+
+---
+
 ### [5 heart attack and stroke red flags may appear decades before an emergency - Fox News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSi1qblBtd1IyR3NHWmRSUUw3b3BFLTJDQ1ZXdlB6djQ3bk4yd3cwWFU0dVM2SjRVdmRieVdsMW5aNEhPNmFOMXZ4TDktd040eHh2Yk1IUWJNeC1HTmZjZUhQeUxieFpEM2hiQi1UUHV5bHJvYmNxNVpkaDQ4TlVLNngyN1pvQ29fQ2I3R1k3UHFJWExUYUpnX1NlOFAyWlHSAaQBQVVfeXFMTVhUNTNiOUx0NTdBTkkyVUZKRHdHX0I1MEJzODFlX05rTG1fTF9pSlNLT3E1TnA3RU1xVXo1a1pRNUdUdllkZktoNkNPS0dOZ2VJbXg0ejYxaG5jeVdxZWp4QXdHME9hR1FTOU9tTmhzZEI3bWpQa1JUSFBkQlo0ZDlpTkVsd0ttNWMzYldjZDhCWkl5Z01ka3BKS0FRS1dNVGc2X08?oc=5)
 
 2026-12-08 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
@@ -120,6 +140,16 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMEFwZVU3c
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
+
+---
+
+### [Andhra Pradesh to expand stroke treatment facility to six more government hospitals - The New Indian Express](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNU5IRzM2ZHpMeUdNMjdJMk5DMl9aYkd3V1hIbmZUZ0pkTHg3MWhoVVA2NmxWY2pHekJOV09HLXZReFc2Ynk0TWg0dnJxNmVYRE9fZXF5bDV2T3JESGJfNmFKQzlHTXl2azFPX3JIM1RqNUV3VkwtMW43RWpNX1R2QVlUMElhUy1NZXVzWmpRTnpJa1NBWmdzTU9RUE1WdFJUOW9WQ1NBNGx1Z0JfbEJnU2c1SzJlN2g5TFRwdWVDRVBEREpCX2JNTnNQN0JWVV85VkpEdmZ0bnBpWjZvTGc2bEtQSE_SAfIBQVVfeXFMTmhQVDlTVzN3SWZLVU9DaTQwSTIxZFN2SVJ6bndWNGdieFgxNHpsV1BuVDdXcUUySHFKVnVHYXlCdGN6M29INzBhYXlXeWgtUTFrbnJZSXBKbUg3bURpQVNoQ1NUaUJlblNLYlY4c1FCNFNMMXo5N0w4WDdGdWl3R3ZkTFRmMUFQTl9qTDI3akQyV2d3ZnZoWlpTbXlfMGRRbXBpYVB6SC1Qb0pGX0JKWWxkYjNGMXhsdlQ1NTBnZUp1S05SZ19zVUtCdVNEaURhcmYxZzQtZHF5bUdWTzZ2ZXl6MlpVcDNKb1NuTGhhYjdWUlE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The New Indian Express](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNU5IRzM2ZHpMeUdNMjdJMk5DMl9aYkd3V1hIbmZUZ0pkTHg3MWhoVVA2NmxWY2pHekJOV09HLXZReFc2Ynk0TWg0dnJxNmVYRE9fZXF5bDV2T3JESGJfNmFKQzlHTXl2azFPX3JIM1RqNUV3VkwtMW43RWpNX1R2QVlUMElhUy1NZXVzWmpRTnpJa1NBWmdzTU9RUE1WdFJUOW9WQ1NBNGx1Z0JfbEJnU2c1SzJlN2g5TFRwdWVDRVBEREpCX2JNTnNQN0JWVV85VkpEdmZ0bnBpWjZvTGc2bEtQSE_SAfIBQVVfeXFMTmhQVDlTVzN3SWZLVU9DaTQwSTIxZFN2SVJ6bndWNGdieFgxNHpsV1BuVDdXcUUySHFKVnVHYXlCdGN6M29INzBhYXlXeWgtUTFrbnJZSXBKbUg3bURpQVNoQ1NUaUJlblNLYlY4c1FCNFNMMXo5N0w4WDdGdWl3R3ZkTFRmMUFQTl9qTDI3akQyV2d3ZnZoWlpTbXlfMGRRbXBpYVB6SC1Qb0pGX0JKWWxkYjNGMXhsdlQ1NTBnZUp1S05SZ19zVUtCdVNEaURhcmYxZzQtZHF5bUdWTzZ2ZXl6MlpVcDNKb1NuTGhhYjdWUlE?oc=5)
 
 ---
 

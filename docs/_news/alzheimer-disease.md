@@ -64,6 +64,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMingJBVV95cU
 
 ---
 
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
+
+2026-12-10
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
+
+---
+
 ### [5 Minutes of Movement Tied to Half the Dementia Risk](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl9lYUV2Slg2QlNqZXZ6V2tXUmJINzVvQjNIN25JbF9kVWJtOTlDU1BCRnJMN2tneVRieG0zcFRGTmljSkdUNVJxQmJHUGQ0MmxjWE00R0hPNzcwaHk2d215eGFkMzBwckp2SFVHdDZxZ1YxNGNJa0FRLUZfMzUyS0ZiQ3RUWE93TzQ1ck9qeDh1cA?oc=5)
 
 2026-12-09
@@ -421,14 +429,6 @@ Source: [NPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM
 2026-11-27
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5)
-
----
-
-### [Missing Maryland man with Alzheimer’s shows up in Philadelphia, plays a piano - The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWpuU2lkcXEwRTEtT2YxXzVwOGpsSmtSZGlWZ1lxOEhpNEtKYWx2c3V3T19PNUgzVXppVi1tTHNUdEJTN2x4RVlIYS1KUVBPekd4MGtIT0NnWFBuZkVLc09tUk1jMk5fR2RqNzV4V2VkR3c4MVVWbWg5S0J1Q0tpQ3BhdGpoNFpoTTVhYXZnZV9Va00xdTZmYm15T3FMQVVLRVM5SEhvYVNMVWpOM0YwUzdTS21qYzBnY0FaaUcxaw?oc=5)
-
-2026-11-26
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWWpuU2lkcXEwRTEtT2YxXzVwOGpsSmtSZGlWZ1lxOEhpNEtKYWx2c3V3T19PNUgzVXppVi1tTHNUdEJTN2x4RVlIYS1KUVBPekd4MGtIT0NnWFBuZkVLc09tUk1jMk5fR2RqNzV4V2VkR3c4MVVWbWg5S0J1Q0tpQ3BhdGpoNFpoTTVhYXZnZV9Va00xdTZmYm15T3FMQVVLRVM5SEhvYVNMVWpOM0YwUzdTS21qYzBnY0FaaUcxaw?oc=5)
 
 ---
 

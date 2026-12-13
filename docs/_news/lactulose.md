@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <li>acute urate nephropathy</li>
 <li class="indication-matched">nephrolithiasis<span class="indication-tag">📰 kidney stones</span></li>
 <li>obstructive jaundice</li>
-<li>bile duct disease</li>
+<li class="indication-matched">bile duct disease<span class="indication-tag">📰 bile duct disease</span></li>
 <li>biliary tract disease</li>
 <li>hyperphosphatemia (disease)</li>
 <li>exercise-induced malignant hyperthermia</li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [The Number-1 Way to Prevent Painful Kidney Stones, According to Urologists](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEVLT1hNWU9kdFVqeUJSUGVDa3JzZlZxMW5KQWVHcUhpTHBMenFXbGY0M2U5NHBhd0hrUjl4Zl81MXlCZkdMZWdNMjNkejQyZ2xGODljamFibVZkaHBON0JtX0NuZUJZWFNYaTVHNk9IWWdUWUkyeW1uSlFldTJTdVdySEVoNWp6?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [Prevention](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEVLT1hNWU9kdFVqeUJSUGVDa3JzZlZxMW5KQWVHcUhpTHBMenFXbGY0M2U5NHBhd0hrUjl4Zl81MXlCZkdMZWdNMjNkejQyZ2xGODljamFibVZkaHBON0JtX0NuZUJZWFNYaTVHNk9IWWdUWUkyeW1uSlFldTJTdVdySEVoNWp6?oc=5)
+
+---
+
+### [New medicine for rare progressive bile duct disease recommended for authorisation - European Medicines Agency (EMA)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2FGdzVvWkE4MlM5dFRqSmFnMmI0SHBtWElySmo0aFE4RHZyZ29TMHhCaUUwcXJZYXZqcGdfQ0d0bm94V2Q5a0lRMGhXUmZPa0ZnREpJd2ItWVZ6U0VvcjZLZWx2YU80dktjQncwbTExSUVKU0ZvTkI0eG5wbzQ0THBYbVdxVENWcGZjYjNicWhUVTk0U1RhZmlDR0tfYkhDd1Q2TDUxTGZqdWs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bile duct disease</span>
+
+<span class="news-basis">Link: “bile duct disease” → predicted indication “bile duct disease” (L5)</span>
+
+Source: [European Medicines Agency (EMA)](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2FGdzVvWkE4MlM5dFRqSmFnMmI0SHBtWElySmo0aFE4RHZyZ29TMHhCaUUwcXJZYXZqcGdfQ0d0bm94V2Q5a0lRMGhXUmZPa0ZnREpJd2ItWVZ6U0VvcjZLZWx2YU80dktjQncwbTExSUVKU0ZvTkI0eG5wbzQ0THBYbVdxVENWcGZjYjNicWhUVTk0U1RhZmlDR0tfYkhDd1Q2TDUxTGZqdWs?oc=5)
 
 ---
 

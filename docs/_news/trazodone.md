@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
 
@@ -190,6 +190,16 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
+
+---
+
+### [BrainsWay Announces FDA Clearance Expanding Deep TMS Indications to Treat Major Depression and Comorbid PTSD Symptoms - The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
 
 ---
 

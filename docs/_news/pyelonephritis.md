@@ -3,9 +3,9 @@ layout: default
 title: "pyelonephritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pyelonephritis. 1 articles, 3 related drugs."
+description: "Health news about pyelonephritis. 2 articles, 3 related drugs."
 permalink: /news/pyelonephritis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # pyelonephritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about pyelonephritis?">
-<strong>pyelonephritis</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>pyelonephritis</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “pyelonephritis” and 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+2026-12-10
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+---
 
 ### [Meta-Analysis Finds Limited Support for Several Pyelonephritis Imaging Criteria](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
 

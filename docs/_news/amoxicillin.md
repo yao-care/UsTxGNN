@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amoxicillin. 8 predicted indications."
 permalink: /news/amoxicillin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Amoxicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Amoxicillin?">
-<strong>Amoxicillin</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+<strong>Amoxicillin</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Amoxicillin with the latest 
 <li>congenital analbuminemia</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
-<li>monoclonal gammopathy</li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
 <li>septicemic plague</li>
 </ul></li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Amoxicillin with the latest 
 <p><a href="{{ '/drugs/amoxicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">monoclonal gammopathy</span>
+
+<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
 
 ### [Over 100,000 streams of our Christmas album in just ONE WEEK! Thank you all so much! ❤️ Jack saw the doctor today and has a double ear infection. 😢 Hopefully his new medication will have him feeling better soon. Thank you for all the kind words! 🎶 Here i - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswNBVV95cUxNd2kzeXJlSXY4UVN3YkRFOEJBdHpGRm9YUGowZTg5dXFIM3g5VEk1RC1qb29vRDdkdHhEN09DYzUwdHk0by1wSGZzRV85amlLb0hVbDFwd1o2aU83NnlZRmtRX1RIRGxmaFFRYkV2WnJZSlE3aVRWNW5lTzNSWlpBemdpT3dlaVZPeERhZXFNeXRWNFVnTlVUMGhUWnZ6LXFvYU9zSlp0VUlUTWxtY3hoS08xRk01WkVGZFN3Q2R3MERyX0ZJOUtHUUtMWndTdjBtX1BnSEI4OTY1ZDZ4ZUJkdWtoeU16NVh1QWpiUFpsZmwtbXVncWtpaUgyWmZnb1pBbFdIZTNULTBPVk9UUU1fTzBiN096V092R2R0THQxSWt0SjJsRjNmWWUxZ2tjVE5wano5MXozTnNHRTdQVHpaOXhWbG5Rd1FYSHJrQWlseFl6bU9JUTZpZmhZd2VTLTZNMlpwVTRRVTZHOGduSmltT0drOWxuT2VyTG91dmpYTnZ2bWNJdFNmU2xaamRLa2czWmdsMHVlcG1BSkxEZHRRMnpMWjZicVZ6c3ppRFRFbnMzMEE?oc=5)
 

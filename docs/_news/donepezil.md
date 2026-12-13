@@ -82,6 +82,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMingJBVV95cU
 
 ---
 
+### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
+
+---
+
 ### [5 Minutes of Movement Tied to Half the Dementia Risk](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl9lYUV2Slg2QlNqZXZ6V2tXUmJINzVvQjNIN25JbF9kVWJtOTlDU1BCRnJMN2tneVRieG0zcFRGTmljSkdUNVJxQmJHUGQ0MmxjWE00R0hPNzcwaHk2d215eGFkMzBwckp2SFVHdDZxZ1YxNGNJa0FRLUZfMzUyS0ZiQ3RUWE93TzQ1ck9qeDh1cA?oc=5)
 
 2026-12-09 <span class="news-indication-tag">dementia</span>
@@ -529,16 +539,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOO
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [NPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM0xwRG0zeEN4UFNLVFVtd2NfTWJzUWFDQUlmRFhLQm1CTHdRR0RtdU1BUGVsdF9jV2hiMXllYU1LNXlOSHNDVF80SnJvVWVqU2ZtQkdoekZpUjBiX1FkYXI1ZmFtbzU2alVERnp4b3J2U3cySjhkMUxGc3dKMW9GMmc?oc=5)
-
----
-
-### [One type of physical activity is linked to a 20% higher dementia risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5)
-
-2026-11-27 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5)
 
 ---
 

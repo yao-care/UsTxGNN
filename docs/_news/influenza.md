@@ -3,9 +3,9 @@ layout: default
 title: "flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about flu (influenza). 46 articles, 1 related drugs."
+description: "Health news about flu (influenza). 47 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about flu (influenza)?">
-<strong>flu (influenza)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
+<strong>flu (influenza)</strong> currently has <strong>47 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “flu” and lists the d
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [What's Going Around in Metro Detroit: Influenza, COVID, sinus infections - ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1RaU1NhMzFPM1dQbmx6QXAxWE9TZTZ4SE91eUVZZnJ5NVBwaE00RXEzaEJDQlcyTmQzWXJVMDQ2TW9UNnFtN1NKYXA3RXZzd2Z5Y2RLdi03djdUcUtBT2RLaG5FWElRUjh2WjlXYlg1ejNrRzJZNW5wMzFDUmhRekpaT3FTQUJIWnJmMmhiRHBSZ1g3VV9sT0ZrRE1Da2ZrLV9rdy1rYWRORUREQmNQaVJjcG41ZkQxX0paZm4yYw?oc=5)
+
+2026-12-11
+
+Source: [ClickOnDetroit | WDIV Local 4](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1RaU1NhMzFPM1dQbmx6QXAxWE9TZTZ4SE91eUVZZnJ5NVBwaE00RXEzaEJDQlcyTmQzWXJVMDQ2TW9UNnFtN1NKYXA3RXZzd2Z5Y2RLdi03djdUcUtBT2RLaG5FWElRUjh2WjlXYlg1ejNrRzJZNW5wMzFDUmhRekpaT3FTQUJIWnJmMmhiRHBSZ1g3VV9sT0ZrRE1Da2ZrLV9rdy1rYWRORUREQmNQaVJjcG41ZkQxX0paZm4yYw?oc=5)
+
+---
 
 ### [Weekly US Influenza Surveillance Report: Key Updates for Week 48, ending December 5, 2026 - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE04N0RaVFkybkVzNDJDbVl2UzAwcTF5Q0NqZndBVEg3aG9lWTd5TkhSUjZ6d3NJVUJEcTJHZmE5VmRnem9WdWdQTWY0aFdKUUZySHFNSUNxa0pZV3FJeDNTX2NpUHY0WmN3b2c?oc=5)
 

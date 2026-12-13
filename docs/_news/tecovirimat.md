@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>14 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <li>vibrio infectious disease</li>
 <li>Klebsiella infectious disease</li>
 <li class="indication-matched">noma<span class="indication-tag">📰 noma</span></li>
-<li>lumpy skin disease</li>
+<li class="indication-matched">lumpy skin disease<span class="indication-tag">📰 lumpy skin disease</span></li>
 <li>idiopathic severe pneumococcemia</li>
 <li>coinfection</li>
 <li>phlebotomus fever</li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Salvianolic Acid A Restricts Lumpy Skin Disease Virus in Cell Studies](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUg1YzRjTkV2bmdWUVBZLVNTV0xTelF0R0RVOGI5V3JxUVRhaDRMQ2xlNlRoWWJienFENHJoWVlYcjl5Qk0wajFEZVFob0U0WGpXSG5ndUNJbGt6QUxZWjROcUl5ZTVXdGlfV0NaV0lQN0d3QXJTNzFpY2Y1dFZ4YjNIY0thZnl4R2c4eVVGLTA3cFhmLUM5WTdB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">skin disease</span> <span class="news-indication-tag">lumpy skin disease</span>
+
+<span class="news-basis">Link: “lumpy skin disease” → predicted indication “lumpy skin disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUg1YzRjTkV2bmdWUVBZLVNTV0xTelF0R0RVOGI5V3JxUVRhaDRMQ2xlNlRoWWJienFENHJoWVlYcjl5Qk0wajFEZVFob0U0WGpXSG5ndUNJbGt6QUxZWjROcUl5ZTVXdGlfV0NaV0lQN0d3QXJTNzFpY2Y1dFZ4YjNIY0thZnl4R2c4eVVGLTA3cFhmLUM5WTdB?oc=5)
+
+---
 
 ### [FAD NEWS: NOMA: A new creative neighbourhood for Abu Dhabi unveiled. - FAD Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pc0FCbUtzODNYVFFSdVpLU3hWLWpFTjhyUWJvTU0tdjJmTjRFT21iMkpPMUZaWnJtV0wzQlh0OGtQM3RrcnlscXpydzliUG03cmtUa2ZOcXNIaV9fSUZHTVl6ZGV0VU04eEVYSGpCRnN1d2VCX0xTRllra2hyQQ?oc=5)
 

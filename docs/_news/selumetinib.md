@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Selumetinib. 10 predicted indications."
 permalink: /news/selumetinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Selumetinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Selumetinib?">
-<strong>Selumetinib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Selumetinib</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Selumetinib with the latest 
 <p><a href="{{ '/drugs/selumetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Hydrogel Study Separates Mechanical and Matrix Signals in Schwannoma Cells](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkp3c1J3aGhrRTVEUk1fWm5rWThrMUtHdXFvbmtJcUY0QVU4QWtDNnp1VFRHQjg5UGppS1BJUzJIcE5STDFDRUZic0l4RDYyeDhpWl9SdmhUaWF3Sk5vTko3OXlMNTNnZmZVVmRZN3lqazBXbVVYZWEzMENJR2x5eDdVMjk2Z1ZfcUpXaGVpZDZObGxJM1c2X2x5ZWxTRHRv?oc=5)
+
+2026-12-12 <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “schwannoma” → predicted indication “peripheral nerve schwannoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkp3c1J3aGhrRTVEUk1fWm5rWThrMUtHdXFvbmtJcUY0QVU4QWtDNnp1VFRHQjg5UGppS1BJUzJIcE5STDFDRUZic0l4RDYyeDhpWl9SdmhUaWF3Sk5vTko3OXlMNTNnZmZVVmRZN3lqazBXbVVYZWEzMENJR2x5eDdVMjk2Z1ZfcUpXaGVpZDZObGxJM1c2X2x5ZWxTRHRv?oc=5)
+
+---
 
 ### [Schwannoma-Hemangioma Composite Tumor A Case Report with Proposed Morphological Considerations and Literature Review - SCIRP Open Access](https://news.google.com/rss/articles/CBMibkFVX3lxTE1lRV9FU3BhSHF0MHBEVDhRME8zcFZHMXh3NldMZ1c4cnpEUlRsY2ZkSzI1c2FDcXdHOWhmaTRXdnhGY2FzV2NlUVdDdmdPYmxsakxWU2Rocm1QRTJYZzBEeWJnczJ4MUszNE0wZFZn?oc=5)
 

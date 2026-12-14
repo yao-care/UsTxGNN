@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mafenide. 10 predicted indications."
 permalink: /news/mafenide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Mafenide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Mafenide?">
-<strong>Mafenide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Mafenide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Mafenide with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
+<li>irritable bowel syndrome</li>
 <li>cauda equina syndrome</li>
 <li>panuveitis (disease)</li>
 <li>iris disease</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Mafenide with the latest hea
 <p><a href="{{ '/drugs/mafenide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Exploratory Study Finds No Birdshot Uveitis IgG Signature Against Selected Melanoma Peptides](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
 
@@ -111,16 +111,6 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5)
-
----
-
-### [A new fiber supplement could help millions suffering from irritable bowel syndrome - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6NG54Z1ZGTjNWOXRhVU1STzdjb3BOMUU5VWNGQnlodDdoREJxbE1YSHAzSDNyQllJWnk4ay1SaGN5bXIweTVTWDZaZEg5RGJrRlByVWI5RWpfRmxHbUlwd2hYcjdxUXktZndReGVudw?oc=5)
-
-2026-11-14 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6NG54Z1ZGTjNWOXRhVU1STzdjb3BOMUU5VWNGQnlodDdoREJxbE1YSHAzSDNyQllJWnk4ay1SaGN5bXIweTVTWDZaZEg5RGJrRlByVWI5RWpfRmxHbUlwd2hYcjdxUXktZndReGVudw?oc=5)
 
 ---
 

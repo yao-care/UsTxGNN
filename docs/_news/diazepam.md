@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Midlife sleep drug could almost double risk of heart failure - Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+---
 
 ### [Insomnia Health Risks: 5 Expert Sleep Strategies - Daily Beirut](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2c0c0VSZ0w0SGdBbXloWGMzdjk4VW85OUhjbGFxYWxZWTN3WERNMndRV0dMQjktS2ZfX21vWVRtc3NJNEtuSFlrTkkzSnpnekMyM19iY3JiVGo1TGpoSWI0bDdGQklhemRteVlwbWpqV2U1dEd6ZWhCS0kyLVN6TVpJSUdORUNSalVkbGlYVmxUZmlycUVob0J3?oc=5)
 

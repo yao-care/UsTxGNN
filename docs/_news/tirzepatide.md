@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tirzepatide. 0 predicted indications."
 permalink: /news/tirzepatide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Tirzepatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Tirzepatide?">
-<strong>Tirzepatide</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Tirzepatide</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <p><a href="{{ '/drugs/tirzepatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [Tirzepatide in Adolescents With Obesity The SURMOUNT-ADOLESCENTS Randomized Clinical Trial](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdjJHWE1XQjAwQVhYVVQzZERjOThmMjJFRlBFazdoWTBJa3JIdmljNDlKOTlYS0ljYTEwZ0JJX1FFX1JsdGdNWnAtTk80Qkc5WFFOTkMySXMxMnpaQ2JsUG5NVktEVkhr?oc=5)
 
@@ -39,16 +39,6 @@ This page combines the AI-predicted indications for Tirzepatide with the latest 
 <span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdjJHWE1XQjAwQVhYVVQzZERjOThmMjJFRlBFazdoWTBJa3JIdmljNDlKOTlYS0ljYTEwZ0JJX1FFX1JsdGdNWnAtTk80Qkc5WFFOTkMySXMxMnpaQ2JsUG5NVktEVkhr?oc=5)
-
----
-
-### [I hit my goal weight on a GLP‑1 — what now? - Yahoo Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWWEySUZZM2Q5RVlKVzM2VUMtWDJWMUNPOUdXSWxUbmpBV0FrRnNyS1c2NUhTU3kwTnRLTmFkWUJ0eDhjVzFCcG15bmRTMkFJQV91SW9SbzR4RF9HRncydG1kUTRPSGZWTGp4Y0FtYXRJN2hhcE9xMV81TVhaVnhJR3dKTHpENWY1d1R2dUJmR1FtbTc1cWliYW4xclJmZmN6ZkFWR1BxdGthR3c2VGphVkhyUkI2bFJQZUNMWDFMMG9MZWhieGhF?oc=5)
-
-2026-11-13 <span class="news-drug-tag">Tirzepatide</span>
-
-<span class="news-basis">Link: “tirzepatide” → the news mentions this drug</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWWEySUZZM2Q5RVlKVzM2VUMtWDJWMUNPOUdXSWxUbmpBV0FrRnNyS1c2NUhTU3kwTnRLTmFkWUJ0eDhjVzFCcG15bmRTMkFJQV91SW9SbzR4RF9HRncydG1kUTRPSGZWTGp4Y0FtYXRJN2hhcE9xMV81TVhaVnhJR3dKTHpENWY1d1R2dUJmR1FtbTc1cWliYW4xclJmZmN6ZkFWR1BxdGthR3c2VGphVkhyUkI2bFJQZUNMWDFMMG9MZWhieGhF?oc=5)
 
 ---
 

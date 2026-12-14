@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <li>obsolete neurogenic bladder (disease)</li>
 <li>papillary conjunctivitis</li>
 <li>rhinitis</li>
-<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
+<li>irritable bowel syndrome</li>
 <li>anaphylaxis</li>
 <li class="indication-matched">neurocirculatory asthenia<span class="indication-tag">📰 soldier's heart</span></li>
 <li>atopic conjunctivitis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 
@@ -81,16 +81,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4Rz
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
-
----
-
-### [A new fiber supplement could help millions suffering from irritable bowel syndrome - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6NG54Z1ZGTjNWOXRhVU1STzdjb3BOMUU5VWNGQnlodDdoREJxbE1YSHAzSDNyQllJWnk4ay1SaGN5bXIweTVTWDZaZEg5RGJrRlByVWI5RWpfRmxHbUlwd2hYcjdxUXktZndReGVudw?oc=5)
-
-2026-11-14 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6NG54Z1ZGTjNWOXRhVU1STzdjb3BOMUU5VWNGQnlodDdoREJxbE1YSHAzSDNyQllJWnk4ay1SaGN5bXIweTVTWDZaZEg5RGJrRlByVWI5RWpfRmxHbUlwd2hYcjdxUXktZndReGVudw?oc=5)
 
 ---
 

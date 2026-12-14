@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Donepezil News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SbU5NaHlaZ2xGX0VrYWZOUVdKcUp1cjJVYUpUZnlXMFBrMlpWdnZ4cWc1bEFPYV9WYUE3elo3Um1xdHljZWlmR3MzTWFGdlZoOGhCdXhjeDZIdVQ3LXlPR1N1SWQ4UVJlc3lRSWt0MUpNemdUb3JybWRRQm10QdIBgwFBVV95cUxPQWVRbkxKejZPWEJsMW5HX245VHhiMDNVMTJsSm1hWVJjenpFQnhwM05TeGpjNGo2bWVITDlRUzBvRk1HLWh3X3ZIakFkUHFwZm1WQ3FPSFQxc202UTdCdldBeE92aml4aVBkRFFtT1RSVVN1YUNQeWZQelRNNlpmRFRrYw?oc=5)
+
+---
+
+### [Mouse Study Hints at a Surprising Link Between Nose-Picking And Alzheimer's](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHdWcnFjRlQ5a0ZjMmJqVTZ3N1REZEtRMTdQYXhFbzBqUTUtWnI5c2VHanVEZDZOMnRPalQzejMzdTlBUkc3cmF0aS1ycjN2UFhIakw0V3VlLUVkekFkUEl6dzNTNXl0cDdIZWtaaXFHc2RnYjZ3QWlfSjBKYlhOTXFPSFdlemJKNU1nM3kzQWdielFoMUUwV2F2dEI1cUhzdXdQdEJ3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHdWcnFjRlQ5a0ZjMmJqVTZ3N1REZEtRMTdQYXhFbzBqUTUtWnI5c2VHanVEZDZOMnRPalQzejMzdTlBUkc3cmF0aS1ycjN2UFhIakw0V3VlLUVkekFkUEl6dzNTNXl0cDdIZWtaaXFHc2RnYjZ3QWlfSjBKYlhOTXFPSFdlemJKNU1nM3kzQWdielFoMUUwV2F2dEI1cUhzdXdQdEJ3?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlVfQlpWa
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGRwaUJHWjJYVEw4OTBmNjU2N2FqeGpjWVdIaWhqa01ORVdpU3JIZHdCTk9RSldmeG1sUnlBU2w4WkdCTDByNHgwM0VLU0o1bFJXeVp1YXhaRENwS2lVVEY4N0w1d3lRQXlTQUQ3TU1KVnVJWlhYVG94YlVudmtlWmFVSU85S0dxRUo2SHpjSjR2SHhQTUdSckZ1aG1IeV9pWGFrQUl4SVE0TE9MNDZsYXBn?oc=5)
-
----
-
-### [12 strategies to cut your risk of dementia. Take this quiz to start](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM0xwRG0zeEN4UFNLVFVtd2NfTWJzUWFDQUlmRFhLQm1CTHdRR0RtdU1BUGVsdF9jV2hiMXllYU1LNXlOSHNDVF80SnJvVWVqU2ZtQkdoekZpUjBiX1FkYXI1ZmFtbzU2alVERnp4b3J2U3cySjhkMUxGc3dKMW9GMmc?oc=5)
-
-2026-11-27 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [NPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM0xwRG0zeEN4UFNLVFVtd2NfTWJzUWFDQUlmRFhLQm1CTHdRR0RtdU1BUGVsdF9jV2hiMXllYU1LNXlOSHNDVF80SnJvVWVqU2ZtQkdoekZpUjBiX1FkYXI1ZmFtbzU2alVERnp4b3J2U3cySjhkMUxGc3dKMW9GMmc?oc=5)
 
 ---
 

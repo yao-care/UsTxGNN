@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Spironolactone. 2 predicted indications."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Spironolactone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Spironolactone?">
-<strong>Spironolactone</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
+<strong>Spironolactone</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Spironolactone with the late
 <p><a href="{{ '/drugs/spironolactone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
+
+### [Heart Failure Can Relapse After Treatment Withdrawal, Review Finds](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS19RZ1RhSFlLLXZTWUE2OF9xSlpuaEVxTFk0eG5KRzluZ09vTGZ6d1dZQVFnbjVzYW41MzduQmJRY1N5cktoMHB0YjItVFFNcGQ5VXl4bEVKVHlnY2x4NVl5cm02d0tMeDRvWXJKb3ljLTdZVURIcl9YdnJpcmNUdEtQaG5lQkZPZVM0TXFUcHloYkZj?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS19RZ1RhSFlLLXZTWUE2OF9xSlpuaEVxTFk0eG5KRzluZ09vTGZ6d1dZQVFnbjVzYW41MzduQmJRY1N5cktoMHB0YjItVFFNcGQ5VXl4bEVKVHlnY2x4NVl5cm02d0tMeDRvWXJKb3ljLTdZVURIcl9YdnJpcmNUdEtQaG5lQkZPZVM0TXFUcHloYkZj?oc=5)
+
+---
+
+### [Midlife sleep drug could almost double risk of heart failure - Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+---
 
 ### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
@@ -68,7 +88,7 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtC
 
 ### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
 
-2026-12-09 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">diabetes</span>
+2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">high blood pressure</span>
 
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
@@ -93,6 +113,16 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEV
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
+
+---
+
+### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischemic stroke</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 19 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 17 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (17)
 
 ### [Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells - Science | AAAS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdzc1a0pDOGg5SVNlOUl5djdCbmFEc3VmRGdqSVlwSkNEa29DTEp0dHlqVXFKdlJTelNFRFZqQldoT0ItNkRLUmdYX055Ym1wMk9CQXk1MVpzc19FQkpON0JqcnE?oc=5)
 
@@ -165,22 +165,6 @@ Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV9
 2026-11-28
 
 Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkczblJjamdoVUdEd2FLM3AwcV91TjFkVkZiM0N3YmtjQnFhQk4wTTdCZUl4VUc5aklBc1p2MWNZTTFEWTRTX2x5bEI5eUpVdDFKQWRVRVpIWUpPcVJDb1E5MmNGRWZkNlFkWFk0eHY2RW1ielZFTWI2azZHM3BPNGl1aDlIaUtsbDhETEVQWS1XaVdoakNN?oc=5)
-
----
-
-### [Woman Spent Years Believing She Had Multiple Sclerosis Due to a Misdiagnosis. She Actually Had a Rare Autoimmune Disorder](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWk5yMDAwcmZfNjRfTHljZzlnV3hYLUF6SmFac2JwYXlIb3VWU3kxdEdYS2tkRzdZTDJzc0F5NlFaMUN0OEd0M2xyWHV4eGlVTVFKRExMcTNmSGNJYmxuQ2s5c3Z2T2xmVkNQTjFwM0JzM2ttRHlSNFZWYWtxcXhLMA?oc=5)
-
-2026-11-14
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWk5yMDAwcmZfNjRfTHljZzlnV3hYLUF6SmFac2JwYXlIb3VWU3kxdEdYS2tkRzdZTDJzc0F5NlFaMUN0OEd0M2xyWHV4eGlVTVFKRExMcTNmSGNJYmxuQ2s5c3Z2T2xmVkNQTjFwM0JzM2ttRHlSNFZWYWtxcXhLMA?oc=5)
-
----
-
-### [Woman Spent Years Believing She Had Multiple Sclerosis Due to a Misdiagnosis. She Actually Had a Rare Autoimmune Disorder](https://news.google.com/rss/articles/CBMilAFBVV95cUxNN1U5ZTJ2SDNRLTI4Ull2RlB1VzhMNlVpaUsyQjBILS0xaXRVU1RPVExOa255SWRXUXVwNllpTnF1TFBjVzc0Um8wR0ZiejVRMS1NVXFTaXdON2ZacEJ1Vi1PZXZIcjNodXJzUEdCTnpIZTJJWU9FYlNzUld5MUw1MmFsQmlZTG1PXzdWSUdCbHZTUGlX?oc=5)
-
-2026-11-14
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMilAFBVV95cUxNN1U5ZTJ2SDNRLTI4Ull2RlB1VzhMNlVpaUsyQjBILS0xaXRVU1RPVExOa255SWRXUXVwNllpTnF1TFBjVzc0Um8wR0ZiejVRMS1NVXFTaXdON2ZacEJ1Vi1PZXZIcjNodXJzUEdCTnpIZTJJWU9FYlNzUld5MUw1MmFsQmlZTG1PXzdWSUdCbHZTUGlX?oc=5)
 
 ---
 

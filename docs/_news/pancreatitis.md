@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 5 articles, 3 related drugs."
+description: "Health news about pancreatitis. 6 articles, 3 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>pancreatitis</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Study Combines Genetic and Protein Data to Refine Pancreatitis Risk](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWExiWGJGbWdaTmFSdmVUYkVmMWI1NFNaLXJld1ZLOTZEUmRfNEJPMFdqc0RvTG1VTjNJdUtwU3lzOWY4bDFPU1VmbUtjZ2laR05XelhSazRCb0dickM0QzJCdDR1d3JMbHFPSzZEaFlnSUozLThqMm92V3lHSS1IeXNZd0tMWFZTWjVqNW9VYjFTbDloM0N3?oc=5)
 
@@ -54,6 +54,14 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSG
 2026-12-11
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYlE1VVE0bmxVeGNmU1JOeXJSWXhWRU1WcTlzQktsUmRRUGNFWXpHdDJobTA5SU94X3FCSGdlTlVKQVp2WVU3czNacDd0ZTJwUFhoMjktbDl4YVVpYy1ldmc3bWpCNWc2TElwM0xjSFhqaDEzSzlZa2FZdFlvY1ZTdlVUWktVM2U5YnNrM0ZvbXBoYU5Mc3dfSlpBLVNPdnR4RVpJZDRUV2VqeW9acVpoaVpMZHBQQ3NvQjNOV0hn?oc=5)
+
+---
+
+### [Arterial Aneurysms Formed Within Seven Days During Severe Pancreatitis Treatment](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlpuTUlEWnZiQVhRRnNkdV83MGlYS3ROeFJRVUpQcV9TbmhXeElRemdPaVBPaE9rS0VkaXptY092SW0xMHBEV2lNZlZucjE1X280WnFna1VWTGV0N1lOYktlQ0N4V05vbkoyalBWeV82Ym1sM3QzcktfX09HMUxRa3ItaU5JbWZjZGp0MGlyblJTT3V4bUtSaFNQYWxjcUVFY0NBY1Q0MS0?oc=5)
+
+2026-12-10
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlpuTUlEWnZiQVhRRnNkdV83MGlYS3ROeFJRVUpQcV9TbmhXeElRemdPaVBPaE9rS0VkaXptY092SW0xMHBEV2lNZlZucjE1X280WnFna1VWTGV0N1lOYktlQ0N4V05vbkoyalBWeV82Ym1sM3QzcktfX09HMUxRa3ItaU5JbWZjZGp0MGlyblJTT3V4bUtSaFNQYWxjcUVFY0NBY1Q0MS0?oc=5)
 
 ---
 

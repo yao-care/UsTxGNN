@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 2 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 5 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [RBM20 Review Weighs Granule Toxicity in Inherited Cardiomyopathy](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUlPWExtU3J3YmxwT2N4bVNSaHlIUGx5d0JKbzI4T0tGcXYyUDZRbkUwNHlJX29RSTVUVXcwU1UzRXRBUHZfZTIwalhrUEhEcVZKcGppTlFidWJTYmx6RE5uLV90X0NsOTZrX0FhR0o2aWc0UUh0eGFHenE3cTJ1ZmRCcGRaZ0xtczRDUUstaUdaY1U?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUlPWExtU3J3YmxwT2N4bVNSaHlIUGx5d0JKbzI4T0tGcXYyUDZRbkUwNHlJX29RSTVUVXcwU1UzRXRBUHZfZTIwalhrUEhEcVZKcGppTlFidWJTYmx6RE5uLV90X0NsOTZrX0FhR0o2aWc0UUh0eGFHenE3cTJ1ZmRCcGRaZ0xtczRDUUstaUdaY1U?oc=5)
+
+---
+
+### [Cardiomyopathy can weaken the heart; early diagnosis helps prevent complications](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5)
+
+2026-12-13
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5)
+
+---
+
+### [Cardiomyopathy](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MQWxjc3hfYllmV19sU08xZU1FSGhTblA5clctam5IcHltMGg4MFJWYXVQa2tsX0Qtdzl2M2JCT2JZRC1FTGp0UFY5WF9wR2FwcEp2RXl5Zmw2dzlhdGc?oc=5)
+
+2026-12-10
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MQWxjc3hfYllmV19sU08xZU1FSGhTblA5clctam5IcHltMGg4MFJWYXVQa2tsX0Qtdzl2M2JCT2JZRC1FTGp0UFY5WF9wR2FwcEp2RXl5Zmw2dzlhdGc?oc=5)
+
+---
 
 ### [Marquay Collins Cause of Death: The Enlarged Heart That Took TikTok’s ‘Marquay the GOAT’ at 24 - The Union Star](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGZaZmFmQktKWndJTDdNY2gwMFBvTWVzUDMzTmtYc2g5el8zR0dmbXpsLWQ3TXJrX1ZGV1R5TXZ3dmExd0RZQnFfYjR3dWFieUt4ZDJlU3p5dlFLWHhfanMwdGRDalR3aW9TdDV5NkxCMUQxNzg4VTlKTnREV1ZDUHRwMF9WdjJaczRoOWRZWkY4RW9pMGtXXzBOenJUSWNRYXEtVGFzZFdFcEdKTGt3dWl4RHl5WmpBMTlIVQ?oc=5)
 

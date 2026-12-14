@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 25 articles, 4 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 26 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>26 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [At ASH, Myeloma Trials Test Whether MRD Gains Translate Into Lasting Benefit - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2Z5cGN5RDJGeGJjcUtOeTh0NFhxa2hoTWQ2V1FRSHRielptVlI5S3ZBVExRYWk2QThvMHc0bm42Z0VCYWQ2NnJCMU8xQl9TV2hUeXpxeXRhSG9hSkg1MUl4UFVWbGtYTklOUjJocE05SnIzeTd0Y1lnZXhKdjJJOG5rZFlsVVJFYWlDWVRyN2xNNG1BQzR4TS1RZ1VNZ1dIeHlZ?oc=5)
 
@@ -55,6 +55,14 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 2026-12-12
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPcFBFUEZiWWxUY0NYRTREVzUzVjFCS2t1UXB1Wkpta1FZZ1FKeFowMzNWaHZZLS1zcDlES2stSC05dl8wUDJrLUphM0g3Wm9zM0J2aXFjb1h0TzQ1VV9EbTFlQngwclRUQzZETTFZal8wOVZZWklsOWxRYVNYRm9wRFFuQW1BbnRQVm1RQXdUdGkzMEJtRWRHczFVM09yNXV4bVM5Yy13ZGc?oc=5)
+
+---
+
+### [Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
+
+2026-12-12
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
 
 ---
 

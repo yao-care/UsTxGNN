@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # diabetes (diabetes mellitus) News
@@ -32,6 +32,30 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Common diabetes drug fights heart-damaging inflammation in just two weeks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9sV3p4U29DU2YxVmZ4Qy1HWHBrVW85SnJEV0JkclI5RXFwNkp2TU9kRjczZWFhb2Z4eGVWMHZGVWxkNXM0elppVWF3T3NUY2JTZVRRcE1EYVFJRWdRdUlRWG1nbG5Lb1R0OTdwVUJ1OA?oc=5)
+
+2026-12-14
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9sV3p4U29DU2YxVmZ4Qy1HWHBrVW85SnJEV0JkclI5RXFwNkp2TU9kRjczZWFhb2Z4eGVWMHZGVWxkNXM0elppVWF3T3NUY2JTZVRRcE1EYVFJRWdRdUlRWG1nbG5Lb1R0OTdwVUJ1OA?oc=5)
+
+---
+
+### [Age Explained Much of the Cerebral Infarction Gap Across Diabetes Clusters](https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNckdTbC1hTGFUeUdGWWcwWm54MFNWemlESC0xRUVLazQ4M01ucHRFY1VuQ1R3Qi1OWkplNXRmYnBRY1NSVGpSQVVSTWlPSTE1YVRTSzZ6UWpMTmdxLVY3Zk9WUWk2YjBaWFJ4RU5zaExOQkxCMUE5R1dLQnA3MVFzTHNuY0FOS3JxRnFnaGJ0dF9kUmJkeWlqSmtucUpCV09Z?oc=5)
+
+---
+
+### [Harvard says risks from ultra-processed foods have been overcooked - The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
+
+2026-12-13
+
+Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
+
+---
 
 ### [UT San Antonio faculty help shape international recommendations for diabetes-related nerve damage - UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
 
@@ -62,14 +86,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS0
 2026-12-09
 
 Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnNpM0t3WFlnYnloajl1LUswTlhteDJlbHJ5OUZVSkhVY2R6RlkyT09ZRExtZkFkWjU5Yl90eGR3cHRxazNWMHVlaWRnVndDY0t1NmFHRFZUcUZxNkhTaGNicEhudEhhYUpQMThzVWdkYm5PWjdtWU9RSm52TVJXZWNRM3MzZC1HUTNETjVPbXhMd00xZmc0b0hyZ3NlLUlsWGdjdGFCZTFhdkE?oc=5)
-
----
-
-### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
-
-2026-12-09
-
-Source: [CNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBTdUJZ
 2026-11-22
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeEU0OUE1cEtSNGJ4UVlMRUR4ZHg2bXcxbmZIZ1RRQ2p5R0ZiX2dKa1ppdGhxNzIxR2k2aklQbzNwNXlEVmhWdEx6VG5YT0ZMcmtqZmljS3daeE9uX2N3U0lUZzRVb0tlQjQ2LXVQWnRoQXFvYXJQanlmenBVWERHZFljcmZqRjd1Y3NuZy1HR0FRQTAxUkJpaTBnMDRRSWxkV3Q0RDhpbW9za2YyeDJXYXE3TlNaMy05?oc=5)
-
----
-
-### [A Fitness Expert Shares 4 Ways To Undo The Effects Of Sitting All Day - HuffPost UK](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRnMtQ3UtNU5VT0dDckd4NWMyTHpOUWM5RUc5YnVLY1I1bDkySVZ3WVM0d0ptV3JnVktNeGdrSUtRQy00a1d2My1ibnZCUFpjX2lSNUdoeEsweGExeDBZb0lyZ0NEU0xvQVJONWVLZXA3cjcxSXpfUjRaU3RTaTVwZ3JYdVNHc3BpT3l4Z0JZZVAwb1FnWXlF?oc=5)
-
-2026-11-22
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRnMtQ3UtNU5VT0dDckd4NWMyTHpOUWM5RUc5YnVLY1I1bDkySVZ3WVM0d0ptV3JnVktNeGdrSUtRQy00a1d2My1ibnZCUFpjX2lSNUdoeEsweGExeDBZb0lyZ0NEU0xvQVJONWVLZXA3cjcxSXpfUjRaU3RTaTVwZ3JYdVNHc3BpT3l4Z0JZZVAwb1FnWXlF?oc=5)
-
----
-
-### [High blood sugar powers an experimental implant that helps improve glucose control in diabetes - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUF1YUpqbk9wRE1GYUJhT3ZWZXl2T2tRSnpzY1V1RU9jNW93Z3d1a29OQ1REREU1ZllVbDFWeGlTS3hoS1RxZWwzeDQydWpJXzlmVEZkZERaRkZwekpMWlFLNWpJcWdTSmZSUUQyYTQzXzhqbFV3aTh3OHdIbFR3RkktN044YVU?oc=5)
-
-2026-11-20
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUF1YUpqbk9wRE1GYUJhT3ZWZXl2T2tRSnpzY1V1RU9jNW93Z3d1a29OQ1REREU1ZllVbDFWeGlTS3hoS1RxZWwzeDQydWpJXzlmVEZkZERaRkZwekpMWlFLNWpJcWdTSmZSUUQyYTQzXzhqbFV3aTh3OHdIbFR3RkktN044YVU?oc=5)
 
 ---
 

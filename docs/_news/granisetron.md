@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>Tourette syndrome</li>
 <li>acute contagious conjunctivitis</li>
-<li>angioedema</li>
+<li class="indication-matched">angioedema<span class="indication-tag">📰 angioedema</span></li>
 <li>allergic urticaria</li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 
@@ -71,6 +71,16 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV
 <span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [HAE survey in Colombia reveals long diagnostic delays, treatment gaps - Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1d6bWdnR0dNS2ZyRTdGWDJJVkEyam5qbUNWdVFHUlBTb1ktWjVRdWxEN1Y3ZWV0Z1RvLTU4cjZQRlYwMnBYbzkzTWw2ZHZTNG5La3hOZDNpMlB3bW1ZbVdidUx3clhZbXdQRXZvbktLZU0wQW9aMXJqY1pMYzVkNVFiRmtNb2dBejVWaWYxS2N3OGlvT0pYeg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5)</span>
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1d6bWdnR0dNS2ZyRTdGWDJJVkEyam5qbUNWdVFHUlBTb1ktWjVRdWxEN1Y3ZWV0Z1RvLTU4cjZQRlYwMnBYbzkzTWw2ZHZTNG5La3hOZDNpMlB3bW1ZbVdidUx3clhZbXdQRXZvbktLZU0wQW9aMXJqY1pMYzVkNVFiRmtNb2dBejVWaWYxS2N3OGlvT0pYeg?oc=5)
 
 ---
 

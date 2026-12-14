@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 7 articles, 2 related drugs."
+description: "Health news about heart failure. 9 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Heart Failure Can Relapse After Treatment Withdrawal, Review Finds](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS19RZ1RhSFlLLXZTWUE2OF9xSlpuaEVxTFk0eG5KRzluZ09vTGZ6d1dZQVFnbjVzYW41MzduQmJRY1N5cktoMHB0YjItVFFNcGQ5VXl4bEVKVHlnY2x4NVl5cm02d0tMeDRvWXJKb3ljLTdZVURIcl9YdnJpcmNUdEtQaG5lQkZPZVM0TXFUcHloYkZj?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS19RZ1RhSFlLLXZTWUE2OF9xSlpuaEVxTFk0eG5KRzluZ09vTGZ6d1dZQVFnbjVzYW41MzduQmJRY1N5cktoMHB0YjItVFFNcGQ5VXl4bEVKVHlnY2x4NVl5cm02d0tMeDRvWXJKb3ljLTdZVURIcl9YdnJpcmNUdEtQaG5lQkZPZVM0TXFUcHloYkZj?oc=5)
+
+---
+
+### [Midlife sleep drug could almost double risk of heart failure - Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+2026-12-12
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+---
 
 ### [Heavier, Fewer Reps Lower Blood Pressure in Heart Failure Exercise](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHBfMlI3RmQtVFc1bS1JaTFVTjJpR2ZNNTBNZzA0NFQ0bE1ROW1JcmpobEd5ZEQtRHN1TUJNSkt1OW5SSURKUzhycklaUHhaZUcwam1NVUxCNWs5RURyakFpc0hqWllwR2ZkdmZsZ0VuTHo2akdzZDUtN1d5cUJNZk00bDZvaF9HcFlLd1BJS3YydGVy?oc=5)
 

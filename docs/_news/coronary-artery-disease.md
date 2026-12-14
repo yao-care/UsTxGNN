@@ -3,9 +3,9 @@ layout: default
 title: "coronary artery disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about coronary artery disease. 1 articles, 5 related drugs."
+description: "Health news about coronary artery disease. 2 articles, 5 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-14
 ---
 
 # coronary artery disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about coronary artery disease?">
-<strong>coronary artery disease</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>coronary artery disease</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “coronary artery diseas
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14
+
+Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+---
 
 ### [Single-cell variant-to-enhancer-to-gene map for coronary artery disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2TEViX2Vac2ZvQXFZV2VuN0UtT1ZoeDd1d1VBS2E5b3QzYURRWWRuUG5vc2FMTEVDdDRVUUZGVEo0ZzI4NDZfYU5ZWVJ3VkJCY3dvZ084Q21yeXZ4Q1pn?oc=5)
 

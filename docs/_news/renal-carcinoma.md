@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 1 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 2 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-14
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Arcus adds Summit cohort to ARC-20 kidney cancer study](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZUEJfOVNuZzNvVm15TmhGaDNUTDlUY1ByRnVTRDM4Wl95NWczTExFdUZpRUNBWjlBRGdPQlZyY3czOXVNYnRvbVNwbzRIZ21HcHZjSWt3NzdEeG9xV2RsRnhvbVJRWVBGcVBlR1dlOEhsVGNETEM3N0xGd3MzVHI1cHoxVnE4aUVsRFJiaVRyY00zdFBMNk1YNk5SeVJSODQ1V2RVelZnbmNGbG16ZGVkMA?oc=5)
+
+2026-12-08
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmVZUEJfOVNuZzNvVm15TmhGaDNUTDlUY1ByRnVTRDM4Wl95NWczTExFdUZpRUNBWjlBRGdPQlZyY3czOXVNYnRvbVNwbzRIZ21HcHZjSWt3NzdEeG9xV2RsRnhvbVJRWVBGcVBlR1dlOEhsVGNETEM3N0xGd3MzVHI1cHoxVnE4aUVsRFJiaVRyY00zdFBMNk1YNk5SeVJSODQ1V2RVelZnbmNGbG16ZGVkMA?oc=5)
+
+---
 
 ### [Deep learning for kidney cancer screening using non-contrast computed tomography](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUmN0VDNSY295U09IR0dQblJMamZQYVMybjdLT2MtcW9oclg4XzNqWWI5MFlYdmtLWnZRZUVTdWFISzJnWmN2WVBEb3FRLWtqLTVYWWtTaGEtanVtY1lN?oc=5)
 

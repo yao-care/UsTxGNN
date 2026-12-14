@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # dementia (alzheimer disease) News
@@ -37,6 +37,14 @@ This page brings together the latest health news about “dementia” and lists 
 2026-12-12
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SbU5NaHlaZ2xGX0VrYWZOUVdKcUp1cjJVYUpUZnlXMFBrMlpWdnZ4cWc1bEFPYV9WYUE3elo3Um1xdHljZWlmR3MzTWFGdlZoOGhCdXhjeDZIdVQ3LXlPR1N1SWQ4UVJlc3lRSWt0MUpNemdUb3JybWRRQm10QdIBgwFBVV95cUxPQWVRbkxKejZPWEJsMW5HX245VHhiMDNVMTJsSm1hWVJjenpFQnhwM05TeGpjNGo2bWVITDlRUzBvRk1HLWh3X3ZIakFkUHFwZm1WQ3FPSFQxc202UTdCdldBeE92aml4aVBkRFFtT1RSVVN1YUNQeWZQelRNNlpmRFRrYw?oc=5)
+
+---
+
+### [Mouse Study Hints at a Surprising Link Between Nose-Picking And Alzheimer's](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHdWcnFjRlQ5a0ZjMmJqVTZ3N1REZEtRMTdQYXhFbzBqUTUtWnI5c2VHanVEZDZOMnRPalQzejMzdTlBUkc3cmF0aS1ycjN2UFhIakw0V3VlLUVkekFkUEl6dzNTNXl0cDdIZWtaaXFHc2RnYjZ3QWlfSjBKYlhOTXFPSFdlemJKNU1nM3kzQWdielFoMUUwV2F2dEI1cUhzdXdQdEJ3?oc=5)
+
+2026-12-12
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHdWcnFjRlQ5a0ZjMmJqVTZ3N1REZEtRMTdQYXhFbzBqUTUtWnI5c2VHanVEZDZOMnRPalQzejMzdTlBUkc3cmF0aS1ycjN2UFhIakw0V3VlLUVkekFkUEl6dzNTNXl0cDdIZWtaaXFHc2RnYjZ3QWlfSjBKYlhOTXFPSFdlemJKNU1nM3kzQWdielFoMUUwV2F2dEI1cUhzdXdQdEJ3?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMisgFBVV95cUxOO
 2026-11-27
 
 Source: [NPR](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhFZ19kRm1iM0xwRG0zeEN4UFNLVFVtd2NfTWJzUWFDQUlmRFhLQm1CTHdRR0RtdU1BUGVsdF9jV2hiMXllYU1LNXlOSHNDVF80SnJvVWVqU2ZtQkdoekZpUjBiX1FkYXI1ZmFtbzU2alVERnp4b3J2U3cySjhkMUxGc3dKMW9GMmc?oc=5)
-
----
-
-### [One type of physical activity is linked to a 20% higher dementia risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5)
-
-2026-11-27
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5)
 
 ---
 

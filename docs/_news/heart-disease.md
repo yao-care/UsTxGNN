@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease (heart disease). 48 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 50 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # cardiovascular disease (heart disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
-<strong>cardiovascular disease (heart disease)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+2026-12-14
+
+Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+
+---
+
+### [Music executive and heart disease survivor leads efforts to improve women’s health](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeG5QSDhEZHcwQlROMHpwTnlKZW5BdFJBRGFOaEY5OXM5ZFZpUEd0RVkzRWJKTmhJRDNob0dwcG1BMGk0aWhJYWY5c1dBT2NMSmtsQXlXY2c1WTR1T0NjazAwdXUwR1FnLWVaemM0UFoxNHB1ODlWWWFTeU1DcHJYZ2o3UFJpVF9iRGstcXVGOGQtc0w5ci01a1ZHd3pnSWNxRDU0RlZJR3JoeG5IOHIwQnl2SklpM25KN1dR?oc=5)
+
+2026-12-14
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeG5QSDhEZHcwQlROMHpwTnlKZW5BdFJBRGFOaEY5OXM5ZFZpUEd0RVkzRWJKTmhJRDNob0dwcG1BMGk0aWhJYWY5c1dBT2NMSmtsQXlXY2c1WTR1T0NjazAwdXUwR1FnLWVaemM0UFoxNHB1ODlWWWFTeU1DcHJYZ2o3UFJpVF9iRGstcXVGOGQtc0w5ci01a1ZHd3pnSWNxRDU0RlZJR3JoeG5IOHIwQnl2SklpM25KN1dR?oc=5)
+
+---
+
+### [Weak family ties linked to higher risk of cardiovascular disease - Clinical Trials Arena](https://news.google.com/rss/articles/CBMingFBVV95cUxQVnlLOUdTajdDWlY4cWJ6SjZLQnFnNFVNS1RGcDRlTW91eHZtWlJIRXRKdENLbnNMRkN3YnpPQTBUVG8tSldPUzJhRXFiam5nM19iRnBLN3RyRS1iV1BiQ0tiLXVPZnBRaXEyX2RMY1VJRVlHQmtYSGpIYmxZWXdMNkNzTV93VnBPTC1DdEp6NmdkbWptR3lCa0hGWTFSZw?oc=5)
+
+2026-12-14
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMingFBVV95cUxQVnlLOUdTajdDWlY4cWJ6SjZLQnFnNFVNS1RGcDRlTW91eHZtWlJIRXRKdENLbnNMRkN3YnpPQTBUVG8tSldPUzJhRXFiam5nM19iRnBLN3RyRS1iV1BiQ0tiLXVPZnBRaXEyX2RMY1VJRVlHQmtYSGpIYmxZWXdMNkNzTV93VnBPTC1DdEp6NmdkbWptR3lCa0hGWTFSZw?oc=5)
+
+---
+
+### [Harvard says risks from ultra-processed foods have been overcooked - The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
+
+2026-12-13
+
+Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
+
+---
+
+### [Heart disease prevention should start in childhood, new guidelines say - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3lJWHJRcTlJeFh0ZUxqWG5vVDZoUTZPUTZOeTdyN21UeDZEZG9QbTZSZWxZb2d1MHl4bXZQOWcwQWtEWG41UUlHX2RMd3E2RzdZMHVHRm1faW52N1hOUjVhRWtvRUF1aWR6YTNza05ST1Y0bVlyd0wtZHRCcmRtREtwRmlQYzU1VG8taUFJMlZLdkRCa1NqUExEMm5JcHBkMDg2bFRWVlV6MVhKd1FfcdIBrAFBVV95cUxQbzMtS0FPYmpOczFOMVp1MlBEZmtTVEtWU1FaY3MySGJDN2ptZGlxcDd3UDQ2Tzd5MDM5WExLS2lXZU81bVBsS1hET0VKR0R2Z2NmWHQteTRxcGdEYmJTTXYtYjVZdTVYNjV6M2JqaDJjVlZjV3NXXzNhVFp2ZmF2SGE3SU5HdTlJQ1RiN2xYVGNYNUVVa3VqZU50bVhVemQ3dXhHWXFzTkZqLTJj?oc=5)
+
+2026-12-13
+
+Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3lJWHJRcTlJeFh0ZUxqWG5vVDZoUTZPUTZOeTdyN21UeDZEZG9QbTZSZWxZb2d1MHl4bXZQOWcwQWtEWG41UUlHX2RMd3E2RzdZMHVHRm1faW52N1hOUjVhRWtvRUF1aWR6YTNza05ST1Y0bVlyd0wtZHRCcmRtREtwRmlQYzU1VG8taUFJMlZLdkRCa1NqUExEMm5JcHBkMDg2bFRWVlV6MVhKd1FfcdIBrAFBVV95cUxQbzMtS0FPYmpOczFOMVp1MlBEZmtTVEtWU1FaY3MySGJDN2ptZGlxcDd3UDQ2Tzd5MDM5WExLS2lXZU81bVBsS1hET0VKR0R2Z2NmWHQteTRxcGdEYmJTTXYtYjVZdTVYNjV6M2JqaDJjVlZjV3NXXzNhVFp2ZmF2SGE3SU5HdTlJQ1RiN2xYVGNYNUVVa3VqZU50bVhVemQ3dXhHWXFzTkZqLTJj?oc=5)
+
+---
 
 ### [Skip the wine, lift weights: new heart disease prevention guidelines challenge old beliefs](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)
 
@@ -389,30 +429,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFd5
 2026-11-19
 
 Source: [STAT](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUDlHcFVVUF9oZ1M1Ti1FamZEVm01NEJ2aWJQTk1ZTkpxeFhTM2dlM0lJdW1HMHNkUkVBR3lNNk5VSGtPSjRmTl9wSjlhQUVGTGxTclBTVFZ0NHp5Rzc1cXVkbE5WSC1ZdDBqNTAydUZSR2lnYlNBVThfLXhzLS1SalE1MXpzTnNNVUFpYjIxUWJ5dUJ4VXc?oc=5)
-
----
-
-### [This Habit Could Raise Your Stroke Risk by 40%, New Study Suggests](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbjM5RVVXTVdQVnpmZlFsYUw4X2dBczE0UzVpcGVJWFEzazhReXhrZl9aWGgwbjFvM0tyMlE2NGVRbmxoQkx0NGRIMV9QcGZZVE02SFctV2VRZGtydHFPR2kzNTA3RDA2aVptUk5BMmZxbjZOcjJ2V0RVMA?oc=5)
-
-2026-11-19
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbjM5RVVXTVdQVnpmZlFsYUw4X2dBczE0UzVpcGVJWFEzazhReXhrZl9aWGgwbjFvM0tyMlE2NGVRbmxoQkx0NGRIMV9QcGZZVE02SFctV2VRZGtydHFPR2kzNTA3RDA2aVptUk5BMmZxbjZOcjJ2V0RVMA?oc=5)
-
----
-
-### [One-third of caregivers don’t know about this potentially deadly heart condition — despite seeing the warning signs - New York Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNzdvTlJXSG95MVlZRmdzTDhYSVBMcDZvYnFqemxjVjdZVUFQTE13U1JGMU1XVHdVdHlKTWE5YzhTUDlHY1l2a1gta1dQU3NIV1JoX1E5NEpuNUh1ZDluS1R4WGRZUXJmdjRkZzFWbmZHYi1jazdDRlp5VnAzUXpwMzlzdTRyN3QtNi1lU2NiM09jVHB4OHNEeTlZa3ZQNVNHR1hfSm1sVlI2MUFkZWozUjFld3JZdHFT?oc=5)
-
-2026-11-16
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNzdvTlJXSG95MVlZRmdzTDhYSVBMcDZvYnFqemxjVjdZVUFQTE13U1JGMU1XVHdVdHlKTWE5YzhTUDlHY1l2a1gta1dQU3NIV1JoX1E5NEpuNUh1ZDluS1R4WGRZUXJmdjRkZzFWbmZHYi1jazdDRlp5VnAzUXpwMzlzdTRyN3QtNi1lU2NiM09jVHB4OHNEeTlZa3ZQNVNHR1hfSm1sVlI2MUFkZWozUjFld3JZdHFT?oc=5)
-
----
-
-### [I’m a doctor and I take statins. There’s just one reason I may stop - The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJNa2tlbDZlTkROMDltTVAxbGVOc3pUUk5VRk8wMHdFMVAyYS1mY1hMd3ZIeVRWOWFuZDBEYXlkT3JTdVBCZ0dBc3NpM3pCRDJxbXRXM3RoN3hNMlI0MDJ1LVlKS0J3QmZmX0tsdGlURldObmkzS1p4LXJoTkRDaTBWRWJYVWV5UDZLRFZmaDRqc0RoOFEwR2x2akpkM2ViYQ?oc=5)
-
-2026-11-16
-
-Source: [The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJNa2tlbDZlTkROMDltTVAxbGVOc3pUUk5VRk8wMHdFMVAyYS1mY1hMd3ZIeVRWOWFuZDBEYXlkT3JTdVBCZ0dBc3NpM3pCRDJxbXRXM3RoN3hNMlI0MDJ1LVlKS0J3QmZmX0tsdGlURldObmkzS1p4LXJoTkRDaTBWRWJYVWV5UDZLRFZmaDRqc0RoOFEwR2x2akpkM2ViYQ?oc=5)
 
 ---
 

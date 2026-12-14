@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [RBM20 Review Weighs Granule Toxicity in Inherited Cardiomyopathy](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUlPWExtU3J3YmxwT2N4bVNSaHlIUGx5d0JKbzI4T0tGcXYyUDZRbkUwNHlJX29RSTVUVXcwU1UzRXRBUHZfZTIwalhrUEhEcVZKcGppTlFidWJTYmx6RE5uLV90X0NsOTZrX0FhR0o2aWc0UUh0eGFHenE3cTJ1ZmRCcGRaZ0xtczRDUUstaUdaY1U?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUlPWExtU3J3YmxwT2N4bVNSaHlIUGx5d0JKbzI4T0tGcXYyUDZRbkUwNHlJX29RSTVUVXcwU1UzRXRBUHZfZTIwalhrUEhEcVZKcGppTlFidWJTYmx6RE5uLV90X0NsOTZrX0FhR0o2aWc0UUh0eGFHenE3cTJ1ZmRCcGRaZ0xtczRDUUstaUdaY1U?oc=5)
+
+---
+
+### [Cardiomyopathy can weaken the heart; early diagnosis helps prevent complications](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5)
+
+---
 
 ### [FDA Approves POMBILITI + OPFOLDA for Adolescents With Late-Onset Pompe Disease - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0RYMUgwcXpsclVvTWxUSnJzbVlzNlZvYlotR1RKMXR6ZlkxeExQN0FmTFdGU1FNTlF3dU5qUUpxWUtJQ19tNmxfVGxQbUgzelk3UkVqb0wtVFlVSFhXWHg5Rk01SWdfSFJXQ1M5QW0yRFprTGhrZExwQmo3a2hnMS16Q2ZNYUw0NkRhbFA1SGNKeXBhRkNHRjdxalhoTUVmRFRkQ0tCUzJPSGF5M3cweWNZZUJVZUpCcWh0QQ?oc=5)
 
@@ -71,6 +91,16 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUpNU
 <span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWdlMnNjdWt2TFA4M3dncUllV3JaWmxZRFlad2JkcFRGYUJKV2RQc3lGd001WGlzal9NQ3V2ZzhSenc0ODlxeWFEMWVqdFhoRTBOaGpaYlduUUoyV1hreDdjR19jbDhOWEJCRFQxVF9lR05tMTZVeVBLazJUSVE3SmsxbF9BZ0E4WV9MTnR1RQ?oc=5)
+
+---
+
+### [Cardiomyopathy](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MQWxjc3hfYllmV19sU08xZU1FSGhTblA5clctam5IcHltMGg4MFJWYXVQa2tsX0Qtdzl2M2JCT2JZRC1FTGp0UFY5WF9wR2FwcEp2RXl5Zmw2dzlhdGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MQWxjc3hfYllmV19sU08xZU1FSGhTblA5clctam5IcHltMGg4MFJWYXVQa2tsX0Qtdzl2M2JCT2JZRC1FTGp0UFY5WF9wR2FwcEp2RXl5Zmw2dzlhdGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>postmenopausal atrophic vaginitis</li>
 <li>ulceration of vulva</li>
-<li>vulvar neoplasm</li>
+<li class="indication-matched">vulvar neoplasm<span class="indication-tag">📰 vulvar cancer</span></li>
 <li>breast fibrocystic disease</li>
 <li>AIDS</li>
 <li>apocrine adenosis of breast</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
 
@@ -121,6 +121,16 @@ Source: [American Academy of Sleep Medicine | AASM](https://news.google.com/rss/
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Smiley Movement](https://news.google.com/rss/articles/CBMidEFVX3lxTE1WWkRoOG94TzF0QjhWa3F3Qm81dHRTLTVDRXJxTnBvQUUtbkFQOUN2Qi1jQnVlSnFFbWNlRmd1cHptQUtFMDRfMmVQVHBLYTNjdW5uWVpQYkRvWjZ6c2hnZ1BOek1QS0xha19RWnY3X2dvVXpk?oc=5)
+
+---
+
+### [Persistent Vulvar Sore Diagnosed as Vulvar Cancer, Later Linked to Anal Cancer in Woman in Her 30s](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vulvar cancer</span>
+
+<span class="news-basis">Link: “vulvar cancer” → predicted indication “vulvar neoplasm” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
 
 ---
 

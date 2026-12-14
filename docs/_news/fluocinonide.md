@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluocinonide. 7 predicted indications."
 permalink: /news/fluocinonide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Fluocinonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Fluocinonide?">
-<strong>Fluocinonide</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
+<strong>Fluocinonide</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Fluocinonide with the latest
 <p><a href="{{ '/drugs/fluocinonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Mom's gut health and biology during pregnancy help predict child's eczema risk - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjg3bzVxTGNpVlQyTTlPYTBaeElUekk2dXYzTGtiVmZmT25CNjRjOEI3NUZTQW5hUlJnU2d0dUlnUEdoS2VCbk9rT0Y3amh2QWxfa0U0Zm9MaFUxaVhjVlYwVFZWaXhTUHNhV0ZMYUN1d0JiZVVvMU1BLURLeFR1UHBB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjg3bzVxTGNpVlQyTTlPYTBaeElUekk2dXYzTGtiVmZmT25CNjRjOEI3NUZTQW5hUlJnU2d0dUlnUEdoS2VCbk9rT0Y3amh2QWxfa0U0Zm9MaFUxaVhjVlYwVFZWaXhTUHNhV0ZMYUN1d0JiZVVvMU1BLURLeFR1UHBB?oc=5)
+
+---
 
 ### [Alopecia Areata Market Set for Strong Growth Through 2036 as](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
 

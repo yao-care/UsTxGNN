@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>50 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>47 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (47)
 
 ### [‘Highly pathogenic’ bird flu detected in South Dakota](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTNxYl9fUHpLNmdGMDliak1Rd2VLdGU3V1pLNnRxLXlPUTEwdW1tZFVYSVNBNWtjTXZVdS1CY0NoY2t6MVNxVHdpQTFIMzVTYlNBMkZwdE8zODVwTEJ2UzdHQ0I2VDZkeW1HY0dZV0NPRHI2ZW54ak1SWThnSUloVlZ2LXVnVGlleGxtVXd4cFZnUHh4YnQ2YtIBngFBVV95cUxQWEtzRVdfejlodmtrNXRfYnRZNkZGX196UzZ0VkRLN01CR2ZHem9vNk1nVjJ1RXNOM1dsNmp4R0h4eEtMcGFqTXhNelc1VHZKN0tQT0p4NGtiM2c1UTR0LVJhc0swWVNPSTFqS0lKaXVOZzNzSTB3b2d6Tzk4d3EwcnpCOVBkQnVEcDZRSU5rMVlSRU5fWHYwcnA0TVRmdw?oc=5)
 
@@ -503,36 +503,6 @@ Source: [WISN](https://news.google.com/rss/articles/CBMidkFVX3lxTE5haHNLQkR6STJp
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [PBS](https://news.google.com/rss/articles/CBMiugFBVV95cUxObzQyYkhqa3BjY1NtMkUtc3RaekMyTk93M1FReFh6REZ4d3R4WnktT29RN2JmWVFvbEpxVmpvSkJoSl83ZE1saWtUZDU0Ym5wYlR0dW5BUHJOTVdvUkRsOU4tNlJFOEFWZzlFZkJIXzVBT2xSc1FQbC16YXZSbTYwb1BrcWtsU3BUdnRFUjhteWdWcm9XNmhKdUpUa3dMMTJPaERiME01dEt4bVdMdmFDQ25wbVJhNE1abUE?oc=5)
-
----
-
-### [The US flu season is off to a very early start. It’s hitting the South and West now - AP News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0Mzb19TM0staG9UN2hSTUhhalFvTENMa3N1Z01KbW9BN0xNcFlyd3I4RnlaZE85NnVsTkViM0tTUHBYTTdQWXExaEJkcGdjUm56ZGJEbHRjZUZpSF8zc054U0JPRkJ2LXE4VXhVVWViMkFsdVdmazVTVDlwSkJndDVFdmltY0xubEpqR2ZGWHNYQQ?oc=5)
-
-2026-11-14 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [AP News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0Mzb19TM0staG9UN2hSTUhhalFvTENMa3N1Z01KbW9BN0xNcFlyd3I4RnlaZE85NnVsTkViM0tTUHBYTTdQWXExaEJkcGdjUm56ZGJEbHRjZUZpSF8zc054U0JPRkJ2LXE4VXhVVWViMkFsdVdmazVTVDlwSkJndDVFdmltY0xubEpqR2ZGWHNYQQ?oc=5)
-
----
-
-### [Bird flu outbreak raises pandemic concerns as virus spreads across US farms - Scripps News](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTZCR3MyZDByZ3JTZF9EYTdpYmVaYllkS2wtc1lJREd1Z25ZV09jTUlKN3dmdm9EVlBHcUlWZDdrcDBhNlFoWmZkM3RlYm41NEZrcTlvR2dUQzBEb0NRS3JYX0IwZDFtdkt3RlRndFJsUFR4VXhhTUY1UE1aR1hsNmhVX2xZWVNEXzZ4V0ltZzF5QlpWOGRlODBGc2pkUllXQjVNOUM2N0J4T2ZHTTM0?oc=5)
-
-2026-11-14 <span class="news-indication-tag">influenza</span>
-
-<span class="news-basis">Link: “influenza” → original (approved) indication</span>
-
-Source: [Scripps News](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTZCR3MyZDByZ3JTZF9EYTdpYmVaYllkS2wtc1lJREd1Z25ZV09jTUlKN3dmdm9EVlBHcUlWZDdrcDBhNlFoWmZkM3RlYm41NEZrcTlvR2dUQzBEb0NRS3JYX0IwZDFtdkt3RlRndFJsUFR4VXhhTUY1UE1aR1hsNmhVX2xZWVNEXzZ4V0ltZzF5QlpWOGRlODBGc2pkUllXQjVNOUM2N0J4T2ZHTTM0?oc=5)
-
----
-
-### [U.S. Flu Season Is Off To A Very Early Start — Especially In The South And West](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzlUMld2NUhUSE0wYVFTZFl3dUs5VUp5eFY1SHc1LXZPaXhXVXFhazFmZ3lxNWtQWXVtdEFzZzNrdXFhTDQzSFVadWZuRWdjclpLWEliOFJRU1h3NUFJcVVCaG5HR2t1UEdhdy1tU1RvLXhvd2htVVJFUFVNeWNmYWR2cmx3eUNwczd6ZnlfZjdpdzYxd3BLdzMwLXQ5R3I1TkHSAacBQVVfeXFMTndaS3RVRlF2VFEzc3VKZ2hjTW9OTEg0Yk9YMGVIR3BvVGVGajZ1R0J3bzlsay1vazZLMEN6SzFua1VoME5GX0hVbV96ZFM4aWVybmdSTkFMUTM4ZU9QZnlrb2pUY0hVRTVSYmtkMUtlbmhMZEYxaVZSVXpucGs5ZDJyUEVhaGZVOC1uWHVwR19ZdV9vRDFfV3ZmWmNMdDBzVzNEX1RFREU?oc=5)
-
-2026-11-13 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzlUMld2NUhUSE0wYVFTZFl3dUs5VUp5eFY1SHc1LXZPaXhXVXFhazFmZ3lxNWtQWXVtdEFzZzNrdXFhTDQzSFVadWZuRWdjclpLWEliOFJRU1h3NUFJcVVCaG5HR2t1UEdhdy1tU1RvLXhvd2htVVJFUFVNeWNmYWR2cmx3eUNwczd6ZnlfZjdpdzYxd3BLdzMwLXQ5R3I1TkHSAacBQVVfeXFMTndaS3RVRlF2VFEzc3VKZ2hjTW9OTEg0Yk9YMGVIR3BvVGVGajZ1R0J3bzlsay1vazZLMEN6SzFua1VoME5GX0hVbV96ZFM4aWVybmdSTkFMUTM4ZU9QZnlrb2pUY0hVRTVSYmtkMUtlbmhMZEYxaVZSVXpucGs5ZDJyUEVhaGZVOC1uWHVwR19ZdV9vRDFfV3ZmWmNMdDBzVzNEX1RFREU?oc=5)
 
 ---
 

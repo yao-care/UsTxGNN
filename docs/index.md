@@ -87,74 +87,38 @@ Reports by evidence level:
 
 <!-- local-home:end -->
 
-## Overview
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most FDA applications in these data
 
-UsTxGNN leverages the [TxGNN](https://www.nature.com/articles/s41591-024-03233-x) graph neural network to identify potential new therapeutic uses for existing FDA-approved drugs. This approach, known as drug repurposing or drug repositioning, can accelerate the discovery of new treatments by building on established safety profiles.
+| Medicine | Active FDA applications (NDA, ANDA, BLA) | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lv }} of {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.no_current.size > 0 %}
+### Medicines with no active FDA application
 
-### Key Features
+These medicines appear in these data, but none of their FDA applications (NDA, ANDA or BLA) is active. OTC monograph and other NDC listings without an application are not counted here.
 
-- **104,000+ FDA Drugs**: Comprehensive coverage of US FDA approved medications
-- **Deep Learning Predictions**: TxGNN graph neural network trained on a biomedical knowledge graph; uses already recorded in the graph are excluded
-- **Evidence Integration**: Links to ClinicalTrials.gov, PubMed, and DrugBank
-- **FHIR R4 Compatible**: Standardized healthcare data exchange
-- **SMART on FHIR**: EHR integration ready
+| Medicine | FDA applications in these data | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.no_current %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}{% if site.data.local_facts.no_current_more > 0 %}
+…and {{ site.data.local_facts.no_current_more }} more.
+{% endif %}{% endif %}
+{% if site.data.local_facts.recent_licence_reviews.size > 0 %}
+### Latest corrections in the review logs
 
-## Data Sources
+Facts on a report page that were checked against the FDA data (Drugs@FDA, NDC Directory) and corrected; each page lists its corrections in its Review Log.
 
-| Source | Description |
-|:-------|:------------|
-| [US FDA NDC](https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory) | National Drug Code Directory |
-| [TxGNN](https://zitniklab.hms.harvard.edu/projects/TxGNN/) | Graph neural network trained on a therapeutic knowledge graph |
-| [DrugBank](https://go.drugbank.com/) | Drug and target information |
-| [ClinicalTrials.gov](https://clinicaltrials.gov/) | Clinical trial evidence |
-| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | Biomedical literature |
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}{% endif %}
+<!-- home-lists:end -->
 
-## API Access
+## More about this site
 
-### FHIR R4 Endpoint
-
-```
-GET https://ustxgnn.yao.care/fhir/metadata
-```
-
-Available resources:
-- `MedicationKnowledge` - Drug information
-- `ClinicalUseDefinition` - Repurposing predictions
-
-### SMART on FHIR
-
-Launch the SMART app from your EHR system:
-```
-https://ustxgnn.yao.care/smart/launch.html
-```
-
-## Statistics
-
-| Metric | Value |
-|:-------|------:|
-| Total FDA Drugs | {{ site.data.mapping_stats.display.fda_products }} |
-| DrugBank Mappings | {{ site.data.mapping_stats.display.drugbank_ids }} |
-| Disease Ontology | {{ site.data.kg_stats.display.diseases }} |
-| Drug-Disease Relations | {{ site.data.kg_stats.display.drug_disease_relations }} |
-
-Total FDA Drugs counts the products in the [FDA National Drug Code Directory](https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory) data used by this site; DrugBank Mappings counts the distinct DrugBank IDs their active ingredients were mapped to.
-Disease Ontology and Drug-Disease Relations are counted from the [TxGNN knowledge graph](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IXA7BM) (Harvard Dataverse): disease nodes, and indication and contraindication links between drugs and diseases.
-
-## Citation
-
-If you use UsTxGNN in your research, please cite:
-
-```bibtex
-@article{huang2023txgnn,
-  title={A foundation model for clinician-centered drug repurposing},
-  author={Huang, Kexin and others},
-  journal={Nature Medicine},
-  year={2024},
-  publisher={Nature Publishing Group}
-}
-```
-
----
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
 
 ## Disclaimer
 
@@ -169,10 +133,3 @@ If you use UsTxGNN in your research, please cite:
 ---
 
 *Last updated: {{ page.last_modified_at | date: "%Y-%m-%d" }}*
-
----
-
-## About the Developer
-
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See the
-<a href="{{ '/about/' | relative_url }}">About</a> page for the full company and methodology background.

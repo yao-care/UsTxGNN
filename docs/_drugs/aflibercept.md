@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "AFLIBERCEPT"
 predicted_indications: ["esotropia"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-15
 description: "Aflibercept: predicted new indication Esotropia (evidence level L5). Approved use: Metastasis from malignant tumor of colon"
 ---
 
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **esotropia**, but **no clinica
 | Predicted New Indication | Esotropia |
 | TxGNN Prediction Score | 0.9938 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 9 of 9) |
-| Number of FDA Applications | 9 (active: 9) |
+| US Market Status | Marketed (active FDA-approved applications: 10 of 10) |
+| Number of FDA Applications | 10 (active: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -87,7 +87,7 @@ Currently no related literature available.
 | BLA761298 | PAVBLU | AMGEN INC | Injectable; injection | Valid |
 | BLA761350 | OPUVIZ | SAMSUNG BIOEPIS CO LTD | Injectable; injection | Valid |
 
-Showing 5 of 9 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 10 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

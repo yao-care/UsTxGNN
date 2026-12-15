@@ -830,8 +830,8 @@
     "u": "/drugs/phenylephrine/",
     "l": "L3",
     "i": "nasal cavity disease",
-    "lt": 59,
-    "lv": 42,
+    "lt": 60,
+    "lv": 43,
     "r": 3,
     "rs": "Removed: \"with 12 valid US licenses\"",
     "x": 0
@@ -995,8 +995,8 @@
     "u": "/drugs/atomoxetine/",
     "l": "L4",
     "i": "specific developmental disorder",
-    "lt": 11,
-    "lv": 10,
+    "lt": 12,
+    "lv": 11,
     "r": 4,
     "rs": "Removed: \"One further cancelled authorization (ANDA090609, Major Pharmaceuticals) is not shown, to keep…",
     "x": 0
@@ -1270,8 +1270,8 @@
     "u": "/drugs/losartan/",
     "l": "L4",
     "i": "malignant hypertensive renal disease",
-    "lt": 46,
-    "lv": 30,
+    "lt": 47,
+    "lv": 31,
     "r": 3,
     "rs": "Removed: \"with nine valid licenses in the compiled data\"",
     "x": 0
@@ -2246,6 +2246,17 @@
     "x": 0
    },
    {
+    "t": "Propranolol",
+    "u": "/drugs/propranolol/",
+    "l": "L5",
+    "i": "distal myopathy, Tateyama type",
+    "lt": 153,
+    "lv": 31,
+    "r": 4,
+    "rs": "Removed: \"with 8 valid licenses\"",
+    "x": 0
+   },
+   {
     "t": "Donepezil",
     "u": "/drugs/donepezil/",
     "l": "L5",
@@ -2265,17 +2276,6 @@
     "lv": 30,
     "r": 3,
     "rs": "Removed: \"with 13 valid licenses\"",
-    "x": 0
-   },
-   {
-    "t": "Propranolol",
-    "u": "/drugs/propranolol/",
-    "l": "L5",
-    "i": "distal myopathy, Tateyama type",
-    "lt": 153,
-    "lv": 30,
-    "r": 4,
-    "rs": "Removed: \"with 8 valid licenses\"",
     "x": 0
    },
    {
@@ -3621,6 +3621,17 @@
     "x": 0
    },
    {
+    "t": "Denosumab",
+    "u": "/drugs/denosumab/",
+    "l": "L5",
+    "i": "severe nonproliferative diabetic retinopathy",
+    "lt": 14,
+    "lv": 14,
+    "r": 5,
+    "rs": "“all 10 of 10 valid” → pointer",
+    "x": 0
+   },
+   {
     "t": "Desonide",
     "u": "/drugs/desonide/",
     "l": "L5",
@@ -3750,17 +3761,6 @@
     "lv": 13,
     "r": 2,
     "rs": "Corrected: \"Carisoprodol has six single-ingredient US licence records in the data compiled for this report\"",
-    "x": 0
-   },
-   {
-    "t": "Denosumab",
-    "u": "/drugs/denosumab/",
-    "l": "L5",
-    "i": "severe nonproliferative diabetic retinopathy",
-    "lt": 13,
-    "lv": 13,
-    "r": 5,
-    "rs": "“all 10 of 10 valid” → pointer",
     "x": 0
    },
    {
@@ -4160,6 +4160,17 @@
     "x": 0
    },
    {
+    "t": "Aflibercept",
+    "u": "/drugs/aflibercept/",
+    "l": "L5",
+    "i": "esotropia",
+    "lt": 10,
+    "lv": 10,
+    "r": 3,
+    "rs": "Removed: \"with all 6 licenses valid\"",
+    "x": 0
+   },
+   {
     "t": "Anastrozole",
     "u": "/drugs/anastrozole/",
     "l": "L5",
@@ -4312,17 +4323,6 @@
     "r": 3,
     "rs": "Removed: \"ation and the reason for the cancelled authoriz , since the only known product is an injection and…",
     "x": 5
-   },
-   {
-    "t": "Aflibercept",
-    "u": "/drugs/aflibercept/",
-    "l": "L5",
-    "i": "esotropia",
-    "lt": 9,
-    "lv": 9,
-    "r": 3,
-    "rs": "Removed: \"with all 6 licenses valid\"",
-    "x": 0
    },
    {
     "t": "Bexarotene",
@@ -4666,6 +4666,17 @@
     "x": 0
    },
    {
+    "t": "Fidaxomicin",
+    "u": "/drugs/fidaxomicin/",
+    "l": "L5",
+    "i": "staphylococcal scalded skin syndrome",
+    "lt": 8,
+    "lv": 8,
+    "r": 3,
+    "rs": "Removed: \"and all 5 of its 5 licenses are valid\"",
+    "x": 0
+   },
+   {
     "t": "Flecainide",
     "u": "/drugs/flecainide/",
     "l": "L5",
@@ -4960,17 +4971,6 @@
     "lv": 7,
     "r": 2,
     "rs": "Removed: \"the cancelled license status and\"",
-    "x": 0
-   },
-   {
-    "t": "Fidaxomicin",
-    "u": "/drugs/fidaxomicin/",
-    "l": "L5",
-    "i": "staphylococcal scalded skin syndrome",
-    "lt": 7,
-    "lv": 7,
-    "r": 3,
-    "rs": "Removed: \"and all 5 of its 5 licenses are valid\"",
     "x": 0
    },
    {
@@ -5810,6 +5810,17 @@
     "x": 0
    },
    {
+    "t": "Golimumab",
+    "u": "/drugs/golimumab/",
+    "l": "L5",
+    "i": "hypermobility of coccyx",
+    "lt": 5,
+    "lv": 5,
+    "r": 3,
+    "rs": "Removed: \"given the cancelled licenses\"",
+    "x": 0
+   },
+   {
     "t": "Halcinonide",
     "u": "/drugs/halcinonide/",
     "l": "L5",
@@ -6632,17 +6643,6 @@
     "lv": 3,
     "r": 4,
     "rs": "Removed: \"given that market status is cancelled only\"",
-    "x": 0
-   },
-   {
-    "t": "Golimumab",
-    "u": "/drugs/golimumab/",
-    "l": "L5",
-    "i": "hypermobility of coccyx",
-    "lt": 3,
-    "lv": 3,
-    "r": 3,
-    "rs": "Removed: \"given the cancelled licenses\"",
     "x": 0
    },
    {

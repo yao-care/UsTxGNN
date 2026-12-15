@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "DENOSUMAB"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Denosumab: predicted new indication Severe nonproliferative diabetic retinopathy (evidence level L5). Approved use: Osteoporosis (postmenopausal osteoporosis, drug-induced osteoporosis)"
 ---
 
@@ -50,8 +50,8 @@ but currently there are **0 clinical trials** and **0 directly relevant publicat
 | Predicted New Indication | Severe nonproliferative diabetic retinopathy |
 | TxGNN Prediction Score | 0.9963 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 13 of 13) |
-| Number of FDA Applications | 13 (active: 13) |
+| US Market Status | Marketed (active FDA-approved applications: 14 of 14) |
+| Number of FDA Applications | 14 (active: 14) |
 | Recommended Decision | Hold |
 
 A second, related prediction, **diabetic retinopathy** (score 0.9923, Evidence Level L4, Hold), is discussed in the evidence sections below because it is the only prediction with any supporting literature.
@@ -97,7 +97,7 @@ The drug has been marketed in the US (current status: see the Quick Overview and
 | BLA761392 | DENOSUMAB-DSSB | SAMSUNG BIOEPIS CO LTD | Injectable; subcutaneous | Valid |
 | BLA761398 | CONEXXENCE | FRESENIUS KABI USA LLC | Injection | Valid |
 
-Showing 5 of 13 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 14 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

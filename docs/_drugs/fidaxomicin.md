@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "FIDAXOMICIN"
 predicted_indications: ["staphylococcal scalded skin syndrome", "bullous impetigo", "inhalational botulism", "impetigo", "toxin-mediated infectious botulism", "vulvovaginal candidiasis", "hordeolum", "staphylococcus aureus pneumonia", "punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Fidaxomicin: predicted new indication Staphylococcal scalded skin syndrome (evidence level L5). In the US: 7 FDA applications (7 active)"
+last_modified_at: 2026-12-15
+description: "Fidaxomicin: predicted new indication Staphylococcal scalded skin syndrome (evidence level L5). In the US: 8 FDA applications (8 active)"
 ---
 
 # Fidaxomicin
@@ -50,8 +50,8 @@ but **no clinical trials and no publications** currently support this prediction
 | Predicted New Indication | Staphylococcal scalded skin syndrome |
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 7 of 7) |
-| Number of FDA Applications | 7 (active: 7) |
+| US Market Status | Marketed (active FDA-approved applications: 8 of 8) |
+| Number of FDA Applications | 8 (active: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -89,7 +89,7 @@ No literature is linked to the top-ranked prediction. The only publication linke
 | ANDA220374 | FIDAXOMICIN | TORRENT | Tablet; oral | Valid |
 | ANDA220465 | FIDAXOMICIN | SANDOZ | Tablet; oral | Valid |
 
-Showing 5 of 7 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 8 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

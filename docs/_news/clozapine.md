@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Clozapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Clozapine?">
-<strong>Clozapine</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Clozapine</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (37)
+
+### [nanocrystals from self-trapped excitons to bipolar resistive random-access memory](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
+
+---
+
+### [Overview of the Bipolar Disorder Drugs and Treatment Market Highlighting Major Trends and Industry Progress](https://news.google.com/rss/articles/CBMimwFBVV95cUxNekRBMVhJWXUtY3dwb1ZqV2FfMlpNNzlyRHRrRmxlSjI3Y1JMRUJnaGcwa1d3TDNyNXFaMFNtY2IzdnN5czNpSHliQXRMazFKalFhbmkwMG5XWHhJbmgyZHFRdEJuS0hCbmQ4X1ZGeEx6cS1sQXY4aVlfYThEOVhkTGp4UHlhdUFsNjRvVFZEQS04OHczYWRiZUZoNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNekRBMVhJWXUtY3dwb1ZqV2FfMlpNNzlyRHRrRmxlSjI3Y1JMRUJnaGcwa1d3TDNyNXFaMFNtY2IzdnN5czNpSHliQXRMazFKalFhbmkwMG5XWHhJbmgyZHFRdEJuS0hCbmQ4X1ZGeEx6cS1sQXY4aVlfYThEOVhkTGp4UHlhdUFsNjRvVFZEQS04OHczYWRiZUZoNA?oc=5)
+
+---
+
+### [BSP’s fall in UP raises concerns for BJP over emerging bipolar politics](https://news.google.com/rss/articles/CBMingFBVV95cUxOMmVzdnJFazE1X2taejIyQjZjWC1HdjFzWHNTN2VQa0YzR2tNWm9PWTU0MUlhemhzb3NSODdqakV4UnJZSWpFTUgxVkdwc0xMcTlpZnZVWS15YVQ0S01Sclg5bnFGNkdiSVplLU1mY004RkRldVNacGtEeGpvajREZC03ZzZubnpZSzZSWmdkZG5iTmFKUmdGaTZhZ1pBZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [FlipItMoney](https://news.google.com/rss/articles/CBMingFBVV95cUxOMmVzdnJFazE1X2taejIyQjZjWC1HdjFzWHNTN2VQa0YzR2tNWm9PWTU0MUlhemhzb3NSODdqakV4UnJZSWpFTUgxVkdwc0xMcTlpZnZVWS15YVQ0S01Sclg5bnFGNkdiSVplLU1mY004RkRldVNacGtEeGpvajREZC03ZzZubnpZSzZSWmdkZG5iTmFKUmdGaTZhZ1pBZw?oc=5)
+
+---
+
+### [‘Bipolar Blonde’ not your typical mental health book](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVk5EdmdKUXlqdjI1Yi1KdEc2WGdTQXo0dVgwU1lHRVQ4R2JQcEw1Ql9JbVRvdTk3WGFoQUhIMlc4aWhfZTQ2RkxTNXdERFpBbTZYTjBhY2R5MnRqNklzZS1Gdlg5eThTSXptQ2dBOFNJQ1FjM2tBUlVuNU1jMzd2a1ZnQ0hsMVnSAYwBQVVfeXFMTUxGckJEd1RGRFNMZEFFSnk2YnJlblJacjU1VGVNNGt3cF9aWFI3ZUVBT2tYMFg0ajRFeTltVE5WeTVlSm03R3VjZVhqc0plRWsxM2JNQjVGX25XV2NsazhrVkoxUC1GWGFyV0NDSGJLWGlHN1FYX0trUTJtZWtHQ2NJc2cxMXM4OUdBTDY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVk5EdmdKUXlqdjI1Yi1KdEc2WGdTQXo0dVgwU1lHRVQ4R2JQcEw1Ql9JbVRvdTk3WGFoQUhIMlc4aWhfZTQ2RkxTNXdERFpBbTZYTjBhY2R5MnRqNklzZS1Gdlg5eThTSXptQ2dBOFNJQ1FjM2tBUlVuNU1jMzd2a1ZnQ0hsMVnSAYwBQVVfeXFMTUxGckJEd1RGRFNMZEFFSnk2YnJlblJacjU1VGVNNGt3cF9aWFI3ZUVBT2tYMFg0ajRFeTltVE5WeTVlSm03R3VjZVhqc0plRWsxM2JNQjVGX25XV2NsazhrVkoxUC1GWGFyV0NDSGJLWGlHN1FYX0trUTJtZWtHQ2NJc2cxMXM4OUdBTDY?oc=5)
+
+---
 
 ### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 
@@ -70,6 +110,16 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV
 <span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L2); “bipolar” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 
 ---
 

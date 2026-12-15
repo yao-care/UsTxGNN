@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 bowel obstruction</span></li>
 <li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe disease</span></li>
 <li>myopathic intestinal pseudoobstruction</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Prolonged Conservative Management of Adhesive Small Bowel Obstruction in a Pregnant, Simultaneous Pancreas-Kidney Transplant Recipient: Multidisciplinary and Anesthetic Challenges](https://news.google.com/rss/articles/CBMivAJBVV95cUxNVkJ3WE1fbW9JLTNIa0VMci1ubUlmYUg4NE1MRzZPQzA3VGVpWVdhbWhPWEMyUXpxeUxUV0M1X2ZFYTd5TVlmWkZfSGgyYzFzbHc0ZDdEemZzblJRb3B2dzB3M0lmSkU5WTN2N3RPMFhiUXAxdDdzYUxVMnM3WDhXRzZnUk50eTNLZE1xbGNrZXJCZXdiTmtTLU9uRjVhV2R1ZlUtRlpVUFpFbG1BT0w0Wkt4UTYwSjBQOGRQd3hwRVRhVnkxaldnbjhudGZXd0pPWDdJQklWRkRrNkxEQ0FrYlRNekRhaEJLd0lReEMwZElCbjlzYmdnVVdMX0xaS1dGeHV2TkZMdDg1UzdQNlFTcGVENUFfSEV4TERTQXJwUy1jLU55Nzc4TmRrbWxhNHhzekNHbnlMMWxCVnh6?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMivAJBVV95cUxNVkJ3WE1fbW9JLTNIa0VMci1ubUlmYUg4NE1MRzZPQzA3VGVpWVdhbWhPWEMyUXpxeUxUV0M1X2ZFYTd5TVlmWkZfSGgyYzFzbHc0ZDdEemZzblJRb3B2dzB3M0lmSkU5WTN2N3RPMFhiUXAxdDdzYUxVMnM3WDhXRzZnUk50eTNLZE1xbGNrZXJCZXdiTmtTLU9uRjVhV2R1ZlUtRlpVUFpFbG1BT0w0Wkt4UTYwSjBQOGRQd3hwRVRhVnkxaldnbjhudGZXd0pPWDdJQklWRkRrNkxEQ0FrYlRNekRhaEJLd0lReEMwZElCbjlzYmdnVVdMX0xaS1dGeHV2TkZMdDg1UzdQNlFTcGVENUFfSEV4TERTQXJwUy1jLU55Nzc4TmRrbWxhNHhzekNHbnlMMWxCVnh6?oc=5)
+
+---
 
 ### [RBM20 Review Weighs Granule Toxicity in Inherited Cardiomyopathy](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUlPWExtU3J3YmxwT2N4bVNSaHlIUGx5d0JKbzI4T0tGcXYyUDZRbkUwNHlJX29RSTVUVXcwU1UzRXRBUHZfZTIwalhrUEhEcVZKcGppTlFidWJTYmx6RE5uLV90X0NsOTZrX0FhR0o2aWc0UUh0eGFHenE3cTJ1ZmRCcGRaZ0xtczRDUUstaUdaY1U?oc=5)
 
@@ -94,6 +104,16 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWdlMnN
 
 ---
 
+### [Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5)
+
+---
+
 ### [Cardiomyopathy](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MQWxjc3hfYllmV19sU08xZU1FSGhTblA5clctam5IcHltMGg4MFJWYXVQa2tsX0Qtdzl2M2JCT2JZRC1FTGp0UFY5WF9wR2FwcEp2RXl5Zmw2dzlhdGc?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cardiomyopathy</span>
@@ -111,6 +131,16 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MQWxjc3
 <span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSmZKUWFYMTJSZjRmbGhpNHVSVWZYcDBaZVlhYTlnMDhxQ25YNUpfWTVLNWpHX3piNXFWN1VfSm9qTlpTcDZUeWE2aWh0NGFLeVlQaG45ZWNDbHR0a1ZVd01LR3lxbG50R0lTeDFnZ2ZsTndDd2MyVHQzcXhWTTdleDg3aXZLZTdBZlIyazJEQ0Z4WWJOdnVIb3ln?oc=5)
+
+---
+
+### [Person with bowel obstruction and right abdominal pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5)
 
 ---
 

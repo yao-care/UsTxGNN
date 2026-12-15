@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [New blood test could catch a deadly cancer before it’s too late, researchers say - Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
+
+---
 
 ### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+---
+
+### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 
 ---
 
@@ -71,6 +91,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm9ncVA0
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdE8wSWU3VUNiS1g2VGVLTThWdFdzVVQwS0VhLWUtYVlVbDNuOW9kVFpxMVA0Ym4yeWpsWlRHampVampvU29HWkIxdnZVVERsTVFfUEJ6Mld0azZzdnlaODhsT0JmbVhWanpnTDZFMHh2UzMzNnRNLTdwVEFSWTBWSWs4WW1pb3pmMEY1QnRRSi1Fa3E2Szd1YllNemRPOVAxZVE?oc=5)
+
+---
+
+### [Metastatic Colorectal Cancer and Nausea: Management and Nutrition Tips - Everyday Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZOc3VtMmU0eS01WlFxSy11Mzk2WkFnWXRER2dZNDVYbWdNTkl6b1pRRzIxbUxKY0NHTExpR1ZjbVlmT1BuWjI5bEQ0dEdfTHNWY0RadW1BZGJocEQ4R1FVaW84YWkyTUd0ZFMwVUl0bzRHN2RScE9NM1FFUFZ3NXl6U0xGMFNDdUxvUA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZOc3VtMmU0eS01WlFxSy11Mzk2WkFnWXRER2dZNDVYbWdNTkl6b1pRRzIxbUxKY0NHTExpR1ZjbVlmT1BuWjI5bEQ0dEdfTHNWY0RadW1BZGJocEQ4R1FVaW84YWkyTUd0ZFMwVUl0bzRHN2RScE9NM1FFUFZ3NXl6U0xGMFNDdUxvUA?oc=5)
 
 ---
 

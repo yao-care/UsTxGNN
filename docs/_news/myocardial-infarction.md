@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 21 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 23 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Needing Extra Pillows at Night? It Could Signal Heart Failure, Say Cardiologists](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
+
+2026-12-14
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
+
+---
+
+### [Exposure to Nighttime Light Increases Heart Attack and Stroke Risks, Study Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
+
+2026-12-12
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
+
+---
 
 ### [What Happens to Your Body When You Eat Avocado Toast Every Day, According to Dietitians - Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
 

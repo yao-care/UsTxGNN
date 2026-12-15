@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOVJJRTdlVXk4UGZPNmc4c1lyandPRTR4SURDbGhnSTlqN0ttMm5wWlFRZ1pUUkJZYlpvWmVKZlpBbmVBM1JGb3RJOVczWWdEYUFuSTB1MVVRclNGeHFJWWtObEk0dEVx?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOVJJRTdlVXk4UGZPNmc4c1lyandPRTR4SURDbGhnSTlqN0ttMm5wWlFRZ1pUUkJZYlpvWmVKZlpBbmVBM1JGb3RJOVczWWdEYUFuSTB1MVVRclNGeHFJWWtObEk0dEVx?oc=5)
+
+---
 
 ### [Msb2 Links Iron Sensing to Signaling and Virulence in Candida](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZm9FbjZEREsxUVJNcllDbGt5TDFnX0pkbExBQlFxekRuUVlJLUZMTl92bi1rbUZ0eTh4ZXh2bE4tZnl1SlZMYmNkQ2g1UzBCUkRSeWRwbmE5ZHMxdmViTVRlajYxYXY2anhQdlI2bWFWRFRIaW1NOHBUenFDeEJCd05PdEwwNzV0MkwzQ1lsQQ?oc=5)
 

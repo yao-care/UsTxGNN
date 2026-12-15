@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trandolapril. 5 predicted indications."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Trandolapril News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Trandolapril with the latest
 
 ## Related News (26)
 
+### [Natural food dyes linked to higher blood pressure risk, study finds - The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
+
+2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
+
+---
+
 ### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
@@ -66,16 +76,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVA
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [CNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
 
 ---
 

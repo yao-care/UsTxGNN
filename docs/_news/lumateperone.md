@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lumateperone. 9 predicted indications."
 permalink: /news/lumateperone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Lumateperone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Lumateperone?">
-<strong>Lumateperone</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Lumateperone</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lumateperone with the latest
 <p><a href="{{ '/drugs/lumateperone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Lumateperone with the latest
 <span class="news-basis">Link: “lumateperone” → the news mentions this drug</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
+
+---
+
+### [The Case for Early Muscarinic Therapy in Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3pSVnNyOXp4RUlVSkhnS3ZrbzJmRnhqUFB6UXBEUWdTaFp2VWJsN1BpQzhNczFEWkNhTjVFc2VKZGp1TmxyaUJUNk1hUmlzMmhIZ3NadmF0MkYzMHoyT1pucU16aDNuNHUwa1loVW5xSElQc0NwbV9fcHRTcFZRaVVucjFFVVVnSk51WTVjVmRJYldWMlRz?oc=5)
+
+2026-12-10 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3pSVnNyOXp4RUlVSkhnS3ZrbzJmRnhqUFB6UXBEUWdTaFp2VWJsN1BpQzhNczFEWkNhTjVFc2VKZGp1TmxyaUJUNk1hUmlzMmhIZ3NadmF0MkYzMHoyT1pucU16aDNuNHUwa1loVW5xSElQc0NwbV9fcHRTcFZRaVVucjFFVVVnSk51WTVjVmRJYldWMlRz?oc=5)
 
 ---
 

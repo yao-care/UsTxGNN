@@ -3,9 +3,9 @@ layout: default
 title: "cerebral infarction (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebral infarction (stroke). 44 articles, 1 related drugs."
+description: "Health news about cerebral infarction (stroke). 46 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # cerebral infarction (stroke) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about cerebral infarction (stroke)?">
-<strong>cerebral infarction (stroke)</strong> currently has <strong>44 news articles</strong> and 1 related drugs.
+<strong>cerebral infarction (stroke)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “cerebral infarction”
 </ul>
 </div>
 
-## Related News (44)
+## Related News (46)
+
+### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
+
+2026-12-15
+
+Source: [Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
+
+---
+
+### [Needing Extra Pillows at Night? It Could Signal Heart Failure, Say Cardiologists](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
+
+2026-12-14
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
+
+---
 
 ### [Masahito de Hitachi, uncle of Japan’s emperor, enters with a cerebral infarction](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVV5YmgwNnVJWVJmb1hXTkF0a3V4VEpzeWlDRzVWcTY3YlJGT3ZfU3ZNa3Y4SXV5UzNDNDJFeTlHTC12UW1naXFPajU0cEVPNEI2WmIzWXRISDZNVUZGUDhTeXhvQ2Q3N3dmVXlOaTl0aV81YlZYdzlNVVM4aTFacWNpWXAyZkVpdWJBcFpnWWM0blpJTTIxWExZUUZTUjFYUFY1UnRvQ2xQcFc2cm92NEJ3T1hfbjNsdVJVMVlB0gHDAUFVX3lxTE95bk1vSnhkSkNZZ1I3SEZHR2Y0dkI5LXpRMkROekZkWVpoWU1TakltX0p1eFVTUHNTOHpwRUdQV2RXalJrSmpDNnBzN0NieGplQk85MTVFeC1LWmZPN1RHWWNncmVOZjM3RmpDZEFUYktTYnkzRWZKSm9CUGJxMDMwUE5HWi1wcFE2bDZYNUVUQzBJV1NXdi1RSFhOS0Zxc3JsVW9ENW1oNE9ZdGJCY1F3TUJ2V0lwcjRXY21zaXkxQkZxZw?oc=5)
 
@@ -85,6 +101,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxQW
 2026-12-12
 
 Source: [Futurism](https://news.google.com/rss/articles/CBMieEFVX3lxTE5uV3AyNno4dERCUnNieDdyakxhNjVKUXhxQmtKQVhkYUVCWl85dU9ZTzBPRE1Jd3lqNWRGbFhVVzY2VHVnUkxucWFzbUpWVzFGdEJ0S0lBLTRKdGg2Smk1NFJzVDB3cnVKZUpyQzVfWlU1NXNlaWNkQw?oc=5)
+
+---
+
+### [Exposure to Nighttime Light Increases Heart Attack and Stroke Risks, Study Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
+
+2026-12-12
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
 
 ---
 
@@ -373,14 +397,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJ
 2026-11-15
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWpLN3RzUW5lYWVXb2NNdmtYWEF2V0loajFrTkdfNlRDMHlKZS1qaFF4N2tFUUlhNmhBQUU2eXU2Z3pHanV5V1RXZ2VmYW5yMVVIM3hwS3VUVjRwZzFVRU9PcVN5c3BkalNEc2RrN1dfN0dLTkFoNkNWNHR5elBONVJYYnF3RU1ZTTc2Z3VuUlpMaFdsWjEwb19GOWt3WDRLTWpwMFdHM0ZrMS1wa2fSAbMBQVVfeXFMTmF1cUpTbDh1b2ZmSk1zOG0tZlZaQ05iOFpqQkdURVZFdldIbFJzZEhZM3RzUkM0WmNySnljYlphVEZxbkJIWmVoX0h6TS1CRGZqYmgwVkp1bVNObVJMaG5rYzhoRkI2Y3JzRnFId1R5blpXZnNwZlFuNXVNbm14b1h6MGZJWEdIVVFLWEJYdEMwQ0U1TTJDVnVJejNmYWk0S2RRWFJXcUk4NzhyLXBsSFNaUDQ?oc=5)
-
----
-
-### [Healthy Boston runner Patrick Mascoli suffers sudden stroke at 27 as doctors discover possible cause - New York Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU8xTnloOFJoNDVCWWI4bWdfV0tjOFRwX1BYUllxNUhFOVlSRUFuR0w0Z0pKYzMwWUY5a1daWllYV0x2RnoxSlI0OUJxM0Q5UXJIN1UtNTMtbmY5QXU4V1NjWVlzLXVTTWE0R0l5Sm5WdzRjQTNUb0hNZjRVU3NGZURiVjZsaGdSV21ud1NwMzd1azNobThYQUFDRWlwN2tzbzVCWGozaGRaRnhKc1JWY1VWdHhtUl84bXFrQ0pSdm9CRFdybU13RUdjSTQ3djRmOHlLZQ?oc=5)
-
-2026-11-15
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU8xTnloOFJoNDVCWWI4bWdfV0tjOFRwX1BYUllxNUhFOVlSRUFuR0w0Z0pKYzMwWUY5a1daWllYV0x2RnoxSlI0OUJxM0Q5UXJIN1UtNTMtbmY5QXU4V1NjWVlzLXVTTWE0R0l5Sm5WdzRjQTNUb0hNZjRVU3NGZURiVjZsaGdSV21ud1NwMzd1azNobThYQUFDRWlwN2tzbzVCWGozaGRaRnhKc1JWY1VWdHhtUl84bXFrQ0pSdm9CRFdybU13RUdjSTQ3djRmOHlLZQ?oc=5)
 
 ---
 

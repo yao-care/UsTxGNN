@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Study Finds Stress Signs in Amygdala Nerve Cells in Parkinson's Patients](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXFkSXVseFRCVVZBRWtobEhIMlpGNklMdzE2Rzl3bWVzM2JuUHVJd09ObVk4b3dCdDhobEJWdGFmSXM1UUhrZTFuX0lsSXdCaXBHdDVzSDdSbHRGc3UwX2RxRUgyOTlwV0lzN2txWHY3M0hVQjB2SExhUmFNTUZiX2p1Mi04LUp0ekE?oc=5)
 
@@ -71,6 +71,16 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHZMTFpHbWhyRlh6enVpSGxEZ2dLUTJXVGhVX2xPM0Y4ajBtVHJEcXFZUjlBVlJNdmRZc3ZueDBsVnRtekZwd3NVWDhuUzZ6UGZDdWdBZFVMU2JrSU5rUEFBVW1NN05kaTZxV1kyaDFyY18xOVhqalpXR2owakJKdlQwSzczVzZlLUpiWnp2T1BxbjZMYTFj?oc=5)
+
+---
+
+### [The Case for Early Muscarinic Therapy in Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3pSVnNyOXp4RUlVSkhnS3ZrbzJmRnhqUFB6UXBEUWdTaFp2VWJsN1BpQzhNczFEWkNhTjVFc2VKZGp1TmxyaUJUNk1hUmlzMmhIZ3NadmF0MkYzMHoyT1pucU16aDNuNHUwa1loVW5xSElQc0NwbV9fcHRTcFZRaVVucjFFVVVnSk51WTVjVmRJYldWMlRz?oc=5)
+
+2026-12-10 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3pSVnNyOXp4RUlVSkhnS3ZrbzJmRnhqUFB6UXBEUWdTaFp2VWJsN1BpQzhNczFEWkNhTjVFc2VKZGp1TmxyaUJUNk1hUmlzMmhIZ3NadmF0MkYzMHoyT1pucU16aDNuNHUwa1loVW5xSElQc0NwbV9fcHRTcFZRaVVucjFFVVVnSk51WTVjVmRJYldWMlRz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>44 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [At ASH, Myeloma Trials Test Whether MRD Gains Translate Into Lasting Benefit - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2Z5cGN5RDJGeGJjcUtOeTh0NFhxa2hoTWQ2V1FRSHRielptVlI5S3ZBVExRYWk2QThvMHc0bm42Z0VCYWQ2NnJCMU8xQl9TV2hUeXpxeXRhSG9hSkg1MUl4UFVWbGtYTklOUjJocE05SnIzeTd0Y1lnZXhKdjJJOG5rZFlsVVJFYWlDWVRyN2xNNG1BQzR4TS1RZ1VNZ1dIeHlZ?oc=5)
 
@@ -126,6 +126,16 @@ Source: [Stocktwits](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3Vmbl
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUx3S0RHR1NKQ3ExQ0dpa1A5eFlvbndXYnBCaE9lY25qN0JwdnNleXQ2VkJUYVVyZ2pzUHZ5NGRRTUNkV1M2QXBmVV80RW81ZjRjaXNHSlB5YkIxR1NTQ255ZGxnUHBFVUJlVWx2dkIzaFMzUnZIbVlsTFM2UVlJZjNQYkdnYWZxR1o3Vnk2aE1CTmVjdjFWSi1BemRUdkFaX3pyRDd3?oc=5)
+
+---
+
+### [Myeloma researchers are grappling with a word that once felt unreachable: cure](https://news.google.com/rss/articles/CBMingFBVV95cUxQUXR0aUtaR2RfTk9Bamxjb19kQVBUVDRhamtZR21XdFEtQXc2b1dpY1pvMnptenlhV3VBLU43TXpzLW41S0ktSDAwNmwzc2YyY2oxWXdrMUZVUEViRTV4RUlHZ3pGS2xaZzB6QVhUalJlOW95T19hM3JrRDNxYXdlZTYzRWNlZTJLWWMwaEphcUV6bkxoN19IU3pOWFFndw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [STAT](https://news.google.com/rss/articles/CBMingFBVV95cUxQUXR0aUtaR2RfTk9Bamxjb19kQVBUVDRhamtZR21XdFEtQXc2b1dpY1pvMnptenlhV3VBLU43TXpzLW41S0ktSDAwNmwzc2YyY2oxWXdrMUZVUEViRTV4RUlHZ3pGS2xaZzB6QVhUalJlOW95T19hM3JrRDNxYXdlZTYzRWNlZTJLWWMwaEphcUV6bkxoN19IU3pOWFFndw?oc=5)
 
 ---
 

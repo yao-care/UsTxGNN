@@ -3,9 +3,9 @@ layout: default
 title: "cerebral aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebral aneurysm (brain aneurysm). 2 articles, 1 related drugs."
+description: "Health news about cerebral aneurysm (brain aneurysm). 13 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # cerebral aneurysm (brain aneurysm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about cerebral aneurysm (brain aneurysm)?">
-<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,95 @@ This page brings together the latest health news about “cerebral aneurysm” a
 </ul>
 </div>
 
-## Related News (2)
+## Related News (13)
+
+### [‘I was praying with the fear of dying’: Penélope Cruz recalls brain aneurysm scare just an hour before filming La Bola Negra dance scene](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT2hHX0trSk1nSlluQTUxWl9PbTVzcFh6Z2VFUzRlSzRLbERqcmx3bG11dUdMNXdjQnpHV3JROVpJQ2hHbjhmRGh1cUliSlVYZ2pVOVJ0V2RZNmV6VWJVZURtaDNIdjhWVEhQWm1xdUc0TjJfeTBTZHZicGJ3b19WbkZMUHBRTWx4alVZNXhOVl9KOVNvbVBIcHdFQy1lVkt6WDNUa0tNakpzN3M3SG1sTml1bmpUa2VXOS1WZzVGa1h4bmo5VmVNelpZWFFQYlV1TGNTRWkzN1gwcDZhUklnQ2Nrb1NUSXBNZWJBQTA5aGxWXy05NjRZeVQxcmFMSEFPMG1nVHRxN0F3VjZyUm1mOU03Y1BzZFdVOE9fc2dEVHBoZFRWZ28wd9IBtgJBVV95cUxOeGZHcmR5WXY1WEs5OV83X01aME5oT1AzWUI1SGNIbWVrZzFtSTVhSjk2YjhjVFpQU3U2Vm9iRl81UmJxZjZjYkZBR1pRTE5saEhqdE9hRTdwRFJrZm15U2FFU3VCTzY4N1NrTXRNS24zTUdoc09oZ2tfa2M0by1Nd1pMNVF6eEVUS19sUDVjVXp3bkhKWnVaVlh0bzgwUGtxMlFJVk1sZERYTFdJQjNuUUJSX1Z0S2MxemVWbjc2UUV3R3FIQVhWajY5cXBZUlk1WnV6QWNDM3dXTUxsYlNENHpRRi1JYlljQW1lNjBUeGJQd2MyaXkyRUdyblZOSTR6VWlLN01lUFpibHpUNkQxam5wTnJzTm4wMTBOU1FVbE9raEMya3FreGNmWmtHSVRRcldUdURn?oc=5)
+
+2026-12-15
+
+Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT2hHX0trSk1nSlluQTUxWl9PbTVzcFh6Z2VFUzRlSzRLbERqcmx3bG11dUdMNXdjQnpHV3JROVpJQ2hHbjhmRGh1cUliSlVYZ2pVOVJ0V2RZNmV6VWJVZURtaDNIdjhWVEhQWm1xdUc0TjJfeTBTZHZicGJ3b19WbkZMUHBRTWx4alVZNXhOVl9KOVNvbVBIcHdFQy1lVkt6WDNUa0tNakpzN3M3SG1sTml1bmpUa2VXOS1WZzVGa1h4bmo5VmVNelpZWFFQYlV1TGNTRWkzN1gwcDZhUklnQ2Nrb1NUSXBNZWJBQTA5aGxWXy05NjRZeVQxcmFMSEFPMG1nVHRxN0F3VjZyUm1mOU03Y1BzZFdVOE9fc2dEVHBoZFRWZ28wd9IBtgJBVV95cUxOeGZHcmR5WXY1WEs5OV83X01aME5oT1AzWUI1SGNIbWVrZzFtSTVhSjk2YjhjVFpQU3U2Vm9iRl81UmJxZjZjYkZBR1pRTE5saEhqdE9hRTdwRFJrZm15U2FFU3VCTzY4N1NrTXRNS24zTUdoc09oZ2tfa2M0by1Nd1pMNVF6eEVUS19sUDVjVXp3bkhKWnVaVlh0bzgwUGtxMlFJVk1sZERYTFdJQjNuUUJSX1Z0S2MxemVWbjc2UUV3R3FIQVhWajY5cXBZUlk1WnV6QWNDM3dXTUxsYlNENHpRRi1JYlljQW1lNjBUeGJQd2MyaXkyRUdyblZOSTR6VWlLN01lUFpibHpUNkQxam5wTnJzTm4wMTBOU1FVbE9raEMya3FreGNmWmtHSVRRcldUdURn?oc=5)
+
+---
+
+### [Penélope Cruz says she was told she might have a brain aneurysm an hour before a big dance scene: ‘I was crying in the wig’ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikgJBVV95cUxQdHA0RGg0ZldjV0hkZXBGQmNtT0RVRjB3YnBfYUNKcTJMcmdoR0R1M1ZFTVpldzdBWHdweU9YWlN3QXNOMHNJUmFrWWlxd1ZuMU5jWUlLZ2Q0N2ZqY0dMYUVLU05HZ3BqMzcwYXdVcElWTlV3bklhaXh0M2stYm55N09mSGdqTXMzdlliUDlacm1PemR4SkRtQXdfdkdzcVgwU2s2b0cxWFNZWjkwZHdzOVc3TkJuYUxtemZXNUtMMEZ1V2tNMG0xRktKVDB6OVE5NVJReGJnUWo0VEpUUkVQNkpqejJrQ19SaTdzWHBZQzR4cjBITzRsSGhlbUxBaFdYM0ZfUnZYa0RRQWdMdl9wa2FB?oc=5)
+
+2026-12-15
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikgJBVV95cUxQdHA0RGg0ZldjV0hkZXBGQmNtT0RVRjB3YnBfYUNKcTJMcmdoR0R1M1ZFTVpldzdBWHdweU9YWlN3QXNOMHNJUmFrWWlxd1ZuMU5jWUlLZ2Q0N2ZqY0dMYUVLU05HZ3BqMzcwYXdVcElWTlV3bklhaXh0M2stYm55N09mSGdqTXMzdlliUDlacm1PemR4SkRtQXdfdkdzcVgwU2s2b0cxWFNZWjkwZHdzOVc3TkJuYUxtemZXNUtMMEZ1V2tNMG0xRktKVDB6OVE5NVJReGJnUWo0VEpUUkVQNkpqejJrQ19SaTdzWHBZQzR4cjBITzRsSGhlbUxBaFdYM0ZfUnZYa0RRQWdMdl9wa2FB?oc=5)
+
+---
+
+### [Penélope Cruz could have had a brain aneurysm - Morning Honey](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTlYaUVyVTB6bkw3cHNickRXV2Q2aEQtWm90NjZxRGVPRHJvMXpxeFNuME16bzRjTVlqTjRGZlM1QWhlY3RRNnBiajcza1dUWkVmak5EUWRYaGNkQUUwRU1DdEI2SVViZXp3cWlLLUxJa0JTZ1pxbXktcFlxYVpZelpOQ3phR01YR29ocTZuUkFFajI5Q09PSkowdUh3UlU?oc=5)
+
+2026-12-15
+
+Source: [Morning Honey](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTlYaUVyVTB6bkw3cHNickRXV2Q2aEQtWm90NjZxRGVPRHJvMXpxeFNuME16bzRjTVlqTjRGZlM1QWhlY3RRNnBiajcza1dUWkVmak5EUWRYaGNkQUUwRU1DdEI2SVViZXp3cWlLLUxJa0JTZ1pxbXktcFlxYVpZelpOQ3phR01YR29ocTZuUkFFajI5Q09PSkowdUh3UlU?oc=5)
+
+---
+
+### [Penelope Cruz Reveals She Filmed La Bola Negra Dance Scene Amid Brain Aneurysm Scare - Zoom TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1RXZW9qZVRxWVJzUnBGVnNta1dGRmlTQXNrZGxaWXk3Ry1ING5CaEJubEZKUGlEQ18zcEpJTWJvQ2wyc3lLUUtlNmo2aWpzSmtXbG8wZVlyLW15bHdhSm1LLWVqV1Q1aVFnbmw2R1hGM3BCQ3FmeXd4a2t6cVJqZHdNa0RQSGVhclRZOERhRVBWd3F3SU5OTTJ4SlFQemtHZ3B2QjFhYVpRQQ?oc=5)
+
+2026-12-15
+
+Source: [Zoom TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1RXZW9qZVRxWVJzUnBGVnNta1dGRmlTQXNrZGxaWXk3Ry1ING5CaEJubEZKUGlEQ18zcEpJTWJvQ2wyc3lLUUtlNmo2aWpzSmtXbG8wZVlyLW15bHdhSm1LLWVqV1Q1aVFnbmw2R1hGM3BCQ3FmeXd4a2t6cVJqZHdNa0RQSGVhclRZOERhRVBWd3F3SU5OTTJ4SlFQemtHZ3B2QjFhYVpRQQ?oc=5)
+
+---
+
+### [Penelope Cruz recalls brain aneurysm scare right before filming pivotal scene in La Bola Negra, says she will never forget those days on set - Hindustan Times](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSDcxRkRsVGFLYU8zaTNpeHNIcERmSTFUSUFXdUUyTW9IR0RKTEpJRlF1UlBCMmY1MlhGWF9YRXQyZTdiWFB2UjlMbXVNYk5IVzBtTVZEX1V0bFdHdlFTb2hmQjRvNzhtcnZCcTB5R2JDYUZJbTU5bTNLcW9HT2Itb0NUWEpDUzI2SXVDd0FFcTNNdUdYV1NFN25mVWFhWU9zME5mZ014UzBuaXpCbWk2aUs5Tnp4VXlGSXdTMDdRcUdvWVpTN1ZOekhnMHUtVWVUVkRnVFU1Q05MQ0o3T2ZDNlBQTFlrZzBWQWlhSHRsaVRFQzRpQ0swSTFNMFY5TVJtMmVZMjVGNnRYNFdGUWJEdEZLV3JCUWpDTzN4MXlzcGdhY3IzOWRQTVE3SVJhMVlWbjFheVZlcF9QWlk?oc=5)
+
+2026-12-15
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSDcxRkRsVGFLYU8zaTNpeHNIcERmSTFUSUFXdUUyTW9IR0RKTEpJRlF1UlBCMmY1MlhGWF9YRXQyZTdiWFB2UjlMbXVNYk5IVzBtTVZEX1V0bFdHdlFTb2hmQjRvNzhtcnZCcTB5R2JDYUZJbTU5bTNLcW9HT2Itb0NUWEpDUzI2SXVDd0FFcTNNdUdYV1NFN25mVWFhWU9zME5mZ014UzBuaXpCbWk2aUs5Tnp4VXlGSXdTMDdRcUdvWVpTN1ZOekhnMHUtVWVUVkRnVFU1Q05MQ0o3T2ZDNlBQTFlrZzBWQWlhSHRsaVRFQzRpQ0swSTFNMFY5TVJtMmVZMjVGNnRYNFdGUWJEdEZLV3JCUWpDTzN4MXlzcGdhY3IzOWRQTVE3SVJhMVlWbjFheVZlcF9QWlk?oc=5)
+
+---
+
+### [Penelope Cruz reflects on brain aneurysm scare while filming La Bola Negra: ‘I was praying with the fear of dying’ - The Independent](https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVpNSzFWYUtnRjYzNldqMEctUDd5MkVzQUc3NlJiRk10OXdGZHRyMUxUMDdLSzZiZFZOZTh4X1dvbUhvSndZM29kSlB5UE53b0hYY1ZBcl9sUXU3X0wzcE9fa3k3QUpmNmU0cHgyMXdyVUx6ZTdiS0hHOWRLMjc2bDl4MnNTbnJGaUZxaUE2djJZcDZFcDhtTm9Ob08tZnFNUjhkVHlGQkZqbmdpX2lRR2wxV19YTWc?oc=5)
+
+2026-12-15
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVpNSzFWYUtnRjYzNldqMEctUDd5MkVzQUc3NlJiRk10OXdGZHRyMUxUMDdLSzZiZFZOZTh4X1dvbUhvSndZM29kSlB5UE53b0hYY1ZBcl9sUXU3X0wzcE9fa3k3QUpmNmU0cHgyMXdyVUx6ZTdiS0hHOWRLMjc2bDl4MnNTbnJGaUZxaUE2djJZcDZFcDhtTm9Ob08tZnFNUjhkVHlGQkZqbmdpX2lRR2wxV19YTWc?oc=5)
+
+---
+
+### [Penélope Cruz and Pedro Pascal on Watching ‘The Invite’ Together, Her Brain Aneurysm Scare on the ‘La Bola Negra’ Set and More: ‘I Was Praying With the Fear of Dying’](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGSnJoUGhvTXRCNXkxc0t2bWIyRVAyU0FSeUdfd1lkcWNEQ1NCckFRUm05eG9vNlNfR1JuOU92c19xd2Jwbl94ZkR6cUZlNWVEUGc?oc=5)
+
+2026-12-15
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGSnJoUGhvTXRCNXkxc0t2bWIyRVAyU0FSeUdfd1lkcWNEQ1NCckFRUm05eG9vNlNfR1JuOU92c19xd2Jwbl94ZkR6cUZlNWVEUGc?oc=5)
+
+---
+
+### [“I Was Crying With the Wig”: Fans Theorise Penélope Cruz Danced Through a Brain Aneurysm Scare Because She Refused to Stop the Musical - The Union Star](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONzdZZkh1cVhudnlRa1lscjZZbXlUSUlfSVVfOXhOVzdOOWIweGVxcm1iN0Jzb2pMMlFTMVNGdWZ6bkNqTlloTVFEeWZRQ3Y2UVg5THEtd0ZaR0MyR0ZpeFZCYzU4MThrTXVxMXViNnZOOVY3dzVQVXlKQWo0MmJRWUxHTTI3UWZ1VkFtc0hKOXl3TmczZklIbWlEY3dPWG9GNmFldzBZX3djNDVudHFTT0Fqc3RGQzVoazlNTVMyMDIxekRCNXJpUm9xdXd3clNRUFZ1MEhoTDQ4aVVBRF9lSXB0SFBVMXVOa1Z2MC1SRWRGWGc?oc=5)
+
+2026-12-15
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMi8wFBVV95cUxONzdZZkh1cVhudnlRa1lscjZZbXlUSUlfSVVfOXhOVzdOOWIweGVxcm1iN0Jzb2pMMlFTMVNGdWZ6bkNqTlloTVFEeWZRQ3Y2UVg5THEtd0ZaR0MyR0ZpeFZCYzU4MThrTXVxMXViNnZOOVY3dzVQVXlKQWo0MmJRWUxHTTI3UWZ1VkFtc0hKOXl3TmczZklIbWlEY3dPWG9GNmFldzBZX3djNDVudHFTT0Fqc3RGQzVoazlNTVMyMDIxekRCNXJpUm9xdXd3clNRUFZ1MEhoTDQ4aVVBRF9lSXB0SFBVMXVOa1Z2MC1SRWRGWGc?oc=5)
+
+---
+
+### [Penelope Cruz reveals she had brain aneurysm scare while filming new movie - London Evening Standard](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUklTOWpyRGlRMFlfSVJpY0UwOWJBWXFfMlBQbG5JVzNwOXRWUnJ5Q0htZGFrUWZ2RHNIM0hSMDZQem1lckJvdXI3cWJEcWlaMGJIa2pvNEt1ZG9oNjEzaG1YaDdPZGFrX1Y4cC1IS3pxTUZVZkw1bjFzYVRfeUlXdTViZzNvR1JCWXFzbkVmZHBXSXJHZnEyaEJ2T0FhNWdOaDZzVA?oc=5)
+
+2026-12-15
+
+Source: [London Evening Standard](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUklTOWpyRGlRMFlfSVJpY0UwOWJBWXFfMlBQbG5JVzNwOXRWUnJ5Q0htZGFrUWZ2RHNIM0hSMDZQem1lckJvdXI3cWJEcWlaMGJIa2pvNEt1ZG9oNjEzaG1YaDdPZGFrX1Y4cC1IS3pxTUZVZkw1bjFzYVRfeUlXdTViZzNvR1JCWXFzbkVmZHBXSXJHZnEyaEJ2T0FhNWdOaDZzVA?oc=5)
+
+---
+
+### [Penelope Cruz reveals brain aneurysm scare - The New Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMjczQ2tiZWVUVkJ6WDdnbGdyMVBrOE9FOHd6a05YSVd6OWtFOV84aHZldjYwWmFWM01ObElWS2NELTB5UTVDU2xKM2ZISFp3RmlEc2owdFNJckZzNEV2TjktS0lhdGs3VXZzV2dzbTE4cHM1eWtqRDRqZmI2ZHowVmMwMEtET3oyZE9zOFdRbnItelNOd05sSzBFV0xDYkpi?oc=5)
+
+2026-12-14
+
+Source: [The New Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMjczQ2tiZWVUVkJ6WDdnbGdyMVBrOE9FOHd6a05YSVd6OWtFOV84aHZldjYwWmFWM01ObElWS2NELTB5UTVDU2xKM2ZISFp3RmlEc2owdFNJckZzNEV2TjktS0lhdGs3VXZzV2dzbTE4cHM1eWtqRDRqZmI2ZHowVmMwMEtET3oyZE9zOFdRbnItelNOd05sSzBFV0xDYkpi?oc=5)
+
+---
+
+### [Penelope Cruz Recalls ‘Crying’ While Facing ‘Small’ Brain Aneurysm Scare On Set - Us Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQS1Mbjd2VUhGeGtNaEVSTVVYTnV3S1dza29GR3lCRlFYVkgwblE5SXFxeEdKYWFLaENaWDJwNmJHNU1yR2F2eGo4cm1kTEhPcWxlNWpsa0FhMW5NczBWRHl6VlVXOEFHdDltb0hLMHgwa29zQk1HNDA2TDlFSi1vTWpESnNGQ0NXTFkydXI3eW8xRnczN2tWM0RWbDN6OXZ3UTh1UmZB?oc=5)
+
+2026-12-14
+
+Source: [Us Weekly](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQS1Mbjd2VUhGeGtNaEVSTVVYTnV3S1dza29GR3lCRlFYVkgwblE5SXFxeEdKYWFLaENaWDJwNmJHNU1yR2F2eGo4cm1kTEhPcWxlNWpsa0FhMW5NczBWRHl6VlVXOEFHdDltb0hLMHgwa29zQk1HNDA2TDlFSi1vTWpESnNGQ0NXTFkydXI3eW8xRnczN2tWM0RWbDN6OXZ3UTh1UmZB?oc=5)
+
+---
 
 ### [Local philanthropist advances brain aneurysm care at Kingston hospitals - Kingstonist News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWZJYkl2Nkt0a1hPcHdkbk1aLUEtdTU5bVNWUlYzTDhHRW5vQU4wdm52TTJvSmRSOTFBRHdacnkzT1ZnSldFbGp3NW9ja1dSYU80eFFBcTFna0piOU1pNWxMcHNkem8wRnl0ZDFNbXRLU1dkOWtiNFZHdHhzWUxUQVQ3S1EyZ0M4MFlmRm02SjZHZlBXdEstZFpoUW8tcU9NbVF2YzBKMzc?oc=5)
 

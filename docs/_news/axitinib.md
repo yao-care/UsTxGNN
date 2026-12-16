@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Axitinib with the latest hea
 
 ## Related News (50)
 
+### [Should Your Mammogram Be Used to Help Detect Heart Disease? - Breast Cancer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFQ4ekdZTzVOY2FxdXA5UkhNYTBLZjVNd1hvTzd5SkxTVHM4a1h4V1N2SWJaQUVWYWNtemZOQURpc0FKeUdnb1dibVgzdDhxRHJkTml0aGVlTkRYZ1BnR2NSd0FiOVQxOG80REFWS2R0LWF2UUowcmJHRkJBdzMtUWUwcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFQ4ekdZTzVOY2FxdXA5UkhNYTBLZjVNd1hvTzd5SkxTVHM4a1h4V1N2SWJaQUVWYWNtemZOQURpc0FKeUdnb1dibVgzdDhxRHJkTml0aGVlTkRYZ1BnR2NSd0FiOVQxOG80REFWS2R0LWF2UUowcmJHRkJBdzMtUWUwcw?oc=5)
+
+---
+
+### [Simple breath test could catch America’s deadliest cancer without a painful biopsy - Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13dXRSSzRLeFpicU5KTmkyanpsUkNsdkhVVDlhVFdCSUIyQkRYY3hoSllVTUE5Q01Ob0ZTWjJvRU9mY1J3bENsUFJQNnJpcHEtMEdEWGptTzdVX1RYSzlwVktwY094YVJRWjhnWkJ5Z1NPTTVhc3RXWjY1QXh2Q21QV2laUGFzb0pENUhmSlp0U0ZqbzJoOUx3Y2NFTTNQWHVhMNIBrAFBVV95cUxOVDhoSFVnLVR4SWwzOGtHNkdwb19TczVvbUhOLU93VG5OQW5QNnpWcDFoQjlrVWc1RTdJUFROOUJmUmRnbnh4RE1ETHRQUE5leWt5bFQ2R0VacFdfNmh0RV9ueS1wcjRBeEVFUEhmNmJYUExxazZneXNCSFFXR21VbGxUdmJrWFZTUG5VQ20tSmM3bnIwbFoxdWpzOXVPLU1TMGp5ekdWNk9oQU9f?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13dXRSSzRLeFpicU5KTmkyanpsUkNsdkhVVDlhVFdCSUIyQkRYY3hoSllVTUE5Q01Ob0ZTWjJvRU9mY1J3bENsUFJQNnJpcHEtMEdEWGptTzdVX1RYSzlwVktwY094YVJRWjhnWkJ5Z1NPTTVhc3RXWjY1QXh2Q21QV2laUGFzb0pENUhmSlp0U0ZqbzJoOUx3Y2NFTTNQWHVhMNIBrAFBVV95cUxOVDhoSFVnLVR4SWwzOGtHNkdwb19TczVvbUhOLU93VG5OQW5QNnpWcDFoQjlrVWc1RTdJUFROOUJmUmRnbnh4RE1ETHRQUE5leWt5bFQ2R0VacFdfNmh0RV9ueS1wcjRBeEVFUEhmNmJYUExxazZneXNCSFFXR21VbGxUdmJrWFZTUG5VQ20tSmM3bnIwbFoxdWpzOXVPLU1TMGp5ekdWNk9oQU9f?oc=5)
+
+---
+
 ### [Ontario cancer patients seek to appeal court ruling on out-of-country treatment funding](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkUyeHkzVmNLQ3ZIME5nTmpmb3V0cW1SbEVocDJCWk5wMmdSY0ZFTjZ5V0NLTmZERll5UVd6cGl5RGNjVnRRalY3UmZjTXlYMUlhbVdobVlRME55eVRjWERqR0d3UkVtYURCSUdrZXFIaWt6MFAyUjJFM00tTlJsdWtuWWRzODJGVUhsQnVZSTllYW9jbzdqSTRhanhlcEtBazhLakpFRmVFbzhmSFZPUmhSOWpjcHk2TGF5dmZSN3ZTX0Q5Sm5XckJxcmlWRlgxT2RGWjYwTko?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -45,6 +65,36 @@ This page combines the AI-predicted indications for Axitinib with the latest hea
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [ElliotLakeToday.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkUyeHkzVmNLQ3ZIME5nTmpmb3V0cW1SbEVocDJCWk5wMmdSY0ZFTjZ5V0NLTmZERll5UVd6cGl5RGNjVnRRalY3UmZjTXlYMUlhbVdobVlRME55eVRjWERqR0d3UkVtYURCSUdrZXFIaWt6MFAyUjJFM00tTlJsdWtuWWRzODJGVUhsQnVZSTllYW9jbzdqSTRhanhlcEtBazhLakpFRmVFbzhmSFZPUmhSOWpjcHk2TGF5dmZSN3ZTX0Q5Sm5XckJxcmlWRlgxT2RGWjYwTko?oc=5)
+
+---
+
+### [Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug - Good News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWs5cmZ0OFBIS201el93UmJpeWxwOVE2UUFwTHl6ekJ1OG53Y0R5WmFuUXY4UUNIMTBQZDhSMmFHVkJ3WHFReDAzemNpSWd6alFFeVJuU2tpSUF3VThLSUdsUld4YmxQUjlXX2xmdWk5OVpBMmpjN1NPOUdrTE8xTzd6ZzJTOUluWmhta1p4R1BwV0R1X0xoTko2czVaNUphZ1BJaEFyOG4wcnd2Q1FqTGln?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Good News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWs5cmZ0OFBIS201el93UmJpeWxwOVE2UUFwTHl6ekJ1OG53Y0R5WmFuUXY4UUNIMTBQZDhSMmFHVkJ3WHFReDAzemNpSWd6alFFeVJuU2tpSUF3VThLSUdsUld4YmxQUjlXX2xmdWk5OVpBMmpjN1NPOUdrTE8xTzd6ZzJTOUluWmhta1p4R1BwV0R1X0xoTko2czVaNUphZ1BJaEFyOG4wcnd2Q1FqTGln?oc=5)
+
+---
+
+### [New blood test may detect deadly cancer in its earliest stages, researchers say - LiveNOW from FOX](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5)
+
+---
+
+### [AI detects all 13 kidney cancers in screening trial - Fox News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3JwNTFwd3JpaGdVcFBaU1MtYkg5Y0g3c3lKN3lCbndTbS1tcHRxeU01QS1faHVDMTF3Q01wTERGZlhTbTYxTU1za0ExcFNYQlY1a0FUYzFDUXU1RFZOZlc4a2FRZlFER1NhM1lRN0p5THNZNURDRVFUaUZ1NjR0bG5GQdIBiAFBVV95cUxNd2dNWDZGWktuZGlKckJYR2hRNjdCTXJfUkhYMFRkdEg0cGlEVThfdGctUllxSnpMUllWZUJXTjluYndBSl92enVZN25DblM3aWtXTTlpZTdiSWpYd3NYdVIyMHdoV1ROUmNNQktDdXdJVXNGS2JuV2ZUUDY3N3VGbTRaQlRLdDZI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3JwNTFwd3JpaGdVcFBaU1MtYkg5Y0g3c3lKN3lCbndTbS1tcHRxeU01QS1faHVDMTF3Q01wTERGZlhTbTYxTU1za0ExcFNYQlY1a0FUYzFDUXU1RFZOZlc4a2FRZlFER1NhM1lRN0p5THNZNURDRVFUaUZ1NjR0bG5GQdIBiAFBVV95cUxNd2dNWDZGWktuZGlKckJYR2hRNjdCTXJfUkhYMFRkdEg0cGlEVThfdGctUllxSnpMUllWZUJXTjluYndBSl92enVZN25DblM3aWtXTTlpZTdiSWpYd3NYdVIyMHdoV1ROUmNNQktDdXdJVXNGS2JuV2ZUUDY3N3VGbTRaQlRLdDZI?oc=5)
 
 ---
 
@@ -485,56 +535,6 @@ Source: [The Daily Jagran](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQ
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlJ0alNUSHh2OFVmbWZ6OW9jd1F1RlNQZGxUckNueGhCMDl4VnNxbFpDNHJLbWNIVVdhejJ6bEVySFlLZ1liMnZlZ3pNaHhNTHVBREZEVEM3ZnhwTlBCLXhyX3FMZEIwakxJX0dGdjVMbk13bzdYLXpLalhUemRLT1N0c2JUUlVKNGRIUnd2bWNTRzRDTnpIWmN2SWw3Ui1PNDk5T3B0clY1Tkx1M3FBNWhsYnRXZ3BreFdPV20xOVpJYkR5LTRMRFdMNnJCT01aS1c3ajRqaWxtelp2ZW10ekw5Xy0ycVNV?oc=5)
-
----
-
-### [Low Levels Of This Vitamin Linked To Higher Risk Of Cancer Death](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRU5uT3phVGpVTzIwaHRnWG45NTJMTUpqVjQ0RlUzUlVSVUxaMm1NQkZoaHd2M2tvb2pMVUNicHFKVk15OXgtdTFQTEp2X0FIbjJMMmRrZkpJcVRuN04zczFEazVZankxRnZNa0p6UFZQbTNFWEpXMlp1STE0WlBTWnZXT1ZFcTBMUV9JY0N0UlRJdFg5UGViRkl5ZlI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRU5uT3phVGpVTzIwaHRnWG45NTJMTUpqVjQ0RlUzUlVSVUxaMm1NQkZoaHd2M2tvb2pMVUNicHFKVk15OXgtdTFQTEp2X0FIbjJMMmRrZkpJcVRuN04zczFEazVZankxRnZNa0p6UFZQbTNFWEpXMlp1STE0WlBTWnZXT1ZFcTBMUV9JY0N0UlRJdFg5UGViRkl5ZlI?oc=5)
-
----
-
-### [22-year-old cancer patient holds her own wedding and funeral, emotional video moves millions](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZXNyaGx0dlRrV0c2U3VFSU1IWXUtQV9mLVdyd2ZPYXRsMzB3OElnOE1hbEx2Yi1zVWRyVURPNXlFOVRTVjZ5SGZxZnR1d2ZjT1EwQkxhMnN1VmktWTB0dDNuSHZ5VEd4aElnOFNXN185Nm5ZN3hnYkx4eVdPa3dYYndMamdmTzJjLXhkRFQ0bEpibEUtX18tSWtjRmhiOEp6UlRxMGsyX1R4YlBrWTRMUjBVRW93dnp3OF9lVk1PbzZXZ09nZk0yblExaHJOY2lJcktKTTZBS3F0b2d5MFVB0gHkAUFVX3lxTFBRTmp0QlptOHktRmw3X1dZb25OQ1lkbS12Qm5lZXdUWDRTREUyMkdRUmh5ODgxWE9mT0Y0bGlPRXZmX0pKNEhxWFNhMHRRMGdqNXg5QmpIaWtuSmxuTzZvcEtsbUttVFJBOEdoYVk1dkFEYUtLU3ZqUlZ3dTc5Rnh4NmEtMWVYNjJ6am50bGNrc0xlRE9EQUlwblFvWlk1cVAyQjVLWWtEV0FrYlZUSVZKMF9rMU5ud3lsNWwxekN5RlJ1WjM5UFpYMEo4aEhtTlFiZl9SQXJ3d2djNEQyNHVZSEpwXw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZXNyaGx0dlRrV0c2U3VFSU1IWXUtQV9mLVdyd2ZPYXRsMzB3OElnOE1hbEx2Yi1zVWRyVURPNXlFOVRTVjZ5SGZxZnR1d2ZjT1EwQkxhMnN1VmktWTB0dDNuSHZ5VEd4aElnOFNXN185Nm5ZN3hnYkx4eVdPa3dYYndMamdmTzJjLXhkRFQ0bEpibEUtX18tSWtjRmhiOEp6UlRxMGsyX1R4YlBrWTRMUjBVRW93dnp3OF9lVk1PbzZXZ09nZk0yblExaHJOY2lJcktKTTZBS3F0b2d5MFVB0gHkAUFVX3lxTFBRTmp0QlptOHktRmw3X1dZb25OQ1lkbS12Qm5lZXdUWDRTREUyMkdRUmh5ODgxWE9mT0Y0bGlPRXZmX0pKNEhxWFNhMHRRMGdqNXg5QmpIaWtuSmxuTzZvcEtsbUttVFJBOEdoYVk1dkFEYUtLU3ZqUlZ3dTc5Rnh4NmEtMWVYNjJ6am50bGNrc0xlRE9EQUlwblFvWlk1cVAyQjVLWWtEV0FrYlZUSVZKMF9rMU5ud3lsNWwxekN5RlJ1WjM5UFpYMEo4aEhtTlFiZl9SQXJ3d2djNEQyNHVZSEpwXw?oc=5)
-
----
-
-### [In One Case, Dermatomyositis Screening Found Cancer Most Consistent With Tubal Origin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNVWJ4NDM0SGtWSGtMbXM0NDg1X0Q3WDVYZlJZaEx3U1RrbWs1YjB1X3p1M1Q0UXVwVzJkckpKMDc4SXd5U2VSWlM2TE1FWEF0M2pnMWRmNmFqTlYtcTZ3d0pVc0pBa3V4S1BuNXFWeVBkNzR5QmlOMmprbmxVYVZfSktCVXlveVVhbXZGd1d0RndGdy0xdXBHQlNQaHIxSUw4Y2QtczlaMHF4MEE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNVWJ4NDM0SGtWSGtMbXM0NDg1X0Q3WDVYZlJZaEx3U1RrbWs1YjB1X3p1M1Q0UXVwVzJkckpKMDc4SXd5U2VSWlM2TE1FWEF0M2pnMWRmNmFqTlYtcTZ3d0pVc0pBa3V4S1BuNXFWeVBkNzR5QmlOMmprbmxVYVZfSktCVXlveVVhbXZGd1d0RndGdy0xdXBHQlNQaHIxSUw4Y2QtczlaMHF4MEE?oc=5)
-
----
-
-### [Scientists crack nature’s secret recipe for a lifesaving cancer drug - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5)
-
----
-
-### [Investigational Pill Shows Activity in FGFR3-Altered Bladder Cancer - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxObTNaRGJTRFBSeGlBV1liSkpOMXNHQlNJRS1peVNINmF0V21vLU84Z1M0OHFNSkNLM3pZQzRtUEltZmlpTnc1aUprVExGbWwtSnc0aUFmMGJuMGM3Y1B3WkVFYzJCT3RTWGlEeHd5dThIVnRpX3hWMDcxbzdycnhaNXJPYzZ6cVJPRkg5OTYzU0lRd3pvUUd4bUVOV2RrY1RrQ1EwQ0dDS2pWOHVBOFZwUDlPQW9zWWJoa3E3dmNrNDZLNXNoMmtKOXUyQQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L4)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxObTNaRGJTRFBSeGlBV1liSkpOMXNHQlNJRS1peVNINmF0V21vLU84Z1M0OHFNSkNLM3pZQzRtUEltZmlpTnc1aUprVExGbWwtSnc0aUFmMGJuMGM3Y1B3WkVFYzJCT3RTWGlEeHd5dThIVnRpX3hWMDcxbzdycnhaNXJPYzZ6cVJPRkg5OTYzU0lRd3pvUUd4bUVOV2RrY1RrQ1EwQ0dDS2pWOHVBOFZwUDlPQW9zWWJoa3E3dmNrNDZLNXNoMmtKOXUyQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "vitamin deficiency (vitamin deficiency disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin deficiency (vitamin deficiency disorder). 1 articles, 5 related drugs."
+description: "Health news about vitamin deficiency (vitamin deficiency disorder). 2 articles, 5 related drugs."
 permalink: /news/vitamin-deficiency-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-16
 ---
 
 # vitamin deficiency (vitamin deficiency disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin deficiency (vitamin deficiency disorder)?">
-<strong>vitamin deficiency (vitamin deficiency disorder)</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>vitamin deficiency (vitamin deficiency disorder)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “vitamin deficiency” 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication - New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+2026-12-15
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+---
 
 ### [Common vitamin linked to worse sleep, study finds - LiveNOW from FOX](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUFRVFJ0ZzgzaWhSbEZyV1JnMjFtRkJwSjJVQW8xemVHeVVmaUw1VmxEZHRhLUFScW9CeV82UTFBNUVvTGZ6aUF2b0lYMEo2b2dwSDdoVjZ2dG0zejhtNjdiTldpTkc0eUxFTmVCa0oxVUhVNE9XaDV0T0p3azIxMGdZOA?oc=5)
 

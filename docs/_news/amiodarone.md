@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Amiodarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amiodarone?">
-<strong>Amiodarone</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Amiodarone</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Gout in Hawaiʻi What You Need to Know](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnp0TE5lY1ZmVF9RaVp2bjFLVGVXbElvaTU3ekhCbmcyVm9XOXpxOXJzVW12c21uV1ZXZFRleWdZWWdIYzFVZ0Rxb215NUpJUG5DVjRDckdEUnVhV2c2ajNFVmQ0X1dOaS1Kb3VnQW5YZ0RVVmJrOV9EQjZYNGdleXY4TTM3bFdIU190RUloU0NGY095d3YwdUNGa1BaSE5zTG5HWWpBLWpzY3NQdDdRRnhXUXpuemw3cXZGaW5xTVdxaXJWaERVdmNYU1M3VjdH?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [KITV](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnp0TE5lY1ZmVF9RaVp2bjFLVGVXbElvaTU3ekhCbmcyVm9XOXpxOXJzVW12c21uV1ZXZFRleWdZWWdIYzFVZ0Rxb215NUpJUG5DVjRDckdEUnVhV2c2ajNFVmQ0X1dOaS1Kb3VnQW5YZ0RVVmJrOV9EQjZYNGdleXY4TTM3bFdIU190RUloU0NGY095d3YwdUNGa1BaSE5zTG5HWWpBLWpzY3NQdDdRRnhXUXpuemw3cXZGaW5xTVdxaXJWaERVdmNYU1M3VjdH?oc=5)
+
+---
+
+### [Just Two Drinks Raise Gout Flare Risk 40%, Doctors Warn - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2Vva0NjX3FwRTVGS3NuOGx5VFFwNWF2Qlk3TXlDT1lXb0Q3ZkpkNzI3S1V6WGVNV2l6UmFWT21nc3RDVlY0WVZPd2RCcDZSMVlGdjQ5eTZnbUEtbjRXUzNqV3V1Nk1uQWJqcHk3Z1Vaby1nbDVVT0dTYUItTVlyd0ZYVjBLUUd1Tzl1dTJHYmFmRkl4MHNnU09JRFJ0T1oy?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2Vva0NjX3FwRTVGS3NuOGx5VFFwNWF2Qlk3TXlDT1lXb0Q3ZkpkNzI3S1V6WGVNV2l6UmFWT21nc3RDVlY0WVZPd2RCcDZSMVlGdjQ5eTZnbUEtbjRXUzNqV3V1Nk1uQWJqcHk3Z1Vaby1nbDVVT0dTYUItTVlyd0ZYVjBLUUd1Tzl1dTJHYmFmRkl4MHNnU09JRFJ0T1oy?oc=5)
+
+---
+
+### [Grandparents' Cheap Can of Sardines Packs 351 mg of Calcium and 22 Grams of Protein, With a Catch for Gout - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOHg5encyVHE0RmI3TXlfUzZzc1pIeU9KM1dfbXA2aWNON0RHYzNucUtvdDlyYnRkZnZ5THk3QlBuazJCWmNtYTV3ZThXeml3ZmtPOTZxVm1aZEFNbEF2Z05CaU1WN19oanF6NU16dzdQaFprOVV4TWNXQzhmRFFVSGV4cUFVX205TVR5QzkyeF9JQm1rcVlyTTZFVlEwRXdsLWFRZkJKWllDV21QVWszU1Q0U0xKWmhIRFVoc2NEdlo0Mkk0MHAwaDAxRGJqOXJ4dS1EZUJsVzVmQVJuRjZtS2tQV0IzYkVqZ085M2ZpRHZ1ZGhlcTAxSkMyUTN5UHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOHg5encyVHE0RmI3TXlfUzZzc1pIeU9KM1dfbXA2aWNON0RHYzNucUtvdDlyYnRkZnZ5THk3QlBuazJCWmNtYTV3ZThXeml3ZmtPOTZxVm1aZEFNbEF2Z05CaU1WN19oanF6NU16dzdQaFprOVV4TWNXQzhmRFFVSGV4cUFVX205TVR5QzkyeF9JQm1rcVlyTTZFVlEwRXdsLWFRZkJKWllDV21QVWszU1Q0U0xKWmhIRFVoc2NEdlo0Mkk0MHAwaDAxRGJqOXJ4dS1EZUJsVzVmQVJuRjZtS2tQV0IzYkVqZ085M2ZpRHZ1ZGhlcTAxSkMyUTN5UHc?oc=5)
+
+---
 
 ### [Osteoarthritis Review Maps How Joint Forces Shape Disease](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
 

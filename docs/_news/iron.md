@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication - New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+---
 
 ### [Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOVJJRTdlVXk4UGZPNmc4c1lyandPRTR4SURDbGhnSTlqN0ttMm5wWlFRZ1pUUkJZYlpvWmVKZlpBbmVBM1JGb3RJOVczWWdEYUFuSTB1MVVRclNGeHFJWWtObEk0dEVx?oc=5)
 

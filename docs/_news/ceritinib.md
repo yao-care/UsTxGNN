@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Simple breath test could catch America’s deadliest cancer without a painful biopsy - Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13dXRSSzRLeFpicU5KTmkyanpsUkNsdkhVVDlhVFdCSUIyQkRYY3hoSllVTUE5Q01Ob0ZTWjJvRU9mY1J3bENsUFJQNnJpcHEtMEdEWGptTzdVX1RYSzlwVktwY094YVJRWjhnWkJ5Z1NPTTVhc3RXWjY1QXh2Q21QV2laUGFzb0pENUhmSlp0U0ZqbzJoOUx3Y2NFTTNQWHVhMNIBrAFBVV95cUxOVDhoSFVnLVR4SWwzOGtHNkdwb19TczVvbUhOLU93VG5OQW5QNnpWcDFoQjlrVWc1RTdJUFROOUJmUmRnbnh4RE1ETHRQUE5leWt5bFQ2R0VacFdfNmh0RV9ueS1wcjRBeEVFUEhmNmJYUExxazZneXNCSFFXR21VbGxUdmJrWFZTUG5VQ20tSmM3bnIwbFoxdWpzOXVPLU1TMGp5ekdWNk9oQU9f?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13dXRSSzRLeFpicU5KTmkyanpsUkNsdkhVVDlhVFdCSUIyQkRYY3hoSllVTUE5Q01Ob0ZTWjJvRU9mY1J3bENsUFJQNnJpcHEtMEdEWGptTzdVX1RYSzlwVktwY094YVJRWjhnWkJ5Z1NPTTVhc3RXWjY1QXh2Q21QV2laUGFzb0pENUhmSlp0U0ZqbzJoOUx3Y2NFTTNQWHVhMNIBrAFBVV95cUxOVDhoSFVnLVR4SWwzOGtHNkdwb19TczVvbUhOLU93VG5OQW5QNnpWcDFoQjlrVWc1RTdJUFROOUJmUmRnbnh4RE1ETHRQUE5leWt5bFQ2R0VacFdfNmh0RV9ueS1wcjRBeEVFUEhmNmJYUExxazZneXNCSFFXR21VbGxUdmJrWFZTUG5VQ20tSmM3bnIwbFoxdWpzOXVPLU1TMGp5ekdWNk9oQU9f?oc=5)
+
+---
 
 ### [Mesothelioma and lung cancer drive 40,000 EU workplace cancer diagnoses - The Brussels Times](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWhJemh2OFRzTzYtR09VTGZUcENyTWdscHBRYjBRb2hGTlhFd1MxeWtMSy1rYXV2OUJwWW9CM2VRcWg5TUZYaFVRb3hLdHZDTEdvcEVtRzB3OVVXa3NIdXRSX3ktOTFDWWNrVlVrbEpRTVotOTRUYlZGZ1JIQ2VlOHgxbnh2SVlfSlNua3N2V1VNOVZlSmZ1MUZiZ29uUFFMTHljOFVkaXdnZkJB?oc=5)
 

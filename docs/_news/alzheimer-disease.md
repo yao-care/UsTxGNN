@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dementia (alzheimer disease) News"
+title: "cognitive decline (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about cognitive decline (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# dementia (alzheimer disease) News
+# cognitive decline (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cognitive decline (alzheimer disease)?">
+<strong>cognitive decline (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cognitive decline” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “dementia” and lists 
 </div>
 
 ## Related News (50)
+
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+2026-12-16
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+---
 
 ### [Eat This Many Cups of Berries a Week to Reduce Dementia Risk, Dietitian Says](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
 
@@ -421,14 +429,6 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXpnNFRlR
 2026-11-27
 
 Source: [PsyPost](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUZtbnJyRk5xVmZ4d3dqS1Jva3ozSWRuaXh1VDhCV2dKTVhHbVNYMm9pWVcyLWdGU0ZBa0xnTXBYbllPZnl5MFQ0bEhUVTRVTE83OEhnUldXc1M2ZjJDWFU0S3oxYWN4Y2VTU1JtUlN3ckdpUFFwU19VeEdkMGczTUgzcXA0VXBkWXpEY2dxeHMwUEJ1THdBVVhpT1VVMFdtOERGZl91SWlEUE9leWNtdGdZTUtIemxDZFdYSUM2WmdCSXp6dXd4M3A3dm9xZEQxc0tUQ2JlclhfRmpLVkdyQ3BWWnRrLWQ3ZkdTQjFRdw?oc=5)
-
----
-
-### [Experts Say Older Adults Should Know About This Version of the Flu Shot—It's Linked to a Lower Alzheimer's Risk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2NRMDdXNzE1NFUwb3hrWGVqSy1BZlBwQklLd2d4cVA1ZndlN045TzNiSWFhWk1Md005a2V0OTQxLWdTckxjb2s3V1BfVFJrUzE4UXhHMjBHTHF2MGQ4RWxpYTVwRG5FMGhmZ2diVUQ2NG1CZnFVUXBHVHl1ZXUwaktoQQ?oc=5)
-
-2026-11-27
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2NRMDdXNzE1NFUwb3hrWGVqSy1BZlBwQklLd2d4cVA1ZndlN045TzNiSWFhWk1Md005a2V0OTQxLWdTckxjb2s3V1BfVFJrUzE4UXhHMjBHTHF2MGQ4RWxpYTVwRG5FMGhmZ2diVUQ2NG1CZnFVUXBHVHl1ZXUwaktoQQ?oc=5)
 
 ---
 

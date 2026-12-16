@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Emicizumab?">
-<strong>Emicizumab</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Emicizumab</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Emicizumab with the latest h
 <p><a href="{{ '/drugs/emicizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Emicizumab supply halt strains Telangana haemophilia care - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wN0RmV0Q4ZVFid3oyVFloWUZEYmZNTFB0bnV5dFNmbDJtQV80eXh6UFdmeExaWTZ4b0g0VTRrQnV2eURRX1VlamZGMHU1YlhxUi04ZXNHZmtvVHJXcnYtejUxRngzbjRGTFVQVU4wcVAzT3p0cF9GUHhR?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Emicizumab</span>
+
+<span class="news-basis">Link: “emicizumab” → the news mentions this drug</span>
+
+Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wN0RmV0Q4ZVFid3oyVFloWUZEYmZNTFB0bnV5dFNmbDJtQV80eXh6UFdmeExaWTZ4b0g0VTRrQnV2eURRX1VlamZGMHU1YlhxUi04ZXNHZmtvVHJXcnYtejUxRngzbjRGTFVQVU4wcVAzT3p0cF9GUHhR?oc=5)
+
+---
 
 ### [The Thrombotic Thrombocytopenic Purpura (TTP) Market is Projected to Grow at a 4.3% CAGR Until 2030](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWF0eVJ6TUpNWUtQTnRNNGNKNEpnNWliV0FiYWRKME5UM2VpcUVVdE5UTmR6QzJoU1ZQdm5QT1B5a1J5VFpkREJGN3pMX29iSmpORTMzMHJHdGJvNHNQanVCZ1pfeXFacmlSZ3Z1c1JZVGlRbm9zSGRUaUlETXIwMHltZklzREdLSFdGeFRSdw?oc=5)
 

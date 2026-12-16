@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+---
+
+### [Large-scale genetics integrated with fine-mapping and single-cell analyses prioritizes effector genes and cellular contexts underlying glaucoma risk](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaMFVBTGczQTFuV1l1bjBEcTVzaFZDSkd0RGxCVWhtbjRMSDBzMTBaaHFHR0ttZm5MUkJNb3pNNVFCY080bzBXRUhxd0FIcFhobm0zSF9tTWJCR1Y1bmpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaMFVBTGczQTFuV1l1bjBEcTVzaFZDSkd0RGxCVWhtbjRMSDBzMTBaaHFHR0ttZm5MUkJNb3pNNVFCY080bzBXRUhxd0FIcFhobm0zSF9tTWJCR1Y1bmpB?oc=5)
+
+---
+
+### [Glaucoma clinic trials self-administered vision tests - Association of Optometrists (AOP)](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWW44REh1eDdiNHU5cmRfZXFXQ3ljNWVlbEd2Yl9UMXpTVXJKd2dYU0syRnpLVDcwOHhscGpGazQ2b1I1b08ycUpQYkMzMHNRV01oa2hVTmZsLW96eHIzMWVZcFBqNmNfdzlMNjhySHpDRkFHQm4yb1poSVlrV0p0Y1FWZ19icUEwUGRGa21jbGIwSGVIRmZFSU5R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Association of Optometrists (AOP)](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWW44REh1eDdiNHU5cmRfZXFXQ3ljNWVlbEd2Yl9UMXpTVXJKd2dYU0syRnpLVDcwOHhscGpGazQ2b1I1b08ycUpQYkMzMHNRV01oa2hVTmZsLW96eHIzMWVZcFBqNmNfdzlMNjhySHpDRkFHQm4yb1poSVlrV0p0Y1FWZ19icUEwUGRGa21jbGIwSGVIRmZFSU5R?oc=5)
+
+---
+
+### [Glaucoma Pipeline Drugs Insights, Clinical Trials Assessment,](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkNFaVRhdWhSYjNDSHF5aTBQWjFBUGdZQTNhVGU1d2t2eFVWdGRZd3psN0xZaXZtT0xRQUxacy1jX2JaaEIxcUdPVG1fZHZ3TlpsRHk2UE5lUVdRNGVaYTQzdHFXLXFKN3U1QXJlYlJsMU5uWWFCd0o3WFhwS2M4ODZLTkdLdGFxWjNQTFRQN1UySFcwU1pGT3RoOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkNFaVRhdWhSYjNDSHF5aTBQWjFBUGdZQTNhVGU1d2t2eFVWdGRZd3psN0xZaXZtT0xRQUxacy1jX2JaaEIxcUdPVG1fZHZ3TlpsRHk2UE5lUVdRNGVaYTQzdHFXLXFKN3U1QXJlYlJsMU5uWWFCd0o3WFhwS2M4ODZLTkdLdGFxWjNQTFRQN1UySFcwU1pGT3RoOA?oc=5)
+
+---
+
+### [Glaucoma Research Foundation to Present Its Highest Honor to Pioneering Glaucoma Researcher David J. Calkins, PhD | Newswise](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmNsOHFOT0tqT1ZFemx5a1hYT1FycXhJbEZQc2Y1Q2FodFFBVXFwMlFaWnd2ZHh4c2EweTM4c2dPcEswZG9ZdHYySFJ6WnRHcVdQRk9QSkpwTGp3TUZQZ3h4ekwydW1iSC1BTi1SRnlrR0VUdVpybTFfMEd4OGoxTzlZeEJ1STcxX1c2RXViNGNNWlAxQ29zTF9YWmJBZlY3d2E2eXh6V3c0UU9aU05lSWN4WHFUaGJ6U1VwT0VPZGRMaXNDU1IxRW5xSW9VMzhhUVVmbEJHSzludERmbXfSAd4BQVVfeXFMUGZjbDhxTk9Lak9WRXpseWtYWE9RcnF4SWxGUHNmNUNhaHRRQVVxcDJRWlp3dmR4eHNhMHkzOHNnT3BLMGRvWXR2MkhSelp0R3FXUEZPUEpKcExqd01GUGd4eHpMMnVtYkgtQU4tUkZ5a0dFVHVacm0xXzBHeDhqMU85WXhCdUk3MV9XNkV1YjRjTVpQMUNvc0xfWFpiQWZWN3dhNnl4eld3NFFPWlNOZUljeFhxVGhielNVcE9FT2RkTGlzQ1NSMUVucUlvVTM4YVFVZmxCR0s5bnREZm13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmNsOHFOT0tqT1ZFemx5a1hYT1FycXhJbEZQc2Y1Q2FodFFBVXFwMlFaWnd2ZHh4c2EweTM4c2dPcEswZG9ZdHYySFJ6WnRHcVdQRk9QSkpwTGp3TUZQZ3h4ekwydW1iSC1BTi1SRnlrR0VUdVpybTFfMEd4OGoxTzlZeEJ1STcxX1c2RXViNGNNWlAxQ29zTF9YWmJBZlY3d2E2eXh6V3c0UU9aU05lSWN4WHFUaGJ6U1VwT0VPZGRMaXNDU1IxRW5xSW9VMzhhUVVmbEJHSzludERmbXfSAd4BQVVfeXFMUGZjbDhxTk9Lak9WRXpseWtYWE9RcnF4SWxGUHNmNUNhaHRRQVVxcDJRWlp3dmR4eHNhMHkzOHNnT3BLMGRvWXR2MkhSelp0R3FXUEZPUEpKcExqd01GUGd4eHpMMnVtYkgtQU4tUkZ5a0dFVHVacm0xXzBHeDhqMU85WXhCdUk3MV9XNkV1YjRjTVpQMUNvc0xfWFpiQWZWN3dhNnl4eld3NFFPWlNOZUljeFhxVGhielNVcE9FT2RkTGlzQ1NSMUVucUlvVTM4YVFVZmxCR0s5bnREZm13?oc=5)
+
+---
 
 ### [Glaucoma Device Study’s 24-Month Results Rest on Only 19 of 29 Patients, Letter Warns](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWN4ZVdjWHEtN1BFc1dEQklPZW1rMnhhQWtNcUNmTERRdzNsaEQxOEQyWVQtRU1KVzNUYmdDRmdBU3pzS1YzWEZWNzRuRlBEMXd1a04wa0JrVmVSMl9jNERVRkJNNXloSmFwMldscmEzUmIxQzVEVHRzQkxLQzk0WkUteXR3MVhuUEpPY09YblNrdnpOT0FuY3RzVmJ1QVExZVJMcWdmcmhtNllR?oc=5)
 

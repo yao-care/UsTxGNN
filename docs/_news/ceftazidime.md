@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/ceftazidime/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Ceftazidime News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Ceftazidime. 9 predicted indications."
+permalink: /news/ceftazidime/
+last_modified_at: 2026-12-16
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ceftazidime/">
-<meta http-equiv="refresh" content="0; url=/drugs/ceftazidime/">
-<script>location="/drugs/ceftazidime/"</script>
-<a href="/drugs/ceftazidime/">/drugs/ceftazidime/</a>
-</html>
+
+# Ceftazidime News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Ceftazidime?">
+<strong>Ceftazidime</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Ceftazidime with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (9)</strong>:<ul>
+<li>polyclonal hyperviscosity syndrome</li>
+<li>hyperamylasemia</li>
+<li>congenital analbuminemia</li>
+<li>epiglottitis</li>
+<li>Ureaplasma urethritis</li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhea</span></li>
+<li>blood group incompatibility</li>
+<li>infectious otitis media</li>
+<li>Peptostreptococcus infectious disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ceftazidime/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [China’s Gonorrhea Rates Fell, but Provincial Clusters Persisted](https://news.google.com/rss/articles/CBMijwFBVV95cUxOakg1aFZJSzNWbHR3cXVVbVh3aWlUWVZtekpIVWRkWVA3MVpmOHJHSjdvQ3lTLWtvOEZESnZsUFdCdm5Jbm9IRjY1THBKUkVQVnE5LUxERzNRWHp3a19UQk9iUVNiR1hJZkJCdUU3WnozcVlxZkFKSVB1LVA0dXBOOW0wd1k5VkxDTl9WbU9ERQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOakg1aFZJSzNWbHR3cXVVbVh3aWlUWVZtekpIVWRkWVA3MVpmOHJHSjdvQ3lTLWtvOEZESnZsUFdCdm5Jbm9IRjY1THBKUkVQVnE5LUxERzNRWHp3a19UQk9iUVNiR1hJZkJCdUU3WnozcVlxZkFKSVB1LVA0dXBOOW0wd1k5VkxDTl9WbU9ERQ?oc=5)
+
+---
+
+### [Post-Pandemic Gonorrhea Positivity Rates More Than Double, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

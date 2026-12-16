@@ -1,15 +1,255 @@
 {
   "source": "us_news",
-  "fetched_at": "2026-12-16T08:51:13.182178+00:00",
-  "total_fetched": 134,
-  "unique_count": 134,
-  "health_related_count": 69,
+  "fetched_at": "2026-12-16T21:25:44.192617+00:00",
+  "total_fetched": 140,
+  "unique_count": 140,
+  "health_related_count": 77,
   "news": [
+    {
+      "id": "656cd8a908a5",
+      "title": "NC child dies from flu complications as respiratory illnesses rise - WRAL",
+      "published": "2026-12-16T19:36:11+00:00",
+      "summary": "NC child dies from flu complications as respiratory illnesses rise&nbsp;&nbsp;WRALFirst pediatric flu death reported in North Carolina for 2026-27 season&nbsp;&nbsp;WLOSNorth Carolina health officials announce first child death from flu this cold season&nbsp;&nbsp;WXIIFirst pediatric death of NC flu season announced. What we know&nbsp;&nbsp;Charlotte ObserverNCDHHS reports first pediatric flu death of 2026-2027 season&nbsp;&nbsp;ABC11 News",
+      "sources": [
+        {
+          "name": "WRAL",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczdEdHNhdUdDUVRlNWRhbVJQUlgxMGxTRGlEdDBzem8zdTA1WGFQelkxeHY2ckVKWTZ3bldYS3d0VEo0Tm5lOFRLWFN2dGFHQW12QW0zY1E1bGZKY0ZnZ2VMUmFkRW9DZUZZTU5tVWMxa3hNemswY0E5Rk9icklOTFEyLWxwY0hHYVR0bXpmeEFFdkluQjBBQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0d8baa698482",
+      "title": "Neanderthals May Have Removed Meat From Their Dead—but Not for Food - Gizmodo",
+      "published": "2026-12-16T19:00:45+00:00",
+      "summary": "Neanderthals May Have Removed Meat From Their Dead—but Not for Food&nbsp;&nbsp;GizmodoNeanderthals Stripped Flesh From Their Dead in Mysterious Ancient Practice&nbsp;&nbsp;YahooThe theory that Neanderthals were cannibals may be all wrong&nbsp;&nbsp;Scientific AmericanNeanderthals scraped the flesh off their dead compatriots — but it wasn't necessarily for cannibalism, study suggests&nbsp;&nbsp;Live ScienceNeanderthals Removed the Flesh From Their Dead—But Why?&nbsp;&nbsp;Nautilus | Science Conne",
+      "sources": [
+        {
+          "name": "Gizmodo",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME9ISjhUbERyTV9xb3htUVZ3a2dOeDlyRk55Xy04bkxvaHEzdHdrR0NiQU5qejJxZ1VOOTVNWG1BaktnU3ZfX1A5WV9WeFJ6amxaNFBFWkRLZ2JudnR1ZXR6RGxhejZ4c2c0aWUwVXgzMzhZVmEzV2t5ZjFpdUJfRWdJMXF2Nkk0RDVvREVJdGJGVzQtX0FFRlZPNk1ycWM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "02b00d7418a2",
+      "title": "Brain cells in space may hold the secret to new Alzheimer’s treatments - The Washington Post",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary": "Brain cells in space may hold the secret to new Alzheimer’s treatments&nbsp;&nbsp;The Washington PostResearchers explore space as a new tool for ageing-related drug discovery&nbsp;&nbsp;Drug Target ReviewSpaceX’s Starfall Will Carry Human Tissue to Study Aging in Orbit&nbsp;&nbsp;TeslaNorth.comJohns Hopkins Researchers Study Aging Hearts in Space&nbsp;&nbsp;Mirage NewsScientists look to outer space for age-related brain disease treatments&nbsp;&nbsp;University of Rochester",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdF9xWWZCcHZwYk1IMUU2MTlHMmlUX01nTGQwZGJhVFFWRGlHWHpWLVllZ1dBOUtETjhFdHFPSmdnQlZvQzF3RVBKR3JHcENIeWJfWURveG84aV9DTlgyOFNZVThSSUYtU0hwSU9DTnJmbkxvODV6QzNLSXJ6Wi0xdlowVm5oUWdxVXd0TDNXaGdHU3pzUWlpaTlaVk10UGZBMm1tblZBaWd3UGVkdXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d21e8107ffe2",
+      "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field - Nature",
+      "published": "2026-12-16T16:46:14+00:00",
+      "summary": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field&nbsp;&nbsp;NatureSee more headlines & perspectives on Google News",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WWFJRSldDUjl2X28xb0lDYlgzMThVSHVMcWFVVC1zc0hGa0IzTDZUMEdCQlRsSGdRNkZYRDBxRXZWR0N5anI0UXlfQW43cnNYN3VyamRyX3VJNElFckxV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0027f7978459",
+      "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands - Nature",
+      "published": "2026-12-16T16:31:59+00:00",
+      "summary": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands&nbsp;&nbsp;NatureHow a molecular ring organizes DNA loops and keeps chromosome copies paired before division&nbsp;&nbsp;Phys.orgHow do proteins reshape DNA for healthy cell division? Atomic force microscopy reveals all&nbsp;&nbsp;BioTechniquesScientists Identify Key DNA Control Switches in Cohesin&nbsp;&nbsp;Mirage News",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZaF9lUzctVk9nUWZYM2MzOTZaUV81YkQ2V0tnYWFHcWRuU1J6TEwwWXVDaldFZzJTLXRmYXQzamwtYnlDTnZTLVVoSlJXbE53VmVualNvZmtEU1dHMVhZ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e64636eae76e",
+      "title": "The neuronal circuit architecture of mouse brains - Nature",
+      "published": "2026-12-16T16:13:26+00:00",
+      "summary": "The neuronal circuit architecture of mouse brains&nbsp;&nbsp;NatureExpansive blueprint of neuronal circuitry reveals hidden rules of brain architecture&nbsp;&nbsp;National Institutes of Health (NIH) | (.gov)Whole-Brain Blueprint Maps Over 25,000 Individual Neurons&nbsp;&nbsp;Neuroscience NewsUCLA scientists co-lead international effort to map the mouse brain’s neural networks&nbsp;&nbsp;EurekAlert!Cold Spring Harbor Laboratory announces major neuroscience milestone&nbsp;&nbsp;PR Newswire",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GQlZVZzBJblc3OGMtTG5ndzdaR1lpOVpJS1UzOVIydE9KdlFlQmZ1YzBDaURxMS1lWUYxTzJMMjFVZGdFS2Q0Y2YzTV9HMmdtTUdMRWs2OHNHOUl6LUIw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "63092457c976",
+      "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires - The Guardian",
+      "published": "2026-12-16T14:42:00+00:00",
+      "summary": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires&nbsp;&nbsp;The GuardianForever chemicals abundant in L.A. homes, soil after 2025 wildfires&nbsp;&nbsp;Harvard T.H. Chan School of Public HealthL.A. fire survivors face lingering concerns as some 'forever chemicals' exceed EPA health levels&nbsp;&nbsp;Los Angeles TimesHigh levels of PFAS in homes following L.A. wildfires&nbsp;&nbsp;Innovation News NetworkHigh levels of 'forever chemicals' filled Los Angeles homes long ",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXRqMzNpWHRCR3l2Tmw2Z2hwR19lRlNoZ1ZkdU1UV1JjNmdmSVV5TWRiMTNiNnJ6RFZ3ZUs5QXJEYUFJRndYeFpjT29SVS1pTG5xdGhWMnVDVjBibkY5b0VSbmJCSjgwMkdhb0RrT1lodTZHaXZkaVVrNHJwbjRmdWd3VllUNEZsRTlLSmF3aXFUcHROam5F?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a4a2583ef0ce",
+      "title": "Stone Age carvers cut a 12-foot moose into rock beside a Swedish river. Researchers think it pointed hunters to game - Futura, le média qui explore le monde",
+      "published": "2026-12-16T14:06:22+00:00",
+      "summary": "Stone Age carvers cut a 12-foot moose into rock beside a Swedish river. Researchers think it pointed hunters to game&nbsp;&nbsp;Futura, le média qui explore le monde",
+      "sources": [
+        {
+          "name": "Futura, le média qui explore le monde",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbktScUZIeVFxTm1JZlFRYWpPb09RdVRNd2NDeFZqbW92cXRPQlY5aHhmUTZPN1VNSnFMOGNIOHpEQ2JCTkgwNHBlakd5cDEzYTROYk5rdUgwMHhtY3B2QzZKd1czYnpudDVpbHlIUnQ3amNzbjk5TFNGaEZoQ2J0Vjl3ZjFVdy1uSlQ1a2ZVM0lnWjFSTm01Y0ZlS0dWUjAtR2Z3SDhjVTl4bzl6MU9KaG9KT3ZaeFAzS09CaldnTW00M2JkNGZHODBIOXpycmhIZkpRaEw3UzdJekFMZmNtLWN6REI0ZVU5amJSSDctSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ac8e67a1015d",
+      "title": "Scientists May Have Found a Way to Make Aging Bones Young Again - ScienceAlert",
+      "published": "2026-12-16T13:01:42+00:00",
+      "summary": "Scientists May Have Found a Way to Make Aging Bones Young Again&nbsp;&nbsp;ScienceAlertScientists discover a way to rebuild aging bones and slow bone loss&nbsp;&nbsp;Science DailyProtein kinase G activation prevents osteoblast senescence and age-dependent osteoporosis | Bone Research&nbsp;&nbsp;NatureUC San Diego drug NOCbi boosts aging bone volume 50% in mouse study&nbsp;&nbsp;MLQ.aiScientists Found a Way to Help Aging Bones Rebuild and Grow Stronger in Mice&nbsp;&nbsp;Yahoo Health",
+      "sources": [
+        {
+          "name": "ScienceAlert",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHFWdm5vQ21OajRmc3QzREFlOUxYbHcwVVlvUVB2ZndFcERMdXA1Q3Eya0NWSExpNENNcENwYzNTYzNGaV9pWjFpbG1DbTFvLWpfSkpCQWNZSEpUcXhYT1ltX09KN0c4d2FWX1B4SXREa3lZYXQxZ3FkUmk4M3FlWEwwM2wtYjFqWjRmaFpYSS1WbWZFVEQ4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3ec746450cf0",
+      "title": "New COVID variant perijove is circulating in Arizona. What to know - azcentral.com and The Arizona Republic",
+      "published": "2026-12-16T12:03:00+00:00",
+      "summary": "New COVID variant perijove is circulating in Arizona. What to know&nbsp;&nbsp;azcentral.com and The Arizona RepublicNew COVID variant detected in the US; Norfolk doctor explains symptoms, risks and prevention&nbsp;&nbsp;13newsnow.comHighly mutated COVID-19 variant, Perijove, is dominant in San Diego County&nbsp;&nbsp;KPBSHighly-mutated 'perijove' COVID-19 variant arrives in Calif.&nbsp;&nbsp;SFGATEOfficials monitor new COVID-19 subvariants rise during holidays&nbsp;&nbsp;CIProud.com",
+      "sources": [
+        {
+          "name": "azcentral.com and The Arizona Republic",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczFLWEpWYnNNQ0Z4SFNMbXBkN3JFcEVDYldWcnFDUnotY0swRzFpOFFGU2dXbjZpNHU1eEl3X2VXX3l4dHp3MVVEaGtmQy01ZWl5NGpLUW1xTUVzeW50dmNHeG1ZUHF0Zk9UTGZqR0pVNnhDQlFRMkJIbE54RUlvX0ZSMmlmVUY2WnFyQWoyVl94UXYxckhMYWxEX3RLSE0?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5ab39bfbc918",
+      "title": "Simple breath test could catch America’s deadliest cancer without a painful biopsy - Fox News",
+      "published": "2026-12-16T12:00:07+00:00",
+      "summary": "Simple breath test could catch America’s deadliest cancer without a painful biopsy&nbsp;&nbsp;Fox NewsBreath EV DNA Detected L858R in 60% of Selected Early-Stage Cases&nbsp;&nbsp;Bioengineer.orgBinghamton University researchers explore breath test for lung cancer&nbsp;&nbsp;WBNGA simple 10-minute breath test could change how America’s deadliest cancer is detected&nbsp;&nbsp;https://latination.com/Experimental Breath Test Detects Lung Cancer In More Than 60% Of Patients: Could It Reduce The Need ",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13dXRSSzRLeFpicU5KTmkyanpsUkNsdkhVVDlhVFdCSUIyQkRYY3hoSllVTUE5Q01Ob0ZTWjJvRU9mY1J3bENsUFJQNnJpcHEtMEdEWGptTzdVX1RYSzlwVktwY094YVJRWjhnWkJ5Z1NPTTVhc3RXWjY1QXh2Q21QV2laUGFzb0pENUhmSlp0U0ZqbzJoOUx3Y2NFTTNQWHVhMNIBrAFBVV95cUxOVDhoSFVnLVR4SWwzOGtHNkdwb19TczVvbUhOLU93VG5OQW5QNnpWcDFoQjlrVWc1RTdJUFROOUJmUmRnbnh4RE1ETHRQUE5leWt5bFQ2R0VacFdfNmh0RV9ueS1wcjRBeEVFUEhmNmJYUExxazZneXNCSFFXR21VbGxUdmJrWFZTUG5VQ20tSmM3bnIwbFoxdWpzOXVPLU1TMGp5ekdWNk9oQU9f?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7d24ce7564c1",
+      "title": "Can AI cure diseases? OpenAI’s nonprofit is betting on it : Machine Gods - NPR",
+      "published": "2026-12-16T12:00:00+00:00",
+      "summary": "Can AI cure diseases? OpenAI’s nonprofit is betting on it : Machine Gods&nbsp;&nbsp;NPRSee more headlines & perspectives on Google News",
+      "sources": [
+        {
+          "name": "NPR",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzdGNGEwWGJFeTRUWG5wY1ZiOHQ5bWc3M29XWjF4R09vMXN6ZXptZDU4OWdETy0zaTNFZExNbU5odG05bURvRno3VU92dWl5Rk5CQkJtcnlVNFBrcy12ODFiVkR5OG93Yk96aHVqYk1DMDlTTTVXWFNkU21jbjFHQlJZR0l2dUItcWszZXJFWU84ZTJpb0VOSkd5ZDgxMlk3NUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "2a2fdf519963",
+      "title": "This Essential Nutrient May Hold a Key to Ending Gut Inflammation - SciTechDaily",
+      "published": "2026-12-16T11:16:02+00:00",
+      "summary": "This Essential Nutrient May Hold a Key to Ending Gut Inflammation&nbsp;&nbsp;SciTechDailyProtein made with trace dietary mineral acts as switch to resolve gut inflammation&nbsp;&nbsp;Medical XpressSelenium found to play key role in switching off inflammation&nbsp;&nbsp;Drug Target ReviewSelenium-Linked Protein Offers New Clues to Controlling Gut Inflammation&nbsp;&nbsp;The Indian PractitionerProtein made from trace dietary mineral acts as switch to resolve gut inflammation&nbsp;&nbsp;The Pennsyl",
+      "sources": [
+        {
+          "name": "SciTechDaily",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazFNU1dCRUdPQkRsM3JoUVFWdEN0V0pyTlQzZHhLdEJjVl9Eam9CbkxZUWJxOXVib3Z3bWFybC1TZ1NpUTlpdm81TlBOTTRxSG1oa05IN2sxYm04czNfOUlPSXlnQko5WWNENGdQZGo4QnpnaDdsVjJadkZXVUxSRS0xcHFMa1RHYVpEZnBnWmNzVllEUkE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1e008fd88508",
+      "title": "This Mental Health Condition Is on the Rise—But It Takes an Average of 12 Years to Get a Diagnosis - Women's Health",
+      "published": "2026-12-16T11:00:00+00:00",
+      "summary": "This Mental Health Condition Is on the Rise—But It Takes an Average of 12 Years to Get a Diagnosis&nbsp;&nbsp;Women's Health",
+      "sources": [
+        {
+          "name": "Women's Health",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXVjSGFoVGFwVzBLR2NBLWE0VmF3NEF5Y1JvSDU3cjFOejVqTndYelBBQ0V2SkhTSjIxeHk4d1c0amNEemMxYWJPU1pXaDg4VlVpSU9WMFlNVVRrY1g1b2RQUGRSeFRzcDFxaVhDdExWNU1RT2RIMmNKQnB0T3ZJQ0FyWDYxSWlPZ3h3QWltbmIwQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ef6a029539ab",
+      "title": "The Japanese were long thought to descend from two ancestral groups. A study of 3,256 genomes points to a third - Futura, le média qui explore le monde",
+      "published": "2026-12-16T10:40:15+00:00",
+      "summary": "The Japanese were long thought to descend from two ancestral groups. A study of 3,256 genomes points to a third&nbsp;&nbsp;Futura, le média qui explore le monde",
+      "sources": [
+        {
+          "name": "Futura, le média qui explore le monde",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHIwT295cXliLUlBdDZKcEVIMUZVeWRvN2NwZU8wbE9iUkh1bjYzaUpXNzE5UWtkZUJPQXh6SVEzV3BvOG5vcFNzemVCNVpDVzZ6N21jeWhNak9BWkxLVkVPUUNkUjRMUVJ2dTNhdlRRc3VwcGdJTm1vOVlHNlBsbWpYODMySm5pcmZfd2U4NElIVlRmS2F6RlhMdzM0c1ppRTZ2Njc0VmZHUnBfOHhadG9xOXBmcmdJSVpoWElRNlRQSlhhbGlRbWI3blFSNFVnenVYeVQyM3RZZmo3VlVUS3FnenZJaHVhLTRr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "36602bd7ce8a",
+      "title": "How healthcare workers are responding to Amish communities as measles cases rise - ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-16T10:18:58+00:00",
+      "summary": "How healthcare workers are responding to Amish communities as measles cases rise&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosSIMPLE STUFF: Caring for our Amish neighbors&nbsp;&nbsp;Finger Lakes Times",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWThsZ0R3a1liV3RqeUU5bHNnc1FqXzJodjBjcFdFQUFLcnI0QWN0UDc2OVhzYXpQcGJWVjFwTjhoOExyLXNvUTQ0YWpGQ0ljOWJwTVJxN3g2UWJMTUdhN1dUeWRVaXVUdzY0MEtNTnJ5SDFiZkhySWxBUE1PSmNtQTB4Zi1IVjZSOWgtYUEwWFRqWUdtWVA0OGpaSHY1SkxTc19FcGlEY0l6R2FuOEJnV0130gG3AUFVX3lxTE16UFdydk81dk9ESjhoYXdJSFlkdnV2RU1ONklyeFh3WEdUZndBR0h2MzhEbk1RNWxWMVFtSDQ4NVZQU2JOTl9takNNb2RwbGlzLU9wbjFpZkkxMzB3SXRsMmlXZ1VINGVqMG1DYnFOa3pHMzF4Nll6eEIycjNEV09wMkgxcGZ3amg3Y01QQW9PQ3RLNXhGRGVrZjNuMmdwTHU4NlBSVG5mbERWb3dSbWMzLVY3YmM3VQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f1050ad979ac",
+      "title": "Warning about men’s fertility found in zebrafish study, say scientists - The Guardian",
+      "published": "2026-12-16T10:15:00+00:00",
+      "summary": "Warning about men’s fertility found in zebrafish study, say scientists&nbsp;&nbsp;The GuardianMale reproductive cells show greater genetic damage under heat stress&nbsp;&nbsp;News-MedicalIncreasing temperatures impact male fertility&nbsp;&nbsp;European Research Council (ERC) – GrantsHeat-stressed fish reveal genetic clues to possible human fertility risks: report&nbsp;&nbsp;bdnews24.comHeatwaves could make men infertile, says study&nbsp;&nbsp;NewsBytes",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLU5TcnBZYU5xOUpPa1RxRjY5TENEVHJ4eldMXzRUMGU5VWV4Ulp5TGs0OHZXTm9IYWYxQzNJZXRCR1NZclBjWjRyVmRmcXFNOVh6eGRQVUhkVjlpb0ZBS194cThWbGtrQUdMQmJvQVBVa2hMRzFsc19JR1d6ck5vckFMdmZkVU92dFdMbjY1ZUhiaGMwbEJNY3BUTjhEZktzWE4zQ1pvM1Z2WFBfS3N3LXJwN0dLZEIwR0xlcjZlajFyb3VfZ1hQb3N3cG4?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ab8550664704",
+      "title": "Measles in Minnesota: What you need to know - MPR News",
+      "published": "2026-12-16T10:00:00+00:00",
+      "summary": "Measles in Minnesota: What you need to know&nbsp;&nbsp;MPR NewsWalz executive order labels vaccine misinformation 'one of the greatest risks to public health in our time'&nbsp;&nbsp;5 EYEWITNESS NEWSSt. Paul school officials report measles infection within district&nbsp;&nbsp;Star TribuneHealth experts warn measles could rise after holiday get-togethers&nbsp;&nbsp;AudacyOfficials warn of measles exposure at America’s largest mall&nbsp;&nbsp;Santa Clarita Valley Signal",
+      "sources": [
+        {
+          "name": "MPR News",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaDJzQkFxNW1IQjE1Zi10TWhXXzd1dm80WWV3ZHhQLXoyUGptSmVXd0FQVEEzYWduRG9BcGFOMW9ISldaV2NNbEJxbkZUdFdLd2E3RVNCRDVXc2FPd2dXbHRFTk5fYlFtQ0FpSXZJRFFtTDhHZ08zV2FqV0d4Y0JJYWZ0U3hRMk1UbG80?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0464e6b13175",
+      "title": "Erectile dysfunction and low sperm may be signs of serious health concerns - CNN",
+      "published": "2026-12-16T09:00:20+00:00",
+      "summary": "Erectile dysfunction and low sperm may be signs of serious health concerns&nbsp;&nbsp;CNNErectile Dysfunction Can Be Early Warning of Future Heart Problems, Experts Warn&nbsp;&nbsp;GizmodoDrinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say&nbsp;&nbsp;The New York TimesLet’s talk about sex: men and women have different cardiovascular disease risk factors&nbsp;&nbsp;www.heart.orgThat Nightly Glass of Malbec Just Got Harder to Justify&nbsp;&nbsp;Bloomberg.com",
+      "sources": [
+        {
+          "name": "CNN",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXB2QXpzY054TjRjU1pUb0hSOW5vY2RpM09DTFdnNFNkeEZSQ0xyRmFUN21PUGd0TWtlTWtaSnFlQW1CR2IxUGZTZGRsVkphNWlOeG10X2dWNE1xVVJuT3k3c2JER01JUm1JcXVoaVF3d0o1Y2tYNDVXY0E3SXhlUFZxcDB4WVkxWjdWRFJ0RzNfUGRocmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "dac8e2197b61",
+      "title": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children - The Boston Globe",
+      "published": "2026-12-16T05:30:00+00:00",
+      "summary": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children&nbsp;&nbsp;The Boston GlobeDoes your baby need an early measles shot? Consider these factors&nbsp;&nbsp;PBSProtecting infants from measles: Understanding the zero dose&nbsp;&nbsp;CIDRAPFILE PHOTO: Measles scare in New York&nbsp;&nbsp;The Lufkin Daily NewsNew MMR guidance offers earlier vaccine options for some children&nbsp;&nbsp;Spectrum News 13",
+      "sources": [
+        {
+          "name": "The Boston Globe",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3I5RUxvTWYtc3Z2VXYtWFRfeWpaeU5ha1UydXY1XzNvUnVueHpBY2M4eDg2RllkMkE0TFoxQ3FWeG5uNkRZMkppbU52NkhDeW9RVDVHdGlxeGNIYk9yUkNTamZ3aVdDRWlqVkx0ZVN6Z0tjQWRuaFk2OHhTNWdfVWVmTW0?oc=5"
+        }
+      ]
+    },
     {
       "id": "d3730ef7c875",
       "title": "Georgia flu deaths, hospitalizations surge amid nationwide increases - WJCL",
       "published": "2026-12-16T04:47:00+00:00",
-      "summary": "Georgia flu deaths, hospitalizations surge amid nationwide increases&nbsp;&nbsp;WJCLIs a ‘mystery illness’ to credit for hospitals rolling out a mask policy?&nbsp;&nbsp;WRBLDo this before your holiday outing to prevent the flu&nbsp;&nbsp;Yahoo93 flu deaths recorded across Georgia, 1,705 hospitalizations in metro Atlanta, officials say&nbsp;&nbsp;WTVM.comDPH Warns of Increasing Flu Activity in Georgia&nbsp;&nbsp;Georgia Coastal Health District",
+      "summary": "Georgia flu deaths, hospitalizations surge amid nationwide increases&nbsp;&nbsp;WJCLDo this before your holiday outing to prevent the flu&nbsp;&nbsp;FOX 5 AtlantaFlu cases surging across Georgia as health officials urge vaccinations and prevention measures&nbsp;&nbsp;CBS NewsDPH Warns of Increasing Flu Activity in Georgia&nbsp;&nbsp;Georgia Coastal Health DistrictGeorgia flu deaths&nbsp;&nbsp;41NBC News",
       "sources": [
         {
           "name": "WJCL",
@@ -18,26 +258,74 @@
       ]
     },
     {
-      "id": "ee03801a782a",
-      "title": "Eating nuts can help your gut crack weight gain and type 2 diabetes risk - The Times",
-      "published": "2026-12-15T23:30:00+00:00",
-      "summary": "Eating nuts can help your gut crack weight gain and type 2 diabetes risk&nbsp;&nbsp;The TimesEating Peanuts Regularly May Lower Your Risk of Type 2 Diabetes, Research Suggests—Verywell Health&nbsp;&nbsp;Geisel School of Medicine at DartmouthRegular tree nut intake linked to lower type 2 diabetes risk&nbsp;&nbsp;Medical XpressProfessor shares Christmas 14c snack that ‘can lower diabetes’ - new study&nbsp;&nbsp;Irish MirrorEating Peanuts Regularly May Lower Your Risk of Type 2 Diabetes, Research S",
+      "id": "db76b7823bdd",
+      "title": "Adenovirus cases rising as Houston doctor warns of respiratory illness symptoms - KHOU",
+      "published": "2026-12-16T04:16:47+00:00",
+      "summary": "Adenovirus cases rising as Houston doctor warns of respiratory illness symptoms&nbsp;&nbsp;KHOUWhat Is the 'Mystery Virus' That's Going Around?&nbsp;&nbsp;Time MagazineWhat's really behind the \"mystery cold\" making everyone sick&nbsp;&nbsp;Axios‘Mystery Virus’: What Negative COVID-19 and Flu Tests May Miss&nbsp;&nbsp;HealthlineIs there a 'mystery virus' going around? Here's what doctors say&nbsp;&nbsp;USA Today",
       "sources": [
         {
-          "name": "The Times",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5"
+          "name": "KHOU",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5"
         }
       ]
     },
     {
-      "id": "efa01f4fe27a",
-      "title": "30 cases of whooping cough reported in one Delaware County school district - 6abc Philadelphia",
-      "published": "2026-12-15T22:52:46+00:00",
-      "summary": "30 cases of whooping cough reported in one Delaware County school district&nbsp;&nbsp;6abc PhiladelphiaWallingford-Swarthmore School District reports 30 cases of pertussis&nbsp;&nbsp;Delco TimesWhooping cough outbreak reported at 3 Wallingford-Swarthmore schools&nbsp;&nbsp;CBS NewsWallingford-Swarthmore schools are reporting a whooping cough outbreak, with 30 cases&nbsp;&nbsp;Inquirer.comDelaware County school district, health officials working to contain pertussis outbreak&nbsp;&nbsp;Audacy",
+      "id": "6dfdb99b06fd",
+      "title": "How Bad Is Drinking for You, Really? - The Free Press",
+      "published": "2026-12-16T02:04:59+00:00",
+      "summary": "How Bad Is Drinking for You, Really?&nbsp;&nbsp;The Free PressAlcohol Hurts The Heart — and Much More&nbsp;&nbsp;Cardiac Wire",
       "sources": [
         {
-          "name": "6abc Philadelphia",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFNaek9OY28tNnJUd2o2UU9PRVdibzhNR3RRSTZDMHRkYkduNDhabzJwZmFWS1hxUXF4V3Q4WlBtTEowczQ4SzZpNHFBc3gxWDFXTlotOEp2cU1Vc1I4TkJqbkNnU2ttc1lRYVMtbG1sQ1AtU2c1bHlqQVZwTjRwc05SN1R3YUlaRDB2c3hZY1puSm5MYXE1NlRqaVTSAaIBQVVfeXFMTWRob21mc1Eta1RJMm5ib1IyUlN6cFdrckFPcUVQV0VRbFlNcFlsTXhYTTJ3YlNrTUw0WmpMTWY1bU1DWmNuNW9QVm9TQ3dDTG5FaUN2VzJnYW4wRWhCd0FfVW0wUVpBaXlCUUtNS3RFaVhyMGRRM0ZVOEVtNllnajNrTVBoLUNkQk1idGVqNW9Td0pwUnFUNnVIcnVYdUVBRnhB?oc=5"
+          "name": "The Free Press",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mOEJlV0hhUlRVRXhoWlRrU1ZNR1dvRmhLcjZFLWJwZm8tV3U1eW9EeDRDU2Z2S09KaDNuLXJ0SG5jcURyanN4VGUxUlhJd3VWVjc4ejJXdTUyZWU2a0tsZDF3VDdFNHZUSmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a636dfd745f4",
+      "title": "One of The World's Weirdest Creatures Just Got Even Weirder - ScienceAlert",
+      "published": "2026-12-16T00:41:07+00:00",
+      "summary": "One of The World's Weirdest Creatures Just Got Even Weirder&nbsp;&nbsp;ScienceAlertNaked mole rats can breathe through their skin&nbsp;&nbsp;New ScientistNaked mole rats have ability rarely seen in mammals — they can breathe through their skin&nbsp;&nbsp;Live ScienceNaked mole-rats can breathe through their skin as well as their lungs&nbsp;&nbsp;Phys.orgNaked mole rats give their skin a side job: gas exchange&nbsp;&nbsp;Digg",
+      "sources": [
+        {
+          "name": "ScienceAlert",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDk0SHRUYVZPUXpIMHF1SWRqSVZLYVBZazR4RlBSOU5zOE1oLUEwWU1NWFFPRDlGLTJ5NWowM1Vpb0ZRNE1UWm5lUHpMWkc0WHZBZXowYmtFN3U3YWZhY05hcWFWSS10RFFWTGVTVE5vX3IwLTkydHdYMTgzMWw2SVFPVnFpWWVaRmFPbWVWNEZFX2RIejNUaGtsU1UxeVhOOTJ4UEl1QTVtTnFXSFpHM3hydTJYZ1Z0RkZvaTZhWF80cHozb0JjYjZ2RzFkMXhJdzNiTA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "47e9f59e7852",
+      "title": "Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023 - The Lancet",
+      "published": "2026-12-16T00:05:36+00:00",
+      "summary": "Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023&nbsp;&nbsp;The LancetThere's One Thing Almost All of Us Should Be Eating More Of, Massive Global Health Study Reveals&nbsp;&nbsp;ScienceAlertPoor diet linked to around seven million deaths globally, study finds&nbsp;&nbsp;The IndependentToo little fruit, too much salt and 7.3 million deaths, key takeaways from ",
+      "sources": [
+        {
+          "name": "The Lancet",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFcxU0xCeEpqMUo2TG1PdWhZSmJlWGxYdUxFNDQtVHIxQnd1ZzIwZGNCemlpTHR5YmttdUY3dmpCNnAta1VaaW1TaEN3dHdmcTBmbmpkdkxsTlRKTU4tRDM2Qmo0WURzcGRJSUMzMnVkU082bVZHeGM5Yk91ck9xdVJrbkgtSDVTN3Vr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7f20466439c4",
+      "title": "A new story about the evolution of birds - The Economist",
+      "published": "2026-12-16T00:00:00+00:00",
+      "summary": "A new story about the evolution of birds&nbsp;&nbsp;The EconomistNew dinosaur discovery shows bird relatives evolved along different paths&nbsp;&nbsp;Phys.orgAncient predator with tiny arms tears up the rules of dinosaur evolution&nbsp;&nbsp;New ScientistNew horse-sized dinosaur had silly short arms like T. rex&nbsp;&nbsp;Popular ScienceShort-Armed, Bird-Like Dinosaur Unearthed in Mongolia&nbsp;&nbsp;Sci.News",
+      "sources": [
+        {
+          "name": "The Economist",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXNmaXlCbFA0aWtVTW5UY01Za3RnS0t6U3lkN2QwODlKaXBmQ2QydWFCRjRNNHUyNGpqYlVmcEw1ai02d3E1OVNvZTV0TzNodWl2THVWTUpLdGhIWTM3ejUxaVd6ODl4OWdRVmg3ekhYX3ZSR1Nsc2pWQmlhR1JzNGhYbW9DLUFEZXYzZmZZRDlDc0VpRW0w?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "242e0ceeda4e",
+      "title": "In April, six volunteers were sealed inside a module in Cologne, Germany, for 100 days. Now 23 research teams are studying their data - Futura, le média qui explore le monde",
+      "published": "2026-12-15T22:20:04+00:00",
+      "summary": "In April, six volunteers were sealed inside a module in Cologne, Germany, for 100 days. Now 23 research teams are studying their data&nbsp;&nbsp;Futura, le média qui explore le monde",
+      "sources": [
+        {
+          "name": "Futura, le média qui explore le monde",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNR1pWaGVLbzdfYUNqN0diQnRiS1k5NHdETExqQjZYbWdzU1pkQzd6Szd0MWxMZlpXUTNLRk1tTGl1Sjl5TVV3WDF1dENuU2F4dHg3NGUxdFdsNzVvbV9QbldUbF9sOEUyNVY0MXpxZHhwcGlfRURmV2J5d0JvLUwwa3l1b2xOWkZZQklkMnFVR1FDWXZyeTF5Z09Gc1ZnSFZzc3o0LWFoWWVicFFLVnFFQ1VCUkR2a0Mxbl9pRnZ1bXpCT1U0MkJOV0licEF4QkhkRkF2MjMzdm9Mc2RDaUFDdXhxSWs0aDE1ZFhQNlJkUkVhM0daQmx6QUE0MVRFYnZPdWc?oc=5"
         }
       ]
     },
@@ -45,7 +333,7 @@
       "id": "dad3ad6acfd9",
       "title": "What happens in your bathroom doesn’t stay there, new virus study reveals - Fox News",
       "published": "2026-12-15T21:40:30+00:00",
-      "summary": "What happens in your bathroom doesn’t stay there, new virus study reveals&nbsp;&nbsp;Fox NewsWhat happens in the bathroom doesn’t stay in the bathroom, study of traveling viruses suggests&nbsp;&nbsp;CIDRAPBathroom viruses can reach your sofa and bed in just 24 hours&nbsp;&nbsp;News-MedicalHouseholds urged to isolate sick family members to stop virus spread&nbsp;&nbsp;Southend EchoViruses Easily Travel from Bathroom to Other Household Areas&nbsp;&nbsp;ASM.org",
+      "summary": "What happens in your bathroom doesn’t stay there, new virus study reveals&nbsp;&nbsp;Fox NewsWhat happens in the bathroom doesn’t stay in the bathroom, study of traveling viruses suggests&nbsp;&nbsp;CIDRAPViruses Spread To 100% Of These Surfaces Within 24 Hours, Study Shows&nbsp;&nbsp;MindBodyGreenBathroom viruses can reach your sofa and bed in just 24 hours&nbsp;&nbsp;News-MedicalViruses Easily Travel from Bathroom to Other Household Areas&nbsp;&nbsp;ASM.org",
       "sources": [
         {
           "name": "Fox News",
@@ -57,7 +345,7 @@
       "id": "e1931dea83c4",
       "title": "This Slime Mold Has No Brain but Can Solve Mathematical Problems. Scientists May Finally Know Why - ZME Science",
       "published": "2026-12-15T20:58:47+00:00",
-      "summary": "This Slime Mold Has No Brain but Can Solve Mathematical Problems. Scientists May Finally Know Why&nbsp;&nbsp;ZME ScienceSlime mold rhythms offer clues to how it tackles complex problems without a nervous system&nbsp;&nbsp;Phys.org",
+      "summary": "This Slime Mold Has No Brain but Can Solve Mathematical Problems. Scientists May Finally Know Why&nbsp;&nbsp;ZME ScienceSlime mold rhythms offer clues to how it tackles complex problems without a nervous system&nbsp;&nbsp;Phys.orgA Slime Mold With No Brain Solves Mazes. Physics May Explain How&nbsp;&nbsp;Around Prague",
       "sources": [
         {
           "name": "ZME Science",
@@ -66,26 +354,86 @@
       ]
     },
     {
-      "id": "271f6d2d7029",
-      "title": "Doctors are flocking to this AI tool. A Harvard researcher explains why - WBUR",
-      "published": "2026-12-15T19:34:29+00:00",
-      "summary": "Doctors are flocking to this AI tool. A Harvard researcher explains why&nbsp;&nbsp;WBUR",
+      "id": "086dd561a02a",
+      "title": "Wisconsin eclipses Pennsylvania with most measles cases in US - CIDRAP",
+      "published": "2026-12-15T20:33:00+00:00",
+      "summary": "Wisconsin eclipses Pennsylvania with most measles cases in US&nbsp;&nbsp;CIDRAPMeasles exposure alert issued for Emplify Health by Gundersen emergency department&nbsp;&nbsp;news8000.comWisconsin up 237 measles cases in four days&nbsp;&nbsp;WEAUMeasles in Wisconsin: Cases increase to 2,625; know the symptoms&nbsp;&nbsp;FOX6 News MilwaukeeWisconsin adds more measles cases, the result of low vaccination rates&nbsp;&nbsp;Milwaukee Journal Sentinel",
       "sources": [
         {
-          "name": "WBUR",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1NnOHkxU2lrOTlSeWl2dnh4Q0ZnbVpOUUFTaDlqVWI0QTlMQ1BLQlhrd0ZGVXd2S2hmcnpxSjZWdktIV0tUdkFXU3ZDSHpIVEhlT0IyOUVGUjBDV0R6Z1NNTHI2d3hzRE9XajdLakhYSFpxdEpiVWJ0ZTRuZTRGVmF5ek1fRVVOeTh1M0lYVDlGQQ?oc=5"
+          "name": "CIDRAP",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE8zcWkzWGNIZEZiQjdTWDJrajJKUmR4ZlFNaVczTnhJUmtiR1ZuS1hWZ0Q2a3gyMnVtTkFxRENrSUNVRkJxb0lHdW1naktsVlVlMWd2ekx0SE83VldVVVBERlE5RUt5SnktT0Y1ZTU2dzQxRHJ2SEQ4QkhidWtOTlc2dE9veURNanRqWHNvOTlPZw?oc=5"
         }
       ]
     },
     {
-      "id": "5c802334cd4a",
-      "title": "Nobel laureate David Baker faces claims his lab presented random numbers as real data - Endpoints News",
-      "published": "2026-12-15T19:30:00+00:00",
-      "summary": "Nobel laureate David Baker faces claims his lab presented random numbers as real data&nbsp;&nbsp;Endpoints NewsA.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers&nbsp;&nbsp;The New York TimesSleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question&nbsp;&nbsp;STATRNGesus Takes The Wheel In A Surprising Number Of Papers&nbsp;&nbsp;HackadaySouth Korean Research Teams at KAIST, POSTECH, IBS Confirm Data Errors Tied to Random-Number Allegations; Correction",
+      "id": "8317cf73c7cc",
+      "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug - Good News Network",
+      "published": "2026-12-15T19:30:52+00:00",
+      "summary": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug&nbsp;&nbsp;Good News NetworkScientists crack nature’s secret recipe for a lifesaving cancer drug&nbsp;&nbsp;Science DailyYew trees make a cancer drug that scientists spent decades trying to recreate&nbsp;&nbsp;Earth.comTobacco Plants Made the Cancer Drug Taxol Like Yew Bark Does: Why That Matters&nbsp;&nbsp;Around PragueScientists reveal biological pathway for Taxol production — ScienceDaily&nbsp;&nbsp;UA.NEWS",
       "sources": [
         {
-          "name": "Endpoints News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHMxSVc1ODV1dEJoWkdfaHlGbmJPR1FRaTFmTlY2bVUxM3lPUlJBaE5xU3ByQW8ybEpKSG9wZEhwUDljZTJVZGVXaGF3ODJYdHY3WHhELWhqZ0RoTkUyZ2ViRDlLZFB3LWpxbXY1aWc0eDhJSGhVYUFNanJzaEp3RF93LWdyUkVzbXNhVzRMejhiYUQ1RWxGWWQ0eVIzNklU?oc=5"
+          "name": "Good News Network",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWs5cmZ0OFBIS201el93UmJpeWxwOVE2UUFwTHl6ekJ1OG53Y0R5WmFuUXY4UUNIMTBQZDhSMmFHVkJ3WHFReDAzemNpSWd6alFFeVJuU2tpSUF3VThLSUdsUld4YmxQUjlXX2xmdWk5OVpBMmpjN1NPOUdrTE8xTzd6ZzJTOUluWmhta1p4R1BwV0R1X0xoTko2czVaNUphZ1BJaEFyOG4wcnd2Q1FqTGln?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c800873fc4eb",
+      "title": "New blood test may detect deadly cancer in its earliest stages, researchers say - LiveNOW from FOX",
+      "published": "2026-12-15T18:43:30+00:00",
+      "summary": "New blood test may detect deadly cancer in its earliest stages, researchers say&nbsp;&nbsp;LiveNOW from FOXColorectal surgeon warns new blood tests cannot replace colonoscopies for cancer screening&nbsp;&nbsp;YahooNew blood test could catch a deadly cancer before it’s too late, researchers say&nbsp;&nbsp;Fox NewsWhen scans can’t find where cancer began, how a blood test can offer clues&nbsp;&nbsp;The Times of IndiaUCLA to co-lead $14.9 million national study to improve colorectal cancer screenin",
+      "sources": [
+        {
+          "name": "LiveNOW from FOX",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "6278d73e00a6",
+      "title": "Popular supplement may help middle-aged people grow muscle — without exercising - New York Post",
+      "published": "2026-12-15T18:42:00+00:00",
+      "summary": "Popular supplement may help middle-aged people grow muscle — without exercising&nbsp;&nbsp;New York PostIs creatine worth the hype and a scoop? Connecticut health experts weigh in&nbsp;&nbsp;NBC ConnecticutCreatine may help build muscle and strength even without exercise&nbsp;&nbsp;Science DailyCreatine Helped Adults 45 to 65 Gain Lean Tissue and Strength in 12 Weeks Without a Workout Program&nbsp;&nbsp;Medical DailyA New Study Shows Creatine Could Help You Build Muscle and Strength--Even If You",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenlnUW9ETnlDdWxiUVhINGZVYlB0cWUxTjljRks0eEN3emphblpRN3NxeFBlcUVCVHRxTWgtanVwREdTTjh2Q0VyeC1ST3F6UkgxOFJNVHE5dkZGV0I1YjlvU3RkYnJlRWFVOUhPR1cxYTljUFd1NmIyYjQ3Tk1KWlVEN1pra0VoRHd0T2xOaWpCa19pSlo5WHJDTzZwdW5yUTFXMnBhcnpoRUk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "16c8fa3ca80a",
+      "title": "Scientists Have Successfully Reversed The Most Common Form of Heart Failure - ScienceAlert",
+      "published": "2026-12-15T18:01:58+00:00",
+      "summary": "Scientists Have Successfully Reversed The Most Common Form of Heart Failure&nbsp;&nbsp;ScienceAlertScientists in the US reverse a common form of heart failure in mice — ScienceAlert&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "ScienceAlert",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNekFtWWRyUGs1QUUxRUVIS1F4OWllNkpqc0ZhaUN1RVlLZFlYNDdqZ19IdmJtbWlDT1Joekd1UWQ4TEFTOFVHdnBtbmMzNmI1RTFmc19OdXlSaUxka2lHM29EVVU4d196MmVxQ3A3TVBvSFdUWEZ6Ulh2RmZsRHd3c3dxdUR6VHQtNnRpSldHUmpRTmFpUXdlb2xnU0M3d1NIcV9ndE1DZ29acXhjbnlWV21R?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "94c217df2914",
+      "title": "COVID-19 cases climb in Michigan as new variant gains ground nationwide - The Detroit News",
+      "published": "2026-12-15T17:56:00+00:00",
+      "summary": "COVID-19 cases climb in Michigan as new variant gains ground nationwide&nbsp;&nbsp;The Detroit NewsCOVID is spreading ahead of Christmas. Here’s what the latest CDC numbers reveal&nbsp;&nbsp;Cleveland.comCOVID Map Shows States With ‘Very High’ Levels as Perijove Spreads&nbsp;&nbsp;NewsweekCDC: New Jersey COVID Wastewater Activity Very High As Holiday Travel Nears&nbsp;&nbsp;PatchCOVID wastewater levels are high. Why aren’t hospitals seeing the same surge?&nbsp;&nbsp;Yahoo",
+      "sources": [
+        {
+          "name": "The Detroit News",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUpOeG8zMWViaDhXVGQ2X1psYU5ieDE0S0djV0g1LVZzR1RPdDRLSDNtaEUwbWp6VEh0NWwxZ01DQ3VmOFFVOTlOaW9LQVVmQkVRRU1UamlNM3ZDNUVyem5wVExJNDNoUG9vOFRPR0daN3R0UHBja0xhcGdRMEpYanJ6QUxrQ1FwTkVlV1p5UXpiMlYxdkxnMG1BUGVFenVnX2tRcTJYUTRGWm9JMDJNNll0Yk5CTmxobmtQUXZVYXBLQ0QwcEZ2OFV4b1l2WlZYalVKd1Z2UFppb3FTandV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4e9be67e4649",
+      "title": "‘Ozempic breast’: Surgeons report changes in GLP-1 patients - KTLA",
+      "published": "2026-12-15T17:55:32+00:00",
+      "summary": "‘Ozempic breast’: Surgeons report changes in GLP-1 patients&nbsp;&nbsp;KTLAWeight-loss drug patients seek treatment for ‘Ozempic breast’&nbsp;&nbsp;The Guardian\"I can't wear regular bras\": What are Ozempic breasts and if you're on a GLP-1, should you worry?&nbsp;&nbsp;Yahoo Life UKPittsburgh doctor: GLP-1 weight loss can change mammograms and breast density&nbsp;&nbsp;WTAE‘Ozempic Breasts’: Why some women see unexpected changes&nbsp;&nbsp;Queen City News",
+      "sources": [
+        {
+          "name": "KTLA",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSmYxLUU0ZFJ2bXJ5R1JGV0FwMHhhRWFwQUdkQVloSndqaW12SXVhODVNaE9MUy1QaTBCQllDR2tEUmlyQ3FUTDRDdGRPMTV1dVlDSTN2U05pQVoxc0JFdW9BbmRjUHBCdndxNDBqT05TR0lPcU5Ea2FZbGRpbkwwZWJ6eGhuUdIBiwFBVV95cUxOQjdBcDBkSkVhWDNfNkN0a1JuWWpUNjE4a2pzUWtvSXhla2ZjRUsyR2Vzalk1UVBCd2xWLWtIQ0tZeS1ZeDNjTl9xZEFHREJmWVdpa3JzUWlUSkZNVnh3M01MWXJBd2JYUk1sRDlmdlM4UzZuZExkVjZhWl8xaW0wSlVtS2c3TU1fd3ZJ?oc=5"
         }
       ]
     },
@@ -93,7 +441,7 @@
       "id": "639f90d850d0",
       "title": "How I’m using AI to help biologists reinvent discovery - Nature",
       "published": "2026-12-15T17:51:43+00:00",
-      "summary": "How I’m using AI to help biologists reinvent discovery&nbsp;&nbsp;NatureDNA Models' Foundational Status Hinges on Long-Range Regulation, Biological Features, and Perturbational Generalization&nbsp;&nbsp;Tallahassee Democrat",
+      "summary": "How I’m using AI to help biologists reinvent discovery&nbsp;&nbsp;Nature",
       "sources": [
         {
           "name": "Nature",
@@ -102,10 +450,22 @@
       ]
     },
     {
+      "id": "255426bcd77c",
+      "title": "AI detects all 13 kidney cancers in screening trial - Fox News",
+      "published": "2026-12-15T17:50:47+00:00",
+      "summary": "AI detects all 13 kidney cancers in screening trial&nbsp;&nbsp;Fox NewsAI-Assisted Kidney Cancer Screening: Validation of the RADAR Model on Non-Contrast CT&nbsp;&nbsp;OncodailyAI Tool Detects 100% Of Kidney Cancers In A Trial Of 4,000, Could Reduce Screening Costs By 44%&nbsp;&nbsp;Health and Me",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3JwNTFwd3JpaGdVcFBaU1MtYkg5Y0g3c3lKN3lCbndTbS1tcHRxeU01QS1faHVDMTF3Q01wTERGZlhTbTYxTU1za0ExcFNYQlY1a0FUYzFDUXU1RFZOZlc4a2FRZlFER1NhM1lRN0p5THNZNURDRVFUaUZ1NjR0bG5GQdIBiAFBVV95cUxNd2dNWDZGWktuZGlKckJYR2hRNjdCTXJfUkhYMFRkdEg0cGlEVThfdGctUllxSnpMUllWZUJXTjluYndBSl92enVZN25DblM3aWtXTTlpZTdiSWpYd3NYdVIyMHdoV1ROUmNNQktDdXdJVXNGS2JuV2ZUUDY3N3VGbTRaQlRLdDZI?oc=5"
+        }
+      ]
+    },
+    {
       "id": "1d0397e08c52",
       "title": "What is holiday heart syndrome? - USA Today",
       "published": "2026-12-15T17:37:00+00:00",
-      "summary": "What is holiday heart syndrome?&nbsp;&nbsp;USA Today3 Cardiologists Agree This 1 Unsuspecting Holiday Ingredient Can Be Your Downfall&nbsp;&nbsp;HuffPostHeart health often overlooked as holiday stress and celebrations ramp up&nbsp;&nbsp;CBS NewsCan One Night of Celebration Put Your Heart in Danger?&nbsp;&nbsp;Deccan HeraldLast week of December has more heart attacks than any other time, research shows&nbsp;&nbsp;WOWT",
+      "summary": "What is holiday heart syndrome?&nbsp;&nbsp;USA TodayHeart health often overlooked as holiday stress and celebrations ramp up&nbsp;&nbsp;CBS NewsHeart attacks increase during the holidays&nbsp;&nbsp;Banning Record GazetteBaptist Health cardiologist shares holiday tips to protect your heart&nbsp;&nbsp;WPECWe learned more about how you can make the holidays healthier while still being delicious&nbsp;&nbsp;WOAI",
       "sources": [
         {
           "name": "USA Today",
@@ -114,22 +474,10 @@
       ]
     },
     {
-      "id": "bb1e904aa25e",
-      "title": "Ohio Teen Dies of Measles Complications as State Governor Warns ‘No One Is Safe Now’ - Yahoo News Singapore",
-      "published": "2026-12-15T16:48:16+00:00",
-      "summary": "Ohio Teen Dies of Measles Complications as State Governor Warns ‘No One Is Safe Now’&nbsp;&nbsp;Yahoo News SingaporeOhio reports first measles death in decades, bringing U.S. toll this year to 18&nbsp;&nbsp;NBC NewsOhio announces state’s first measles death since 1982 amid US outbreak&nbsp;&nbsp;The GuardianOhio GOP lawmakers want to end rule excluding students not vaccinated against measles&nbsp;&nbsp;Ohio Capital JournalAkron Children’s Hospital doctors seeing measles patients firsthand: ‘Very",
-      "sources": [
-        {
-          "name": "Yahoo News Singapore",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3p2dWt3LWdTWnRwcTlVZGRJdEhEOGNYSndXUUUzRkJIeDlsaUxZN0VmVkVjVlVpNmtGZ2Q3VlI5R1RVOWwtNnN6d2VqVERwU0lTa19YbDVNc2lfYzFDaDZFTzBKeFZ2ZzdienRrXzBBRHZHaXVUbXdqSGxvN09qT3pvaw?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d7c50343e277",
       "title": "Infertile men face up to double the risk of prostate and testicular cancer — study - The Times of Israel",
       "published": "2026-12-15T16:40:00+00:00",
-      "summary": "Infertile men face up to double the risk of prostate and testicular cancer — study&nbsp;&nbsp;The Times of IsraelMale infertility linked to increased risk of cancer, diabetes and early death, study finds&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosMale Infertility: Scientists Conclude Fertility Issues Are Associated With Increased Risk For Cancer, Diabetes And Heart Disease&nbsp;&nbsp;OnlymyhealthMale Infertility Could Be Early Sign To Long-Term Health Risks: Study&nbsp;&nbsp;NDTV",
+      "summary": "Infertile men face up to double the risk of prostate and testicular cancer — study&nbsp;&nbsp;The Times of IsraelMale infertility linked to increased risk of cancer, diabetes and early death, study finds&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosInfertility an early clue to a man’s long-term health&nbsp;&nbsp;ScimexMen with private issue had double the chance of testicular cancer — plus higher risk of heart disease and dying early: study&nbsp;&nbsp;New York PostMale Infertility ",
       "sources": [
         {
           "name": "The Times of Israel",
@@ -141,7 +489,7 @@
       "id": "d7bb04acd98b",
       "title": "69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication - New York Post",
       "published": "2026-12-15T16:06:00+00:00",
-      "summary": "69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication&nbsp;&nbsp;New York PostPopular Weight-Loss Drugs Linked to Rare, Potentially Fatal Brain Disorder&nbsp;&nbsp;Yahoo",
+      "summary": "69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication&nbsp;&nbsp;New York PostMounjaro Case: 69-Year-Old Man Dies After Months of Severe Vomiting and Wernicke Encephalopathy&nbsp;&nbsp;헬스조선Fat jab warning after man, 69, dies with BRAIN damage triggered by vitamin deficiency&nbsp;&nbsp;The SunPopular Weight-Loss Drugs Linked to Rare, Potentially Fatal Brain Disorder&nbsp;&nbsp;Men's Journal",
       "sources": [
         {
           "name": "New York Post",
@@ -150,10 +498,22 @@
       ]
     },
     {
+      "id": "aafcf5ab0aa7",
+      "title": "Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity - Nature",
+      "published": "2026-12-15T16:02:08+00:00",
+      "summary": "Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity&nbsp;&nbsp;NatureScientists design 'degrader' to overcome immune suppression in treatment-resistant tumors&nbsp;&nbsp;Medical Xpress",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3dFk1c04yYXFTblNTZjhkeEhfTm1zZmViSTM4eFFKT0xaeFBObXpob0NfREVKVDJsTm10bVF2MmU3bXMyUklnMm4teDY3M2NWNGJZeEVVZV9sUlZ6ME1r?oc=5"
+        }
+      ]
+    },
+    {
       "id": "4c9c09fc37ef",
       "title": "Flu is off to a wild start. 4 times as many people have gotten sick as this time last year. - Yahoo Health",
       "published": "2026-12-15T16:00:29+00:00",
-      "summary": "Flu is off to a wild start. 4 times as many people have gotten sick as this time last year.&nbsp;&nbsp;Yahoo HealthFlu cases skyrocket in San Diego County as doctors warn of early and dangerous surge&nbsp;&nbsp;cbs8.comNational Flu Vaccination Week Highlights Rise in Flu Hospitalizations&nbsp;&nbsp;Respiratory TherapyDoctors warn of flu, respiratory illness spike in Cincinnati ahead of holidays&nbsp;&nbsp;WLWTFlu cases are climbing. Nursing homes and infants are most at risk&nbsp;&nbsp;Associati",
+      "summary": "Flu is off to a wild start. 4 times as many people have gotten sick as this time last year.&nbsp;&nbsp;Yahoo HealthAs Flu Cases Surge, How Well Do At-Home Flu Tests Really Work?&nbsp;&nbsp;TODAY.comDoctors warn of flu, respiratory illness spike in Cincinnati ahead of holidays&nbsp;&nbsp;WLWTFlu is spreading across the U.S. before Christmas. Here’s what the CDC is seeing&nbsp;&nbsp;Cleveland.comFlu cases are climbing. Nursing homes and infants are most at risk&nbsp;&nbsp;Association of Health Car",
       "sources": [
         {
           "name": "Yahoo Health",
@@ -162,10 +522,22 @@
       ]
     },
     {
+      "id": "970b249b5d45",
+      "title": "Excessive exercise makes muscles send aging signals to organs across the body, study suggests - Medical Xpress",
+      "published": "2026-12-15T16:00:06+00:00",
+      "summary": "Excessive exercise makes muscles send aging signals to organs across the body, study suggests&nbsp;&nbsp;Medical XpressSee more headlines & perspectives on Google News",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vYUNKTTZmNGUwVG0wMWJ4SEl4T3hwMlhhSW5MWnZJSHlmNWppZk9MdXduc0tfajVjdzNuOUhRTHlMWmt4WDBCaGFBQnMyUUpVTU5NREhYR0FQSE11TmJEN3JndGpxNVNPRXNEOGlmaEhFX0JNSXJucF9TNXE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "686099771b4f",
       "title": "Some Breast Cancer Patients May Be Able to Stop Treatment - Newser",
       "published": "2026-12-15T15:39:00+00:00",
-      "summary": "Some Breast Cancer Patients May Be Able to Stop Treatment&nbsp;&nbsp;NewserThe women who stopped treating their breast cancer — and stayed well&nbsp;&nbsp;The Washington PostNew Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment&nbsp;&nbsp;The New York TimesSABCS 2026: Is Stopping HER2-Targeted Therapy Possible for Select Patients With HER2-Positive Metastatic Breast Cancer?&nbsp;&nbsp;The ASCO PostGilberto Lopes: STOP-HER2 Study Explores Safe Treatment Discontinuation i",
+      "summary": "Some Breast Cancer Patients May Be Able to Stop Treatment&nbsp;&nbsp;NewserNew Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment&nbsp;&nbsp;The New York TimesWhen Is It Safe to Stop HER2-Targeted Therapy?&nbsp;&nbsp;MedscapeAydah AlAwadhi: STOP-HER2 Explores Reducing Indefinite Treatment in HER2-Positive Metastatic Breast Cancer&nbsp;&nbsp;OncodailyThe women who stopped treating their breast cancer — and stayed well&nbsp;&nbsp;The Washington Post",
       "sources": [
         {
           "name": "Newser",
@@ -198,10 +570,34 @@
       ]
     },
     {
+      "id": "d8d1b0126691",
+      "title": "An Endocrinologist Shares His Go-To Exercises to Curb Blood Sugar Spikes After Meals - Verywell Health",
+      "published": "2026-12-15T14:00:00+00:00",
+      "summary": "An Endocrinologist Shares His Go-To Exercises to Curb Blood Sugar Spikes After Meals&nbsp;&nbsp;Verywell HealthSee more headlines & perspectives on Google News",
+      "sources": [
+        {
+          "name": "Verywell Health",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZDI5X0k1THpDTGFfbk1RcW04Tnl1TEU0a2EzRUd5UUpkWUNuYTMxZWdscDBHZjdLb0tLVllhdm5WQzlvSUwwVEk3WXN1QkN4U0hzdnEwdmJIV2YzTmVrSk5uTnpXWGpZNjkybGlBVkVXTEtaVVFCMzFKSFRic1MyNEY3Y2IwU3hCbmZBaGpMcVFVQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8d90964acb52",
+      "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry - The Conversation",
+      "published": "2026-12-15T13:42:34+00:00",
+      "summary": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry&nbsp;&nbsp;The ConversationSee more headlines & perspectives on Google News",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXdVd3FuU1BJSFFYdzF5V2pmZHdZY0ZvZGlNRVJSZjk5aWFUN1VHamM4UDJ5WnczeG9jdWNOMk04eHlscXdyRmV5b0MyTDI4Nm1XdWVYZkdZNTZidWkzckxyb3JKZUk0alcwUHN0eVVHQkxENkRhTVN6NjA2RFU1NW5hbDExMUoxUlhQblFYRGtMalpoYU54NEVuRnBHUjBwYUpsUmh2MU81Y1VCNW13U2tvbHQtbUpzNzl4UGlFZ1BDVDUxckdHYUlHSmFGMWZhNFRSSHBjRkxJTVZQNnhoaUhkcw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "751beb9e31a4",
       "title": "Measles is spreading in New York. Here’s how Central NY school districts are doing on vaccinations - Syracuse.com",
       "published": "2026-12-15T13:08:00+00:00",
-      "summary": "Measles is spreading in New York. Here’s how Central NY school districts are doing on vaccinations&nbsp;&nbsp;Syracuse.comHow to protect yourself after Erie County reports 2 new measles cases over the weekend&nbsp;&nbsp;WGRZNYS health commissioner sees ‘progress’ in measles vaccinations in hard-to-reach communities&nbsp;&nbsp;Buffalo NewsNew York measles cases rise to 449 as US outbreak spreads&nbsp;&nbsp;Red Lake Nation NewsChildren's measles deaths show NY's high vaccination rate isn't enough&",
+      "summary": "Measles is spreading in New York. Here’s how Central NY school districts are doing on vaccinations&nbsp;&nbsp;Syracuse.comHow to protect yourself after Erie County reports 2 new measles cases over the weekend&nbsp;&nbsp;WGRZNew York reports 365 measles cases as health officials share vaccination guidance&nbsp;&nbsp;WWNYErie County warns families after measles exposures at Buffalo children's hospital and Williamsville urgent care&nbsp;&nbsp;Medical DailyNew York measles cases rise to 449 as US ou",
       "sources": [
         {
           "name": "Syracuse.com",
@@ -210,50 +606,14 @@
       ]
     },
     {
-      "id": "3270e55a7330",
-      "title": "Coughing and sneezing? You could have one of a myriad of respiratory illnesses circulating around Long Island. - Newsday",
-      "published": "2026-12-15T12:46:52+00:00",
-      "summary": "Coughing and sneezing? You could have one of a myriad of respiratory illnesses circulating around Long Island.&nbsp;&nbsp;NewsdayWhat Is the 'Mystery Virus' That's Going Around?&nbsp;&nbsp;Time MagazineWhat's really behind the \"mystery cold\" making everyone sick&nbsp;&nbsp;Axios‘Mystery Virus’: What Negative COVID-19 and Flu Tests May Miss&nbsp;&nbsp;HealthlineIs there a 'mystery virus' going around? Here's what doctors say&nbsp;&nbsp;USA Today",
+      "id": "a42b873e15c2",
+      "title": "A simple five-minute ultrasound could reveal hidden heart disease - Science Daily",
+      "published": "2026-12-15T12:19:17+00:00",
+      "summary": "A simple five-minute ultrasound could reveal hidden heart disease&nbsp;&nbsp;Science DailyNeck and Leg Ultrasound May Reveal Silent Coronary Atherosclerosis&nbsp;&nbsp;Applied RadiologyFive-minute ultrasound can detect hidden atherosclerosis — ScienceDaily&nbsp;&nbsp;UA.NEWS",
       "sources": [
         {
-          "name": "Newsday",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTW1Ma3daWUpNb3J3V3dIU3RKZEhyQmZtZ3FRQ3NPZXBXVDVjSlYxVV9xemYyd2tKNzhFVm9YY25GTm04TnpBZ1ZneE9oT2tkZXJNUWVKLW1TUGRHcU9RZW1JclJmVVF2c3NNdjNFVXpFVlZua1M0OGZDbEVLU2xSVndpdFk3NjQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "4f1b8e8afe41",
-      "title": "New blood test could catch a deadly cancer before it’s too late, researchers say - Fox News",
-      "published": "2026-12-15T12:00:12+00:00",
-      "summary": "New blood test could catch a deadly cancer before it’s too late, researchers say&nbsp;&nbsp;Fox NewsNew blood test may detect deadly cancer in its earliest stages, researchers say&nbsp;&nbsp;LiveNOW from FOXColorectal surgeon warns new blood tests cannot replace colonoscopies for cancer screening&nbsp;&nbsp;YahooUCLA to co-lead $14.9 million national study to improve colorectal cancer screening&nbsp;&nbsp;UCLA HealthNew Blood Test Could Detect Colorectal Cancer and Reduce Unnecessary Colonoscopi",
-      "sources": [
-        {
-          "name": "Fox News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "1e1fdf3b4775",
-      "title": "635 million live with back pain, of which 90 million are in India. The number is still rising - The Times of India",
-      "published": "2026-12-15T11:34:00+00:00",
-      "summary": "635 million live with back pain, of which 90 million are in India. The number is still rising&nbsp;&nbsp;The Times of IndiaNearly 1 in 10 People Live With Lower Back Pain. How to Find Relief&nbsp;&nbsp;HealthlineHow to protect a midlife back — the experts’ 12 golden rules&nbsp;&nbsp;The TimesBack pain rates are falling, so why are more people living with it?&nbsp;&nbsp;News-MedicalScientists Found The 3 Most Common Causes Of Lower Back Pain&nbsp;&nbsp;HuffPost UK",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVkFGdlpyZkJNc0p1ZDJ5clE0SllNLXZBeFdBZXJBdHV4SThUMjkxMmpiRFlfV0VyQkd5M09lb3k0UXQyZl84TGlDS3pQSkM3Rzc5TWM1ZzN1SVd1VUtRWmRlaXU4SlNteUQ1N2lGQzNDUW5OOEhLMWJSX0p3OERPWmRRWTlja3AxbTJ3TWlzYi1DMTUwVHdiSklweTJ0Yjd5dVNoWVFZR3hadlQxNExJRGVZRmRqU0ZWSzlteU9oVTZ5Y0l4NTV2bGQwekwxd0dydktUMW9uci01dGJhWmgwbEl6NW9UZ0lQMkQyQ29jVjh3cndhaXBycmVHblFOZ9IBgwJBVV95cUxQTzN1Z2s5c1FZR3hvRnBQSVdta3ZqTnlmRWJWeXkwX2hGbkowTUU2VHltcWR2Y3lsd0V4MWlCdVQtWkRYODRGa3JRTHRRUVpmOGNVWm0zWGozZFZVMm5RSkxqaGlqOWdZSVhxaVhKTkhpZTZ5ZThmN2hjTURjOUJobEFmLWIzZHpUeUJkNHF6RXRfQ0NxMUdtVXlhMUlSc29zUWNJMmdxR19iSHNNQWNZNW9ybzVPazB2YXdKRHIxcTVSYXI2TzFkd2djRnJpMXU0YVRJMEFwRVEyZlFLMUF1UlJfTVN1VVhiWWhmeEg5TmptLUtuQ3FjMVpwX2NZSnUzR3hR?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "fecf6071f813",
-      "title": "L.A. fire survivors face lingering concerns as some 'forever chemicals' exceed EPA health levels - Los Angeles Times",
-      "published": "2026-12-15T11:00:00+00:00",
-      "summary": "L.A. fire survivors face lingering concerns as some 'forever chemicals' exceed EPA health levels&nbsp;&nbsp;Los Angeles TimesSee more headlines & perspectives on Google News",
-      "sources": [
-        {
-          "name": "Los Angeles Times",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMlBxTVVMOFNPckpid3BNVVlid0pNazg3dGFiUVk2Q1BtZnljNHpUSEpWdFBvV2w4OG9QemNnbUFYRTQtYmFONkdPc0loUmJ0bTBCZEs5ZHd0LVJnQ1lKLThGNTZHcUVLM1paV0M1bEJOZEdiTUVhNmV5cUZfa3BKN1JOdGIzS1BVcWVZRUVjYmpNdGYxNlNOTVo5YXczc1h4VmxzZUR0T25vV1gyM3Fr?oc=5"
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVzB0T2hWcl9WQTVDNkxMckhEdnhGbHN2R0dHb1ZPelc1aGY4S0hKa0RVRU80RHcwSU9xTXJ1V1ByeFNfeXo0c21EZXVqcnJ5aEZGMWxfaG0yY3JsUmVHNVhvbnBCSk9XZzRESFdFYw?oc=5"
         }
       ]
     },
@@ -266,30 +626,6 @@
         {
           "name": "DailyVoice.com",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2xwSDJ2NnRGcXB1Xy10WEZ3Q0NBcDExLU94N2dnVXNiQ3NFbzRPM1RRZTFTZ3dGdGZKQ3doSkd6V3l0WkVVdm5rb0g4VS1qZll0MFdoN0xhSjg1WW03S2ZCNG1XTXVudnhKUHloTnJwUlZCZDdETVlUWjl5TnQwMjF4Z0NUc2h5RHU3SG5iVQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ddf21e085eee",
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice - Science Daily",
-      "published": "2026-12-15T10:39:47+00:00",
-      "summary": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice&nbsp;&nbsp;Science Daily",
-      "sources": [
-        {
-          "name": "Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlOWZnWVVBOFl5ZWVBUWtPeXZCM3cxZms2dEp5aC15THVTbkxnWllfVDlyUm9jbVA2d0xQb3JxUlRicEJDZGtwNVF2Y1VJQ3NpcHVhY1BIRklSWmtIeGhDNloweERMUUhGWm9USHAwUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "29cbd61ff324",
-      "title": "In the 1920s, Velociraptor fossils started coming out of the Gobi Desert. A study says they belong to four species - Futura, le média qui explore le monde",
-      "published": "2026-12-15T10:25:17+00:00",
-      "summary": "In the 1920s, Velociraptor fossils started coming out of the Gobi Desert. A study says they belong to four species&nbsp;&nbsp;Futura, le média qui explore le mondeThe Velociraptors Are Multiplying. Run.&nbsp;&nbsp;The New York TimesVelociraptor Was Hiding a Secret That Scientists Missed for Decades&nbsp;&nbsp;SciTechDailyStony Brook researchers uncover new Velociraptor species using method that could reshape fossil identification&nbsp;&nbsp;News12 | Long IslandStony Brook University team finds t",
-      "sources": [
-        {
-          "name": "Futura, le média qui explore le monde",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaElkdTE3b2ZaVDVJNHVHWmd2bmdPam5yM1Nsa1BGY2dmdFNKcEVIZW9HMHRUT0ZneUI1Y19CaWE0SXJXdEpfZ0VrNFlzajlBUkw1YWYyQzQxVnA3NmlRNWVyMGpRT0hHWi1GTTFyczYzWGdLVTRWdGlZZHVhSGJVQ3ZfT2ZVS1EzWF91eDZaSXdiTmlvNDQ4WnZSQzN6ZF82ZHpCV0NubW44OTlxcjh6b3NXeEZaY2VfcXdmT19GS09RaVdESllYdlB4MkdJU2lDSWVNeUtDOTR3RFVCVlN4aDZ1cjBtejN0aG5rZVhTSQ?oc=5"
         }
       ]
     },
@@ -309,11 +645,23 @@
       "id": "ddfb1331d9f4",
       "title": "How to protect yourself from getting sick while traveling - The Weather Channel",
       "published": "2026-12-15T10:00:00+00:00",
-      "summary": "How to protect yourself from getting sick while traveling&nbsp;&nbsp;The Weather ChannelTravel Hygiene: 5 Airport Habits to Help Avoid Getting Sick&nbsp;&nbsp;Baptist HealthHow to travel and stay healthy during the holiday season&nbsp;&nbsp;WESHDoctor reminds people to prioritize health during holiday travel&nbsp;&nbsp;The Paducah Sun",
+      "summary": "How to protect yourself from getting sick while traveling&nbsp;&nbsp;The Weather ChannelFlying out this festive season? Here's how to stay healthy on your travels&nbsp;&nbsp;Gulf NewsHow to travel and stay healthy during the holiday season&nbsp;&nbsp;WESHTravel Hygiene: 5 Airport Habits to Help Avoid Getting Sick&nbsp;&nbsp;Baptist HealthDoctor reminds people to prioritize health during holiday travel&nbsp;&nbsp;The Paducah Sun",
       "sources": [
         {
           "name": "The Weather Channel",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVpRdkZuUDlZN1BLbGFCaGE4MUVZWWp1Z0dOakxIRVMwak0yZTBJcW81LWkwODhhMVJYNVh5UXM1MGhZeVpMMklVejJXR2cwYWNVZHVWOXFFRUVhd1ZtdGdYMUFKRjlUTHo4Tnd0bXpvdkFtQTZWR0pXVnpaUEU4NE9BTjk4YzZlakxVMEF3OXJiZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "5bd220645b49",
+      "title": "New research clarifies longstanding assumptions about body composition - News-Medical",
+      "published": "2026-12-15T02:53:00+00:00",
+      "summary": "New research clarifies longstanding assumptions about body composition&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFc4U1ItZGh0YkFPOS1PNFFubzk1R1JnZXhCQ2gtTzAxUnB1bnBWRGdVd2lmTGN1bWxJYWtaUmlNTUhieFlzNG0wdjhGaE1VQjIzdFhDbno2Znd2NGZoUVdHMnUzS0puWGd1aVZYWDdtbGN2cGNuUmdUb016M1ZXVF9pRUQ5Y21DRlYwRmIyOHhrNmZjN3BGVTltUmVoZzdNWTRyUU9qN2RuWWItLXhpQUM0SW5sbm0xU2c?oc=5"
         }
       ]
     },
@@ -330,34 +678,10 @@
       ]
     },
     {
-      "id": "0cca5fef603f",
-      "title": "Respiratory illnesses rise in Lucas County as health officials urge precautions ahead of holiday gatherings - wtol.com",
-      "published": "2026-12-14T22:58:00+00:00",
-      "summary": "Respiratory illnesses rise in Lucas County as health officials urge precautions ahead of holiday gatherings&nbsp;&nbsp;wtol.comNew Cold, Flu and COVID Map Shows States With Highest Illness Levels&nbsp;&nbsp;NewsweekFlu or COVID? One virus is sending more Americans to the ER as Christmas approaches&nbsp;&nbsp;Cleveland.comBeyond the Surge: Why Winter Readiness is a Year-Round Strategy&nbsp;&nbsp;HIT ConsultantThere’s no ‘mystery illness’ going around North Carolina, but COVID, flu on the rise&nbs",
-      "sources": [
-        {
-          "name": "wtol.com",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1QxcUZ4LURVWGotaWZZcS03LVpJUWZUMmVCNE5LZzVlQm5mTmxoYUcwX0tXZEx6NXFWR3dJVmVWVGRHM2hvRXh6QVMxeUtHU3YtY09iTVBySVowTXFPTlFVa24xdlNqTHlmUG9yMXJaRmVRR2N2clFYcXlUNW9JR05XZ283QkRRMm9vVllQOWw5cWhFNHFZQzZVRFBYd0YzcmdkTUgzODAtcGduZGd2S09QRDJ5Z3EwMERXWUM5SF9GSHhuU2prNlBwM0ZKUmdKYmlJSC1FN01xM0JkX195c3h2bGI4TURlT2p3XzhjQmJCRlVrelRB?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9d979debdbed",
-      "title": "Everything you need to know about California’s deadly sickness as death toll rises — and how to protect yourself - New York Post",
-      "published": "2026-12-14T22:15:00+00:00",
-      "summary": "Everything you need to know about California’s deadly sickness as death toll rises — and how to protect yourself&nbsp;&nbsp;New York PostIs the ‘super flu’ back in California? Here’s what is behind early surge&nbsp;&nbsp;Sacramento BeeThe flu is sickening, and killing, Californians earlier this year. Here’s what you can do&nbsp;&nbsp;Los Angeles TimesCalifornia Flu Deaths Reach 393 as Hospital Admissions Hit 15,302, Surpassing COVID-19&nbsp;&nbsp;Medical DailyNorthern California is seeing a spik",
-      "sources": [
-        {
-          "name": "New York Post",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTmtFNEpaZ09KRUw1UzdTdThTdTNmaE9ObXYwazFZRE5GZWxNWmc0Yk9SRUZfQ3h2V0U1SkNSTzAwaUYxeFk2R3ZVdTZCMU1WUjVmbXYtbk55RGtMa3R4OE5ZVGJiRkdBQ2xydlBfcWFZMF84TGN0dlJ0dThFLVIxR3hvSFF3R2xGdjRfbGVaTUtqcmstMGxn?oc=5"
-        }
-      ]
-    },
-    {
       "id": "31d2c220dc52",
       "title": "Baldwin blames Trump, HHS as Wisconsin measles outbreak becomes one of largest in U.S. - WBAY",
       "published": "2026-12-14T22:12:00+00:00",
-      "summary": "Baldwin blames Trump, HHS as Wisconsin measles outbreak becomes one of largest in U.S.&nbsp;&nbsp;WBAYGOP Senator Urges People Not To Listen To Health Officials: ‘Don’t Be Afraid’&nbsp;&nbsp;Yahoo News SingaporeIt is unconscionable Sen. Johnson putting lives at risk | Letters&nbsp;&nbsp;Milwaukee Journal SentinelGOP’s Ron Johnson pushes radical line on measles despite cases in his home state&nbsp;&nbsp;MS NOWSen. Baldwin advocates for federal action on measles&nbsp;&nbsp;WAOW",
+      "summary": "Baldwin blames Trump, HHS as Wisconsin measles outbreak becomes one of largest in U.S.&nbsp;&nbsp;WBAYSen. Ron Johnson's stance on measles vaccine is nonsense | Letters&nbsp;&nbsp;Milwaukee Journal SentinelU.S. Sen. Ron Johnson calls measles response a scare tactic&nbsp;&nbsp;WISNSenator Baldwin questions RFK Jr.’s handling of measles outbreak&nbsp;&nbsp;WGLROpinion | More idiocy from Wisconsin's senior senator&nbsp;&nbsp;The Cap Times",
       "sources": [
         {
           "name": "WBAY",
@@ -366,94 +690,10 @@
       ]
     },
     {
-      "id": "4649f6a8918d",
-      "title": "'Cancer has been taking over my life': Texas meteorologist shares update - Chron",
-      "published": "2026-12-14T22:09:21+00:00",
-      "summary": "'Cancer has been taking over my life': Texas meteorologist shares update&nbsp;&nbsp;ChronBeloved Meteorologist, 29, Shares Heartbreaking Update After Incurable Cancer Diagnosis: ‘It’s Taking Over My Life’&nbsp;&nbsp;People.comBeloved Texas TV meteorologist shares cancer update&nbsp;&nbsp;MySADiamond Dickson, KRIS 6 Meteorologist, Says Cancer Spread&nbsp;&nbsp;HoodlineThe Cancer Has Spread&nbsp;&nbsp;FTVLive",
-      "sources": [
-        {
-          "name": "Chron",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc21iQzVfeTRqMWNMc3Q3RW5QOWZaeXdFb3JNRWMtYWlGb0hDYkZGb0gzNWl2SVpMQWtXRlNINXRSRVA1NVJPNzlKNFNqTVdSc1V1SlFGMWl1LU9sOVVWUmtCVThzTVVlX3d3SWdWME1nc1Brd2RndFJPR3JBWnVsc1RLRHJhZlY3NGNUOTNvY21XT1VqVzNXcW95ejJjc3NDWkh2RmkxWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "55095c9b2d5e",
-      "title": "'It started so early:' Central Texas doctors describe elevated flu season hitting hard, urge vaccines and rest - kcentv.com",
-      "published": "2026-12-14T21:57:20+00:00",
-      "summary": "'It started so early:' Central Texas doctors describe elevated flu season hitting hard, urge vaccines and rest&nbsp;&nbsp;kcentv.comFlu is running high in Texas. Here are five things an ER doctor wants you to know&nbsp;&nbsp;Texas StandardFlu A B and RSV Cases on the Rise in Amarillo&nbsp;&nbsp;Amarillo TribuneFlu Season Peaks in Texas&nbsp;&nbsp;fbindependentMedical City Healthcare notes 261% increase in flu case admission since 2025&nbsp;&nbsp;Community Impact Newspaper",
-      "sources": [
-        {
-          "name": "kcentv.com",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMnBvN3FGaldFaEdKaUJDRzhvMHRuNzNrcks4Ny1sNzVYM0dpeWNVU3YwTzIyUWkxVndnUDM4WGZOMjMwajRWOGx2WTc5LVQ5c2xyQk1EcXRlUk5XZkFPV0VuMkRXV2NveDgtWDg0VjNwRDBuOEZXUElrOHdRZklaeWtSZng5dXVCMDVlQ2VHUUVhYVVRQm1ScHF2a21EYjVSZ0FyVkxrekllaktlcXk3dDhhS1dBSEhIMjVKNThCRFpnVi1haGEtZjV3Q0dlQ3BzV3UyR1VZZ05PM0VkQmxDNjZmNWtUMzlUY3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "855aeb70a25d",
-      "title": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign - NBC News",
-      "published": "2026-12-14T21:51:41+00:00",
-      "summary": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign&nbsp;&nbsp;NBC NewsSee more headlines & perspectives on Google News",
-      "sources": [
-        {
-          "name": "NBC News",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQUN1OUEzUXZOTmpzVGNoUERaWHZpV0lNb0syQlhCQTRUdUtQRWRkSUZ3RWpGOXN5S0plUHN0X3dCSGhTLVA1RzUtU3ZLNXlCalZjUHBMbmpLaEZCUEpTODJBR1VPbXo1MmtIMTY4cmRWT3NMaFVTdG9PeG54SHE3U2xITXBpWVZ3UGV0WVdnVzZHUktpWEU0dmxTMjBibzhXc1YxUmJQUWRwSmcyTHVzcFZNMllPenhKcHBKbUFJazE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e3af3e74f96f",
-      "title": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw' - Live Science",
-      "published": "2026-12-14T21:11:56+00:00",
-      "summary": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'&nbsp;&nbsp;Live ScienceNew dinosaur discovery shows bird relatives evolved along different paths&nbsp;&nbsp;Phys.orgAncient predator with tiny arms tears up the rules of dinosaur evolution&nbsp;&nbsp;New ScientistShort-Armed, Bird-Like Dinosaur Unearthed in Mongolia&nbsp;&nbsp;Sci.NewsNew horse-sized dinosaur had silly short arms like T. rex&nbsp;&nbsp;Popular Science",
-      "sources": [
-        {
-          "name": "Live Science",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM3p6YVgzVk1hYWF4a3RSMUU4ZjJkaTUxWHhrUUptSUFXRGdfdXlYUGFqX0dqVFlEZlpZT1ctZVQ0eVRlOVVLQ1VWck5qNzJlRVFHQmtFZGV0SDM5SnQwX3hfWkdHT01WQWZuUURTdG95TlFGQWhvalY2XzZvNUJhbk1KemhsVXVxcDhzTWpqYnhwekV4V2VxU3d3NVdzckVISXRQZ1I3WTY0Y0VzQTZBdzdDdjFOaF9FSkRtcElESGdOMEpCSEx2elVOZDExSDZYNExzNndNUC11aXBteTJoWVdXVFdkSXZ3SzdvWHFjamNIamdyMlE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ce2d52c49e37",
-      "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds - CIDRAP",
-      "published": "2026-12-14T20:57:00+00:00",
-      "summary": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds&nbsp;&nbsp;CIDRAP",
-      "sources": [
-        {
-          "name": "CIDRAP",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3RaSVhTYVpqYTN1YVhnY1Z3WGhiRHh5akNIemU4S2l5N0lSWHBXNkljSTZpdDkyVWN3WHZ5cFpVaVdfd3JUOHhNUDB1a0hWR1JQTTZRdktsMUVVM3k2cXpFN3NuU2dQTWFsSGtLcWRxOE9aZVlWaUZtZGtoSWVHS1FHNjVFMGF5dGNrR0s0eWlOdWVaWklxMnpKUkFON0pQRmpsdG9rZzNTSXlLdXRTdEl0TFJfMHA4ZDNfcnZaWG9JUmJQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0b147d420019",
-      "title": "Sleep Consistency is Key for Heart Health, More Than Duration Says New Study - AOL.com",
-      "published": "2026-12-14T19:25:00+00:00",
-      "summary": "Sleep Consistency is Key for Heart Health, More Than Duration Says New Study&nbsp;&nbsp;AOL.comSee more headlines & perspectives on Google News",
-      "sources": [
-        {
-          "name": "AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSUNTU2dIbDJKWm9hMDRfdFdyNkRzbm1xa3FsckJpM0lXTHVRak0yZ1JKbmlncUlxTDJpZjRaM19NaFh5RWptaEVxQVdKSGszdXR4XzdkNkIzMFhyYktPYjlUMWJMRjZoZWNhaDNkem40X2V3YVVwZS1SVWRpTzFVdmw2RzA?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e261c2cd5add",
-      "title": "Ultra-processed foods may not be so bad after all — but there’s a catch, study finds - New York Post",
-      "published": "2026-12-14T18:52:00+00:00",
-      "summary": "Ultra-processed foods may not be so bad after all — but there’s a catch, study finds&nbsp;&nbsp;New York PostOverall diet quality, regardless of food processing levels, linked with better health outcomes&nbsp;&nbsp;Harvard T.H. Chan School of Public HealthWhat You Eat Overall May Matter More Than How Processed It Is&nbsp;&nbsp;Health.comHarvard says risks from ultra-processed foods have been overcooked&nbsp;&nbsp;The TimesHealthy diet, even with certain ultra-processed foods, linked to lower ris",
-      "sources": [
-        {
-          "name": "New York Post",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2I1YzJRWUlrdFAyNTJEaUphU3ZnSkFMb0RCaHRwNW9pS3JYcG1FYjllMi1FemJxa3owRmw4OU44dmpteThKOVlpTk8tVjZWMlMxcmUwVHhjZzM3Q09EZGRzVGJQODN4LXJTVHZXR3Q4OFAtZkI4TmhjZ1FLa1hkQ2ZwbEs4WnJKeV84WW44RGFvX3c2OUNqVA?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ee8f6b79eb2a",
       "title": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak - Reuters",
       "published": "2026-12-14T18:27:44+00:00",
-      "summary": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak&nbsp;&nbsp;ReutersQuick takes: Dengue surge in Peru, more New World screwworm in Texas, antibiotic development collaboration&nbsp;&nbsp;CIDRAPPerú declares national emergency over dengue outbreak&nbsp;&nbsp;SemaforClimate Change and Super El Niño Drive Dengue Risk in Western Hemisphere, PAHO Warns&nbsp;&nbsp;citybuzz -Peru Dengue&nbsp;&nbsp;The Herald Journal",
+      "summary": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak&nbsp;&nbsp;ReutersQuick takes: Dengue surge in Peru, more New World screwworm in Texas, antibiotic development collaboration&nbsp;&nbsp;CIDRAPHealth group on edge after 40% dengue case surge in Andean countries&nbsp;&nbsp;upiPeru Dengue&nbsp;&nbsp;The Herald JournalPeru’s Dengue Outbreak Nears 160,000 Cases as El Niño Intensifies — Could North America See a Similar Outbreak?&nbsp;&nbsp;Discover Magazine",
       "sources": [
         {
           "name": "Reuters",
@@ -462,22 +702,10 @@
       ]
     },
     {
-      "id": "38adc2f12888",
-      "title": "Multiple sclerosis: New study points to cause and route to prevention - Medical Xpress",
-      "published": "2026-12-14T17:40:04+00:00",
-      "summary": "Multiple sclerosis: New study points to cause and route to prevention&nbsp;&nbsp;Medical XpressSee more headlines & perspectives on Google News",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rVGh1ZmhhTjBqYzVvMmY2NVRDc0ZHUnFja1Z4X2xKMXpOMHhSR3JlMVZybjB4am9KU3lNS3VTYnAyeXk5OUg1RDFIVktpaVpncm1tRmEtaVBjSnM3czUxVmtLc24teWRYdFc4N3d0X2tUWndUb01j?oc=5"
-        }
-      ]
-    },
-    {
       "id": "bcdd9f978fd3",
       "title": "Metal Balls Found in Ocean May Be From Another Solar System: Harvard Scientist - Newsweek",
       "published": "2026-12-14T17:35:00+00:00",
-      "summary": "Metal Balls Found in Ocean May Be From Another Solar System: Harvard Scientist&nbsp;&nbsp;NewsweekDiscovery of Isotopic Evidence for Materials from Outside the Solar System at the Site of an Interstellar Meteor&nbsp;&nbsp;Avi Loeb – MediumFragments found from meteor may open door for UAP research: Loeb&nbsp;&nbsp;NewsNation\"Spaghettify a planet\": UFO expert reveals how recovered interstellar fragments could expose alien UAP origins&nbsp;&nbsp;AOL.comMetal balls found in Pacific Ocean may have co",
+      "summary": "Metal Balls Found in Ocean May Be From Another Solar System: Harvard Scientist&nbsp;&nbsp;NewsweekDiscovery of Isotopic Evidence for Materials from Outside the Solar System at the Site of an Interstellar Meteor&nbsp;&nbsp;MediumMetal balls found in Pacific Ocean may have come from outside our solar system&nbsp;&nbsp;AL.com\"Spaghettify a planet\": UFO expert reveals how recovered interstellar fragments could expose alien UAP origins&nbsp;&nbsp;Soap CentralAvi Loeb: Bits of meteor found could be op",
       "sources": [
         {
           "name": "Newsweek",
@@ -486,22 +714,10 @@
       ]
     },
     {
-      "id": "50277ddeac54",
-      "title": "These Habits May Make You More Prone to Mosquito Bites - Gizmodo",
-      "published": "2026-12-14T17:25:33+00:00",
-      "summary": "These Habits May Make You More Prone to Mosquito Bites&nbsp;&nbsp;GizmodoWant to avoid mosquito bites? Skip the beer and sleep alone.&nbsp;&nbsp;Ars TechnicaDo mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in&nbsp;&nbsp;NPRMosquitoes more attracted to ‘less responsible’ people at festivals, study says | Insects&nbsp;&nbsp;The GuardianSmoked Weed and Drank Beer? You Might Be a Mosquito Magnet&nbsp;&nbsp;High Times Magazine",
-      "sources": [
-        {
-          "name": "Gizmodo",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0tReGI4ejczNXJ3V3BmcWdVQk93YnREMlZYN2JFNU1sdThja2tyS29wRnlpZXJhUEVBOUhNVy1VdUJOcWNCZU1QVzFzM0haaDE5b1FpV010ODlTc1BpXzlDNUxhWnJhUTFvSXFQT1I5ZEpjVUYtSG5XWmFLMkRDWG9KVkJ3Sjg?oc=5"
-        }
-      ]
-    },
-    {
       "id": "d673c78193ae",
       "title": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines - JAMA",
       "published": "2026-12-14T17:03:30+00:00",
-      "summary": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines&nbsp;&nbsp;JAMAIron deficiency affects nearly half of women of reproductive age in the US&nbsp;&nbsp;New ScientistStill tired with normal iron? How to talk to your doctor about the new ASH ferritin guidelines&nbsp;&nbsp;Sacramento BeeNearly Half of U.S. Women and Girls Are Considered Iron Deficient Under New Guidelines, Study Finds&nbsp;&nbsp;Flow SpaceASH ferritin cutoffs flag iron deficiency in 5",
+      "summary": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines&nbsp;&nbsp;JAMAIron deficiency affects nearly half of women of reproductive age in the US&nbsp;&nbsp;New ScientistNew ASH Ferritin Cutoffs Raise Estimated Iron Deficiency Prevalence in US Females Aged 12-49 Years&nbsp;&nbsp;MedscapeNearly Half of U.S. Women and Girls Are Considered Iron Deficient Under New Guidelines, Study Finds&nbsp;&nbsp;Flow SpaceNearly 90% of Pregnant Women in a South Florida ",
       "sources": [
         {
           "name": "JAMA",
@@ -510,62 +726,38 @@
       ]
     },
     {
-      "id": "e2a06e5fcf53",
-      "title": "Eat This Many Cups of Berries a Week to Reduce Dementia Risk, Dietitian Says - TODAY.com",
-      "published": "2026-12-14T13:00:00+00:00",
-      "summary": "Eat This Many Cups of Berries a Week to Reduce Dementia Risk, Dietitian Says&nbsp;&nbsp;TODAY.comBlueberries vs. Bananas: Which Is Better for Blood Pressure?&nbsp;&nbsp;EatingWellAnnessa’s Just One Thing: Health Benefits of Blueberries&nbsp;&nbsp;WISH-TVHow Many Berries Should You Eat for Your Brain Each Week?&nbsp;&nbsp;Dr. Axe",
+      "id": "b1e23c51217a",
+      "title": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain - Nature",
+      "published": "2026-12-14T10:49:22+00:00",
+      "summary": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain&nbsp;&nbsp;NatureStudy Links Microbiome with Brain Health and Neurodegeneration&nbsp;&nbsp;LabcompareGut Bacteria-Linked Compound May Affect Male, Female Brains Differently&nbsp;&nbsp;StudyFindsA Gut Microbial Metabolite Alters RNA Splicing in the Brain&nbsp;&nbsp;Lifespan Research Institute2 Gut Molecules Have Been Linked To Brain Ageing In A New Study&nbsp;&nbsp;HuffPost UK",
       "sources": [
         {
-          "name": "TODAY.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5"
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zSEp0MktTZzM1TTAxczJZVERRWmJ4M05FNXFjRlZQZ0lMTW5tS3M4Y1FKMWF6ZW5uMy1BUk9MZTNDUGRScDYzeWswdVkta21SQ1h5M3RndGs0cm9vcmVn?oc=5"
         }
       ]
     },
     {
-      "id": "63b3cbd88a46",
-      "title": "Scientists advance injectable gels in step towards less invasive cartilage repair - News-Medical",
-      "published": "2026-12-14T12:18:28+00:00",
-      "summary": "Scientists advance injectable gels in step towards less invasive cartilage repair&nbsp;&nbsp;News-MedicalSee more headlines & perspectives on Google News",
+      "id": "8f6466533596",
+      "title": "5 things Stanford scientists say you’re getting wrong about protein - Science Daily",
+      "published": "2026-12-14T10:32:09+00:00",
+      "summary": "5 things Stanford scientists say you’re getting wrong about protein&nbsp;&nbsp;Science DailyHow Much Protein Is Too Much? Binghamton Dietitian Breaks Down the ‘Proteinmaxxing’ Trend | Newswise&nbsp;&nbsp;NewswiseHow Much Protein Do You Really Need as You Age? A Registered Dietitian Explains&nbsp;&nbsp;Real SimpleProtein-Maxxing, Fiber-Maxxing, and More: Are They Healthy?&nbsp;&nbsp;HealthlineUnderstanding over-reliance on supplements: Doctors explain how much the body actually needs&nbsp;&nbsp;H",
       "sources": [
         {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVdNUW5QZzU4SEVUd3cwREIwRnBaX1dvWklHNC1SV3pFU3o1SFgwY2x1VFE2SjRfdjZoODR3SmNBYnkycnF5eTNYMl9HOWtWX0lpTnQwalpHWlpRV1Nod3JjN193T19oaDJqMFM1aHl5R2tJdEw1eW1fSl9EU0VJamx6VHZQdWNNLVdIR1hOWWotSzBjbm1VY29mc1RyZ1pmNE92amZVNmZrbk9UUUxKNElnVlZjNnVjQm5HWmU3NkdERG5NcVQ0dA?oc=5"
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mNjhBSktnaEFqX2pVbFJOYjM0cDI2MlVnUWtibVoxWjdrS1QyemlJd2xzdGlHeVlnX1ZsNF9BUVpuTXFCOUw5M0lnMHBobUJJRzVESHRNdm13RlkyakZ6R2pqeG9Na285dU1HT2J4dw?oc=5"
         }
       ]
     },
     {
-      "id": "35eeeaf79918",
-      "title": "Stanford researchers identify two gut molecules linked to brain aging - News-Medical",
-      "published": "2026-12-14T12:11:00+00:00",
-      "summary": "Stanford researchers identify two gut molecules linked to brain aging&nbsp;&nbsp;News-MedicalAgeing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in the mouse brain&nbsp;&nbsp;NatureStudy Links Microbiome with Brain Health and Neurodegeneration&nbsp;&nbsp;LabcompareA Gut Microbial Metabolite Alters RNA Splicing in the Brain&nbsp;&nbsp;Lifespan Research Institute2 Gut Molecules Have Been Linked To Brain Ageing In A New Study&nbsp;&nbsp;HuffPost UK",
+      "id": "e7acee0b4f63",
+      "title": "Flu or COVID? One virus is sending more Americans to the ER as Christmas approaches - Cleveland.com",
+      "published": "2026-12-14T10:30:00+00:00",
+      "summary": "Flu or COVID? One virus is sending more Americans to the ER as Christmas approaches&nbsp;&nbsp;Cleveland.comNew Cold, Flu and COVID Map Shows States With Highest Illness Levels&nbsp;&nbsp;NewsweekRespiratory illnesses rise in Lucas County as health officials urge precautions ahead of holiday gatherings&nbsp;&nbsp;wtol.com4 viruses are hitting SC hard this winter. What’s spreading, how to tell them apart&nbsp;&nbsp;The StateBeyond the Surge: Why Winter Readiness is a Year-Round Strategy&nbsp;&nbs",
       "sources": [
         {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlBjNmFjR3BJV09pZThMWGJWbWZ5SzBRVkV2eWd1MVQtUkRjSGRTNjM5MXEyOXdLQ00tdTFDRkpwWlFydW9VQWZzWFJZQW9fXzEzRUJvZW5VUDZzb2tPMmVod0d6bUhEMHdncjJ5ejA2UWRkZEU4cEp1eHozWE5ZQU9GNUpoVVNRVVE0UnV5ekdzc1ljYldQa0xON2JiY2ZkWTJES0Z4a0NJdDNHdXRlMWlJT1ZCSWhH?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "e3bd05898051",
-      "title": "GLP-1s Linked to Fewer ED Visits in Opioid Use Disorder - Medscape",
-      "published": "2026-12-14T11:52:06+00:00",
-      "summary": "GLP-1s Linked to Fewer ED Visits in Opioid Use Disorder&nbsp;&nbsp;MedscapeCould GLP-1 Medications Help Treat Substance Use Disorders? | Newswise&nbsp;&nbsp;Newswise",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaW03RE53eVJGNU1MbHdGemN0dnJHcDdSMl9WX3NHb1pIeEF1bFk0dXpVdHlYTlRiMUs3aFBMRVlDYldnamxOVVZzNFNUWGQ2Rm5LV25hWjgtM3V4Vnl5NkFGSDBaT016S2ZyYXhWdXUxb2FNaXBkRng1eUs4TVhGMWlDMVhqbDI0T1ktUU1UT3hIQWd4RDU2TEJaUHdTMEFNQk5xV1hlNmhPUUk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "053b04906188",
-      "title": "In 2023, researchers off New Zealand filmed an octopus riding a mako shark. Makos are the fastest sharks known - Futura, le média qui explore le monde",
-      "published": "2026-12-14T11:34:39+00:00",
-      "summary": "In 2023, researchers off New Zealand filmed an octopus riding a mako shark. Makos are the fastest sharks known&nbsp;&nbsp;Futura, le média qui explore le monde",
-      "sources": [
-        {
-          "name": "Futura, le média qui explore le monde",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMWlOalJLT2hDajg5Z3QtS0ZlX0tMRlBnZkowU0ZPMUhqMy1nQkNtZlh1YnlEb1NBeUJkMWNZX2J3OG1PM0RMMGhYOXk0TTg4V2RTSmRRNWp0Q3F1aWU4OFFuZ1lsVHFDR25GdVh3Y1kyQUk2TDlKaWtjc1U4ZEhkWXgxZjlUWFBfYkF3TTk4QUJON1V6RGRnUDR1bjA2WTZuZExyWVdiYVpKbDRLVUpaNnBCYkVBdEd5WDJHSHl6WHBwLUFqRFhzSWU0dzdNcUdXeVRrc2FhZ2ZLbFEtcUJuVWZWYlVwNUZPN2c?oc=5"
+          "name": "Cleveland.com",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOVk3SWVWUzJDbk9KTXRsOGMweFYtRHJNTjhRUjNtSmhYMU1qbDdXaHlMNDVWTkFrbjdSZXpzZEdHMVVnZXhiOGJ4cnFoQkpDZURFd3I1OW1MUUtDdkI0WkpSY3J3YkxmZ2pXMHhfeFRlZHlQay1VME1zbURtREdEZjRmMzl0ck8wSFpPTDV1Ulh4N2Y3VFJKNF9TTU1xSUUyejVaSExGVWxwZ3dDTUJ1aG9uRWlCN0tlb21idWZ1Z0N2NUVQ0gHYAUFVX3lxTE0wQWl5NEtFSmhLbXVEZkJBYVdia3FYWDJzempWMjFsRG5NRXkwQ2JhSmk1aWlCUVF5QWdWeGVHdkk4QkVFU0RNWDR0THJzQlhXZGl1bUtNYk9oSmZrek1SUWVFWmZEQ3JldEtuU0NXak9STjNFbFNfZEJaV28zUjBBa3BOY2M4ZzZic1c1dFpvWC1zbHpYZmV1V0prSkM0WnFYRFgzbEE0U29mREVldlVKRGRFNFk0bG8wbjh5SEJSNHdWWXhQTlUycnhxTlRVNll4aU9ZWHN5ZA?oc=5"
         }
       ]
     },
@@ -573,7 +765,7 @@
       "id": "fe7e5f8dbb9d",
       "title": "Pomegranate compound boosts heart function by up to 80% in early tests - Science Daily",
       "published": "2026-12-14T09:27:39+00:00",
-      "summary": "Pomegranate compound boosts heart function by up to 80% in early tests&nbsp;&nbsp;Science DailyCould Pomegranate-Derived Compound Help Treat Heart Failure?&nbsp;&nbsp;RTTNewsPomegranate Compound Offers New Hope for Hard-to-Treat Form of Heart Failure&nbsp;&nbsp;GreaterGoodUrolithin A in HFpEF: targeting the mechanisms of cardiac relaxation&nbsp;&nbsp;Hospital Healthcare EuropePomegranate-linked compound boosts heart function by up to 80% in early tests: Study&nbsp;&nbsp;Newswire",
+      "summary": "Pomegranate compound boosts heart function by up to 80% in early tests&nbsp;&nbsp;Science DailyCould a pomegranate-derived compound help treat heart failure?&nbsp;&nbsp;Yahoo HealthPomegranate-linked compound boosts heart function by up to 80% in early tests: Study&nbsp;&nbsp;NewswireUrolithin A in HFpEF: targeting the mechanisms of cardiac relaxation&nbsp;&nbsp;Hospital Healthcare Europe",
       "sources": [
         {
           "name": "Science Daily",
@@ -582,38 +774,38 @@
       ]
     },
     {
-      "id": "c8229b32b69f",
-      "title": "Hospitals across some states limiting visitors due to rise of respiratory illnesses - NewsNation",
-      "published": "2026-12-14T04:42:12+00:00",
-      "summary": "Hospitals across some states limiting visitors due to rise of respiratory illnesses&nbsp;&nbsp;NewsNationAsheville VA restricts visitors amid respiratory illnesses&nbsp;&nbsp;828 News NowWomack Updates Visitation Restrictions and Mask Guidance Amid Rising Respiratory Illnesses&nbsp;&nbsp;DVIDSHaywood Regional updates visitor guidelines for flu season&nbsp;&nbsp;The MountaineerDoctors expect flu, COVID cases to rise in North Carolina ahead of new data&nbsp;&nbsp;WRAL",
+      "id": "c17a3a463a6a",
+      "title": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death - Oxford Academic",
+      "published": "2026-12-14T04:26:25+00:00",
+      "summary": "Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death&nbsp;&nbsp;Oxford AcademicOverall diet quality, regardless of food processing levels, linked with better health outcomes&nbsp;&nbsp;Harvard T.H. Chan School of Public HealthWhat You Eat Overall May Matter More Than How Processed It Is&nbsp;&nbsp;Health.comNot All Ultra-Processed Foods Harm Your Health, Study Finds&nbsp;&nbsp;U.S. News & World ReportHealthy Ultraprocessed Veggies? Athlet",
       "sources": [
         {
-          "name": "NewsNation",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1dZUjNUaWNJdTF4THk4MUhXdjdpakszYzg1V1dsS21tMHpKUUxycXVPNG11WEFqdnhVSXZxQWpxRFZRNmd3eE4yQktlWWNObS1BZVdwZ0taaWFLbjg3bm16M3IxLWlfR0lzV0NOMVNfMUYxbDVlY3hlNTRUaVVkQVRRRkUzWGJnUVFpRHgyTWtXUHJaQUHSAZsBQVVfeXFMTnFBZ2JTMkt5TXBLTXFpMW5mMEZ6RF9KVktHcEtUUDNjVmY0Y2dBcDM5VGZrOWpvZ24yUXB0MG9lU3hjUDdXajhCNWFfVmNLYW1mMHJIcEtvQUFYNE5ienpGdk9rUmhwclhDem5CTVRTWW9QMEJUWXBDSzRQZVFQWTJySjE4YWFITWJrckhFaXJMdGZ0Nnp2NjRfLUE?oc=5"
+          "name": "Oxford Academic",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5"
         }
       ]
     },
     {
-      "id": "3bf663e4bd28",
-      "title": "Ticks infected with deadly Powassan virus found in 2 northern Illinois counties - NBC 5 Chicago",
-      "published": "2026-12-13T18:56:50+00:00",
-      "summary": "Ticks infected with deadly Powassan virus found in 2 northern Illinois counties&nbsp;&nbsp;NBC 5 ChicagoTremont man dies just over a year after being infected by tick-borne illness&nbsp;&nbsp;CIProud.comTick-Borne Virus Detected | Highland Park Shooting Suit Advances | Worker Alleges Retaliation&nbsp;&nbsp;PatchPotentially deadly tickborne virus found in Putnam County&nbsp;&nbsp;WEEK | 25 News NowNew tickborne virus found in northern Illinois&nbsp;&nbsp;WGN Radio 720",
+      "id": "ba62896dd2a6",
+      "title": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair - The Guardian",
+      "published": "2026-12-14T02:30:00+00:00",
+      "summary": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair&nbsp;&nbsp;The GuardianRocking around the Christmascene, the world’s smallest Christmas tree&nbsp;&nbsp;Chemistry WorldSwiss researchers help create world’s smallest Christmas tree&nbsp;&nbsp;SWI swissinfo.chWorld's smallest Christmas tree is made up of just 56 ATOMS - and it's 1/50,000th the width of a human hair&nbsp;&nbsp;Daily MailOh Christmascene, Oh Christmascene: This Nanoscale Christmas Tree Is Illuminated By ",
       "sources": [
         {
-          "name": "NBC 5 Chicago",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLUtUWGJGeXp6QndXUzQwaEx5bEpBc1BiWjZMV0U1MTJFZXllU0xRTklSSFB6NWVraUl1Zy1heWJMUlYtLUxHdWVNa3ppb2d3elZOcG1JSWliZFlOSUdSenk3aVBYNFJSQ0ZlY2hyYmVKUUFGU1ZTS1FMNjh6YU9IUWtoa2NmUDZ3NmJtbWREYm1jRzhMeUxhTjU5S1JNMTNJYVN5QkI5ME5hYzNzSW8yMEtzSlV6eWw4ZERtcWZ6d081WHlQ0gHMAUFVX3lxTE80TmdjZTFSdDBYcHBDSHVubTlnNHU3aGhzamZ5YTZndHBjOGdqWk5ZNG02S3FaLXpfWUxtYWg2X3kwWDYtejUzZVVfOW02MGphUEp6Y2RjZE03dlJtdHI1Y25hMnFjbDVpLWJ6ckNSLUZIeE1IaENDeHhSWXBoakltRmI1dUYwbkZBeXc5MHlrV0NkN1RvR0lZMEloelBFZEtZUTd5SjAwQjI4QlZLMW5QREZnOU96VzZJYWR1ejZ5cW5NQkZGNy1zVEg1TQ?oc=5"
+          "name": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFZLRk04M3VNTzhXSU5QNVZJaFBhVWY5cTdBRnVKY1dVN25PRjVMRXBOcF9WN2kxYXdlcW5nY0l6dmZUOWVlRmdmUjdYUV9faFhiTGhvNHExcWhhMmVOYXhOVjZrVGZLcGJzTWZOaFhoQzE5b0ZmanpaY2VQMzFGNlR4QlBzcEdSc3pnekxB?oc=5"
         }
       ]
     },
     {
-      "id": "e96526cd568c",
-      "title": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’ - CNBC",
-      "published": "2026-12-13T13:00:01+00:00",
-      "summary": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’&nbsp;&nbsp;CNBCWhy Your Chatbot Makes a Poor Creative Partner&nbsp;&nbsp;Psychology TodayNeuroscientist Adam Green warns AI can crowd out students’ own creative thinking&nbsp;&nbsp;Superpower DailyChatGPT May Be Changing How You Think: And You Might Not Even Notice&nbsp;&nbsp;www.techtimes.co.uk",
+      "id": "ebd2c3889f10",
+      "title": "We've Been Wrong About One of The World's Most Famous Dinosaurs, Study Says - Yahoo",
+      "published": "2026-12-14T01:00:00+00:00",
+      "summary": "We've Been Wrong About One of The World's Most Famous Dinosaurs, Study Says&nbsp;&nbsp;YahooIn the 1920s, Velociraptor fossils started coming out of the Gobi Desert. A study says they belong to four species&nbsp;&nbsp;Futura, le média qui explore le mondeVelociraptor Was Hiding a Secret That Scientists Missed for Decades&nbsp;&nbsp;SciTechDailyStony Brook University team finds three additional dino species from skulls&nbsp;&nbsp;Newsday",
       "sources": [
         {
-          "name": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04bm9INWZLT3JVeEZWdXllUnMweGtidHBBV2paN3JmYmFzY0FoZVpmYmxzQ21PY2daQ2pOOW9OWXpNam5SYzRpLUhzamQ4M3lWZlV1WkoybGlfdEhXaW90bTlNcHBPSFZSZkVFaEx6S1JzZTZQaFhtWnhpS25YUdIBgwFBVV95cUxOdDc5dDFMekw3WUR0clZULVNGb2dCRDB6MEpPblQzSDlpQzVWalY3a2NleUFHVEZhcGtYVGw0UV9ZWk0tVnVGNEVkMGR6cVluSEdxb0xzX3NybnByNmhuYkRINzBUZGtVT3FDOEpGREc1MHQ0MV92a2UycEt5SS1rajVESQ?oc=5"
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWJyT01xNC16M3MwbVQyR013VUdZYnl2MGpRdzFLVXNoZzc2VllfR2R3MmxSM1BfZ0otOHd0bXZhWVlCQUdUazdXMzFlcDdhNl9nZ1F2OFg4UElPMFVhRWZOZ0lHX3p6UWMwaF9ydzg5Qy1NSVg3cUc5RDMzTG9qMm5LcHd4N2NkTVRKRzdB?oc=5"
         }
       ]
     },
@@ -621,7 +813,7 @@
       "id": "9c73f2cae9d5",
       "title": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response - The Guardian",
       "published": "2026-12-13T13:00:00+00:00",
-      "summary": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response&nbsp;&nbsp;The GuardianMeasles in the U.S., climate change health risks and surprisingly smart fish&nbsp;&nbsp;Scientific AmericanWhy blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution&nbsp;&nbsp;The ConversationCDC director: US eliminated measles once. We can do it again | Exclusive&nbsp;&nbsp;USA TodayThe measles outbreak is getting a new plan",
+      "summary": "‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response&nbsp;&nbsp;The GuardianCDC’s early-stage plan to re-eliminate measles&nbsp;&nbsp;PoliticoCDC points to past failures on vaccines. Data shows it's not improving&nbsp;&nbsp;USA TodayMeasles in the U.S., climate change health risks and surprisingly smart fish&nbsp;&nbsp;Scientific AmericanUS Measles Transmission Driven by Delayed Diagnoses, Importation Gaps&nbsp;&nbsp;Respiratory Therapy",
       "sources": [
         {
           "name": "The Guardian",
@@ -630,50 +822,14 @@
       ]
     },
     {
-      "id": "40decd0bfc83",
-      "title": "Scientists Find Evidence That Human Cells Are Tuning Into Broadcasted Messages - Futurism",
-      "published": "2026-12-13T12:50:00+00:00",
-      "summary": "Scientists Find Evidence That Human Cells Are Tuning Into Broadcasted Messages&nbsp;&nbsp;FuturismHuman cells tune in to stress signals like a radio&nbsp;&nbsp;Earth.comScientists Discover Human Cells Can Tune Into Signals Just Like Radios&nbsp;&nbsp;YahooUC Riverside study finds human cells communicate through radio-like signals&nbsp;&nbsp;NewsBytes",
+      "id": "7ba26839b97c",
+      "title": "Changing Your Bedtime From Night to Night May Raise Heart Risk, Study of 10,000 Adults Finds - AOL.com",
+      "published": "2026-12-12T22:30:00+00:00",
+      "summary": "Changing Your Bedtime From Night to Night May Raise Heart Risk, Study of 10,000 Adults Finds&nbsp;&nbsp;AOL.comSee more headlines & perspectives on Google News",
       "sources": [
         {
-          "name": "Futurism",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSV9GRUsxWTZxZEdWUW9hOXQtRkFrOXZYb2Y0MUMzVGstVktIOWEwclhSWDVrVDU5TVo4bUZUNy1nVERKbUZqQ0FYVTFGVzU1Tl9MOHhGS0UxUEI4b0hlXzVCemVfZnc2d1Z1eXNPUWktRlJXMzJJazNSajI3b1BzY2QxcmFIa0Q1bmRNMWUwY1h6UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "6c13b81f50af",
-      "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress",
-      "published": "2026-12-12T22:00:04+00:00",
-      "summary": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial&nbsp;&nbsp;Medical XpressMelvin Sanicas: Linvoseltamab Achieves 92% MRD Negativity in Phase 2 IMMUNOPLANT Trial&nbsp;&nbsp;OncodailyASH abstract reports one-year follow-up in small phase 2 myeloma trial&nbsp;&nbsp;CASRAIImmunotherapy made residual disease undetectable in 92% of patients — News-Medical&nbsp;&nbsp;UA.NEWSShort Immunotherapy Course Clears Residual Disease in 92% of Myeloma Patient",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "737f75824d8b",
-      "title": "The strange recovery in teenage mental health - Fraser Nelson's notebook",
-      "published": "2026-12-12T21:30:39+00:00",
-      "summary": "The strange recovery in teenage mental health&nbsp;&nbsp;Fraser Nelson's notebookOn social media, the kids might just be all right&nbsp;&nbsp;The Times48 of 50 Teen Mental Health Indicators Are Improving&nbsp;&nbsp;Reason MagazineSocial media may play a smaller role in youth anxiety and depression than many think&nbsp;&nbsp;News-MedicalUnderstanding Youth Mental Health : Exploring the Causes, Challenges, and Emerging Concerns&nbsp;&nbsp;SHEEN Magazine",
-      "sources": [
-        {
-          "name": "Fraser Nelson's notebook",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "57e00636f7a7",
-      "title": "A 66-Million-Year-Old Skull Fell Into a Scientist's Hand. It Turned Out to Be a New Species of Turtle. - Yahoo",
-      "published": "2026-12-12T16:00:00+00:00",
-      "summary": "A 66-Million-Year-Old Skull Fell Into a Scientist's Hand. It Turned Out to Be a New Species of Turtle.&nbsp;&nbsp;YahooA Paleontologist Was Digging in Crumbling Indian Rock When a 66-Million-Year-Old Turtle Skull Literally Fell Into His Hand&nbsp;&nbsp;ZME ScienceTurtle fossil found in Karnataka is from before India was part of Asia&nbsp;&nbsp;The HinduGokakelys eos, Significance of the Discovery, Latest News&nbsp;&nbsp;Vajiram & RaviScientists discover 65-million-year-old turtle species in Karn",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3BUZTBvMXJRNW5HUDdFTzNaV2JEcldtd015b3JweUFCSktwQlltVEw3ODgzTDRvRjdTUFk5c0toNmNjRloyTzMxdTN0OEN0ZkxFZk5Ialdka3ZhS0k2bkJrQTNIUjhEWnA5eUhMRHNHNlh3dFNrTXdTeFB0ZlRuT3hULW9RZENta2dsaw?oc=5"
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUGduNVJLaV92SXN2aVhCUnNjMU1KcmhyeE1jVkRCNDNrYWFvQUVaT0hSSGI1NHRDRkVDZDJxU1htZFhqNVY3Tll5V2dMQ2hWd185NXNKQWgtMnh2SmFWNWRRQ0JieEhueDJzbHItUkVFNGhkYTg1VkxnNUpqdkZ5UlNn?oc=5"
         }
       ]
     },
@@ -681,7 +837,7 @@
       "id": "206b4f5d5344",
       "title": "She Believed an Influencer Who Warned Against Vitamin K Shots. Her Son’s Brain Started Bleeding. - ProPublica",
       "published": "2026-12-12T11:00:00+00:00",
-      "summary": "She Believed an Influencer Who Warned Against Vitamin K Shots. Her Son’s Brain Started Bleeding.&nbsp;&nbsp;ProPublicaSpokane pediatrician shares the risks of refusing the vitamin K shot for newborns&nbsp;&nbsp;KXLY.comDoctors Struggle to Save Babies After Parents Refuse Vitamin K&nbsp;&nbsp;NoozhawkDoes your baby need the vitamin K shot?&nbsp;&nbsp;YahooNewborn vitamin K non-receipt almost doubled from 2019 to early 2026, with highest rates in Idaho&nbsp;&nbsp;Truveta",
+      "summary": "She Believed an Influencer Who Warned Against Vitamin K Shots. Her Son’s Brain Started Bleeding.&nbsp;&nbsp;ProPublicaSpokane pediatrician shares the risks of refusing the vitamin K shot for newborns&nbsp;&nbsp;KXLY.comDoctors Struggle to Save Babies After Parents Refuse Vitamin K&nbsp;&nbsp;NoozhawkThe vitamin K controversy&nbsp;&nbsp;Hampshire ReviewDoes your baby need the vitamin K shot?&nbsp;&nbsp;Yahoo",
       "sources": [
         {
           "name": "ProPublica",
@@ -690,38 +846,26 @@
       ]
     },
     {
-      "id": "ed4c566517c3",
-      "title": "Myeloma researchers are grappling with a word that once felt unreachable: cure - STAT",
-      "published": "2026-12-12T09:33:51+00:00",
-      "summary": "Myeloma researchers are grappling with a word that once felt unreachable: cure&nbsp;&nbsp;STATBeth Faiman: Sustained MRD24 and Long-Term Survival in Multiple Myeloma&nbsp;&nbsp;OncodailyWhat does it mean to be ‘cured’ of a cancer?&nbsp;&nbsp;STATMiguel Bronchud: Global Myeloma Experts Establish the First Consensus Definition of Cure&nbsp;&nbsp;OncodailyQ&amp;A with a cellular therapist: Long-term treatment-free remission in multiple myeloma&nbsp;&nbsp;STAT",
+      "id": "30ace7b28d03",
+      "title": "Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells - Science | AAAS",
+      "published": "2026-12-11T20:22:04+00:00",
+      "summary": "Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells&nbsp;&nbsp;Science | AAASSee more headlines & perspectives on Google News",
       "sources": [
         {
-          "name": "STAT",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXR0aUtaR2RfTk9Bamxjb19kQVBUVDRhamtZR21XdFEtQXc2b1dpY1pvMnptenlhV3VBLU43TXpzLW41S0ktSDAwNmwzc2YyY2oxWXdrMUZVUEViRTV4RUlHZ3pGS2xaZzB6QVhUalJlOW95T19hM3JrRDNxYXdlZTYzRWNlZTJLWWMwaEphcUV6bkxoN19IU3pOWFFndw?oc=5"
+          "name": "Science | AAAS",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdzc1a0pDOGg5SVNlOUl5djdCbmFEc3VmRGdqSVlwSkNEa29DTEp0dHlqVXFKdlJTelNFRFZqQldoT0ItNkRLUmdYX055Ym1wMk9CQXk1MVpzc19FQkpON0JqcnE?oc=5"
         }
       ]
     },
     {
-      "id": "f08231e2d0a3",
-      "title": "Gene Therapy Brings New Hope for Hearing Loss - Harvard Medicine Magazine",
-      "published": "2026-12-11T17:06:07+00:00",
-      "summary": "Gene Therapy Brings New Hope for Hearing Loss&nbsp;&nbsp;Harvard Medicine MagazineThe Evolution of Gene Therapy: From Lab Vectors to Lifesavers&nbsp;&nbsp;The ScientistFor One Sickle-Cell Patient, Gene Therapy Got Results. But the Road Was Long.&nbsp;&nbsp;Harvard MagazineLurie Children’s Now Offers Gene Therapy for Children with Hearing Loss | Newswise&nbsp;&nbsp;NewswiseThe Long Journey to Genetic Medicines&nbsp;&nbsp;Harvard Medicine Magazine",
+      "id": "03716613e1bf",
+      "title": "Column | One big myth about GLP-1s ignores the science of weight loss - The Washington Post",
+      "published": "2026-12-11T18:00:00+00:00",
+      "summary": "Column | One big myth about GLP-1s ignores the science of weight loss&nbsp;&nbsp;The Washington PostAre GLP-1 drugs right for you? Seattle doctor weighs benefits and risks&nbsp;&nbsp;MyNorthwest.comGLP-1 Side Effects: Success Without the Discomfort&nbsp;&nbsp;Medscape",
       "sources": [
         {
-          "name": "Harvard Medicine Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWF4QndMTVZBWWhFMUZoODJhcXpXNUtmWExjWmNkX0FaamQ0YzhBLXQybjd4dUpfMDllYXBZa3dVMGVtcVliMWNCMjVGaUthcWxmNFpUTGxhRUFXYnFYVU1oNDVoZldwR1ZvZ1JlZ2c4Y1lEaHQ0MVBLeG5jQ1o3QWtCbTJKakpNT2l3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "d811cbdf460b",
-      "title": "Does your body need more sleep during the winter? Doctors weigh in - Yahoo Health",
-      "published": "2026-12-11T11:44:52+00:00",
-      "summary": "Does your body need more sleep during the winter? Doctors weigh in&nbsp;&nbsp;Yahoo HealthWhy You Might Need More Sleep in Winter&nbsp;&nbsp;Time MagazineWhy do you feel tired despite sleeping for 7-9 hours in winter?&nbsp;&nbsp;FirstpostFeeling more tired this winter? Could be more than the season&nbsp;&nbsp;AOL.com",
-      "sources": [
-        {
-          "name": "Yahoo Health",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVZxaV8tTldVM1ZjMERoLTQ1aXdidHExeEpGeVloYXU4SVBtQ1dfV19BS25FTU5WMG42bUJIek1SblB0cDVOMERSbkxIRi1OZ2JablZWQ1oxWG5lamxzTlNyemllaUd5V1ZfYVRXeEtSc0l4Slg1cGR4YUttdW1kcmh2bEV4dWVyZHNZdHMyaUh6UGVSMFRuaFRXSHR0TTRuQTFvSzV3?oc=5"
+          "name": "The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMDNhejAtSEpCY2F5SVEwTEpDNVJfOFRKZGNUMmpCNWdSNzc1ZWNzaDJ4V1pGSmNIWkxmNVJJUHAtaUZuNTMwTzh1cV9KSEVpYnR5VlRlTkg0ZGV6OVliNnhrdjFXUTdiZTh3cHR3QkhhUE52S3BhRGl1M1ZjakR2TU4xLXFoamM?oc=5"
         }
       ]
     },
@@ -729,7 +873,7 @@
       "id": "396369e79200",
       "title": "Home Decor? These Snails Have Real Thoughts on the Subject. - The New York Times",
       "published": "2026-12-11T10:01:50+00:00",
-      "summary": "Home Decor? These Snails Have Real Thoughts on the Subject.&nbsp;&nbsp;The New York TimesThese Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests&nbsp;&nbsp;Smithsonian MagazineSnail are selective with their shell adornments&nbsp;&nbsp;NPRThese Deep-Sea Snails Spend Hours Choosing What to Wear. They May Be Smarter Than We Think&nbsp;&nbsp;ZME ScienceUnderwater carrier snails choose how they decorate their shells&nbsp;&nbsp;BBC",
+      "summary": "Home Decor? These Snails Have Real Thoughts on the Subject.&nbsp;&nbsp;The New York TimesThese Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests&nbsp;&nbsp;Smithsonian MagazineSnail are selective with their shell adornments&nbsp;&nbsp;NPRThese Deep-Sea Snails Spend Hours Choosing What to Wear. They May Be Smarter Than We Think&nbsp;&nbsp;ZME Science🐚 These snails decorate their shells&nbsp;&nbsp;Techno-Science",
       "sources": [
         {
           "name": "The New York Times",
@@ -738,14 +882,14 @@
       ]
     },
     {
-      "id": "851571bd6938",
-      "title": "Smoking cannabis likely causes cancer, WHO says - CNN",
-      "published": "2026-12-11T05:04:11+00:00",
-      "summary": "Smoking cannabis likely causes cancer, WHO says&nbsp;&nbsp;CNNSee more headlines & perspectives on Google News",
+      "id": "c25529f0b1ce",
+      "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 48, ending December 5, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Weekly US Influenza Surveillance Report: Key Updates for Week 48, ending December 5, 2026 | FluView&nbsp;&nbsp;Centers for Disease Control and Prevention | CDC (.gov)See more headlines & perspectives on Google News",
       "sources": [
         {
-          "name": "CNN",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSzRuQXRRNS1SZkVXQ21PM3lKMEhRNEtqUDNpSWd0aVdncFM0ZFh3UjJNNzM3YlU0S3o5RWRsOTR0RXBZbzQ0RW81TllTU1FKNlJxYkdYZWR3TWljWm5JRVZ5UU5VTmE4ZmNxTWgza01XVnVPRzB4NTZBMzBnbXp5TXlKUUk?oc=5"
+          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04N0RaVFkybkVzNDJDbVl2UzAwcTF5Q0NqZndBVEg3aG9lWTd5TkhSUjZ6d3NJVUJEcTJHZmE5VmRnem9WdWdQTWY0aFdKUUZySHFNSUNxa0pZV3FJeDNTX2NpUHY0WmN3b2c?oc=5"
         }
       ]
     },
@@ -753,7 +897,7 @@
       "id": "68a7f28a9154",
       "title": "Smoking cannabis probably causes cancer, WHO says - CNN",
       "published": "2026-12-11T05:01:21+00:00",
-      "summary": "Smoking cannabis probably causes cancer, WHO says&nbsp;&nbsp;CNNWHO raises new cancer concerns about smoking marijuana. What men should know&nbsp;&nbsp;Cleveland.comThere’s a Caveat About That Weed-and-Cancer Announcement. It’s Good News—Especially for Women.&nbsp;&nbsp;SlateMarijuana and testicular cancer. Is the link real?&nbsp;&nbsp;American Council on Science and HealthThe World Health Organization Classifies Cannabis As \"Probably Carcinogenic\" In New Report&nbsp;&nbsp;IFLScience",
+      "summary": "Smoking cannabis probably causes cancer, WHO says&nbsp;&nbsp;CNNWHO raises new cancer concerns about smoking marijuana. What men should know&nbsp;&nbsp;Cleveland.comThere’s a Caveat About That Weed-and-Cancer Announcement. It’s Good News—Especially for Women.&nbsp;&nbsp;SlateA New WHO Assessment Just Flagged a Major Health Warning for Anyone Who Smokes Weed&nbsp;&nbsp;Yahoo HealthThe World Health Organization Classifies Cannabis As \"Probably Carcinogenic\" In New Report&nbsp;&nbsp;IFLScience",
       "sources": [
         {
           "name": "CNN",
@@ -762,74 +906,26 @@
       ]
     },
     {
-      "id": "dd688df02d72",
-      "title": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say - The New York Times",
-      "published": "2026-12-10T19:00:07+00:00",
-      "summary": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say&nbsp;&nbsp;The New York TimesThat Nightly Glass of Malbec Just Got Harder to Justify&nbsp;&nbsp;BloombergLet’s talk about sex: men and women have different cardiovascular disease risk factors&nbsp;&nbsp;www.heart.orgNew Primary Prevention Guideline Emphasizes Earlier Action to Protect Lifelong CV Health&nbsp;&nbsp;American College of CardiologyUpdated heart health advice emphasizes early screening and healthy habits&nb",
+      "id": "a3ffadcb8c32",
+      "title": "NASA Just Released The First Ever Panoramas From The New Roman Telescope - BGR",
+      "published": "2026-12-10T20:17:00+00:00",
+      "summary": "NASA Just Released The First Ever Panoramas From The New Roman Telescope&nbsp;&nbsp;BGRWhat Theologians See in NASA’s New Photos of the Universe&nbsp;&nbsp;The New York TimesNASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos&nbsp;&nbsp;SpaceNASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough&nbsp;&nbsp;Science Daily",
       "sources": [
         {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5"
+          "name": "BGR",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VVFJMdGZNREQyd25wcTlqZDMxQzREWlI1ZXk3M0pTTnplZ1lybXRSNEpaNkVtdHVkeC14clJXRDZlZUNOVkxFYUFibDdlXzgzcjZRWGxXbUtMRWRzQjk5S2F6WVdMUVczTi12Zw?oc=5"
         }
       ]
     },
     {
-      "id": "b00ff452045e",
-      "title": "Asteroids that helped supply Earth’s water may have made their own heavy carbon - Earth.com",
-      "published": "2026-12-10T13:29:00+00:00",
-      "summary": "Asteroids that helped supply Earth’s water may have made their own heavy carbon&nbsp;&nbsp;Earth.comMoroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon&nbsp;&nbsp;Phys.orgThe Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study&nbsp;&nbsp;Universe TodayMeteorite reveals a new origin for \"heavy carbon\" in the early Solar System&nbsp;&nbsp;Tech ExploristMeteorite Discovered in Morocco Reveals Origin of Carbon in Early Planetesimals&nbsp;",
+      "id": "1216e3b09121",
+      "title": "Blood, sweat, and beers: Investigating mosquito biting preferences amidst noise and intoxication in a cross-sectional study at a large music festival - PLOS",
+      "published": "2026-12-10T19:37:02+00:00",
+      "summary": "Blood, sweat, and beers: Investigating mosquito biting preferences amidst noise and intoxication in a cross-sectional study at a large music festival&nbsp;&nbsp;PLOSWant to avoid mosquito bites? Skip the beer and sleep alone.&nbsp;&nbsp;Ars TechnicaMosquitoes more attracted to ‘less responsible’ people at festivals, study says | Insects&nbsp;&nbsp;The GuardianDo mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in&nbsp;&nbsp;NPRThese Habits May Make You More Prone to Mo",
       "sources": [
         {
-          "name": "Earth.com",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQak5qaDFIR2V6QWVwekNYLXk0VGFTNjVYNGgzNHRZa05URG4yZ3pvV2V0cWdCWC1tUkxYMnpxUmlLRG9OSDdyRVdBUDRLZ0QwSzc3NHdndERUUnJfNWVUMk1JZVNTNzM1NHhiTW1YLUpvZjJrNDVVWEpNYkUwQ3lTaGhVRG9hT3lnTTRzclJaMWxlVzM3bFMxVUx2Q1Zib1N3Z0VrVlA1YVZwZ2VEdUE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0f1a6a858a55",
-      "title": "What to know about the new fast-spreading COVID variant ‘Perijove’ — and how to stay safe during the holidays - The Boston Globe",
-      "published": "2026-12-10T12:36:00+00:00",
-      "summary": "What to know about the new fast-spreading COVID variant ‘Perijove’ — and how to stay safe during the holidays&nbsp;&nbsp;The Boston GlobeHighly-mutated 'perijove' COVID-19 variant arrives in Calif.&nbsp;&nbsp;SFGATEOfficials monitor new COVID-19 subvariants rise during holidays&nbsp;&nbsp;CIProud.comNew COVID variant spreads, but rhinovirus leads local winter bugs&nbsp;&nbsp;WPSD Local 6New COVID variant spreads before Christmas: What symptoms should Americans watch for?&nbsp;&nbsp;Cleveland.com",
-      "sources": [
-        {
-          "name": "The Boston Globe",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TQmRvcGVGWlh2Ulc0am9JSWQ0SGJnM0lVekVCX0JvMzVsLU5WdC1Pb1VDN21HYmpiek9JM1FZMm5nd3JWZEdpQTJTVTg0ZWNudGJjNkNsNEd5MXpYY1pBNDNZZmtFNllWU0Z5LU85VnRWeFJiQW5kSnFTSTE1UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "816ee336e9ce",
-      "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave - Nature",
-      "published": "2026-12-09T21:58:04+00:00",
-      "summary": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave&nbsp;&nbsp;NatureMilky Way's superbubbles may explain the Radcliffe Wave and help sculpt our galaxy&nbsp;&nbsp;Phys.orgChinese scientists build high-precision 3D map of Milky Way dust&nbsp;&nbsp;Xinhua[Science Through Covers] Milky Way’s Honeycomb Bubbles Mirror ‘Ghost Galaxy’ NGC 628&nbsp;&nbsp;DongA ScienceThe solar system is surrounded by 30 giant holes created by star explosions, study finds&nbsp;&nbsp;South China Morning Post",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KWXl5ZUlBSXpzdVpFczN4Zko0YVcwaktaLW5DNUZoX1d3RWJ4WEpHVjFFSUFwYVdMVHJyd3JnRjFtUlRMcUUyeEE0VjhMSXNmUEdPRDkyTHkwNURJMDg4?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "cbf9970fcbc4",
-      "title": "The Mystery of Long Covid Is Beginning to Unravel - The New York Times",
-      "published": "2026-12-09T20:00:06+00:00",
-      "summary": "The Mystery of Long Covid Is Beginning to Unravel&nbsp;&nbsp;The New York TimesWhat Treatments Work For Long COVID?&nbsp;&nbsp;Gideon M-K: Health Nerd | SubstackWhat Helps More in Long COVID: Drugs or Pacing?&nbsp;&nbsp;MedscapeResearch updates, December 15&nbsp;&nbsp;The Sick TimesAntiviral Drug Did Not Improve Long COVID Symptoms&nbsp;&nbsp;POZ",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM1l2SVpISWJheUE2SDFDMlJFRFlKTjNmenMxdkJublExSUp5Mjl5YThWWVF6eUpQVVExb1N6T25iaExJcU9tNzRSM2c3Q0VaVXFLUGdUN1cycnhGTFQzWThWWVJzcVRGNG5Rem9LR3hEWEllbEhsX2gxY2pHNG1PaDhqcllSRFZZXzZ4Qg?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "8c3f2e0adee5",
-      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies - The New York Times",
-      "published": "2026-12-09T16:18:37+00:00",
-      "summary": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies&nbsp;&nbsp;The New York TimesDoes your baby need an early measles shot? Consider these factors&nbsp;&nbsp;PBSMeasles vaccine before age 1? What parents should know about the ‘zero dose'&nbsp;&nbsp;NBC 5 Dallas-Fort WorthUS pediatricians urge early measles vaccination for more infants amid widespread outbreaks&nbsp;&nbsp;ReutersNew Public Health Alerts report spotlights how pregnant women with measles and their bab",
-      "sources": [
-        {
-          "name": "The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5"
+          "name": "PLOS",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRW8wLWVKUk5ySnBHYURhUjBZZkFSRFZ0empqckt4YWdhTzFaa2lOSVJNR05haDlfZVh2ZTBoS3Vld2ZZZksyNVo4YU50Q3RoZzRDX3NhUC1kRlJsM0ROa0NOeE9zRTdYMFI1dUp1enlqRTBxTFVJUjRjblZFbUE?oc=5"
         }
       ]
     }

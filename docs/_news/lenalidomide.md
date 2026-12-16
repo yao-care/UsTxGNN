@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 
 ## Related News (50)
 
+### [Should Your Mammogram Be Used to Help Detect Heart Disease? - Breast Cancer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFQ4ekdZTzVOY2FxdXA5UkhNYTBLZjVNd1hvTzd5SkxTVHM4a1h4V1N2SWJaQUVWYWNtemZOQURpc0FKeUdnb1dibVgzdDhxRHJkTml0aGVlTkRYZ1BnR2NSd0FiOVQxOG80REFWS2R0LWF2UUowcmJHRkJBdzMtUWUwcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFQ4ekdZTzVOY2FxdXA5UkhNYTBLZjVNd1hvTzd5SkxTVHM4a1h4V1N2SWJaQUVWYWNtemZOQURpc0FKeUdnb1dibVgzdDhxRHJkTml0aGVlTkRYZ1BnR2NSd0FiOVQxOG80REFWS2R0LWF2UUowcmJHRkJBdzMtUWUwcw?oc=5)
+
+---
+
+### [Simple breath test could catch America’s deadliest cancer without a painful biopsy - Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13dXRSSzRLeFpicU5KTmkyanpsUkNsdkhVVDlhVFdCSUIyQkRYY3hoSllVTUE5Q01Ob0ZTWjJvRU9mY1J3bENsUFJQNnJpcHEtMEdEWGptTzdVX1RYSzlwVktwY094YVJRWjhnWkJ5Z1NPTTVhc3RXWjY1QXh2Q21QV2laUGFzb0pENUhmSlp0U0ZqbzJoOUx3Y2NFTTNQWHVhMNIBrAFBVV95cUxOVDhoSFVnLVR4SWwzOGtHNkdwb19TczVvbUhOLU93VG5OQW5QNnpWcDFoQjlrVWc1RTdJUFROOUJmUmRnbnh4RE1ETHRQUE5leWt5bFQ2R0VacFdfNmh0RV9ueS1wcjRBeEVFUEhmNmJYUExxazZneXNCSFFXR21VbGxUdmJrWFZTUG5VQ20tSmM3bnIwbFoxdWpzOXVPLU1TMGp5ekdWNk9oQU9f?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13dXRSSzRLeFpicU5KTmkyanpsUkNsdkhVVDlhVFdCSUIyQkRYY3hoSllVTUE5Q01Ob0ZTWjJvRU9mY1J3bENsUFJQNnJpcHEtMEdEWGptTzdVX1RYSzlwVktwY094YVJRWjhnWkJ5Z1NPTTVhc3RXWjY1QXh2Q21QV2laUGFzb0pENUhmSlp0U0ZqbzJoOUx3Y2NFTTNQWHVhMNIBrAFBVV95cUxOVDhoSFVnLVR4SWwzOGtHNkdwb19TczVvbUhOLU93VG5OQW5QNnpWcDFoQjlrVWc1RTdJUFROOUJmUmRnbnh4RE1ETHRQUE5leWt5bFQ2R0VacFdfNmh0RV9ueS1wcjRBeEVFUEhmNmJYUExxazZneXNCSFFXR21VbGxUdmJrWFZTUG5VQ20tSmM3bnIwbFoxdWpzOXVPLU1TMGp5ekdWNk9oQU9f?oc=5)
+
+---
+
 ### [Ontario cancer patients seek to appeal court ruling on out-of-country treatment funding](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkUyeHkzVmNLQ3ZIME5nTmpmb3V0cW1SbEVocDJCWk5wMmdSY0ZFTjZ5V0NLTmZERll5UVd6cGl5RGNjVnRRalY3UmZjTXlYMUlhbVdobVlRME55eVRjWERqR0d3UkVtYURCSUdrZXFIaWt6MFAyUjJFM00tTlJsdWtuWWRzODJGVUhsQnVZSTllYW9jbzdqSTRhanhlcEtBazhLakpFRmVFbzhmSFZPUmhSOWpjcHk2TGF5dmZSN3ZTX0Q5Sm5XckJxcmlWRlgxT2RGWjYwTko?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -45,6 +65,36 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [ElliotLakeToday.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkUyeHkzVmNLQ3ZIME5nTmpmb3V0cW1SbEVocDJCWk5wMmdSY0ZFTjZ5V0NLTmZERll5UVd6cGl5RGNjVnRRalY3UmZjTXlYMUlhbVdobVlRME55eVRjWERqR0d3UkVtYURCSUdrZXFIaWt6MFAyUjJFM00tTlJsdWtuWWRzODJGVUhsQnVZSTllYW9jbzdqSTRhanhlcEtBazhLakpFRmVFbzhmSFZPUmhSOWpjcHk2TGF5dmZSN3ZTX0Q5Sm5XckJxcmlWRlgxT2RGWjYwTko?oc=5)
+
+---
+
+### [Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug - Good News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWs5cmZ0OFBIS201el93UmJpeWxwOVE2UUFwTHl6ekJ1OG53Y0R5WmFuUXY4UUNIMTBQZDhSMmFHVkJ3WHFReDAzemNpSWd6alFFeVJuU2tpSUF3VThLSUdsUld4YmxQUjlXX2xmdWk5OVpBMmpjN1NPOUdrTE8xTzd6ZzJTOUluWmhta1p4R1BwV0R1X0xoTko2czVaNUphZ1BJaEFyOG4wcnd2Q1FqTGln?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Good News Network](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWs5cmZ0OFBIS201el93UmJpeWxwOVE2UUFwTHl6ekJ1OG53Y0R5WmFuUXY4UUNIMTBQZDhSMmFHVkJ3WHFReDAzemNpSWd6alFFeVJuU2tpSUF3VThLSUdsUld4YmxQUjlXX2xmdWk5OVpBMmpjN1NPOUdrTE8xTzd6ZzJTOUluWmhta1p4R1BwV0R1X0xoTko2czVaNUphZ1BJaEFyOG4wcnd2Q1FqTGln?oc=5)
+
+---
+
+### [New blood test may detect deadly cancer in its earliest stages, researchers say - LiveNOW from FOX](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5)
+
+---
+
+### [AI detects all 13 kidney cancers in screening trial - Fox News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3JwNTFwd3JpaGdVcFBaU1MtYkg5Y0g3c3lKN3lCbndTbS1tcHRxeU01QS1faHVDMTF3Q01wTERGZlhTbTYxTU1za0ExcFNYQlY1a0FUYzFDUXU1RFZOZlc4a2FRZlFER1NhM1lRN0p5THNZNURDRVFUaUZ1NjR0bG5GQdIBiAFBVV95cUxNd2dNWDZGWktuZGlKckJYR2hRNjdCTXJfUkhYMFRkdEg0cGlEVThfdGctUllxSnpMUllWZUJXTjluYndBSl92enVZN25DblM3aWtXTTlpZTdiSWpYd3NYdVIyMHdoV1ROUmNNQktDdXdJVXNGS2JuV2ZUUDY3N3VGbTRaQlRLdDZI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3JwNTFwd3JpaGdVcFBaU1MtYkg5Y0g3c3lKN3lCbndTbS1tcHRxeU01QS1faHVDMTF3Q01wTERGZlhTbTYxTU1za0ExcFNYQlY1a0FUYzFDUXU1RFZOZlc4a2FRZlFER1NhM1lRN0p5THNZNURDRVFUaUZ1NjR0bG5GQdIBiAFBVV95cUxNd2dNWDZGWktuZGlKckJYR2hRNjdCTXJfUkhYMFRkdEg0cGlEVThfdGctUllxSnpMUllWZUJXTjluYndBSl92enVZN25DblM3aWtXTTlpZTdiSWpYd3NYdVIyMHdoV1ROUmNNQktDdXdJVXNGS2JuV2ZUUDY3N3VGbTRaQlRLdDZI?oc=5)
 
 ---
 
@@ -485,56 +535,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWdUMjV
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXpPUlRSOVFMLXhjaGJBMlQ4dHdhdTRqUFpJMVZ2WTJIRVpUN2VMTlNVcjBSMGxPZUtQRGtfUTljWUk5aUs4RDRpRnlkalktS1RXSlB3ZDItVDFrVTRYSWZJNmxuYURYbEZlZmd1Znl0VGRISGU3RmFhR0phUVlIQ1FDcTUtdHRjVGg5NEJQSWhicWxK?oc=5)
-
----
-
-### [Top 3 Zanubrutinib Poster Takeaways in Lymphoma From ASH 2026](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLW9KQTBSdjB1TS1LcGt6SFNfTmFwM0Vyd1J6Yll2ZWpEMElXRXpXLTRsczVGa2VjVXZIcFk3VF9Qd2p2eW9rRFBfWEdJa081RWZtOWtrWXRYMklGZDY3bEw0UUtYSDUtNTBZQ1dhczRPZ0tPZFRRRmxnbGV1VzJ3dmc3TkNxT05wbjl2aW1KbWI3NVVYTWtlMmpqUjA?oc=5)
-
-2026-12-13 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLW9KQTBSdjB1TS1LcGt6SFNfTmFwM0Vyd1J6Yll2ZWpEMElXRXpXLTRsczVGa2VjVXZIcFk3VF9Qd2p2eW9rRFBfWEdJa081RWZtOWtrWXRYMklGZDY3bEw0UUtYSDUtNTBZQ1dhczRPZ0tPZFRRRmxnbGV1VzJ3dmc3TkNxT05wbjl2aW1KbWI3NVVYTWtlMmpqUjA?oc=5)
-
----
-
-### [From Iloilo to Phoenix: Tabuena showcases rare cancer case - Daily Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2E4NExtdFpsTDh1NWliVEo4QUNPRXJFajc4b2VwbEZtelFxb01jSFhfeDdDTUl1TE82NGZscGY2eV9QeGhaNVN5U2M5VnNGSjdCdGF0enRiNW5RT2pNbXhiSjNoQ3BFR2g3QUJoXzNpWnhxRGYxRlZrOFB3VHd1c1p3R0JENEVjMVhYMkZIdXYwN3lHUjFnaWpVYw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Daily Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2E4NExtdFpsTDh1NWliVEo4QUNPRXJFajc4b2VwbEZtelFxb01jSFhfeDdDTUl1TE82NGZscGY2eV9QeGhaNVN5U2M5VnNGSjdCdGF0enRiNW5RT2pNbXhiSjNoQ3BFR2g3QUJoXzNpWnhxRGYxRlZrOFB3VHd1c1p3R0JENEVjMVhYMkZIdXYwN3lHUjFnaWpVYw?oc=5)
-
----
-
-### [Zanubrutinib Plus Rituximab Cuts Progression or Death Risk 43% in Mantle Cell Lymphoma Trial](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDEtdHIzNkk3VkZ1ZGRSa1JXYlBEdGo0TWt1cDdvVzFEemhIRWRpMldJVDZUT1VvSnVsaWpFV1QzV2hFMVVSMmRyTE9LSEp3VEJGX2JFbGxuaHp2X2VyRkdvYUZzOEUwLXZSSlEzajJRVmtsVHVCQXJiczZIMFJtVmc5bFY1S0FOQTRSbWVYQ0tsdw?oc=5)
-
-2026-12-13 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDEtdHIzNkk3VkZ1ZGRSa1JXYlBEdGo0TWt1cDdvVzFEemhIRWRpMldJVDZUT1VvSnVsaWpFV1QzV2hFMVVSMmRyTE9LSEp3VEJGX2JFbGxuaHp2X2VyRkdvYUZzOEUwLXZSSlEzajJRVmtsVHVCQXJiczZIMFJtVmc5bFY1S0FOQTRSbWVYQ0tsdw?oc=5)
-
----
-
-### [Chemo-Free Regimen Touted as 'New Global Standard' in Mantle Cell Lymphoma - MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkNQR0hQalAzR1ZSeWZGR080V3Fnb2tNUXhGaFkwdGMteE1adGl6TTZXcHNvQ3VPcVdRSkpHeklRTl9DUkVlWVJzWmZSQW82UWN0RXNhckxsNEJYX0JodWdxeEViNG1QOVlBMV9FV1o4OGs?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkNQR0hQalAzR1ZSeWZGR080V3Fnb2tNUXhGaFkwdGMteE1adGl6TTZXcHNvQ3VPcVdRSkpHeklRTl9DUkVlWVJzWmZSQW82UWN0RXNhckxsNEJYX0JodWdxeEViNG1QOVlBMV9FV1o4OGs?oc=5)
-
----
-
-### [Legend Biotech Presents Expanded LB2501 Data at ASH 2026 Showing Early Clinical Activity of CD19/CD20 Dual-Targeting In Vivo CAR-T in Relapsed or Refractory B-Cell Non-Hodgkin Lymphoma - The Manila Times](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNMV9KZU1GSWFOYzhod0NCZ21zalZvUGJfSnBjYW51TlN6S1lrZmd2cXI2MDItV0w2ZTFKbXZKZjZnZTZBakZ2NmdKOTd0NF9UdlFTTjNsUVdJSDNoNVZlcmVrd0sya2NYWnJYVW9XQ2Z3eklhV1EzbEM5TFJxLXpTZmtpY3J0Y3JQT0ZaWXQ4MGRPS0JqNFB2SEVJdmVHeEdraUctZ2FaXzI3UURkOHJRZEZpczYyVjlBNDBfS0lxeG5HMmpCcS1xSHU0NkZCcGpNNUE0eWhpXzJGeWx1WFREMWtWQVk4cjBqbkpzWWpWbkhDMGRWdW5fclVRV01JRWgxN3U1YTRPbmNXRk8tSFhsNHpySUh3RWtobHIxQ3cwSzduY2dwOHdFeVBIcldHUWI5NVdxdWFuUXFiTkZGNUpjc3p6V3NMTTk3bWxxSGUxNjlLSmg4c3FjLXUwTUNnZEdUZUllZHc4MlN1Q1dkV2g0NW90WdIB-AJBVV95cUxPXzJ5Z2drZWt1Sl91R093aXVWRDl4X1BqRVd6by1rdHdaUWRXanl5RmxxamFRb29NN3lWYlVoUzhMN0gzMzVGWENEcVJuVTBvQ1FtbDc3ZFBVMUgyRmNjdFJkRkFaRUFkRDlaamdKWVBDS2t4NXVabHcxVHBRSHJ3dmlBTE13dTlxSE1QNDE0X2xfRFJRWWM5SUI0UTdYMFlQbDhFd3NGV3VJWi1JLWhKOWJYMVdfU3ZBWUJpQlNZVzBZSXJPS0Izb0VsQnQwRWE0Q2pQZHZzMHU1M0RBVzM0N3JJb0VUWUNsdmY4RGdkZm5lV2hiZjlsYjdCN3cyYmE5d1VKMUUzT2ZzSHBwXzJRbmxHcmRFREw3d285NW1KU0xYUGlHcFV2UmxIdnA2M0hqdkNHRXlNRmt0TnNqUDRKWGZvMXk2R0R3ZFdJdkRILTg1dmFNTm1SZ3cweTZueHI2M3FmOVZ0dm95SllrUUo4Zzl3Qk1la2Za?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNMV9KZU1GSWFOYzhod0NCZ21zalZvUGJfSnBjYW51TlN6S1lrZmd2cXI2MDItV0w2ZTFKbXZKZjZnZTZBakZ2NmdKOTd0NF9UdlFTTjNsUVdJSDNoNVZlcmVrd0sya2NYWnJYVW9XQ2Z3eklhV1EzbEM5TFJxLXpTZmtpY3J0Y3JQT0ZaWXQ4MGRPS0JqNFB2SEVJdmVHeEdraUctZ2FaXzI3UURkOHJRZEZpczYyVjlBNDBfS0lxeG5HMmpCcS1xSHU0NkZCcGpNNUE0eWhpXzJGeWx1WFREMWtWQVk4cjBqbkpzWWpWbkhDMGRWdW5fclVRV01JRWgxN3U1YTRPbmNXRk8tSFhsNHpySUh3RWtobHIxQ3cwSzduY2dwOHdFeVBIcldHUWI5NVdxdWFuUXFiTkZGNUpjc3p6V3NMTTk3bWxxSGUxNjlLSmg4c3FjLXUwTUNnZEdUZUllZHc4MlN1Q1dkV2g0NW90WdIB-AJBVV95cUxPXzJ5Z2drZWt1Sl91R093aXVWRDl4X1BqRVd6by1rdHdaUWRXanl5RmxxamFRb29NN3lWYlVoUzhMN0gzMzVGWENEcVJuVTBvQ1FtbDc3ZFBVMUgyRmNjdFJkRkFaRUFkRDlaamdKWVBDS2t4NXVabHcxVHBRSHJ3dmlBTE13dTlxSE1QNDE0X2xfRFJRWWM5SUI0UTdYMFlQbDhFd3NGV3VJWi1JLWhKOWJYMVdfU3ZBWUJpQlNZVzBZSXJPS0Izb0VsQnQwRWE0Q2pQZHZzMHU1M0RBVzM0N3JJb0VUWUNsdmY4RGdkZm5lV2hiZjlsYjdCN3cyYmE5d1VKMUUzT2ZzSHBwXzJRbmxHcmRFREw3d285NW1KU0xYUGlHcFV2UmxIdnA2M0hqdkNHRXlNRmt0TnNqUDRKWGZvMXk2R0R3ZFdJdkRILTg1dmFNTm1SZ3cweTZueHI2M3FmOVZ0dm95SllrUUo4Zzl3Qk1la2Za?oc=5)
 
 ---
 

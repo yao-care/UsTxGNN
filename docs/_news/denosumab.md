@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Teva Launches Two Interchangeable Denosumab Biosimilars in the U.S., Expanding Its Global Biosimilars Portfolio - Quiver Quantitative](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUWd5cDI4TmljV3BrM3RxRENzamdmR2tCZjQ1MHZNRFJUSXQwdDg0UmZNbXhCeXZmTnAwX2lCV3FRZTVmUmEySGVPMjVPRUEtSjlqaEFFWDNRbVRSOHctd25VdlI0X0Y2bnZjeFNTWXhQQjViMW5xTks3cmg2V3ViZFdVeE5DX3dQNlRNT1dObnB3VnA1QTR4SW1qdy04NkRrd3hKZW5lVVItOUoxUW1PV0hjOW02WElraTByQ3Vob2ZPRzZKSVRrU051LTVWbUttdzhFTlJXRVVXTWZydjJj?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Denosumab</span>
+
+<span class="news-basis">Link: “denosumab” → the news mentions this drug</span>
+
+Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUWd5cDI4TmljV3BrM3RxRENzamdmR2tCZjQ1MHZNRFJUSXQwdDg0UmZNbXhCeXZmTnAwX2lCV3FRZTVmUmEySGVPMjVPRUEtSjlqaEFFWDNRbVRSOHctd25VdlI0X0Y2bnZjeFNTWXhQQjViMW5xTks3cmg2V3ViZFdVeE5DX3dQNlRNT1dObnB3VnA1QTR4SW1qdy04NkRrd3hKZW5lVVItOUoxUW1PV0hjOW02WElraTByQ3Vob2ZPRzZKSVRrU051LTVWbUttdzhFTlJXRVVXTWZydjJj?oc=5)
+
+---
 
 ### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
 

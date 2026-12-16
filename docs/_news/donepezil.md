@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cognitive decline</span>
+
+<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+---
+
 ### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
 
 2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
@@ -529,16 +539,6 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckJKVF9f
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzJyNzV4MEdjNkpxbWoxY2VSU3FOMmNCYjB5THppVDFpeFpFNGgtZUtxSDJlUUp4RDJoOENaOC1kMGhlU3AtTnh0WUxpOHNtQXNHckZrMlMydGpSMElGN1J4U3BKdHZ2amQwQ3dxcEVFX1RFeV9OMWc0ckRpYjlDS3dJTHNScGJsSDdsOUJZZ0YtZFhMd0xCVTFGV19jbk0zb2RxOGowbklVcGFYYWZWVE00cw?oc=5)
-
----
-
-### [Man with Alzheimer’s disappeared. He was found 100 miles away playing a piano](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEVsNzM3bGY2Z2NxLWNCS3pSaTM0Rld3WG9QMFZnWE9FcWNHV0xMUldmNmJvT1JSTWxoNEVhRGsyeGJtSXlxWkp3R01pODZvcWhvQXc3YTlzWm1QTlZuWjA3RTZqTElOX1NsbWJ5cE1qN3lWYV9CZWFTRExXd25CMlVpX3JrSGVBNnU0Z3JqWHpwejViNkhiTVRPdkNkYVF2b0hoczlCWW4wa2l4QXZXOE1XTWFhajBzNHF30gHPAUFVX3lxTFBxRG1zWVVSWVpFb2RGLU1zZ0tFQWdkdjRUZmpKQkJQU3B3dEowb0lFNkVTa1V2cTZZeU5KRUpYakZ6WHhrWmRxME5QNTFJR1ZwZ3pZczdVT1MyR25lZDR1YlJXNkJTV1pEOUktb1FKYXQzaThJYTZsdzdLTFRnS0FiMVdUQi1wbG1aaGJZNHRIb2U5bWJHS0V6WXZrNXBac1p1YlliZDJEalFpakRoLWV5eTk5VkF3ZEYtdWViQWc5bmNUUnZ0akd6dXg2NHduRQ?oc=5)
-
-2026-11-28 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEVsNzM3bGY2Z2NxLWNCS3pSaTM0Rld3WG9QMFZnWE9FcWNHV0xMUldmNmJvT1JSTWxoNEVhRGsyeGJtSXlxWkp3R01pODZvcWhvQXc3YTlzWm1QTlZuWjA3RTZqTElOX1NsbWJ5cE1qN3lWYV9CZWFTRExXd25CMlVpX3JrSGVBNnU0Z3JqWHpwejViNkhiTVRPdkNkYVF2b0hoczlCWW4wa2l4QXZXOE1XTWFhajBzNHF30gHPAUFVX3lxTFBxRG1zWVVSWVpFb2RGLU1zZ0tFQWdkdjRUZmpKQkJQU3B3dEowb0lFNkVTa1V2cTZZeU5KRUpYakZ6WHhrWmRxME5QNTFJR1ZwZ3pZczdVT1MyR25lZDR1YlJXNkJTV1pEOUktb1FKYXQzaThJYTZsdzdLTFRnS0FiMVdUQi1wbG1aaGJZNHRIb2U5bWJHS0V6WXZrNXBac1p1YlliZDJEalFpakRoLWV5eTk5VkF3ZEYtdWViQWc5bmNUUnZ0akd6dXg2NHduRQ?oc=5)
 
 ---
 

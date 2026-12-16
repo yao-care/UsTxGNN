@@ -3,9 +3,9 @@ layout: default
 title: "gaucher disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gaucher disease. 4 articles, 3 related drugs."
+description: "Health news about gaucher disease. 6 articles, 3 related drugs."
 permalink: /news/gaucher-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # gaucher disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about gaucher disease?">
-<strong>gaucher disease</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>gaucher disease</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “gaucher disease” and
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Gaucher Disease Drugs Market to Witness Steady Growth at 2.7% CAGR Through 2035 - Market.us Media](https://news.google.com/rss/articles/CBMiakFVX3lxTE54TkZGNlRMZ2drSlhDeDVTNGpKQ1V4LW1uMkNKdDFab2hyX3JORVJXeTBDcXdLTkg5T0FzTzhOVjBnQ0FTMWF3UFlJaGZhb2VYTXdTZ0xJZEd5a2p3SV95Y2VvWEdSYXlMQ1E?oc=5)
+
+2026-12-15
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMiakFVX3lxTE54TkZGNlRMZ2drSlhDeDVTNGpKQ1V4LW1uMkNKdDFab2hyX3JORVJXeTBDcXdLTkg5T0FzTzhOVjBnQ0FTMWF3UFlJaGZhb2VYTXdTZ0xJZEd5a2p3SV95Y2VvWEdSYXlMQ1E?oc=5)
+
+---
+
+### [Gaucher brings distinct health problems by type, 20-year study finds - Gaucher Disease News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZ6b2dPRDJ5dXpnR2lKU0ZEQ2hienFyRE0xWU15Sy1LVmtjeTNGSWZ6RmhpQ2RqYzBTNWUwUG5yeE1hWGdTWjdMcXlaYy0wdUhfNVB0dkgwY1d2N3FwOHpRbklmOFk5Y2UybnRTd0JSenUtRUJIUV83NHhSSjI4QUhfWFk1Q0wwVXdJcWxncnVPVUhacFdtS3lfV19zRTBZWGdEQ2xESnE?oc=5)
+
+2026-12-14
+
+Source: [Gaucher Disease News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZ6b2dPRDJ5dXpnR2lKU0ZEQ2hienFyRE0xWU15Sy1LVmtjeTNGSWZ6RmhpQ2RqYzBTNWUwUG5yeE1hWGdTWjdMcXlaYy0wdUhfNVB0dkgwY1d2N3FwOHpRbklmOFk5Y2UybnRTd0JSenUtRUJIUV83NHhSSjI4QUhfWFk1Q0wwVXdJcWxncnVPVUhacFdtS3lfV19zRTBZWGdEQ2xESnE?oc=5)
+
+---
 
 ### [Venglustat Approval Reframes Treatment Goals in Gaucher Disease Type 3](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlV5YVR5S2ltM1lBQ1VCT29GUmxkZFdJLWJTaUFPaWp6UWZibXFEZkpMMDdHaDdOOXZCbzRsbTk4Ui1lb2lfajY0N3V0RktXX1ZTa3kyTjRnUVZSVTRaTVBIVnJCTUthLUZtZm1uNmJkTzgzT1FEZENldk56NUJ3YnJRV3lhcnZVOTBqbnhQUkNLdHBQc3RFSEZUdXZUMXE1ZG9KVA?oc=5)
 

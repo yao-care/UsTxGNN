@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Showing patients their glaucoma progression over time - Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmszV1RNeVJlQWc3bGtySkt6UWEwQnBPeUdzdzFKbWZmd3V0REZmZEx3SmtzNU44VW16Y3dWMDVNMm1oZFctQTVFamlKY1h4djJneGFiVWJMMFhWclhJMzhlZU1qSnpVbzI1NURpNzU4RGxmcXkzTmZTQno5akN4eHpEb2p4U1AxbWFKVTJR?oc=5)
+
+---
+
+### [Large-scale genetics integrated with fine-mapping and single-cell analyses prioritizes effector genes and cellular contexts underlying glaucoma risk](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaMFVBTGczQTFuV1l1bjBEcTVzaFZDSkd0RGxCVWhtbjRMSDBzMTBaaHFHR0ttZm5MUkJNb3pNNVFCY080bzBXRUhxd0FIcFhobm0zSF9tTWJCR1Y1bmpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaMFVBTGczQTFuV1l1bjBEcTVzaFZDSkd0RGxCVWhtbjRMSDBzMTBaaHFHR0ttZm5MUkJNb3pNNVFCY080bzBXRUhxd0FIcFhobm0zSF9tTWJCR1Y1bmpB?oc=5)
+
+---
+
+### [Glaucoma clinic trials self-administered vision tests - Association of Optometrists (AOP)](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWW44REh1eDdiNHU5cmRfZXFXQ3ljNWVlbEd2Yl9UMXpTVXJKd2dYU0syRnpLVDcwOHhscGpGazQ2b1I1b08ycUpQYkMzMHNRV01oa2hVTmZsLW96eHIzMWVZcFBqNmNfdzlMNjhySHpDRkFHQm4yb1poSVlrV0p0Y1FWZ19icUEwUGRGa21jbGIwSGVIRmZFSU5R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Association of Optometrists (AOP)](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWW44REh1eDdiNHU5cmRfZXFXQ3ljNWVlbEd2Yl9UMXpTVXJKd2dYU0syRnpLVDcwOHhscGpGazQ2b1I1b08ycUpQYkMzMHNRV01oa2hVTmZsLW96eHIzMWVZcFBqNmNfdzlMNjhySHpDRkFHQm4yb1poSVlrV0p0Y1FWZ19icUEwUGRGa21jbGIwSGVIRmZFSU5R?oc=5)
+
+---
+
+### [Glaucoma Pipeline Drugs Insights, Clinical Trials Assessment,](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkNFaVRhdWhSYjNDSHF5aTBQWjFBUGdZQTNhVGU1d2t2eFVWdGRZd3psN0xZaXZtT0xRQUxacy1jX2JaaEIxcUdPVG1fZHZ3TlpsRHk2UE5lUVdRNGVaYTQzdHFXLXFKN3U1QXJlYlJsMU5uWWFCd0o3WFhwS2M4ODZLTkdLdGFxWjNQTFRQN1UySFcwU1pGT3RoOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkNFaVRhdWhSYjNDSHF5aTBQWjFBUGdZQTNhVGU1d2t2eFVWdGRZd3psN0xZaXZtT0xRQUxacy1jX2JaaEIxcUdPVG1fZHZ3TlpsRHk2UE5lUVdRNGVaYTQzdHFXLXFKN3U1QXJlYlJsMU5uWWFCd0o3WFhwS2M4ODZLTkdLdGFxWjNQTFRQN1UySFcwU1pGT3RoOA?oc=5)
+
+---
+
+### [Glaucoma Research Foundation to Present Its Highest Honor to Pioneering Glaucoma Researcher David J. Calkins, PhD | Newswise](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmNsOHFOT0tqT1ZFemx5a1hYT1FycXhJbEZQc2Y1Q2FodFFBVXFwMlFaWnd2ZHh4c2EweTM4c2dPcEswZG9ZdHYySFJ6WnRHcVdQRk9QSkpwTGp3TUZQZ3h4ekwydW1iSC1BTi1SRnlrR0VUdVpybTFfMEd4OGoxTzlZeEJ1STcxX1c2RXViNGNNWlAxQ29zTF9YWmJBZlY3d2E2eXh6V3c0UU9aU05lSWN4WHFUaGJ6U1VwT0VPZGRMaXNDU1IxRW5xSW9VMzhhUVVmbEJHSzludERmbXfSAd4BQVVfeXFMUGZjbDhxTk9Lak9WRXpseWtYWE9RcnF4SWxGUHNmNUNhaHRRQVVxcDJRWlp3dmR4eHNhMHkzOHNnT3BLMGRvWXR2MkhSelp0R3FXUEZPUEpKcExqd01GUGd4eHpMMnVtYkgtQU4tUkZ5a0dFVHVacm0xXzBHeDhqMU85WXhCdUk3MV9XNkV1YjRjTVpQMUNvc0xfWFpiQWZWN3dhNnl4eld3NFFPWlNOZUljeFhxVGhielNVcE9FT2RkTGlzQ1NSMUVucUlvVTM4YVFVZmxCR0s5bnREZm13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmNsOHFOT0tqT1ZFemx5a1hYT1FycXhJbEZQc2Y1Q2FodFFBVXFwMlFaWnd2ZHh4c2EweTM4c2dPcEswZG9ZdHYySFJ6WnRHcVdQRk9QSkpwTGp3TUZQZ3h4ekwydW1iSC1BTi1SRnlrR0VUdVpybTFfMEd4OGoxTzlZeEJ1STcxX1c2RXViNGNNWlAxQ29zTF9YWmJBZlY3d2E2eXh6V3c0UU9aU05lSWN4WHFUaGJ6U1VwT0VPZGRMaXNDU1IxRW5xSW9VMzhhUVVmbEJHSzludERmbXfSAd4BQVVfeXFMUGZjbDhxTk9Lak9WRXpseWtYWE9RcnF4SWxGUHNmNUNhaHRRQVVxcDJRWlp3dmR4eHNhMHkzOHNnT3BLMGRvWXR2MkhSelp0R3FXUEZPUEpKcExqd01GUGd4eHpMMnVtYkgtQU4tUkZ5a0dFVHVacm0xXzBHeDhqMU85WXhCdUk3MV9XNkV1YjRjTVpQMUNvc0xfWFpiQWZWN3dhNnl4eld3NFFPWlNOZUljeFhxVGhielNVcE9FT2RkTGlzQ1NSMUVucUlvVTM4YVFVZmxCR0s5bnREZm13?oc=5)
+
+---
 
 ### [Natural food dyes linked to higher blood pressure risk, study finds - The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
 
@@ -491,26 +541,6 @@ Source: [Newser](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGhvV0FpQW
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRkdUN3NLdndWakw1d2xWUkp5dnJFZjZHWHN0NlVUUHliNWk1ZEQwZmY4LUltRXhwTlotUHJoOGVTMFJGZm9tQzVUTDZpcEZnYVdWQ2s1YkpjNS1xZ1M2aG5PWEp1QkRIWC1QeTBjS3dkUjZCdFAwOTc2N213WkluYVdOSHFNZlZMejA1bTV6YzlyaFBDNXZF?oc=5)
-
----
-
-### [The Best Nutrient for Lowering Blood Pressure, According to a Cardiologist](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qNnNTYVdFUjFSMWRMbXFObmZKcVBTblUzQzF6cW40YXQyT2pSdW5lVENUcDZNUGdtUzJ1REgwbGNta0tFZG9nMjRHQ1NEUmNlQ3JUVzhPbVRyeWk2ZGtBN1Jibmo2T1BTMzhaWVc0Zm02REZm?oc=5)
-
-2026-11-17 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qNnNTYVdFUjFSMWRMbXFObmZKcVBTblUzQzF6cW40YXQyT2pSdW5lVENUcDZNUGdtUzJ1REgwbGNta0tFZG9nMjRHQ1NEUmNlQ3JUVzhPbVRyeWk2ZGtBN1Jibmo2T1BTMzhaWVc0Zm02REZm?oc=5)
-
----
-
-### [5 Supplements To Avoid if You Have High Blood Pressure](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcVh6Y3kycnlfMjVKOUtKX3ZkVVRkejU3czJkUUxhMDBJcVBXemZqbkhTdzZLdGRMN2tWV3Nyb21GWkdvcnBEeGx2d2JqcXpPd2NLdmZrZXdrUXFWSFpVRDhQYXpVSm9QWnhWYlJzV1lpeWdyZVd4QmpTREc?oc=5)
-
-2026-11-17 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcVh6Y3kycnlfMjVKOUtKX3ZkVVRkejU3czJkUUxhMDBJcVBXemZqbkhTdzZLdGRMN2tWV3Nyb21GWkdvcnBEeGx2d2JqcXpPd2NLdmZrZXdrUXFWSFpVRDhQYXpVSm9QWnhWYlJzV1lpeWdyZVd4QmpTREc?oc=5)
 
 ---
 

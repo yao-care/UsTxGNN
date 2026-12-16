@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 1 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 2 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Queensland Champs, Day 2, FINALS: Mollie O’Callaghan Fires Off a 1:54.22 To Lead An All-St Peters 200m Freestyle Podium; Kaylee McKeown Impressive Backstroke Return - Swimming World](https://news.google.com/rss/articles/CBMiswJBVV95cUxQNVlGcGpkemw2Wk5GRV9TMHJBRWU2X2pwQ2VrazVSTjZjNUtORlV3LTZzZEhJRjlWMlVfcFFycjgyQUZyQkU3cXctTlozVkhHQ2VORmZjbHJWZ2xhUUlPMzQxRWhBMk5MVVpKVTV3UVB5eV9RcktGYzJURFE3aHUwc194cmpqWFo5MFFOVXdIZGowVkd5SXdqRFpEdXZ1eUNITms3VnNlNktacy1SOHFTUW1ScjlOaFQ3VnAwejJRbmxRN2NSRkZEUF9uTGkzWEhReWRqRWtkYWZCN3RONG5xV0hoZUpFLUpObVRKaXhxUi1reDdzbko1cnZfX1MzT1RKSS1UOVhNc0pEdVl6XzkybTBGR20xcjVuNGd0aXhhWkp0TnBHRUMwVXNmTExTcjRLVm9j?oc=5)
+
+2026-12-13
+
+Source: [Swimming World](https://news.google.com/rss/articles/CBMiswJBVV95cUxQNVlGcGpkemw2Wk5GRV9TMHJBRWU2X2pwQ2VrazVSTjZjNUtORlV3LTZzZEhJRjlWMlVfcFFycjgyQUZyQkU3cXctTlozVkhHQ2VORmZjbHJWZ2xhUUlPMzQxRWhBMk5MVVpKVTV3UVB5eV9RcktGYzJURFE3aHUwc194cmpqWFo5MFFOVXdIZGowVkd5SXdqRFpEdXZ1eUNITms3VnNlNktacy1SOHFTUW1ScjlOaFQ3VnAwejJRbmxRN2NSRkZEUF9uTGkzWEhReWRqRWtkYWZCN3RONG5xV0hoZUpFLUpObVRKaXhxUi1reDdzbko1cnZfX1MzT1RKSS1UOVhNc0pEdVl6XzkybTBGR20xcjVuNGd0aXhhWkp0TnBHRUMwVXNmTExTcjRLVm9j?oc=5)
+
+---
 
 ### [Michigan fires football coach Kyle Whittingham after one season](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
 

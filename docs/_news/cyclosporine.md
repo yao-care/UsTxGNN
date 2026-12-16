@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [‘I was praying with the fear of dying’: Penélope Cruz recalls brain aneurysm scare just an hour before filming La Bola Negra dance scene](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT2hHX0trSk1nSlluQTUxWl9PbTVzcFh6Z2VFUzRlSzRLbERqcmx3bG11dUdMNXdjQnpHV3JROVpJQ2hHbjhmRGh1cUliSlVYZ2pVOVJ0V2RZNmV6VWJVZURtaDNIdjhWVEhQWm1xdUc0TjJfeTBTZHZicGJ3b19WbkZMUHBRTWx4alVZNXhOVl9KOVNvbVBIcHdFQy1lVkt6WDNUa0tNakpzN3M3SG1sTml1bmpUa2VXOS1WZzVGa1h4bmo5VmVNelpZWFFQYlV1TGNTRWkzN1gwcDZhUklnQ2Nrb1NUSXBNZWJBQTA5aGxWXy05NjRZeVQxcmFMSEFPMG1nVHRxN0F3VjZyUm1mOU03Y1BzZFdVOE9fc2dEVHBoZFRWZ28wd9IBtgJBVV95cUxOeGZHcmR5WXY1WEs5OV83X01aME5oT1AzWUI1SGNIbWVrZzFtSTVhSjk2YjhjVFpQU3U2Vm9iRl81UmJxZjZjYkZBR1pRTE5saEhqdE9hRTdwRFJrZm15U2FFU3VCTzY4N1NrTXRNS24zTUdoc09oZ2tfa2M0by1Nd1pMNVF6eEVUS19sUDVjVXp3bkhKWnVaVlh0bzgwUGtxMlFJVk1sZERYTFdJQjNuUUJSX1Z0S2MxemVWbjc2UUV3R3FIQVhWajY5cXBZUlk1WnV6QWNDM3dXTUxsYlNENHpRRi1JYlljQW1lNjBUeGJQd2MyaXkyRUdyblZOSTR6VWlLN01lUFpibHpUNkQxam5wTnJzTm4wMTBOU1FVbE9raEMya3FreGNmWmtHSVRRcldUdURn?oc=5)
 
@@ -88,6 +88,16 @@ Source: [Zoom TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1RXZW9qZ
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSDcxRkRsVGFLYU8zaTNpeHNIcERmSTFUSUFXdUUyTW9IR0RKTEpJRlF1UlBCMmY1MlhGWF9YRXQyZTdiWFB2UjlMbXVNYk5IVzBtTVZEX1V0bFdHdlFTb2hmQjRvNzhtcnZCcTB5R2JDYUZJbTU5bTNLcW9HT2Itb0NUWEpDUzI2SXVDd0FFcTNNdUdYV1NFN25mVWFhWU9zME5mZ014UzBuaXpCbWk2aUs5Tnp4VXlGSXdTMDdRcUdvWVpTN1ZOekhnMHUtVWVUVkRnVFU1Q05MQ0o3T2ZDNlBQTFlrZzBWQWlhSHRsaVRFQzRpQ0swSTFNMFY5TVJtMmVZMjVGNnRYNFdGUWJEdEZLV3JCUWpDTzN4MXlzcGdhY3IzOWRQTVE3SVJhMVlWbjFheVZlcF9QWlk?oc=5)
+
+---
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteamine. 8 predicted indications."
 permalink: /news/cysteamine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Cysteamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteamine?">
-<strong>Cysteamine</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Cysteamine</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Cysteamine with the latest h
 <p><a href="{{ '/drugs/cysteamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Gaucher Disease Drugs Market to Witness Steady Growth at 2.7% CAGR Through 2035 - Market.us Media](https://news.google.com/rss/articles/CBMiakFVX3lxTE54TkZGNlRMZ2drSlhDeDVTNGpKQ1V4LW1uMkNKdDFab2hyX3JORVJXeTBDcXdLTkg5T0FzTzhOVjBnQ0FTMWF3UFlJaGZhb2VYTXdTZ0xJZEd5a2p3SV95Y2VvWEdSYXlMQ1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gaucher disease</span>
+
+<span class="news-basis">Link: “gaucher disease” → predicted indication “Gaucher disease” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMiakFVX3lxTE54TkZGNlRMZ2drSlhDeDVTNGpKQ1V4LW1uMkNKdDFab2hyX3JORVJXeTBDcXdLTkg5T0FzTzhOVjBnQ0FTMWF3UFlJaGZhb2VYTXdTZ0xJZEd5a2p3SV95Y2VvWEdSYXlMQ1E?oc=5)
+
+---
+
+### [Gaucher brings distinct health problems by type, 20-year study finds - Gaucher Disease News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZ6b2dPRDJ5dXpnR2lKU0ZEQ2hienFyRE0xWU15Sy1LVmtjeTNGSWZ6RmhpQ2RqYzBTNWUwUG5yeE1hWGdTWjdMcXlaYy0wdUhfNVB0dkgwY1d2N3FwOHpRbklmOFk5Y2UybnRTd0JSenUtRUJIUV83NHhSSjI4QUhfWFk1Q0wwVXdJcWxncnVPVUhacFdtS3lfV19zRTBZWGdEQ2xESnE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">gaucher disease</span>
+
+<span class="news-basis">Link: “gaucher disease” → predicted indication “Gaucher disease” (L5)</span>
+
+Source: [Gaucher Disease News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZ6b2dPRDJ5dXpnR2lKU0ZEQ2hienFyRE0xWU15Sy1LVmtjeTNGSWZ6RmhpQ2RqYzBTNWUwUG5yeE1hWGdTWjdMcXlaYy0wdUhfNVB0dkgwY1d2N3FwOHpRbklmOFk5Y2UybnRTd0JSenUtRUJIUV83NHhSSjI4QUhfWFk1Q0wwVXdJcWxncnVPVUhacFdtS3lfV19zRTBZWGdEQ2xESnE?oc=5)
+
+---
 
 ### [Pancreatic Insufficiency Linked to Severe Edema in One Case](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSW1aYXJKTXlXU3RvZ2t5MllmQS1PUGsxQktuMWNNeXRXTF9Yeldhc1M5THljaDNrcWlxSjNrZk00QUZQLVZHSXItcU9Cd1hzQUM5eWVrM01qSFpSR2p5UUFmRlQ1Y21IM0JiOExmSFF5aGtwWkVoaXd0NG1ZSm9sMjl5SHlwdzRhVWpOZw?oc=5)
 

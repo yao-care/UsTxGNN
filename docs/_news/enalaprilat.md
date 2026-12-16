@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Enalaprilat?">
-<strong>Enalaprilat</strong> currently has <strong>35 news articles</strong>, with 1 predicted indications.
+<strong>Enalaprilat</strong> currently has <strong>41 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 <p><a href="{{ '/drugs/enalaprilat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (41)
+
+### [Nanotechnology Could Help Develop Heart Failure Home Test - Tomorrow's World Today](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmJ4S19wV1pDaWJjSnIyV25WcEpxbTlmSkhpMklpN3RuNU94WmVNOW9lT2N1UC13WVlYRUdFVXFqamdzeHJTa25BMWZhWTlhNC1HLTVmYlNSVnRwYVRtUllSLVhZZkRCMlR3azUxRFVGZkw1Wms2aUFzaTN5b2o4WUxXNE9NX2IzbkhZMmthWE9rOHNDQUlnYUk4MHFaYllMSFdSaXVla3Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Tomorrow's World Today](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmJ4S19wV1pDaWJjSnIyV25WcEpxbTlmSkhpMklpN3RuNU94WmVNOW9lT2N1UC13WVlYRUdFVXFqamdzeHJTa25BMWZhWTlhNC1HLTVmYlNSVnRwYVRtUllSLVhZZkRCMlR3azUxRFVGZkw1Wms2aUFzaTN5b2o4WUxXNE9NX2IzbkhZMmthWE9rOHNDQUlnYUk4MHFaYllMSFdSaXVla3Y?oc=5)
+
+---
+
+### [Scientists develop heart failure test technology with smartphone readout — News-Medical](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVFFEeVhYNm8wdl9TNEF4RVdUdkdyZ0s3TzFEZ2FPNDV1Q0toMDZxcWpsejJudE5nNVpudkx1SnlSRXFfMi1CSnBnVk5hbmZ2LW9CdGd1UW9QbWw2V0ZyUk5PTkxuVGRsSkhIWmFRY25RTGJUNzI3VW5mTVk1Rmt2MUQ1WWNtbE9ZRU9oTmRSQTJYNURKU0t1MDl6OFd3Wlpqc0ZMY3lxd1FUVTdfMmtmcFJxbDN5M1IzV1FKTGR5TVN2dzFKOXU4UXByOEFUZVg1b2U4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVFFEeVhYNm8wdl9TNEF4RVdUdkdyZ0s3TzFEZ2FPNDV1Q0toMDZxcWpsejJudE5nNVpudkx1SnlSRXFfMi1CSnBnVk5hbmZ2LW9CdGd1UW9QbWw2V0ZyUk5PTkxuVGRsSkhIWmFRY25RTGJUNzI3VW5mTVk1Rmt2MUQ1WWNtbE9ZRU9oTmRSQTJYNURKU0t1MDl6OFd3Wlpqc0ZMY3lxd1FUVTdfMmtmcFJxbDN5M1IzV1FKTGR5TVN2dzFKOXU4UXByOEFUZVg1b2U4?oc=5)
+
+---
+
+### [New £3.5m study aims to detect heart failure earlier and keep patients out of hospital - The Diabetes Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb3hXSkNEM0E0WmNOU0JnNlV4bGNpeGFlSzA2QU1nbmQ3X0JlTGFOeUFJNi1seHVMSXpLcXZDRkU3THZlV2hRTm4xN3R3WTA5d1BxOHNGZ2Y4YTF4bGFWZi1EbTRXNmJKZTZJMGRTR1VtbENtZW0tT2t2dFo4MWtoZ1g0NW10amQ5MEU4U3dOcUhqdnhMRWYyZlJNX2dZVm9PdHZhQ2VxZVJ6UktqMUM0NjFFSkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb3hXSkNEM0E0WmNOU0JnNlV4bGNpeGFlSzA2QU1nbmQ3X0JlTGFOeUFJNi1seHVMSXpLcXZDRkU3THZlV2hRTm4xN3R3WTA5d1BxOHNGZ2Y4YTF4bGFWZi1EbTRXNmJKZTZJMGRTR1VtbENtZW0tT2t2dFo4MWtoZ1g0NW10amQ5MEU4U3dOcUhqdnhMRWYyZlJNX2dZVm9PdHZhQ2VxZVJ6UktqMUM0NjFFSkE?oc=5)
+
+---
+
+### [Small Heart Failure Case Series Reports Changes After CCM Implantation](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWFGS1JENlhfWjV6MXZxSjY5c19jZXB0VUlUTGtOTEZSQ0t6MHhiSXo3U25SVGd2cjZsRVlKOXl3MXZ0NkpWTnJKRzRpSFdXSHc0NzAtTm16aDI5SkFSYkFneVVJV3Q3aUhyb2paTWtaSDNpN1QzWXBXb01IbVZnV1huMkllYXI4X3d6RGdPQjJ3VDc0WTdjMUpvYw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWFGS1JENlhfWjV6MXZxSjY5c19jZXB0VUlUTGtOTEZSQ0t6MHhiSXo3U25SVGd2cjZsRVlKOXl3MXZ0NkpWTnJKRzRpSFdXSHc0NzAtTm16aDI5SkFSYkFneVVJV3Q3aUhyb2paTWtaSDNpN1QzWXBXb01IbVZnV1huMkllYXI4X3d6RGdPQjJ3VDc0WTdjMUpvYw?oc=5)
+
+---
+
+### [Reply to Letter: “Beyond ejection fraction: why post-MI heart failure needs AI-driven care” - Via Medica Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTlRsYmVrd3FfcmNoNnhfTmtsSU9tcl9OWl9UZTFnN1laY3hsdEhJZkhxbFZ4WVBfRE1ISDhLQnR4d1hXQjNpWDBQc2RyUUtvV1ZMbW10TmJCWnNEOE1oam45X1p2SzRkNWh0Z09SUXczVmZrV2tJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTlRsYmVrd3FfcmNoNnhfTmtsSU9tcl9OWl9UZTFnN1laY3hsdEhJZkhxbFZ4WVBfRE1ISDhLQnR4d1hXQjNpWDBQc2RyUUtvV1ZMbW10TmJCWnNEOE1oam45X1p2SzRkNWh0Z09SUXczVmZrV2tJ?oc=5)
+
+---
+
+### [Scientists Have Successfully Reversed The Most Common Form of Heart Failure](https://news.google.com/rss/articles/CBMisgFBVV95cUxNekFtWWRyUGs1QUUxRUVIS1F4OWllNkpqc0ZhaUN1RVlLZFlYNDdqZ19IdmJtbWlDT1Joekd1UWQ4TEFTOFVHdnBtbmMzNmI1RTFmc19OdXlSaUxka2lHM29EVVU4d196MmVxQ3A3TVBvSFdUWEZ6Ulh2RmZsRHd3c3dxdUR6VHQtNnRpSldHUmpRTmFpUXdlb2xnU0M3d1NIcV9ndE1DZ29acXhjbnlWV21R?oc=5)
+
+2026-12-15 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMisgFBVV95cUxNekFtWWRyUGs1QUUxRUVIS1F4OWllNkpqc0ZhaUN1RVlLZFlYNDdqZ19IdmJtbWlDT1Joekd1UWQ4TEFTOFVHdnBtbmMzNmI1RTFmc19OdXlSaUxka2lHM29EVVU4d196MmVxQ3A3TVBvSFdUWEZ6Ulh2RmZsRHd3c3dxdUR6VHQtNnRpSldHUmpRTmFpUXdlb2xnU0M3d1NIcV9ndE1DZ29acXhjbnlWV21R?oc=5)
+
+---
 
 ### [Natural food dyes linked to higher blood pressure risk, study finds - The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
 

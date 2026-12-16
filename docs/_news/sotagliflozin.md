@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 
 ## Related News (50)
 
+### [New £3.5m study aims to detect heart failure earlier and keep patients out of hospital - The Diabetes Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb3hXSkNEM0E0WmNOU0JnNlV4bGNpeGFlSzA2QU1nbmQ3X0JlTGFOeUFJNi1seHVMSXpLcXZDRkU3THZlV2hRTm4xN3R3WTA5d1BxOHNGZ2Y4YTF4bGFWZi1EbTRXNmJKZTZJMGRTR1VtbENtZW0tT2t2dFo4MWtoZ1g0NW10amQ5MEU4U3dOcUhqdnhMRWYyZlJNX2dZVm9PdHZhQ2VxZVJ6UktqMUM0NjFFSkE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNb3hXSkNEM0E0WmNOU0JnNlV4bGNpeGFlSzA2QU1nbmQ3X0JlTGFOeUFJNi1seHVMSXpLcXZDRkU3THZlV2hRTm4xN3R3WTA5d1BxOHNGZ2Y4YTF4bGFWZi1EbTRXNmJKZTZJMGRTR1VtbENtZW0tT2t2dFo4MWtoZ1g0NW10amQ5MEU4U3dOcUhqdnhMRWYyZlJNX2dZVm9PdHZhQ2VxZVJ6UktqMUM0NjFFSkE?oc=5)
+
+---
+
+### [Toothache Linked to Poorer Sleep in Chinese Older Adults With Diabetes](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzdhTzNUR29DczFVZC1XZUlYcjg2bGFaNTJDQW80R2hYaUVaYl9IOFpBSkNlSTBvdlVWNlhEUHVCR2pWT1lXaE9JaUxmRFRwVG55TGdNc29ELUVOYVFXN0dWQ2NpRWN5RmlCVkUxWjZKT1RKd0JCbzdaSnFjSURpWFZVcHJJUVg2UFhmOFF1U1B3T1JHamN4LXdpbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzdhTzNUR29DczFVZC1XZUlYcjg2bGFaNTJDQW80R2hYaUVaYl9IOFpBSkNlSTBvdlVWNlhEUHVCR2pWT1lXaE9JaUxmRFRwVG55TGdNc29ELUVOYVFXN0dWQ2NpRWN5RmlCVkUxWjZKT1RKd0JCbzdaSnFjSURpWFZVcHJJUVg2UFhmOFF1U1B3T1JHamN4LXdpbw?oc=5)
+
+---
+
 ### [Eating nuts can help your gut crack weight gain and type 2 diabetes risk - The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">diabetes</span>
@@ -520,26 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxONUtCbGxFOT
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlVfQlpWaExhdTRqWS1fMF8zSE9nclQwY2otZlZUbUZQdWVsWE55UFNuOFktcGpGeWJPN0E3TTF6aTdYc2VnaXlVY2hCSmZGczdjMzJBcXIwVUR0MWNJWGEzenp2U1NGQ3U2dThkZ21tSHBVa1RzV1BiVGVnRkZCVndUVHd5NG1TeHY3cg?oc=5)
-
----
-
-### [Hidden health risk in young adulthood linked to worse memory by age 55: study - New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxObHMzTnhiYVFZQm93YkFmbHF3X1ZHYkxuUDVxSFBpb0ZTQjUxVnVMNnRzYU9SLXlMaTZsS21lMG43SGZnWS01Yl9oYkowVEVMYXlxWGZKcVNHZnY1S2RweFVYQ3pMRWg1WVlYTVhHOGlkaGVnWmpRRHJ3MXBYRW9ZY196anZ3UUJsQl9SclhYazM2c1ptWW15dHk2aXoxM1lvWTNWSg?oc=5)
-
-2026-11-25 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxObHMzTnhiYVFZQm93YkFmbHF3X1ZHYkxuUDVxSFBpb0ZTQjUxVnVMNnRzYU9SLXlMaTZsS21lMG43SGZnWS01Yl9oYkowVEVMYXlxWGZKcVNHZnY1S2RweFVYQ3pMRWg1WVlYTVhHOGlkaGVnWmpRRHJ3MXBYRW9ZY196anZ3UUJsQl9SclhYazM2c1ptWW15dHk2aXoxM1lvWTNWSg?oc=5)
-
----
-
-### [Keeping Weight Off During and After GLP-1 Treatment](https://news.google.com/rss/articles/CBMingFBVV95cUxOODhqVEFuMmdDbV9XSlByUi1yRHNLaUdic1pUcG00bTNkM29qSFFQbVR0M1kyUlI1VjZPLUJmaWQ3cUpnOG0yQUgtLTd0MlRNdGpPWnkwS1V0VzhrSVM4MlVQVjk2TXBoSzJLOTBEYmtYbkFpYTBLN010eWRUaUpLWjRMVDZIZVJoeUxmUWNOV2dPMHBwRGtQVnk1N19sUQ?oc=5)
-
-2026-11-25 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOODhqVEFuMmdDbV9XSlByUi1yRHNLaUdic1pUcG00bTNkM29qSFFQbVR0M1kyUlI1VjZPLUJmaWQ3cUpnOG0yQUgtLTd0MlRNdGpPWnkwS1V0VzhrSVM4MlVQVjk2TXBoSzJLOTBEYmtYbkFpYTBLN010eWRUaUpLWjRMVDZIZVJoeUxmUWNOV2dPMHBwRGtQVnk1N19sUQ?oc=5)
 
 ---
 

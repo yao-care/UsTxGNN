@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 41 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 38 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>41 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>38 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (41)
+## Related News (38)
 
 ### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
 
@@ -335,30 +335,6 @@ Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE85dzVpdDlLaEw2
 2026-11-17
 
 Source: [NEJM](https://news.google.com/rss/articles/CBMie0FVX3lxTFBocWVSNEdNNzUzYXhyRnd5bE1yMHg0ZElKRXNWSlRwRzI3N0tRam1jNWxqMU1GcmpSaXR5V3g3OWZsbVR2UUpRR0lfeFlhQWZIMDVEUkJGdFg2NmE2MGZaMnRjTUd3S1VFX2x2RktGSWNuV1BuLVE3dndEcw?oc=5)
-
----
-
-### [Semaglutide for the Treatment of Obesity in Children 6 to](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNVdueHpvZFZQUnpZSU40c2p0TzNVOFFBTHl4UUJwNXhzTHZERDhhMGlLakp3UE51WFFYYXdFTHlxUkhia1k1djA5YmxZcE9CU0gxMXJKMTQ1SWUyY2FSag?oc=5)
-
-2026-11-16
-
-Source: [NEJM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNVdueHpvZFZQUnpZSU40c2p0TzNVOFFBTHl4UUJwNXhzTHZERDhhMGlLakp3UE51WFFYYXdFTHlxUkhia1k1djA5YmxZcE9CU0gxMXJKMTQ1SWUyY2FSag?oc=5)
-
----
-
-### [Millions of People Could Be Misdiagnosed With Obesity, And Scientists Have Revealed a Fix](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0xZaHJYa2E0S3VGdVdmVVV1Y3BIb1lHUEJqOVZfMXh2ZHRWWFh5Nlcwck1rNUxBSFg4SHU0MWJRWkVvUmV0dE5fWXhVbVkyck5yckwwT3Z2U0RyT3NvWVpjelBzOU80R21IeUlmeWtiSERzRDhDYzNncXZIeGpPUzFCdk1jNk5uT25hZmlHNzJJeE16TjlEWC1sTWVVMmFRaDlaZ1lqT2EtRndLRm53S2VjY2c1SnNE?oc=5)
-
-2026-11-16
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0xZaHJYa2E0S3VGdVdmVVV1Y3BIb1lHUEJqOVZfMXh2ZHRWWFh5Nlcwck1rNUxBSFg4SHU0MWJRWkVvUmV0dE5fWXhVbVkyck5yckwwT3Z2U0RyT3NvWVpjelBzOU80R21IeUlmeWtiSERzRDhDYzNncXZIeGpPUzFCdk1jNk5uT25hZmlHNzJJeE16TjlEWC1sTWVVMmFRaDlaZ1lqT2EtRndLRm53S2VjY2c1SnNE?oc=5)
-
----
-
-### [Maternal and early life obesity programs CD4](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lSUdSc21XNHlSYWhMaUp6OTJvQUV5cVR1OGx0YU9XLUNBUndNTV8wWW4tdzR1RVJmLUYtZmMxa3BkOUZtcWRHQXRIekJaUVFGUzI4YnpENDZjS2oteVJj?oc=5)
-
-2026-11-16
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lSUdSc21XNHlSYWhMaUp6OTJvQUV5cVR1OGx0YU9XLUNBUndNTV8wWW4tdzR1RVJmLUYtZmMxa3BkOUZtcWRHQXRIekJaUVFGUzI4YnpENDZjS2oteVJj?oc=5)
 
 ---
 

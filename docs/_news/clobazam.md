@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Queensland Champs, Day 2, FINALS: Mollie O’Callaghan Fires Off a 1:54.22 To Lead An All-St Peters 200m Freestyle Podium; Kaylee McKeown Impressive Backstroke Return - Swimming World](https://news.google.com/rss/articles/CBMiswJBVV95cUxQNVlGcGpkemw2Wk5GRV9TMHJBRWU2X2pwQ2VrazVSTjZjNUtORlV3LTZzZEhJRjlWMlVfcFFycjgyQUZyQkU3cXctTlozVkhHQ2VORmZjbHJWZ2xhUUlPMzQxRWhBMk5MVVpKVTV3UVB5eV9RcktGYzJURFE3aHUwc194cmpqWFo5MFFOVXdIZGowVkd5SXdqRFpEdXZ1eUNITms3VnNlNktacy1SOHFTUW1ScjlOaFQ3VnAwejJRbmxRN2NSRkZEUF9uTGkzWEhReWRqRWtkYWZCN3RONG5xV0hoZUpFLUpObVRKaXhxUi1reDdzbko1cnZfX1MzT1RKSS1UOVhNc0pEdVl6XzkybTBGR20xcjVuNGd0aXhhWkp0TnBHRUMwVXNmTExTcjRLVm9j?oc=5)
+
+2026-12-13 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Swimming World](https://news.google.com/rss/articles/CBMiswJBVV95cUxQNVlGcGpkemw2Wk5GRV9TMHJBRWU2X2pwQ2VrazVSTjZjNUtORlV3LTZzZEhJRjlWMlVfcFFycjgyQUZyQkU3cXctTlozVkhHQ2VORmZjbHJWZ2xhUUlPMzQxRWhBMk5MVVpKVTV3UVB5eV9RcktGYzJURFE3aHUwc194cmpqWFo5MFFOVXdIZGowVkd5SXdqRFpEdXZ1eUNITms3VnNlNktacy1SOHFTUW1ScjlOaFQ3VnAwejJRbmxRN2NSRkZEUF9uTGkzWEhReWRqRWtkYWZCN3RONG5xV0hoZUpFLUpObVRKaXhxUi1reDdzbko1cnZfX1MzT1RKSS1UOVhNc0pEdVl6XzkybTBGR20xcjVuNGd0aXhhWkp0TnBHRUMwVXNmTExTcjRLVm9j?oc=5)
+
+---
 
 ### [Michigan fires football coach Kyle Whittingham after one season](https://news.google.com/rss/articles/CBMingFBVV95cUxNMUlrNFoxdWJ0WWctV2gxWnE1VWhwb3RGNWlLU3JOa0FxUEZac0h4bmlCTGR6UEZTOHFtY2VKWlpfdFRuZExXeXJSWnRYVmdadVViQUJ0WjdrenBFVzlUdHVHdW9xOFFTYXA2RGxGaExLNVUtdFk4ZG9HQnJ3Y296WDE0T2NfRVNnREcyMGgzUjFKbG5sVDNDWXhhQmJHZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Ziconotide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Ziconotide?">
-<strong>Ziconotide</strong> currently has <strong>48 news articles</strong>, with 9 predicted indications.
+<strong>Ziconotide</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
 
@@ -510,16 +510,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0xZ
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lSUdSc21XNHlSYWhMaUp6OTJvQUV5cVR1OGx0YU9XLUNBUndNTV8wWW4tdzR1RVJmLUYtZmMxa3BkOUZtcWRHQXRIekJaUVFGUzI4YnpENDZjS2oteVJj?oc=5)
-
----
-
-### [Tirzepatide in Adolescents With Obesity The SURMOUNT-ADOLESCENTS Randomized Clinical Trial](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdjJHWE1XQjAwQVhYVVQzZERjOThmMjJFRlBFazdoWTBJa3JIdmljNDlKOTlYS0ljYTEwZ0JJX1FFX1JsdGdNWnAtTk80Qkc5WFFOTkMySXMxMnpaQ2JsUG5NVktEVkhr?oc=5)
-
-2026-11-15 <span class="news-drug-tag">Tirzepatide</span> <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdjJHWE1XQjAwQVhYVVQzZERjOThmMjJFRlBFazdoWTBJa3JIdmljNDlKOTlYS0ljYTEwZ0JJX1FFX1JsdGdNWnAtTk80Qkc5WFFOTkMySXMxMnpaQ2JsUG5NVktEVkhr?oc=5)
 
 ---
 

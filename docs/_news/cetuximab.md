@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [New blood test could catch a deadly cancer before it’s too late, researchers say - Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
 
@@ -241,16 +241,6 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVBn
 <span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1pOGxIcUoydEtPOEg0ei0xMDVpb05uYk5iMkxVMEJJVTFlWUNuNHk0N2JiLVJiWlZoTTI3NkJpUFpYMTBPR0d3TDVGVzdTWnJMMHVaXzFfeEljaFlrMjd6TWUzQ3RfMGEtU1RmSmRUTzNhXzBlck5aZ2YteEl4THJuYTdnVHZO?oc=5)
-
----
-
-### [Study links microplastics with the rise in deadly colon cancer cases - NZ Herald](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzg4UnBGX2xaMWY1cHZSYzVNS0NhLUV6OG84eTM2WTJpVGZtU3R4R3VXUmlTaFdRNzBLaEVJU2dKU1dLUTBBcGxYZkU0cnJ6U0RLeTlCYWU1WjFJZHBIQi1PWVFVU0xCeWF0OXNCZ3N3V1ZQZUFHNEY2TVY0RjdBa3ZsanN0NlZaWl90XzRVd3NaXzZFOGcxek1qOEpWZUQteE1ZQm50RlpKR3cxTW55SmZEU3ByQ0E0NTJsV2kxd1I?oc=5)
-
-2026-11-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [NZ Herald](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzg4UnBGX2xaMWY1cHZSYzVNS0NhLUV6OG84eTM2WTJpVGZtU3R4R3VXUmlTaFdRNzBLaEVJU2dKU1dLUTBBcGxYZkU0cnJ6U0RLeTlCYWU1WjFJZHBIQi1PWVFVU0xCeWF0OXNCZ3N3V1ZQZUFHNEY2TVY0RjdBa3ZsanN0NlZaWl90XzRVd3NaXzZFOGcxek1qOEpWZUQteE1ZQm50RlpKR3cxTW55SmZEU3ByQ0E0NTJsV2kxd1I?oc=5)
 
 ---
 

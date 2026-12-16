@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Podofilox. 9 predicted indications."
 permalink: /news/podofilox/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Podofilox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Podofilox?">
-<strong>Podofilox</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Podofilox</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
-<li>photosensitivity disease</li>
+<li class="indication-matched">photosensitivity disease<span class="indication-tag">📰 sun allergy</span></li>
 <li>herpes zoster</li>
 <li>benign neoplasm of tongue</li>
 <li>benign neoplasm of hypopharynx</li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Podofilox with the latest he
 <p><a href="{{ '/drugs/podofilox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [New drug proving to be game-changer for those with rare sun allergy - WPLG Local 10](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM0tMaHF4U0lONHFQeUJVX2FjODdqeFJHLTNfMXVzRUtEaldLY2diVFg0bV82Y01RWDhyVE12X24wQV96RmVUVUQ1NzAyZm16c29HSG9lajE1djFhVjNWWkY3SnFTYTg2VHBlb0FxQVlBU1pPLXlFTzlZVm9aXzNDMm9Xek1uVUJsdUVrclkwZU85UlRTVmVqVnB2a01Uc1R3dUhDQkpCRVM2NEFxbG1N?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sun allergy</span>
+
+<span class="news-basis">Link: “sun allergy” → predicted indication “photosensitivity disease” (L5)</span>
+
+Source: [WPLG Local 10](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM0tMaHF4U0lONHFQeUJVX2FjODdqeFJHLTNfMXVzRUtEaldLY2diVFg0bV82Y01RWDhyVE12X24wQV96RmVUVUQ1NzAyZm16c29HSG9lajE1djFhVjNWWkY3SnFTYTg2VHBlb0FxQVlBU1pPLXlFTzlZVm9aXzNDMm9Xek1uVUJsdUVrclkwZU85UlRTVmVqVnB2a01Uc1R3dUhDQkpCRVM2NEFxbG1N?oc=5)
+
+---
+
+### [Patients with rare sun allergy seeing positive results from new drug - WPLG Local 10](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUEI1RFU2cDk3dVE1bFFmRzVTTVpLUXFyNHlyTlpBVW9ZQUNPdHd4MjZ6Qno3eHIwVkdLWmE0TnFQVmR4SDNwcEVjbmFVdGVRWGVLZUh3T3h2YkxyZ0x0Yms1SWV2UktMVUttOWZxcWtfVG9UWEV1T2doZnk2T2F4Z2hXeWJtMHNodGZ3Y29ULWJiOEtNa0xHczFSUEhxcHZCU1o3VFIxWkZucnVqUjdZdHJ1WUgzcFk5N0ZidWd3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sun allergy</span>
+
+<span class="news-basis">Link: “sun allergy” → predicted indication “photosensitivity disease” (L5)</span>
+
+Source: [WPLG Local 10](https://news.google.com/rss/articles/CBMivgFBVV95cUxNUEI1RFU2cDk3dVE1bFFmRzVTTVpLUXFyNHlyTlpBVW9ZQUNPdHd4MjZ6Qno3eHIwVkdLWmE0TnFQVmR4SDNwcEVjbmFVdGVRWGVLZUh3T3h2YkxyZ0x0Yms1SWV2UktMVUttOWZxcWtfVG9UWEV1T2doZnk2T2F4Z2hXeWJtMHNodGZ3Y29ULWJiOEtNa0xHczFSUEhxcHZCU1o3VFIxWkZucnVqUjdZdHJ1WUgzcFk5N0ZidWd3?oc=5)
+
+---
 
 ### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
 

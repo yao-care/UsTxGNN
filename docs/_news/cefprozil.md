@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+---
 
 ### [Thirteen Psittacosis Pneumonia Cases Lacked Reported Bird Contact](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2xnRHk5aFBrTW9xOHIxaGlqcnNVMkVEb1I0SjV5TVpLaG5sZXkzcDgxVm5Ta1c2UVpkME9XOGNPVkhwV0l1d2pnUGxlaGFrWTZqSUN0YWRXOU5QbTdiMWd3ZWtlVkdGdWpnYWpZTmFxSHhoRENSSklRSmJNZUkzazJqNXpXZkp3b1BiOHNITC1JeHVz?oc=5)
 

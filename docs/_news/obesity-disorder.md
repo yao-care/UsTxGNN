@@ -3,9 +3,9 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 42 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 41 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # obesity (obesity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>42 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>41 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
 
@@ -359,14 +359,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0xZ
 2026-11-16
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lSUdSc21XNHlSYWhMaUp6OTJvQUV5cVR1OGx0YU9XLUNBUndNTV8wWW4tdzR1RVJmLUYtZmMxa3BkOUZtcWRHQXRIekJaUVFGUzI4YnpENDZjS2oteVJj?oc=5)
-
----
-
-### [Tirzepatide in Adolescents With Obesity The SURMOUNT-ADOLESCENTS Randomized Clinical Trial](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdjJHWE1XQjAwQVhYVVQzZERjOThmMjJFRlBFazdoWTBJa3JIdmljNDlKOTlYS0ljYTEwZ0JJX1FFX1JsdGdNWnAtTk80Qkc5WFFOTkMySXMxMnpaQ2JsUG5NVktEVkhr?oc=5)
-
-2026-11-15
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SdjJHWE1XQjAwQVhYVVQzZERjOThmMjJFRlBFazdoWTBJa3JIdmljNDlKOTlYS0ljYTEwZ0JJX1FFX1JsdGdNWnAtTk80Qkc5WFFOTkMySXMxMnpaQ2JsUG5NVktEVkhr?oc=5)
 
 ---
 

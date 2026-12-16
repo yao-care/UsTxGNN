@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nilotinib. 1 predicted indications."
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Nilotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [LigaChem Biosciences' Blood Cancer Drug Candidate Posts 57% Response Rate in Phase 1 Trial](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ieFgxcTlWbThjcXloWGtXM1ZqY3RGUUVqTmdWODZ6UWJiRUx2UWw2NHBwRThOR3FlUG5IV2tfQ1BVeWRab0Fwa1BiTmhMMHRRZDF4VDZn?oc=5)
+
+---
 
 ### [Fecal microbiota capsules may cut risk of complications in blood cancer treatment](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
 

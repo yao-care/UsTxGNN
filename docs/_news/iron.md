@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOVJJRTdlVXk4UGZPNmc4c1lyandPRTR4SURDbGhnSTlqN0ttMm5wWlFRZ1pUUkJZYlpvWmVKZlpBbmVBM1JGb3RJOVczWWdEYUFuSTB1MVVRclNGeHFJWWtObEk0dEVx?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOVJJRTdlVXk4UGZPNmc4c1lyandPRTR4SURDbGhnSTlqN0ttMm5wWlFRZ1pUUkJZYlpvWmVKZlpBbmVBM1JGb3RJOVczWWdEYUFuSTB1MVVRclNGeHFJWWtObEk0dEVx?oc=5)
+
+---
+
+### [K-Celeb Jo Hyun Ah’s 17kg Weight Loss: How Protein and Iron Support the Hair Growth Cycle](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFlUZzJrUzRtb2ZDRUJycVdpWl9mdUozbk9ldUlka2lsQ2xac2gzWEFYVHZSck1qNEp2QjR5c05xYkhSYkdiamJMVkMzeVJid1ptVGtWVE5sQ0ZobTdPc2pVMXZHRjBCY3BPTElvUW1qUkZDWkVSYmhJMlNtRVZzRjRqRTZQWG1TVFE?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFlUZzJrUzRtb2ZDRUJycVdpWl9mdUozbk9ldUlka2lsQ2xac2gzWEFYVHZSck1qNEp2QjR5c05xYkhSYkdiamJMVkMzeVJid1ptVGtWVE5sQ0ZobTdPc2pVMXZHRjBCY3BPTElvUW1qUkZDWkVSYmhJMlNtRVZzRjRqRTZQWG1TVFE?oc=5)
 
 ---
 

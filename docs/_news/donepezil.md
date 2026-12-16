@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Donepezil News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+---
+
+### [Choosing and Accessing VMAT2 Inhibitors for Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+---
 
 ### [Eat This Many Cups of Berries a Week to Reduce Dementia Risk, Dietitian Says](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
 
@@ -519,26 +539,6 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95c
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEVsNzM3bGY2Z2NxLWNCS3pSaTM0Rld3WG9QMFZnWE9FcWNHV0xMUldmNmJvT1JSTWxoNEVhRGsyeGJtSXlxWkp3R01pODZvcWhvQXc3YTlzWm1QTlZuWjA3RTZqTElOX1NsbWJ5cE1qN3lWYV9CZWFTRExXd25CMlVpX3JrSGVBNnU0Z3JqWHpwejViNkhiTVRPdkNkYVF2b0hoczlCWW4wa2l4QXZXOE1XTWFhajBzNHF30gHPAUFVX3lxTFBxRG1zWVVSWVpFb2RGLU1zZ0tFQWdkdjRUZmpKQkJQU3B3dEowb0lFNkVTa1V2cTZZeU5KRUpYakZ6WHhrWmRxME5QNTFJR1ZwZ3pZczdVT1MyR25lZDR1YlJXNkJTV1pEOUktb1FKYXQzaThJYTZsdzdLTFRnS0FiMVdUQi1wbG1aaGJZNHRIb2U5bWJHS0V6WXZrNXBac1p1YlliZDJEalFpakRoLWV5eTk5VkF3ZEYtdWViQWc5bmNUUnZ0akd6dXg2NHduRQ?oc=5)
-
----
-
-### [More REM sleep is linked to lower risk of dozens of diseases, wearable data from 95,000 adults suggest](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXpnNFRlRHF2dWFXd2JPSnIxNnYxVlF6THF1MXYzVFZoRXEwdHdiSTkwakJFR1J3alBWVXhKeTRrTWN6NmtLeV9iZmZIa3dpNk9PeGl4dnZyYXBmWmFXejV5WjIxdTlVMmVubVpjN1BEMWlCTUtkcDhnS3d1N1FucnVXRGlTbk51ZURIRlpBTHpHWVphTk5LTHJ3U2xtV1E5NTl5RUgtcU1ubm91bTQzYTlsYjgzMU83NV9ObmJlUkxnMVk?oc=5)
-
-2026-11-27 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [PsyPost](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXpnNFRlRHF2dWFXd2JPSnIxNnYxVlF6THF1MXYzVFZoRXEwdHdiSTkwakJFR1J3alBWVXhKeTRrTWN6NmtLeV9iZmZIa3dpNk9PeGl4dnZyYXBmWmFXejV5WjIxdTlVMmVubVpjN1BEMWlCTUtkcDhnS3d1N1FucnVXRGlTbk51ZURIRlpBTHpHWVphTk5LTHJ3U2xtV1E5NTl5RUgtcU1ubm91bTQzYTlsYjgzMU83NV9ObmJlUkxnMVk?oc=5)
-
----
-
-### [Your scrambled eggs aren't just breakfast — scientists found eating at least five a week is linked to a 27 percent lower Alzheimer's risk](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUZtbnJyRk5xVmZ4d3dqS1Jva3ozSWRuaXh1VDhCV2dKTVhHbVNYMm9pWVcyLWdGU0ZBa0xnTXBYbllPZnl5MFQ0bEhUVTRVTE83OEhnUldXc1M2ZjJDWFU0S3oxYWN4Y2VTU1JtUlN3ckdpUFFwU19VeEdkMGczTUgzcXA0VXBkWXpEY2dxeHMwUEJ1THdBVVhpT1VVMFdtOERGZl91SWlEUE9leWNtdGdZTUtIemxDZFdYSUM2WmdCSXp6dXd4M3A3dm9xZEQxc0tUQ2JlclhfRmpLVkdyQ3BWWnRrLWQ3ZkdTQjFRdw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [PsyPost](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUZtbnJyRk5xVmZ4d3dqS1Jva3ozSWRuaXh1VDhCV2dKTVhHbVNYMm9pWVcyLWdGU0ZBa0xnTXBYbllPZnl5MFQ0bEhUVTRVTE83OEhnUldXc1M2ZjJDWFU0S3oxYWN4Y2VTU1JtUlN3ckdpUFFwU19VeEdkMGczTUgzcXA0VXBkWXpEY2dxeHMwUEJ1THdBVVhpT1VVMFdtOERGZl91SWlEUE9leWNtdGdZTUtIemxDZFdYSUM2WmdCSXp6dXd4M3A3dm9xZEQxc0tUQ2JlclhfRmpLVkdyQ3BWWnRrLWQ3ZkdTQjFRdw?oc=5)
 
 ---
 

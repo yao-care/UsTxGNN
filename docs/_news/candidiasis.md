@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "candidiasis News"
+title: "thrush (candidiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about candidiasis. 1 articles, 7 related drugs."
+description: "Health news about thrush (candidiasis). 3 articles, 7 related drugs."
 permalink: /news/candidiasis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
-# candidiasis News
+# thrush (candidiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about candidiasis?">
-<strong>candidiasis</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about thrush (candidiasis)?">
+<strong>thrush (candidiasis)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “candidiasis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “thrush” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -42,13 +42,29 @@ This page brings together the latest health news about “candidiasis” and lis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Multimedia gallery related to Thrush-language](https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZE9CS044Q21KbGlaU2Rkd3hLeFNuaFlCT0FXU2V1TGx6NXRNNGpxeXZTVFdReFc5bXVvRl9FWVJlay13T292bEpHSUQ0a242M1hfZXdDMU1Oc2FjSjNOZVBPcDNTQ2JrYjVVajNiV1k0VFFma2tR?oc=5)
+
+2026-12-14
+
+Source: [Elfenomeno.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZE9CS044Q21KbGlaU2Rkd3hLeFNuaFlCT0FXU2V1TGx6NXRNNGpxeXZTVFdReFc5bXVvRl9FWVJlay13T292bEpHSUQ0a242M1hfZXdDMU1Oc2FjSjNOZVBPcDNTQ2JrYjVVajNiV1k0VFFma2tR?oc=5)
+
+---
 
 ### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
 
 2026-12-14
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+---
+
+### [Ethiopian thrush on green grass in Bale](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
+
+2026-12-11
+
+Source: [Mereja](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
 
 ---
 

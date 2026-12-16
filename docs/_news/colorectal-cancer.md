@@ -3,9 +3,9 @@ layout: default
 title: "bowel cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel cancer (colorectal cancer). 19 articles, 1 related drugs."
+description: "Health news about bowel cancer (colorectal cancer). 18 articles, 1 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # bowel cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about bowel cancer (colorectal cancer)?">
-<strong>bowel cancer (colorectal cancer)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>bowel cancer (colorectal cancer)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bowel cancer” and li
 </ul>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [New blood test could catch a deadly cancer before it’s too late, researchers say - Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
 
@@ -173,14 +173,6 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVBn
 2026-11-17
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1pOGxIcUoydEtPOEg0ei0xMDVpb05uYk5iMkxVMEJJVTFlWUNuNHk0N2JiLVJiWlZoTTI3NkJpUFpYMTBPR0d3TDVGVzdTWnJMMHVaXzFfeEljaFlrMjd6TWUzQ3RfMGEtU1RmSmRUTzNhXzBlck5aZ2YteEl4THJuYTdnVHZO?oc=5)
-
----
-
-### [Study links microplastics with the rise in deadly colon cancer cases - NZ Herald](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzg4UnBGX2xaMWY1cHZSYzVNS0NhLUV6OG84eTM2WTJpVGZtU3R4R3VXUmlTaFdRNzBLaEVJU2dKU1dLUTBBcGxYZkU0cnJ6U0RLeTlCYWU1WjFJZHBIQi1PWVFVU0xCeWF0OXNCZ3N3V1ZQZUFHNEY2TVY0RjdBa3ZsanN0NlZaWl90XzRVd3NaXzZFOGcxek1qOEpWZUQteE1ZQm50RlpKR3cxTW55SmZEU3ByQ0E0NTJsV2kxd1I?oc=5)
-
-2026-11-15
-
-Source: [NZ Herald](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzg4UnBGX2xaMWY1cHZSYzVNS0NhLUV6OG84eTM2WTJpVGZtU3R4R3VXUmlTaFdRNzBLaEVJU2dKU1dLUTBBcGxYZkU0cnJ6U0RLeTlCYWU1WjFJZHBIQi1PWVFVU0xCeWF0OXNCZ3N3V1ZQZUFHNEY2TVY0RjdBa3ZsanN0NlZaWl90XzRVd3NaXzZFOGcxek1qOEpWZUQteE1ZQm50RlpKR3cxTW55SmZEU3ByQ0E0NTJsV2kxd1I?oc=5)
 
 ---
 

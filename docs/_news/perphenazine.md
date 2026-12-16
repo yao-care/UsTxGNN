@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Perphenazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Perphenazine?">
-<strong>Perphenazine</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
+<strong>Perphenazine</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <p><a href="{{ '/drugs/perphenazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
 
 ### [Magnesium for Sleep? It May Just Produce 'Expensive Urine'](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Newser](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
+
+---
+
+### [The strange recovery in teenage mental health - Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
 
 ---
 
@@ -80,6 +90,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNT
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEJxZGh4Y1EyRTdqc0ZDRnplSENhREZ5cUpHOWk5b1J3Wm5ybGNTSjJydXUzTXo0MlhFVkl0LWpZcFpzQWRnem5TV1ltRnppQ1J5cFRCZ2V2N1E2Zl9RRzd0Wk8wY0VraWJOcUZyMVVPMWZvTF9MeVI0TUpTSGljeU04R3VCOFA5SENlTW9CcGE4dGJULVUwMW03WGoxLVUyWjVjSmZpSmFNeC1HTkFSc3BJNUtzWUtOdmdLLUdaZ0JWM2R3ejJFMWwxbmNOWTVvZXg0?oc=5)
+
+---
+
+### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
+
+2026-12-10 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 
 ---
 

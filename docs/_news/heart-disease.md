@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about cardiovascular disease (heart disease). 50 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # cardiovascular disease (heart disease) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “cardiovascular disease
 </div>
 
 ## Related News (50)
+
+### [Infertile men face up to double the risk of prostate and testicular cancer — study - The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWU44dDVXNzJsN1ZwUTk0ZE45aDFVTlByX2FLUmlGZFNZN1ctRVZmN2pEa3RRUmh4SFlJM21qUlZqbUZjYmVITW9tV2trdlpSZVpFbEptQTVoaUVaeUVzNGxrZ21OUTJhUXZNeTE1XzZZd2JQdHhPY2w4QUxRdkhwZzgycmlqcWNNUmRpTTZMQ01xQk9vdEpNT3hvVUVxeE5rNlE4NVRJZnBYa2xsaGUxadIBtgFBVV95cUxNa3JSdEpFZEdNbzdoUEdMLS1SbjAtalJSMEFNQXgzaTVNU2d1bW5ZMF9vSEhBR2FhUUhiTDhQU3RsS2tIenYzUFIyZW5jWXd3eVFUWTh0ZHRMQy00N0xtb3l1OGp1LWhIR2diVGo5dVlWeVZZVmlyd1JNc3dkbHdDQjItN2tQRXlnUTlFX0dzdy1fVUV2Wm9xUzdib0hmdVpTQnpSY2J0S2pMdFdaN0pMdzdVX0VDZw?oc=5)
+
+2026-12-15
+
+Source: [The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWU44dDVXNzJsN1ZwUTk0ZE45aDFVTlByX2FLUmlGZFNZN1ctRVZmN2pEa3RRUmh4SFlJM21qUlZqbUZjYmVITW9tV2trdlpSZVpFbEptQTVoaUVaeUVzNGxrZ21OUTJhUXZNeTE1XzZZd2JQdHhPY2w4QUxRdkhwZzgycmlqcWNNUmRpTTZMQ01xQk9vdEpNT3hvVUVxeE5rNlE4NVRJZnBYa2xsaGUxadIBtgFBVV95cUxNa3JSdEpFZEdNbzdoUEdMLS1SbjAtalJSMEFNQXgzaTVNU2d1bW5ZMF9vSEhBR2FhUUhiTDhQU3RsS2tIenYzUFIyZW5jWXd3eVFUWTh0ZHRMQy00N0xtb3l1OGp1LWhIR2diVGo5dVlWeVZZVmlyd1JNc3dkbHdDQjItN2tQRXlnUTlFX0dzdy1fVUV2Wm9xUzdib0hmdVpTQnpSY2J0S2pMdFdaN0pMdzdVX0VDZw?oc=5)
+
+---
 
 ### [Male infertility linked to increased risk of cancer, diabetes and early death, study finds - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemF0eE13Q2JZd0RKcVVvSExhcjBMYjVXb0J4UEw4TVBDOVZGYzRoTmxFX2VEczctYmFjSVJtZ1d2dHhIMzhjdkxhZC1fTEtEX1c3QnRfR3pJUDBvMHJ2enlXekVTOHhLUkNiWFdiSWVSdXh3UWxsMTUzdDFuZ1p2QkRUQ0FYV0hyemZQYXpQTGRhTExsUmdiSzlsb3FHMUxrbFUtd0F5YVh0QdIBrwFBVV95cUxQUXdaaDFmbzJETVZPamxRNWV4elFBeEZCcVladnJaMEN3Zm01TlpsLVhkVUYxX2lZUVd0RXpSUWViZUd0bGhRUHlLM25la3ZzcThNMlJwWFVYbVlvN1RXcmtDb21CSjU3dG9Cb3lEejFVMDJYbTZ5Q1dzT1dtcGRENnNId3FGZmxER0ttX01LaFF1eHdGVzJTZlpIMjJ4ajZvajloMTlNdENxV0lnVXUw?oc=5)
 
@@ -421,14 +429,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTFA0NXJYV2kzR
 2026-11-20
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BUmxpRG8tbEVFRGxYd2NrbkE4czJ6REhWMW9uWjFYY0lJMTFrVllnY0QtXzJNOXd1NjRaYzl4akhtSV9sZVRtUGZad2hSR1JjbWxjcFpXd1hzVTVwUXpfTUw3RVZPcndS?oc=5)
-
----
-
-### [Are some salts healthier than others? - The Economist](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmZ3VkJrck5YcXIwNmkwclNOcmNUNmlOVlYycXQ2SHhkWWNsMXk0bzJPZVJwZU12Rm5RZmJVRW1jSk1fUkc0T3ozNWVCQkVMQnUwMk9ZdUZ3Ri03NWl1cWtPM0tjV2taQ0VzcWNtQWdYWDFZZVNUTDFKTXZDTUdwQ1o5bFI4Ym9kUndrdVpqV2FlSUhaVEgzMjJxcG4?oc=5)
-
-2026-11-20
-
-Source: [The Economist](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmZ3VkJrck5YcXIwNmkwclNOcmNUNmlOVlYycXQ2SHhkWWNsMXk0bzJPZVJwZU12Rm5RZmJVRW1jSk1fUkc0T3ozNWVCQkVMQnUwMk9ZdUZ3Ri03NWl1cWtPM0tjV2taQ0VzcWNtQWdYWDFZZVNUTDFKTXZDTUdwQ1o5bFI4Ym9kUndrdVpqV2FlSUhaVEgzMjJxcG4?oc=5)
 
 ---
 

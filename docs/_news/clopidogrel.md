@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendonitis</span></li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [The Tendonitis Treatment Market is Projected to Reach $293.76 Billion by 2030, According to Industry Forecasts](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHV5bXVrTFU0VFJUUmw4VzN5dlNSREVmdXpOTDNxUG45TXJpODNCclhtY2NVcV9JcGNxWWo3dVlkUGZSaTBmbXh3LS00eGdnMDVDamJLaTV3czhsNER4cF9wYXIzSFBGY0tDam5hT085NGEzWkU2TVYycFpqZThPbXhvX2ZrcmN4bDI4UTk1eUhhRm96VjhBd1VFS3Y?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tendonitis</span>
+
+<span class="news-basis">Link: “tendonitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHV5bXVrTFU0VFJUUmw4VzN5dlNSREVmdXpOTDNxUG45TXJpODNCclhtY2NVcV9JcGNxWWo3dVlkUGZSaTBmbXh3LS00eGdnMDVDamJLaTV3czhsNER4cF9wYXIzSFBGY0tDam5hT085NGEzWkU2TVYycFpqZThPbXhvX2ZrcmN4bDI4UTk1eUhhRm96VjhBd1VFS3Y?oc=5)
+
+---
 
 ### [Osteoarthritis Review Maps How Joint Forces Shape Disease](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
 

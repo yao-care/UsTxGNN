@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [K-Celeb Irene Reveals Indigestion Symptoms Linked to Sleep Deprivation and Stress](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkpSeTgwV0NaWFpwWXczWXRzQ0pFLTJ4ckVfTzNBRDdwZUZHT1N3QUVEN1RLNThFTHRXRTU0ZVE4b0FFNTE4bjU2ZENoVjdiVmdMWGI1dWUyLVY2QjR3d3JXZW1fa1dFUkNfU3Noc3VIR2tjeHBLVktqLXFzRmJsUDFjRnFjRHJmSmc?oc=5)
 
@@ -53,16 +53,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkpS
 <span class="news-basis">Link: “biotin” → the news mentions this drug</span>
 
 Source: [Trend Hunter](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQl9NazFLZ0g1U1l1b0YxVmtzV2xfVGVJdDRVSHg1a0YteDd1eVBfUkUzZ0pWa2hTU1k4aEJGZlpFTGlod2VlM3RtWVlxT0s5cW1DTWt4NTZfUE4xZkNmUmMwY0xzWGhEZHdpdlU1Z2JCS3l1SEdvNjVBRmgtczhiZENHblY1Qnp3OHNYMHp2dmg5ZHdiSExLeThmSXR5TEUxbF9zV04wb3Z1bkVETjRUMGtmTHVTTHdaWTBpUXVOZ0l6NFlGbGxwSXBxWFR3UGtHMlE?oc=5)
-
----
-
-### [Cancer 'sponge' tests could be offered to more people with bad indigestion](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QNExVMUV6NTVHcWx1QUtydWZ4ek5vRlRHZl9hVDhBVTNhbDhCNXF2Y1hIMHdDVUc4aDFPTnlMdVBaeUxJdWxqMHhWaFJKSlBMV0MxOVZuamNVLVE?oc=5)
-
-2026-11-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">indigestion</span>
-
-<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QNExVMUV6NTVHcWx1QUtydWZ4ek5vRlRHZl9hVDhBVTNhbDhCNXF2Y1hIMHdDVUc4aDFPTnlMdVBaeUxJdWxqMHhWaFJKSlBMV0MxOVZuamNVLVE?oc=5)
 
 ---
 

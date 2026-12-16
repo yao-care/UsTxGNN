@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenia. 4 articles, 9 related drugs."
+description: "Health news about schizophrenia. 5 articles, 9 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # schizophrenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenia?">
-<strong>schizophrenia</strong> currently has <strong>4 news articles</strong> and 9 related drugs.
+<strong>schizophrenia</strong> currently has <strong>5 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “schizophrenia” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
+
+2026-12-10
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
+
+---
 
 ### [The Case for Early Muscarinic Therapy in Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3pSVnNyOXp4RUlVSkhnS3ZrbzJmRnhqUFB6UXBEUWdTaFp2VWJsN1BpQzhNczFEWkNhTjVFc2VKZGp1TmxyaUJUNk1hUmlzMmhIZ3NadmF0MkYzMHoyT1pucU16aDNuNHUwa1loVW5xSElQc0NwbV9fcHRTcFZRaVVucjFFVVVnSk51WTVjVmRJYldWMlRz?oc=5)
 

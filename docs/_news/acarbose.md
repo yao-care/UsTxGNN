@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Acarbose News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Eating nuts can help your gut crack weight gain and type 2 diabetes risk - The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
+
+---
+
+### [Infertile men face up to double the risk of prostate and testicular cancer — study - The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWU44dDVXNzJsN1ZwUTk0ZE45aDFVTlByX2FLUmlGZFNZN1ctRVZmN2pEa3RRUmh4SFlJM21qUlZqbUZjYmVITW9tV2trdlpSZVpFbEptQTVoaUVaeUVzNGxrZ21OUTJhUXZNeTE1XzZZd2JQdHhPY2w4QUxRdkhwZzgycmlqcWNNUmRpTTZMQ01xQk9vdEpNT3hvVUVxeE5rNlE4NVRJZnBYa2xsaGUxadIBtgFBVV95cUxNa3JSdEpFZEdNbzdoUEdMLS1SbjAtalJSMEFNQXgzaTVNU2d1bW5ZMF9vSEhBR2FhUUhiTDhQU3RsS2tIenYzUFIyZW5jWXd3eVFUWTh0ZHRMQy00N0xtb3l1OGp1LWhIR2diVGo5dVlWeVZZVmlyd1JNc3dkbHdDQjItN2tQRXlnUTlFX0dzdy1fVUV2Wm9xUzdib0hmdVpTQnpSY2J0S2pMdFdaN0pMdzdVX0VDZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Times of Israel](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWU44dDVXNzJsN1ZwUTk0ZE45aDFVTlByX2FLUmlGZFNZN1ctRVZmN2pEa3RRUmh4SFlJM21qUlZqbUZjYmVITW9tV2trdlpSZVpFbEptQTVoaUVaeUVzNGxrZ21OUTJhUXZNeTE1XzZZd2JQdHhPY2w4QUxRdkhwZzgycmlqcWNNUmRpTTZMQ01xQk9vdEpNT3hvVUVxeE5rNlE4NVRJZnBYa2xsaGUxadIBtgFBVV95cUxNa3JSdEpFZEdNbzdoUEdMLS1SbjAtalJSMEFNQXgzaTVNU2d1bW5ZMF9vSEhBR2FhUUhiTDhQU3RsS2tIenYzUFIyZW5jWXd3eVFUWTh0ZHRMQy00N0xtb3l1OGp1LWhIR2diVGo5dVlWeVZZVmlyd1JNc3dkbHdDQjItN2tQRXlnUTlFX0dzdy1fVUV2Wm9xUzdib0hmdVpTQnpSY2J0S2pMdFdaN0pMdzdVX0VDZw?oc=5)
+
+---
 
 ### [Male infertility linked to increased risk of cancer, diabetes and early death, study finds - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemF0eE13Q2JZd0RKcVVvSExhcjBMYjVXb0J4UEw4TVBDOVZGYzRoTmxFX2VEczctYmFjSVJtZ1d2dHhIMzhjdkxhZC1fTEtEX1c3QnRfR3pJUDBvMHJ2enlXekVTOHhLUkNiWFdiSWVSdXh3UWxsMTUzdDFuZ1p2QkRUQ0FYV0hyemZQYXpQTGRhTExsUmdiSzlsb3FHMUxrbFUtd0F5YVh0QdIBrwFBVV95cUxQUXdaaDFmbzJETVZPamxRNWV4elFBeEZCcVladnJaMEN3Zm01TlpsLVhkVUYxX2lZUVd0RXpSUWViZUd0bGhRUHlLM25la3ZzcThNMlJwWFVYbVlvN1RXcmtDb21CSjU3dG9Cb3lEejFVMDJYbTZ5Q1dzT1dtcGRENnNId3FGZmxER0ttX01LaFF1eHdGVzJTZlpIMjJ4ajZvajloMTlNdENxV0lnVXUw?oc=5)
 
@@ -520,26 +540,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxObHM
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxOODhqVEFuMmdDbV9XSlByUi1yRHNLaUdic1pUcG00bTNkM29qSFFQbVR0M1kyUlI1VjZPLUJmaWQ3cUpnOG0yQUgtLTd0MlRNdGpPWnkwS1V0VzhrSVM4MlVQVjk2TXBoSzJLOTBEYmtYbkFpYTBLN010eWRUaUpLWjRMVDZIZVJoeUxmUWNOV2dPMHBwRGtQVnk1N19sUQ?oc=5)
-
----
-
-### [Alzheimer’s risk jumps 53% for millions living with common blood sugar condition - Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHRWUmR6anpuM1dQZXp1cWlicnNLZU5kUV9kSjZITXFpcXpoTFpKVjBpd2JfcE5LVWxsb3pSeElEbm5jeVhWUG1SbXhxd1hwMlZYVS12NnlBT3FNcjNCbXhTNWs0UEpzTUxtT0ZYdTJDd0lyNF9lRENEdGlQWDEyY3VieDFHVkVkTExqcktZd2lhTzlJMDJoVG1qYmlUQXdxazhYckZMTDlfUlVn0gGyAUFVX3lxTE5DNFJzU0MyQWpPb3cxNUp1Y1FWVWsxUy1oQ1ZqRUtEbzFPRl9WNktFbjdEaTFDUUczNXpvZEtydG9YdlZFNWNyOFptQkYwMkhXSkNXZ1F2QmRrZ2d2VjNKRkJiMl9lNTRlSnpXNHlzcFNKd0ZnOURXdE1xM1d0elVkWUJ6Vl9JVWRGOEc1QTlnQXktamNva0ZVS3JidVB0dTh1WFM0RXZEX0FnMVBmUzFRUFE?oc=5)
-
-2026-11-24 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">alzheimer disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHRWUmR6anpuM1dQZXp1cWlicnNLZU5kUV9kSjZITXFpcXpoTFpKVjBpd2JfcE5LVWxsb3pSeElEbm5jeVhWUG1SbXhxd1hwMlZYVS12NnlBT3FNcjNCbXhTNWs0UEpzTUxtT0ZYdTJDd0lyNF9lRENEdGlQWDEyY3VieDFHVkVkTExqcktZd2lhTzlJMDJoVG1qYmlUQXdxazhYckZMTDlfUlVn0gGyAUFVX3lxTE5DNFJzU0MyQWpPb3cxNUp1Y1FWVWsxUy1oQ1ZqRUtEbzFPRl9WNktFbjdEaTFDUUczNXpvZEtydG9YdlZFNWNyOFptQkYwMkhXSkNXZ1F2QmRrZ2d2VjNKRkJiMl9lNTRlSnpXNHlzcFNKd0ZnOURXdE1xM1d0elVkWUJ6Vl9JVWRGOEc1QTlnQXktamNva0ZVS3JidVB0dTh1WFM0RXZEX0FnMVBmUzFRUFE?oc=5)
-
----
-
-### [Neurologist reveals how a common chronic illness silently accelerates Alzheimer's risk](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
-
-2026-11-24 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">alzheimer disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVENveFRtUGpnUlpNeENDTjJvWUl0azFzRWdiY0lIaDBZZk42ZmdlWGJHY2NvS2xaNjI1VWpXc2Zfc1J6LWpCS0I3ZUFscERiZmVmeUNhODZwbEZsN0RremZQVFAwdEZzVUlkemVvTm4tNkYzOF93anhya1J1UDdnbEpYaDVyRWJnMmRMUDU2c2x2NDRxU2c?oc=5)
 
 ---
 

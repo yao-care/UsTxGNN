@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tildrakizumab. 4 predicted indications."
 permalink: /news/tildrakizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Tildrakizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Tildrakizumab?">
-<strong>Tildrakizumab</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Tildrakizumab</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Tildrakizumab with the lates
 <p><a href="{{ '/drugs/tildrakizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [The Growth of the Tildrakizumab Market Driven by Technological Advancements and Industry Development](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmFlLXgxZTFSSGhLVFdTakUyT09hdEpoVU5qbGpyeklGVzV1N2hCN0dSLTExdUZjeWJzc0wyNjBLVE1EeVVEVGp0d0lxOEs3OVcyTmc2dDNqUlVjeU10SVU1cmJDSUNGakFnSTlKNUVzNVBjazg1LWE5al9wY3pFN3dBbDlOa3dVdDkweWFnUHN6OEJTSUM5Sk13a0JXQkU?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Tildrakizumab</span>
+
+<span class="news-basis">Link: “tildrakizumab” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmFlLXgxZTFSSGhLVFdTakUyT09hdEpoVU5qbGpyeklGVzV1N2hCN0dSLTExdUZjeWJzc0wyNjBLVE1EeVVEVGp0d0lxOEs3OVcyTmc2dDNqUlVjeU10SVU1cmJDSUNGakFnSTlKNUVzNVBjazg1LWE5al9wY3pFN3dBbDlOa3dVdDkweWFnUHN6OEJTSUM5Sk13a0JXQkU?oc=5)
+
+---
 
 ### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
 

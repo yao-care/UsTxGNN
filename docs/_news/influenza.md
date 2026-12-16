@@ -3,9 +3,9 @@ layout: default
 title: "flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about flu (influenza). 43 articles, 1 related drugs."
+description: "Health news about flu (influenza). 41 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about flu (influenza)?">
-<strong>flu (influenza)</strong> currently has <strong>43 news articles</strong> and 1 related drugs.
+<strong>flu (influenza)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “flu” and lists the d
 </ul>
 </div>
 
-## Related News (43)
+## Related News (41)
 
 ### [‘Highly pathogenic’ bird flu detected in South Dakota](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTNxYl9fUHpLNmdGMDliak1Rd2VLdGU3V1pLNnRxLXlPUTEwdW1tZFVYSVNBNWtjTXZVdS1CY0NoY2t6MVNxVHdpQTFIMzVTYlNBMkZwdE8zODVwTEJ2UzdHQ0I2VDZkeW1HY0dZV0NPRHI2ZW54ak1SWThnSUloVlZ2LXVnVGlleGxtVXd4cFZnUHh4YnQ2YtIBngFBVV95cUxQWEtzRVdfejlodmtrNXRfYnRZNkZGX196UzZ0VkRLN01CR2ZHem9vNk1nVjJ1RXNOM1dsNmp4R0h4eEtMcGFqTXhNelc1VHZKN0tQT0p4NGtiM2c1UTR0LVJhc0swWVNPSTFqS0lKaXVOZzNzSTB3b2d6Tzk4d3EwcnpCOVBkQnVEcDZRSU5rMVlSRU5fWHYwcnA0TVRmdw?oc=5)
 
@@ -357,22 +357,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMilgFBVV95cUxOekp
 2026-11-17
 
 Source: [NPR](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmFJYVFQbXdnQ29xLW5qdHlCMWhoRW9NeG1EX3hUSlhhUk9KOTRLd29qYTZXR3RubGxEaFZrNUZhYlRtUTZXSzJLSWdtZms4bkNnQXVMa0xmLVctV2J1TjBudW0zWGJmWURNbHVxVzJ1WHIxTWk3LVl4dDRpS0ZrVlk5OU9PSlcyVFQyTEdPbWlZVmNsYjdlTExn?oc=5)
-
----
-
-### [Flu cases climb in South Carolina as hospitals limit young visitors](https://news.google.com/rss/articles/CBMie0FVX3lxTE5HWUZCdVQzOU5iMzBQWV9xS1JITXAxQlJENW44ZWhiMUEtRDR2WFBfTzI1a3ZMV2pGRmtVeUw5cXNUbmYyb2FDNTNQQnNpNUpPUHdJRk1oLXVOMFhvOE41YXFGYUkxMXJCTVJINDVUWE52NWlZbWZqXy1CVQ?oc=5)
-
-2026-11-16
-
-Source: [WYFF](https://news.google.com/rss/articles/CBMie0FVX3lxTE5HWUZCdVQzOU5iMzBQWV9xS1JITXAxQlJENW44ZWhiMUEtRDR2WFBfTzI1a3ZMV2pGRmtVeUw5cXNUbmYyb2FDNTNQQnNpNUpPUHdJRk1oLXVOMFhvOE41YXFGYUkxMXJCTVJINDVUWE52NWlZbWZqXy1CVQ?oc=5)
-
----
-
-### [A High-Dose Flu Vaccine Is Linked to Nearly 55% Lower Alzheimer's Risk](https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FqNDNXVUF0alBIazlIUGRHNXVpTzRQSTVGREwyS05sTkdBUG5TalRBaFRoU3JkYXpGcEhWaWw4R2NXcDlhaUJ6T0o2V2hnQjRLcEF6Q21hRXpEX2pPOVlxUXpxR1VPU0l1TWlpeGZQWHB6YWFDRWJORUpkdTZSSDNHSS0zVFdwX2swSjJWeHpZQ0ljMWFjc0dNbllYdw?oc=5)
-
-2026-11-15
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FqNDNXVUF0alBIazlIUGRHNXVpTzRQSTVGREwyS05sTkdBUG5TalRBaFRoU3JkYXpGcEhWaWw4R2NXcDlhaUJ6T0o2V2hnQjRLcEF6Q21hRXpEX2pPOVlxUXpxR1VPU0l1TWlpeGZQWHB6YWFDRWJORUpkdTZSSDNHSS0zVFdwX2swSjJWeHpZQ0ljMWFjc0dNbllYdw?oc=5)
 
 ---
 

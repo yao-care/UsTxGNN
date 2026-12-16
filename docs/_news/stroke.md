@@ -3,9 +3,9 @@ layout: default
 title: "cerebral infarction (stroke) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebral infarction (stroke). 46 articles, 1 related drugs."
+description: "Health news about cerebral infarction (stroke). 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # cerebral infarction (stroke) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about cerebral infarction (stroke)?">
-<strong>cerebral infarction (stroke)</strong> currently has <strong>46 news articles</strong> and 1 related drugs.
+<strong>cerebral infarction (stroke)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “cerebral infarction”
 </ul>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Nexalin Reports Clinical Study Showing Cognitive Improvements In Stroke Survivors; Shares Rise](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFoyLW5YX2lSRW9lSkwzR3JXX3hmRk5zdk5jY0UydGlvOWRCUlN6eWwzS3Zvb004TnBEVHRXZEIxcXh3N0FVSnpCaXB3QXNlbTBKZmFlV0VEZHp3QkF6Q3RYcGRPNld3YkJwWG1WTTZtZENlX3lHUWZwTWwxcUFmU3d3LWt3eFR6X0tYdzNlVHNMOS1TMGtEeWZ1QzNfa2FBOUlSRC1IaURMUHJkc0d3UU5VRXh5Tk5CeE16MFFFOA?oc=5)
+
+2026-12-16
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFoyLW5YX2lSRW9lSkwzR3JXX3hmRk5zdk5jY0UydGlvOWRCUlN6eWwzS3Zvb004TnBEVHRXZEIxcXh3N0FVSnpCaXB3QXNlbTBKZmFlV0VEZHp3QkF6Q3RYcGRPNld3YkJwWG1WTTZtZENlX3lHUWZwTWwxcUFmU3d3LWt3eFR6X0tYdzNlVHNMOS1TMGtEeWZ1QzNfa2FBOUlSRC1IaURMUHJkc0d3UU5VRXh5Tk5CeE16MFFFOA?oc=5)
+
+---
+
+### [Is stroke becoming more common in younger adults? - Peter Attia MD](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwbFRoVzFOUTh0U3VBUnBHVWFKY2dxN3JKY0tsczRDcERfRnNyNms0V1IwblNTU016YzRCbzBrZEdGYWtqRHBqU1V1UEFDTDNDSGFLSEh5ajl0ZTNoVWc?oc=5)
+
+2026-12-16
+
+Source: [Peter Attia MD](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwbFRoVzFOUTh0U3VBUnBHVWFKY2dxN3JKY0tsczRDcERfRnNyNms0V1IwblNTU016YzRCbzBrZEdGYWtqRHBqU1V1UEFDTDNDSGFLSEh5ajl0ZTNoVWc?oc=5)
+
+---
+
+### [Stroke research](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWTd4RGtPNUp1bjN4cGhfQUZ3OEVRNDA4dENSOEw4bjZuV21NLW1jR0dGcFAwVE42T0QtV20wR1E0LVJHX1hQektyYV9zanpYd2J6VGR0TjBIWUltMG1zaDZWbWhjeDRQcURkcXdCM0gyOTMzRGtVZzhfTzl2bjFqRHNBOFJwREdnLU5tUHFLX3ppZ2VxU2wzTDdB?oc=5)
+
+2026-12-16
+
+Source: [cbs19news.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWTd4RGtPNUp1bjN4cGhfQUZ3OEVRNDA4dENSOEw4bjZuV21NLW1jR0dGcFAwVE42T0QtV20wR1E0LVJHX1hQektyYV9zanpYd2J6VGR0TjBIWUltMG1zaDZWbWhjeDRQcURkcXdCM0gyOTMzRGtVZzhfTzl2bjFqRHNBOFJwREdnLU5tUHFLX3ppZ2VxU2wzTDdB?oc=5)
+
+---
+
+### [Stroke experts want to see studies to identify biomarkers](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2k0YjcyYUhKNU1DaWg2WEcweDBwQkdULVBBZ2JNTzVUNFZnU0U3c25RdUxBSjVYWGk4aDZKY05HQ09iYndGS2JxQl9XSXFZeXFQYjkwUU11NlN0UDZtM1N2UDlQTE15cEN5VDBnMG5rdjVrcUhtcTFBZVdVbVcwd2tIWndBMnlxMUdCTzFtU3V5WmJJaVp0bHJvNXRxUHBTNE9rdWJjbEVDV3ZCR0ltY2puY0h2MDhxSV9vS3BnOTdvMWJCODc2MVc4eGRIdUpZWjQ2Sw?oc=5)
+
+2026-12-16
+
+Source: [cbs19news.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2k0YjcyYUhKNU1DaWg2WEcweDBwQkdULVBBZ2JNTzVUNFZnU0U3c25RdUxBSjVYWGk4aDZKY05HQ09iYndGS2JxQl9XSXFZeXFQYjkwUU11NlN0UDZtM1N2UDlQTE15cEN5VDBnMG5rdjVrcUhtcTFBZVdVbVcwd2tIWndBMnlxMUdCTzFtU3V5WmJJaVp0bHJvNXRxUHBTNE9rdWJjbEVDV3ZCR0ltY2puY0h2MDhxSV9vS3BnOTdvMWJCODc2MVc4eGRIdUpZWjQ2Sw?oc=5)
+
+---
+
+### [Jose's Recovery From Stroke - Kindred Hospitals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGhwVFRDdGdlcnJ1QUFIQXdJUkhZcUVFRF9ZNjZxeUZNSWJYczRRU2NXb3c3cV95QlNPRnkwdmhHc2pWOVJ4MVAyNVIyaElfLXNhODVfUVlEcXZMT1NQT3dmZVZfcm9ianRKaFZ6YXZ6M1A4OF9kSEtjQlpLd0t4S2lVaUFUdXkyZnhIeExjMnFsTjFuc1k2dlJra2U5RDdwM0ZTU3BWZHdURHlCVjZmRi1NM1hGZkU?oc=5)
+
+2026-12-15
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGhwVFRDdGdlcnJ1QUFIQXdJUkhZcUVFRF9ZNjZxeUZNSWJYczRRU2NXb3c3cV95QlNPRnkwdmhHc2pWOVJ4MVAyNVIyaElfLXNhODVfUVlEcXZMT1NQT3dmZVZfcm9ianRKaFZ6YXZ6M1A4OF9kSEtjQlpLd0t4S2lVaUFUdXkyZnhIeExjMnFsTjFuc1k2dlJra2U5RDdwM0ZTU3BWZHdURHlCVjZmRi1NM1hGZkU?oc=5)
+
+---
+
+### [What to know about stroke during the holiday season - The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG9JU2FIZGxSNkV0VzFHWXoyTFNuTFBpa2YtS180bjYtZm1aQTZrc3JzODVDNlpIZnBsTEI3NlZZbzNxU3YxWWVHLWo2NUlTSHJ6WGdzeFVJMENzY3EwUV82OVNyOGxLRzRjRmp0dW01VDhjd0wwai1RakNJYXV3Q3YzdnpjWlVwaTZFbHZLLTc4cV9Ja1dyMUNiN3YzLUpKRFNMOExn?oc=5)
+
+2026-12-15
+
+Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG9JU2FIZGxSNkV0VzFHWXoyTFNuTFBpa2YtS180bjYtZm1aQTZrc3JzODVDNlpIZnBsTEI3NlZZbzNxU3YxWWVHLWo2NUlTSHJ6WGdzeFVJMENzY3EwUV82OVNyOGxLRzRjRmp0dW01VDhjd0wwai1RakNJYXV3Q3YzdnpjWlVwaTZFbHZLLTc4cV9Ja1dyMUNiN3YzLUpKRFNMOExn?oc=5)
+
+---
+
+### [5 early heart and stroke red flags - FOX 7 Austin](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kU3RoTnRBbWY4Q0V0aUZDbDgyV0RJeUhTVFMwOWhKNGdUaUh4MlVKY2xhNTI0enFvYzRkWmJfNE1iajF6TFJrOEQ3ZnFIZW5DbnJRVnFyelA0WTc3azBxSUV3VdIBaEFVX3lxTE0wUGU3SUtDRmo2cVFkLXI5NFJEbmJZQ05IN3Jia3pYV18xOU5zOWFpQy02WlpsWTBaYmZJeGpRY2t2THBqWm9VUGJDMjVhcXRxQzJMWDEyTFN6aGpuQWZ2aFJWOWgwVXpv?oc=5)
+
+2026-12-15
+
+Source: [FOX 7 Austin](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kU3RoTnRBbWY4Q0V0aUZDbDgyV0RJeUhTVFMwOWhKNGdUaUh4MlVKY2xhNTI0enFvYzRkWmJfNE1iajF6TFJrOEQ3ZnFIZW5DbnJRVnFyelA0WTc3azBxSUV3VdIBaEFVX3lxTE0wUGU3SUtDRmo2cVFkLXI5NFJEbmJZQ05IN3Jia3pYV18xOU5zOWFpQy02WlpsWTBaYmZJeGpRY2t2THBqWm9VUGJDMjVhcXRxQzJMWDEyTFN6aGpuQWZ2aFJWOWgwVXpv?oc=5)
+
+---
+
+### [UAMS Health-Jefferson Regional becomes Stroke Ready Hospital - Pine Bluff Commercial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnJkdldMc05Ka3BfRWMxa3RScnBVclZBUWxnOFRjcjlWY0xjZk1oWnl4NG94RmJWX3VUNE8xbmRqOV8xR3R6MWNPTFFtV2RpNnJlb1FZcU80QlVUc2JjSll3TThrLUJHZWJHUUVMN05RN28yZ09fbFVCMWQ0bkF4NE5HMzE1OVJVMTZNTkNHOG5FZUV5?oc=5)
+
+2026-12-15
+
+Source: [Pine Bluff Commercial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnJkdldMc05Ka3BfRWMxa3RScnBVclZBUWxnOFRjcjlWY0xjZk1oWnl4NG94RmJWX3VUNE8xbmRqOV8xR3R6MWNPTFFtV2RpNnJlb1FZcU80QlVUc2JjSll3TThrLUJHZWJHUUVMN05RN28yZ09fbFVCMWQ0bkF4NE5HMzE1OVJVMTZNTkNHOG5FZUV5?oc=5)
+
+---
+
+### [Arkansas Department of Health Designates UAMS Health-Jefferson Regional as a Stroke Ready Hospital - KVOM 101.7](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSENOck1MTkpGd2lwUzVwWkt4Mko2SW1zRHFHVE41bDUtM0Y5VC14TUNHSndkaGNKTnBocDdOZVI1eVdIbnhfUVgteVRZdEd1RThUNUx0SnkydEVPRW9FMWFtMzdUQ3kwdENyUTFhNVUwSVpGeW5YbXBlWGkwUWpjZ1NabnpyTWVYMnZfY2NBb3VObW5xbkNYeF9ZU1hEb3dtN2hTRHVNT2VYNmIxeWZHSEU2Vk5PaV9HeDVHaQ?oc=5)
+
+2026-12-15
+
+Source: [KVOM 101.7](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSENOck1MTkpGd2lwUzVwWkt4Mko2SW1zRHFHVE41bDUtM0Y5VC14TUNHSndkaGNKTnBocDdOZVI1eVdIbnhfUVgteVRZdEd1RThUNUx0SnkydEVPRW9FMWFtMzdUQ3kwdENyUTFhNVUwSVpGeW5YbXBlWGkwUWpjZ1NabnpyTWVYMnZfY2NBb3VObW5xbkNYeF9ZU1hEb3dtN2hTRHVNT2VYNmIxeWZHSEU2Vk5PaV9HeDVHaQ?oc=5)
+
+---
+
+### [UAMS Health-Jefferson Regional designated as stroke-ready hospital](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcG1DU3d2aEQ4Sy1BZUFRUXBiUmFVTjd6M3cyV29tRmoxUkluM2dIZTFUSDExSFJJdmNLVnh3M3A4TWVISlVERnhtZjFCa3dubmFhUlU0VGlzanppMUdUTloxbnk0dk1nVGRRRkVMTGR3Y0xEczFJVU4zVUp6U0ZPOFEwLVQ3NVNqMVRZWnlRUE9PVDBmZ3R5T1N4Z29jV0lW?oc=5)
+
+2026-12-15
+
+Source: [KTLO](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcG1DU3d2aEQ4Sy1BZUFRUXBiUmFVTjd6M3cyV29tRmoxUkluM2dIZTFUSDExSFJJdmNLVnh3M3A4TWVISlVERnhtZjFCa3dubmFhUlU0VGlzanppMUdUTloxbnk0dk1nVGRRRkVMTGR3Y0xEczFJVU4zVUp6U0ZPOFEwLVQ3NVNqMVRZWnlRUE9PVDBmZ3R5T1N4Z29jV0lW?oc=5)
+
+---
 
 ### [‘I had to adjust to a life I never expected’: Newry woman who suffered stroke at 20 hails charity that helped her recover - Belfast Telegraph](https://news.google.com/rss/articles/CBMinAJBVV95cUxONTF4ZXRTdFJJRkl1czQ2Q1BrQ1JIZnlkQlpodkl0VkNxcTBaQ0xpcFFFUE5VS3liY3ZzMGpEVzdIVlRldThwSldTV0JIeEcwWkJFcGN5VHdTMTJvakdJUFVKZkVIandFYXFpX3BCcW9qeXZabE1OUjQxakFKNXJYZkd5LXQwTk1mN3owRkl3anc1QmJYdlpXdkl5V0NsUlRvaGsyZXVVaFJyaXpTbVlOT3N2eXVSVXBQeXJZcWVYS1FvRFp0TjZ0a0szN08wUS1vazdleG9BRm5ZdDU4VGpXWHVtTUlTX1JBck1BRFRpT2x2ZzBjeC1LREg3LXJQOXR6OFplYXZiVG1YTEFJTjJuZ1doenlidy13XzM3ag?oc=5)
 
@@ -349,54 +429,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1lt
 2026-11-27
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck1LOUtuNWQ2STFtM2hMdzVTQ1FvR3hKR0I2X0k3V3hWTUVUSHJ2MFhoLUNRa3dBMDFrYVVyYWphTzN4OFhiVEJUUnlWZ01kV1dlajY0QTBvSk4wUlI1d1FfOHM3RUNpS180QmVyVlNseTNsT0ZhR0k0QW5hMnBldWlQbjQ3cG5OMzkzb1lobkpRdkM4Q1hselNfWXNuaDc0dUV6bUV2SG13SmJJN2NGNkV6b0NfcVNENkJteE1HM09EdEltMHE4alJ6S0gyVE9WR2c?oc=5)
-
----
-
-### [U.S. stroke rate projected to almost double by 2050 - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUMzTnNlaEdNU3FJM25aVjZfdlU2RVhwRS0zbW5tdi1TMWhWOGZ4bXoxX3FNM1dEaGlCRndPbTBTTGh4SnljLWRaNVVuWWZ0cHA1Vll3MmhyZW1feDc3RENpaHRmTDBaZW5wbFY2OXhRQXdSb0FTY3pQRWZBZU9wZnZoZGhFYlEwSW1DSU5BSi05MnlHa1ktS2RVWjRlQ0k?oc=5)
-
-2026-11-24
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUMzTnNlaEdNU3FJM25aVjZfdlU2RVhwRS0zbW5tdi1TMWhWOGZ4bXoxX3FNM1dEaGlCRndPbTBTTGh4SnljLWRaNVVuWWZ0cHA1Vll3MmhyZW1feDc3RENpaHRmTDBaZW5wbFY2OXhRQXdSb0FTY3pQRWZBZU9wZnZoZGhFYlEwSW1DSU5BSi05MnlHa1ktS2RVWjRlQ0k?oc=5)
-
----
-
-### [Signs of heart attack and stroke risk can appear years earlier - study](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTNfNVdGa2xyX1pmc1FoMndDSllubEhpRGpKMzdwU2pXUmV3U2cyUjJzcVljNVNWSjRka1lpM0FEeFN1aE9Ia3JCc0czV2VOLTJ0OFgtMmV2MjllcnB3TXZnenR0cWtKNmpNTHQ5OFZUMjNkcVVGZXlfX01obnMzS01ZMzBEbndpRzdCN0IzUTBZLUN3TEZWRzNkOEhSMXJVc2cybmNHVThmSUk3eWlOMnFR?oc=5)
-
-2026-11-24
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTNfNVdGa2xyX1pmc1FoMndDSllubEhpRGpKMzdwU2pXUmV3U2cyUjJzcVljNVNWSjRka1lpM0FEeFN1aE9Ia3JCc0czV2VOLTJ0OFgtMmV2MjllcnB3TXZnenR0cWtKNmpNTHQ5OFZUMjNkcVVGZXlfX01obnMzS01ZMzBEbndpRzdCN0IzUTBZLUN3TEZWRzNkOEhSMXJVc2cybmNHVThmSUk3eWlOMnFR?oc=5)
-
----
-
-### [Cardiovascular Risk Factors and Biomarkers in the Decades Prior to a Cardiovascular Event](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
-
-2026-11-23
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJS1ZCSFhnMzU3OUVDX2NrekE5RUktc3FrMjhQY3Zza1Z0VDVRS0w0Q21DN3ZoNjdyTXJsd0hGY2hnbXJtMnpoSlEteUlHT2c0SENIdGIzbjFieTBGNnlVYlRvQkg3T1puakRrUnlz?oc=5)
-
----
-
-### [This Habit Could Raise Your Stroke Risk by 40%, New Study Suggests](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbjM5RVVXTVdQVnpmZlFsYUw4X2dBczE0UzVpcGVJWFEzazhReXhrZl9aWGgwbjFvM0tyMlE2NGVRbmxoQkx0NGRIMV9QcGZZVE02SFctV2VRZGtydHFPR2kzNTA3RDA2aVptUk5BMmZxbjZOcjJ2V0RVMA?oc=5)
-
-2026-11-19
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbjM5RVVXTVdQVnpmZlFsYUw4X2dBczE0UzVpcGVJWFEzazhReXhrZl9aWGgwbjFvM0tyMlE2NGVRbmxoQkx0NGRIMV9QcGZZVE02SFctV2VRZGtydHFPR2kzNTA3RDA2aVptUk5BMmZxbjZOcjJ2V0RVMA?oc=5)
-
----
-
-### [I’m a doctor and I take statins. There’s just one reason I may stop - The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJNa2tlbDZlTkROMDltTVAxbGVOc3pUUk5VRk8wMHdFMVAyYS1mY1hMd3ZIeVRWOWFuZDBEYXlkT3JTdVBCZ0dBc3NpM3pCRDJxbXRXM3RoN3hNMlI0MDJ1LVlKS0J3QmZmX0tsdGlURldObmkzS1p4LXJoTkRDaTBWRWJYVWV5UDZLRFZmaDRqc0RoOFEwR2x2akpkM2ViYQ?oc=5)
-
-2026-11-16
-
-Source: [The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJNa2tlbDZlTkROMDltTVAxbGVOc3pUUk5VRk8wMHdFMVAyYS1mY1hMd3ZIeVRWOWFuZDBEYXlkT3JTdVBCZ0dBc3NpM3pCRDJxbXRXM3RoN3hNMlI0MDJ1LVlKS0J3QmZmX0tsdGlURldObmkzS1p4LXJoTkRDaTBWRWJYVWV5UDZLRFZmaDRqc0RoOFEwR2x2akpkM2ViYQ?oc=5)
-
----
-
-### [Common blood pressure drug helps more stroke survivors reach critical health target - Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWpLN3RzUW5lYWVXb2NNdmtYWEF2V0loajFrTkdfNlRDMHlKZS1qaFF4N2tFUUlhNmhBQUU2eXU2Z3pHanV5V1RXZ2VmYW5yMVVIM3hwS3VUVjRwZzFVRU9PcVN5c3BkalNEc2RrN1dfN0dLTkFoNkNWNHR5elBONVJYYnF3RU1ZTTc2Z3VuUlpMaFdsWjEwb19GOWt3WDRLTWpwMFdHM0ZrMS1wa2fSAbMBQVVfeXFMTmF1cUpTbDh1b2ZmSk1zOG0tZlZaQ05iOFpqQkdURVZFdldIbFJzZEhZM3RzUkM0WmNySnljYlphVEZxbkJIWmVoX0h6TS1CRGZqYmgwVkp1bVNObVJMaG5rYzhoRkI2Y3JzRnFId1R5blpXZnNwZlFuNXVNbm14b1h6MGZJWEdIVVFLWEJYdEMwQ0U1TTJDVnVJejNmYWk0S2RRWFJXcUk4NzhyLXBsSFNaUDQ?oc=5)
-
-2026-11-15
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWpLN3RzUW5lYWVXb2NNdmtYWEF2V0loajFrTkdfNlRDMHlKZS1qaFF4N2tFUUlhNmhBQUU2eXU2Z3pHanV5V1RXZ2VmYW5yMVVIM3hwS3VUVjRwZzFVRU9PcVN5c3BkalNEc2RrN1dfN0dLTkFoNkNWNHR5elBONVJYYnF3RU1ZTTc2Z3VuUlpMaFdsWjEwb19GOWt3WDRLTWpwMFdHM0ZrMS1wa2fSAbMBQVVfeXFMTmF1cUpTbDh1b2ZmSk1zOG0tZlZaQ05iOFpqQkdURVZFdldIbFJzZEhZM3RzUkM0WmNySnljYlphVEZxbkJIWmVoX0h6TS1CRGZqYmgwVkp1bVNObVJMaG5rYzhoRkI2Y3JzRnFId1R5blpXZnNwZlFuNXVNbm14b1h6MGZJWEdIVVFLWEJYdEMwQ0U1TTJDVnVJejNmYWk0S2RRWFJXcUk4NzhyLXBsSFNaUDQ?oc=5)
 
 ---
 

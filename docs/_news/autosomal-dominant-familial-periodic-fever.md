@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 27 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 28 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Spend $100 to save $20? Holiday shopping traps that cost you more - WCPO 9 News](https://news.google.com/rss/articles/CBMivAFBVV95cUxORWZfSW92MUJQYjdzREhqcHJDVV9LbE45SllYN212ZGZyYTVwVFBQcllReExWWWJENkg1NmIxb1k0eHJFZU80NWNYZlByTlp1dldmSU45Sk1NVEVISVRKekZDVC0xV2dHT19XcldfcFQ3cTc1SUFud2FJRjFSN0dnZkozbFNRaFNfdHF5N3FEWU5tdkpCTVJ1Z0lyazRDTDc1b0ZNX0hlWWNESkplM2Jub2d3ZVhvQ2FQWjZpZw?oc=5)
 
@@ -109,6 +109,14 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQV9HQWd3VHV
 2026-12-11
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMingFBVV95cUxOaUlZOWRaT3puZWVkbUVzeVB6Q0MwVmxnZmJueXVFNEhRSHRFUjJpS0hNcE9KaGEzMTNFSHJ0bFBGc0l0OGhDYS05dTVEZ3VsdWJneGdsWnF1TEEwUG5UY3lmNFNVc2pyWUFqemNBaEt6RUpiSTFiNEE3ZHhLSWFOUlpPMmNDLWJYa1hqRVp0XzBhR3Y1WHVUamp4YUxTdw?oc=5)
+
+---
+
+### [Glue traps can be death traps for wildlife - Inyo Register](https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxMZmhtLUFKdi1IdTZpS2ltVUM4NDFTYnhHNFVMc1ZfNjNrRnhNQTNDMEhWeHpOMk9uamZQWFhaLXFGd0FxQmxEaWViQ2p4S29YVU4zYndtS3BidHpmTzRrUkd6NEFSa21ZVDdLVGRSYmNncTRodUtsM0ZmZzB2OFFmOWh3alJuWHNaMUZFZUJoUnhadlRDOW9PSjBLb1JYYXdETUJvQmM2Wm54NVkzSU5LNjZiX1NEbXJrR0V0UkttWExu?oc=5)
+
+2026-12-10
+
+Source: [Inyo Register](https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxMZmhtLUFKdi1IdTZpS2ltVUM4NDFTYnhHNFVMc1ZfNjNrRnhNQTNDMEhWeHpOMk9uamZQWFhaLXFGd0FxQmxEaWViQ2p4S29YVU4zYndtS3BidHpmTzRrUkd6NEFSa21ZVDdLVGRSYmNncTRodUtsM0ZmZzB2OFFmOWh3alJuWHNaMUZFZUJoUnhadlRDOW9PSjBLb1JYYXdETUJvQmM2Wm54NVkzSU5LNjZiX1NEbXJrR0V0UkttWExu?oc=5)
 
 ---
 

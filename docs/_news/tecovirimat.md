@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>17 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>hordeolum</li>
+<li class="indication-matched">hordeolum<span class="indication-tag">📰 stye</span></li>
 <li>vibrio infectious disease</li>
 <li>Klebsiella infectious disease</li>
 <li class="indication-matched">noma<span class="indication-tag">📰 noma</span></li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Whitney Schmitt and her daughter Forest Ryan, 7, explore the straw-bale-stye accessory dwelling unit - Columbia Missourian](https://news.google.com/rss/articles/CBMilgJBVV95cUxPSW9MV1F5R2c1MlJjWnREeWtRS2VNSjNyLUcwSERxRWprbWhuS3hMYU5UbGY1VmFtaFVURU1lUUcxUldZZ1lNLWhwR3cyT24yQWwxMmYwYm12NklQeUVjWk83a0JwMHlyTDFObFFhbUtFYTkzZUVMTVRKVklnNl9Uem9sOThNMkswM1B3MjFNYUx1aks1NGJyckQtaS04d3BjbWhYTUlqM3B4YnJyMVpxRzhSa1pPM3l4VjFWWlNwaWVXTF96bHh1RmVCbFRnSHc3WFI5ZzZMRDUzNEMxQ2RERzQ0UnZoTEF3bWZlcWZhUFl5amdxNkwweGp4c0FNSjJrMHBPMk4yQU9NVGsxclVEby1fbzB2dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">stye</span>
+
+<span class="news-basis">Link: “stye” → predicted indication “hordeolum” (L5)</span>
+
+Source: [Columbia Missourian](https://news.google.com/rss/articles/CBMilgJBVV95cUxPSW9MV1F5R2c1MlJjWnREeWtRS2VNSjNyLUcwSERxRWprbWhuS3hMYU5UbGY1VmFtaFVURU1lUUcxUldZZ1lNLWhwR3cyT24yQWwxMmYwYm12NklQeUVjWk83a0JwMHlyTDFObFFhbUtFYTkzZUVMTVRKVklnNl9Uem9sOThNMkswM1B3MjFNYUx1aks1NGJyckQtaS04d3BjbWhYTUlqM3B4YnJyMVpxRzhSa1pPM3l4VjFWWlNwaWVXTF96bHh1RmVCbFRnSHc3WFI5ZzZMRDUzNEMxQ2RERzQ0UnZoTEF3bWZlcWZhUFl5amdxNkwweGp4c0FNSjJrMHBPMk4yQU9NVGsxclVEby1fbzB2dw?oc=5)
+
+---
 
 ### [Salvianolic Acid A Restricts Lumpy Skin Disease Virus in Cell Studies](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUg1YzRjTkV2bmdWUVBZLVNTV0xTelF0R0RVOGI5V3JxUVRhaDRMQ2xlNlRoWWJienFENHJoWVlYcjl5Qk0wajFEZVFob0U0WGpXSG5ndUNJbGt6QUxZWjROcUl5ZTVXdGlfV0NaV0lQN0d3QXJTNzFpY2Y1dFZ4YjNIY0thZnl4R2c4eVVGLTA3cFhmLUM5WTdB?oc=5)
 
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <span class="news-basis">Link: “lumpy skin disease” → predicted indication “lumpy skin disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUg1YzRjTkV2bmdWUVBZLVNTV0xTelF0R0RVOGI5V3JxUVRhaDRMQ2xlNlRoWWJienFENHJoWVlYcjl5Qk0wajFEZVFob0U0WGpXSG5ndUNJbGt6QUxZWjROcUl5ZTVXdGlfV0NaV0lQN0d3QXJTNzFpY2Y1dFZ4YjNIY0thZnl4R2c4eVVGLTA3cFhmLUM5WTdB?oc=5)
+
+---
+
+### [Injured Frenkie de Jong out until 2027, wears sunglasses at night due to eyelid stye](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94cXBTMW5NUlNzSFBQNUJnNTZMSUh0RnVTaDBFSXJnMS11MHNDZzdYS2J3bHJUWDlVUy1BcnZFRmc1YXZOMF9qdXdmRVJySlE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">stye</span>
+
+<span class="news-basis">Link: “stye” → predicted indication “hordeolum” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94cXBTMW5NUlNzSFBQNUJnNTZMSUh0RnVTaDBFSXJnMS11MHNDZzdYS2J3bHJUWDlVUy1BcnZFRmc1YXZOMF9qdXdmRVJySlE?oc=5)
 
 ---
 

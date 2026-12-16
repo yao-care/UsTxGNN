@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Milnacipran. 9 predicted indications."
 permalink: /news/milnacipran/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Milnacipran News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Milnacipran?">
-<strong>Milnacipran</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Milnacipran</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Milnacipran with the latest 
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendonitis</span></li>
 <li>papillary conjunctivitis</li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Milnacipran with the latest 
 <p><a href="{{ '/drugs/milnacipran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [The Tendonitis Treatment Market is Projected to Reach $293.76 Billion by 2030, According to Industry Forecasts](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHV5bXVrTFU0VFJUUmw4VzN5dlNSREVmdXpOTDNxUG45TXJpODNCclhtY2NVcV9JcGNxWWo3dVlkUGZSaTBmbXh3LS00eGdnMDVDamJLaTV3czhsNER4cF9wYXIzSFBGY0tDam5hT085NGEzWkU2TVYycFpqZThPbXhvX2ZrcmN4bDI4UTk1eUhhRm96VjhBd1VFS3Y?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tendonitis</span>
+
+<span class="news-basis">Link: “tendonitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHV5bXVrTFU0VFJUUmw4VzN5dlNSREVmdXpOTDNxUG45TXJpODNCclhtY2NVcV9JcGNxWWo3dVlkUGZSaTBmbXh3LS00eGdnMDVDamJLaTV3czhsNER4cF9wYXIzSFBGY0tDam5hT085NGEzWkU2TVYycFpqZThPbXhvX2ZrcmN4bDI4UTk1eUhhRm96VjhBd1VFS3Y?oc=5)
+
+---
 
 ### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
 

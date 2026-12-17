@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cognitive decline (alzheimer disease) News"
+title: "Alzheimer's (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cognitive decline (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# cognitive decline (alzheimer disease) News
+# Alzheimer's (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cognitive decline (alzheimer disease)?">
-<strong>cognitive decline (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
+<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cognitive decline” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Alzheimer's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,27 @@ This page brings together the latest health news about “cognitive decline” a
 
 ## Related News (50)
 
+### [Early Alzheimer’s signs differ between men and women, new study finds - Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZMemQ0dl9nRl9TYmpCZGEzNUtDaTZ0SVBnWTIzSlgtcWlOdXFKTjhoenkzSWpabHRDZ1o0WFNnbl9KWkZ3UFotUjYtbkJ2REVQSV85eFBKLXBHUGQxUkNZSTRCVkVQbkl5M0tWNk1VVDhBTDVqR2JCSEYtUnBZUVZUYWJLeERvVmxMRXp6S0ZyaWE5WVBB0gGfAUFVX3lxTE55QjE4OFNLQm1RV18xN2tFN3dudVZUZktqRV9nQWdHWXkwRFhFV0tVU0dDWk9OQ2tzZWJ0OGVVMmQ2bzRaZTdYRkh6OEoySHBIV3N3SXpxeG5zZ3VYRTNINmNTVTJUT3R1aDgwaVg0VF9lSVR4dnZBbHNfY2Ixa0YtYzB5UWVYUldJaFBLUW1hbnRPTG1qOS1ITms2Z2x4MA?oc=5)
+
+2026-12-17
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZMemQ0dl9nRl9TYmpCZGEzNUtDaTZ0SVBnWTIzSlgtcWlOdXFKTjhoenkzSWpabHRDZ1o0WFNnbl9KWkZ3UFotUjYtbkJ2REVQSV85eFBKLXBHUGQxUkNZSTRCVkVQbkl5M0tWNk1VVDhBTDVqR2JCSEYtUnBZUVZUYWJLeERvVmxMRXp6S0ZyaWE5WVBB0gGfAUFVX3lxTE55QjE4OFNLQm1RV18xN2tFN3dudVZUZktqRV9nQWdHWXkwRFhFV0tVU0dDWk9OQ2tzZWJ0OGVVMmQ2bzRaZTdYRkh6OEoySHBIV3N3SXpxeG5zZ3VYRTNINmNTVTJUT3R1aDgwaVg0VF9lSVR4dnZBbHNfY2Ixa0YtYzB5UWVYUldJaFBLUW1hbnRPTG1qOS1ITms2Z2x4MA?oc=5)
+
+---
+
 ### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
 
 2026-12-16
 
 Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+---
+
+### [Napping and Brain Health; Alzheimer's Blood Tests Rising; JAMA Expression of Concern - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
+
+2026-12-15
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95c
 2026-11-28
 
 Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEVsNzM3bGY2Z2NxLWNCS3pSaTM0Rld3WG9QMFZnWE9FcWNHV0xMUldmNmJvT1JSTWxoNEVhRGsyeGJtSXlxWkp3R01pODZvcWhvQXc3YTlzWm1QTlZuWjA3RTZqTElOX1NsbWJ5cE1qN3lWYV9CZWFTRExXd25CMlVpX3JrSGVBNnU0Z3JqWHpwejViNkhiTVRPdkNkYVF2b0hoczlCWW4wa2l4QXZXOE1XTWFhajBzNHF30gHPAUFVX3lxTFBxRG1zWVVSWVpFb2RGLU1zZ0tFQWdkdjRUZmpKQkJQU3B3dEowb0lFNkVTa1V2cTZZeU5KRUpYakZ6WHhrWmRxME5QNTFJR1ZwZ3pZczdVT1MyR25lZDR1YlJXNkJTV1pEOUktb1FKYXQzaThJYTZsdzdLTFRnS0FiMVdUQi1wbG1aaGJZNHRIb2U5bWJHS0V6WXZrNXBac1p1YlliZDJEalFpakRoLWV5eTk5VkF3ZEYtdWViQWc5bmNUUnZ0akd6dXg2NHduRQ?oc=5)
-
----
-
-### [More REM sleep is linked to lower risk of dozens of diseases, wearable data from 95,000 adults suggest](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXpnNFRlRHF2dWFXd2JPSnIxNnYxVlF6THF1MXYzVFZoRXEwdHdiSTkwakJFR1J3alBWVXhKeTRrTWN6NmtLeV9iZmZIa3dpNk9PeGl4dnZyYXBmWmFXejV5WjIxdTlVMmVubVpjN1BEMWlCTUtkcDhnS3d1N1FucnVXRGlTbk51ZURIRlpBTHpHWVphTk5LTHJ3U2xtV1E5NTl5RUgtcU1ubm91bTQzYTlsYjgzMU83NV9ObmJlUkxnMVk?oc=5)
-
-2026-11-27
-
-Source: [PsyPost](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXpnNFRlRHF2dWFXd2JPSnIxNnYxVlF6THF1MXYzVFZoRXEwdHdiSTkwakJFR1J3alBWVXhKeTRrTWN6NmtLeV9iZmZIa3dpNk9PeGl4dnZyYXBmWmFXejV5WjIxdTlVMmVubVpjN1BEMWlCTUtkcDhnS3d1N1FucnVXRGlTbk51ZURIRlpBTHpHWVphTk5LTHJ3U2xtV1E5NTl5RUgtcU1ubm91bTQzYTlsYjgzMU83NV9ObmJlUkxnMVk?oc=5)
-
----
-
-### [Your scrambled eggs aren't just breakfast — scientists found eating at least five a week is linked to a 27 percent lower Alzheimer's risk](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUZtbnJyRk5xVmZ4d3dqS1Jva3ozSWRuaXh1VDhCV2dKTVhHbVNYMm9pWVcyLWdGU0ZBa0xnTXBYbllPZnl5MFQ0bEhUVTRVTE83OEhnUldXc1M2ZjJDWFU0S3oxYWN4Y2VTU1JtUlN3ckdpUFFwU19VeEdkMGczTUgzcXA0VXBkWXpEY2dxeHMwUEJ1THdBVVhpT1VVMFdtOERGZl91SWlEUE9leWNtdGdZTUtIemxDZFdYSUM2WmdCSXp6dXd4M3A3dm9xZEQxc0tUQ2JlclhfRmpLVkdyQ3BWWnRrLWQ3ZkdTQjFRdw?oc=5)
-
-2026-11-27
-
-Source: [PsyPost](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUZtbnJyRk5xVmZ4d3dqS1Jva3ozSWRuaXh1VDhCV2dKTVhHbVNYMm9pWVcyLWdGU0ZBa0xnTXBYbllPZnl5MFQ0bEhUVTRVTE83OEhnUldXc1M2ZjJDWFU0S3oxYWN4Y2VTU1JtUlN3ckdpUFFwU19VeEdkMGczTUgzcXA0VXBkWXpEY2dxeHMwUEJ1THdBVVhpT1VVMFdtOERGZl91SWlEUE9leWNtdGdZTUtIemxDZFdYSUM2WmdCSXp6dXd4M3A3dm9xZEQxc0tUQ2JlclhfRmpLVkdyQ3BWWnRrLWQ3ZkdTQjFRdw?oc=5)
 
 ---
 

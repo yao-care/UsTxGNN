@@ -114,6 +114,26 @@ Source: [Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95c
 
 ---
 
+### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L2)</span>
+
+Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+---
+
+### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Treprostinil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
+
 ### [Natural food dyes linked to higher blood pressure risk, study finds - The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
@@ -521,26 +541,6 @@ Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxPbFd1a1cxcy1vT09ndndaM3JLQmNHa2x0RlMtbkxSMVkwd0std1dCMnJmTlE2dXRRNXRYaWVQMUo1MHJvZ0NMbmp1cTEzR2tncV95X1RuWjNFM3A1WjlhZGUwU0U0SVNBTjhJRV9xaUpzUHkxYW05dlgtMnJpTFNvVkFELTI1YWQ5MXpndExKdUJ5QUZJb0oyLXhBNmlvRjF6RVRSdlk4MEsxRlZqeklTWXg2MTlNbm14b05yYjQxSDdYQWZhbEw4YzFHdUtmbkYwb3lyZGJ2ek5FYVJPUDh3VnFhVjh5R1hrOVpZZVJhc3QwVTlzNEhQQWp1elIyNEFUd0hUN0hyV0hxSzQtbjBOM212R0hqbU5hSnFvcTFRMXFjQW1hcUxTeDAwQzZ3bWtQYkVhcTJ0a0ZkeHozSnE1T1pST29zOE9oaGV5VQ?oc=5)
-
----
-
-### [Heart Attack, Stroke Risk Seen After High Blood Pressure in Pregnancy - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
----
-
-### [Obesity, High Blood Pressure And Other Factors May Be Driving Heart Failure In Young Adults - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication; “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
 
 ---
 

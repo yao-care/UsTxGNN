@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <li>childhood onset epileptic encephalopathy</li>
 <li>benign occipital epilepsy</li>
 <li>early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation</li>
-<li>restless legs syndrome</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>polymicrogyria with optic nerve hypoplasia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Nidra Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
+
+---
 
 ### [Queensland Champs, Day 2, FINALS: Mollie O’Callaghan Fires Off a 1:54.22 To Lead An All-St Peters 200m Freestyle Podium; Kaylee McKeown Impressive Backstroke Return - Swimming World](https://news.google.com/rss/articles/CBMiswJBVV95cUxQNVlGcGpkemw2Wk5GRV9TMHJBRWU2X2pwQ2VrazVSTjZjNUtORlV3LTZzZEhJRjlWMlVfcFFycjgyQUZyQkU3cXctTlozVkhHQ2VORmZjbHJWZ2xhUUlPMzQxRWhBMk5MVVpKVTV3UVB5eV9RcktGYzJURFE3aHUwc194cmpqWFo5MFFOVXdIZGowVkd5SXdqRFpEdXZ1eUNITms3VnNlNktacy1SOHFTUW1ScjlOaFQ3VnAwejJRbmxRN2NSRkZEUF9uTGkzWEhReWRqRWtkYWZCN3RONG5xV0hoZUpFLUpObVRKaXhxUi1reDdzbko1cnZfX1MzT1RKSS1UOVhNc0pEdVl6XzkybTBGR20xcjVuNGd0aXhhWkp0TnBHRUMwVXNmTExTcjRLVm9j?oc=5)
 

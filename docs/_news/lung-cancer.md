@@ -3,7 +3,7 @@ layout: default
 title: "lung cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung cancer. 16 articles, 4 related drugs."
+description: "Health news about lung cancer. 14 articles, 4 related drugs."
 permalink: /news/lung-cancer/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about lung cancer?">
-<strong>lung cancer</strong> currently has <strong>16 news articles</strong> and 4 related drugs.
+<strong>lung cancer</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “lung cancer” and lis
 </ul>
 </div>
 
-## Related News (16)
+## Related News (14)
 
 ### [Simple breath test could catch America’s deadliest cancer without a painful biopsy - Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmtid0x0MXZldGtseWItSnBoS3Z1WVIzLVAzdDN1cDlDQmoyVUcyOWZDVFdaeFBKSEJaN1NKc1REMUxqZDlqRTcxTUpTRjZhek9hZC1wSlpmUksySGcyNmlzVFFNZ2wyRUZDZDhSUzBhSFVHUW55WU5MTzVCZUpqNFZESE9jS3RnVG5IYmJXZkdpWmIyTVdIWFJNNi1NaVdSUTdTOWZxM015WDY4eXc?oc=5)
 
@@ -144,22 +144,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMiqgNBVV95cU
 2026-11-17
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMimgFBVV95cUxObG1LVzJzQlpXb3Z0aktUVVpCdEZKZ0o3OHd5QmVLZF91ODNSRXRwMnNRZ3prZVE4Y2NNMVBoN25zU2ptTDJ5cEZqdjVsTF94VWVIWE5OSDBEYVpndVBVSUZHek9WYl9TZmJBZHFIOUZOQTBVMW9ORmdJZmg4dlY5UHJkc1JGM0ZBcm9xRFVLNGZRQzlXMGlSdVVn?oc=5)
-
----
-
-### [I Thought My Cough Was a Cold or COVID. It Turned Out to Be Lung Cancer](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDdEQVBuZWhvMFN4UWhYWUZ4RXhxMmRsaF9uRXJuLTJoREI3M2tiYkxkdEJ5b1JEeVYyYUZsVW1yTENjWlhRc1p2ekJZNFJ0bFRyM3BEYURUcEV4YURrdWNpMTBZRzlpRG84b0M1ME1HNmt1LURhcC01bEU2U3pWeGRxems1NTVkYW9UbmtaaHlLbG56bWxoSGxyQlBOVzU3ZmNZTXN2QUM?oc=5)
-
-2026-11-17
-
-Source: [Prevention](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDdEQVBuZWhvMFN4UWhYWUZ4RXhxMmRsaF9uRXJuLTJoREI3M2tiYkxkdEJ5b1JEeVYyYUZsVW1yTENjWlhRc1p2ekJZNFJ0bFRyM3BEYURUcEV4YURrdWNpMTBZRzlpRG84b0M1ME1HNmt1LURhcC01bEU2U3pWeGRxems1NTVkYW9UbmtaaHlLbG56bWxoSGxyQlBOVzU3ZmNZTXN2QUM?oc=5)
-
----
-
-### [I Thought My Cough Was a Cold or COVID. It Turned Out to Be Lung Cancer - Yahoo Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnlDMnU2RzhkOXNTM0h2US12ZHdIeGxydFVJNnNBWHpITFh4aFVaWElJNzNqeGUzMnctSE5GMkNTU3g2VkcwOWhKNHRUOUt2U2pTSnRSdzlzYkZCaUZGMlBsNExETDhuRWUxN3BkWHNfR2pyT1ZLX3dPNDBjWEpROE5nMExObUV4OWhnbm5NQ3ZTWm5kUmgwaEFFSXB5Z0ZpY2drdXZhRlZ3a2E2bmNZ?oc=5)
-
-2026-11-17
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnlDMnU2RzhkOXNTM0h2US12ZHdIeGxydFVJNnNBWHpITFh4aFVaWElJNzNqeGUzMnctSE5GMkNTU3g2VkcwOWhKNHRUOUt2U2pTSnRSdzlzYkZCaUZGMlBsNExETDhuRWUxN3BkWHNfR2pyT1ZLX3dPNDBjWEpROE5nMExObUV4OWhnbm5NQ3ZTWm5kUmgwaEFFSXB5Z0ZpY2drdXZhRlZ3a2E2bmNZ?oc=5)
 
 ---
 

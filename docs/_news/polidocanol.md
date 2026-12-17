@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Polidocanol. 10 predicted indications."
 permalink: /news/polidocanol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Polidocanol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Polidocanol?">
-<strong>Polidocanol</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Polidocanol</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Polidocanol with the latest 
 <p><a href="{{ '/drugs/polidocanol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+---
 
 ### [Turner Syndrome Market: Innovative Clinical Trials Propel](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTJwaTRxQ0c2MUxCUlNoN25UY3ktdTlCbjlfbHk5dE9kQnUzWEVsWUxMTWluRUp2QjVINUtoVlFSbllQV0NJVW85bTlSdWZUZDRHZ0hvUThpaVZsdUZKUlBCM1FXVm1RWmtLVVlGREJycWJSbnJraFYycnFnNWU4UXltb2FnX21UY1M4NnVyb1EzUTFTTXBN?oc=5)
 

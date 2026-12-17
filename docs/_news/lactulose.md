@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [This Habit Could Lower Your Kidney Stone Risk, New Study Suggests](https://news.google.com/rss/articles/CBMic0FVX3lxTE5wbU90Nm1PbVBxYXUySE9UV0JuNDIzTExWZHJxRWpfSkhEeV9aTU1ybVZvdDNHcHliQkdMc2JCR05IUjdjaDJaZTlhUmh6MXBUYlk4eU9EV2tuTEYyUGxjelcyOWJCb3BkWjVhNU5jYTJEaEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kidney stone</span>
+
+<span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [EatingWell](https://news.google.com/rss/articles/CBMic0FVX3lxTE5wbU90Nm1PbVBxYXUySE9UV0JuNDIzTExWZHJxRWpfSkhEeV9aTU1ybVZvdDNHcHliQkdMc2JCR05IUjdjaDJaZTlhUmh6MXBUYlk4eU9EV2tuTEYyUGxjelcyOWJCb3BkWjVhNU5jYTJEaEE?oc=5)
+
+---
 
 ### [Immune Suppression Linked to Poorer Cholangiocarcinoma Outcomes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0RoMmItZExwVzI4dkw3dmlqUWpqV2J2UUFkMEtLWFEwLTZ1TzhXeGZXTlBFTmxfeXcxekFKQXItbXBoaUttUXZncEpubWl0LXlKZnlSVUFqbEpMb3ZhYTJFaDJXOHotTDFsaU0yb3JUby1ERV8zX0c5NnRVQ0M2WXlVSmxhd1FFdUpkSTkwTklrWV9vWjQxUWZqOWlyU19YT1ZGZTROS2R0TW8?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Acarbose News
@@ -70,6 +70,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPb
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [The Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnI3blJsNzNOTnpmREQteWVpWmJvdVNMU292MFo2Y3lMMGZKQTVOMHFYX2NnOG5lT3R4VW1DQS1RZUxPaHI3SFJnT1padGtmTGJfdEhoNFUzV0xKMVFmZjBiQjhLcDJad1p5Vll1R2xNYm5DNjlELVZrOUFGaXI3S1gtZmNQaEhFcUdZWnVsOTNveXRsVFV2T0RraHQ?oc=5)
+
+---
+
+### [Men with private issue had double the chance of testicular cancer — plus higher risk of heart disease and dying early: study - New York Post](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbk00LVktLUQ2N01EUGFFNWpJZlFwVldLcG9oeWNnS3JCd0h1cDdJRWxYTFBKSG0yajcwMnFYUlZQY3VxMllQM0E2Z0RsbXh6b0YxTWxnSUtUY0o0QzJGT2JGaHVPQ2hPZnMyd3VidDdleVNoOVdPMEJ0VjB1Z3d6Z2hUVTVKZUJGZjRPUGxUdXFGOWsyanZUVUhMT2dhSEV4SWNGbzlqeEQyeU9OdE01a1ZXY0xBT3kzUk1LMHcxSl9razQyQW9oYWQ5b3dOVmllbUlUMVl2cHVkT1EyOUF0STgtd3FvMjNLUWJtNk1WczQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbk00LVktLUQ2N01EUGFFNWpJZlFwVldLcG9oeWNnS3JCd0h1cDdJRWxYTFBKSG0yajcwMnFYUlZQY3VxMllQM0E2Z0RsbXh6b0YxTWxnSUtUY0o0QzJGT2JGaHVPQ2hPZnMyd3VidDdleVNoOVdPMEJ0VjB1Z3d6Z2hUVTVKZUJGZjRPUGxUdXFGOWsyanZUVUhMT2dhSEV4SWNGbzlqeEQyeU9OdE01a1ZXY0xBT3kzUk1LMHcxSl9razQyQW9oYWQ5b3dOVmllbUlUMVl2cHVkT1EyOUF0STgtd3FvMjNLUWJtNk1WczQ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cU
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxONUtCbGxFOTAwOUlzWjAyclZLODd0WUhOZDNHMHM0aENqZEkzVVFzblFQR1p0V3puUEh4QnlxQUlOTWRwVFhiTGVtU0FzVXQ4dFBNSEJyNEFaSmpkekRtYjBfMEZrTGhFV0JNS05KOVE5UEJpY1BCcEJieTZnLXFiMU5DbWo0cmljZ053NHR1OWxMQ1BHSHpjSm83WmFUemtDVHFwTDRUSzhBNHpvZnM1endUTXo2UEVHeERuQmxRYmItVU82VHcyci04MVVNb1dfSVZGWmIzSS1SMXE4TXZkMm9veVlHREl0OGM0QlJPbVZfN2VYOXBCa1JhaUpncXV0cWtUOFpGb1lyWTNhaGVaZkdRenBNTTdnTWVIeWJRR293UFR1NnN1dEptbUQ4VzJBQXhyb3Bn?oc=5)
-
----
-
-### [Millions of Americans Have This Condition. It Might Raise Your Risk of Alzheimer’s by 53%](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlVfQlpWaExhdTRqWS1fMF8zSE9nclQwY2otZlZUbUZQdWVsWE55UFNuOFktcGpGeWJPN0E3TTF6aTdYc2VnaXlVY2hCSmZGczdjMzJBcXIwVUR0MWNJWGEzenp2U1NGQ3U2dThkZ21tSHBVa1RzV1BiVGVnRkZCVndUVHd5NG1TeHY3cg?oc=5)
-
-2026-11-27 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlVfQlpWaExhdTRqWS1fMF8zSE9nclQwY2otZlZUbUZQdWVsWE55UFNuOFktcGpGeWJPN0E3TTF6aTdYc2VnaXlVY2hCSmZGczdjMzJBcXIwVUR0MWNJWGEzenp2U1NGQ3U2dThkZ21tSHBVa1RzV1BiVGVnRkZCVndUVHd5NG1TeHY3cg?oc=5)
 
 ---
 

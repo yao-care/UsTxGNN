@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (17)
+
+### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
+
+---
+
+### [Greyhound Ladbrokes Hosted Pots 520m Thu 17 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMipAFBVV95cUxOck9aVFBYWUxpM3huUFZ4RzV0RjJwdDFWekVKcWI0M1EtLXFZMklSUTZyRWpnMUVmM0dtblJVSTNVV0tCakE0Z2xqQ3pCaC15S2ExcFJVNVF2SzNpNi1TcjJVZEdQMkdNUnIwQm9IckRldTVqbk9RTll5TVprbUNZbFc5WjBaM3p2dGYzdjlCcEJNWU9NTG83OXU1SW92ZXI3SDlWWQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMipAFBVV95cUxOck9aVFBYWUxpM3huUFZ4RzV0RjJwdDFWekVKcWI0M1EtLXFZMklSUTZyRWpnMUVmM0dtblJVSTNVV0tCakE0Z2xqQ3pCaC15S2ExcFJVNVF2SzNpNi1TcjJVZEdQMkdNUnIwQm9IckRldTVqbk9RTll5TVprbUNZbFc5WjBaM3p2dGYzdjlCcEJNWU9NTG83OXU1SW92ZXI3SDlWWQ?oc=5)
+
+---
+
+### [Golden Knights' Trevor Connelly: Pots power-play tally - CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUNzNTFWRW42RjBhU3JYc293SzAxaktHdWtIamF3REhscV9PNF83YVBoeGI0WXJHTVlXbnNSQ2c0Ynl5QW9jemF3V2tKQlBfQ1F1YUlHTmFhV2ZBZEl3Yk1ONk9teHM2d25BOWx2cjNsRE9lSGlyODF3ZTlpMmJKbXVPMVcycGJZTDNyVktNS05BeUVqQzN0UldyT1NpQjc1?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUNzNTFWRW42RjBhU3JYc293SzAxaktHdWtIamF3REhscV9PNF83YVBoeGI0WXJHTVlXbnNSQ2c0Ynl5QW9jemF3V2tKQlBfQ1F1YUlHTmFhV2ZBZEl3Yk1ONk9teHM2d25BOWx2cjNsRE9lSGlyODF3ZTlpMmJKbXVPMVcycGJZTDNyVktNS05BeUVqQzN0UldyT1NpQjc1?oc=5)
+
+---
+
+### [Holiday Bites: A guide for people who think pots and pans are for banging, not cooking - Argonaut News](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM2QldiMXlia3MzNGtzQ2VraXRqSzAzcUdnbS1HNFhEWnZHb2ZYSTdvSDNfWjdjWV9pT3lnaEJnMkRBcF9jTXBfdXRIWmFLeUtzTVhsWGVPaGJ1a0Q4VG1GY1JRRjEwSkYtSEcwaFdqNzQ1TURBaDhqc2dTTnNKT2U5LUh4OVU0YjFYMHRMTklTSjFheGl3X0hwQmh3SVVSVVZmSWFKQmx5RDVuNE92Vmx6Q1ZYclFHM1ZUdmlRaENEX09qTVNVU3owZlYzamZ0NWxNLXNpdDZfaFhsWXhnWXI3MXpYRmJtWHJUeWJmS3MwWHVLd09aa0RB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Argonaut News](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM2QldiMXlia3MzNGtzQ2VraXRqSzAzcUdnbS1HNFhEWnZHb2ZYSTdvSDNfWjdjWV9pT3lnaEJnMkRBcF9jTXBfdXRIWmFLeUtzTVhsWGVPaGJ1a0Q4VG1GY1JRRjEwSkYtSEcwaFdqNzQ1TURBaDhqc2dTTnNKT2U5LUh4OVU0YjFYMHRMTklTSjFheGl3X0hwQmh3SVVSVVZmSWFKQmx5RDVuNE92Vmx6Q1ZYclFHM1ZUdmlRaENEX09qTVNVU3owZlYzamZ0NWxNLXNpdDZfaFhsWXhnWXI3MXpYRmJtWHJUeWJmS3MwWHVLd09aa0RB?oc=5)
+
+---
+
+### [Gauthier pots pass in tight](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG9JcDRxY2dFZ05TZ1Y2ZFJYdVZBTkxpdnpaNXktTThlWmZfNGF6aWxPbkthbWUxM1pOMnF2QjQ2LU95dGdaYkd0UWpuSVQ3OGZCMDZ6SmtWcXdOLUpTcVV2Z0ZwX0JRQ205YTdiUHgyODVKdWF1Qk5uSm44X3dGZklCUWMwSk1LSDVLalkwWnVnSjNFYzZPNg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [NHL.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG9JcDRxY2dFZ05TZ1Y2ZFJYdVZBTkxpdnpaNXktTThlWmZfNGF6aWxPbkthbWUxM1pOMnF2QjQ2LU95dGdaYkd0UWpuSVQ3OGZCMDZ6SmtWcXdOLUpTcVV2Z0ZwX0JRQ205YTdiUHgyODVKdWF1Qk5uSm44X3dGZklCUWMwSk1LSDVLalkwWnVnSjNFYzZPNg?oc=5)
+
+---
+
+### [Greyhound LADBROKES HOSTED POTS 350m Thu 17 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dsRVpSMUFpLXB6ZU4tOWpmWmR1VXVYVFdnc2ljRWVWWlRtUlZ1dU8td0dPNzJGelA3bEhkNXRGdUlZb3RKbGZlNGFyaDBiOEJ3cTVzRG1WdlQtTUtRWUltcG9vaEVHQzlzS3BKYzZYR2l6dUI1TlI1QzNZNW5OOUJLWWx6UFB1Z0JtZkhEMTRLUnJWTHlnVU10MF9fVVpFeXdQTjFKdi1RNl9WTmd1dmhB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dsRVpSMUFpLXB6ZU4tOWpmWmR1VXVYVFdnc2ljRWVWWlRtUlZ1dU8td0dPNzJGelA3bEhkNXRGdUlZb3RKbGZlNGFyaDBiOEJ3cTVzRG1WdlQtTUtRWUltcG9vaEVHQzlzS3BKYzZYR2l6dUI1TlI1QzNZNW5OOUJLWWx6UFB1Z0JtZkhEMTRLUnJWTHlnVU10MF9fVVpFeXdQTjFKdi1RNl9WTmd1dmhB?oc=5)
+
+---
+
+### [Prepare for all your holiday cooking with a fresh set of HexClad pots and pans while it’s more than $450 off - Fox News](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQmdZVHhsS1hGWmgwb3VJMkZYRDhwQl91WEJHTXMtWk9EeHl4MWJ0UjBtYzZOZmxBX1YySTg2OTR5MEh0UW1pMDBJaGx2SXhFbUpEekxpaC1aeHpDclI5ZQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQmdZVHhsS1hGWmgwb3VJMkZYRDhwQl91WEJHTXMtWk9EeHl4MWJ0UjBtYzZOZmxBX1YySTg2OTR5MEh0UW1pMDBJaGx2SXhFbUpEekxpaC1aeHpDclI5ZQ?oc=5)
+
+---
 
 ### [Tyrosine-containing fungal HscA orthologues contribute to host membrane damage](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WE9icHk1MTdvSF96UDJCbUZ4MlZHUHJWV2x0TXQzRmZKR05yWV9YMkQ4bU03RHNyQ2hDc0ZDdzFTM3AtUklta0NjbFJUWktSWldMZFhqSGhqMFI2VjBV?oc=5)
 

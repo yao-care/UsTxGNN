@@ -84,6 +84,26 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13
 
 ---
 
+### [When scans can’t find where cancer began, how a blood test can offer clues - The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMjczTHlabVlsTld3X3YzZlE1UVdYZDJDVW1VdHFWRF9CQ3N5ekdkQTJJMk1ZcjRzSlVFbF8xTy1XWGVIOGJUekdMT0JWUk1ab3JXWGhMMFh4ZHRQSkVzaVNfZEpINWtHVVVUNm9VMVhJdXhRNFo0dUlKV3BLQUhjamxVMGRXYUxUdVRJSkZidm9BQWhGU2E0bVhxeFF4QkpQcGU5SHhnZ2RFNjZaRFV3aWpWZUtyY3RpLTdiSzU0ekk2dVlFbVFqSGc5Sy14UWUwcXJTN2RWdXNfRG4zYjlIMERXWkvSAeoBQVVfeXFMUHkwX1JKMFVMdnNLQmRpSmdYWloxY254eWJfX1BJaHMxdVdWUTVJck1Ub3I2X2t1MXRuUXpTMmtrM1NFckZBMkwyaDExWXNWUUp2MnJrR3EtRnFzSHlrZ3N1WjA4U2dIY2NCVjBFTXVrd0drNzBuWFpLbDZvZFkxbVo4V00wVEwwLWF3N0hIRWNKVWdsdXNpSWM0VDliN242OFk0bUV2QU5zdDR2bmJGd2RKMF8tWHJONk9sM25MMXhVVC0xSktDS1UxU0wycUNUbmZNVTI2RjI5cUZhUV9xZXJkaXVPVTdKdkJn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMjczTHlabVlsTld3X3YzZlE1UVdYZDJDVW1VdHFWRF9CQ3N5ekdkQTJJMk1ZcjRzSlVFbF8xTy1XWGVIOGJUekdMT0JWUk1ab3JXWGhMMFh4ZHRQSkVzaVNfZEpINWtHVVVUNm9VMVhJdXhRNFo0dUlKV3BLQUhjamxVMGRXYUxUdVRJSkZidm9BQWhGU2E0bVhxeFF4QkpQcGU5SHhnZ2RFNjZaRFV3aWpWZUtyY3RpLTdiSzU0ekk2dVlFbVFqSGc5Sy14UWUwcXJTN2RWdXNfRG4zYjlIMERXWkvSAeoBQVVfeXFMUHkwX1JKMFVMdnNLQmRpSmdYWloxY254eWJfX1BJaHMxdVdWUTVJck1Ub3I2X2t1MXRuUXpTMmtrM1NFckZBMkwyaDExWXNWUUp2MnJrR3EtRnFzSHlrZ3N1WjA4U2dIY2NCVjBFTXVrd0drNzBuWFpLbDZvZFkxbVo4V00wVEwwLWF3N0hIRWNKVWdsdXNpSWM0VDliN242OFk0bUV2QU5zdDR2bmJGd2RKMF8tWHJONk9sM25MMXhVVC0xSktDS1UxU0wycUNUbmZNVTI2RjI5cUZhUV9xZXJkaXVPVTdKdkJn?oc=5)
+
+---
+
+### [Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+---
+
 ### [Ontario cancer patients seek to appeal court ruling on out-of-country treatment funding](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkUyeHkzVmNLQ3ZIME5nTmpmb3V0cW1SbEVocDJCWk5wMmdSY0ZFTjZ5V0NLTmZERll5UVd6cGl5RGNjVnRRalY3UmZjTXlYMUlhbVdobVlRME55eVRjWERqR0d3UkVtYURCSUdrZXFIaWt6MFAyUjJFM00tTlJsdWtuWWRzODJGVUhsQnVZSTllYW9jbzdqSTRhanhlcEtBazhLakpFRmVFbzhmSFZPUmhSOWpjcHk2TGF5dmZSN3ZTX0Q5Sm5XckJxcmlWRlgxT2RGWjYwTko?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -91,6 +111,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHc3ei13
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [ElliotLakeToday.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkUyeHkzVmNLQ3ZIME5nTmpmb3V0cW1SbEVocDJCWk5wMmdSY0ZFTjZ5V0NLTmZERll5UVd6cGl5RGNjVnRRalY3UmZjTXlYMUlhbVdobVlRME55eVRjWERqR0d3UkVtYURCSUdrZXFIaWt6MFAyUjJFM00tTlJsdWtuWWRzODJGVUhsQnVZSTllYW9jbzdqSTRhanhlcEtBazhLakpFRmVFbzhmSFZPUmhSOWpjcHk2TGF5dmZSN3ZTX0Q5Sm5XckJxcmlWRlgxT2RGWjYwTko?oc=5)
+
+---
+
+### [Men with private issue had double the chance of testicular cancer — plus higher risk of heart disease and dying early: study - New York Post](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbk00LVktLUQ2N01EUGFFNWpJZlFwVldLcG9oeWNnS3JCd0h1cDdJRWxYTFBKSG0yajcwMnFYUlZQY3VxMllQM0E2Z0RsbXh6b0YxTWxnSUtUY0o0QzJGT2JGaHVPQ2hPZnMyd3VidDdleVNoOVdPMEJ0VjB1Z3d6Z2hUVTVKZUJGZjRPUGxUdXFGOWsyanZUVUhMT2dhSEV4SWNGbzlqeEQyeU9OdE01a1ZXY0xBT3kzUk1LMHcxSl9razQyQW9oYWQ5b3dOVmllbUlUMVl2cHVkT1EyOUF0STgtd3FvMjNLUWJtNk1WczQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbk00LVktLUQ2N01EUGFFNWpJZlFwVldLcG9oeWNnS3JCd0h1cDdJRWxYTFBKSG0yajcwMnFYUlZQY3VxMllQM0E2Z0RsbXh6b0YxTWxnSUtUY0o0QzJGT2JGaHVPQ2hPZnMyd3VidDdleVNoOVdPMEJ0VjB1Z3d6Z2hUVTVKZUJGZjRPUGxUdXFGOWsyanZUVUhMT2dhSEV4SWNGbzlqeEQyeU9OdE01a1ZXY0xBT3kzUk1LMHcxSl9razQyQW9oYWQ5b3dOVmllbUlUMVl2cHVkT1EyOUF0STgtd3FvMjNLUWJtNk1WczQ?oc=5)
 
 ---
 
@@ -294,16 +324,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMirgJBVV95cUxQ
 
 ---
 
-### [New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment - The New York Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmdxY0ZscHptR3ZiSHh6RHFfcmFmZUlLXzBHbXh4a0YtbzhXbVpadHRsdWpsMjJfYVpJTW1zZExHNGNtc05oVWlkQm1jSEJ3OFJsTVNwNEs3YmhTTmFqVklYYlVrelBudkhOYUtoZ0tVQmktWFNUSWVwemxNbEdXTngtbGVrV2tSdkRjTA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmdxY0ZscHptR3ZiSHh6RHFfcmFmZUlLXzBHbXh4a0YtbzhXbVpadHRsdWpsMjJfYVpJTW1zZExHNGNtc05oVWlkQm1jSEJ3OFJsTVNwNEs3YmhTTmFqVklYYlVrelBudkhOYUtoZ0tVQmktWFNUSWVwemxNbEdXTngtbGVrV2tSdkRjTA?oc=5)
-
----
-
 ### [What is basal cell carcinoma? Lindsey Vonn undergoes surgery to remove cancer cells from eyelid - THE WEEK](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemxXLTVuTkRwQXlieXNMbjlmc1ljRGh1emRFMUJWWTRRUGQ4WV9iRUI4NHlUeGhmZkQ3Sy16WHRFTXRQVEZIRjBZdWNWRXM3aE5meklTWUlWV2VzY1lmNG1nS3ktb2FNUmRNNkMtcHJ2M0FKeFBVLWpyeFJjZzkxbEhfc29BNHd1aXZ4NUV5NExmT0hjLVIyd3ZYTG5VUGpFM3lLa2hieU5jV2VhWnpNYkN2VGJ3RnVvZ21vdzJPM3UtX3ZFbEFBekhFVFMxc1hsYmhkYWU3ZGIwVWFDTXc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span>
@@ -454,6 +474,16 @@ Source: [International Atomic Energy Agency](https://news.google.com/rss/article
 
 ---
 
+### [New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment - The New York Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmdxY0ZscHptR3ZiSHh6RHFfcmFmZUlLXzBHbXh4a0YtbzhXbVpadHRsdWpsMjJfYVpJTW1zZExHNGNtc05oVWlkQm1jSEJ3OFJsTVNwNEs3YmhTTmFqVklYYlVrelBudkhOYUtoZ0tVQmktWFNUSWVwemxNbEdXTngtbGVrV2tSdkRjTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmdxY0ZscHptR3ZiSHh6RHFfcmFmZUlLXzBHbXh4a0YtbzhXbVpadHRsdWpsMjJfYVpJTW1zZExHNGNtc05oVWlkQm1jSEJ3OFJsTVNwNEs3YmhTTmFqVklYYlVrelBudkhOYUtoZ0tVQmktWFNUSWVwemxNbEdXTngtbGVrV2tSdkRjTA?oc=5)
+
+---
+
 ### [Olympian Lindsey Vonn Reveals Basal Cell Cancer Near Eyelid: An Oncologist Explains The Condition](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUQ2QmJ2U0hDMnJBVHA2WTVrc3VlcnBDNThBdGZSdGhsR09IMUltU20tNE9QNGlaYzlRaHdPaWxlRVptUW01b19SeWZld0Jhb1pPSlZveklOQy00NEw2b04waEF1cjNreEdLSmhvZmIycTVxaHRWeU15emk3QVZhVnlvY3dMVzZ0WGNDZDE4em9LZzBTTWwwWmNRc1IxOVZqV3Z2ODVmMHg5N2pMeGRqQ1EwUHo?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span>
@@ -511,36 +541,6 @@ Source: [People.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTXctTk
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [STAT](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
-
----
-
-### [“I’m Marrying Myself”... Chinese Woman in Her 20s With Terminal Cancer Holds a Wedding and Funeral](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fbFkzMWFyVThTN3VyRXVQOTFBR2FRSVJGOVRCYjRzV28xTEc0YUFTdWlNeGxSWF9venJZWWNfTDF6aHNUVzk2RTlmRXhKanpRb2ljNDJTN3Y?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fbFkzMWFyVThTN3VyRXVQOTFBR2FRSVJGOVRCYjRzV28xTEc0YUFTdWlNeGxSWF9venJZWWNfTDF6aHNUVzk2RTlmRXhKanpRb2ljNDJTN3Y?oc=5)
-
----
-
-### [Olympian Lindsey Vonn has cancer cells removed from eyelid](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVZLOFctR1hGYUVlV0F6QTY2QUEyUmdHRWZnZjRVM0JBaV90U1phNFVBZmltaWZnMDlOcnE1LTZfZXg2OHJxZVhYTHEzSG56RG8zXzBZd3l3RG5tWkdfUGpLT19udkpONlU2U1RrZERadzdxY3dYNmxEMjRXZERwcWE4S1J0OGdOckxkbWl4b2lDOUt5cUhQRUQwdUtCM21jQmNFajJOQ3MtQQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [ESPN](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVZLOFctR1hGYUVlV0F6QTY2QUEyUmdHRWZnZjRVM0JBaV90U1phNFVBZmltaWZnMDlOcnE1LTZfZXg2OHJxZVhYTHEzSG56RG8zXzBZd3l3RG5tWkdfUGpLT19udkpONlU2U1RrZERadzdxY3dYNmxEMjRXZERwcWE4S1J0OGdOckxkbWl4b2lDOUt5cUhQRUQwdUtCM21jQmNFajJOQ3MtQQ?oc=5)
-
----
-
-### [Randy Moss Health: Cancer Survivor Interviews Bengals Stars - PopTV Culture](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XOGFENTVFOS1MSmtCaTVRNm1VQnZpUzlidXdlMkd1cVpzb2lMRjRNdndlRU1KYjM5T2VlTHhGY2ZwZjk1QjhhbUFuTkcxak5wR0p0Ynpn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [PopTV Culture](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XOGFENTVFOS1MSmtCaTVRNm1VQnZpUzlidXdlMkd1cVpzb2lMRjRNdndlRU1KYjM5T2VlTHhGY2ZwZjk1QjhhbUFuTkcxak5wR0p0Ynpn?oc=5)
 
 ---
 

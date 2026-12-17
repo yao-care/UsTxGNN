@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,97 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (37)
+
+### [“Death Traps”: Driverless Trucks Are Now Hauling IKEA Furniture Down Texas Highways at Night — and Truckers Say Their Jobs Are Next](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeEJSUGl2ZDVpLUZCMERFZFdNUUhNTXVsVUlGcmFYcVA5QUQ5SFpPc1p4XzRxTDRzZDROeDdmaExRVUR3ME9NN3lDaW5TZ3NIRHc5NmZleWFjZmlnWl9kY2hmS1F5T244Qms5QXAzb3V0UXY0YjdiSzBJSkZFR1I0d2xkVDZGSGxMb21DSGxUb0pWNFpndnNnb3ZKQzNsT3A2R2VTS1lCUVE5NllTZVRJQm9LbzBPOXZxNE5ucFNWWXBuaFFVVXlGbGhDbXBRY2R5X2l1azdCTzRySGppMkJjNXgwYllHU3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeEJSUGl2ZDVpLUZCMERFZFdNUUhNTXVsVUlGcmFYcVA5QUQ5SFpPc1p4XzRxTDRzZDROeDdmaExRVUR3ME9NN3lDaW5TZ3NIRHc5NmZleWFjZmlnWl9kY2hmS1F5T244Qms5QXAzb3V0UXY0YjdiSzBJSkZFR1I0d2xkVDZGSGxMb21DSGxUb0pWNFpndnNnb3ZKQzNsT3A2R2VTS1lCUVE5NllTZVRJQm9LbzBPOXZxNE5ucFNWWXBuaFFVVXlGbGhDbXBRY2R5X2l1azdCTzRySGppMkJjNXgwYllHU3M?oc=5)
+
+---
+
+### [Kevin’s Christmas traps leave the Wet Bandits with a headache - Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+---
+
+### [#NigeriaDecides2027: 10 election misinformation traps and how to spot them - Africa Check](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUZlZE53OU91amR2cDdKUVg2MWpwRXV2cVl5RGl6MFZEZDZ5NGstbk95ejVhOEM2THJTNHMyRnpzYTZEeEs3VFVMbFNJQkZJQ1hScEN3SlNiU0s1SzJScmU2NXRUNkFzc25jZFFlMzllemozSXJnMUZqRkdZQnRGR0U4TEVlUmRaOUJkV2VRRDNYb3dwbGRRUjdVYUNCVXpZcHctSFJvcDVaM1FNeFpJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Africa Check](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUZlZE53OU91amR2cDdKUVg2MWpwRXV2cVl5RGl6MFZEZDZ5NGstbk95ejVhOEM2THJTNHMyRnpzYTZEeEs3VFVMbFNJQkZJQ1hScEN3SlNiU0s1SzJScmU2NXRUNkFzc25jZFFlMzllemozSXJnMUZqRkdZQnRGR0U4TEVlUmRaOUJkV2VRRDNYb3dwbGRRUjdVYUNCVXpZcHctSFJvcDVaM1FNeFpJ?oc=5)
+
+---
+
+### [RareX homes in on potential copper traps - The Australian](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExzSWo1RERDU3VNd3VKNmtDMkhON3NyOVA4eWpIWFZMcXVuWEs2OVplbEd3MGFMSEVKbUhEU1N3aEVmRWU3YkRHZU4wYXpGQ1V5Y2pESE8ybGtrMUdsaVpQMFlpZ0xJYnlHamQyLTVVRTdmcUw5WHdsRS1IUTAyc3pnSHE0STN6VHNDSjY4T0dsZVVIeXBIQjFkc3lhVlBqRVdzVGpTckt5YXhLT1FxYU56OFlfN3l2WmczRGI5bnhPT0kxQVBESlZ6Z21WX2hUWklzT25PRlFpSjc3aXVn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Australian](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExzSWo1RERDU3VNd3VKNmtDMkhON3NyOVA4eWpIWFZMcXVuWEs2OVplbEd3MGFMSEVKbUhEU1N3aEVmRWU3YkRHZU4wYXpGQ1V5Y2pESE8ybGtrMUdsaVpQMFlpZ0xJYnlHamQyLTVVRTdmcUw5WHdsRS1IUTAyc3pnSHE0STN6VHNDSjY4T0dsZVVIeXBIQjFkc3lhVlBqRVdzVGpTckt5YXhLT1FxYU56OFlfN3l2WmczRGI5bnhPT0kxQVBESlZ6Z21WX2hUWklzT25PRlFpSjc3aXVn?oc=5)
+
+---
+
+### [Musk Says GTA 6 Coil Traps Thieves: 1 Quote, 0 Licenses](https://news.google.com/rss/articles/CBMinwFBVV95cUxPakxKVUIxVGxNQkdGeUJpek1yM0tFMzltR0tzb1loUjRxZ0dhdmxxX3FnRVVCTGd1RUFiX3lCMjdyTkwzWVJ3WW5pSXRYWDBpTWxSTTVleUhIVU1BZElmeVV5ZUNBYWZZYm1OaWpQSXJ2bXEwYUl0X3VrZEU2ZnQ5eENKenQ2bk9FNl84UU5oTHIwY2JKR09aVVg1QjFPZU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [shattered.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxPakxKVUIxVGxNQkdGeUJpek1yM0tFMzltR0tzb1loUjRxZ0dhdmxxX3FnRVVCTGd1RUFiX3lCMjdyTkwzWVJ3WW5pSXRYWDBpTWxSTTVleUhIVU1BZElmeVV5ZUNBYWZZYm1OaWpQSXJ2bXEwYUl0X3VrZEU2ZnQ5eENKenQ2bk9FNl84UU5oTHIwY2JKR09aVVg1QjFPZU0?oc=5)
+
+---
+
+### [We Deserve Streets That Aren’t Death Traps - California Globe](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRZzRZWWxzZUpyakV1ZEU3Ri10WGNZeU5DWThZVUtFeUZ0TU1IWndjaHRVaGwzVjA5WUpBd2VXelZNQVBkUXdyMjBIYlVwbV9NS2FHRS1tSWtDN2dKdG51ZkV5dzZOUnNRam5SVTBzSjNqUHhHWGZnb1VkbmJvZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [California Globe](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRZzRZWWxzZUpyakV1ZEU3Ri10WGNZeU5DWThZVUtFeUZ0TU1IWndjaHRVaGwzVjA5WUpBd2VXelZNQVBkUXdyMjBIYlVwbV9NS2FHRS1tSWtDN2dKdG51ZkV5dzZOUnNRam5SVTBzSjNqUHhHWGZnb1VkbmJvZw?oc=5)
+
+---
+
+### [Video: THE LOWDOWN Scene Traps Ethan Hawke's Lee in a Trunk](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHBwMkhfUGljSzBhTTlCSnc1VlV2bXNHOWluZnAtazNmbDU4c2Z0bEpPeEpKb3VSaG1DQ0RFRlI0TnNtM0hYb2VTdnZRYWxiaTR2OHVGZzF2MW1qZnhwejg2a0Fhc3NQbVBVVDlZVjMzMERfM19Tamd3OXQ0bjdWcHhuMXdvYlFJT3NIR2FOdmYta3VDTmowT1R3bUMxTmNJQUZXMmt2ejR3UlhhNFBN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHBwMkhfUGljSzBhTTlCSnc1VlV2bXNHOWluZnAtazNmbDU4c2Z0bEpPeEpKb3VSaG1DQ0RFRlI0TnNtM0hYb2VTdnZRYWxiaTR2OHVGZzF2MW1qZnhwejg2a0Fhc3NQbVBVVDlZVjMzMERfM19Tamd3OXQ0bjdWcHhuMXdvYlFJT3NIR2FOdmYta3VDTmowT1R3bUMxTmNJQUZXMmt2ejR3UlhhNFBN?oc=5)
+
+---
+
+### [Private Credit Funds: Trips and Traps - Akin Gump Strauss Hauer & Feld LLP](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdGNaLUFjNmtQdkJpTVZENThrVkpHYlZPbWxjR0FtVDNzeWg4R0tXZXFaNlJ1bmw2M0RGbzNETV8yOXdqQU54N0prckcxa1Y2a3dTcVBPVkcyeHBqWHZPRHdacmZubFdBYUVrNEl1aUxaY2o4SHVfUjVBZ2VQQUNVVDZwZmp2Z3M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Akin Gump Strauss Hauer & Feld LLP](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdGNaLUFjNmtQdkJpTVZENThrVkpHYlZPbWxjR0FtVDNzeWg4R0tXZXFaNlJ1bmw2M0RGbzNETV8yOXdqQU54N0prckcxa1Y2a3dTcVBPVkcyeHBqWHZPRHdacmZubFdBYUVrNEl1aUxaY2o4SHVfUjVBZ2VQQUNVVDZwZmp2Z3M?oc=5)
+
+---
+
+### [Victory! Hidden Hills, California, Bans Cruel Glue Traps - People for the Ethical Treatment of Animals (PETA)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk9MYXBOTjlhVEtNZVNGVU5pZTBOOVgwbTBrc0lRYUQ0cVpzS05OQWlnVjJ3YkJtN3l5ZWp6YW5vRFlHT2ozRUdYSHQ5bnZ2ZXR2RFNDSV94TnRtaHZSdVZYQjl2bFkxMjV4MHh0ZDRMWDJwc3pvallCY3A5M1BEVTNJZWxQMXJHai1tenM3d2FmbGJQakRoa25jZnY?oc=5)
+
+2026-12-16 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [People for the Ethical Treatment of Animals (PETA)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk9MYXBOTjlhVEtNZVNGVU5pZTBOOVgwbTBrc0lRYUQ0cVpzS05OQWlnVjJ3YkJtN3l5ZWp6YW5vRFlHT2ozRUdYSHQ5bnZ2ZXR2RFNDSV94TnRtaHZSdVZYQjl2bFkxMjV4MHh0ZDRMWDJwc3pvallCY3A5M1BEVTNJZWxQMXJHai1tenM3d2FmbGJQakRoa25jZnY?oc=5)
+
+---
 
 ### [Spend $100 to save $20? Holiday shopping traps that cost you more - WCPO 9 News](https://news.google.com/rss/articles/CBMivAFBVV95cUxORWZfSW92MUJQYjdzREhqcHJDVV9LbE45SllYN212ZGZyYTVwVFBQcllReExWWWJENkg1NmIxb1k0eHJFZU80NWNYZlByTlp1dldmSU45Sk1NVEVISVRKekZDVC0xV2dHT19XcldfcFQ3cTc1SUFud2FJRjFSN0dnZkozbFNRaFNfdHF5N3FEWU5tdkpCTVJ1Z0lyazRDTDc1b0ZNX0hlWWNESkplM2Jub2d3ZVhvQ2FQWjZpZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Ziconotide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ziconotide?">
-<strong>Ziconotide</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
+<strong>Ziconotide</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [GLP-1s, Obesity, and Psoriatic Disease + Closing Takeaways](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUhDTWdtTVBqUktTVTljT2VVdFBFeHlZdms2dzdTU2xGNlRNMjJfRDUtNnMyRXJGRzVTbkdYVjFvMklRZ1dYOVYyMEJCTWNLcjFRUFVrSkhIRF9BNU9uOVZDZExYRjEtN2lnZmxwUWUzek1NYkpzV0RFUVFyUUw5N2NUUUxPUmJtcFVF?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriatic disease</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUhDTWdtTVBqUktTVTljT2VVdFBFeHlZdms2dzdTU2xGNlRNMjJfRDUtNnMyRXJGRzVTbkdYVjFvMklRZ1dYOVYyMEJCTWNLcjFRUFVrSkhIRF9BNU9uOVZDZExYRjEtN2lnZmxwUWUzek1NYkpzV0RFUVFyUUw5N2NUUUxPUmJtcFVF?oc=5)
+
+---
+
+### [Identification of candidate biomarkers for preeclampsia using widely-targeted quantitative lipidomics](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWTTlESC1zSnZUc1JNcUMyQ2d4WU1ka3NqNzN3Z2lkQmlscDNnRnI0MVZhR0tfU3U3ZXpEREJTRDl0WERWbDlTQ29sb0VBc3ktTWJsVHRiZl9sakFwVlVj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWTTlESC1zSnZUc1JNcUMyQ2d4WU1ka3NqNzN3Z2lkQmlscDNnRnI0MVZhR0tfU3U3ZXpEREJTRDl0WERWbDlTQ29sb0VBc3ktTWJsVHRiZl9sakFwVlVj?oc=5)
+
+---
+
+### [Royal Bolton Hospital trials new pregnancy screening test to detect pre-eclampsia earlier - National Health Executive](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTW1wMWRNOEpXRGhrNFU4MmdTUnEzVzF2Rm9SbF9tcHVTYmNIZV8tamYxX2N1cF9XRHg0U3RGZHlOMmhCdGwzYUp5TFR1eldKei1YaFluTjNadW1zQnRIajNRNHZ4YmZGSUVySUN4YW1Xa3lKQ1hMUFVwR0JDYTAyMDRWQWdRc0FJc2s2Z2hvenZXelZ3UVV3OXRReldVUUZTWldjRXpNak1UN3NwYW84XzdmTDRvT0M0cGZTRHgyT2N1RGVHb1FZNGhVclROSy1M?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pre-eclampsia</span>
+
+<span class="news-basis">Link: “pre-eclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [National Health Executive](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTW1wMWRNOEpXRGhrNFU4MmdTUnEzVzF2Rm9SbF9tcHVTYmNIZV8tamYxX2N1cF9XRHg0U3RGZHlOMmhCdGwzYUp5TFR1eldKei1YaFluTjNadW1zQnRIajNRNHZ4YmZGSUVySUN4YW1Xa3lKQ1hMUFVwR0JDYTAyMDRWQWdRc0FJc2s2Z2hvenZXelZ3UVV3OXRReldVUUZTWldjRXpNak1UN3NwYW84XzdmTDRvT0M0cGZTRHgyT2N1RGVHb1FZNGhVclROSy1M?oc=5)
+
+---
+
+### [Fetal FHC and Hippocampal Height Smaller in Early-Onset Preeclampsia Study](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbm13OENnMGpQeWg3Z09fd2d4OVNWQnhVZEt3WmtXV25haWJGZzNINWdraUc0MTdMbjYzWUdBRFQ1TWZ0elJiNDB4a1c0cjlaRXhTb3U2a3ZnQXV4UjdOcVNKTm1BMVJBVlFQTDB3c25YaldLaURjMjV4QUtqRmtJbHAyaUllWm9ZX1VEdl9USGhqOE1pYmg5Nnhyd1N0d08t?oc=5)
+
+2026-12-15 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbm13OENnMGpQeWg3Z09fd2d4OVNWQnhVZEt3WmtXV25haWJGZzNINWdraUc0MTdMbjYzWUdBRFQ1TWZ0elJiNDB4a1c0cjlaRXhTb3U2a3ZnQXV4UjdOcVNKTm1BMVJBVlFQTDB3c25YaldLaURjMjV4QUtqRmtJbHAyaUllWm9ZX1VEdl9USGhqOE1pYmg5Nnhyd1N0d08t?oc=5)
+
+---
+
+### [MOMM Diagnostics raises $1.04 million to move preeclampsia test to the clinic](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWZLRE1zQTY2R2JCaVJQY1RWdGVnX2J2SnF6c040R1VsMjZ6eGdYRy1iX01xc1lBb2NNMDdMbjhMOElCQ0VETDdiaFB0VXpoTWp0MDFSYmkyXzBNY0t2MDVmZlRLWGtHNi13ay1XS3hJUmUyX0FHelV1YnYyajFtMGxMZFhNYUNrLUJ0YTV6dmZFZHBoWm5yRzRNTVVTd0xqbHI2aDFtcWRsQTIzb1RV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Dealroom](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWZLRE1zQTY2R2JCaVJQY1RWdGVnX2J2SnF6c040R1VsMjZ6eGdYRy1iX01xc1lBb2NNMDdMbjhMOElCQ0VETDdiaFB0VXpoTWp0MDFSYmkyXzBNY0t2MDVmZlRLWGtHNi13ay1XS3hJUmUyX0FHelV1YnYyajFtMGxMZFhNYUNrLUJ0YTV6dmZFZHBoWm5yRzRNTVVTd0xqbHI2aDFtcWRsQTIzb1RV?oc=5)
+
+---
+
+### [MOMM Diagnostics secures CHF900,000 to bring preeclampsia testing to the point of care](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTlIaHEyQ24zdmZXcWhpU1kyOU4xQVgwajMtVXF5RTlTRUJ5TEgySWZHVU5IRnFHM2p0b1JwWnZjclpkeG9JUVUtWTBFU2dJekxNMEZqc1JncTVZdXdMR3RrS0MwMU9GaUNHeTY0cWtqbVgwN1lRNUxqMmNlNHh3NFRlem03T3ZuWnhwZmZ4dnFSZ2lKdlY5RFREMXFMSHFwMHFmdFRmazUzV2FudlVLLWtHZzVtZDdSTkk5dmZoc3dqQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Startupticker.ch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTlIaHEyQ24zdmZXcWhpU1kyOU4xQVgwajMtVXF5RTlTRUJ5TEgySWZHVU5IRnFHM2p0b1JwWnZjclpkeG9JUVUtWTBFU2dJekxNMEZqc1JncTVZdXdMR3RrS0MwMU9GaUNHeTY0cWtqbVgwN1lRNUxqMmNlNHh3NFRlem03T3ZuWnhwZmZ4dnFSZ2lKdlY5RFREMXFMSHFwMHFmdFRmazUzV2FudlVLLWtHZzVtZDdSTkk5dmZoc3dqQQ?oc=5)
+
+---
+
+### [Higher blood sugar and placental growth may hold clues to pre-eclampsia – new research - The Conversation](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTzdkQXY3SDBQSW5admFWNlJCLVZONk80d0hvU0dXclI1UHR6ZW9iOEwwOUs2TDlSdUp6MGNkMk5KSmdrX3lmSDNtUHRlT3RKd09UaXNGbXlXWUhQdm9UQzJOUmxEMlYwWjlzQURUbWZrNWVjREdsYV9ESXpDVW0zR1FndDVMMEJpazR0clRrQU9FUkhGRk5YM0RZZU5NcEFObk1MUXlYaEpZejFXRzduTFM1UUZEaWRlX0ZF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">pre-eclampsia</span>
+
+<span class="news-basis">Link: “pre-eclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTzdkQXY3SDBQSW5admFWNlJCLVZONk80d0hvU0dXclI1UHR6ZW9iOEwwOUs2TDlSdUp6MGNkMk5KSmdrX3lmSDNtUHRlT3RKd09UaXNGbXlXWUhQdm9UQzJOUmxEMlYwWjlzQURUbWZrNWVjREdsYV9ESXpDVW0zR1FndDVMMEJpazR0clRrQU9FUkhGRk5YM0RZZU5NcEFObk1MUXlYaEpZejFXRzduTFM1UUZEaWRlX0ZF?oc=5)
+
+---
+
+### [What’s the link between obesity and psoriatic disease? Understanding the bigger picture - The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95cUxPUFdSVm12REthQW5jZmRsX0pRTG5RazhSRGVYa2V3T0cza1J5Vk1GYjNtZkJzYjM4d2tRLUhMVDVxUXp6cUQzV1NBaXAzak1admxMeUlyeXRpU010akIxZ3FWQUIxMWROandQZnU1VWRfOGVNMFVHcG9TcE9uV3FPSkhqLXYzUXphMWViR2gyaUxCajFfNjhmSTlxdnJ3dnRwV2RzS21PNzFQN0pSeU9IRHc0MDh5MHpIaFFHcnJDcUJNdlc2eFdxUE13ZGV6aTFKQ2VOcGZ4SlZjNS1EYTFjWWtsSWhFbGx6WWxUbnBUS3F0dC15WnBjZEwxMGZWQjZYdFRSbzUxQ3lVT3NwRmFGYzJCcWFqdDdWdFlQbzlZRl9BangzVUVrQXgyWV8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriatic disease</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95cUxPUFdSVm12REthQW5jZmRsX0pRTG5RazhSRGVYa2V3T0cza1J5Vk1GYjNtZkJzYjM4d2tRLUhMVDVxUXp6cUQzV1NBaXAzak1admxMeUlyeXRpU010akIxZ3FWQUIxMWROandQZnU1VWRfOGVNMFVHcG9TcE9uV3FPSkhqLXYzUXphMWViR2gyaUxCajFfNjhmSTlxdnJ3dnRwV2RzS21PNzFQN0pSeU9IRHc0MDh5MHpIaFFHcnJDcUJNdlc2eFdxUE13ZGV6aTFKQ2VOcGZ4SlZjNS1EYTFjWWtsSWhFbGx6WWxUbnBUS3F0dC15WnBjZEwxMGZWQjZYdFRSbzUxQ3lVT3NwRmFGYzJCcWFqdDdWdFlQbzlZRl9BangzVUVrQXgyWV8?oc=5) · [Omak-Okanogan County Chronicle](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZG41N2tHbUJBSmhyZFVCMHI1cE1rX2tZZUNDaHZaZ2NOSHQyQlhHS1dpclJGNVJSakxsQUVUX1lDUjVNR2lhQ2ZoQWZBOXVtcEpfMEVTRkEwVmViNzFZWnJRTXV4SlpjMjZWcEp3QV9saGtsaFd2bHdGOFB4d1lkTEhzUVY2b3VuaHlUSEx0VEVTTXBCbVdXczFoU09iQ2E0NDdpMnNHTkpVQjBhOW5GaGFIa2hZcmEzdHVGUGc5SUhGd2RnSmFfYXc3d2w5RTVpbzR5dURrZlZjYjV0TTlLX1U4bkJNNWtsN0NRRExLY3M2RHpNaUR3VzJrMkRRR2wtZW1kekE5dWd5b3hKdGNobnQtT2xtajl3U1ZqMmJyYjhkSzRlRi0zNzdn?oc=5) · [Kemmerer Gazette](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjBxUFNmZmFqRDZRQUM5dTZMRDAtblpQNk9KUjAxZEVsZHV4dGsyWEx3eEdOdXdHc3ZpaEZZOFo0UHNUV0RvS1ctZTQ5X2FpOTdjT0tUeE0yV0lTNmlqZHo1YUdvTXE4TlVhak5IM2dwcHUxLV9STW5heHJOVnN6Tm43TFk3eFZIanR0LVBtb1FrXzRlTk0zUXNIRE5ZTHdCcVNIbUhEbTdrYjFBcDVoaU0wNGpPQXhPVjZIYmZXak9PaWJsMURkYkVqV3hTRmZQR3lxSy0wQVl2WEROUGlRVVBnajl0Zw?oc=5)
+
+---
 
 ### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
 
@@ -460,26 +540,6 @@ Source: [Newser](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0l0ekEwNU
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMiugJBVV95cUxOZjlEMWJGV2V5VlFEaFJ1VzQ0Nmt5OHRhSVlHMUZ4NFFZMXVMeTdXd2k2b1U1TGFseGdoVVJWemR0MDdBVG5tYmZnNTI0aGtDdllqdFZaWUxiMTNCQWE2a18tZXJiLUhPSzlQWF9OV2w3dVNzeG8xcjNqUV9EODZWOEV4eDl0ZmpwM3ZjbmQ0TTFLcmY2aVltWlZxTElKUFNwVnFzRm12UEotTUhtSW1KbkVPWjFxSWloLXRiZkhnMlFOUElDWmg1WG4wYVhzb3I3dXdyVkpVb0hBWG9fUUhpeWc4bVdVd0xlRmV0dlZxNXVDTkUxUUhEWVJucUhuYmNEQnVvU0w3TjZmNU5jXzYwWUdmX04yc0FKemd3dHBOdXNyelZrZFlvTjZaUGlOd0tMbWpkbFR3QmtZUdIBvwJBVV95cUxOTkJpVUdNVTNERHB0eURuN3lLX05tN3BmZ013MjFoQUJnR1FrOGM5OFVBU1pvdHF3amU5b3pXMlhVZ0ZfUXhJWnVTWk1WMkZENkZDd084S1dpbkQzVEk2Zm1GMl84a1JnMnVkdV9LMjRVNjhvWVBkMFFnZmpZLVppck5CSDRBbHdWSGh2aUhEQ0hhSmpMUjNRWUdZbm9MclZmT243RUFXUG8wTkhiTUNNVUg0dWZHQW9neVBCZ2dzNS1BeEZXTjhRQzRUendKX29zSUQ1bVZNSnRxMFB5LWZjdk03V1RUS0JSYm9nQzlOczladG05aW5VN2VQNTF6Y3VsbC1zaVVLRTZQRnBFbF9QNHNJa1p6UUJjQ3k4RlhDelJ6ZURaWG0wLVhSUDRhN3ZiMi14aEpCblFQUFM2V25F?oc=5)
-
----
-
-### [Toward a Healthier Future Through Obesity Prevention and Care The JAMA Summit Report on Obesity](https://news.google.com/rss/articles/CBMiaEFVX3lxTE85dzVpdDlLaEw2dWwyeXRrZVpta3hLS2RzMW04MkVORy1Wa0hqX1FfS2ZvU3RXQVdXNWI0aHE5Y3RVV2J3TGdoeUFHWFVHMWJyRFhvcXA2YlowbW16LVAyWnd5R0FSUVp2?oc=5)
-
-2026-11-17 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE85dzVpdDlLaEw2dWwyeXRrZVpta3hLS2RzMW04MkVORy1Wa0hqX1FfS2ZvU3RXQVdXNWI0aHE5Y3RVV2J3TGdoeUFHWFVHMWJyRFhvcXA2YlowbW16LVAyWnd5R0FSUVp2?oc=5)
-
----
-
-### [Semaglutide for the Treatment of Obesity in Children 6 to](https://news.google.com/rss/articles/CBMie0FVX3lxTFBocWVSNEdNNzUzYXhyRnd5bE1yMHg0ZElKRXNWSlRwRzI3N0tRam1jNWxqMU1GcmpSaXR5V3g3OWZsbVR2UUpRR0lfeFlhQWZIMDVEUkJGdFg2NmE2MGZaMnRjTUd3S1VFX2x2RktGSWNuV1BuLVE3dndEcw?oc=5)
-
-2026-11-17 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [NEJM](https://news.google.com/rss/articles/CBMie0FVX3lxTFBocWVSNEdNNzUzYXhyRnd5bE1yMHg0ZElKRXNWSlRwRzI3N0tRam1jNWxqMU1GcmpSaXR5V3g3OWZsbVR2UUpRR0lfeFlhQWZIMDVEUkJGdFg2NmE2MGZaMnRjTUd3S1VFX2x2RktGSWNuV1BuLVE3dndEcw?oc=5)
 
 ---
 

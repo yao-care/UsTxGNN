@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Clomipramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>48 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Fish, chicken, or beef? One is linked to a 17% lower risk of depression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
+
+---
 
 ### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 22 articles, 3 related drugs."
+description: "Health news about depression. 23 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [MRI Study Finds Shared Brain Synchrony in Heart Disease With Depression](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
 
 2026-12-16
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
+
+---
+
+### [Fish, chicken, or beef? One is linked to a 17% lower risk of depression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
+
+2026-12-16
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
 
 ---
 

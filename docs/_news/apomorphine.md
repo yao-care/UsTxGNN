@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Apomorphine. 10 predicted indications."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Apomorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Apomorphine?">
-<strong>Apomorphine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Apomorphine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Study Finds Stress Signs in Amygdala Nerve Cells in Parkinson's Patients](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXFkSXVseFRCVVZBRWtobEhIMlpGNklMdzE2Rzl3bWVzM2JuUHVJd09ObVk4b3dCdDhobEJWdGFmSXM1UUhrZTFuX0lsSXdCaXBHdDVzSDdSbHRGc3UwX2RxRUgyOTlwV0lzN2txWHY3M0hVQjB2SExhUmFNTUZiX2p1Mi04LUp0ekE?oc=5)
 
@@ -151,16 +151,6 @@ Source: [Mid-Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Archaeology News Online Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXM1ekx0NHI5TGR5S0ZiaTdTSmhHMEFyM1VsMDRqQklsWS1nRFlBYmViRkdXYnN6VThWMG9ic25wQ3FGb2czVFpMeHFTVUJzLU5ualA1NXRCcjh1ME91YVhQSXctMW43VHFoV0drSjVsSGxNcDFXTmNFN2xEdk9wS3R2VmYzZHFIQmU3MQ?oc=5)
-
----
-
-### [Genetic variant that reshaped the human brain was inherited from Neanderthals](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pOThEbWJnTUxXa1RXeXZhTHBQSlBJZUdMLVlsbnpjbHBTaXFKRDVaZWs2cmtRRnc3dVRWNURmX3lHb2U0azBkT3VLNlpaaTEyZzVqRHZ5MkI3czBFeHBj?oc=5)
-
-2026-11-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pOThEbWJnTUxXa1RXeXZhTHBQSlBJZUdMLVlsbnpjbHBTaXFKRDVaZWs2cmtRRnc3dVRWNURmX3lHb2U0azBkT3VLNlpaaTEyZzVqRHZ5MkI3czBFeHBj?oc=5)
 
 ---
 

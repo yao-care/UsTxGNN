@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Lenalidomide News
@@ -45,6 +45,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFQ4ekdZTzVOY2FxdXA5UkhNYTBLZjVNd1hvTzd5SkxTVHM4a1h4V1N2SWJaQUVWYWNtemZOQURpc0FKeUdnb1dibVgzdDhxRHJkTml0aGVlTkRYZ1BnR2NSd0FiOVQxOG80REFWS2R0LWF2UUowcmJHRkJBdzMtUWUwcw?oc=5)
+
+---
+
+### [CAR-DC1s drive polyclonal neoantigen-specific immunity](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Kbnp0WjFuUkl3c3B2dWZGYzZPTlNacTNicmRNOFFrX2EtREc1eWU5MldqV0RFX2lHXy1pM1pqSzNzZFB5b2w1d2EyMElHdUF6YXVkQ2d3QVZUQnhJWFF3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Kbnp0WjFuUkl3c3B2dWZGYzZPTlNacTNicmRNOFFrX2EtREc1eWU5MldqV0RFX2lHXy1pM1pqSzNzZFB5b2w1d2EyMElHdUF6YXVkQ2d3QVZUQnhJWFF3?oc=5)
+
+---
+
+### [Simple breath test could catch America’s deadliest cancer without a painful biopsy - Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmtid0x0MXZldGtseWItSnBoS3Z1WVIzLVAzdDN1cDlDQmoyVUcyOWZDVFdaeFBKSEJaN1NKc1REMUxqZDlqRTcxTUpTRjZhek9hZC1wSlpmUksySGcyNmlzVFFNZ2wyRUZDZDhSUzBhSFVHUW55WU5MTzVCZUpqNFZESE9jS3RnVG5IYmJXZkdpWmIyTVdIWFJNNi1NaVdSUTdTOWZxM015WDY4eXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmtid0x0MXZldGtseWItSnBoS3Z1WVIzLVAzdDN1cDlDQmoyVUcyOWZDVFdaeFBKSEJaN1NKc1REMUxqZDlqRTcxTUpTRjZhek9hZC1wSlpmUksySGcyNmlzVFFNZ2wyRUZDZDhSUzBhSFVHUW55WU5MTzVCZUpqNFZESE9jS3RnVG5IYmJXZkdpWmIyTVdIWFJNNi1NaVdSUTdTOWZxM015WDY4eXc?oc=5)
 
 ---
 
@@ -118,13 +138,23 @@ Source: [Newser](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWxzNzVfcD
 
 ---
 
+### [WHO raises new cancer concerns about smoking marijuana. What men should know](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUFwVml5M3pwb3ZpMnFCUWpVMjRtWjFJU2l2M2lkQ1JnYmkxeDlqSmNIcHhxcVk5UVdibllWVWl3UVpQNGRnZV8tbkVUNlU4bEtLMzVZYkZmR0FfbHpmUnh5ajFFdjdOWUpobmlOWXBGNFRtdlhyQTBIMC1aWkRWQUg4a1lneHlLbTRFYVBlZDM2MDhwY005NDQ4WTdydFNta1pLY0U0ZkpHbVBtM3RfYTJRV2NHM2JYdUtN0gHPAUFVX3lxTE1BTjZyVWkxN1VfQ2JyeGhsVjR2d2xTLTdRanJxUUlsVHN5bVA2dmRXN2J5TXNGekhRaUhJSmhzc0JTT0FSQWVUVk1uYzQ5MmNRSHQzamxIeFFTcDJiUm5mZEw3MEpBZVpIVXpLbWl2NjY2VS1Hb0VqNHNaendkT29iVDR6ZGZEUmF0aUNTM1VfaXpaMjNEdlBkTGZESkRUY1dSSzJwbkNfakg3YndfMkJNVW5OQm1VVnNTUGlDRjY1NXNHa0FmODk3WEpBRXA0VQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUFwVml5M3pwb3ZpMnFCUWpVMjRtWjFJU2l2M2lkQ1JnYmkxeDlqSmNIcHhxcVk5UVdibllWVWl3UVpQNGRnZV8tbkVUNlU4bEtLMzVZYkZmR0FfbHpmUnh5ajFFdjdOWUpobmlOWXBGNFRtdlhyQTBIMC1aWkRWQUg4a1lneHlLbTRFYVBlZDM2MDhwY005NDQ4WTdydFNta1pLY0U0ZkpHbVBtM3RfYTJRV2NHM2JYdUtN0gHPAUFVX3lxTE1BTjZyVWkxN1VfQ2JyeGhsVjR2d2xTLTdRanJxUUlsVHN5bVA2dmRXN2J5TXNGekhRaUhJSmhzc0JTT0FSQWVUVk1uYzQ5MmNRSHQzamxIeFFTcDJiUm5mZEw3MEpBZVpIVXpLbWl2NjY2VS1Hb0VqNHNaendkT29iVDR6ZGZEUmF0aUNTM1VfaXpaMjNEdlBkTGZESkRUY1dSSzJwbkNfakg3YndfMkJNVW5OQm1VVnNTUGlDRjY1NXNHa0FmODk3WEpBRXA0VQ?oc=5)
+
+---
+
 ### [New blood test could catch a deadly cancer before it’s too late, researchers say - Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
-Source: [Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
+Source: [Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5uYW5pUXlaLTNrcUN3WThob3lhSFFQZHpvNk12TGVZZl9TMzZEbWVKbzJnc1dfck01OUFkZ3N4NVJ3UkJ0Vzgwb0VnRlNVUG9SY1dDZk1QNGZnX3lEb3hZYWlwaUdSNE1mZGRiZm9sRVE5clRBWklhdEZaQkJ4Zw?oc=5)
 
 ---
 
@@ -158,7 +188,7 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWldVej
 
 ---
 
-### [Four of Ben Egbert’s Brothers Got Cancer. Now It’s His Turn. - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYm9GS2puRW9Bb1F4Y2NFNE9PdmJaY0NSN0I2bkdxU0J0RmhldWRBeDBic2hNeFJkTWNGeE9zXy0zUWh6dXo4SS1Zd0tjai16RFN6dTltb0lKOVBjS1JRbWNTZXl3S0czWkFKbm9HbkJ1cTltOWQwQmY3bUNMcFZNQ2o0c3VteWtDRHktb3lyZTR2VnVaQWxXMi1n?oc=5)
+### [The Family Haunted by Cancer - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYm9GS2puRW9Bb1F4Y2NFNE9PdmJaY0NSN0I2bkdxU0J0RmhldWRBeDBic2hNeFJkTWNGeE9zXy0zUWh6dXo4SS1Zd0tjai16RFN6dTltb0lKOVBjS1JRbWNTZXl3S0czWkFKbm9HbkJ1cTltOWQwQmY3bUNMcFZNQ2o0c3VteWtDRHktb3lyZTR2VnVaQWxXMi1n?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
 
@@ -505,36 +535,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa01
 <span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1Q3dpOXpCQlpQWmYyVWJqSVJXQ0c1d1FZX3Y5Yl9DSDEzLWlWbUJCUHlJMlI1UFozR1NZ?oc=5)
-
----
-
-### [Randy Moss Health: Cancer Survivor Interviews Bengals Stars - PopTV Culture](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XOGFENTVFOS1MSmtCaTVRNm1VQnZpUzlidXdlMkd1cVpzb2lMRjRNdndlRU1KYjM5T2VlTHhGY2ZwZjk1QjhhbUFuTkcxak5wR0p0Ynpn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [PopTV Culture](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XOGFENTVFOS1MSmtCaTVRNm1VQnZpUzlidXdlMkd1cVpzb2lMRjRNdndlRU1KYjM5T2VlTHhGY2ZwZjk1QjhhbUFuTkcxak5wR0p0Ynpn?oc=5)
-
----
-
-### [Brukinsa Cuts Mantle Cell Lymphoma Progression Risk 43% in Phase 3 Trial (ONC)](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWdUMjVoTjRURVdiT0J6U3BIYUtManF6Q1FsT1luemFfU2pRRTRGM19MYU1GOVZwSUVEdTFBaHZodXlBNkxkd25jOWd6QnVjeVQtcWUzbm9JQTN5cklHMVpqWDQxVFNCX2l3UzdCZURtWklpYllqY21sS2RMMmJ3RkJWbHpIeUV5U2IwNHF6WmZYbk5YMlNEVFU1SW5oazMxOFNmS1lnWnJjT0dMdnZkcFdCekE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWdUMjVoTjRURVdiT0J6U3BIYUtManF6Q1FsT1luemFfU2pRRTRGM19MYU1GOVZwSUVEdTFBaHZodXlBNkxkd25jOWd6QnVjeVQtcWUzbm9JQTN5cklHMVpqWDQxVFNCX2l3UzdCZURtWklpYllqY21sS2RMMmJ3RkJWbHpIeUV5U2IwNHF6WmZYbk5YMlNEVFU1SW5oazMxOFNmS1lnWnJjT0dMdnZkcFdCekE?oc=5)
-
----
-
-### [Bladder Cancer Subtypes Still Lack Evidence for Guiding Treatment](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXpPUlRSOVFMLXhjaGJBMlQ4dHdhdTRqUFpJMVZ2WTJIRVpUN2VMTlNVcjBSMGxPZUtQRGtfUTljWUk5aUs4RDRpRnlkalktS1RXSlB3ZDItVDFrVTRYSWZJNmxuYURYbEZlZmd1Znl0VGRISGU3RmFhR0phUVlIQ1FDcTUtdHRjVGg5NEJQSWhicWxK?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXpPUlRSOVFMLXhjaGJBMlQ4dHdhdTRqUFpJMVZ2WTJIRVpUN2VMTlNVcjBSMGxPZUtQRGtfUTljWUk5aUs4RDRpRnlkalktS1RXSlB3ZDItVDFrVTRYSWZJNmxuYURYbEZlZmd1Znl0VGRISGU3RmFhR0phUVlIQ1FDcTUtdHRjVGg5NEJQSWhicWxK?oc=5)
 
 ---
 

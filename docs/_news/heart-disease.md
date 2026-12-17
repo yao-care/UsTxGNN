@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart condition (heart disease) News"
+title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart condition (heart disease). 50 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 50 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# heart condition (heart disease) News
+# cardiovascular disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart condition (heart disease)?">
-<strong>heart condition (heart disease)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart condition” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,6 +37,14 @@ This page brings together the latest health news about “heart condition” and
 2026-12-16
 
 Source: [NBC Palm Springs](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa1hJempkNkl5S2RXZjhpdXY5Yzl4RTlUT0VEdVJGdDljZjgxSEhkUUFqVElPTG4wSnBTYzV0d3FVdG5oZndiMFQ1cFRuVzJOTHMxb3dmbmc3SUlSd25qY0ZRVTNoTDNaN1NyeEgxVUQzSTAySC1VTDR4TjBlcVNxV0pGOURRbnM5SHdOb0ZvNGdpNU1fbVdCUmdpSXhLVTdJWnBkWGFtTTE4M2pUendDRnREbXgwLVA3MTZ3a1A0V2Y?oc=5)
+
+---
+
+### [Erectile Dysfunction Can Be Early Warning of Future Heart Problems, Experts Warn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVF4c3JSdzBCTGI4b2otV0pCMUFLd016ZG1qMnAxZDljelZuQncxVEI4TGMyeDdjUy1LOVpBRTh0aXNZdGM5cnZFQXlmcTBIbkZhamczR20zMlVoZW9LczVxUVBralNzZUh4U1V4UE5pU2RiWTBkQmpSRlpFYlNpQ1ZIN1RJMF9td2NBLXNyYVVxZ2c3dHViWk5RMlRDVzBYR29JRG1CTXNUdnUyMmNj?oc=5)
+
+2026-12-16
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVF4c3JSdzBCTGI4b2otV0pCMUFLd016ZG1qMnAxZDljelZuQncxVEI4TGMyeDdjUy1LOVpBRTh0aXNZdGM5cnZFQXlmcTBIbkZhamczR20zMlVoZW9LczVxUVBralNzZUh4U1V4UE5pU2RiWTBkQmpSRlpFYlNpQ1ZIN1RJMF9td2NBLXNyYVVxZ2c3dHViWk5RMlRDVzBYR29JRG1CTXNUdnUyMmNj?oc=5)
 
 ---
 
@@ -272,6 +280,14 @@ Source: [Verywell Health](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Lb
 
 ---
 
+### [Erectile dysfunction and endometriosis ‘could be linked to heart disease risk’](https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2taLUxNaEY1a0VoOWdmXzJ5TXBCa1B0ZG95akIyaUU1QzRrMERkMHF5c0Z3Q0JqZmZYXy1fbnBHY2ljVjc3Z2xwVk5hWHZtZVdYamlyQlpIanVYSFVuRWxIY1I4a2JUQk5CajBISjFEblpnekJqeE9raDdjb3BIUGJ1V0dmOG4wUDVVQlNCN3dsaTJ5R2wwZw?oc=5)
+
+2026-12-10
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2taLUxNaEY1a0VoOWdmXzJ5TXBCa1B0ZG95akIyaUU1QzRrMERkMHF5c0Z3Q0JqZmZYXy1fbnBHY2ljVjc3Z2xwVk5hWHZtZVdYamlyQlpIanVYSFVuRWxIY1I4a2JUQk5CajBISjFEblpnekJqeE9raDdjb3BIUGJ1V0dmOG4wUDVVQlNCN3dsaTJ5R2wwZw?oc=5)
+
+---
+
 ### [Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)
 
 2026-12-10
@@ -413,22 +429,6 @@ Source: [Rolling Out](https://news.google.com/rss/articles/CBMieEFVX3lxTE9HbXlLb
 2026-12-05
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXloVnVFeDU0OTBTYUwwUFlWSm5fd2JwbzNvbzN2TDNkRV90WmpXY010X21maXBTN3F6U3NWOHQ3MzZpenN2MjkzbEZjS3kxTGZZZmpoa2FPaXhYUHNYNlZIakRXZ3kwM1Y3X0ZyMDNUa1JYVHg0VFVhaEdnWGtBMkluM1JrbFVNaERXVHJEM3pta2hJRGs5TGpwQdIBoAFBVV95cUxNUmZESTBTb296em4tY0dvdGFzc2kwUXVTWHVVa0FyT0g4Ulp6QzlHWE5PR1B5X1Q0OXZBQm9LX29BT2FiVTdLX3Q1bWFjdDNiVU4yeEQ5dDJNc3lsdlZhNEY4VFAxTlBGdUlzMi0yVXg2OFM4SzAwVHF4TEV3dmVTZm14bFpaWW55bE5LLW8xRGpZbWU5MDlUaVpFcmtuZks4?oc=5)
-
----
-
-### [Study: Mammogram Notification Can Help Detect Previously Undiagnosed Coronary Artery Disease - Diagnostic and Interventional Cardiology](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUW43RkZza0t3V19INXdRMVhzdUs2dkNoR3lOWEkwcnhfVldtVXJUVHFocXdvcHBQY3E2RDlWXzVXSnR1ZmZJZWxsTUM2enprNEFDRS0wc3Q3dGpGSjROVTl3SXJ6Q3RmclZNczFKeWE0RC04WWh4bUdIWkJuRlh5NEllblRRQTJMU2M4dk5TaUxiMm8wc1lmSndiNjZEWEZLQUxUN3lzSkI2QkVkSlFBSVRiMUM5MmlSMXVSYW5EZXJDRTVDS25r?oc=5)
-
-2026-12-04
-
-Source: [Diagnostic and Interventional Cardiology](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUW43RkZza0t3V19INXdRMVhzdUs2dkNoR3lOWEkwcnhfVldtVXJUVHFocXdvcHBQY3E2RDlWXzVXSnR1ZmZJZWxsTUM2enprNEFDRS0wc3Q3dGpGSjROVTl3SXJ6Q3RmclZNczFKeWE0RC04WWh4bUdIWkJuRlh5NEllblRRQTJMU2M4dk5TaUxiMm8wc1lmSndiNjZEWEZLQUxUN3lzSkI2QkVkSlFBSVRiMUM5MmlSMXVSYW5EZXJDRTVDS25r?oc=5)
-
----
-
-### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
-
-2026-12-04
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Clonidine News
@@ -44,6 +44,76 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 
 ## Related News (50)
 
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Treprostinil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+---
+
+### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
+### [GLP-1s, Obesity, and Psoriatic Disease + Closing Takeaways](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUhDTWdtTVBqUktTVTljT2VVdFBFeHlZdms2dzdTU2xGNlRNMjJfRDUtNnMyRXJGRzVTbkdYVjFvMklRZ1dYOVYyMEJCTWNLcjFRUFVrSkhIRF9BNU9uOVZDZExYRjEtN2lnZmxwUWUzek1NYkpzV0RFUVFyUUw5N2NUUUxPUmJtcFVF?oc=5)
+
+2026-12-16 <span class="news-indication-tag">psoriatic disease</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUhDTWdtTVBqUktTVTljT2VVdFBFeHlZdms2dzdTU2xGNlRNMjJfRDUtNnMyRXJGRzVTbkdYVjFvMklRZ1dYOVYyMEJCTWNLcjFRUFVrSkhIRF9BNU9uOVZDZExYRjEtN2lnZmxwUWUzek1NYkpzV0RFUVFyUUw5N2NUUUxPUmJtcFVF?oc=5)
+
+---
+
+### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
+
+### [Pregnancy-related hypertension threatens maternal lives – Dr Boafor - Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
+
+---
+
 ### [Natural food dyes linked to higher blood pressure risk, study finds - The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
@@ -61,6 +131,36 @@ Source: [The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNU
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQX244ZmFoR3V0NV93ZW1FdFNwTE1BTWQxM1JabVdiLXhnZk9qMFp1X0FJRGtJbW5zbEdPVU5sbXZHU0xvRGpscnpKU1U2TEdGYV9kTFNoVzJBQjhvMGQwcGhkQVRJbkdQc1ROajJWdnJHSlZsVkljRW90cUJUcHoyWDhQQTA2em5KZ2MtZXBSOTZPdmZKaHZ6TDdDNWc?oc=5)
+
+---
+
+### [What’s the link between obesity and psoriatic disease? Understanding the bigger picture - The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95cUxPUFdSVm12REthQW5jZmRsX0pRTG5RazhSRGVYa2V3T0cza1J5Vk1GYjNtZkJzYjM4d2tRLUhMVDVxUXp6cUQzV1NBaXAzak1admxMeUlyeXRpU010akIxZ3FWQUIxMWROandQZnU1VWRfOGVNMFVHcG9TcE9uV3FPSkhqLXYzUXphMWViR2gyaUxCajFfNjhmSTlxdnJ3dnRwV2RzS21PNzFQN0pSeU9IRHc0MDh5MHpIaFFHcnJDcUJNdlc2eFdxUE13ZGV6aTFKQ2VOcGZ4SlZjNS1EYTFjWWtsSWhFbGx6WWxUbnBUS3F0dC15WnBjZEwxMGZWQjZYdFRSbzUxQ3lVT3NwRmFGYzJCcWFqdDdWdFlQbzlZRl9BangzVUVrQXgyWV8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">psoriatic disease</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95cUxPUFdSVm12REthQW5jZmRsX0pRTG5RazhSRGVYa2V3T0cza1J5Vk1GYjNtZkJzYjM4d2tRLUhMVDVxUXp6cUQzV1NBaXAzak1admxMeUlyeXRpU010akIxZ3FWQUIxMWROandQZnU1VWRfOGVNMFVHcG9TcE9uV3FPSkhqLXYzUXphMWViR2gyaUxCajFfNjhmSTlxdnJ3dnRwV2RzS21PNzFQN0pSeU9IRHc0MDh5MHpIaFFHcnJDcUJNdlc2eFdxUE13ZGV6aTFKQ2VOcGZ4SlZjNS1EYTFjWWtsSWhFbGx6WWxUbnBUS3F0dC15WnBjZEwxMGZWQjZYdFRSbzUxQ3lVT3NwRmFGYzJCcWFqdDdWdFlQbzlZRl9BangzVUVrQXgyWV8?oc=5) · [Omak-Okanogan County Chronicle](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZG41N2tHbUJBSmhyZFVCMHI1cE1rX2tZZUNDaHZaZ2NOSHQyQlhHS1dpclJGNVJSakxsQUVUX1lDUjVNR2lhQ2ZoQWZBOXVtcEpfMEVTRkEwVmViNzFZWnJRTXV4SlpjMjZWcEp3QV9saGtsaFd2bHdGOFB4d1lkTEhzUVY2b3VuaHlUSEx0VEVTTXBCbVdXczFoU09iQ2E0NDdpMnNHTkpVQjBhOW5GaGFIa2hZcmEzdHVGUGc5SUhGd2RnSmFfYXc3d2w5RTVpbzR5dURrZlZjYjV0TTlLX1U4bkJNNWtsN0NRRExLY3M2RHpNaUR3VzJrMkRRR2wtZW1kekE5dWd5b3hKdGNobnQtT2xtajl3U1ZqMmJyYjhkSzRlRi0zNzdn?oc=5) · [Kemmerer Gazette](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjBxUFNmZmFqRDZRQUM5dTZMRDAtblpQNk9KUjAxZEVsZHV4dGsyWEx3eEdOdXdHc3ZpaEZZOFo0UHNUV0RvS1ctZTQ5X2FpOTdjT0tUeE0yV0lTNmlqZHo1YUdvTXE4TlVhak5IM2dwcHUxLV9STW5heHJOVnN6Tm43TFk3eFZIanR0LVBtb1FrXzRlTk0zUXNIRE5ZTHdCcVNIbUhEbTdrYjFBcDVoaU0wNGpPQXhPVjZIYmZXak9PaWJsMURkYkVqV3hTRmZQR3lxSy0wQVl2WEROUGlRVVBnajl0Zw?oc=5)
+
+---
+
+### [Short exercise test may help predict pulmonary hypertension progression - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
+
+---
+
+### [Children's motor skills may be affected by high blood pressure in pregnancy: study](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
+
+2026-12-13 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [CBC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
 
 ---
 
@@ -441,106 +541,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE5
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication; “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
----
-
-### [Breast cancer survivors with obesity took GLP-1s. One finding stood out](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2dQSmJUMGNJOERLT0I1SHluSUhjcXdSMG1VMEVpLWg1dU8wSTdhT2h5QW1IX2h3X0pOU0t2SGJtSjkxdklZN1FHRGpSYUMyWFBtZ3R1U3pBT3FhVkVlYVVjMTB2WUVDSXdLY3MyTkZFczQ2blVmZlE4Wno1dm9jaHdYSmZia2FkakxUMmNLTmFZN1RZcTBnbV9GNkl2QUZs?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Newsweek](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2dQSmJUMGNJOERLT0I1SHluSUhjcXdSMG1VMEVpLWg1dU8wSTdhT2h5QW1IX2h3X0pOU0t2SGJtSjkxdklZN1FHRGpSYUMyWFBtZ3R1U3pBT3FhVkVlYVVjMTB2WUVDSXdLY3MyTkZFczQ2blVmZlE4Wno1dm9jaHdYSmZia2FkakxUMmNLTmFZN1RZcTBnbV9GNkl2QUZs?oc=5)
-
----
-
-### [Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
-
----
-
-### [First patient dosed in Pioneering Medicines’ Phase I obesity trial - Clinical Trials Arena](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVJlVmt4TXhibzBZNjdXMk9MeV83ekY0V0szRXJJSDNieTd0bDlMZ2JSYmQ3N0JUeF9MWEY5NEtxZVhTUTBpSFd3eUQ3OU9fRXhpZHVhT2FKODM0T3R2d0tFcElJLUtFRS0zZUUwejU2bEVUcUE3Y0V3ZlRVWU9oVGFxTVJZZGVPbDVIOXBETV9QRWk3T2VvYjRlS1Q?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVJlVmt4TXhibzBZNjdXMk9MeV83ekY0V0szRXJJSDNieTd0bDlMZ2JSYmQ3N0JUeF9MWEY5NEtxZVhTUTBpSFd3eUQ3OU9fRXhpZHVhT2FKODM0T3R2d0tFcElJLUtFRS0zZUUwejU2bEVUcUE3Y0V3ZlRVWU9oVGFxTVJZZGVPbDVIOXBETV9QRWk3T2VvYjRlS1Q?oc=5)
-
----
-
-### [Can Precision Medicine Guide Obesity Treatment?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTRZdVEyZTlGcFRHQVEtc0hBZjBPRlR5Q2R0dUZyMlowSWFWNGVaSi1QNVdhM0pkMjRQT3djVWtoQ1dqelh2dVNVdkV6elNYRWNSSHFmOFVSN25VdlNIWENoQmQ1ZXpkTWNiREhFN2JFbWZfbml4TW0wSEg0MmgtWlRpbnl0d2NFTTg2TjdZYnBINTB3bFdOVFlOTUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTRZdVEyZTlGcFRHQVEtc0hBZjBPRlR5Q2R0dUZyMlowSWFWNGVaSi1QNVdhM0pkMjRQT3djVWtoQ1dqelh2dVNVdkV6elNYRWNSSHFmOFVSN25VdlNIWENoQmQ1ZXpkTWNiREhFN2JFbWZfbml4TW0wSEg0MmgtWlRpbnl0d2NFTTg2TjdZYnBINTB3bFdOVFlOTUE?oc=5)
-
----
-
-### [Arrowhead boosts weight loss with gene-silencing obesity candidate - The Pharma Letter](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2xTakdCMGNkeTBuay1vNTFnOHN4ZU1OUjRjTUJQa3l1Ty16LUtrSnRsWjhWNVpKa2NpZHNLYjhwaGlES2tsYzhFblZTLWhDeHBNU1FNb0dHdG9pcnBzZFlYVy1tZDE1VTFrUlF6U0N5dFBaaUpta0pENWEzRnltZHBjOElLSmZZeWVncXc2Mk9mQUxKTnB0RVl1bVFEX1VQSDNXTVR1Z1NfMzUyY1VZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2xTakdCMGNkeTBuay1vNTFnOHN4ZU1OUjRjTUJQa3l1Ty16LUtrSnRsWjhWNVpKa2NpZHNLYjhwaGlES2tsYzhFblZTLWhDeHBNU1FNb0dHdG9pcnBzZFlYVy1tZDE1VTFrUlF6U0N5dFBaaUpta0pENWEzRnltZHBjOElLSmZZeWVncXc2Mk9mQUxKTnB0RVl1bVFEX1VQSDNXTVR1Z1NfMzUyY1VZ?oc=5)
-
----
-
-### [Novo Nordisk partner moves new obesity drug into first human trial](https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ?oc=5)
-
----
-
-### [Deaths due to obesity, 2023 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENKbTVvV3NoSHU0WHRZTTdqdFhlNnFIZjFaejdZRDJhc2RrZmVyaWV0RWR0TmhrUFVrdXV6VHVJWlNoQkhzSFNjNmZUZWlUMzlsZk84cUZtNkxESDdYUVRwVm9JVG5VSF9GblhHRGN0TDc2SzhZbmhQbHlyX1ROTVROZU5vSW5QZDdKa2FxS2h5b2JHdEdLQXNRVzRwY2JwT3Z1U29pY2VtbHExQnFTNHQtUFp4UVhNQmhXUmFYWGR1T3k2WXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENKbTVvV3NoSHU0WHRZTTdqdFhlNnFIZjFaejdZRDJhc2RrZmVyaWV0RWR0TmhrUFVrdXV6VHVJWlNoQkhzSFNjNmZUZWlUMzlsZk84cUZtNkxESDdYUVRwVm9JVG5VSF9GblhHRGN0TDc2SzhZbmhQbHlyX1ROTVROZU5vSW5QZDdKa2FxS2h5b2JHdEdLQXNRVzRwY2JwT3Z1U29pY2VtbHExQnFTNHQtUFp4UVhNQmhXUmFYWGR1T3k2WXc?oc=5)
-
----
-
-### [Pregnancy High Blood Pressure Raises Long Term Heart Risks](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
----
-
-### [TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
-
----
-
-### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L2)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
 
 ---
 

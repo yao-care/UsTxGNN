@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Popular Weight-Loss Drugs Linked to Rare, Potentially Fatal Brain Disorder](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWNIX2pPZ3hlXzZwOTdpMzdZOTRTMHVYV1NYcl8xT2ptcUYtbDlfbVBzOUN3OWVkVUkxdEVkSGNhS1BWSVptalEzU0hhTE50bS1OYk1zTjBOTjRmbEhiSXRWQmhSN0Z3ZW1uZDNicEpJWlJSNEpmTHRfUGpTcHJmdXk0YTViaG5weVdDSC1xSmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWNIX2pPZ3hlXzZwOTdpMzdZOTRTMHVYV1NYcl8xT2ptcUYtbDlfbVBzOUN3OWVkVUkxdEVkSGNhS1BWSVptalEzU0hhTE50bS1OYk1zTjBOTjRmbEhiSXRWQmhSN0Z3ZW1uZDNicEpJWlJSNEpmTHRfUGpTcHJmdXk0YTViaG5weVdDSC1xSmc?oc=5)
+
+---
 
 ### [69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication - New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
 

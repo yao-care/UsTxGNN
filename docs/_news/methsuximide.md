@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methsuximide. 7 predicted indications."
 permalink: /news/methsuximide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Methsuximide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Methsuximide?">
-<strong>Methsuximide</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Methsuximide</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methsuximide with the latest
 <p><a href="{{ '/drugs/methsuximide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Smoking weed to sleep? New study reveals a surprising risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jclhZaERLeEpMb1BSYkdwUWhxM3RHbG1JbUFZeGtGSkU5MGtjTDRhU2FrVGJRMl94NEtPU0xDWV9DenMwSFFrUURKcE83MGRpV0JsSmR4WmxneEhNZDI2VDRpQktqMzc2ZHZRVDhxam9WdmEtNkQ40gF8QVVfeXFMTWJQMVhPclBBRjIyay1CdjY1SXhfVGlnQ1lfWFJtWlByMzRTTy11SlVUdEM0bTdYNWdJT0NXX3ZpLVBWUnVXWUFhRWdld1ZTV0l2VHFRUnR4Z0dEb3dZWGVmZ0VjSXhwM2xCamhfZUlpUFF3Y014NnlIT1V6aA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [NewsNation](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jclhZaERLeEpMb1BSYkdwUWhxM3RHbG1JbUFZeGtGSkU5MGtjTDRhU2FrVGJRMl94NEtPU0xDWV9DenMwSFFrUURKcE83MGRpV0JsSmR4WmxneEhNZDI2VDRpQktqMzc2ZHZRVDhxam9WdmEtNkQ40gF8QVVfeXFMTWJQMVhPclBBRjIyay1CdjY1SXhfVGlnQ1lfWFJtWlByMzRTTy11SlVUdEM0bTdYNWdJT0NXX3ZpLVBWUnVXWUFhRWdld1ZTV0l2VHFRUnR4Z0dEb3dZWGVmZ0VjSXhwM2xCamhfZUlpUFF3Y014NnlIT1V6aA?oc=5)
+
+---
 
 ### [Midlife sleep drug could almost double risk of heart failure - Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
 

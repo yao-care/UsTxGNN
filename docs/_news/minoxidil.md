@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Minoxidil?">
-<strong>Minoxidil</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Minoxidil</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Let's talk about hair loss. It's something many women experience as they get older, but what can we actually do about it? I sat down with dermatologist and skincare expert @drnaanaboakye to discuss treatment options, from minoxidil to supplements, and what](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zS2pVWS1obFNFbUgyZ0hMa2oxenoxaHI5TXNmTS1fdkx3NXR1UUFSX0xfSVp1b2x1cC1Va2lXMENpWklIbnJxbnN2NVVZVEd5SVd5Qktn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zS2pVWS1obFNFbUgyZ0hMa2oxenoxaHI5TXNmTS1fdkx3NXR1UUFSX0xfSVp1b2x1cC1Va2lXMENpWklIbnJxbnN2NVVZVEd5SVd5Qktn?oc=5)
+
+---
 
 ### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
 

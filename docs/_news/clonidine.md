@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 
 ## Related News (50)
 
+### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure - PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
+
+---
+
 ### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -531,16 +541,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
-
----
-
-### [Knowledge, Attitudes, Personal Health Practices, and Disordered Eating Behaviors Related to Obesity Among Final-Year Medical Students in Saudi Arabia: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMizAJBVV95cUxPbFd1a1cxcy1vT09ndndaM3JLQmNHa2x0RlMtbkxSMVkwd0std1dCMnJmTlE2dXRRNXRYaWVQMUo1MHJvZ0NMbmp1cTEzR2tncV95X1RuWjNFM3A1WjlhZGUwU0U0SVNBTjhJRV9xaUpzUHkxYW05dlgtMnJpTFNvVkFELTI1YWQ5MXpndExKdUJ5QUZJb0oyLXhBNmlvRjF6RVRSdlk4MEsxRlZqeklTWXg2MTlNbm14b05yYjQxSDdYQWZhbEw4YzFHdUtmbkYwb3lyZGJ2ek5FYVJPUDh3VnFhVjh5R1hrOVpZZVJhc3QwVTlzNEhQQWp1elIyNEFUd0hUN0hyV0hxSzQtbjBOM212R0hqbU5hSnFvcTFRMXFjQW1hcUxTeDAwQzZ3bWtQYkVhcTJ0a0ZkeHozSnE1T1pST29zOE9oaGV5VQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxPbFd1a1cxcy1vT09ndndaM3JLQmNHa2x0RlMtbkxSMVkwd0std1dCMnJmTlE2dXRRNXRYaWVQMUo1MHJvZ0NMbmp1cTEzR2tncV95X1RuWjNFM3A1WjlhZGUwU0U0SVNBTjhJRV9xaUpzUHkxYW05dlgtMnJpTFNvVkFELTI1YWQ5MXpndExKdUJ5QUZJb0oyLXhBNmlvRjF6RVRSdlk4MEsxRlZqeklTWXg2MTlNbm14b05yYjQxSDdYQWZhbEw4YzFHdUtmbkYwb3lyZGJ2ek5FYVJPUDh3VnFhVjh5R1hrOVpZZVJhc3QwVTlzNEhQQWp1elIyNEFUd0hUN0hyV0hxSzQtbjBOM212R0hqbU5hSnFvcTFRMXFjQW1hcUxTeDAwQzZ3bWtQYkVhcTJ0a0ZkeHozSnE1T1pST29zOE9oaGV5VQ?oc=5)
 
 ---
 

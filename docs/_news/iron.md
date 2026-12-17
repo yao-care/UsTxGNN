@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Man Dies From Brain Condition Linked to GLP-1 Use](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
+
+---
+
+### [One Case Links Iron Repletion With Mood Remission, but Cannot Prove Cause](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
+
+---
 
 ### [Popular Weight-Loss Drugs Linked to Rare, Potentially Fatal Brain Disorder](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWNIX2pPZ3hlXzZwOTdpMzdZOTRTMHVYV1NYcl8xT2ptcUYtbDlfbVBzOUN3OWVkVUkxdEVkSGNhS1BWSVptalEzU0hhTE50bS1OYk1zTjBOTjRmbEhiSXRWQmhSN0Z3ZW1uZDNicEpJWlJSNEpmTHRfUGpTcHJmdXk0YTViaG5weVdDSC1xSmc?oc=5)
 

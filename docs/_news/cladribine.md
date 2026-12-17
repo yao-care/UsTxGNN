@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cladribine?">
-<strong>Cladribine</strong> currently has <strong>29 news articles</strong>, with 7 predicted indications.
+<strong>Cladribine</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Half of adult solid-organ transplant recipients have no detectable measles antibodies, small study suggests](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWhxei1lN25aOXdVdl9DcnNEMUFQNHlxd1ZhZDJZd0xOZENHZ240b0k0UTM2NzlKcFJXdXJqX0RzQ3JuMUNMb1ZHeFFYQ1hCZXRYVFRrelEtNERZcXNoUkpJWVBLdlYtV0VsNEhXaERwT3FxQ2pwNnZ0WFh2ZVFvWUhpYUVOZmZGeUphdnMzV2w0dVFQdkFka0V4c1RxM2hUekFJWE1hbEpTcGRUZVI2TXlaOFR4UmcxMExzaXJnMTA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWhxei1lN25aOXdVdl9DcnNEMUFQNHlxd1ZhZDJZd0xOZENHZ240b0k0UTM2NzlKcFJXdXJqX0RzQ3JuMUNMb1ZHeFFYQ1hCZXRYVFRrelEtNERZcXNoUkpJWVBLdlYtV0VsNEhXaERwT3FxQ2pwNnZ0WFh2ZVFvWUhpYUVOZmZGeUphdnMzV2w0dVFQdkFka0V4c1RxM2hUekFJWE1hbEpTcGRUZVI2TXlaOFR4UmcxMExzaXJnMTA?oc=5)
+
+---
 
 ### [Small RRMS Cohort Reports No Early Relapses After Natalizumab-to-Cladribine Switch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHNNRTZ2QU5qN1VCSHJhRXdTUHFHQ2I3Q1BPbHN0RFA0dmxyYndaWkYwdU1YbGVjRFV2eWowSXlxRm9FTS1iNDZGdVFvSTBJbjk1eXJWNnNlZUZUQWRfSUZLa3hiekJRWG5sb0RJcURjX2Fkanlha0hjQm1mWHY5ekJZb01WYkdBZVpGTjRKcFFrVjI5UG9JX2JfcldPOWtUZG1TSWExa0xucDA?oc=5)
 

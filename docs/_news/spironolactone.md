@@ -36,6 +36,76 @@ This page combines the AI-predicted indications for Spironolactone with the late
 
 ## Related News (50)
 
+### [Building a bridge to recovery after heart failure - Duke University School of Medicine](https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1dUSlFTSXVGS01Wam54WkMzRjN4b0ktd1ZkVlUxdXhuRlBaUlZxMEswRTdGb09VRWVrMjlpNmFGZ3otTkQyWlRoUzAyb3V5YnFsbGZGSlR2ZU5WUTBsS1ZWWGUyYWUzTEZJM3duZ1Ztb29USVZJTmduQWF3VmNIR2V3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Duke University School of Medicine](https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1dUSlFTSXVGS01Wam54WkMzRjN4b0ktd1ZkVlUxdXhuRlBaUlZxMEswRTdGb09VRWVrMjlpNmFGZ3otTkQyWlRoUzAyb3V5YnFsbGZGSlR2ZU5WUTBsS1ZWWGUyYWUzTEZJM3duZ1Ztb29USVZJTmduQWF3VmNIR2V3?oc=5)
+
+---
+
+### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
+
+### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure - PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
+
+---
+
+### [Scientists develop technology for monitoring heart failure at home using a smartphone](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVRwYURjVkNHcFRCQ0ZEOGZueDdSTWdTTHp6VGx6TEpRaWM4TktlSGhUOXZHLWItSUhIcnBxVWdaMGYxWFl1NHJKcXRFUEd5ZElzdnR4TnUwVFNSY1Ffb1Z6VUhVWGU2OFYyU2hMQkFDRkxRbHRXVkRhY2duVHk3YWVJVGRiNHczbmc2amhTR1BsN3kxM0tab1gzTXlXQW1FWEV5S0hMemJRLW82MDdQTGlUQ3ZHMEd6LUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVRwYURjVkNHcFRCQ0ZEOGZueDdSTWdTTHp6VGx6TEpRaWM4TktlSGhUOXZHLWItSUhIcnBxVWdaMGYxWFl1NHJKcXRFUEd5ZElzdnR4TnUwVFNSY1Ffb1Z6VUhVWGU2OFYyU2hMQkFDRkxRbHRXVkRhY2duVHk3YWVJVGRiNHczbmc2amhTR1BsN3kxM0tab1gzTXlXQW1FWEV5S0hMemJRLW82MDdQTGlUQ3ZHMEd6LUE?oc=5)
+
+---
+
+### [Eating more ultra-processed foods linked to higher heart failure risk, study finds - Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+---
+
+### [New robotic heart can mimics one of the most common and least understood forms of heart failure - Live Science](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWE5ERWRiODJxd3E5NEJWcDVoVklxSzNwVnYtQmpqSWVQWDQzVVNxWlZqWlBlaWpsUFRHSmcwU0VCRGtLOUNlSDZ3TVAxZmdNWnNTaWlHd1JzRzlzQWZxclhFbjYyR1M5bXRPbWRYSVhJbXNJRjU4TFExM2NJSDhybjVqWGFHWkw5UkJjZHQwVTd5NHVtY2NkeWkxblVkcEJ4QjhwSWJfZFhmSkVIMmNfRXVHLURfTGQ1VmZvMlgtUVp1WVBFWXZudm5NN2xsWUl3aGx5SEFnRGRSN2U1TGJYZG5R?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWE5ERWRiODJxd3E5NEJWcDVoVklxSzNwVnYtQmpqSWVQWDQzVVNxWlZqWlBlaWpsUFRHSmcwU0VCRGtLOUNlSDZ3TVAxZmdNWnNTaWlHd1JzRzlzQWZxclhFbjYyR1M5bXRPbWRYSVhJbXNJRjU4TFExM2NJSDhybjVqWGFHWkw5UkJjZHQwVTd5NHVtY2NkeWkxblVkcEJ4QjhwSWJfZFhmSkVIMmNfRXVHLURfTGQ1VmZvMlgtUVp1WVBFWXZudm5NN2xsWUl3aGx5SEFnRGRSN2U1TGJYZG5R?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbWt6QTAtWkRXbi1lUHVDVE5fVll6NUFrbUNGV1pUaHFyVU5aWTZYMmtvUjVRZzVqcTZLMGZ0VWdfTF83LWJJb2x6S1RQU28teG4zaWtxVnp2elZDaERtbU9vT1JITXk3ZTZfYjZnbzFOMVUwbGlsZFZPZkFhOTFLZXNpNHhaZDNERDVlcUN3UTU1UQ?oc=5)
+
+---
+
+### [Swollen ankles can be a sign of heart failure: what other symptoms should you look out for?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVhVemJEU0NESklnNjQ0a0x2ZDhMQWZjUEJqanRLeHpJZ2t2VFBBYXJpNWxvWVNnb3RYZDFJNW56SE1wR01iVUcxbHFvTXo0TjllNU91a1RJWkFhMmRNZEtKN1Vaenc1MV9WZmhRWEJILVJxMlRvQUx1RVp2Q1FBaG43bDVqWmpaTGZZdVEyeER2Q2VNeE42VGFrUVU2QkU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVhVemJEU0NESklnNjQ0a0x2ZDhMQWZjUEJqanRLeHpJZ2t2VFBBYXJpNWxvWVNnb3RYZDFJNW56SE1wR01iVUcxbHFvTXo0TjllNU91a1RJWkFhMmRNZEtKN1Vaenc1MV9WZmhRWEJILVJxMlRvQUx1RVp2Q1FBaG43bDVqWmpaTGZZdVEyeER2Q2VNeE42VGFrUVU2QkU?oc=5)
+
+---
+
 ### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -133,6 +203,16 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
+
+### [Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
 
 ---
 
@@ -453,86 +533,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzE
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
-
----
-
-### [Cereno Scientific Gets Argentina's Nod for Phase 2b Pulmonary Hypertension Trial](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
-
----
-
-### [Narrative Review Maps Copper Imbalance Mechanisms in Pulmonary Arterial Hypertension](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFI3Zjd0THhCOGM2VGNzMUpWX002TFFhbG80V2N2WHJuTWc2OVo2d0xuamZtbDBDU2Izd1B4VWxyYzZjNlNpcmF5ZXJwYlp3Nm9aMUloZEVZU0V0YzM4bU1vV3g3YUYwQWo3Vi1LSy1NeDdVOU9kemJsdDFuYVVYOFJBT09lN0JhVXd1d2dXVUFzVEZ0RzhZbWtlMnhqTEczQlV6cG03ZjVDc01fbEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFI3Zjd0THhCOGM2VGNzMUpWX002TFFhbG80V2N2WHJuTWc2OVo2d0xuamZtbDBDU2Izd1B4VWxyYzZjNlNpcmF5ZXJwYlp3Nm9aMUloZEVZU0V0YzM4bU1vV3g3YUYwQWo3Vi1LSy1NeDdVOU9kemJsdDFuYVVYOFJBT09lN0JhVXd1d2dXVUFzVEZ0RzhZbWtlMnhqTEczQlV6cG03ZjVDc01fbEE?oc=5)
-
----
-
-### [Cigarette Smoke Partially Mediates Harmful Substance Link to COPD and Hypertension](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOTFnXzlTZTBNTzBkMUhiMm9Gc0V4XzZ2TFJFZHlpZXM0cXhNN3VCTHNOeTh4cEpkQWNBODBhUU5yWmlaMTQzV2Vkb2g0TWg2QVQ1Tzlpc21FZUdUTXgzb3pTR3VoelEwSzVoSjBHVFNiQUViQW9ONzJaSWI5bmdBNUp0cUYyb3hRTnktTFA5My15cmJsMUJtc0s1NlJVVmoyeDFKV1c1ckdtSEU?oc=5)
-
----
-
-### [New pill lowers stubborn high blood pressure and may protect the kidneys - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQXgwNXJYZmxOamxEWHFwUEt5YlBEaVlKYXlQZlhpMXZyMlpiYUh5ekg1MGlISFRUanVVMy11anJZZHJvaG5hYlIyZkxSVl9vc2dLQUhBZ19mejN1akYyM3lGQnlzTjF3dVl5X3ZZcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vQXgwNXJYZmxOamxEWHFwUEt5YlBEaVlKYXlQZlhpMXZyMlpiYUh5ekg1MGlISFRUanVVMy11anJZZHJvaG5hYlIyZkxSVl9vc2dLQUhBZ19mejN1akYyM3lGQnlzTjF3dVl5X3ZZcw?oc=5)
-
----
-
-### [Peppermint oil significantly lowers blood pressure in just 20 days - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nZGJCQmV6Y040Y0N2MGhWMkJpWms2SmZzem43RUVTRlRLR2plWklQaVIteGxKb1pldGY2OGpBUk1YLVpRVFEzd3NBUDBZRnNhdjRlcVhUcGJRZWZGV2xjTnZzZjlEd2JxLTdLNVdBTQ?oc=5)
-
-2026-11-25 <span class="news-drug-tag">Peppermint Oil</span> <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nZGJCQmV6Y040Y0N2MGhWMkJpWms2SmZzem43RUVTRlRLR2plWklQaVIteGxKb1pldGY2OGpBUk1YLVpRVFEzd3NBUDBZRnNhdjRlcVhUcGJRZWZGV2xjTnZzZjlEd2JxLTdLNVdBTQ?oc=5)
-
----
-
-### [This Habit Could Raise Your Stroke Risk by 40%, New Study Suggests](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbjM5RVVXTVdQVnpmZlFsYUw4X2dBczE0UzVpcGVJWFEzazhReXhrZl9aWGgwbjFvM0tyMlE2NGVRbmxoQkx0NGRIMV9QcGZZVE02SFctV2VRZGtydHFPR2kzNTA3RDA2aVptUk5BMmZxbjZOcjJ2V0RVMA?oc=5)
-
-2026-11-19 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbjM5RVVXTVdQVnpmZlFsYUw4X2dBczE0UzVpcGVJWFEzazhReXhrZl9aWGgwbjFvM0tyMlE2NGVRbmxoQkx0NGRIMV9QcGZZVE02SFctV2VRZGtydHFPR2kzNTA3RDA2aVptUk5BMmZxbjZOcjJ2V0RVMA?oc=5)
-
----
-
-### [The Best Nutrient for Lowering Blood Pressure, According to a Cardiologist](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qNnNTYVdFUjFSMWRMbXFObmZKcVBTblUzQzF6cW40YXQyT2pSdW5lVENUcDZNUGdtUzJ1REgwbGNta0tFZG9nMjRHQ1NEUmNlQ3JUVzhPbVRyeWk2ZGtBN1Jibmo2T1BTMzhaWVc0Zm02REZm?oc=5)
-
-2026-11-17 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5qNnNTYVdFUjFSMWRMbXFObmZKcVBTblUzQzF6cW40YXQyT2pSdW5lVENUcDZNUGdtUzJ1REgwbGNta0tFZG9nMjRHQ1NEUmNlQ3JUVzhPbVRyeWk2ZGtBN1Jibmo2T1BTMzhaWVc0Zm02REZm?oc=5)
-
----
-
-### [5 Supplements To Avoid if You Have High Blood Pressure](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcVh6Y3kycnlfMjVKOUtKX3ZkVVRkejU3czJkUUxhMDBJcVBXemZqbkhTdzZLdGRMN2tWV3Nyb21GWkdvcnBEeGx2d2JqcXpPd2NLdmZrZXdrUXFWSFpVRDhQYXpVSm9QWnhWYlJzV1lpeWdyZVd4QmpTREc?oc=5)
-
-2026-11-17 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE9zcVh6Y3kycnlfMjVKOUtKX3ZkVVRkejU3czJkUUxhMDBJcVBXemZqbkhTdzZLdGRMN2tWV3Nyb21GWkdvcnBEeGx2d2JqcXpPd2NLdmZrZXdrUXFWSFpVRDhQYXpVSm9QWnhWYlJzV1lpeWdyZVd4QmpTREc?oc=5)
 
 ---
 

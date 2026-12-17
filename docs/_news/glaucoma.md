@@ -3,7 +3,7 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 26 articles, 5 related drugs."
+description: "Health news about glaucoma. 33 articles, 5 related drugs."
 permalink: /news/glaucoma/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>26 news articles</strong> and 5 related drugs.
+<strong>glaucoma</strong> currently has <strong>33 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,63 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (33)
+
+### [Glaucoma: Understanding the disease - Bowie News -](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSWppdFpNTHhhVTNvVUN2RHRGTGlDWGx0aGg2ZFpnUnhHOHBsQWdFOVpRX0dka3JFRGlDejd3MVdCSlJGUWR5ejVOVmRpeHpzbFVSS29LNDIyLVhtMHJuT3ZJSXczcFRYa0F2bXBtZVl2STduSy1xY21PSQ?oc=5)
+
+2026-12-17
+
+Source: [Bowie News -](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSWppdFpNTHhhVTNvVUN2RHRGTGlDWGx0aGg2ZFpnUnhHOHBsQWdFOVpRX0dka3JFRGlDejd3MVdCSlJGUWR5ejVOVmRpeHpzbFVSS29LNDIyLVhtMHJuT3ZJSXczcFRYa0F2bXBtZVl2STduSy1xY21PSQ?oc=5)
+
+---
+
+### [Moorfields Performs First Open-Clinic Glaucoma Treatment With Lumibird’s Astral Laser](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
+
+2026-12-17
+
+Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
+
+---
+
+### [Insilico AI platform repurposes glaucoma drug as eye drop - Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
+
+2026-12-17
+
+Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
+
+---
+
+### [Turning 40? 5 Eye Health Warning Signs You Should Never Ignore, From Glaucoma To Cataracts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
+
+2026-12-17
+
+Source: [News18](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
+
+---
+
+### [The Silent Nature of Glaucoma - Why Most Patients Don’t Notice It Early - The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
+
+2026-12-17
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZkRyekEzWWZrQkpXLUpLTnVvbkg4ZkZUcGJ0ZVNrUGw5R2lZUEhzMUZoT0U1RjhVZl9JNUYtVlpTa3I1bUEzazVyLUVvWVF5Q2Q2QXV0VDhjdTA2ZUp6U19hX2F4ZXFrYTV0a2tTTUxSN2JlQlZXV3pGX25xcVA0WjNEb01ZSGFyRXQzbzdveDZWZ3c4cUg5SE0zS2hSWnd6YklBQm1DaXdKQ0Rxa3QzV3U5R1h3Z0tZenBNRkI0ZmvSAcYBQVVfeXFMTkJLOVpsNW1TOWl6VUc0RHFhRjN0Nko2MmMtVW9KWjhSRnNwQXY2c2VUVzEyd3FyNlVfR2JGdmhuUWVHMXVMSEdpVllOTmtQakpVSE9RYzZBVVoxa1NpaWZGUi0zWmROZkJyazhqZ1dPcVoxYkNTdGNyQmRnT3hhRFgtaTY5b01PVm9wdWVZVjYwNUQ3TTRZeDVVNlgyZkNzUGhibmMwZGZSTlg2SkdXUXBKTkpOOFc5d2lRQVIwR3hRSEozR3RB?oc=5)
+
+---
+
+### [Tackling inequalities in glaucoma care - Imperial College Healthcare NHS Trust](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSHpnbWRIWUhfTVhNUGJUMi1VamNnTURrbWpHdUNNeWtlUnFYWGdNMWNnNGR6VzJqRzNNdldDV05ZcmZYYi1qNnpGeXZEUUFaWkFLbGZjWFdsMGFzajMyNEJaZ3BKNldvR1lnT3hqUGU5S1kycmpiOG82aFNMRV9HWHFYUTlhaDA?oc=5)
+
+2026-12-17
+
+Source: [Imperial College Healthcare NHS Trust](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSHpnbWRIWUhfTVhNUGJUMi1VamNnTURrbWpHdUNNeWtlUnFYWGdNMWNnNGR6VzJqRzNNdldDV05ZcmZYYi1qNnpGeXZEUUFaWkFLbGZjWFdsMGFzajMyNEJaZ3BKNldvR1lnT3hqUGU5S1kycmpiOG82aFNMRV9HWHFYUTlhaDA?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
 
 ### [First UK patients given new glaucoma laser treatment that takes less than a minute - The Independent](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkltSXdSbTRVRVdKMWJDTS1ZRDFXNnN4amZXMEtkSkxWUlNyckVMbjRKb3d3SGY3VFFjQnltRDBWN0RabmlKVmd0QkUycWZYOG1lRHpFZ0R2bmNpU0FjVlZfUWw2OVFYTE9yb1RXX1dSdkVUVDB3NjBEMGJySGVVcDRObmhVNF93cFNCV0Y4cnNfWGJVaWNFUlRVOHJsRDNXVGp3ZTd2VXAwZFBQdF91YQ?oc=5)
 

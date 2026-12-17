@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 16 articles, 2 related drugs."
+description: "Health news about heart failure. 24 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (24)
+
+### [Building a bridge to recovery after heart failure - Duke University School of Medicine](https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1dUSlFTSXVGS01Wam54WkMzRjN4b0ktd1ZkVlUxdXhuRlBaUlZxMEswRTdGb09VRWVrMjlpNmFGZ3otTkQyWlRoUzAyb3V5YnFsbGZGSlR2ZU5WUTBsS1ZWWGUyYWUzTEZJM3duZ1Ztb29USVZJTmduQWF3VmNIR2V3?oc=5)
+
+2026-12-17
+
+Source: [Duke University School of Medicine](https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1dUSlFTSXVGS01Wam54WkMzRjN4b0ktd1ZkVlUxdXhuRlBaUlZxMEswRTdGb09VRWVrMjlpNmFGZ3otTkQyWlRoUzAyb3V5YnFsbGZGSlR2ZU5WUTBsS1ZWWGUyYWUzTEZJM3duZ1Ztb29USVZJTmduQWF3VmNIR2V3?oc=5)
+
+---
+
+### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+2026-12-17
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
+
+### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure - PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
+
+2026-12-17
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
+
+---
+
+### [Scientists develop technology for monitoring heart failure at home using a smartphone](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVRwYURjVkNHcFRCQ0ZEOGZueDdSTWdTTHp6VGx6TEpRaWM4TktlSGhUOXZHLWItSUhIcnBxVWdaMGYxWFl1NHJKcXRFUEd5ZElzdnR4TnUwVFNSY1Ffb1Z6VUhVWGU2OFYyU2hMQkFDRkxRbHRXVkRhY2duVHk3YWVJVGRiNHczbmc2amhTR1BsN3kxM0tab1gzTXlXQW1FWEV5S0hMemJRLW82MDdQTGlUQ3ZHMEd6LUE?oc=5)
+
+2026-12-17
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVRwYURjVkNHcFRCQ0ZEOGZueDdSTWdTTHp6VGx6TEpRaWM4TktlSGhUOXZHLWItSUhIcnBxVWdaMGYxWFl1NHJKcXRFUEd5ZElzdnR4TnUwVFNSY1Ffb1Z6VUhVWGU2OFYyU2hMQkFDRkxRbHRXVkRhY2duVHk3YWVJVGRiNHczbmc2amhTR1BsN3kxM0tab1gzTXlXQW1FWEV5S0hMemJRLW82MDdQTGlUQ3ZHMEd6LUE?oc=5)
+
+---
+
+### [Eating more ultra-processed foods linked to higher heart failure risk, study finds - Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+2026-12-17
+
+Source: [Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
+
+---
+
+### [New robotic heart can mimics one of the most common and least understood forms of heart failure - Live Science](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWE5ERWRiODJxd3E5NEJWcDVoVklxSzNwVnYtQmpqSWVQWDQzVVNxWlZqWlBlaWpsUFRHSmcwU0VCRGtLOUNlSDZ3TVAxZmdNWnNTaWlHd1JzRzlzQWZxclhFbjYyR1M5bXRPbWRYSVhJbXNJRjU4TFExM2NJSDhybjVqWGFHWkw5UkJjZHQwVTd5NHVtY2NkeWkxblVkcEJ4QjhwSWJfZFhmSkVIMmNfRXVHLURfTGQ1VmZvMlgtUVp1WVBFWXZudm5NN2xsWUl3aGx5SEFnRGRSN2U1TGJYZG5R?oc=5)
+
+2026-12-17
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWE5ERWRiODJxd3E5NEJWcDVoVklxSzNwVnYtQmpqSWVQWDQzVVNxWlZqWlBlaWpsUFRHSmcwU0VCRGtLOUNlSDZ3TVAxZmdNWnNTaWlHd1JzRzlzQWZxclhFbjYyR1M5bXRPbWRYSVhJbXNJRjU4TFExM2NJSDhybjVqWGFHWkw5UkJjZHQwVTd5NHVtY2NkeWkxblVkcEJ4QjhwSWJfZFhmSkVIMmNfRXVHLURfTGQ1VmZvMlgtUVp1WVBFWXZudm5NN2xsWUl3aGx5SEFnRGRSN2U1TGJYZG5R?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbWt6QTAtWkRXbi1lUHVDVE5fVll6NUFrbUNGV1pUaHFyVU5aWTZYMmtvUjVRZzVqcTZLMGZ0VWdfTF83LWJJb2x6S1RQU28teG4zaWtxVnp2elZDaERtbU9vT1JITXk3ZTZfYjZnbzFOMVUwbGlsZFZPZkFhOTFLZXNpNHhaZDNERDVlcUN3UTU1UQ?oc=5)
+
+---
+
+### [Swollen ankles can be a sign of heart failure: what other symptoms should you look out for?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVhVemJEU0NESklnNjQ0a0x2ZDhMQWZjUEJqanRLeHpJZ2t2VFBBYXJpNWxvWVNnb3RYZDFJNW56SE1wR01iVUcxbHFvTXo0TjllNU91a1RJWkFhMmRNZEtKN1Vaenc1MV9WZmhRWEJILVJxMlRvQUx1RVp2Q1FBaG43bDVqWmpaTGZZdVEyeER2Q2VNeE42VGFrUVU2QkU?oc=5)
+
+2026-12-16
+
+Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVhVemJEU0NESklnNjQ0a0x2ZDhMQWZjUEJqanRLeHpJZ2t2VFBBYXJpNWxvWVNnb3RYZDFJNW56SE1wR01iVUcxbHFvTXo0TjllNU91a1RJWkFhMmRNZEtKN1Vaenc1MV9WZmhRWEJILVJxMlRvQUx1RVp2Q1FBaG43bDVqWmpaTGZZdVEyeER2Q2VNeE42VGFrUVU2QkU?oc=5)
+
+---
 
 ### [Nanotechnology Could Help Develop Heart Failure Home Test - Tomorrow's World Today](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmJ4S19wV1pDaWJjSnIyV25WcEpxbTlmSkhpMklpN3RuNU94WmVNOW9lT2N1UC13WVlYRUdFVXFqamdzeHJTa25BMWZhWTlhNC1HLTVmYlNSVnRwYVRtUllSLVhZZkRCMlR3azUxRFVGZkw1Wms2aUFzaTN5b2o4WUxXNE9NX2IzbkhZMmthWE9rOHNDQUlnYUk4MHFaYllMSFdSaXVla3Y?oc=5)
 
@@ -70,6 +126,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ
 2026-12-16
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTlRsYmVrd3FfcmNoNnhfTmtsSU9tcl9OWl9UZTFnN1laY3hsdEhJZkhxbFZ4WVBfRE1ISDhLQnR4d1hXQjNpWDBQc2RyUUtvV1ZMbW10TmJCWnNEOE1oam45X1p2SzRkNWh0Z09SUXczVmZrV2tJ?oc=5)
+
+---
+
+### [Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
+
+2026-12-16
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
 
 ---
 

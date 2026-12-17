@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Nidra Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
 
 Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
+
+---
+
+### [Queensland Champs, Day 2, FINALS: Mollie O’Callaghan Fires Off a 1:54.22 To Lead An All-St Peters 200m Freestyle Podium; Kaylee McKeown Impressive Backstroke Return - Swimming World](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOTXU1V0dCdEltdXdsZ1pQUC16akF0ZG9rTnM0WU4wVGExT09MT1c1S0RYWTRjTlROSWhPNTVOejJkMkttUlRDM0FJTXZybDFVMUoxeXBjZWF0akJnRFhicm81RE9NZy1pREwtaVMxeTVTd2tvcm1Ea2hSMnI2a1pYcnFTQmlaemNuR3BYeW00dTRFSGFPVUZON3lCN3pFU3YzOE9qVnR2LUVaVk9OTWg3cUZDODEyam1fZTVGNTNFWllFc2xITWdFVTBzOVJwbTBqUENhS0dFNzB6MGtfTFdfTjdndHFvZEhNLVg0YWFrMDZ0VGMxaWN0MEE2eVZzbzJzekZNbzU1TkI0b2cxUE5CZTZSVGUtZ3ZNWkNSZ0xHNVNBZTFMaUdNYTNuYw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Swimming World](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOTXU1V0dCdEltdXdsZ1pQUC16akF0ZG9rTnM0WU4wVGExT09MT1c1S0RYWTRjTlROSWhPNTVOejJkMkttUlRDM0FJTXZybDFVMUoxeXBjZWF0akJnRFhicm81RE9NZy1pREwtaVMxeTVTd2tvcm1Ea2hSMnI2a1pYcnFTQmlaemNuR3BYeW00dTRFSGFPVUZON3lCN3pFU3YzOE9qVnR2LUVaVk9OTWg3cUZDODEyam1fZTVGNTNFWllFc2xITWdFVTBzOVJwbTBqUENhS0dFNzB6MGtfTFdfTjdndHFvZEhNLVg0YWFrMDZ0VGMxaWN0MEE2eVZzbzJzekZNbzU1TkI0b2cxUE5CZTZSVGUtZ3ZNWkNSZ0xHNVNBZTFMaUdNYTNuYw?oc=5)
 
 ---
 

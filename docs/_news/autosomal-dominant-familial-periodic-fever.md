@@ -3,7 +3,7 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 37 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 36 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [“Death Traps”: Driverless Trucks Are Now Hauling IKEA Furniture Down Texas Highways at Night — and Truckers Say Their Jobs Are Next](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeEJSUGl2ZDVpLUZCMERFZFdNUUhNTXVsVUlGcmFYcVA5QUQ5SFpPc1p4XzRxTDRzZDROeDdmaExRVUR3ME9NN3lDaW5TZ3NIRHc5NmZleWFjZmlnWl9kY2hmS1F5T244Qms5QXAzb3V0UXY0YjdiSzBJSkZFR1I0d2xkVDZGSGxMb21DSGxUb0pWNFpndnNnb3ZKQzNsT3A2R2VTS1lCUVE5NllTZVRJQm9LbzBPOXZxNE5ucFNWWXBuaFFVVXlGbGhDbXBRY2R5X2l1azdCTzRySGppMkJjNXgwYllHU3M?oc=5)
 
@@ -317,14 +317,6 @@ Source: [CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3lOaGIz
 2026-12-03
 
 Source: [Andro-News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPclNmclp2LU1xX2gyamJ3UjRJOHA3WWMxV3JTWHNueDhuUHI2SVJreVFncWFGWk56MUo2aUZvZ0xuQlRVSlR2QWV6YnhWUDFwdTRUUE5SVWZkcDFaWHhhaFlBelA4eWpiSEZFYjBWZGw3VTNOQjVXOG1DclY0S2FPVFk2T3hxLUtsSUE?oc=5)
-
----
-
-### [First-of-Its-Kind Drug Shows Early Promise Against Prostate Cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJzcUYzN3l4WU94eGRXYUtRdHpaZTNDNGptNnA5MWxuMy1MVjlqd3B3UUxXVUFpVk9BZGluUE5fZzZncmxiLVMxWlFrMmVxMlRyeW15MHBlbFFCcVp3T3R1a3dwNFBDRjJsc0JGdVh3TkQyaUZ1N25ObmlrUkNudVdyODk3bFdyMFJsNEViTlBWOE05SlI0OERUcjF0bGtNWV8wcmFoMTg0TmZ6MWVFUl9YMkc1ODhyRm50akNR?oc=5)
-
-2026-11-17
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJzcUYzN3l4WU94eGRXYUtRdHpaZTNDNGptNnA5MWxuMy1MVjlqd3B3UUxXVUFpVk9BZGluUE5fZzZncmxiLVMxWlFrMmVxMlRyeW15MHBlbFFCcVp3T3R1a3dwNFBDRjJsc0JGdVh3TkQyaUZ1N25ObmlrUkNudVdyODk3bFdyMFJsNEViTlBWOE05SlI0OERUcjF0bGtNWV8wcmFoMTg0TmZ6MWVFUl9YMkc1ODhyRm50akNR?oc=5)
 
 ---
 

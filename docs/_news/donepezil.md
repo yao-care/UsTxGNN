@@ -92,6 +92,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUx
 
 ---
 
+### [The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
+
+---
+
 ### [Eat This Many Cups of Berries a Week to Reduce Dementia Risk, Dietitian Says](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
 
 2026-12-14 <span class="news-indication-tag">dementia</span>
@@ -99,6 +109,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUx
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [TODAY.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
+
+---
+
+### [Dementia fears fuel an $11B global market in unproven brain supplements](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NcG9OTThLRGFMY1pxNGlVYjZFUndjMEVldTBEQl8yaFhETDJWLVlqYS1HdjlHQlpGdVZoYlN5UnVHLVF1c2l6VWg5Z2ZSeC05dXdidUU3alNUUkpWLUM4N1o1cFBEZENMVUkzcFVxejNCc3NmNG5ocVZmbVd1dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NcG9OTThLRGFMY1pxNGlVYjZFUndjMEVldTBEQl8yaFhETDJWLVlqYS1HdjlHQlpGdVZoYlN5UnVHLVF1c2l6VWg5Z2ZSeC05dXdidUU3alNUUkpWLUM4N1o1cFBEZENMVUkzcFVxejNCc3NmNG5ocVZmbVd1dw?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVlY5M1VDd2lyVUJ5blozenJVNWFpeHJaMXhYcERzeldnbVZsaGNfdjRXdFFKVGNHYmR1OXNObV9TRVdEMnV1bEppaWNzMnluQWlDSDNHWWlOcGY2WVVTZXVyZGVKRDVzSUhOWnc2TjBiV3ByY1pwZXczR25BUQ?oc=5)
-
----
-
-### [Memory loss may not be the first warning sign of Alzheimer’s - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">memory loss</span>
-
-<span class="news-basis">Link: “memory loss” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
-
----
-
-### [Scientists Found a New Nasal Treatment for Cognitive Decline. It Doesn't Remove Alzheimer's Plaques](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTV3UFE3TlA2cmNjR0JCeTRNdXBOVEJaQk03SXZTV0ZKaVlyTEZKeXRMRmhtRmgwRXRWWTRGNjctSmJhNTNKVm1ILVpOY2ZHMm1talNaLUlPZHhtLTAwMEo3b2dqbmRFWjR2UTVyMHA3SW1DMVVrSjhSb09uQkFET0kxZGlLYjRUc0RvTGZQcUNMT0JrYUNpQVltYlF2NHlXREJQbmN2bW5kc3FJYzZ5UTFMVzFjb3lfeGJzeUhWZGNYSTgtWVE?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Inc.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTV3UFE3TlA2cmNjR0JCeTRNdXBOVEJaQk03SXZTV0ZKaVlyTEZKeXRMRmhtRmgwRXRWWTRGNjctSmJhNTNKVm1ILVpOY2ZHMm1talNaLUlPZHhtLTAwMEo3b2dqbmRFWjR2UTVyMHA3SW1DMVVrSjhSb09uQkFET0kxZGlLYjRUc0RvTGZQcUNMT0JrYUNpQVltYlF2NHlXREJQbmN2bW5kc3FJYzZ5UTFMVzFjb3lfeGJzeUhWZGNYSTgtWVE?oc=5)
 
 ---
 

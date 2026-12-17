@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Uric Acid. 4 predicted indications."
 permalink: /news/uric-acid/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Uric Acid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Uric Acid?">
-<strong>Uric Acid</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Uric Acid</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Uric Acid with the latest he
 
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [4 potential mechanisms to help coffee support uric acid control](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFZYVjRSZkF6Q0tmRjZxZFR5a1pBbTBiWUM5T2RXUlJxVjlPWlpvREpqU05CMS1hX2dpdkc4TnI0ekdrQU9OaFBWSmlNR3VFTWdoWUQwbWNta3NXR3YteFZEc0ZjU1FDSUdIZjhHaE9qdGZFZ1A3UnBvZmRlSGpwQi1ZSUV0bXdjZXQ2bVhFSnc3RUVaanZndXBTd05BMENkX3ZtZw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Uric Acid</span>
+
+<span class="news-basis">Link: “uric acid” → the news mentions this drug</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFZYVjRSZkF6Q0tmRjZxZFR5a1pBbTBiWUM5T2RXUlJxVjlPWlpvREpqU05CMS1hX2dpdkc4TnI0ekdrQU9OaFBWSmlNR3VFTWdoWUQwbWNta3NXR3YteFZEc0ZjU1FDSUdIZjhHaE9qdGZFZ1A3UnBvZmRlSGpwQi1ZSUV0bXdjZXQ2bVhFSnc3RUVaanZndXBTd05BMENkX3ZtZw?oc=5)
+
+---
 
 ### [High uric acid levels but no joint pain? Here’s what a doctor wants you to know - The Indian Express](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVNqSHU2T2ZoNGFIdlktOGc4bHppdi1pazZhNlpwODBMRVV6c2N3VUktU0NSRng4WGJRYlZzbjZoUEVPSWM0ZUFjY18zbVc1SnhfZFl0TXhzNkxWTS11eEwxSmo0QXFTR203eXpub2tRU0dPbmtoT08wa05PdzlZeU1yaW95M05NOFZudW00Rm9xc2tRalNuRUFseWhLX2RGUDBSTWRRNUVpWGxlaWpIZjBCaHJrY0dSYWh4NEI2VG44dm51cXNHTDJibmtwbTBDSDNOZ9IB2wFBVV95cUxQWjNUSi1sUVJycDNEMnFyMHpPTG1Wb25NVktkSWc1MHZBeFV6Tk5OV3IxUnNlNi1DUVBnS2VvUHd2cWJGRFdhTmowRldWeFZ1eGQ3MUhpNkJVNlZ1dzNBSnd5Q2tIR2ZEbmh2NUM0c1F4cDV5b1RBYnd5Z2ducWNSY1VfUU56OTNYcnpMcjhEdjNiMHJSbWhoOVRZM0pxR2c1dC1UMUtMVV9wSExQNERtWldVMjdUblc0aXFuZkN0S0NtdmYxbkFnd3J6OVllRnlET01FazRXNmpGbFE?oc=5)
 

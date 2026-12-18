@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Rifapentine?">
-<strong>Rifapentine</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Rifapentine</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifapentine with the latest 
 <p><a href="{{ '/drugs/rifapentine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (26)
 
 ### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+---
+
+### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
 
 ---
 
@@ -101,6 +111,46 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0Q
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
+
+---
+
+### [Galamsey menace stoking new HIV infection rate — Dr Atuahene](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
+
+---
+
+### [Innovating HIV infection prevention efforts in the community.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
+
+---
+
+### [Leprosy - Transmission, Bacteria, Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L3)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
 
 ---
 

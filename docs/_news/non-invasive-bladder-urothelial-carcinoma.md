@@ -3,9 +3,9 @@ layout: default
 title: "NMIBC (non-invasive bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 9 articles, 2 related drugs."
+description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 15 articles, 2 related drugs."
 permalink: /news/non-invasive-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # NMIBC (non-invasive bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about NMIBC (non-invasive bladder urothelial carcinoma)?">
-<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “NMIBC” and lists the
 </ul>
 </div>
 
-## Related News (9)
+## Related News (15)
+
+### [Cystectomy-Free Survival, Safety, and Quality of Life in NMIBC - Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVZkUXdLTW9UWHZoVDR6SVhORFdVTGxsUUpxanZ6cF96MUJ5NDBPc1ZXTmZhTFFfMnpreEs4bGIzWFlzNUFPbFoxbXJIZkZXNk5iNUxUdklSUzYtQk9weVNTQy1Cd1JvUU1CeVQzc3QxZmdJVGxyUFZaU0xUNm1Qa3dBd1hjeXBrSzlvY0NBc0V6RHJRQWFlV2hR?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVZkUXdLTW9UWHZoVDR6SVhORFdVTGxsUUpxanZ6cF96MUJ5NDBPc1ZXTmZhTFFfMnpreEs4bGIzWFlzNUFPbFoxbXJIZkZXNk5iNUxUdklSUzYtQk9weVNTQy1Cd1JvUU1CeVQzc3QxZmdJVGxyUFZaU0xUNm1Qa3dBd1hjeXBrSzlvY0NBc0V6RHJRQWFlV2hR?oc=5)
+
+---
+
+### [Two-Year Disease-Free Survival and Progression in Papillary NMIBC - Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+
+---
+
+### [Why BCG-Unresponsive Papillary-Only NMIBC Remains a Challenge - Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlRCVWVKUTB3NVhiN0wyN21wa1ppOTBsaThfVGtQaTNMR1FZWDRzNE9kQlRVdWExUF9DaERWQmV5eHRON0s1S2pSejYwanM3dy1UaU1ESV9XSGRQbFNvWExTQ3IyM0EtT2hpTXNmTzJQaU5QX2FiMk00bHZUdVdsdVN6VTdES1VpNGJ5YjVnekNvVjkwVkN3MlJn?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlRCVWVKUTB3NVhiN0wyN21wa1ppOTBsaThfVGtQaTNMR1FZWDRzNE9kQlRVdWExUF9DaERWQmV5eHRON0s1S2pSejYwanM3dy1UaU1ESV9XSGRQbFNvWExTQ3IyM0EtT2hpTXNmTzJQaU5QX2FiMk00bHZUdVdsdVN6VTdES1VpNGJ5YjVnekNvVjkwVkN3MlJn?oc=5)
+
+---
+
+### [Review Links Tumor DNA Signals With NMIBC Outcomes](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjY1d3dLbFVDNy1UMDFKUFdHMmRaNmx4RFI0REplVzJwTHZsTEIwVnBrMHVSTnFjd3M0N3ZnT1REY19uTkVwTS01ZEVoa1lWTnlrWDduNHNuUFMwa2ZPbU1uOXdWRnU0MlBCZThTSW9LcTR1NXJOSGlCMVZKNkhhWA?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjY1d3dLbFVDNy1UMDFKUFdHMmRaNmx4RFI0REplVzJwTHZsTEIwVnBrMHVSTnFjd3M0N3ZnT1REY19uTkVwTS01ZEVoa1lWTnlrWDduNHNuUFMwa2ZPbU1uOXdWRnU0MlBCZThTSW9LcTR1NXJOSGlCMVZKNkhhWA?oc=5)
+
+---
+
+### [Erdafitinib Intravesical Drug-Releasing System Ups DFS in Intermediate-Risk NMIBC - Renal and Urology News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWNtX1d5QlBGdld4TUtCSGpKQm56M09qQzJfVFptM1I1RExQaVZ6V1NPRFFIa2E5a0pYb1lWdUNJQ0dhZWRZWjVxQlhxa0tNYjNBakprYnR3c0dSTUExMnRzYUlhYk51Q1VZUElqT1BYSEpJcjFrcUFucTUzYzF1SlFJbWRYNmxfMkh3R1NvTWNmcnFmNC1SWnp0QnB5cEQ0OGc?oc=5)
+
+2026-12-16
+
+Source: [Renal and Urology News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWNtX1d5QlBGdld4TUtCSGpKQm56M09qQzJfVFptM1I1RExQaVZ6V1NPRFFIa2E5a0pYb1lWdUNJQ0dhZWRZWjVxQlhxa0tNYjNBakprYnR3c0dSTUExMnRzYUlhYk51Q1VZUElqT1BYSEpJcjFrcUFucTUzYzF1SlFJbWRYNmxfMkh3R1NvTWNmcnFmNC1SWnp0QnB5cEQ0OGc?oc=5)
+
+---
 
 ### [Hybrid biomarker score stratifies high-grade recurrence risk in NMIBC - Urology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3dUc2JFZWNHRFQzeTNkUXI1OFJ2TlFQYWhLaEM1cEE1Y2o2VllXRjVlR1MxdGFOS3Azdkd3Nk1YVTZ3aGt2WWtOeDdEUzdDdXQxeWhBbmd4UVRGSDdGVGZxSUE5Q0pGYkFhMnI4WWVBUlpoVUhXX0NEQXpEay0wdkJGWThjdHZNSFRMcy01cUl0TEI5VXpUTjl2aEllV3N6V2F5dGZB?oc=5)
 
@@ -54,6 +94,14 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmR
 2026-12-11
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGx4UVZidGpLcmZ4eG9KZ2hvTWZKV1lRMEdacVNGUjJLWnJCTTdhbVg1N0ZQY1J5UXF6SkFxWGt5aEFHWEplWnBaMTR6M3JyMlpwMmM2U2xvZ08xMklUcnh4bnlTRmtveThzdXlITHJXSG9jM3BxZk9QaF9WV1lkUHJsTk9LMkdHN3lXa2VEM2ROMDRmZ2dwcTRyb3V4N3pnVzZDMXFaUlk4dUNIRV8zQXZ3?oc=5)
+
+---
+
+### [UGN-102 Yields 78.3% Complete Response Rate in Recurrent Low-Grade NMIBC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmFUUnotMmlSTFdOSnU2OUo5cG02ei04eXRZb2xhbFZNbXlvRnVvQ1JmSWJnT09PcTQtR2tfZDl0dVV3Nk1BVEFCNG5CNlB5U3AwUnJ6Y05QWWlrMU1mTWRxcXY1dHBBRXBhemFiLVlsUHFmTjJDRGZ5WThHZWgxS2hpV2JVQkJ0a3JoYlltUnh0aVl2SzJfOXdYWVR0WHZwaDlwOFZXdXRtdw?oc=5)
+
+2026-12-11
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmFUUnotMmlSTFdOSnU2OUo5cG02ei04eXRZb2xhbFZNbXlvRnVvQ1JmSWJnT09PcTQtR2tfZDl0dVV3Nk1BVEFCNG5CNlB5U3AwUnJ6Y05QWWlrMU1mTWRxcXY1dHBBRXBhemFiLVlsUHFmTjJDRGZ5WThHZWgxS2hpV2JVQkJ0a3JoYlltUnh0aVl2SzJfOXdYWVR0WHZwaDlwOFZXdXRtdw?oc=5)
 
 ---
 

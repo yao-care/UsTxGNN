@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aprepitant. 10 predicted indications."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Aprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Aprepitant?">
-<strong>Aprepitant</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Aprepitant</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Aprepitant with the latest h
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (16)
 
 ### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Aprepitant with the latest h
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
 
 ---
 
@@ -91,6 +101,16 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
+
+### [Leprosy - Transmission, Bacteria, Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBpY292NzBuQnhINzJheXVQZzdEM0tGMjFXTTlGX2JKNExsdXYyX2FFcTBHRHRrZkF6X1JoOUZXMGZoUDhsTEpnNFIyV2g2QUxOaHUxZTZHRkd3VlVvQV9XcTJMcFEtc3loOHBsMjJ1UW42OGVrTE15cEs5aXFWOEhxSDl0VmVNM3Bn?oc=5)
 
@@ -433,16 +433,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0d
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnNxbkRYSktvY3FDOHJKUXp0bXNDZHRfb2I5M3VLbm15YVZkbVR3Ny1KNkhrSWJ2c0NmZTk1MWJNODRwSkE3MWxuQVVOWUpPUTdnUEJxNU5oM3BEVkxULVlLNHYwUFVIWDIwcGRORjg5M19MNlZOSzNxNEtpVHpwbFlmNHJheFBjaW9iV0JBN1J4QmUzRnBjak1IUjhtQVZYSS1v0gGoAUFVX3lxTE9VaGJ0aDhKRkxId0E0Ul9jdmlvTFZhbDdWUWVLOTFDWHBIX055SHhHT0YxYVVweVEyMDhjRG14Ujl0LTd1ME05Sl9Oa0lXdGpNMHFnTjA5b1hyUHBmSU4tVzhlblFUUnNBd0FlVXFsS0pOT3VTcUYxVmllakNFazNIN1dlMFVFX2tLQ00tMVVDQ21yUkZCam5DZzJlVU5FZ0NRTXJvbVBDeg?oc=5)
-
----
-
-### [Can you get COVID and flu shots together? Here’s what doctors say - USA Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFBPZHNXMVlUYkFFT2VhbzNnWmR0RVIwWW1WbkQ3eEk1U0MyQ1pRbHJkT2p6VUxXU2VaTmtZN19LUW04b1JMYnoycFltbG11QTVCbjBmeG1sRWlKSmRMeG1ROExPZ3hqRzJKVThtYUg2SzBkQVFzRThUVTJtTU14RExBWnN6d0FZUGpZcklETnEzWndfdmZtbVVuRUlPTU5tYXlUSDBpTGlRN1F5elk5RXloOUd4ODVN?oc=5)
-
-2026-11-18 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFBPZHNXMVlUYkFFT2VhbzNnWmR0RVIwWW1WbkQ3eEk1U0MyQ1pRbHJkT2p6VUxXU2VaTmtZN19LUW04b1JMYnoycFltbG11QTVCbjBmeG1sRWlKSmRMeG1ROExPZ3hqRzJKVThtYUg2SzBkQVFzRThUVTJtTU14RExBWnN6d0FZUGpZcklETnEzWndfdmZtbVVuRUlPTU5tYXlUSDBpTGlRN1F5elk5RXloOUd4ODVN?oc=5)
 
 ---
 

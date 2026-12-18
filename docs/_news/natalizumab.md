@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Chen Cohen Industries Updates Dermad Psoriasis Therapeutic Cream Labeling on DailyMed](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3VfRDZFWTN4bFNudjJFZUx1a3VEa0xmbnJqWkVUc19ocGprRFFGTm5VU1J4VG90R05CVlgyajB1bWE5d1RYNjBISy0yZmZ2bmhwczZkdmZLcVYzSVZPMXFVZGFyRWU0XzhHX1RmekVzQ0ZZRlp3aENHMHpaZkhtSzh2aXVkUW9nbXRnQnlJbGVWU0tWOTJIangxZzJTcXAxUGJLNGFwck5WS2xVQWtkbU9rcw?oc=5)
 
@@ -126,6 +126,16 @@ Source: [TipRanks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcmpsalNR
 <span class="news-basis">Link: “psoriatic disease” → predicted indication “psoriasis” (L4)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUhDTWdtTVBqUktTVTljT2VVdFBFeHlZdms2dzdTU2xGNlRNMjJfRDUtNnMyRXJGRzVTbkdYVjFvMklRZ1dYOVYyMEJCTWNLcjFRUFVrSkhIRF9BNU9uOVZDZExYRjEtN2lnZmxwUWUzek1NYkpzV0RFUVFyUUw5N2NUUUxPUmJtcFVF?oc=5)
+
+---
+
+### [Outlook on the Inflammatory Bowel Disease Treatment Market Reveals Major Growth Opportunities Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
 
 ---
 

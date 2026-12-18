@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 
 ## Related News (50)
 
+### [Indian Study Links Old-Age Pensions to Higher Depression Symptoms](https://news.google.com/rss/articles/CBMilAFBVV95cUxOazdDUTNhaDhxeXdrYzl2alNYbGctNjNVRExiUjRQYnRXTWhuU3E1b0g3aXNGYWdXeUdkNGMxSnREWUEweEd4WVctbEp2clpZVk5WREpBSWluNVBuZUxHOTJLZ3hrVENNTkVfWTZVbXI1X3RSek9kM3RyajM2aTRDZVppQVBvbGlNb1FjUkNGNmVNZDJf?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOazdDUTNhaDhxeXdrYzl2alNYbGctNjNVRExiUjRQYnRXTWhuU3E1b0g3aXNGYWdXeUdkNGMxSnREWUEweEd4WVctbEp2clpZVk5WREpBSWluNVBuZUxHOTJLZ3hrVENNTkVfWTZVbXI1X3RSek9kM3RyajM2aTRDZVppQVBvbGlNb1FjUkNGNmVNZDJf?oc=5)
+
+---
+
 ### [Comedian Kim Young-hee credits market encounter for overcoming seven years of panic disorder](https://news.google.com/rss/articles/CBMickFVX3lxTE16TkZQOW1wWWpVWkpSRi1DamFCSVBmMnVYMzI0M3FNaEQwXzJNZ3JQUVJxeTNZbGNfM0lGODk2MUtBRnkyaURzckZlanF1b2hkaXBhalhwTjRSZnQzOVNjUzBKRi1GcWoxQ2R3bGpwcktMZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">panic disorder</span>
@@ -531,16 +541,6 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpP
 <span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Chinese brain cap boosts learning speed by 10% with painless electric currents - South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
 
 ---
 

@@ -1,0 +1,88 @@
+---
+layout: default
+title: "IMNM (immune-mediated necrotizing myopathy) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 6 articles, 3 related drugs."
+permalink: /news/immune-mediated-necrotizing-myopathy/
+last_modified_at: 2026-12-18
+---
+
+# IMNM (immune-mediated necrotizing myopathy) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “IMNM” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/allopurinol/' | relative_url }}">Allopurinol</a></li>
+<li><a href="{{ '/drugs/icatibant/' | relative_url }}">Icatibant</a></li>
+<li><a href="{{ '/drugs/lanadelumab/' | relative_url }}">Lanadelumab</a></li>
+</ul>
+</div>
+
+## Related News (6)
+
+### [InvestingPro’s overvalued call on IMNM proved right with a 45% drop By Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+
+2026-12-18
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5)
+
+2026-12-18
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm5qU3lmY192OXlKSXFFMVJZTGgwNU5HUDY3ZkNnTnlVTjZaMk9rdWRFcnNtTF9RZlVmbGpJWVlPMTlLTy16RnZrUENlbWYzRVlxRWwtbnpQd0x2WlJNZXN2RWNzZmtoV2FoTHA5Q0N4VDRfZ2FGYi1IZF9Ob1dIODg4T1JMdFN0enI4NnI3Y1VwRUFjUnBfdWJoRmxqLVdNRmdVRWllX2tiMnlOenZrNF83SV92QjJIU2pmUGt1Z0RpUnRYOTB3ODl2a2VNX0p6YTBtMTltUnhON00?oc=5)
+
+---
+
+### [Why Has Immunome (NASDAQ:IMNM) Gained 8.66% in Thursday Trading After Its ASH Data Week?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmpCSllvZFprWlZGY3RyZGN2RkNyWGNFN1lQM005WW1oeVJERzNfS1BBMlZQSC10ZExORXZwZXNJeWItU0RXb19RNEhVMENfTG9jNE5rLVJBQmN2YWFLOGRfei0tM3A4ODR4b211UzhjZzFPMDdQZHBSS0dENmdaT3RPUk1WdjdHR2hqOEExMTd4SllkelJTUS1XVTB5UXpWNmNZdzBPd3NsSHJGaklycXRwSGpOSDJf?oc=5)
+
+2026-12-17
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmpCSllvZFprWlZGY3RyZGN2RkNyWGNFN1lQM005WW1oeVJERzNfS1BBMlZQSC10ZExORXZwZXNJeWItU0RXb19RNEhVMENfTG9jNE5rLVJBQmN2YWFLOGRfei0tM3A4ODR4b211UzhjZzFPMDdQZHBSS0dENmdaT3RPUk1WdjdHR2hqOEExMTd4SllkelJTUS1XVTB5UXpWNmNZdzBPd3NsSHJGaklycXRwSGpOSDJf?oc=5)
+
+---
+
+### [Top 5 Cancer and Immunology Shares Up Thursday: Kura Oncology (NASDAQ:KURA), Immunome (NASDAQ:IMNM), Generate Biomedicines (NASDAQ:GENB), Indaptus Therapeutics (NASDAQ:INDP) and Novavax (NASDAQ:NVAX): What Lifted Them?](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5)
+
+2026-12-17
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5) · [Kalkine](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQczh4UGZTVjZvRnNISm5UOGphM2RkLWpKRmxUR2lSRmFKTXlwNzFydjJNaHhXS0RQQktXLUZ2aGdpS0RvaXNuSGp2bWhKTTVLbnR2OG5hTGJqRHEwTWFTRkM0VUNDMlcwTHotTnNBWExSUUpudVc5Mzc1WHk0ejhpMkJjMXA2dWt3MmtBVG5WUVdST1M1S2xUbDFSLXJMVExKMTNFXzQwRmhpSTdha01jdUwtbmNqdVdEcGYybDNRNGxXN3JCbGpoVnZRbGs5b2NxanBwMTNBbXlLMEhjdkdyeXN3NkVjNDdtQmx5YTdnX3R0bUNDSk5TcXAxZ3FoNXRiMVBVREc4bTRfcGFPVFF0VVdEc2RsLUFYTjYwUlNzUk5FWHRnWER4cTZQYVVJcV93el9xZzJCNXZOc3JVcEg4M1dJc2NDZUlVWUpfN0FDU3BwWVZOQ0paZmJBem92b0ZUdlh0ekQ5NjU?oc=5)
+
+---
+
+### [Could Immunome (NASDAQ:IMNM) Hold an 8.66% Thursday Advance After Its ASH Week?](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm5RNTB2Nm9ZallIV2I4eDY2TE1LZVJ0azF4dG5GZUhCWjJkb3k3cUlGRDQyRWh5aFRYUVJpS0N4bUl0Y1laN0pOYWlNOU44X3M3d05PdjdBYmdzeVh0OXpHcVZZTlZlc1BBUmI5OHpoRWVGZGJrMGgxRUM3MldtekR4YS1nanhoRXRqTGVUVnZtOHVtcnB2RW85R1BFZnN2QmV0ekY1X3pqNmRibnRaVU13?oc=5)
+
+2026-12-17
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm5RNTB2Nm9ZallIV2I4eDY2TE1LZVJ0azF4dG5GZUhCWjJkb3k3cUlGRDQyRWh5aFRYUVJpS0N4bUl0Y1laN0pOYWlNOU44X3M3d05PdjdBYmdzeVh0OXpHcVZZTlZlc1BBUmI5OHpoRWVGZGJrMGgxRUM3MldtekR4YS1nanhoRXRqTGVUVnZtOHVtcnB2RW85R1BFZnN2QmV0ekY1X3pqNmRibnRaVU13?oc=5)
+
+---
+
+### [IMNM Jul 2027 14.000 call (IMNM270716C00014000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1RMVptSVV5QnByalR5eEVtWjgwbk9pYW41Zmk4OU10VGxQcVZEblQzdlIza2REWHJSX1BHbFFaZ1YxUThXRGxLcy16c3lIYmZFVXczZDl0NmxrSndaNjJtdVJtb1ViRjFmMUdIdEhB?oc=5)
+
+2026-12-17
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1RMVptSVV5QnByalR5eEVtWjgwbk9pYW41Zmk4OU10VGxQcVZEblQzdlIza2REWHJSX1BHbFFaZ1YxUThXRGxLcy16c3lIYmZFVXczZDl0NmxrSndaNjJtdVJtb1ViRjFmMUdIdEhB?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qcXVwLVVaVDJveG1VbnI4bVIzTnpNaHZPMFhTTDNpTmcyTnhmR2ZZUzV1ZnVnV0NIRHM4OXZPYTcycVJIUVB6QUxDMklIYU5lT2ZKZl82dlhqNi1uLTFOS2ItSGMtRDkxT1VrRmJ3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

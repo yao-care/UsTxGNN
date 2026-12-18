@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Duvelisib?">
-<strong>Duvelisib</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
+<strong>Duvelisib</strong> currently has <strong>15 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
 
 ### [California officials reveal bombshell finding on extremely rare cancer cluster that killed kids in wealthy enclave](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)
 
@@ -48,6 +48,26 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)
+
+---
+
+### [The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Ewing's sarcoma</span>
+
+<span class="news-basis">Link: “Ewing's sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
 
 ---
 

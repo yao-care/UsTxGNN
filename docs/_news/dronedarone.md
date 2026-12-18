@@ -63,6 +63,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5Zk
 
 ---
 
+### [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [professional.heart.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+---
+
 ### [Digital Stroke Education Improved Literacy; Blood Pressure Gains Varied](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">stroke</span>
@@ -530,16 +540,6 @@ Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitAFBVV95cUxN
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
-
----
-
-### [Andhra Pradesh to expand stroke treatment facility to six more government hospitals - The New Indian Express](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNU5IRzM2ZHpMeUdNMjdJMk5DMl9aYkd3V1hIbmZUZ0pkTHg3MWhoVVA2NmxWY2pHekJOV09HLXZReFc2Ynk0TWg0dnJxNmVYRE9fZXF5bDV2T3JESGJfNmFKQzlHTXl2azFPX3JIM1RqNUV3VkwtMW43RWpNX1R2QVlUMElhUy1NZXVzWmpRTnpJa1NBWmdzTU9RUE1WdFJUOW9WQ1NBNGx1Z0JfbEJnU2c1SzJlN2g5TFRwdWVDRVBEREpCX2JNTnNQN0JWVV85VkpEdmZ0bnBpWjZvTGc2bEtQSE_SAfIBQVVfeXFMTmhQVDlTVzN3SWZLVU9DaTQwSTIxZFN2SVJ6bndWNGdieFgxNHpsV1BuVDdXcUUySHFKVnVHYXlCdGN6M29INzBhYXlXeWgtUTFrbnJZSXBKbUg3bURpQVNoQ1NUaUJlblNLYlY4c1FCNFNMMXo5N0w4WDdGdWl3R3ZkTFRmMUFQTl9qTDI3akQyV2d3ZnZoWlpTbXlfMGRRbXBpYVB6SC1Qb0pGX0JKWWxkYjNGMXhsdlQ1NTBnZUp1S05SZ19zVUtCdVNEaURhcmYxZzQtZHF5bUdWTzZ2ZXl6MlpVcDNKb1NuTGhhYjdWUlE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The New Indian Express](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNU5IRzM2ZHpMeUdNMjdJMk5DMl9aYkd3V1hIbmZUZ0pkTHg3MWhoVVA2NmxWY2pHekJOV09HLXZReFc2Ynk0TWg0dnJxNmVYRE9fZXF5bDV2T3JESGJfNmFKQzlHTXl2azFPX3JIM1RqNUV3VkwtMW43RWpNX1R2QVlUMElhUy1NZXVzWmpRTnpJa1NBWmdzTU9RUE1WdFJUOW9WQ1NBNGx1Z0JfbEJnU2c1SzJlN2g5TFRwdWVDRVBEREpCX2JNTnNQN0JWVV85VkpEdmZ0bnBpWjZvTGc2bEtQSE_SAfIBQVVfeXFMTmhQVDlTVzN3SWZLVU9DaTQwSTIxZFN2SVJ6bndWNGdieFgxNHpsV1BuVDdXcUUySHFKVnVHYXlCdGN6M29INzBhYXlXeWgtUTFrbnJZSXBKbUg3bURpQVNoQ1NUaUJlblNLYlY4c1FCNFNMMXo5N0w4WDdGdWl3R3ZkTFRmMUFQTl9qTDI3akQyV2d3ZnZoWlpTbXlfMGRRbXBpYVB6SC1Qb0pGX0JKWWxkYjNGMXhsdlQ1NTBnZUp1S05SZ19zVUtCdVNEaURhcmYxZzQtZHF5bUdWTzZ2ZXl6MlpVcDNKb1NuTGhhYjdWUlE?oc=5)
 
 ---
 

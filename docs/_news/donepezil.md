@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Donepezil News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Early Alzheimer’s warning signs may differ between men and women: study - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
+
+---
 
 ### [Early Alzheimer’s signs differ between men and women, new study finds - Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZMemQ0dl9nRl9TYmpCZGEzNUtDaTZ0SVBnWTIzSlgtcWlOdXFKTjhoenkzSWpabHRDZ1o0WFNnbl9KWkZ3UFotUjYtbkJ2REVQSV85eFBKLXBHUGQxUkNZSTRCVkVQbkl5M0tWNk1VVDhBTDVqR2JCSEYtUnBZUVZUYWJLeERvVmxMRXp6S0ZyaWE5WVBB0gGfAUFVX3lxTE55QjE4OFNLQm1RV18xN2tFN3dudVZUZktqRV9nQWdHWXkwRFhFV0tVU0dDWk9OQ2tzZWJ0OGVVMmQ2bzRaZTdYRkh6OEoySHBIV3N3SXpxeG5zZ3VYRTNINmNTVTJUT3R1aDgwaVg0VF9lSVR4dnZBbHNfY2Ixa0YtYzB5UWVYUldJaFBLUW1hbnRPTG1qOS1ITms2Z2x4MA?oc=5)
 
@@ -529,16 +539,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQd
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN0xhN3l1dklTWHplNS01ME53R1VfSjl5Yk9CY3pLejM1Z0hCVThTcEJaTndxUHdrd0pyeWhLZUc0emJIa3htcUktYklVN2pRYTdoczY4eEctVUZheE0zUE5MRVY4MDFScXRJUTTSAYABQVVfeXFMTktnWGdvYjQ2VkZXZEUzZFdsUXllMlM5QlVjRERRRGxSSEJmd0gwZF8tS01vY3ZGWlFmMEhjUWVrZHBveXk3cFZwZXAxRW9selJ2WjI1Z0M2UnJNM2NOb1RqSjN3dmhnOTJlWHpOaThJSUk1U0E3OHBfVW00MWdtb3I?oc=5)
-
----
-
-### [7 Daily Habits That Can Help Keep Your Memory Sharp](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVlY5M1VDd2lyVUJ5blozenJVNWFpeHJaMXhYcERzeldnbVZsaGNfdjRXdFFKVGNHYmR1OXNObV9TRVdEMnV1bEppaWNzMnluQWlDSDNHWWlOcGY2WVVTZXVyZGVKRDVzSUhOWnc2TjBiV3ByY1pwZXczR25BUQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVlY5M1VDd2lyVUJ5blozenJVNWFpeHJaMXhYcERzeldnbVZsaGNfdjRXdFFKVGNHYmR1OXNObV9TRVdEMnV1bEppaWNzMnluQWlDSDNHWWlOcGY2WVVTZXVyZGVKRDVzSUhOWnc2TjBiV3ByY1pwZXczR25BUQ?oc=5)
 
 ---
 

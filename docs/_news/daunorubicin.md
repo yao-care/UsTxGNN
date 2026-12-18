@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
+
+---
 
 ### [Blood Publishes Series of Papers Unifying and Updating Blood Cancer Classifications - The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "bleed on the brain (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bleed on the brain (intracerebral hemorrhage). 11 articles, 3 related drugs."
+description: "Health news about bleed on the brain (intracerebral hemorrhage). 12 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # bleed on the brain (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about bleed on the brain (intracerebral hemorrhage)?">
-<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
+<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “bleed on the brain” 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+2026-12-17
+
+Source: [professional.heart.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
+
+---
 
 ### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRndiVnJBWU1rcXZMNzN6Sm5mNjRpWFdVN1hVd0tXMTlJamx3a2FvNW41TjhXQVB6am1Z?oc=5)
 

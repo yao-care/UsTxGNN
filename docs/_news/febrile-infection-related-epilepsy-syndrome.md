@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 3 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 13 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (3)
+## Related News (13)
+
+### [Crews scramble to put out 2 separate NKY house fires - FOX19 | Cincinnati](https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3F0am5Ba0JhcjVFYzRJYnFGdWtScHlETGt4QUZrMDVpS0xrZUM1OEloSmNONTdySlliVFBHSDIzSXZkVDd6Q0tYaERWYjV3YlNuMlhCNXRyUkJRNzdCRDd6T1lTTDV2U3RVa0ozSDc1RWFvZDItVTMyWVVUV2I1Q1BrQjRkLTE2ZFEw?oc=5)
+
+2026-12-18
+
+Source: [FOX19 | Cincinnati](https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3F0am5Ba0JhcjVFYzRJYnFGdWtScHlETGt4QUZrMDVpS0xrZUM1OEloSmNONTdySlliVFBHSDIzSXZkVDd6Q0tYaERWYjV3YlNuMlhCNXRyUkJRNzdCRDd6T1lTTDV2U3RVa0ozSDc1RWFvZDItVTMyWVVUV2I1Q1BrQjRkLTE2ZFEw?oc=5)
+
+---
+
+### [Sometimes the holidays can deliver unwanted fires](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHhsbThQWS1GMjlCRWdaemgxdlBReGxsSERHM0FPSWJMTVJsMlB2RE9MdkdQWEZtb2JUMGxFVXFCMlZuNU91WldlcEtQZW14cEFseFlnNFRyYzZCUTZKaDJoV2RhZUNmVmY5N3hKQ20yeXFNZTBadDQ3bU1WbnpmcG9yY3hlOGstRGZz?oc=5)
+
+2026-12-18
+
+Source: [USPS](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHhsbThQWS1GMjlCRWdaemgxdlBReGxsSERHM0FPSWJMTVJsMlB2RE9MdkdQWEZtb2JUMGxFVXFCMlZuNU91WldlcEtQZW14cEFseFlnNFRyYzZCUTZKaDJoV2RhZUNmVmY5N3hKQ20yeXFNZTBadDQ3bU1WbnpmcG9yY3hlOGstRGZz?oc=5)
+
+---
+
+### [Opinion: In Spenard, we put out our own fires - Anchorage Daily News](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnZBU01NXzZjRGhSNTY1elQtbi1JNFYtVlV5cG9pcG0yb0tnT3hOUkRQTmk3dXBWMmVTc1d3elNfR1ZPOTdlNndZZzJDQy1PUWtVS2VOUEhUdXR0Z1VLYVpmcG1uVDExbmJvMm1icW1WcHRCT3BSdWQ0LXAzd0t1LXNHbi0wMFg3WWEtNQ?oc=5)
+
+2026-12-18
+
+Source: [Anchorage Daily News](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnZBU01NXzZjRGhSNTY1elQtbi1JNFYtVlV5cG9pcG0yb0tnT3hOUkRQTmk3dXBWMmVTc1d3elNfR1ZPOTdlNndZZzJDQy1PUWtVS2VOUEhUdXR0Z1VLYVpmcG1uVDExbmJvMm1icW1WcHRCT3BSdWQ0LXAzd0t1LXNHbi0wMFg3WWEtNQ?oc=5)
+
+---
+
+### [Rio Arriba County fires county manager, pays him $146,000 - Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZzJsbVJRZk00NzZKUFJfNk9yaUxrZ2lfOU8xakliQlFibnlhQ3dZeXgwbTl0ZDZ1Tzc1TjNtT3UwQnUtQUl0c0xORng0UmhqNEg4MlBhVnk3cmdNQlI0eFQ3aFpjd2xOTW04QmdRakNrTzN4Z0JKdmI2MXEzRUV4QWRUNXpwcTRvVGxoSkV5WnRSOTI0blowc05RN04tMTJGeWxaU1pxb05sQXZXTnJVdzA4VDJ4cTd0QjZjRkdvLXp3eVVqTjBsWnc2M3M3NnJpTTRjUTVISjI3TkIyWlQ3enpBRUo3XzFMbDJn?oc=5)
+
+2026-12-18
+
+Source: [Santa Fe New Mexican](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZzJsbVJRZk00NzZKUFJfNk9yaUxrZ2lfOU8xakliQlFibnlhQ3dZeXgwbTl0ZDZ1Tzc1TjNtT3UwQnUtQUl0c0xORng0UmhqNEg4MlBhVnk3cmdNQlI0eFQ3aFpjd2xOTW04QmdRakNrTzN4Z0JKdmI2MXEzRUV4QWRUNXpwcTRvVGxoSkV5WnRSOTI0blowc05RN04tMTJGeWxaU1pxb05sQXZXTnJVdzA4VDJ4cTd0QjZjRkdvLXp3eVVqTjBsWnc2M3M3NnJpTTRjUTVISjI3TkIyWlQ3enpBRUo3XzFMbDJn?oc=5)
+
+---
+
+### [Indonesian residents win landmark Supreme Court ruling over haze-causing fires](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjVfQlI0ZjNJdkxUeV9PRkdjeGc3NlNaajRPOUpCaEcwNVFpbUdGeUhjRFNaa1lRMXlFa2J4dzZ0WC15aEs3M2lySGJka1VIeHJsTE1pS1A4dG96dzFIdHdteWVDbHNsSlhpdGl0MWlwcE1ESlJQVU9YWklzdE5RQlF0bGtqWXh6aTlHbkpsRC1Ucjg2YVBEelpKR2RBUEVQYnBkeE0zeGo2THN4LXJ4SGdfRdIBuAFBVV95cUxNLWRsSm1WYS01Y0JLNjFZUktweTdmc2RZUElnOWdrNHdxV2x6V2R0bXVUNEJiTnlnUl90UExiSHQwUHRXRDRpQ2FRQkN3cTJEVG8ycTEwNUJFb0RpdW5xbTRNeHRnQmRHS2tWR1NJdXlZTlJSQnU5cFdEWG9YcDkzRi1QVUc3T1FqcXZaUjdSUVhPLUo4RW1FZmNyUWMyLWVjUW1UeFQzNVA4V1lhaTNTY3VVRmJFeWlO?oc=5)
+
+2026-12-18
+
+Source: [Mongabay](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjVfQlI0ZjNJdkxUeV9PRkdjeGc3NlNaajRPOUpCaEcwNVFpbUdGeUhjRFNaa1lRMXlFa2J4dzZ0WC15aEs3M2lySGJka1VIeHJsTE1pS1A4dG96dzFIdHdteWVDbHNsSlhpdGl0MWlwcE1ESlJQVU9YWklzdE5RQlF0bGtqWXh6aTlHbkpsRC1Ucjg2YVBEelpKR2RBUEVQYnBkeE0zeGo2THN4LXJ4SGdfRdIBuAFBVV95cUxNLWRsSm1WYS01Y0JLNjFZUktweTdmc2RZUElnOWdrNHdxV2x6V2R0bXVUNEJiTnlnUl90UExiSHQwUHRXRDRpQ2FRQkN3cTJEVG8ycTEwNUJFb0RpdW5xbTRNeHRnQmRHS2tWR1NJdXlZTlJSQnU5cFdEWG9YcDkzRi1QVUc3T1FqcXZaUjdSUVhPLUo4RW1FZmNyUWMyLWVjUW1UeFQzNVA4V1lhaTNTY3VVRmJFeWlO?oc=5)
+
+---
+
+### [Dickert Fires Up Wolverines at Introductory Press Conference](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEtSUkxYRmJCSFFvZmZJbU1XUUw5WmtMNjY5UEpDcF80bjd0czhXWm5sMXNwTWVDNjlZTnVudkF4UUlYOGNnb2dpanFhR0l6cFo3Q2NXbExlbWxEb1F0X0hFOVJDelEyZzAxVF9UTzN2SGp5cmFFM0x5aWtSWmRvTUhIZ2dwVnRRcmlZN2JtMUVfTHM4?oc=5)
+
+2026-12-18
+
+Source: [Substack](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEtSUkxYRmJCSFFvZmZJbU1XUUw5WmtMNjY5UEpDcF80bjd0czhXWm5sMXNwTWVDNjlZTnVudkF4UUlYOGNnb2dpanFhR0l6cFo3Q2NXbExlbWxEb1F0X0hFOVJDelEyZzAxVF9UTzN2SGp5cmFFM0x5aWtSWmRvTUhIZ2dwVnRRcmlZN2JtMUVfTHM4?oc=5)
+
+---
+
+### [‘Never-ending pain’: forest fires raise flooding risks in Indonesia - South China Morning Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWU9rdmxHaHNlc1U2ZnB5Y09VakgwdW5IR2lXX2szb3h4d3dUOUdHeUlXUzdxV1VxNV9MbXlHVDVYaGwxN2x6NVJEMU5xLTBjaXp2TWtYckRkQmRudzhDVFR1bGNNQy1aQ0JuTjBBNnc0RjVNTXdZMWVQRzhBT1ZjdnpGQmRHb0VmNXFNZ3JJWHNMMmhMQVBuYzlXVENMRFl6QkR2VXRlMjNPQ0hfc3Joc3VMMGR5UF90Y0NNUTcxcnRjaDVaX0Z6WXJnREpPWm5XUGpMcVZuaFfSAdgBQVVfeXFMUEYzX3BVOVJfdlJJUm1sMm15WGhHT3NUNkdqbU5zZkpnVjZDOEJtMXF4SjRQaVdQczVMTUo2T3F6dHp5M0JJa3IxRXNqclVRckMxVFlqcHhfcThTRjNId0RVdGtvR3RxTWdnWmpTaGhPdGdGVkxfVjRQcVpOeVo1RjhlRXhzb2FqckQ3ZVdqWl9WTG1lcnRpb1k4YXh6ajhLUmt4R1JSbjl0VHdVZlRqbS00NjVKVnI2QWZxVHJaNk9qM3c0dFdLRDhUMWJ1Qk5xYlQwU3Q0alpk?oc=5)
+
+2026-12-18
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWU9rdmxHaHNlc1U2ZnB5Y09VakgwdW5IR2lXX2szb3h4d3dUOUdHeUlXUzdxV1VxNV9MbXlHVDVYaGwxN2x6NVJEMU5xLTBjaXp2TWtYckRkQmRudzhDVFR1bGNNQy1aQ0JuTjBBNnc0RjVNTXdZMWVQRzhBT1ZjdnpGQmRHb0VmNXFNZ3JJWHNMMmhMQVBuYzlXVENMRFl6QkR2VXRlMjNPQ0hfc3Joc3VMMGR5UF90Y0NNUTcxcnRjaDVaX0Z6WXJnREpPWm5XUGpMcVZuaFfSAdgBQVVfeXFMUEYzX3BVOVJfdlJJUm1sMm15WGhHT3NUNkdqbU5zZkpnVjZDOEJtMXF4SjRQaVdQczVMTUo2T3F6dHp5M0JJa3IxRXNqclVRckMxVFlqcHhfcThTRjNId0RVdGtvR3RxTWdnWmpTaGhPdGdGVkxfVjRQcVpOeVo1RjhlRXhzb2FqckQ3ZVdqWl9WTG1lcnRpb1k4YXh6ajhLUmt4R1JSbjl0VHdVZlRqbS00NjVKVnI2QWZxVHJaNk9qM3c0dFdLRDhUMWJ1Qk5xYlQwU3Q0alpk?oc=5)
+
+---
+
+### [Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil - AP News](https://news.google.com/rss/articles/CBMipgFBVV95cUxONmFIMHJKb1BXVUdQTmt3dnFPc0JpR2ZuNlYzamhyVGNoZHExeDhUbDR3azdZTVZ5emdrMGwxYm55VjdoMGRxRTRFd2pSQmxBcnMzY25nRTlkWVRZR29zeGpSbVZ6VHpsdEhMV1ZXbHlfNzFLaEJTaDBhRmN2NW9RLTRuc2d2N01zUFgtZmdXckdHUVpQSlNnMEJvaUU4QnZJbHBTX1hB?oc=5)
+
+2026-12-18
+
+Source: [AP News](https://news.google.com/rss/articles/CBMipgFBVV95cUxONmFIMHJKb1BXVUdQTmt3dnFPc0JpR2ZuNlYzamhyVGNoZHExeDhUbDR3azdZTVZ5emdrMGwxYm55VjdoMGRxRTRFd2pSQmxBcnMzY25nRTlkWVRZR29zeGpSbVZ6VHpsdEhMV1ZXbHlfNzFLaEJTaDBhRmN2NW9RLTRuc2d2N01zUFgtZmdXckdHUVpQSlNnMEJvaUU4QnZJbHBTX1hB?oc=5)
+
+---
+
+### [Spokane Complex Fires victim finds holiday hope thanks to ornament donations](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS2tBU0o4czBhV1Z1YXRGdV9KMXZCZFl0V00wRVVmRkVsSTZxUUpxNUJOXzhndEJ5UUVoNGtrLXVJM3BELXF4bk1SQkpSdllGNmcwQkVyNFBhLWxoNGlSbERxTkRyMTRjbFBCYS1IVURBelZlOS1BNzYtVV95RGdqcnFXcm5QYzZnVkVHSG1Qc045clpBeGZmbEg1SUYyVEtuYWphYnYxdXVndGQ0Y2Z3THNrUmpCeWs2WWVZcm9qMWhXT0NPVDA0X2U2emlXT3VWU3ZKR0pxd3JlTmtwTGYzeEUxdGx2UWRUQVdnWi12ejgyX2o2WXdB?oc=5)
+
+2026-12-18
+
+Source: [KREM](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS2tBU0o4czBhV1Z1YXRGdV9KMXZCZFl0V00wRVVmRkVsSTZxUUpxNUJOXzhndEJ5UUVoNGtrLXVJM3BELXF4bk1SQkpSdllGNmcwQkVyNFBhLWxoNGlSbERxTkRyMTRjbFBCYS1IVURBelZlOS1BNzYtVV95RGdqcnFXcm5QYzZnVkVHSG1Qc045clpBeGZmbEg1SUYyVEtuYWphYnYxdXVndGQ0Y2Z3THNrUmpCeWs2WWVZcm9qMWhXT0NPVDA0X2U2emlXT3VWU3ZKR0pxd3JlTmtwTGYzeEUxdGx2UWRUQVdnWi12ejgyX2o2WXdB?oc=5)
+
+---
+
+### [How to keep your home safe from Christmas tree fires](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHVjbUhwSkhSS2Z6SlB4YXBQME5wUnRhdjNMRF9lUkRDREtMU0ZsUjlLVE9oeDJIYndyVTdaNlB6bmxobC1tSEpFWlJKT1g3ZXNDd3l4bVBFbnFpdVNKVjF2YUV3RzNXTms5TjFDN3NTUVdWbnpSMThBZlVOLXBUY1VWQzU2REhMRnBSUXl5NGvSAZYBQVVfeXFMUDN3SXlCQ0NqMmZzWkZmQlRWRHpOU0M5N1hxS2I0NS1Ra0lUN0RxQU91TnliWkdfVWpLQUhGREo4bnEzTHZUMHlGdlBIRFBORHlWMkp3em5Kay1LdE9tdHR4ei1naDJnaVRVLTlWRFF4UUhIOW1xeXhUNmF2TFQ3alJLaVhLbDdWZDJzZ3lBVkhZRS1QWUR3?oc=5)
+
+2026-12-17
+
+Source: [WSAV-TV](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHVjbUhwSkhSS2Z6SlB4YXBQME5wUnRhdjNMRF9lUkRDREtMU0ZsUjlLVE9oeDJIYndyVTdaNlB6bmxobC1tSEpFWlJKT1g3ZXNDd3l4bVBFbnFpdVNKVjF2YUV3RzNXTms5TjFDN3NTUVdWbnpSMThBZlVOLXBUY1VWQzU2REhMRnBSUXl5NGvSAZYBQVVfeXFMUDN3SXlCQ0NqMmZzWkZmQlRWRHpOU0M5N1hxS2I0NS1Ra0lUN0RxQU91TnliWkdfVWpLQUhGREo4bnEzTHZUMHlGdlBIRFBORHlWMkp3em5Kay1LdE9tdHR4ei1naDJnaVRVLTlWRFF4UUhIOW1xeXhUNmF2TFQ3alJLaVhLbDdWZDJzZ3lBVkhZRS1QWUR3?oc=5)
+
+---
 
 ### [Queensland Champs, Day 2, FINALS: Mollie O’Callaghan Fires Off a 1:54.22 To Lead An All-St Peters 200m Freestyle Podium; Kaylee McKeown Impressive Backstroke Return - Swimming World](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOTXU1V0dCdEltdXdsZ1pQUC16akF0ZG9rTnM0WU4wVGExT09MT1c1S0RYWTRjTlROSWhPNTVOejJkMkttUlRDM0FJTXZybDFVMUoxeXBjZWF0akJnRFhicm81RE9NZy1pREwtaVMxeTVTd2tvcm1Ea2hSMnI2a1pYcnFTQmlaemNuR3BYeW00dTRFSGFPVUZON3lCN3pFU3YzOE9qVnR2LUVaVk9OTWg3cUZDODEyam1fZTVGNTNFWllFc2xITWdFVTBzOVJwbTBqUENhS0dFNzB6MGtfTFdfTjdndHFvZEhNLVg0YWFrMDZ0VGMxaWN0MEE2eVZzbzJzekZNbzU1TkI0b2cxUE5CZTZSVGUtZ3ZNWkNSZ0xHNVNBZTFMaUdNYTNuYw?oc=5)
 

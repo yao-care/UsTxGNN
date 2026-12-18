@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bexarotene. 2 predicted indications."
 permalink: /news/bexarotene/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bexarotene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Bexarotene?">
-<strong>Bexarotene</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
+<strong>Bexarotene</strong> currently has <strong>24 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Bexarotene with the latest h
 <p><a href="{{ '/drugs/bexarotene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [thenational.co.za](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+---
+
+### [Khloé Kardashian’s Good American Plans to Appeal $9 Million Verdict Over Firing an Employee with Lymphoma - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRENQUndNOG5jdE1FcGVKRmVMU1pPYml6WTg2RzB1QkV3aWNITXc5QlhOZlh5dHFVQ0VnUElQNXRtVEdHQUZKVDNGeWFOeXFWYnk4SG52RWNGdVUwektPRHdTT1EwakFiQnY3RUEtdlNGLWdEM2QxQ0FGZFdVRmswR3VBblE2aVUyTzU3SV9LNmR0cXBiY0Q0WGl5OENic2NYRmE4TnBoT3owU1RfRmVzZjRuZUpST1psZnYyTGw2WkF3VFl2TXlSa3BRakFrZURrLTBQWlRKQVVuUVRobWVaNkdGaWt2V043RUgteFFDVkN2cEpxOXVKSTNuUWM3Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRENQUndNOG5jdE1FcGVKRmVMU1pPYml6WTg2RzB1QkV3aWNITXc5QlhOZlh5dHFVQ0VnUElQNXRtVEdHQUZKVDNGeWFOeXFWYnk4SG52RWNGdVUwektPRHdTT1EwakFiQnY3RUEtdlNGLWdEM2QxQ0FGZFdVRmswR3VBblE2aVUyTzU3SV9LNmR0cXBiY0Q0WGl5OENic2NYRmE4TnBoT3owU1RfRmVzZjRuZUpST1psZnYyTGw2WkF3VFl2TXlSa3BRakFrZURrLTBQWlRKQVVuUVRobWVaNkdGaWt2V043RUgteFFDVkN2cEpxOXVKSTNuUWM3Zw?oc=5)
+
+---
 
 ### [Iksuda Reports Strong IKS03 Lymphoma Results](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
 

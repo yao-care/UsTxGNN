@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 26 articles, 3 related drugs."
+description: "Health news about depression. 27 articles, 3 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Indian Study Links Old-Age Pensions to Higher Depression Symptoms](https://news.google.com/rss/articles/CBMilAFBVV95cUxOazdDUTNhaDhxeXdrYzl2alNYbGctNjNVRExiUjRQYnRXTWhuU3E1b0g3aXNGYWdXeUdkNGMxSnREWUEweEd4WVctbEp2clpZVk5WREpBSWluNVBuZUxHOTJLZ3hrVENNTkVfWTZVbXI1X3RSek9kM3RyajM2aTRDZVppQVBvbGlNb1FjUkNGNmVNZDJf?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOazdDUTNhaDhxeXdrYzl2alNYbGctNjNVRExiUjRQYnRXTWhuU3E1b0g3aXNGYWdXeUdkNGMxSnREWUEweEd4WVctbEp2clpZVk5WREpBSWluNVBuZUxHOTJLZ3hrVENNTkVfWTZVbXI1X3RSek9kM3RyajM2aTRDZVppQVBvbGlNb1FjUkNGNmVNZDJf?oc=5)
+
+---
 
 ### [One-Day CBT Reduced Depression Symptoms in a Small China Trial](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTVxdE9WRjVKcC1ycTUxSXBnSUs0ajVaTjBSM2plLXJaX19tZDRDWmxNS0lRMTVsQjNIYnpqbDhLeU01bFY1emFQTDNMMDRPc3IzRFBVU2hFN2RGTGxGYU1HQXFneDlVTWRtZmJWSjlFbWpTZFNNYUxpMDVOaFBsbG96U3J5WGppSm5PT1JYSkI?oc=5)
 

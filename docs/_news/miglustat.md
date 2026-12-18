@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <li>Tay-Sachs disease</li>
 <li>benign neoplasm of adrenal gland</li>
 <li>recessive X-linked ichthyosis</li>
-<li>fatty acid hydroxylase-associated neurodegeneration</li>
+<li class="indication-matched">fatty acid hydroxylase-associated neurodegeneration<span class="indication-tag">📰 FAHN</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Tom Fahn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3VYdU55dXpTQ3lta2I5bXBUek9SWUVtckRrUkxhQkdYUEc5S2ZfTXFFZkd0Sy1xdWNSVTdZYXFNVFZieW16dWIwM0g4WFdmMlZ2Zms0MUdXdUp6bUU4RVJ6T09aUXZLdkNHcG95R1JsZEUtdkN1S3RxcTdWLU9pZzVJcGhIa19MaTNCOQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Link: “FAHN” → predicted indication “fatty acid hydroxylase-associated neurodegeneration” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3VYdU55dXpTQ3lta2I5bXBUek9SWUVtckRrUkxhQkdYUEc5S2ZfTXFFZkd0Sy1xdWNSVTdZYXFNVFZieW16dWIwM0g4WFdmMlZ2Zms0MUdXdUp6bUU4RVJ6T09aUXZLdkNHcG95R1JsZEUtdkN1S3RxcTdWLU9pZzVJcGhIa19MaTNCOQ?oc=5)
+
+---
 
 ### [BioMarin's POMBILITI® (cipaglucosidase alfa-atga) + OPFOLDA® (miglustat) Receive U.S. Food and Drug Administration Approval to Expand Treatment to Adolescents 12 Years of Age and Older With Late-Onset Pompe Disease - PR Newswire](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUpNUHdhRzhZeG5fZkxfTXlITE5BNWVRcVk5enlhamFPdVpHWVQwSEN5bDIzZ0JUUmUxM1lBUy16WlRtVllwUXBfRlJ4NmtJR2dpcTdGaHdCei1tNzNnNnhDX3d6Qnl5SE5ybFBPNE9heURhcFhZb1Vsc1NYYzZ0Z0NqdnR4NElFdEs3MHlOd1Mzbk12YThDRU1INm9yVjd2TGtQSmEzdG5jU1FoTWZTZlJBVG8zY0h0eTBEQTBPNl9iY3hXaVJjSDdWQlJvaUdFNU1OTGpMc19EYWp0OXhuV1FzTmtsX0lvMlVucGl2XzE3S0VGSU11RzlmNFJ6OWhFN1NBLTVFLXd3ek9XZlZyVjFzOV9mdlRKUnJjZTdOZFBsbUdzUjh6U29PV2xOWXF0TGtLQjhmMWJzZUEwYkNWdUlqcHUwMHRXMkwyM29sRHVQaTdic0RfLWR5UVNEUVdJbG40SlVoVzJiNXJZczBIZ29LUFhOYVk?oc=5)
 

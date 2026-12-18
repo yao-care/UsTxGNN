@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Erdafitinib?">
-<strong>Erdafitinib</strong> currently has <strong>31 news articles</strong>, with 6 predicted indications.
+<strong>Erdafitinib</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
 
@@ -137,6 +137,16 @@ Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
+
+### [Erdafitinib Intravesical Drug-Releasing System Ups DFS in Intermediate-Risk NMIBC - Renal and Urology News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWNtX1d5QlBGdld4TUtCSGpKQm56M09qQzJfVFptM1I1RExQaVZ6V1NPRFFIa2E5a0pYb1lWdUNJQ0dhZWRZWjVxQlhxa0tNYjNBakprYnR3c0dSTUExMnRzYUlhYk51Q1VZUElqT1BYSEpJcjFrcUFucTUzYzF1SlFJbWRYNmxfMkh3R1NvTWNmcnFmNC1SWnp0QnB5cEQ0OGc?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Erdafitinib</span> <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “erdafitinib” → the news mentions this drug</span>
+
+Source: [Renal and Urology News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWNtX1d5QlBGdld4TUtCSGpKQm56M09qQzJfVFptM1I1RExQaVZ6V1NPRFFIa2E5a0pYb1lWdUNJQ0dhZWRZWjVxQlhxa0tNYjNBakprYnR3c0dSTUExMnRzYUlhYk51Q1VZUElqT1BYSEpJcjFrcUFucTUzYzF1SlFJbWRYNmxfMkh3R1NvTWNmcnFmNC1SWnp0QnB5cEQ0OGc?oc=5)
 
 ---
 

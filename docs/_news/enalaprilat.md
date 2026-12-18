@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Enalaprilat. 1 predicted indications."
 permalink: /news/enalaprilat/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Enalaprilat News
@@ -205,7 +205,7 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 
 ---
 
-### [Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
+### [One Drug Has Been Approved to Be Used on Only One Race. Its Inventor Has Died. - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart failure</span>
 

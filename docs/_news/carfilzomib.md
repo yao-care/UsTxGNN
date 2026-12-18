@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>48 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (48)
 
 ### [Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model - The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
+
+---
+
+### [EMBARGOED: Sylvester researchers chart new direction for smoldering myeloma treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+2026-12-15 <span class="news-indication-tag">myeloma</span> <span class="news-indication-tag">smoldering myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
 
 ---
 
@@ -176,6 +186,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [findarticles.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
+
+---
+
+### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
 
 ---
 

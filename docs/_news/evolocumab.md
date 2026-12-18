@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Evolocumab. 6 predicted indications."
 permalink: /news/evolocumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Evolocumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Evolocumab?">
-<strong>Evolocumab</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Evolocumab</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Evolocumab with the latest h
 <p><a href="{{ '/drugs/evolocumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">HoFH</span>
+
+<span class="news-basis">Link: “HoFH” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
+
+---
 
 ### [The Thrombotic Thrombocytopenic Purpura (TTP) Market is Projected to Grow at a 4.3% CAGR Until 2030](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWF0eVJ6TUpNWUtQTnRNNGNKNEpnNWliV0FiYWRKME5UM2VpcUVVdE5UTmR6QzJoU1ZQdm5QT1B5a1J5VFpkREJGN3pMX29iSmpORTMzMHJHdGJvNHNQanVCZ1pfeXFacmlSZ3Z1c1JZVGlRbm9zSGRUaUlETXIwMHltZklzREdLSFdGeFRSdw?oc=5)
 

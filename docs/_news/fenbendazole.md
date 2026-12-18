@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenbendazole. 10 predicted indications."
 permalink: /news/fenbendazole/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Fenbendazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Fenbendazole?">
-<strong>Fenbendazole</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Fenbendazole</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Fenbendazole with the latest
 <p><a href="{{ '/drugs/fenbendazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (41)
+
+### [Cystectomy-Free Survival, Safety, and Quality of Life in NMIBC - Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVZkUXdLTW9UWHZoVDR6SVhORFdVTGxsUUpxanZ6cF96MUJ5NDBPc1ZXTmZhTFFfMnpreEs4bGIzWFlzNUFPbFoxbXJIZkZXNk5iNUxUdklSUzYtQk9weVNTQy1Cd1JvUU1CeVQzc3QxZmdJVGxyUFZaU0xUNm1Qa3dBd1hjeXBrSzlvY0NBc0V6RHJRQWFlV2hR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVZkUXdLTW9UWHZoVDR6SVhORFdVTGxsUUpxanZ6cF96MUJ5NDBPc1ZXTmZhTFFfMnpreEs4bGIzWFlzNUFPbFoxbXJIZkZXNk5iNUxUdklSUzYtQk9weVNTQy1Cd1JvUU1CeVQzc3QxZmdJVGxyUFZaU0xUNm1Qa3dBd1hjeXBrSzlvY0NBc0V6RHJRQWFlV2hR?oc=5)
+
+---
+
+### [Two-Year Disease-Free Survival and Progression in Papillary NMIBC - Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+
+2026-12-18 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+
+---
+
+### [Why BCG-Unresponsive Papillary-Only NMIBC Remains a Challenge - Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlRCVWVKUTB3NVhiN0wyN21wa1ppOTBsaThfVGtQaTNMR1FZWDRzNE9kQlRVdWExUF9DaERWQmV5eHRON0s1S2pSejYwanM3dy1UaU1ESV9XSGRQbFNvWExTQ3IyM0EtT2hpTXNmTzJQaU5QX2FiMk00bHZUdVdsdVN6VTdES1VpNGJ5YjVnekNvVjkwVkN3MlJn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlRCVWVKUTB3NVhiN0wyN21wa1ppOTBsaThfVGtQaTNMR1FZWDRzNE9kQlRVdWExUF9DaERWQmV5eHRON0s1S2pSejYwanM3dy1UaU1ESV9XSGRQbFNvWExTQ3IyM0EtT2hpTXNmTzJQaU5QX2FiMk00bHZUdVdsdVN6VTdES1VpNGJ5YjVnekNvVjkwVkN3MlJn?oc=5)
+
+---
+
+### [Review Links Tumor DNA Signals With NMIBC Outcomes](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjY1d3dLbFVDNy1UMDFKUFdHMmRaNmx4RFI0REplVzJwTHZsTEIwVnBrMHVSTnFjd3M0N3ZnT1REY19uTkVwTS01ZEVoa1lWTnlrWDduNHNuUFMwa2ZPbU1uOXdWRnU0MlBCZThTSW9LcTR1NXJOSGlCMVZKNkhhWA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjY1d3dLbFVDNy1UMDFKUFdHMmRaNmx4RFI0REplVzJwTHZsTEIwVnBrMHVSTnFjd3M0N3ZnT1REY19uTkVwTS01ZEVoa1lWTnlrWDduNHNuUFMwa2ZPbU1uOXdWRnU0MlBCZThTSW9LcTR1NXJOSGlCMVZKNkhhWA?oc=5)
+
+---
+
+### [Erdafitinib Intravesical Drug-Releasing System Ups DFS in Intermediate-Risk NMIBC - Renal and Urology News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWNtX1d5QlBGdld4TUtCSGpKQm56M09qQzJfVFptM1I1RExQaVZ6V1NPRFFIa2E5a0pYb1lWdUNJQ0dhZWRZWjVxQlhxa0tNYjNBakprYnR3c0dSTUExMnRzYUlhYk51Q1VZUElqT1BYSEpJcjFrcUFucTUzYzF1SlFJbWRYNmxfMkh3R1NvTWNmcnFmNC1SWnp0QnB5cEQ0OGc?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Erdafitinib</span> <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
+
+Source: [Renal and Urology News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWNtX1d5QlBGdld4TUtCSGpKQm56M09qQzJfVFptM1I1RExQaVZ6V1NPRFFIa2E5a0pYb1lWdUNJQ0dhZWRZWjVxQlhxa0tNYjNBakprYnR3c0dSTUExMnRzYUlhYk51Q1VZUElqT1BYSEpJcjFrcUFucTUzYzF1SlFJbWRYNmxfMkh3R1NvTWNmcnFmNC1SWnp0QnB5cEQ0OGc?oc=5)
+
+---
 
 ### [Hybrid biomarker score stratifies high-grade recurrence risk in NMIBC - Urology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3dUc2JFZWNHRFQzeTNkUXI1OFJ2TlFQYWhLaEM1cEE1Y2o2VllXRjVlR1MxdGFOS3Azdkd3Nk1YVTZ3aGt2WWtOeDdEUzdDdXQxeWhBbmd4UVRGSDdGVGZxSUE5Q0pGYkFhMnI4WWVBUlpoVUhXX0NEQXpEay0wdkJGWThjdHZNSFRMcy01cUl0TEI5VXpUTjl2aEllV3N6V2F5dGZB?oc=5)
 
@@ -151,6 +201,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxORkFNTG
 <span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGx4UVZidGpLcmZ4eG9KZ2hvTWZKV1lRMEdacVNGUjJLWnJCTTdhbVg1N0ZQY1J5UXF6SkFxWGt5aEFHWEplWnBaMTR6M3JyMlpwMmM2U2xvZ08xMklUcnh4bnlTRmtveThzdXlITHJXSG9jM3BxZk9QaF9WV1lkUHJsTk9LMkdHN3lXa2VEM2ROMDRmZ2dwcTRyb3V4N3pnVzZDMXFaUlk4dUNIRV8zQXZ3?oc=5)
+
+---
+
+### [UGN-102 Yields 78.3% Complete Response Rate in Recurrent Low-Grade NMIBC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmFUUnotMmlSTFdOSnU2OUo5cG02ei04eXRZb2xhbFZNbXlvRnVvQ1JmSWJnT09PcTQtR2tfZDl0dVV3Nk1BVEFCNG5CNlB5U3AwUnJ6Y05QWWlrMU1mTWRxcXY1dHBBRXBhemFiLVlsUHFmTjJDRGZ5WThHZWgxS2hpV2JVQkJ0a3JoYlltUnh0aVl2SzJfOXdYWVR0WHZwaDlwOFZXdXRtdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmFUUnotMmlSTFdOSnU2OUo5cG02ei04eXRZb2xhbFZNbXlvRnVvQ1JmSWJnT09PcTQtR2tfZDl0dVV3Nk1BVEFCNG5CNlB5U3AwUnJ6Y05QWWlrMU1mTWRxcXY1dHBBRXBhemFiLVlsUHFmTjJDRGZ5WThHZWgxS2hpV2JVQkJ0a3JoYlltUnh0aVl2SzJfOXdYWVR0WHZwaDlwOFZXdXRtdw?oc=5)
 
 ---
 

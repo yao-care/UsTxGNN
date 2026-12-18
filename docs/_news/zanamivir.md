@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>42 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBpY292NzBuQnhINzJheXVQZzdEM0tGMjFXTTlGX2JKNExsdXYyX2FFcTBHRHRrZkF6X1JoOUZXMGZoUDhsTEpnNFIyV2g2QUxOaHUxZTZHRkd3VlVvQV9XcTJMcFEtc3loOHBsMjJ1UW42OGVrTE15cEs5aXFWOEhxSDl0VmVNM3Bn?oc=5)
 
@@ -443,16 +443,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnNxbkRY
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [USA Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFBPZHNXMVlUYkFFT2VhbzNnWmR0RVIwWW1WbkQ3eEk1U0MyQ1pRbHJkT2p6VUxXU2VaTmtZN19LUW04b1JMYnoycFltbG11QTVCbjBmeG1sRWlKSmRMeG1ROExPZ3hqRzJKVThtYUg2SzBkQVFzRThUVTJtTU14RExBWnN6d0FZUGpZcklETnEzWndfdmZtbVVuRUlPTU5tYXlUSDBpTGlRN1F5elk5RXloOUd4ODVN?oc=5)
-
----
-
-### [Washington health officials provide safety tips after dairy farmer dies from bird flu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczcxMk9QeGpqejZtSzllU2toam5xOEpiNm42X2o2QWpneElHN2MtRElYel82alY5YmVYdkc0bGJwSGdiVGIwa3lLNlF2NkNROWExYlFaNk5aREduaDhReUNKZVd4bXpzRmhCaTdJSV9vVF82WTBqdVRaeGlXYmxTTXhFOEZleDBrWWFXdHZjbmdqZDBsNnlqU09KQUFkSUJEZEJ5NjFfRkJvVWQ4dldDNjZiZEtFVXh5YjFTQ1ZEaWfSAcYBQVVfeXFMTlZzMnNzM0hQOHdGQ19PZ3BhQlo1bFpNcEZsV1VlM1VDN0d3ajZITVh1THE2SU1OUnJkcFpBMW0yUFJ0UzBadDRJVzc0WEdfRGEzTVlsRVVBSy0xdjdMMmpiRFBrN1gtZHBJdGJkelZleGVNbWt2OXp6cHBuZUFkOWh2a3dUZ2g4ZDVleHhUWWZETm9ZQm5RcUsxN3VZRFdBVHBZVGdacmpNUHV3SE4tQnFzWS16UDRwbmRxenRJazRqUWs0dlFB?oc=5)
-
-2026-11-17 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [KOIN.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczcxMk9QeGpqejZtSzllU2toam5xOEpiNm42X2o2QWpneElHN2MtRElYel82alY5YmVYdkc0bGJwSGdiVGIwa3lLNlF2NkNROWExYlFaNk5aREduaDhReUNKZVd4bXpzRmhCaTdJSV9vVF82WTBqdVRaeGlXYmxTTXhFOEZleDBrWWFXdHZjbmdqZDBsNnlqU09KQUFkSUJEZEJ5NjFfRkJvVWQ4dldDNjZiZEtFVXh5YjFTQ1ZEaWfSAcYBQVVfeXFMTlZzMnNzM0hQOHdGQ19PZ3BhQlo1bFpNcEZsV1VlM1VDN0d3ajZITVh1THE2SU1OUnJkcFpBMW0yUFJ0UzBadDRJVzc0WEdfRGEzTVlsRVVBSy0xdjdMMmpiRFBrN1gtZHBJdGJkelZleGVNbWt2OXp6cHBuZUFkOWh2a3dUZ2g4ZDVleHhUWWZETm9ZQm5RcUsxN3VZRFdBVHBZVGdacmpNUHV3SE4tQnFzWS16UDRwbmRxenRJazRqUWs0dlFB?oc=5)
 
 ---
 

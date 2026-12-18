@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
 
 ### [One-Day CBT Reduced Depression Symptoms in a Small China Trial](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTVxdE9WRjVKcC1ycTUxSXBnSUs0ajVaTjBSM2plLXJaX19tZDRDWmxNS0lRMTVsQjNIYnpqbDhLeU01bFY1emFQTDNMMDRPc3IzRFBVU2hFN2RGTGxGYU1HQXFneDlVTWRtZmJWSjlFbWpTZFNNYUxpMDVOaFBsbG96U3J5WGppSm5PT1JYSkI?oc=5)
 
@@ -80,6 +80,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
+
+---
+
+### ["Same Bed, Different Dreams 2": J Black, Marie Recall Depression [Star Night TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
 
 ---
 

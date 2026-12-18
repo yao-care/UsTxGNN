@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duvelisib. 7 predicted indications."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Duvelisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Duvelisib?">
-<strong>Duvelisib</strong> currently has <strong>12 news articles</strong>, with 7 predicted indications.
+<strong>Duvelisib</strong> currently has <strong>13 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [California officials reveal bombshell finding on extremely rare cancer cluster that killed kids in wealthy enclave](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)
+
+---
 
 ### [A Chemo-Free Combination Beats Chemotherapy as the First Treatment for Mantle Cell Lymphoma | Jerry Cards](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1Q3dpOXpCQlpQWmYyVWJqSVJXQ0c1d1FZX3Y5Yl9DSDEzLWlWbUJCUHlJMlI1UFozR1NZ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Travoprost News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>arterial thoracic outlet syndrome</li>
 <li>venous thoracic outlet syndrome</li>
 <li>neurogenic thoracic outlet syndrome</li>
-<li class="indication-matched">vascular disease<span class="indication-tag">📰 vascular disease</span></li>
+<li>vascular disease</li>
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
@@ -244,6 +244,16 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmNsOHFO
 
 ---
 
+### [Pickleball injuries linked to glaucoma risk - NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [NZ Optics](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGxmUVREUDRuazloN2tuTXVEanlFdWZ5MEdBeFZpR1ZTcXhtWDRJUzE0aDBtYko1Nmt3SExSaVdXcW01Z05RUzRlU0hFb3hwWUk4aXRsTzJyWS1LQnNrTG53N1VPZzBSZVpJSkFTUFlzNmZ1RlRsbUFvNE0xSVNfM21hVi16cEpB?oc=5)
+
+---
+
 ### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
 
 2026-12-15 <span class="news-drug-tag">Treprostinil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -301,6 +311,16 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMir
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [CBC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
+
+---
+
+### [About 5 Extra Grams of Nuts a Day Was Tied to a Reduction in Glaucoma Odds Comparable to 94 Grams More Vegetables in a Study of 5,613 Dutch Adults - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwJBVV95cUxQdEloSk9ZM29SZHBzeGR5cVJVNFZ2Y0tZWXp6SXFRMWt1VWhWVmx4bXZqVGZqOWR4dWRsQ3dwRzRBUTFlYjBqWHo4YXlienFKUHY1U1RXOEZsMzFFeHlrSWFMWmxMSUNuRzgtSUc2aGJ3SllNVk1NVXBuUDlUa0VOSjJoX1FBVVJrOVpmR0hhQVBtVWtuMWc3dWhtOU5TTjNuV0s4eVphXy02eWpQX1YwclJURVM1Z1VxX0pfanpELVlMVzNZVUI5VHFIeWZtcktTUXBkN2QzbmFUalB2QmlXYkJyVTRRUGh5YWFpVFhBQ1ozNEpmbXl4ZFhHLUpNMFEtX2lyNEtzOFlLWlEwUGxzQWYxaUpkVHpLN3MwUVNwY0pxYnNBVG1xX1h2YVg1bkNESkJleWp0SQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
-
----
-
-### [FDA accepts application for potential new inhaled treatment for PAH - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
----
-
-### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 
 ---
 

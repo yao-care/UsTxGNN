@@ -3,9 +3,9 @@ layout: default
 title: "ewing sarcoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ewing sarcoma. 4 articles, 8 related drugs."
+description: "Health news about ewing sarcoma. 5 articles, 8 related drugs."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-18
 ---
 
 # ewing sarcoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about ewing sarcoma?">
-<strong>ewing sarcoma</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
+<strong>ewing sarcoma</strong> currently has <strong>5 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “ewing sarcoma” and l
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [California officials reveal bombshell finding on extremely rare cancer cluster that killed kids in wealthy enclave](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)
+
+2026-12-17
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)
+
+---
 
 ### [Retrospective Study Links Baseline PET Volume to Pediatric Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
 

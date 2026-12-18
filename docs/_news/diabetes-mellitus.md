@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # diabetes (diabetes mellitus) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Severe Diabetic Ketoacidosis Revealing New-Onset Type 1 Diabetes in an 83-Year-Old Woman: A Case Report](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
+
+2026-12-17
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VFU3dGRlalhaM000Vl8wcVdmZW56N1E5bVVXT3lJLXprcjJyRXA0LW8wbmtKUEtfYzBGZXFXbXBmeEJXYzRTOFhWX0t6Q0xNZjJ4VUtlYU1HMGFtaEs3TFo2U3puMW5hVWpNVlFGa1ExYmV4b21sTUZyU2x5SFlxd1NRVDVFRmU4YWVvdXVVX3hkdHV5UVk3azZjSkxTSEs5YUtESmkyLXU3ME5YUnVRYmJ1OXFSeGhFVXI3YnVkT2Utc3dIM08yNWI0T1liRW9UNjA?oc=5)
+
+---
 
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
 
@@ -422,14 +430,6 @@ Source: [Newswise](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnEzOVdO
 2026-11-30
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzlIQmprbTlVMlYtQ0YwWEtiOEJlRWlnOHZyMTdOc0ZaMG5KYklzU1J6VnNTRVI4bjE1YTRYMkpyMWM3MmtaLTRlZ1FhazdGcWhlNEFVdTJOMjBaWktFMmlhUncwZjBvUWRPZWRhVFMzSGMxSkVJRVc3dGgzTHpBUWZHUVY5aVUtRUJGSm9wWUNieFVRVzgwNVZuTXhJb3U3Z2pFUnAtLTk0Zw?oc=5)
-
----
-
-### [Type 2 diabetes linked to 53% higher Alzheimer's disease risk, review shows - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
-
-2026-11-30
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
 
 ---
 

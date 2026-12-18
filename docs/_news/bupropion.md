@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Bupropion News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 
 ## Related News (50)
 
+### [Comedian Kim Young-hee credits market encounter for overcoming seven years of panic disorder](https://news.google.com/rss/articles/CBMickFVX3lxTE16TkZQOW1wWWpVWkpSRi1DamFCSVBmMnVYMzI0M3FNaEQwXzJNZ3JQUVJxeTNZbGNfM0lGODk2MUtBRnkyaURzckZlanF1b2hkaXBhalhwTjRSZnQzOVNjUzBKRi1GcWoxQ2R3bGpwcktMZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE16TkZQOW1wWWpVWkpSRi1DamFCSVBmMnVYMzI0M3FNaEQwXzJNZ3JQUVJxeTNZbGNfM0lGODk2MUtBRnkyaURzckZlanF1b2hkaXBhalhwTjRSZnQzOVNjUzBKRi1GcWoxQ2R3bGpwcktMZw?oc=5)
+
+---
+
 ### [One-Day CBT Reduced Depression Symptoms in a Small China Trial](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTVxdE9WRjVKcC1ycTUxSXBnSUs0ajVaTjBSM2plLXJaX19tZDRDWmxNS0lRMTVsQjNIYnpqbDhLeU01bFY1emFQTDNMMDRPc3IzRFBVU2hFN2RGTGxGYU1HQXFneDlVTWRtZmJWSjlFbWpTZFNNYUxpMDVOaFBsbG96U3J5WGppSm5PT1JYSkI?oc=5)
 
 2026-12-17 <span class="news-indication-tag">depression</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTVxdE9WRjVKcC1ycTUxSXBnSUs0ajVaTjBSM2plLXJaX19tZDRDWmxNS0lRMTVsQjNIYnpqbDhLeU01bFY1emFQTDNMMDRPc3IzRFBVU2hFN2RGTGxGYU1HQXFneDlVTWRtZmJWSjlFbWpTZFNNYUxpMDVOaFBsbG96U3J5WGppSm5PT1JYSkI?oc=5)
+
+---
+
+### [Surprising 5-minute activity lowers stress: study - New York Post](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnFHcmZQMC04T1g1c1k5UjlrdHJIUFI1Yi1pRzdtcXVlUXBCQU1IWVNhWTVRUzdJS0V0TFdWaWFIRzFkZllWN1FGenZQQ093SWt0Z3hqLTBPb2NXVWtVMlBaWmJFOGhMQ3VZUVJaZG9Hd1NBcXI2cG14MnlPbTRkUkdrVmJCdGFrd3VtclJmSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnFHcmZQMC04T1g1c1k5UjlrdHJIUFI1Yi1pRzdtcXVlUXBCQU1IWVNhWTVRUzdJS0V0TFdWaWFIRzFkZllWN1FGenZQQ093SWt0Z3hqLTBPb2NXVWtVMlBaWmJFOGhMQ3VZUVJaZG9Hd1NBcXI2cG14MnlPbTRkUkdrVmJCdGFrd3VtclJmSQ?oc=5)
 
 ---
 
@@ -94,6 +114,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3h
 
 ---
 
+### ["Same Bed, Different Dreams 2": J Black, Marie Recall Depression [Star Night TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
+
+---
+
 ### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
 
 2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -111,6 +141,16 @@ Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/r
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXdVd3FuU1BJSFFYdzF5V2pmZHdZY0ZvZGlNRVJSZjk5aWFUN1VHamM4UDJ5WnczeG9jdWNOMk04eHlscXdyRmV5b0MyTDI4Nm1XdWVYZkdZNTZidWkzckxyb3JKZUk0alcwUHN0eVVHQkxENkRhTVN6NjA2RFU1NW5hbDExMUoxUlhQblFYRGtMalpoYU54NEVuRnBHUjBwYUpsUmh2MU81Y1VCNW13U2tvbHQtbUpzNzl4UGlFZ1BDVDUxckdHYUlHSmFGMWZhNFRSSHBjRkxJTVZQNnhoaUhkcw?oc=5)
+
+---
+
+### [Yook Joong-wan Says Kim Kwang-kyu, Yoon Taek Pulled Him Through Panic Disorder - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDE1aXBzUUpUZkhhNTRfcWRSRG0zWlQ1SkR0LVZ4Qi10eV9LSWozUXZ3OVJ5d0ZZRVJwUHhwVkRDUTExX1FDWXdfNWtNNENKQTNGQUxranltOUVvYUEzUkRBelZtYnI2eXZQTGpqQVVPVWdjUnRXcE5Oc2ZNajR4ejA3RmVsWFd5VTk2NzFSdVM3a1I5ZTUwOXFWcGw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDE1aXBzUUpUZkhhNTRfcWRSRG0zWlQ1SkR0LVZ4Qi10eV9LSWozUXZ3OVJ5d0ZZRVJwUHhwVkRDUTExX1FDWXdfNWtNNENKQTNGQUxranltOUVvYUEzUkRBelZtYnI2eXZQTGpqQVVPVWdjUnRXcE5Oc2ZNajR4ejA3RmVsWFd5VTk2NzFSdVM3a1I5ZTUwOXFWcGw?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
-
----
-
-### [Multi-ancestry genome-wide association study of adolescent-onset depression](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
-
----
-
-### [Depression: Psilocybin, a mushroom psychedelic, could help anhedonia - Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
-
-2026-11-29 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
-
----
-
-### [A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
----
-
-### [Feeling more anxious? Researchers may know what’s driving it : Short Wave](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [NPR](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
 
 ---
 

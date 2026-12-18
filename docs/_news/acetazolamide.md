@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">intestinal obstruction</span> <span class="news-indication-tag">colon adenocarcinoma</span>
+
+<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+---
 
 ### [Prolonged Conservative Management of Adhesive Small Bowel Obstruction in a Pregnant, Simultaneous Pancreas-Kidney Transplant Recipient: Multidisciplinary and Anesthetic Challenges](https://news.google.com/rss/articles/CBMivAJBVV95cUxNVkJ3WE1fbW9JLTNIa0VMci1ubUlmYUg4NE1MRzZPQzA3VGVpWVdhbWhPWEMyUXpxeUxUV0M1X2ZFYTd5TVlmWkZfSGgyYzFzbHc0ZDdEemZzblJRb3B2dzB3M0lmSkU5WTN2N3RPMFhiUXAxdDdzYUxVMnM3WDhXRzZnUk50eTNLZE1xbGNrZXJCZXdiTmtTLU9uRjVhV2R1ZlUtRlpVUFpFbG1BT0w0Wkt4UTYwSjBQOGRQd3hwRVRhVnkxaldnbjhudGZXd0pPWDdJQklWRkRrNkxEQ0FrYlRNekRhaEJLd0lReEMwZElCbjlzYmdnVVdMX0xaS1dGeHV2TkZMdDg1UzdQNlFTcGVENUFfSEV4TERTQXJwUy1jLU55Nzc4TmRrbWxhNHhzekNHbnlMMWxCVnh6?oc=5)
 

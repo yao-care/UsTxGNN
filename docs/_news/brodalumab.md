@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Man Dies From Brain Condition Linked to GLP-1 Use](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWN
 <span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+---
+
+### [A child regains sight after free optic neuritis care at Kandivali hospital](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0JSOFBCWDZuLU5RLUFReGxGUHV5eXE1VVhmaUtlZkJuSTNjRzZtZ1IwNDVuVEZYMjBjcWFQS0w1SE8tQl9BdlNBelVnV3JMWjBKSmYzZHN1QmZMS0wwNmxHcVBEYTc4Z3ZTQ3h0X2JQR09mSlE0amhuZXpPd3M3SHFjYm1yV2RHUjlXN1dPemE2YzNXVm1xRXpPRG8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">optic neuritis</span>
+
+<span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0JSOFBCWDZuLU5RLUFReGxGUHV5eXE1VVhmaUtlZkJuSTNjRzZtZ1IwNDVuVEZYMjBjcWFQS0w1SE8tQl9BdlNBelVnV3JMWjBKSmYzZHN1QmZMS0wwNmxHcVBEYTc4Z3ZTQ3h0X2JQR09mSlE0amhuZXpPd3M3SHFjYm1yV2RHUjlXN1dPemE2YzNXVm1xRXpPRG8?oc=5)
 
 ---
 

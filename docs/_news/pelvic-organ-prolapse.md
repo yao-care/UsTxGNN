@@ -3,9 +3,9 @@ layout: default
 title: "pelvic organ prolapse News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pelvic organ prolapse. 1 articles, 2 related drugs."
+description: "Health news about pelvic organ prolapse. 2 articles, 2 related drugs."
 permalink: /news/pelvic-organ-prolapse/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # pelvic organ prolapse News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about pelvic organ prolapse?">
-<strong>pelvic organ prolapse</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>pelvic organ prolapse</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about â€œpelvic organ prolapseâ
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Mastering laparoscopic surgical techniques for treating pelvic organ prolapse.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
+
+2026-12-18
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
+
+---
 
 ### [FDA Warns About Complications of Surgical Mesh for Pelvic Organ Prolapse and Stress Urinary Incontinence](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzhIWGlOSFZYMTZuMUptWFlqZklzTVFXa1FKclBzRmNITGRRSzdybXhPamp3aDlCVno1dEhSVm1TNW1lMkIwNXdHSDNQSHpDTUNLbEEyNDBlZ1h6c3FzTFlzdk9iMjZsdUZtNkNTU1VuR0s4cEVsSEc2cUNaY0M0MWx5MjNoVldkby1vSWpXRHd2TEV0dlZLT3RR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nafarelin. 9 predicted indications."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Nafarelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Nafarelin?">
-<strong>Nafarelin</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Nafarelin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Mastering laparoscopic surgical techniques for treating pelvic organ prolapse.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
+
+---
 
 ### [FDA Warns About Complications of Surgical Mesh for Pelvic Organ Prolapse and Stress Urinary Incontinence](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzhIWGlOSFZYMTZuMUptWFlqZklzTVFXa1FKclBzRmNITGRRSzdybXhPamp3aDlCVno1dEhSVm1TNW1lMkIwNXdHSDNQSHpDTUNLbEEyNDBlZ1h6c3FzTFlzdk9iMjZsdUZtNkNTU1VuR0s4cEVsSEc2cUNaY0M0MWx5MjNoVldkby1vSWpXRHd2TEV0dlZLT3RR?oc=5)
 

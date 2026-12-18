@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>36 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Hidden Christmas traps Paragon Vets wants pet owners to spot - Cumbria Crack](https://news.google.com/rss/articles/CBMingFBVV95cUxQNi1TVDJNMHhTbXJDek9CQnBDdXM3aUhrSWl4cVhzdVloZU5hTUdlRkNBMUZfc3lFTVZPamVuOHJlNTFlckxSVm91VnZQT3hFRzhfbi1OdHVoZkNINUh2UDQ2MlpPSlZFNXBlZzAwdFRCVVZzLU4xeEJ1bmJHN2VIc1l3MXZXNkpaQ2RkTWN2REdFcWNtdi0tX2lqOVM3QQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Cumbria Crack](https://news.google.com/rss/articles/CBMingFBVV95cUxQNi1TVDJNMHhTbXJDek9CQnBDdXM3aUhrSWl4cVhzdVloZU5hTUdlRkNBMUZfc3lFTVZPamVuOHJlNTFlckxSVm91VnZQT3hFRzhfbi1OdHVoZkNINUh2UDQ2MlpPSlZFNXBlZzAwdFRCVVZzLU4xeEJ1bmJHN2VIc1l3MXZXNkpaQ2RkTWN2REdFcWNtdi0tX2lqOVM3QQ?oc=5)
+
+---
 
 ### [“Death Traps”: Driverless Trucks Are Now Hauling IKEA Furniture Down Texas Highways at Night — and Truckers Say Their Jobs Are Next](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeEJSUGl2ZDVpLUZCMERFZFdNUUhNTXVsVUlGcmFYcVA5QUQ5SFpPc1p4XzRxTDRzZDROeDdmaExRVUR3ME9NN3lDaW5TZ3NIRHc5NmZleWFjZmlnWl9kY2hmS1F5T244Qms5QXAzb3V0UXY0YjdiSzBJSkZFR1I0d2xkVDZGSGxMb21DSGxUb0pWNFpndnNnb3ZKQzNsT3A2R2VTS1lCUVE5NllTZVRJQm9LbzBPOXZxNE5ucFNWWXBuaFFVVXlGbGhDbXBRY2R5X2l1azdCTzRySGppMkJjNXgwYllHU3M?oc=5)
 

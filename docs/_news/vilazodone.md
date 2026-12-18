@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Vilazodone?">
-<strong>Vilazodone</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
+<strong>Vilazodone</strong> currently has <strong>35 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 <p><a href="{{ '/drugs/vilazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (35)
 
 ### [Indian Study Links Old-Age Pensions to Higher Depression Symptoms](https://news.google.com/rss/articles/CBMilAFBVV95cUxOazdDUTNhaDhxeXdrYzl2alNYbGctNjNVRExiUjRQYnRXTWhuU3E1b0g3aXNGYWdXeUdkNGMxSnREWUEweEd4WVctbEp2clpZVk5WREpBSWluNVBuZUxHOTJLZ3hrVENNTkVfWTZVbXI1X3RSek9kM3RyajM2aTRDZVppQVBvbGlNb1FjUkNGNmVNZDJf?oc=5)
 
@@ -388,26 +388,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kWllBOW1TM3
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMingFBVV95cUxOdTlwLW51dmxJa3VlX0dxQ1J4WUZKMXpRbC1tRTk3NlcyZzVnZURQa1NKeFJ4RW8tY1l5cnZNOWZVR0x4SzY1bmgzQ3Q1VjVyeGU3V1Bic1V0Mkd3SS1LaTZ4OGVwWkw4Q1cxY3M2UzV1c1VxVDFseXcxUnFXVUZubDl1V0lOOUxnakpuZVdTeTA1N0R0bGZUa0NNTU9vUQ?oc=5)
-
----
-
-### [Temporal interference stimulation targeting the ventromedial prefrontal cortex enhances reward learning and improves depression scores - Science | AAAS](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QOERld1MyYS1lUUljRG1kWmpSS2N0Mm04M29TelltcDVIdGltTmpRaVIxVGhDVDNZSTRMcGNHZVY3WjU2N2dleDR3T3FmTUI3ekJvUWJEX2VrMmRaUDZnSHhKZ21zdHM?oc=5)
-
-2026-11-18 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QOERld1MyYS1lUUljRG1kWmpSS2N0Mm04M29TelltcDVIdGltTmpRaVIxVGhDVDNZSTRMcGNHZVY3WjU2N2dleDR3T3FmTUI3ekJvUWJEX2VrMmRaUDZnSHhKZ21zdHM?oc=5)
-
----
-
-### [People Who Don’t Get Sad When It Gets Dark At 5 PM Usually Have 6 Specific Habits](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlg2X0pRdG5yUnpXZ3VTNzZKa0FiSnFIcWJYb0JyVkZKT0tnZ08xRlBiVWNscHU4TXB3TV9FV0cxTklkY2lhVjA4dDRQUm1FSU53X1puODRWOHQ3V1NfMDFfTXBRaUdzbUtld3RJTVVSVWFIT1NMT1ZJSEVQVVpBY1RFUlNiSF9y?oc=5)
-
-2026-11-18 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [YourTango](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlg2X0pRdG5yUnpXZ3VTNzZKa0FiSnFIcWJYb0JyVkZKT0tnZ08xRlBiVWNscHU4TXB3TV9FV0cxTklkY2lhVjA4dDRQUm1FSU53X1puODRWOHQ3V1NfMDFfTXBRaUdzbUtld3RJTVVSVWFIT1NMT1ZJSEVQVVpBY1RFUlNiSF9y?oc=5)
 
 ---
 

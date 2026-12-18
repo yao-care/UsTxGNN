@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Minoxidil. 10 predicted indications."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Minoxidil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Minoxidil?">
-<strong>Minoxidil</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Minoxidil</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Minoxidil with the latest he
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Let's talk about hair loss. It's something many women experience as they get older, but what can we actually do about it? I sat down with dermatologist and skincare expert @drnaanaboakye to discuss treatment options, from minoxidil to supplements, and what](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zS2pVWS1obFNFbUgyZ0hMa2oxenoxaHI5TXNmTS1fdkx3NXR1UUFSX0xfSVp1b2x1cC1Va2lXMENpWklIbnJxbnN2NVVZVEd5SVd5Qktn?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zS2pVWS1
 <span class="news-basis">Link: “pulmonary arterial hypertension” → predicted indication “pulmonary arterial hypertension” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
+### [Review Finds Minoxidil Hair-Loss Evidence Still Inconclusive](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVczMklzaGs0OG1PMmN0RzhRUFNhd3pXMXN4YjZaUnhIRjBkTjB4aWl3WEYzc3ZVTXB6VGo3ME50UkdVV3pfbmk3dUh2YVl1TzVMazRCeEhvUFZoNXF0UnJHTW9NRm5mYTl1aTByLWd2UmstZlE4aWliQVZXM0swMDlXNWVsQUVpWkpJU1dn?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Minoxidil</span>
+
+<span class="news-basis">Link: “minoxidil” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVczMklzaGs0OG1PMmN0RzhRUFNhd3pXMXN4YjZaUnhIRjBkTjB4aWl3WEYzc3ZVTXB6VGo3ME50UkdVV3pfbmk3dUh2YVl1TzVMazRCeEhvUFZoNXF0UnJHTW9NRm5mYTl1aTByLWd2UmstZlE4aWliQVZXM0swMDlXNWVsQUVpWkpJU1dn?oc=5)
 
 ---
 

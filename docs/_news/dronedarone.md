@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [Asundexian Approved for Secondary Stroke Risk Reduction - Pharmacy Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVURLVDdDcVlsWkw2WWpMQml5bklZOHJOWktTbnYwZjQxMUQ2WmVicnNCanBSYlZDbHlCRFhrdWtHX2xuQXdmRTJnd3BGdXdLRDRLUkVWb2ZRQTRUYzhWeGRDc2Rrbk1FWUNZUjM3cmE4RHdEYXFzbS1PUmQ0WXhXZGk1YkxLald4QjNKM0RuOGRrYndY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVURLVDdDcVlsWkw2WWpMQml5bklZOHJOWktTbnYwZjQxMUQ2WmVicnNCanBSYlZDbHlCRFhrdWtHX2xuQXdmRTJnd3BGdXdLRDRLUkVWb2ZRQTRUYzhWeGRDc2Rrbk1FWUNZUjM3cmE4RHdEYXFzbS1PUmQ0WXhXZGk1YkxLald4QjNKM0RuOGRrYndY?oc=5)
+
+---
+
 ### [How to deal with depression after a heart attack or stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
 
 2026-12-17 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">depression</span>
@@ -85,7 +95,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU
 
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
 
-2026-12-17 <span class="news-drug-tag">Sotagliflozin</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-drug-tag">Sotagliflozin</span>
 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
@@ -530,16 +540,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRk
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDdKdVhjaUpHV3lMS0YyUUtwY09pOTN2a1RuMmpXX3o3SHk0YXhZUXE5VzU5MTNvelVTaXcwY21SZ2MzNjdjRzZrN1kwT2tMUk9zTXhQVzJEcTN5dzByUVZtc3h5RjVCZzVsNXFUQ093LWdjUEhTRG9Xdkg4N1RyZlZhbndFaW5od0FzZk4wNi1jdU52LTdjdkRQZHRxZTl1RDVQeGZNem1kcWhHUFVDV2NDRW0?oc=5)
-
----
-
-### [Heart attack and stroke risk can be detected up to 30 years in advance, study finds - The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
-
-2026-12-07 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdllBUVU2RDN6SnhfQ2RHTUVxODR2a3UzQ2V4TlRwWHpWR0Q5cXozSUFzeG1VZmE1UU5QLXEzdldHRWRWSTdCbWgxNHU3SWo4ZlpIVUV5YWJtUTFsQklkaVgtSDV0STdoX2hBRWFPMnNJazhpZDlVWHlJQmJhU21neGpmd1Q3V0JYa1doTG9fVndEV2daU3FjYWRjWTBVWDAtWnhPX0UweGE2eXBNWS1naGx0b1FwS005?oc=5)
 
 ---
 

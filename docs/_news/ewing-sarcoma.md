@@ -3,7 +3,7 @@ layout: default
 title: "Ewing's sarcoma (ewing sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Ewing's sarcoma (ewing sarcoma). 6 articles, 8 related drugs."
+description: "Health news about Ewing's sarcoma (ewing sarcoma). 7 articles, 8 related drugs."
 permalink: /news/ewing-sarcoma/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ewing's sarcoma (ewing sarcoma)?">
-<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
+<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>7 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “Ewing's sarcoma” and
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [California finds cluster of rare childhood bone cancer in Orange county community - The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
+
+2026-12-18
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
+
+---
 
 ### [California officials reveal bombshell finding on extremely rare cancer cluster that killed kids in wealthy enclave](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)
 

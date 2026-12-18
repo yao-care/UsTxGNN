@@ -3,7 +3,7 @@ layout: default
 title: "hiv infection (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hiv infection (HIV infection). 41 articles, 8 related drugs."
+description: "Health news about hiv infection (HIV infection). 40 articles, 8 related drugs."
 permalink: /news/hiv-infection/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
-<strong>hiv infection (HIV infection)</strong> currently has <strong>41 news articles</strong> and 8 related drugs.
+<strong>hiv infection (HIV infection)</strong> currently has <strong>40 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page brings together the latest health news about “hiv infection” and l
 </ul>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
 
@@ -356,14 +356,6 @@ Source: [The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95c
 2026-11-24
 
 Source: [Reuters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc1phV2NkV1NfbGtaWTM5Rko4T3VqdEd5REdnQ0IteU5nMFlFTjhWV1ZUdThndjl5dFY1N0lIX1h2V1JicVN5RHlNb3VRLWY1bmxQcGhJengtZUxVbmwzYkFnWUEzbEM1dF9sd29hclkySXU5cUtRODlndU05REs0eEhFMGdMM091eXljeFFwVURCVWtUd2tTempZLUxQejA3c2hFUDY1NjhWd1ppc0YtRTRfa2doWmFGQV9TMTVwbDd0MU8xVlhFZXdqRU9OX2J0TTJMOA?oc=5)
-
----
-
-### [A Doctor Explains How Magnesium Interacts With Common Sleep Aids - Verywell Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1o2OU83UXNSOVZJV0c0WHBxWlRCd3gyTjJKc2UteWRMTkt1NXY5U0RFOHRzclBlR0J3eW9uRFhwUHpaRGxPRGZ3Z0JvR2NZenJiRlJ0Zl9lUElNOExWTHpibUVIczhyV0FDbjRKR2xXQkY0UklQSHIzcy16TlZyRERkbUFXZFYwc0c0Z2lR?oc=5)
-
-2026-11-18
-
-Source: [Verywell Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1o2OU83UXNSOVZJV0c0WHBxWlRCd3gyTjJKc2UteWRMTkt1NXY5U0RFOHRzclBlR0J3eW9uRFhwUHpaRGxPRGZ3Z0JvR2NZenJiRlJ0Zl9lUElNOExWTHpibUVIczhyV0FDbjRKR2xXQkY0UklQSHIzcy16TlZyRERkbUFXZFYwc0c0Z2lR?oc=5)
 
 ---
 

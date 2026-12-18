@@ -3,9 +3,9 @@ layout: default
 title: "eye disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye disease. 8 articles, 5 related drugs."
+description: "Health news about eye disease. 10 articles, 5 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # eye disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about eye disease?">
-<strong>eye disease</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
+<strong>eye disease</strong> currently has <strong>10 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “eye disease” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+2026-12-18
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+---
+
+### [EVERSANA INTOUCH teams up with RDH12 Alliance and Eyes on the Future to fight rare eye disease in kids](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+2026-12-18
+
+Source: [PharmaLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+---
 
 ### [UAE joins $250 million global pledge to 'finish the job' in quest to eradicate infectious eye disease - The National](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2pYN3lJQlVIa01WNkpCWUlUMzZUX2UzZWc5ZjZwRkpUNUdDVEV2d3RmVndsRlJtQnM3bVZMNnN0c1hlS2dHUHAtZVRQaG9iNEZ6S096R25YZjUzU0JnNWg5MVVQbzdXb2JYRVI4c29aZ3VheEs1Qm5JMHl6SnR2bUJKRm1tdS1vQlowTE5VNU84X2ZCT0JDcXZ2RW5ZM3NzWkhUVm4yeUZyTEE2RUJVempGeWJBczRvRkpzRC1zcV92SXZBSVBUMTg5N05vQ3RWSnp4bzdPWEpzQ1BIaDliWElfRzVvZw?oc=5)
 

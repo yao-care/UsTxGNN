@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Swiss Study Finds Peer and Quality-of-Life Challenges in Galactosemia](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWpMZ0Rvd0dpZkxYdkZiXzZ5XzhVcFVrdWJzdnNrZjF4bV9tTC1aYjhhMVQ4elFTeERmSE1VdGpobjlQT3FvcnI5RVNfek9JN3dtX2pYSnNkcUhQMkd1X1hJcmlFWVhTRjRhQjcwRm5fWXhNWW8xWFE0OXhxbndjLVlzQVVja2lQM2lZUm5rS2N6V1lQbVgzTVBB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWpMZ0Rvd0dpZkxYdkZiXzZ5XzhVcFVrdWJzdnNrZjF4bV9tTC1aYjhhMVQ4elFTeERmSE1VdGpobjlQT3FvcnI5RVNfek9JN3dtX2pYSnNkcUhQMkd1X1hJcmlFWVhTRjRhQjcwRm5fWXhNWW8xWFE0OXhxbndjLVlzQVVja2lQM2lZUm5rS2N6V1lQbVgzTVBB?oc=5)
+
+---
 
 ### [Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
 

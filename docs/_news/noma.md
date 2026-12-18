@@ -3,9 +3,9 @@ layout: default
 title: "noma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about noma. 14 articles, 1 related drugs."
+description: "Health news about noma. 15 articles, 1 related drugs."
 permalink: /news/noma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # noma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about noma?">
-<strong>noma</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>noma</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “noma” and lists the 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Deciphering the origin of lymphomas that appear in the skin - Universitat Autònoma de Barcelona](https://news.google.com/rss/articles/CBMizwJBVV95cUxOc3IzRlpNZFliWUlLLU5BMURDdFpGcy01dUF6YTNtd3Y2LUg4X3lQb3YtdDA5M3ZPZFpyLWtJQWJfdHkydGFsTWpPNndKYkFMTXJHSDZUdVpyM2pGRFlXYm0tMW9mRkYyZUJDS21uX0l4c0l3NFNLakprN2lhZVpYc3Vya3dsRnROUjFndnY0MTgydHB0VUpIeE9SNElUVkY5bzFHZ2RUdHZiem4yVWh0UFNReUVHb2tBRFltLV9qbWx3WFpTWWlyeWl0RVVLVEstZGhXblAwVS1PelpwYVk1WFgtR2pfVWhpN2J1UEUxRXhLaVE5SkZJVUc3Tms3cXF5c0dsZnQ5NGJmbEo2VGJYLS15eWhMd0ZOSjNrVExNRUFPVFQ3MmlWekdOMFU3WnpaRklid244U1BWYTZEWHRRQkxJQm5SYjJZRnI0U2NxQQ?oc=5)
+
+2026-12-16
+
+Source: [Universitat Autònoma de Barcelona](https://news.google.com/rss/articles/CBMizwJBVV95cUxOc3IzRlpNZFliWUlLLU5BMURDdFpGcy01dUF6YTNtd3Y2LUg4X3lQb3YtdDA5M3ZPZFpyLWtJQWJfdHkydGFsTWpPNndKYkFMTXJHSDZUdVpyM2pGRFlXYm0tMW9mRkYyZUJDS21uX0l4c0l3NFNLakprN2lhZVpYc3Vya3dsRnROUjFndnY0MTgydHB0VUpIeE9SNElUVkY5bzFHZ2RUdHZiem4yVWh0UFNReUVHb2tBRFltLV9qbWx3WFpTWWlyeWl0RVVLVEstZGhXblAwVS1PelpwYVk1WFgtR2pfVWhpN2J1UEUxRXhLaVE5SkZJVUc3Tms3cXF5c0dsZnQ5NGJmbEo2VGJYLS15eWhMd0ZOSjNrVExNRUFPVFQ3MmlWekdOMFU3WnpaRklid244U1BWYTZEWHRRQkxJQm5SYjJZRnI0U2NxQQ?oc=5)
+
+---
 
 ### [FAD NEWS: NOMA: A new creative neighbourhood for Abu Dhabi unveiled. - FAD Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pc0FCbUtzODNYVFFSdVpLU3hWLWpFTjhyUWJvTU0tdjJmTjRFT21iMkpPMUZaWnJtV0wzQlh0OGtQM3RrcnlscXpydzliUG03cmtUa2ZOcXNIaV9fSUZHTVl6ZGV0VU04eEVYSGpCRnN1d2VCX0xTRllra2hyQQ?oc=5)
 

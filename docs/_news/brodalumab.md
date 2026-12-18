@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (19)
+
+### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+---
+
+### [EVERSANA INTOUCH teams up with RDH12 Alliance and Eyes on the Future to fight rare eye disease in kids](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [PharmaLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+---
 
 ### [Man Dies From Brain Condition Linked to GLP-1 Use](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
 

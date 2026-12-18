@@ -3,7 +3,7 @@ layout: default
 title: "lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lymphoma. 24 articles, 7 related drugs."
+description: "Health news about lymphoma. 31 articles, 7 related drugs."
 permalink: /news/lymphoma/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about lymphoma?">
-<strong>lymphoma</strong> currently has <strong>24 news articles</strong> and 7 related drugs.
+<strong>lymphoma</strong> currently has <strong>31 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,39 @@ This page brings together the latest health news about “lymphoma” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (31)
+
+### [High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
+
+2026-12-18
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
+
+---
+
+### [MYC/BCL6 Linked to More CNS Relapse in High-Grade B-Cell Lymphoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0dSZ0NpcjU1REhBNWoxYlZVa1p2RklUZHJkX3VxSTRlVWpFWjhsaE1wTHBERzV4OFNhZ0NLUXhQb3N6dEtsU3dvd3ZCdVVrRDlxUVROejRlVGlkS2VJQzhQTng5NHd3VGthX2JjMWh3Q3ZtaFZyUENpUUJ1YmM1RW00ZlVudTB1d0dWaXdUaENhWTJqdlE?oc=5)
+
+2026-12-18
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0dSZ0NpcjU1REhBNWoxYlZVa1p2RklUZHJkX3VxSTRlVWpFWjhsaE1wTHBERzV4OFNhZ0NLUXhQb3N6dEtsU3dvd3ZCdVVrRDlxUVROejRlVGlkS2VJQzhQTng5NHd3VGthX2JjMWh3Q3ZtaFZyUENpUUJ1YmM1RW00ZlVudTB1d0dWaXdUaENhWTJqdlE?oc=5)
+
+---
+
+### [ASH 2026 | Key highlights in lymphoma - Lymphoma Hub](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekxOcUVMeWc2SEVTcE5JUURFakZNY09nZDh2UnlHbUxkODZaY254WHhMbWJJT1BwVmxJbjhZRDZuajdsUm45SzFEMm9CY0lSUW8zYXFVdlp4WkJjYlhQajVXZVptSW8yYXpQVjU1OVFyNzU1c05sMTI2OUNLOEh6TnloMHZqQQ?oc=5)
+
+2026-12-18
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekxOcUVMeWc2SEVTcE5JUURFakZNY09nZDh2UnlHbUxkODZaY254WHhMbWJJT1BwVmxJbjhZRDZuajdsUm45SzFEMm9CY0lSUW8zYXFVdlp4WkJjYlhQajVXZVptSW8yYXpQVjU1OVFyNzU1c05sMTI2OUNLOEh6TnloMHZqQQ?oc=5)
+
+---
+
+### [Mosunetuzumab-Lenalidomide Boosts Follicular Lymphoma PFS](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
+
+2026-12-18
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
+
+---
 
 ### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
 
@@ -60,11 +92,35 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+2026-12-16
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+---
+
+### [ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+2026-12-16
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+---
+
 ### [Iksuda Reports Strong IKS03 Lymphoma Results](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
 
 2026-12-15
 
 Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
+
+---
+
+### [ZYNLONTA Regimen Shows Durable Lymphoma Responses in Phase 1B](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFNNdGNXLXV3ZHo2X2wwRzhqUGxOTkpNc1NEUUdwMGZtRl9INzFwcVI5elR6WUFnMTB2V2RSbUVId05iYTFKRURNY1d5Y3dnNE1OSDdqVFNFcHJYclFyZk05WFQ5YTdET1lHYmFybFVXWncwYmE0dGU5aGxKclYtdjE0Q1ZpTHViYzdEczdNOEJZdw?oc=5)
+
+2026-12-14
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFNNdGNXLXV3ZHo2X2wwRzhqUGxOTkpNc1NEUUdwMGZtRl9INzFwcVI5elR6WUFnMTB2V2RSbUVId05iYTFKRURNY1d5Y3dnNE1OSDdqVFNFcHJYclFyZk05WFQ5YTdET1lHYmFybFVXWncwYmE0dGU5aGxKclYtdjE0Q1ZpTHViYzdEczdNOEJZdw?oc=5)
 
 ---
 

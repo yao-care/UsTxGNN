@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [Deciphering the origin of lymphomas that appear in the skin - Universitat Autònoma de Barcelona](https://news.google.com/rss/articles/CBMizwJBVV95cUxOc3IzRlpNZFliWUlLLU5BMURDdFpGcy01dUF6YTNtd3Y2LUg4X3lQb3YtdDA5M3ZPZFpyLWtJQWJfdHkydGFsTWpPNndKYkFMTXJHSDZUdVpyM2pGRFlXYm0tMW9mRkYyZUJDS21uX0l4c0l3NFNLakprN2lhZVpYc3Vya3dsRnROUjFndnY0MTgydHB0VUpIeE9SNElUVkY5bzFHZ2RUdHZiem4yVWh0UFNReUVHb2tBRFltLV9qbWx3WFpTWWlyeWl0RVVLVEstZGhXblAwVS1PelpwYVk1WFgtR2pfVWhpN2J1UEUxRXhLaVE5SkZJVUc3Tms3cXF5c0dsZnQ5NGJmbEo2VGJYLS15eWhMd0ZOSjNrVExNRUFPVFQ3MmlWekdOMFU3WnpaRklid244U1BWYTZEWHRRQkxJQm5SYjJZRnI0U2NxQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Universitat Autònoma de Barcelona](https://news.google.com/rss/articles/CBMizwJBVV95cUxOc3IzRlpNZFliWUlLLU5BMURDdFpGcy01dUF6YTNtd3Y2LUg4X3lQb3YtdDA5M3ZPZFpyLWtJQWJfdHkydGFsTWpPNndKYkFMTXJHSDZUdVpyM2pGRFlXYm0tMW9mRkYyZUJDS21uX0l4c0l3NFNLakprN2lhZVpYc3Vya3dsRnROUjFndnY0MTgydHB0VUpIeE9SNElUVkY5bzFHZ2RUdHZiem4yVWh0UFNReUVHb2tBRFltLV9qbWx3WFpTWWlyeWl0RVVLVEstZGhXblAwVS1PelpwYVk1WFgtR2pfVWhpN2J1UEUxRXhLaVE5SkZJVUc3Tms3cXF5c0dsZnQ5NGJmbEo2VGJYLS15eWhMd0ZOSjNrVExNRUFPVFQ3MmlWekdOMFU3WnpaRklid244U1BWYTZEWHRRQkxJQm5SYjJZRnI0U2NxQQ?oc=5)
+
+---
 
 ### [Whitney Schmitt and her daughter Forest Ryan, 7, explore the straw-bale-stye accessory dwelling unit - Columbia Missourian](https://news.google.com/rss/articles/CBMilgJBVV95cUxPSW9MV1F5R2c1MlJjWnREeWtRS2VNSjNyLUcwSERxRWprbWhuS3hMYU5UbGY1VmFtaFVURU1lUUcxUldZZ1lNLWhwR3cyT24yQWwxMmYwYm12NklQeUVjWk83a0JwMHlyTDFObFFhbUtFYTkzZUVMTVRKVklnNl9Uem9sOThNMkswM1B3MjFNYUx1aks1NGJyckQtaS04d3BjbWhYTUlqM3B4YnJyMVpxRzhSa1pPM3l4VjFWWlNwaWVXTF96bHh1RmVCbFRnSHc3WFI5ZzZMRDUzNEMxQ2RERzQ0UnZoTEF3bWZlcWZhUFl5amdxNkwweGp4c0FNSjJrMHBPMk4yQU9NVGsxclVEby1fbzB2dw?oc=5)
 
@@ -59,6 +69,16 @@ Source: [Columbia Missourian](https://news.google.com/rss/articles/CBMilgJBVV95c
 <span class="news-basis">Link: “co-infection” → predicted indication “coinfection” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTN0S0YxcTljdEl0aGtUel85Vm44S2ljTW1UUGYxU1JDYjRDcC1QcWZ2UTNQcVJqSVhaaFBDWG4tTHBFY3VFSGYzZFdOY2JWR0cyNGdhNHBtWVF4M3ZCNXJpZmZiRmd3ZXpBcG03aThFZXY5Um9FWkhWaGE2NDBhcE1KdDJMOFRyMW4tYkZsQkpNX3FBWjdlR0h0WDBtVnpkOFUwZVBoZUNBYlRNMVgzUA?oc=5)
+
+---
+
+### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">falciparum malaria</span> <span class="news-indication-tag">co-infection</span>
+
+<span class="news-basis">Link: “co-infection” → predicted indication “coinfection” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Tamiflu does not improve survival in patients critically ill with flu, study finds - The BMJ](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Mdl9wT2hWdklDWkR4R1FldDBTQ2RhZk84Q0t6RWtkZVNRdVhBVUhTZHE2WldBSzBXUTJzLW9JTUtWOFVKaTQya3dRSTZUdVZPcDJFV2w1UzRKcVk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [The BMJ](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Mdl9wT2hWdklDWkR4R1FldDBTQ2RhZk84Q0t6RWtkZVNRdVhBVUhTZHE2WldBSzBXUTJzLW9JTUtWOFVKaTQya3dRSTZUdVZPcDJFV2w1UzRKcVk?oc=5)
+
+---
 
 ### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFBpY292NzBuQnhINzJheXVQZzdEM0tGMjFXTTlGX2JKNExsdXYyX2FFcTBHRHRrZkF6X1JoOUZXMGZoUDhsTEpnNFIyV2g2QUxOaHUxZTZHRkd3VlVvQV9XcTJMcFEtc3loOHBsMjJ1UW42OGVrTE15cEs5aXFWOEhxSDl0VmVNM3Bn?oc=5)
 

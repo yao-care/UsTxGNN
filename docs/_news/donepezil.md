@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li>psychogenic movement disorders</li>
+<li class="indication-matched">psychogenic movement disorders<span class="indication-tag">📰 functional neurological disorder</span></li>
 <li>chronic tic disorder</li>
 <li>primary orthostatic tremor</li>
 <li>benign shuddering attacks</li>
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Can foods really improve your memory? Here’s what the science says - USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+
+---
+
+### [Your voice may reveal how fast your brain and body are aging - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
+
+---
 
 ### [Early Alzheimer’s warning signs may differ between men and women: study - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
 
@@ -139,6 +159,26 @@ Source: [CNN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NcG9OTThLRGFMY
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
+
+---
+
+### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
+
+Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
+
+---
+
+### [Focal Hand Dystonia of Spinal Origin Misdiagnosed as Functional Neurological Disorder: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dVJBcXBNVUZwSGI0amV1UE96Z2l2OGF0NEdMbHdwenQ0bl9MZmE4VGRIU0JHeUFWUVBCR3dxVFRJaXNYbi12dHNobFJ3QTA0NlR5QkdGYS0tT3hjMjR0NVZzdWhGQVB5eDByM1hoU0tWWXRYeEVNV2ZaT240R0NFdTVkcmZoR0N4QjRSQ0ZiSks4T3pPMnRCcENhSmdVQXRlMWRuV1BoTVU4cGFveUI2Nldkc1o4b3Z1M2Q0akRvS3JReGc5NjRxbS1BZlZKM3VpUXVUMWJMejVQRFAtRVN0MUQ3aUNGZTNR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">functional neurological disorder</span>
+
+<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dVJBcXBNVUZwSGI0amV1UE96Z2l2OGF0NEdMbHdwenQ0bl9MZmE4VGRIU0JHeUFWUVBCR3dxVFRJaXNYbi12dHNobFJ3QTA0NlR5QkdGYS0tT3hjMjR0NVZzdWhGQVB5eDByM1hoU0tWWXRYeEVNV2ZaT240R0NFdTVkcmZoR0N4QjRSQ0ZiSks4T3pPMnRCcENhSmdVQXRlMWRuV1BoTVU4cGFveUI2Nldkc1o4b3Z1M2Q0akRvS3JReGc5NjRxbS1BZlZKM3VpUXVUMWJMejVQRFAtRVN0MUQ3aUNGZTNR?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cU
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEdyNXZFdGdVbHhBRFpGS0JvMHNNQ3ExUDdKRlhaSkxRN3dOMFpzS0R6SUk5Uk9EMFZ5Q2ZmNU9ETU5iVDhUVEU5ZFp4V3BrUjRVM3ljZ1NWZ0ktdkQ2Y25uYVVYQXloUUl0eGxXZV96eHluRm92ZkpaY0Z5ajJiUVhBSlp4dnp3MXJyUG5SVEs2SE0?oc=5)
-
----
-
-### [Most Americans mistake two major dementia warning signs for normal parts of aging - Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1ZFWkpmRFR6Z3BHRDUzcVZkRmliQXpOUUxGX3NDaDc4dm1oZVBmdHBDdktmTUhLZGlqcUZqVmg1ODlGV0l3aXFoS2h4QlYtTFFMYmJjakVaZlRYNlBPaUdOV2sxQ0tXdEhaX2JkR1d0Y0g3eWo2UkcwUVJRbUNydEpKOTRaWGxicUdTUEpCeFQwNjV6WXZSVk9URjdNSzVEOGZIMUwxTGrSAa4BQVVfeXFMT2hycDM4MzQxT2VubDRNdlI5Mml4dTFRNTRqbzlERkRLXzZMV0dLdXFXSkNhdk1uNFJsdGtpR01hQlJ4NkluM2EyNXlldWxlZjNTU25XcThBRWdFblp4a1BvUkZFa3NqLXpRenlwei1SX3RPU0pJdlNuajQyUFVjUVZKZDdrVWdXM1RkLWFiNDNWbzlqM0FaR29sLW5iMmZTbGhrVTdUbWFFSGxueWNR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1ZFWkpmRFR6Z3BHRDUzcVZkRmliQXpOUUxGX3NDaDc4dm1oZVBmdHBDdktmTUhLZGlqcUZqVmg1ODlGV0l3aXFoS2h4QlYtTFFMYmJjakVaZlRYNlBPaUdOV2sxQ0tXdEhaX2JkR1d0Y0g3eWo2UkcwUVJRbUNydEpKOTRaWGxicUdTUEpCeFQwNjV6WXZSVk9URjdNSzVEOGZIMUwxTGrSAa4BQVVfeXFMT2hycDM4MzQxT2VubDRNdlI5Mml4dTFRNTRqbzlERkRLXzZMV0dLdXFXSkNhdk1uNFJsdGtpR01hQlJ4NkluM2EyNXlldWxlZjNTU25XcThBRWdFblp4a1BvUkZFa3NqLXpRenlwei1SX3RPU0pJdlNuajQyUFVjUVZKZDdrVWdXM1RkLWFiNDNWbzlqM0FaR29sLW5iMmZTbGhrVTdUbWFFSGxueWNR?oc=5)
-
----
-
-### [A simple sleep hack could improve your health](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDSXF6VU5sUFROU2dZUXdXNVVlanhibWRVMHI2cWZxQUtuUUF4ZmxuNTNIRHpvbk9OY19WbFRTcjRXRkszVHpCSU10b0tTN1JQc3hFdzJybDFvSUZDbDFYRG9BWXZmSnN3dnc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [NPR](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDSXF6VU5sUFROU2dZUXdXNVVlanhibWRVMHI2cWZxQUtuUUF4ZmxuNTNIRHpvbk9OY19WbFRTcjRXRkszVHpCSU10b0tTN1JQc3hFdzJybDFvSUZDbDFYRG9BWXZmSnN3dnc?oc=5)
-
----
-
-### [The Alzheimer’s sign that shows up long before memory loss revealed - The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
-
----
-
-### [Will we ever understand dementia? - DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN0xhN3l1dklTWHplNS01ME53R1VfSjl5Yk9CY3pLejM1Z0hCVThTcEJaTndxUHdrd0pyeWhLZUc0emJIa3htcUktYklVN2pRYTdoczY4eEctVUZheE0zUE5MRVY4MDFScXRJUTTSAYABQVVfeXFMTktnWGdvYjQ2VkZXZEUzZFdsUXllMlM5QlVjRERRRGxSSEJmd0gwZF8tS01vY3ZGWlFmMEhjUWVrZHBveXk3cFZwZXAxRW9selJ2WjI1Z0M2UnJNM2NOb1RqSjN3dmhnOTJlWHpOaThJSUk1U0E3OHBfVW00MWdtb3I?oc=5)
-
-2026-11-30 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN0xhN3l1dklTWHplNS01ME53R1VfSjl5Yk9CY3pLejM1Z0hCVThTcEJaTndxUHdrd0pyeWhLZUc0emJIa3htcUktYklVN2pRYTdoczY4eEctVUZheE0zUE5MRVY4MDFScXRJUTTSAYABQVVfeXFMTktnWGdvYjQ2VkZXZEUzZFdsUXllMlM5QlVjRERRRGxSSEJmd0gwZF8tS01vY3ZGWlFmMEhjUWVrZHBveXk3cFZwZXAxRW9selJ2WjI1Z0M2UnJNM2NOb1RqSjN3dmhnOTJlWHpOaThJSUk1U0E3OHBfVW00MWdtb3I?oc=5)
 
 ---
 

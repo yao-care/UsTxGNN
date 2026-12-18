@@ -32,6 +32,22 @@ This page brings together the latest health news about “Alzheimer's” and lis
 
 ## Related News (50)
 
+### [Can foods really improve your memory? Here’s what the science says - USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+
+2026-12-18
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+
+---
+
+### [Your voice may reveal how fast your brain and body are aging - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
+
+2026-12-18
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
+
+---
+
 ### [Early Alzheimer’s warning signs may differ between men and women: study - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
 
 2026-12-17
@@ -413,22 +429,6 @@ Source: [DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN
 2026-11-29
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVlY5M1VDd2lyVUJ5blozenJVNWFpeHJaMXhYcERzeldnbVZsaGNfdjRXdFFKVGNHYmR1OXNObV9TRVdEMnV1bEppaWNzMnluQWlDSDNHWWlOcGY2WVVTZXVyZGVKRDVzSUhOWnc2TjBiV3ByY1pwZXczR25BUQ?oc=5)
-
----
-
-### [Memory loss may not be the first warning sign of Alzheimer’s - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
-
-2026-11-29
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA3S3hac1hzX0ZtYzZwRHU1UC1rVDAxbURvdmtPeURrV19nT21QZ3hlQlFLQTM2N3ZEcW5UeVFPLVBtaVdmdldPaDNNY0EzV091LXctbHpINUFZYXNJVklzRHlnb002cVJGSk43LTNpQQ?oc=5)
-
----
-
-### [Scientists Found a New Nasal Treatment for Cognitive Decline. It Doesn't Remove Alzheimer's Plaques](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTV3UFE3TlA2cmNjR0JCeTRNdXBOVEJaQk03SXZTV0ZKaVlyTEZKeXRMRmhtRmgwRXRWWTRGNjctSmJhNTNKVm1ILVpOY2ZHMm1talNaLUlPZHhtLTAwMEo3b2dqbmRFWjR2UTVyMHA3SW1DMVVrSjhSb09uQkFET0kxZGlLYjRUc0RvTGZQcUNMT0JrYUNpQVltYlF2NHlXREJQbmN2bW5kc3FJYzZ5UTFMVzFjb3lfeGJzeUhWZGNYSTgtWVE?oc=5)
-
-2026-11-29
-
-Source: [Inc.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTV3UFE3TlA2cmNjR0JCeTRNdXBOVEJaQk03SXZTV0ZKaVlyTEZKeXRMRmhtRmgwRXRWWTRGNjctSmJhNTNKVm1ILVpOY2ZHMm1talNaLUlPZHhtLTAwMEo3b2dqbmRFWjR2UTVyMHA3SW1DMVVrSjhSb09uQkFET0kxZGlLYjRUc0RvTGZQcUNMT0JrYUNpQVltYlF2NHlXREJQbmN2bW5kc3FJYzZ5UTFMVzFjb3lfeGJzeUhWZGNYSTgtWVE?oc=5)
 
 ---
 

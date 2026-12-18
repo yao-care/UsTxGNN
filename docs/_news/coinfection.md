@@ -3,9 +3,9 @@ layout: default
 title: "co-infection (coinfection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about co-infection (coinfection). 1 articles, 1 related drugs."
+description: "Health news about co-infection (coinfection). 2 articles, 1 related drugs."
 permalink: /news/coinfection/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # co-infection (coinfection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about co-infection (coinfection)?">
-<strong>co-infection (coinfection)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>co-infection (coinfection)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “co-infection” and li
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Ontario study estimates rising sexually transmitted and blood-borne co-infection rates](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTN0S0YxcTljdEl0aGtUel85Vm44S2ljTW1UUGYxU1JDYjRDcC1QcWZ2UTNQcVJqSVhaaFBDWG4tTHBFY3VFSGYzZFdOY2JWR0cyNGdhNHBtWVF4M3ZCNXJpZmZiRmd3ZXpBcG03aThFZXY5Um9FWkhWaGE2NDBhcE1KdDJMOFRyMW4tYkZsQkpNX3FBWjdlR0h0WDBtVnpkOFUwZVBoZUNBYlRNMVgzUA?oc=5)
 
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTN0S0YxcTljdEl0aGtUel85Vm44S2ljTW1UUGYxU1JDYjRDcC1QcWZ2UTNQcVJqSVhaaFBDWG4tTHBFY3VFSGYzZFdOY2JWR0cyNGdhNHBtWVF4M3ZCNXJpZmZiRmd3ZXpBcG03aThFZXY5Um9FWkhWaGE2NDBhcE1KdDJMOFRyMW4tYkZsQkpNX3FBWjdlR0h0WDBtVnpkOFUwZVBoZUNBYlRNMVgzUA?oc=5)
+
+---
+
+### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 
 ---
 

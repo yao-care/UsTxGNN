@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mafenide. 10 predicted indications."
 permalink: /news/mafenide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Mafenide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Mafenide?">
-<strong>Mafenide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Mafenide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Mafenide with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 irritable bowel syndrome</span></li>
+<li>irritable bowel syndrome</li>
 <li>cauda equina syndrome</li>
 <li>panuveitis (disease)</li>
 <li>iris disease</li>
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Mafenide with the latest hea
 <p><a href="{{ '/drugs/mafenide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (14)
+
+### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+---
+
+### [Drug-Induced Uveitis: When Cancer Treatment Can Harm Vision](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpIcVc3M1k4UUtiVXUtSTlIMUpFYUtZczdQZVFONWxXQ2dVQTdzenlWRktMaDB2c2lhaElJWnJLMVhoemc0VlBsOWQ4RmxubnRiTk9vLWpaRWVTZUVUTU9yaGdMMzl2QmlmWlpBb3MycjNaYkwtMHRRZGp2QTlnR1EwQzNLVzNNd0ROQ2pSNERYUTFqSTgtNGt1NGRyaUhrdEh1eTFEdw?oc=5)
+
+---
+
+### [Breakthrough Uveitis Recurrences Persisted During Long-Term Antiviral Prophylaxis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+---
+
+### [Vyome (HIND) Wins New U.S. Uveitis Patent as Stock Trades on Sales Multiple Alone](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanlXaExHTDlNbUVZekRMTUk5c2k2UzUtZ2FTTTdOODFSRlcydFVYM0RVTW5kWFZQandKU1NTZGgtUlNWWFBHZW44emZIUk93anF5amNaNjFvZ2QxbVM4cldYcGUtSlcyN2hBbnNZTjBXYmRBODU5Vjk3TTF4N1RJdTNOQ0JHZHlZekZRZmdEOTVjeUVxdlNHWTIzcnplbkxUVm0taXhyN0twdXJ3dE16akllcmZ0UlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanlXaExHTDlNbUVZekRMTUk5c2k2UzUtZ2FTTTdOODFSRlcydFVYM0RVTW5kWFZQandKU1NTZGgtUlNWWFBHZW44emZIUk93anF5amNaNjFvZ2QxbVM4cldYcGUtSlcyN2hBbnNZTjBXYmRBODU5Vjk3TTF4N1RJdTNOQ0JHZHlZekZRZmdEOTVjeUVxdlNHWTIzcnplbkxUVm0taXhyN0twdXJ3dE16akllcmZ0UlE?oc=5)
+
+---
+
+### [Uveitis Disease: Market Set for a Shift as Oral and Steroid-Free Therapies Near Approval | Thelansis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
+
+---
+
+### [Study standardizes slit lamp photography for cell imaging in patients with uveitis - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0h0VWdPZWVoNHRaTER5cDhQSmoxTjVYWG1Dc0UtajJUXzFRNlIwVC1jdkFram92VUVSY2xQUWkxSUI3OGF5N21MMmtmWUd2bU0tdDJ4ZXdhZnk3ZlF4RkVVaHU0ZmJySDV5THZQWVAyVTBSVW1pYWM1MFJiQTVxb2Mxckg1Q0lYRGE1LWZvcw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0h0VWdPZWVoNHRaTER5cDhQSmoxTjVYWG1Dc0UtajJUXzFRNlIwVC1jdkFram92VUVSY2xQUWkxSUI3OGF5N21MMmtmWUd2bU0tdDJ4ZXdhZnk3ZlF4RkVVaHU0ZmJySDV5THZQWVAyVTBSVW1pYWM1MFJiQTVxb2Mxckg1Q0lYRGE1LWZvcw?oc=5)
+
+---
+
+### [Uveitis blodprøveudredning: Hvad en anden opblussen ændrer - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXpSdEZKSVBELUxSMmM2Yng2LXljRi1BRENBX0ZlZXF6YVctUjZtSVVfZjRqRTN0TVFBYjZjZ2FVUzNFdjhYSWZLdUQ1Rm5YdmxUbWxwRjNYUFRFR0VKOXZWSU95SW15TGV4M0NIbEFSdW5jd3JHX1R3VElpdXNnSk9YZ1VZWnd1?oc=5)
+
+2026-12-14 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXpSdEZKSVBELUxSMmM2Yng2LXljRi1BRENBX0ZlZXF6YVctUjZtSVVfZjRqRTN0TVFBYjZjZ2FVUzNFdjhYSWZLdUQ1Rm5YdmxUbWxwRjNYUFRFR0VKOXZWSU95SW15TGV4M0NIbEFSdW5jd3JHX1R3VElpdXNnSk9YZ1VZWnd1?oc=5)
+
+---
 
 ### [Exploratory Study Finds No Birdshot Uveitis IgG Signature Against Selected Melanoma Peptides](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5)
 
@@ -111,16 +181,6 @@ Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5)
-
----
-
-### [A new fiber supplement could help millions suffering from irritable bowel syndrome - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6NG54Z1ZGTjNWOXRhVU1STzdjb3BOMUU5VWNGQnlodDdoREJxbE1YSHAzSDNyQllJWnk4ay1SaGN5bXIweTVTWDZaZEg5RGJrRlByVWI5RWpfRmxHbUlwd2hYcjdxUXktZndReGVudw?oc=5)
-
-2026-11-14 <span class="news-indication-tag">irritable bowel syndrome</span>
-
-<span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB6NG54Z1ZGTjNWOXRhVU1STzdjb3BOMUU5VWNGQnlodDdoREJxbE1YSHAzSDNyQllJWnk4ay1SaGN5bXIweTVTWDZaZEg5RGJrRlByVWI5RWpfRmxHbUlwd2hYcjdxUXktZndReGVudw?oc=5)
 
 ---
 

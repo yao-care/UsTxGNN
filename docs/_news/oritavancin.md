@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oritavancin. 3 predicted indications."
 permalink: /news/oritavancin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Oritavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Oritavancin?">
-<strong>Oritavancin</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Oritavancin</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oritavancin with the latest 
 <p><a href="{{ '/drugs/oritavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Skin disease - Causes, Symptoms, Treatment](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFdGbnpHRGRlTjhVaVBTSk9haWx3N0Q5T1Fodmd1d1JLajRXSzRoUUpsYVVLcVdDZHI4dHpsdWxNVlFwRjdPQ0Y2OU9PUVRQaUtRNzRBMl9IR24tSDZndzBwanRLR1gwVVJJQkhYUER4QUNfVl8ybm1NdEdlYUZNRUlaR1Nmdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">skin disease</span>
+
+<span class="news-basis">Link: “skin disease” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFdGbnpHRGRlTjhVaVBTSk9haWx3N0Q5T1Fodmd1d1JLajRXSzRoUUpsYVVLcVdDZHI4dHpsdWxNVlFwRjdPQ0Y2OU9PUVRQaUtRNzRBMl9IR24tSDZndzBwanRLR1gwVVJJQkhYUER4QUNfVl8ybm1NdEdlYUZNRUlaR1Nmdw?oc=5)
+
+---
 
 ### [Does VTuber Novi fake her voice? Marvel Rivals streamer reveals rare skin disease after Twitch Partner MilkieNyan accuses her of ‘lolibaiting’](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQMHVHZ3J3U3g5d1A5dDJwTk9nUUozTUNteGpZa0ljbzdaenlVUm14LXVnRWxic1UtOC1iTUVlYkRneVdvNEd4NXFudmdDOVJsUjZJYWN3SFktRkZ3Qkp6ZmRQRi1ydnA4TzcwZGRMUnRrUjZ1bkM1eUVlZklEVXlpRktLZjFjb2pBbU5UZ1dlZlFjU1hsZ1JqZFU3ZnE5dkkyZGVMQ29kd0RBTmJ5VlhIcFpJWWlEY1lXQnlEc3BaQzNLNWlSU2Mwa0U5YVIwVlNRczVSNTl1MGlDTXc0c0lacnMyWW1Fai0zWl8tV1UyWldWNzV2NEx6X0hlaW56dWZiU1FYcXQ0Tl9HQ2cteDVLWDRNY2ZhV2M0b2lGWEM2YXlBeldwb0VHZXZR0gGvAkFVX3lxTE1GUVp2QWxiNUpyanlqcW94NGQzQUZQdUc3WThodS1WUGFoTGFhRGdFVkFKbVlyY1VzR0doMWpHU1VYd3dYdU5aZDdhYzk5ZldteG00RXlWMG81YTl3ZE1OQ01mUUdKU2JvajJja0RiWHVJeU12WWVValVINGtXYnNscDBfeHNqQk5SYVUta3JNX0NCYS0xSmVwZ2lDbkhnMjlYR2Y3dlN3N0NwX1RUTWtfY3NLV24wQi04R0liNm11a2ZMVGtyajltWGZsWkR0MzZkaXJDcldDclA3OXNiM0NrOVc0X0pSMkl2MEstNkpkd0I5cEhIUWR3bHkyUF9Rd2EwR01nemMtRDI5cVdHOE8zTWxWOFZHdXZQaWtJSkI2a2J5VjhBR1dUSVFkREdySQ?oc=5)
 

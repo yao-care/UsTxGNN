@@ -3,9 +3,9 @@ layout: default
 title: "bladder cancer (urinary bladder carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder cancer (urinary bladder carcinoma). 20 articles, 3 related drugs."
+description: "Health news about bladder cancer (urinary bladder carcinoma). 31 articles, 3 related drugs."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # bladder cancer (urinary bladder carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about bladder cancer (urinary bladder carcinoma)?">
-<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
+<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,109 @@ This page brings together the latest health news about “bladder cancer” and 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (31)
+
+### [Katie S. Murray, DO, recaps bladder cancer highlights from SUO 2026 - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalBfdzZHWnhHSXRaTWtJc0t0UDVhU1h4SDVjYTV1MDF5NmlUTGtTU2h3LWE3aEdSa3lJT2FWbWt3VmpKUUNWcTI2Z2NreEhFU2o3SmxTamM1T0dYbmhVWUhsOWRQNkVMQzRqVTkyS1VuMDNkNXlQVENCeVlYWVkzcGdtTkdreUJTdkgxclllOTNqZXp2OVFuaUFnbjk?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalBfdzZHWnhHSXRaTWtJc0t0UDVhU1h4SDVjYTV1MDF5NmlUTGtTU2h3LWE3aEdSa3lJT2FWbWt3VmpKUUNWcTI2Z2NreEhFU2o3SmxTamM1T0dYbmhVWUhsOWRQNkVMQzRqVTkyS1VuMDNkNXlQVENCeVlYWVkzcGdtTkdreUJTdkgxclllOTNqZXp2OVFuaUFnbjk?oc=5)
+
+---
+
+### [Cretostimogene Clinical Program Across Non-Muscle Invasive Bladder Cancer - Mark Tyson & Jason Hafron](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
+
+2026-12-18
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
+
+---
+
+### [BCG Remains the Benchmark While Bladder Cancer Alternatives Await Trials](https://news.google.com/rss/articles/CBMingFBVV95cUxObTkzeXNHMm41eTVGdjVPT20wTm14V0lORWl5Y2xtMlVKMEp0RXpQMGZ0ekVUcXVWaTFxQXlPS3FlTE5zTzNpMWg3YzVwWkhja1BjVko1R3otd2gtNHFvcTBJaDJGakNoRGtlLWx6dllhT0UwYWwzM2RiTFQ4bU8xcDYzUHludEEwUzhHOWlyblBDU210cXBZMXBPd3Bqdw?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxObTkzeXNHMm41eTVGdjVPT20wTm14V0lORWl5Y2xtMlVKMEp0RXpQMGZ0ekVUcXVWaTFxQXlPS3FlTE5zTzNpMWg3YzVwWkhja1BjVko1R3otd2gtNHFvcTBJaDJGakNoRGtlLWx6dllhT0UwYWwzM2RiTFQ4bU8xcDYzUHludEEwUzhHOWlyblBDU210cXBZMXBPd3Bqdw?oc=5)
+
+---
+
+### [Tokyo BCG strain could help ease a U.S. bladder cancer treatment shortage - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5idERwak92T2wyby1VS0hEZHNlbDM0cTVwMlA1ZnN6MHY2TVhqVlJJMk00YWlPM0RPUUI3dG1yTi12T3R0TUdVcUFTdnBWUVIzclQ3bWNmWF9ET253aDJVT1JoUFJHR3Jvd2ppaGVWWDZBOW5jSTA4WmhhcGVWdw?oc=5)
+
+2026-12-15
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5idERwak92T2wyby1VS0hEZHNlbDM0cTVwMlA1ZnN6MHY2TVhqVlJJMk00YWlPM0RPUUI3dG1yTi12T3R0TUdVcUFTdnBWUVIzclQ3bWNmWF9ET253aDJVT1JoUFJHR3Jvd2ppaGVWWDZBOW5jSTA4WmhhcGVWdw?oc=5)
+
+---
+
+### [The Bladder Cancer Drugs Market Is Projected to Grow to $8.89 Billion by 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWldVejR3cmxiX0NGYjB2NktIT2pkN3g2RmdrS21fUWhyRW5HSlo0c1VVLXNScUVmaXVqYTR4WHN3elJQXzNvUVNqUkpxSkJ3VmlIR29vQVlhc1lYSkxJRjlxT1FpMDRxTS01aUtpRVFHcDZuS2FoREtWUVhiOFBIaEZ2UDd5SFRIMVU3UjM5TlR3a2p0eXRtaWFQSlo?oc=5)
+
+2026-12-15
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWldVejR3cmxiX0NGYjB2NktIT2pkN3g2RmdrS21fUWhyRW5HSlo0c1VVLXNScUVmaXVqYTR4WHN3elJQXzNvUVNqUkpxSkJ3VmlIR29vQVlhc1lYSkxJRjlxT1FpMDRxTS01aUtpRVFHcDZuS2FoREtWUVhiOFBIaEZ2UDd5SFRIMVU3UjM5TlR3a2p0eXRtaWFQSlo?oc=5)
+
+---
+
+### [He’s Told at 67 the One Approved Drug for His Bladder Cancer Is in Short Supply. A Second Version Just Passed a Patient Trial, and Medicare Stands Between Him and a Dose - The Globe and Mail](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNQ0lRTHo5NkUwUjJuaVNUYlR4TUVpWnFKdHBvS1llWjJqY3YwTlBlU0RSdTUtR3h3aEJuMlhGU2JHbXFqX1AtVzFHZkQ5ZXIwY1dMTDZwME5YeFZTMmJySGNuS29YRzdtZ3B6RHRqV3NoTHpucmNOTEVmVWZqc1AzX1hLUFJxSVJ3bmtQSGEtRVBuNFhZV3I0d3BXbVJ5U2N5MHRGVWo2U3cxX0RWaEVGUmt3REk5M2NKZVVSSXNWel9TdGt5RE5rYTU5VjhIVW9SVGVyMnYwZXN2bE9CM2owcm5QSVBZcFNRTzNKbFA5ZUl1QWJuQ1E3ZEVtR1dRa19sdHdrM2ZuUm5vcG1YRm94V2NjeXVWSmNUd1U1LVZ1dlRpRzI4SEZLZUI1bVcwMlNRb3R0WFY2WUJFWVJuSU1kTDk5SHA1OEN1WllvbFF5T0JqcGtWb2RZRWREUXZuUkE3eVpiTl9DZTBxdw?oc=5)
+
+2026-12-14
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMi6gJBVV95cUxNQ0lRTHo5NkUwUjJuaVNUYlR4TUVpWnFKdHBvS1llWjJqY3YwTlBlU0RSdTUtR3h3aEJuMlhGU2JHbXFqX1AtVzFHZkQ5ZXIwY1dMTDZwME5YeFZTMmJySGNuS29YRzdtZ3B6RHRqV3NoTHpucmNOTEVmVWZqc1AzX1hLUFJxSVJ3bmtQSGEtRVBuNFhZV3I0d3BXbVJ5U2N5MHRGVWo2U3cxX0RWaEVGUmt3REk5M2NKZVVSSXNWel9TdGt5RE5rYTU5VjhIVW9SVGVyMnYwZXN2bE9CM2owcm5QSVBZcFNRTzNKbFA5ZUl1QWJuQ1E3ZEVtR1dRa19sdHdrM2ZuUm5vcG1YRm94V2NjeXVWSmNUd1U1LVZ1dlRpRzI4SEZLZUI1bVcwMlNRb3R0WFY2WUJFWVJuSU1kTDk5SHA1OEN1WllvbFF5T0JqcGtWb2RZRWREUXZuUkE3eVpiTl9DZTBxdw?oc=5)
+
+---
+
+### [New BCG strain from Japan proves effective for treating bladder cancer](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjRpS04xSEdpR3EzSExOdkltUVlHZkUxU2phOXpSY3JvZHhaMlJTYW56dUNMTUlpSjEyTFFtYnotOXYtS2ZOZFQ2ZXJqZ21DZjdXcE9zWFkwNS1hcGNBTmpfRE44ZEZ1dGRQLXJpOUtqbzVzZVVfM1ZnUGpTVEFsYXNCbWpYSThld3BFd1pET1dvZHN6bm9qcEVENTAyd2xfbkFOcEpRRWtPZVRNbU5QSXJ3STZfbXVGcWc?oc=5)
+
+2026-12-14
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjRpS04xSEdpR3EzSExOdkltUVlHZkUxU2phOXpSY3JvZHhaMlJTYW56dUNMTUlpSjEyTFFtYnotOXYtS2ZOZFQ2ZXJqZ21DZjdXcE9zWFkwNS1hcGNBTmpfRE44ZEZ1dGRQLXJpOUtqbzVzZVVfM1ZnUGpTVEFsYXNCbWpYSThld3BFd1pET1dvZHN6bm9qcEVENTAyd2xfbkFOcEpRRWtPZVRNbU5QSXJ3STZfbXVGcWc?oc=5)
+
+---
+
+### [No general anesthesia, no overnight stay: NBI-guided diode laser ablation offers a minimally invasive option for recurrent low-grade bladder cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFNlFfNDBsdlhqOE1WT1Rzd0RReTRnRjRjSGVGT0hxelg3ZXlSM1AwWWRLUmNZcUJxdVB6RnlvbWtjME9Vd2dCN2RNVlUwYzBkUGtzbkhuanR3a3J3?oc=5)
+
+2026-12-14
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFNlFfNDBsdlhqOE1WT1Rzd0RReTRnRjRjSGVGT0hxelg3ZXlSM1AwWWRLUmNZcUJxdVB6RnlvbWtjME9Vd2dCN2RNVlUwYzBkUGtzbkhuanR3a3J3?oc=5)
+
+---
+
+### [CystoSmart™, the AI Software for Bladder Cancer Detection, Expands Distribution in Latin America and the Caribbean Via New Partnership - The Manila Times](https://news.google.com/rss/articles/CBMirgJBVV95cUxQQUhHMzBJOEZfSDBBcHFiRmRNN2VsaUhFRlJhMU9FX2Q1QzY3TFdNSExpRVJma2x0bjNJdC1uRGhrUFFRZVF2MTdhbmpvRllCUE5tcGU0cFVtTlBfdDRVZktpZ1laNTBaVDYtYVpCNFMwYnF6ek5iSU9jbEN2VGIxYjRyYnVCUExoNXpWZjhXTk4tVmctQ0Q2c0h5Q2FNbXpwN08xZDk3TWdnRFRYYl80cElFLVVORkpMY3pWa0RibzNMbEllMEEtOHAwSE1TMXllcWhLVG9IQlJTWWdFLW9PMGoxdG9MbmtRTExRR1dlYnY0ZzRnMzhZYVJjekdUbFYwNTQwdlN3dFNQbG9KNVJ4MnJ0V0U5dERiQzNXeWRzOVBTdTJDaVpHZFN3WkpVd9IBswJBVV95cUxNQldpdG0tX3RaZzFlajhSTTZRd1NSajdTSVoxXzlYNDQxSVBSS1dHY2VFVEtjRWY2TmpkSDNERFZmMHplX1FJcVU0OWF6SnlLdjhRc2U5emItODMwMTI3cVVwOXp0aXdtM0t4dkpPS05hTThYSjFaUnNzazM3NlVWTDVwcEk2ZjRueFJtdkNLUzFPSWtVajlVM0JlN3NQZkRzTWpsaUtfZlQzY1JMRVk1Smg4SVlMQjFYSjdDa09JVzJCX0xVTU81dkdTZDhSYk5YQW8tN3Q5QU1Mc055WlBXay1qVW40Y1ZUek56a08xSmxCTW14Rk9QV0lrSHM0bm1IX3VmdThINV82UUNyM2lraGE5eGowSmx4dTk5R2ZGcXNLeTRFMDQ2Zzg5WExreUVwR0Jz?oc=5)
+
+2026-12-14
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMirgJBVV95cUxQQUhHMzBJOEZfSDBBcHFiRmRNN2VsaUhFRlJhMU9FX2Q1QzY3TFdNSExpRVJma2x0bjNJdC1uRGhrUFFRZVF2MTdhbmpvRllCUE5tcGU0cFVtTlBfdDRVZktpZ1laNTBaVDYtYVpCNFMwYnF6ek5iSU9jbEN2VGIxYjRyYnVCUExoNXpWZjhXTk4tVmctQ0Q2c0h5Q2FNbXpwN08xZDk3TWdnRFRYYl80cElFLVVORkpMY3pWa0RibzNMbEllMEEtOHAwSE1TMXllcWhLVG9IQlJTWWdFLW9PMGoxdG9MbmtRTExRR1dlYnY0ZzRnMzhZYVJjekdUbFYwNTQwdlN3dFNQbG9KNVJ4MnJ0V0U5dERiQzNXeWRzOVBTdTJDaVpHZFN3WkpVd9IBswJBVV95cUxNQldpdG0tX3RaZzFlajhSTTZRd1NSajdTSVoxXzlYNDQxSVBSS1dHY2VFVEtjRWY2TmpkSDNERFZmMHplX1FJcVU0OWF6SnlLdjhRc2U5emItODMwMTI3cVVwOXp0aXdtM0t4dkpPS05hTThYSjFaUnNzazM3NlVWTDVwcEk2ZjRueFJtdkNLUzFPSWtVajlVM0JlN3NQZkRzTWpsaUtfZlQzY1JMRVk1Smg4SVlMQjFYSjdDa09JVzJCX0xVTU81dkdTZDhSYk5YQW8tN3Q5QU1Mc055WlBXay1qVW40Y1ZUek56a08xSmxCTW14Rk9QV0lrSHM0bm1IX3VmdThINV82UUNyM2lraGE5eGowSmx4dTk5R2ZGcXNLeTRFMDQ2Zzg5WExreUVwR0Jz?oc=5)
+
+---
+
+### [Bladder Cancer Subtypes Still Lack Evidence for Guiding Treatment](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXpPUlRSOVFMLXhjaGJBMlQ4dHdhdTRqUFpJMVZ2WTJIRVpUN2VMTlNVcjBSMGxPZUtQRGtfUTljWUk5aUs4RDRpRnlkalktS1RXSlB3ZDItVDFrVTRYSWZJNmxuYURYbEZlZmd1Znl0VGRISGU3RmFhR0phUVlIQ1FDcTUtdHRjVGg5NEJQSWhicWxK?oc=5)
+
+2026-12-13
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXpPUlRSOVFMLXhjaGJBMlQ4dHdhdTRqUFpJMVZ2WTJIRVpUN2VMTlNVcjBSMGxPZUtQRGtfUTljWUk5aUs4RDRpRnlkalktS1RXSlB3ZDItVDFrVTRYSWZJNmxuYURYbEZlZmd1Znl0VGRISGU3RmFhR0phUVlIQ1FDcTUtdHRjVGg5NEJQSWhicWxK?oc=5)
+
+---
+
+### [Investigational Pill Shows Activity in FGFR3-Altered Bladder Cancer - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxObTNaRGJTRFBSeGlBV1liSkpOMXNHQlNJRS1peVNINmF0V21vLU84Z1M0OHFNSkNLM3pZQzRtUEltZmlpTnc1aUprVExGbWwtSnc0aUFmMGJuMGM3Y1B3WkVFYzJCT3RTWGlEeHd5dThIVnRpX3hWMDcxbzdycnhaNXJPYzZ6cVJPRkg5OTYzU0lRd3pvUUd4bUVOV2RrY1RrQ1EwQ0dDS2pWOHVBOFZwUDlPQW9zWWJoa3E3dmNrNDZLNXNoMmtKOXUyQQ?oc=5)
+
+2026-12-12
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxObTNaRGJTRFBSeGlBV1liSkpOMXNHQlNJRS1peVNINmF0V21vLU84Z1M0OHFNSkNLM3pZQzRtUEltZmlpTnc1aUprVExGbWwtSnc0aUFmMGJuMGM3Y1B3WkVFYzJCT3RTWGlEeHd5dThIVnRpX3hWMDcxbzdycnhaNXJPYzZ6cVJPRkg5OTYzU0lRd3pvUUd4bUVOV2RrY1RrQ1EwQ0dDS2pWOHVBOFZwUDlPQW9zWWJoa3E3dmNrNDZLNXNoMmtKOXUyQQ?oc=5)
+
+---
 
 ### [Metastatic Seeding Patterns and Tumor Evolution from the Bladder Cancer Rapid Autopsy Program - Andrew Hsieh](https://news.google.com/rss/articles/CBMilAJBVV95cUxOejd3MUJoUW9hbHBJQzRXX2w1WFVBTmJfNGRJRlVHOTRFLVpmTlNoOFdRUnZYRnEyazdoVzlYRVJqbDNQYjdwYlpDMXRTTDdvOTY0LWVTR0NRVTdweUpxQ3I0SXJwci1XLUZSZTNqUDhUZlB4T1pxTFZ5VmJKOEtSYk5NeGtrbWtKR1E5QkVEamVDdERSekFwekpwVGllcjhnR0NPM0tzNmtFMjJscjhzMHdCRUNVa2VqOWFyWXdacmRRQ2NVbHNMdHhJYlZtSk5uX2NzanNHOFVIRDdEeEhOTHc2bWhUbnlfZWxaTGY5aTdubVZzbUxyQURKNVd2TWYxOC1iZGMyNDJzQVZXZUtObVJHaEg?oc=5)
 
 2026-12-10
 
 Source: [UroToday](https://news.google.com/rss/articles/CBMilAJBVV95cUxOejd3MUJoUW9hbHBJQzRXX2w1WFVBTmJfNGRJRlVHOTRFLVpmTlNoOFdRUnZYRnEyazdoVzlYRVJqbDNQYjdwYlpDMXRTTDdvOTY0LWVTR0NRVTdweUpxQ3I0SXJwci1XLUZSZTNqUDhUZlB4T1pxTFZ5VmJKOEtSYk5NeGtrbWtKR1E5QkVEamVDdERSekFwekpwVGllcjhnR0NPM0tzNmtFMjJscjhzMHdCRUNVa2VqOWFyWXdacmRRQ2NVbHNMdHhJYlZtSk5uX2NzanNHOFVIRDdEeEhOTHc2bWhUbnlfZWxaTGY5aTdubVZzbUxyQURKNVd2TWYxOC1iZGMyNDJzQVZXZUtObVJHaEg?oc=5)
+
+---
+
+### [Why bladder cancer treatment is an iterative conversation - Urology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXV5NXRkWkZEdzRtN0o3Yy1IWVpTZnE4ZkthaUV1R1NBMFBPUUU0eE9lekhyMzE1UnhGc2xqRU1QOEZmWHR5eDEtV3VZaXdaN2xCSHFlZTFibGxZNG1Pb195b3Z4b3B5bFdjR3RVWVpOTnhjanRWMzZ5bVZrSkNRZUF2Um5SUXlEMWV5MVBheC1MV0h3bmFSMQ?oc=5)
+
+2026-12-09
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXV5NXRkWkZEdzRtN0o3Yy1IWVpTZnE4ZkthaUV1R1NBMFBPUUU0eE9lekhyMzE1UnhGc2xqRU1QOEZmWHR5eDEtV3VZaXdaN2xCSHFlZTFibGxZNG1Pb195b3Z4b3B5bFdjR3RVWVpOTnhjanRWMzZ5bVZrSkNRZUF2Um5SUXlEMWV5MVBheC1MV0h3bmFSMQ?oc=5)
 
 ---
 
@@ -190,14 +286,6 @@ Source: [Il Mattino](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGF3YV
 2026-12-03
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHd5MngzN0tydF9SekRDVFZ2dGlEb09RNF8tVGctT2pWRnYtczZwcXVvNUxGN3BGd0NJX0hXRGcxYTRYMnRYVURRLWpmdEMtejhtNG14NTdRUnU1Y1U3ZzB1ZVp6NlNUMEM5ekljMmF1dHJyWDBPRXpzVi1QbGFVUlVoSHpvbXMyNDNxWDQzZFpSTkNXRDNVQ1NQYTRlR3ZVVnYw?oc=5)
-
----
-
-### [Bladder cancer is rising in young women. Here are signs to look out for - The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbEVuNDNGOV96SmIxYmJ4LUw5andRR3k2emhxMDY3ZTNBVmd0NTA5Vms4R0UxZDZ0SEtROEJUWm53ejAyTmRFcy1JVkNMS19IVWRDVlBrSTBjX1BWSEgyQWg3NHNxaFN0Uno4TFRhNTdIakgxQ3VnVWdkSldyTm9teThzemtNSUZXTXE5VmI3WElyRTlwZVJjTnNvTEVoUmRXMDg1cTl4NnI?oc=5)
-
-2026-11-15
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbEVuNDNGOV96SmIxYmJ4LUw5andRR3k2emhxMDY3ZTNBVmd0NTA5Vms4R0UxZDZ0SEtROEJUWm53ejAyTmRFcy1JVkNMS19IVWRDVlBrSTBjX1BWSEgyQWg3NHNxaFN0Uno4TFRhNTdIakgxQ3VnVWdkSldyTm9teThzemtNSUZXTXE5VmI3WElyRTlwZVJjTnNvTEVoUmRXMDg1cTl4NnI?oc=5)
 
 ---
 

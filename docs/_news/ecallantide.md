@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ecallantide. 5 predicted indications."
 permalink: /news/ecallantide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Ecallantide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Ecallantide?">
-<strong>Ecallantide</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Ecallantide</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ecallantide with the latest 
 <p><a href="{{ '/drugs/ecallantide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Pancreatitis Scan Revealed Cysts in 3 Organs and a Rare Fluid-Filled Adrenal Tumor](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVJOenFtdXQwQ1MwYXJvX3BPaWlYTDlqc1FoanhBbDd3ekZyY29ZNHJFa1hHX0E1Mm41aVhjNXBiM19VaWFIbTRtWFdMRmxKai1HR0xMcVJwSnBaYktCd29ad3VJR0RlYUZhcnlidS1CTFNhZWdJak92QmlUUFkyRVk5UzV4OG1XQ0hYLU52RHB4d1BYVEpjOUtHTF9nUndFbG5YcTJhT28wUF8z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVJOenFtdXQwQ1MwYXJvX3BPaWlYTDlqc1FoanhBbDd3ekZyY29ZNHJFa1hHX0E1Mm41aVhjNXBiM19VaWFIbTRtWFdMRmxKai1HR0xMcVJwSnBaYktCd29ad3VJR0RlYUZhcnlidS1CTFNhZWdJak92QmlUUFkyRVk5UzV4OG1XQ0hYLU52RHB4d1BYVEpjOUtHTF9nUndFbG5YcTJhT28wUF8z?oc=5)
+
+---
 
 ### [Study Combines Genetic and Protein Data to Refine Pancreatitis Risk](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWExiWGJGbWdaTmFSdmVUYkVmMWI1NFNaLXJld1ZLOTZEUmRfNEJPMFdqc0RvTG1VTjNJdUtwU3lzOWY4bDFPU1VmbUtjZ2laR05XelhSazRCb0dickM0QzJCdDR1d3JMbHFPSzZEaFlnSUozLThqMm92V3lHSS1IeXNZd0tMWFZTWjVqNW9VYjFTbDloM0N3?oc=5)
 
@@ -66,6 +76,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSG
 <span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYlE1VVE0bmxVeGNmU1JOeXJSWXhWRU1WcTlzQktsUmRRUGNFWXpHdDJobTA5SU94X3FCSGdlTlVKQVp2WVU3czNacDd0ZTJwUFhoMjktbDl4YVVpYy1ldmc3bWpCNWc2TElwM0xjSFhqaDEzSzlZa2FZdFlvY1ZTdlVUWktVM2U5YnNrM0ZvbXBoYU5Mc3dfSlpBLVNPdnR4RVpJZDRUV2VqeW9acVpoaVpMZHBQQ3NvQjNOV0hn?oc=5)
+
+---
+
+### [Arterial Aneurysms Formed Within Seven Days During Severe Pancreatitis Treatment](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlpuTUlEWnZiQVhRRnNkdV83MGlYS3ROeFJRVUpQcV9TbmhXeElRemdPaVBPaE9rS0VkaXptY092SW0xMHBEV2lNZlZucjE1X280WnFna1VWTGV0N1lOYktlQ0N4V05vbkoyalBWeV82Ym1sM3QzcktfX09HMUxRa3ItaU5JbWZjZGp0MGlyblJTT3V4bUtSaFNQYWxjcUVFY0NBY1Q0MS0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQlpuTUlEWnZiQVhRRnNkdV83MGlYS3ROeFJRVUpQcV9TbmhXeElRemdPaVBPaE9rS0VkaXptY092SW0xMHBEV2lNZlZucjE1X280WnFna1VWTGV0N1lOYktlQ0N4V05vbkoyalBWeV82Ym1sM3QzcktfX09HMUxRa3ItaU5JbWZjZGp0MGlyblJTT3V4bUtSaFNQYWxjcUVFY0NBY1Q0MS0?oc=5)
 
 ---
 

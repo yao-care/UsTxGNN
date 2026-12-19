@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Belimumab. 6 predicted indications."
 permalink: /news/belimumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Belimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Belimumab?">
-<strong>Belimumab</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Belimumab</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Belimumab with the latest he
 <p><a href="{{ '/drugs/belimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Persistent flank pain led to a 14-year-old girl being diagnosed with a dangerous lupus complication.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
+
+---
+
+### [With abdominal pain and generalized edema, a young girl was diagnosed with renal vein thrombosis due to lupus.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPamJMVjB0T1dYV29SUnJ6cU1OSmFRNGJGT3lycF8ySGZHODloN1JYcGhUYU8yNzYxRFBEd1BzWElFUlR6UEZldlktVlNkTndaZXh1MHdQLUV1aXN1YTdUa0VtenpaejlsbThfRUZ2MXJBNjNJeE84d01kZ3NFVTFkRnhWV2NfR0NUNFJjRk9sazFqMk1mMmZtYnpNeHQ4VGZwNlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPamJMVjB0T1dYV29SUnJ6cU1OSmFRNGJGT3lycF8ySGZHODloN1JYcGhUYU8yNzYxRFBEd1BzWElFUlR6UEZldlktVlNkTndaZXh1MHdQLUV1aXN1YTdUa0VtenpaejlsbThfRUZ2MXJBNjNJeE84d01kZ3NFVTFkRnhWV2NfR0NUNFJjRk9sazFqMk1mMmZtYnpNeHQ4VGZwNlE?oc=5)
+
+---
 
 ### [Alumis files envudeucitinib NDA in psoriasis but cuts one-third of staff after lupus miss](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0lUSFlyY0t6NnVyVkJZcDRPYk1TcDIwSmREZUhwazNhM0ZLenZFUkIzY2x1MXhSZlBiZW5LQTNBSDJ1TGNVVW1aV2tzYU9YMXFsUjJTajhMX0VwOElKTlVaSUVaNklmU2c5ZTNsaE5lSFBCcU1JRmZDWXVnc0RFRGpnTnk?oc=5)
 
@@ -127,16 +147,6 @@ Source: [Mugglehead Investment Magazine](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “lupus” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVZFRDdEemFsT0lXTzVpaGZCaDlpcjBQcU1MZEQxcDVmWWFvQ3lLVE96NlZjeTNKT1V6RENQWGdwcm1mMEVLeHhhRzFVT3hYV1Ayek13TE9LN3ktSTBsc1lqRy1KNk5Ya0VmcUhvTUJ2WF9NeVpSQ3dxZDBWRjd1X1dvcko?oc=5)
-
----
-
-### [Woman With 3 Autoimmune Diseases Entered Remission After Immune 'Reset'](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGJ0bTVvd0F5eTRoWWNJODhSMEJCMWlSZWZ5ckVSYkpPLTZNOHZIM2VTWjVHdGEwaWNRbGVuQkowaXRJbmxGSWJNMEtneGpZVEdfX0oySWtCSlhvMGVOSHFXRWUtcUpWTk1mY0JHbTROT0lLck4wSjJ5N1JNQVV4LVdnY0JZR2pKRFFwWkl4Tl95Sk14SnBzN1g1LUZIS2pVazZRX3NB?oc=5)
-
-2026-11-18 <span class="news-indication-tag">lupus</span>
-
-<span class="news-basis">Link: “lupus” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGJ0bTVvd0F5eTRoWWNJODhSMEJCMWlSZWZ5ckVSYkpPLTZNOHZIM2VTWjVHdGEwaWNRbGVuQkowaXRJbmxGSWJNMEtneGpZVEdfX0oySWtCSlhvMGVOSHFXRWUtcUpWTk1mY0JHbTROT0lLck4wSjJ5N1JNQVV4LVdnY0JZR2pKRFFwWkl4Tl95Sk14SnBzN1g1LUZIS2pVazZRX3NB?oc=5)
 
 ---
 

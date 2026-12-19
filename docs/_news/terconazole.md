@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Terconazole. 8 predicted indications."
 permalink: /news/terconazole/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Terconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Terconazole?">
-<strong>Terconazole</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Terconazole</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Terconazole with the latest 
 <li>postmenopausal atrophic vaginitis</li>
 <li class="indication-matched">herpetic vulvovaginitis<span class="indication-tag">📰 genital herpes</span></li>
 <li>ulceration of vulva</li>
-<li>vulvar neoplasm</li>
+<li class="indication-matched">vulvar neoplasm<span class="indication-tag">📰 vulvar cancer</span></li>
 <li>vaginal discharge</li>
 <li>bacterial vaginosis</li>
 </ul></li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Terconazole with the latest 
 <p><a href="{{ '/drugs/terconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Persistent Vulvar Sore Diagnosed as Vulvar Cancer, Later Linked to Anal Cancer in Woman in Her 30s](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vulvar cancer</span>
+
+<span class="news-basis">Link: “vulvar cancer” → predicted indication “vulvar neoplasm” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkpxNm1MRlNzT29WWjQ5RGF2ZXlRMjl4VlVROURmX0xwSm4wMFdJQ2VqVXdzd01fQUQyaERsdkMtakR3d3h4QjVhNE9Ha3hsVElGeElaYU1tWG1mV20xcGQtZ1VmTmhPRXdIZ1pnWjRoM0czTWFMZzVPY2R2eGVZT0E4YlpTR2VsRmc?oc=5)
+
+---
 
 ### [The Genital Herpes Market is Projected to Expand Rapidly, Reaching $3.15 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXVvcENqYVNxX0lILW9SSDQxSkVzUkRSNjFWUFo2UWtFeEkycTVPM2x2MUVQLWhMb3ZfTHpkbU9OdDdXQXdVNzZLa2xINXprTF9BZmMxRVJ4WEVXVHJNSWl1eXc1SEZ1VVk3QnJVUF9LX2Y1MGFRY0pmeU40Sl8xVzlObllzX1BPYW9aZzZzb2p1ZGZGSkcxWkVHZzViWkFlSm44M1BGWUUxc0k5Uk1CSEx4cXJ2N1JCcGIxRjhETmlZV29EeC1J?oc=5)
 

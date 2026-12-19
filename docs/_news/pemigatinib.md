@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pemigatinib. 9 predicted indications."
 permalink: /news/pemigatinib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Pemigatinib News

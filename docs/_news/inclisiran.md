@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Inclisiran. 9 predicted indications."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Inclisiran News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Inclisiran?">
-<strong>Inclisiran</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Inclisiran</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Inclisiran with the latest h
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [FAERS Reports Show Early Inclisiran Adverse Event Reporting Pattern](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3VtWTRmMnA0SW5fbU5wbmM5QUhyd1IxTUZTRE95U3pJN0lSNEFQek1QSzZFWG1fLUdFdDREamo5RUh1SlZQRGx3cXd0cEQ1YlQ5amsxd3A1a2NkQ2E1Z2gxa0ktNlBXZ2NDbHVEVEw0dVY0NV8tZGlXbmZUMGQzdnV2eTZDTmx6Vm5GU2xSRE12aUZRTnZJ?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Inclisiran</span>
+
+<span class="news-basis">Link: “inclisiran” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxON3VtWTRmMnA0SW5fbU5wbmM5QUhyd1IxTUZTRE95U3pJN0lSNEFQek1QSzZFWG1fLUdFdDREamo5RUh1SlZQRGx3cXd0cEQ1YlQ5amsxd3A1a2NkQ2E1Z2gxa0ktNlBXZ2NDbHVEVEw0dVY0NV8tZGlXbmZUMGQzdnV2eTZDTmx6Vm5GU2xSRE12aUZRTnZJ?oc=5)
+
+---
 
 ### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
 

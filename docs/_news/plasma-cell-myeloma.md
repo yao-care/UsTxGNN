@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "myeloma (plasma cell myeloma) News"
+title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 25 articles, 4 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 30 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
-# myeloma (plasma cell myeloma) News
+# multiple myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>30 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “myeloma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “multiple myeloma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,23 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (25)
+## Related News (30)
+
+### [Low-Dose DOACs Improve VTE Prevention Vs Aspirin in Multiple Myeloma Group](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+2026-12-16
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+---
+
+### [EMBARGOED: Sylvester researchers chart new direction for smoldering myeloma treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+2026-12-15
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+---
 
 ### [At ASH, Myeloma Trials Test Whether MRD Gains Translate Into Lasting Benefit - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2Z5cGN5RDJGeGJjcUtOeTh0NFhxa2hoTWQ2V1FRSHRielptVlI5S3ZBVExRYWk2QThvMHc0bm42Z0VCYWQ2NnJCMU8xQl9TV2hUeXpxeXRhSG9hSkg1MUl4UFVWbGtYTklOUjJocE05SnIzeTd0Y1lnZXhKdjJJOG5rZFlsVVJFYWlDWVRyN2xNNG1BQzR4TS1RZ1VNZ1dIeHlZ?oc=5)
 
@@ -58,11 +74,35 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPc
 
 ---
 
+### [Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial - Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
+
+2026-12-12
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5)
+
+---
+
 ### [AQUILA Final Analysis: Daratumumab Improves Overall Survival in High-Risk Smoldering Multiple Myeloma](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5)
 
 2026-12-12
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5)
+
+---
+
+### [Myeloma researchers are grappling with a word that once felt unreachable: cure](https://news.google.com/rss/articles/CBMingFBVV95cUxQUXR0aUtaR2RfTk9Bamxjb19kQVBUVDRhamtZR21XdFEtQXc2b1dpY1pvMnptenlhV3VBLU43TXpzLW41S0ktSDAwNmwzc2YyY2oxWXdrMUZVUEViRTV4RUlHZ3pGS2xaZzB6QVhUalJlOW95T19hM3JrRDNxYXdlZTYzRWNlZTJLWWMwaEphcUV6bkxoN19IU3pOWFFndw?oc=5)
+
+2026-12-12
+
+Source: [STAT](https://news.google.com/rss/articles/CBMingFBVV95cUxQUXR0aUtaR2RfTk9Bamxjb19kQVBUVDRhamtZR21XdFEtQXc2b1dpY1pvMnptenlhV3VBLU43TXpzLW41S0ktSDAwNmwzc2YyY2oxWXdrMUZVUEViRTV4RUlHZ3pGS2xaZzB6QVhUalJlOW95T19hM3JrRDNxYXdlZTYzRWNlZTJLWWMwaEphcUV6bkxoN19IU3pOWFFndw?oc=5)
+
+---
+
+### [DVRd Improves PFS in Transplant-Ineligible Multiple Myeloma - Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
+
+2026-12-12
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMingFBVV95cUxOcHpzbVgxVEt2dFJDVndEUVdxaEp5MHEyWDVPZEZGNVp0dmdnVnRUcmx4V2NaY3hheFh6NEx3MmZnNVdHUVVKVGs4czdBN2VaSkpwbmFtMHhSR05MWEFNZVVzOGVrVjZrQ3pZV3RteXFyY2tLYTV0V0dSaHRpM2lxWUlRS21BZWxubXR6QmxhVFhua3FMXzNwcFJ0cEQtdw?oc=5)
 
 ---
 

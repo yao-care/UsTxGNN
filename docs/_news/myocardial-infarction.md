@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 21 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 28 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (21)
+## Related News (28)
+
+### [How to deal with depression after a heart attack or stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
+
+2026-12-17
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
+
+---
+
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
+
+2026-12-17
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
+
+---
+
+### [Flu Increases Heart Attack Risk by Six Times, Say Cardiologists](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHJQN2dVM1Z3Q3A3X09KcWpYRkRJZElEdi1COThrQ0dzaFZ3cVRseHNCazNGVm5IdGRZYjZfRmpKdEI1WE9lSFBDaGxxZktfWnA5OXNyYWloSnVueVNmZ0pUSkNFU2NPQkRIUElWRUcwd05zRFgwVEpHYmQxT3NURQ?oc=5)
+
+2026-12-15
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHJQN2dVM1Z3Q3A3X09KcWpYRkRJZElEdi1COThrQ0dzaFZ3cVRseHNCazNGVm5IdGRZYjZfRmpKdEI1WE9lSFBDaGxxZktfWnA5OXNyYWloSnVueVNmZ0pUSkNFU2NPQkRIUElWRUcwd05zRFgwVEpHYmQxT3NURQ?oc=5)
+
+---
+
+### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+2026-12-15
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+---
+
+### [Needing Extra Pillows at Night? It Could Signal Heart Failure, Say Cardiologists](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
+
+2026-12-14
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
+
+---
+
+### [Negative U Wave as a Concealed Marker of Acute Coronary Syndrome Requiring Coronary Artery Bypass Grafting](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3BmbkdZSEx6ZzFSZGcxNEtuM2ZsUWdQUWQwcDhBWjZoNHFTM1dhdFJVVjN5Y2hKSXh2OHNCR0tDZ1V6eEpMMmk0VUwyOU1SeFFsRFRRUkpDc0NNNmdDbkZGWGR5dV9kQWFXU3pXaVNJNXFDSFZBN25yQmltenhvUzdGdGl4TDZxYVNuTVVQaHBDSGIxTWVBcjR2ZXRma1dya2VLQ3QwZkU2R2lkQS1ZSm5ZN1NrZmtVNWpZaGZvcW1ZUmFWMzc3Q25jcTZIY1p3ZmdSaXVYSFZRdlhwdHc?oc=5)
+
+2026-12-13
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3BmbkdZSEx6ZzFSZGcxNEtuM2ZsUWdQUWQwcDhBWjZoNHFTM1dhdFJVVjN5Y2hKSXh2OHNCR0tDZ1V6eEpMMmk0VUwyOU1SeFFsRFRRUkpDc0NNNmdDbkZGWGR5dV9kQWFXU3pXaVNJNXFDSFZBN25yQmltenhvUzdGdGl4TDZxYVNuTVVQaHBDSGIxTWVBcjR2ZXRma1dya2VLQ3QwZkU2R2lkQS1ZSm5ZN1NrZmtVNWpZaGZvcW1ZUmFWMzc3Q25jcTZIY1p3ZmdSaXVYSFZRdlhwdHc?oc=5)
+
+---
+
+### [Exposure to Nighttime Light Increases Heart Attack and Stroke Risks, Study Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
+
+2026-12-12
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
+
+---
 
 ### [What Happens to Your Body When You Eat Avocado Toast Every Day, According to Dietitians - Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
 
@@ -45,6 +101,14 @@ Source: [Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YV
 2026-12-11
 
 Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
+
+---
+
+### [An Apple Watch detected heart attack ECG changes in a hospital study—but a normal reading still cannot rule out a heart attack - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSEJFQ1g3WWU2eGl6RUFPYnRtNHEtRkd4RFRXelFqVml3MFRLWHBvNXRsVWp3cTBkbjU1b0w0a2dqX2JVTV9XR0c3OTkzY1lnVDhoR3pvSDdwYkM0STBKSG1GN3JkU1VTeWhEbGI3WTVWV19XLU80bmVJRTZvcVBlVEdTTDFJa3p1?oc=5)
+
+2026-12-10
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSEJFQ1g3WWU2eGl6RUFPYnRtNHEtRkd4RFRXelFqVml3MFRLWHBvNXRsVWp3cTBkbjU1b0w0a2dqX2JVTV9XR0c3OTkzY1lnVDhoR3pvSDdwYkM0STBKSG1GN3JkU1VTeWhEbGI3WTVWV19XLU80bmVJRTZvcVBlVEdTTDFJa3p1?oc=5)
 
 ---
 
@@ -189,14 +253,6 @@ Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtZ2dnbE1yVVlJ
 2026-11-23
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVlFX3NzblpxOERDY3BHQVpoY3N6S3g3anc2dmV4aGphQm1oek9wMEZYaTEwcUhaOE5ILUpHbEw1TFBrSUJKQURuME1zcTBkX3Q3aGM0YTlOeFVjNGlmUlZTWF9PRzdPR0tSMVJTcXdUTmZOdjhCMWJ4ZGViMjROakczWW02SXN0OUhxdkhOX2tobk0yZXgxQVo5RVEtRlpodndF?oc=5)
-
----
-
-### [I’m a doctor and I take statins. There’s just one reason I may stop - The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJNa2tlbDZlTkROMDltTVAxbGVOc3pUUk5VRk8wMHdFMVAyYS1mY1hMd3ZIeVRWOWFuZDBEYXlkT3JTdVBCZ0dBc3NpM3pCRDJxbXRXM3RoN3hNMlI0MDJ1LVlKS0J3QmZmX0tsdGlURldObmkzS1p4LXJoTkRDaTBWRWJYVWV5UDZLRFZmaDRqc0RoOFEwR2x2akpkM2ViYQ?oc=5)
-
-2026-11-16
-
-Source: [The Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkpRNWJNa2tlbDZlTkROMDltTVAxbGVOc3pUUk5VRk8wMHdFMVAyYS1mY1hMd3ZIeVRWOWFuZDBEYXlkT3JTdVBCZ0dBc3NpM3pCRDJxbXRXM3RoN3hNMlI0MDJ1LVlKS0J3QmZmX0tsdGlURldObmkzS1p4LXJoTkRDaTBWRWJYVWV5UDZLRFZmaDRqc0RoOFEwR2x2akpkM2ViYQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bexarotene. 2 predicted indications."
 permalink: /news/bexarotene/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Bexarotene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Bexarotene?">
-<strong>Bexarotene</strong> currently has <strong>19 news articles</strong>, with 2 predicted indications.
+<strong>Bexarotene</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,127 @@ This page combines the AI-predicted indications for Bexarotene with the latest h
 <p><a href="{{ '/drugs/bexarotene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (31)
+
+### [High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
+
+---
+
+### [MYC/BCL6 Linked to More CNS Relapse in High-Grade B-Cell Lymphoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0dSZ0NpcjU1REhBNWoxYlZVa1p2RklUZHJkX3VxSTRlVWpFWjhsaE1wTHBERzV4OFNhZ0NLUXhQb3N6dEtsU3dvd3ZCdVVrRDlxUVROejRlVGlkS2VJQzhQTng5NHd3VGthX2JjMWh3Q3ZtaFZyUENpUUJ1YmM1RW00ZlVudTB1d0dWaXdUaENhWTJqdlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0dSZ0NpcjU1REhBNWoxYlZVa1p2RklUZHJkX3VxSTRlVWpFWjhsaE1wTHBERzV4OFNhZ0NLUXhQb3N6dEtsU3dvd3ZCdVVrRDlxUVROejRlVGlkS2VJQzhQTng5NHd3VGthX2JjMWh3Q3ZtaFZyUENpUUJ1YmM1RW00ZlVudTB1d0dWaXdUaENhWTJqdlE?oc=5)
+
+---
+
+### [ASH 2026 | Key highlights in lymphoma - Lymphoma Hub](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekxOcUVMeWc2SEVTcE5JUURFakZNY09nZDh2UnlHbUxkODZaY254WHhMbWJJT1BwVmxJbjhZRDZuajdsUm45SzFEMm9CY0lSUW8zYXFVdlp4WkJjYlhQajVXZVptSW8yYXpQVjU1OVFyNzU1c05sMTI2OUNLOEh6TnloMHZqQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMihgFBVV95cUxPekxOcUVMeWc2SEVTcE5JUURFakZNY09nZDh2UnlHbUxkODZaY254WHhMbWJJT1BwVmxJbjhZRDZuajdsUm45SzFEMm9CY0lSUW8zYXFVdlp4WkJjYlhQajVXZVptSW8yYXpQVjU1OVFyNzU1c05sMTI2OUNLOEh6TnloMHZqQQ?oc=5)
+
+---
+
+### [Mosunetuzumab-Lenalidomide Boosts Follicular Lymphoma PFS](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
+
+---
+
+### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [thenational.co.za](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+---
+
+### [Khloé Kardashian’s Good American Plans to Appeal $9 Million Verdict Over Firing an Employee with Lymphoma - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRENQUndNOG5jdE1FcGVKRmVMU1pPYml6WTg2RzB1QkV3aWNITXc5QlhOZlh5dHFVQ0VnUElQNXRtVEdHQUZKVDNGeWFOeXFWYnk4SG52RWNGdVUwektPRHdTT1EwakFiQnY3RUEtdlNGLWdEM2QxQ0FGZFdVRmswR3VBblE2aVUyTzU3SV9LNmR0cXBiY0Q0WGl5OENic2NYRmE4TnBoT3owU1RfRmVzZjRuZUpST1psZnYyTGw2WkF3VFl2TXlSa3BRakFrZURrLTBQWlRKQVVuUVRobWVaNkdGaWt2V043RUgteFFDVkN2cEpxOXVKSTNuUWM3Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRENQUndNOG5jdE1FcGVKRmVMU1pPYml6WTg2RzB1QkV3aWNITXc5QlhOZlh5dHFVQ0VnUElQNXRtVEdHQUZKVDNGeWFOeXFWYnk4SG52RWNGdVUwektPRHdTT1EwakFiQnY3RUEtdlNGLWdEM2QxQ0FGZFdVRmswR3VBblE2aVUyTzU3SV9LNmR0cXBiY0Q0WGl5OENic2NYRmE4TnBoT3owU1RfRmVzZjRuZUpST1psZnYyTGw2WkF3VFl2TXlSa3BRakFrZURrLTBQWlRKQVVuUVRobWVaNkdGaWt2V043RUgteFFDVkN2cEpxOXVKSTNuUWM3Zw?oc=5)
+
+---
+
+### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
+
+---
+
+### [ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+---
+
+### [Iksuda Reports Strong IKS03 Lymphoma Results](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEM2WE9TeFpReUNlOVlBa3hGS2xIWTdDUEk5Q2RhUzJCSHdEQlAtZU81MXFYNWhvS1kxejloRFJMWWJjRzRfTE9BcXEyUmQwb2VfY1pXVkNjOERRb3JEblpZWWxPbWJfQ0YzQXpJRlE1ZEpq?oc=5)
+
+---
+
+### [ZYNLONTA Regimen Shows Durable Lymphoma Responses in Phase 1B](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFNNdGNXLXV3ZHo2X2wwRzhqUGxOTkpNc1NEUUdwMGZtRl9INzFwcVI5elR6WUFnMTB2V2RSbUVId05iYTFKRURNY1d5Y3dnNE1OSDdqVFNFcHJYclFyZk05WFQ5YTdET1lHYmFybFVXWncwYmE0dGU5aGxKclYtdjE0Q1ZpTHViYzdEczdNOEJZdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFNNdGNXLXV3ZHo2X2wwRzhqUGxOTkpNc1NEUUdwMGZtRl9INzFwcVI5elR6WUFnMTB2V2RSbUVId05iYTFKRURNY1d5Y3dnNE1OSDdqVFNFcHJYclFyZk05WFQ5YTdET1lHYmFybFVXWncwYmE0dGU5aGxKclYtdjE0Q1ZpTHViYzdEczdNOEJZdw?oc=5)
+
+---
+
+### [CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition - The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQNXhTcU1Pb2FreVpFZFQ5TVd4d0NSaFVxSmRpOU0wbGozYk5XSS0ycC1MVFFrcFBlbW51ZzJ3WEtBd1pkeVdJYnFtZXVLa08yVlRXdmV1WjdBTHAxbzBqYzJQeDNUVmZfTEVjaHdKVDBpdF9sU2U3R3U4dHQ1VEg1Y2RiSkNIZ1pqX0d6TENLT3U4WDIzVnZfN21iMkhzczNOM08yTklDeUFEQk03bEpSVmNVMUtGc0ROdGVXRDVxNmlxWlF6enAwUmp3UDMzZEZpZ2trbkg5b2ZGVktZZHRnaWllVDdjSW50bmZPMm41LTNTSll4WkFtcXpDNlYtNnF1UHdHNUkyb2FMVm1UMzVFZ08wc1g3anBXWTRibjdGVkpPUEViSTF2a1dSajA5amR1elcwUVUwQ2p2andfQXB1S3c4SzcxZ0EwWGJwVFRTRnJ3R1RBVXFPeE5VczdfLWpwR005ZWVTeEd2R0ZtQ0VJc2M3WGx3VFBoYVkyd0dEenotSkoxY0Q0dzBYSFgyZ9IBkwNBVV95cUxPVk1xN3dPX3BING5JTWtpV2VNVlFuSlp2YVREa0tKWmhRU25PSEtfR3dKNXRNWkgyNnMwRnZtdWQ1ZU5hbDBNeEtwTEczMkJBZ1N6VHhYSTNVZEVSUzZ4cGUyVDlQNmVpN0RRajZXUDNNTEJuTjJRODRGRnQ2cHhoZzBjRWQwTW1ZTWhwclQybmlLQVBrS19RX3FVZFRmbWhFeHlJNHhpRlJCTnJoX0xrTmRIcm9IclNzVm10MklDQ05scWVPb0U3SExGMEtwZzNiUTltZmFpVi03dnNpQXM5MEowTVN5a1pFWFJXaVpJSUFkaXZFTWdhajh4ZHhQRWZpZUEzcXZ5V2NScUlDczJ3MERVTFZlMDJlYk8xYVdIcUlNVzRaRHdlZlFiNV9nY3FqMmMyUWd3eDUzQTVvTWZPYmlIM3huWUlOSkJXbk93cUI2dHVVN3FZS2t0Q0tfa2Iyb1hkM29YdVd5TE1PdXd3V0ZPTlViMzZCUFlsTUZKN1ZrRURleGN3cl9hT1JuS0JXQnF3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQNXhTcU1Pb2FreVpFZFQ5TVd4d0NSaFVxSmRpOU0wbGozYk5XSS0ycC1MVFFrcFBlbW51ZzJ3WEtBd1pkeVdJYnFtZXVLa08yVlRXdmV1WjdBTHAxbzBqYzJQeDNUVmZfTEVjaHdKVDBpdF9sU2U3R3U4dHQ1VEg1Y2RiSkNIZ1pqX0d6TENLT3U4WDIzVnZfN21iMkhzczNOM08yTklDeUFEQk03bEpSVmNVMUtGc0ROdGVXRDVxNmlxWlF6enAwUmp3UDMzZEZpZ2trbkg5b2ZGVktZZHRnaWllVDdjSW50bmZPMm41LTNTSll4WkFtcXpDNlYtNnF1UHdHNUkyb2FMVm1UMzVFZ08wc1g3anBXWTRibjdGVkpPUEViSTF2a1dSajA5amR1elcwUVUwQ2p2andfQXB1S3c4SzcxZ0EwWGJwVFRTRnJ3R1RBVXFPeE5VczdfLWpwR005ZWVTeEd2R0ZtQ0VJc2M3WGx3VFBoYVkyd0dEenotSkoxY0Q0dzBYSFgyZ9IBkwNBVV95cUxPVk1xN3dPX3BING5JTWtpV2VNVlFuSlp2YVREa0tKWmhRU25PSEtfR3dKNXRNWkgyNnMwRnZtdWQ1ZU5hbDBNeEtwTEczMkJBZ1N6VHhYSTNVZEVSUzZ4cGUyVDlQNmVpN0RRajZXUDNNTEJuTjJRODRGRnQ2cHhoZzBjRWQwTW1ZTWhwclQybmlLQVBrS19RX3FVZFRmbWhFeHlJNHhpRlJCTnJoX0xrTmRIcm9IclNzVm10MklDQ05scWVPb0U3SExGMEtwZzNiUTltZmFpVi03dnNpQXM5MEowTVN5a1pFWFJXaVpJSUFkaXZFTWdhajh4ZHhQRWZpZUEzcXZ5V2NScUlDczJ3MERVTFZlMDJlYk8xYVdIcUlNVzRaRHdlZlFiNV9nY3FqMmMyUWd3eDUzQTVvTWZPYmlIM3huWUlOSkJXbk93cUI2dHVVN3FZS2t0Q0tfa2Iyb1hkM29YdVd5TE1PdXd3V0ZPTlViMzZCUFlsTUZKN1ZrRURleGN3cl9hT1JuS0JXQnF3?oc=5)
+
+---
 
 ### [Top 3 T-Cell–Redirecting Therapy Poster Takeaways in Lymphoma From ASH 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa01ELTJHNUpjRUI2U21ZY21xTEFPeGJIR09XS2MtbjExZ01SakZkaGVsVmlQb1gyQ0I2NnBFb1ppV2dkMGJ1eDhQQ0xqSTgzUlMta1NDNXdDUDE1ZFloZ1ppS25ZV290SkdQS0JBOXBzRjRLYWRMWTdjM3pfNk5VcDc5TFNQaDVyTDh3SUNyQnB2V2k0TEVIR2lxUEFSUE9NSzJtYW5VVXhaQ255M3c4?oc=5)
 

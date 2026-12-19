@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aztreonam. 10 predicted indications."
 permalink: /news/aztreonam/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Aztreonam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <li>hyperamylasemia</li>
 <li>congenital analbuminemia</li>
 <li>Ureaplasma urethritis</li>
-<li>gonococcal urethritis</li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhea</span></li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
 <li>epiglottitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [China’s Gonorrhea Rates Fell, but Provincial Clusters Persisted](https://news.google.com/rss/articles/CBMijwFBVV95cUxOakg1aFZJSzNWbHR3cXVVbVh3aWlUWVZtekpIVWRkWVA3MVpmOHJHSjdvQ3lTLWtvOEZESnZsUFdCdm5Jbm9IRjY1THBKUkVQVnE5LUxERzNRWHp3a19UQk9iUVNiR1hJZkJCdUU3WnozcVlxZkFKSVB1LVA0dXBOOW0wd1k5VkxDTl9WbU9ERQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOakg1aFZJSzNWbHR3cXVVbVh3aWlUWVZtekpIVWRkWVA3MVpmOHJHSjdvQ3lTLWtvOEZESnZsUFdCdm5Jbm9IRjY1THBKUkVQVnE5LUxERzNRWHp3a19UQk9iUVNiR1hJZkJCdUU3WnozcVlxZkFKSVB1LVA0dXBOOW0wd1k5VkxDTl9WbU9ERQ?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
+
+### [Post-Pandemic Gonorrhea Positivity Rates More Than Double, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
 
 ---
 

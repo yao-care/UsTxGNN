@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 18 articles, 3 related drugs."
+description: "Health news about melanoma. 19 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>18 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model - The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
+
+2026-12-17
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
+
+---
 
 ### [Read News and Stories about advanced cutaneous melanoma](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EQjZfUzVpdnpucW1mX1NQUWFwNHJ3UTZhVC1yNnpaRHFaeEMzVUVYbnh5OElMUFZGYUZ2TktQSWhvUGJpZXc1OHRCWXVCdm9PYm05V0U2bzc5eDQ2akw3eGRxaw?oc=5)
 

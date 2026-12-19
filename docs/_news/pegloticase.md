@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegloticase. 1 predicted indications."
 permalink: /news/pegloticase/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Pegloticase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Pegloticase?">
-<strong>Pegloticase</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Pegloticase</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,97 @@ This page combines the AI-predicted indications for Pegloticase with the latest 
 <p><a href="{{ '/drugs/pegloticase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (11)
+
+### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+---
+
+### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+---
+
+### [Combining traditional and modern medicine in the treatment of gout and stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
+
+---
+
+### [K-Wellness Nutrition: Brain-Like Fish Milt Packs Protein and Omega-3s, but High Purines Require Gout Caution](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+---
+
+### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics stock advances as gout trial enters Phase 2 - AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS21FOE40TmxhbVVFenhHX3FLbmVjM29WanBJRWpVUUxnU0ZuNVl0RFZRR25CVG92NEtUdVktVFh6ZlVJb1NEQTh2NkJTZktaa1ZFZVlLM1VERUlIdmpGZVQyejl0WFJNSktMU1MxYmo0QklKY1N0bDRRT0FIR05JYWNHdjFPVkRPWG5NR19jbGJKeVhrS1pZSGpZcHBGLUVOLW9mRUdzVHcwdklpeDJHLTZSd0ZteGdXX0toTWxmb3Q2?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS21FOE40TmxhbVVFenhHX3FLbmVjM29WanBJRWpVUUxnU0ZuNVl0RFZRR25CVG92NEtUdVktVFh6ZlVJb1NEQTh2NkJTZktaa1ZFZVlLM1VERUlIdmpGZVQyejl0WFJNSktMU1MxYmo0QklKY1N0bDRRT0FIR05JYWNHdjFPVkRPWG5NR19jbGJKeVhrS1pZSGpZcHBGLUVOLW9mRUdzVHcwdklpeDJHLTZSd0ZteGdXX0toTWxmb3Q2?oc=5)
+
+---
+
+### [Gout in Hawaiʻi What You Need to Know](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnp0TE5lY1ZmVF9RaVp2bjFLVGVXbElvaTU3ekhCbmcyVm9XOXpxOXJzVW12c21uV1ZXZFRleWdZWWdIYzFVZ0Rxb215NUpJUG5DVjRDckdEUnVhV2c2ajNFVmQ0X1dOaS1Kb3VnQW5YZ0RVVmJrOV9EQjZYNGdleXY4TTM3bFdIU190RUloU0NGY095d3YwdUNGa1BaSE5zTG5HWWpBLWpzY3NQdDdRRnhXUXpuemw3cXZGaW5xTVdxaXJWaERVdmNYU1M3VjdH?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [KITV](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnp0TE5lY1ZmVF9RaVp2bjFLVGVXbElvaTU3ekhCbmcyVm9XOXpxOXJzVW12c21uV1ZXZFRleWdZWWdIYzFVZ0Rxb215NUpJUG5DVjRDckdEUnVhV2c2ajNFVmQ0X1dOaS1Kb3VnQW5YZ0RVVmJrOV9EQjZYNGdleXY4TTM3bFdIU190RUloU0NGY095d3YwdUNGa1BaSE5zTG5HWWpBLWpzY3NQdDdRRnhXUXpuemw3cXZGaW5xTVdxaXJWaERVdmNYU1M3VjdH?oc=5)
+
+---
+
+### [Just Two Drinks Raise Gout Flare Risk 40%, Doctors Warn - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2Vva0NjX3FwRTVGS3NuOGx5VFFwNWF2Qlk3TXlDT1lXb0Q3ZkpkNzI3S1V6WGVNV2l6UmFWT21nc3RDVlY0WVZPd2RCcDZSMVlGdjQ5eTZnbUEtbjRXUzNqV3V1Nk1uQWJqcHk3Z1Vaby1nbDVVT0dTYUItTVlyd0ZYVjBLUUd1Tzl1dTJHYmFmRkl4MHNnU09JRFJ0T1oy?oc=5)
+
+2026-12-15 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2Vva0NjX3FwRTVGS3NuOGx5VFFwNWF2Qlk3TXlDT1lXb0Q3ZkpkNzI3S1V6WGVNV2l6UmFWT21nc3RDVlY0WVZPd2RCcDZSMVlGdjQ5eTZnbUEtbjRXUzNqV3V1Nk1uQWJqcHk3Z1Vaby1nbDVVT0dTYUItTVlyd0ZYVjBLUUd1Tzl1dTJHYmFmRkl4MHNnU09JRFJ0T1oy?oc=5)
+
+---
+
+### [Grandparents' Cheap Can of Sardines Packs 351 mg of Calcium and 22 Grams of Protein, With a Catch for Gout - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOHg5encyVHE0RmI3TXlfUzZzc1pIeU9KM1dfbXA2aWNON0RHYzNucUtvdDlyYnRkZnZ5THk3QlBuazJCWmNtYTV3ZThXeml3ZmtPOTZxVm1aZEFNbEF2Z05CaU1WN19oanF6NU16dzdQaFprOVV4TWNXQzhmRFFVSGV4cUFVX205TVR5QzkyeF9JQm1rcVlyTTZFVlEwRXdsLWFRZkJKWllDV21QVWszU1Q0U0xKWmhIRFVoc2NEdlo0Mkk0MHAwaDAxRGJqOXJ4dS1EZUJsVzVmQVJuRjZtS2tQV0IzYkVqZ085M2ZpRHZ1ZGhlcTAxSkMyUTN5UHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOHg5encyVHE0RmI3TXlfUzZzc1pIeU9KM1dfbXA2aWNON0RHYzNucUtvdDlyYnRkZnZ5THk3QlBuazJCWmNtYTV3ZThXeml3ZmtPOTZxVm1aZEFNbEF2Z05CaU1WN19oanF6NU16dzdQaFprOVV4TWNXQzhmRFFVSGV4cUFVX205TVR5QzkyeF9JQm1rcVlyTTZFVlEwRXdsLWFRZkJKWllDV21QVWszU1Q0U0xKWmhIRFVoc2NEdlo0Mkk0MHAwaDAxRGJqOXJ4dS1EZUJsVzVmQVJuRjZtS2tQV0IzYkVqZ085M2ZpRHZ1ZGhlcTAxSkMyUTN5UHc?oc=5)
+
+---
 
 ### [Patients with gout develop joint deformities and adrenal insufficiency due to self-medication.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU9Lamt3TFlVdmpjakJ6cDlkM1VsQWE3bXAwYXRRMnVSTVROcFJXb0RZTGhYRDZqUk42aDlDcll4Y1hLTWhiRWt1eXIxV2p5aWJBNWVnT0tJYkphdE5hcFdsclBVdjBkTkNOOVhlU3RvTmxxV29vY2xqM3d6eWt2VmZuVGtUeGZ4UExuYjc5YnE5LWdzcnUyMVItNA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,87 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (11)
+
+### [Almost Half of US Women Under 50 May Be Iron-Deficient, Harvard Scientists Say](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVFxZ3BDMnZpcWFUMDIyX1dmeDA0dk81NDZudnRJazJiRktzME53TC1UbTVzNXVmTW9lT3pHRkdsQktpY2Y3UUd4UW1Bc3ljN0FMTmdBRHhoU0hYeDBxN0hzRmwzb3hhakJ4RnB6TG0wRGJZWF84dDFCc2tLbk9XbENTRENabThFYmY5dXpSanlnazBlWWNnSDA4VE1LTExxamc2QlFEczhrUQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVFxZ3BDMnZpcWFUMDIyX1dmeDA0dk81NDZudnRJazJiRktzME53TC1UbTVzNXVmTW9lT3pHRkdsQktpY2Y3UUd4UW1Bc3ljN0FMTmdBRHhoU0hYeDBxN0hzRmwzb3hhakJ4RnB6TG0wRGJZWF84dDFCc2tLbk9XbENTRENabThFYmY5dXpSanlnazBlWWNnSDA4VE1LTExxamc2QlFEczhrUQ?oc=5)
+
+---
+
+### [Man Dies From Brain Condition Linked to GLP-1 Use](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
+
+---
+
+### [One Case Links Iron Repletion With Mood Remission, but Cannot Prove Cause](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
+
+---
+
+### [Popular Weight-Loss Drugs Linked to Rare, Potentially Fatal Brain Disorder](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWNIX2pPZ3hlXzZwOTdpMzdZOTRTMHVYV1NYcl8xT2ptcUYtbDlfbVBzOUN3OWVkVUkxdEVkSGNhS1BWSVptalEzU0hhTE50bS1OYk1zTjBOTjRmbEhiSXRWQmhSN0Z3ZW1uZDNicEpJWlJSNEpmTHRfUGpTcHJmdXk0YTViaG5weVdDSC1xSmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWNIX2pPZ3hlXzZwOTdpMzdZOTRTMHVYV1NYcl8xT2ptcUYtbDlfbVBzOUN3OWVkVUkxdEVkSGNhS1BWSVptalEzU0hhTE50bS1OYk1zTjBOTjRmbEhiSXRWQmhSN0Z3ZW1uZDNicEpJWlJSNEpmTHRfUGpTcHJmdXk0YTViaG5weVdDSC1xSmc?oc=5)
+
+---
+
+### [69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication - New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+---
+
+### [Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOVJJRTdlVXk4UGZPNmc4c1lyandPRTR4SURDbGhnSTlqN0ttMm5wWlFRZ1pUUkJZYlpvWmVKZlpBbmVBM1JGb3RJOVczWWdEYUFuSTB1MVVRclNGeHFJWWtObEk0dEVx?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOVJJRTdlVXk4UGZPNmc4c1lyandPRTR4SURDbGhnSTlqN0ttMm5wWlFRZ1pUUkJZYlpvWmVKZlpBbmVBM1JGb3RJOVczWWdEYUFuSTB1MVVRclNGeHFJWWtObEk0dEVx?oc=5)
+
+---
+
+### [K-Celeb Jo Hyun Ah’s 17kg Weight Loss: How Protein and Iron Support the Hair Growth Cycle](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFlUZzJrUzRtb2ZDRUJycVdpWl9mdUozbk9ldUlka2lsQ2xac2gzWEFYVHZSck1qNEp2QjR5c05xYkhSYkdiamJMVkMzeVJid1ptVGtWVE5sQ0ZobTdPc2pVMXZHRjBCY3BPTElvUW1qUkZDWkVSYmhJMlNtRVZzRjRqRTZQWG1TVFE?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFlUZzJrUzRtb2ZDRUJycVdpWl9mdUozbk9ldUlka2lsQ2xac2gzWEFYVHZSck1qNEp2QjR5c05xYkhSYkdiamJMVkMzeVJid1ptVGtWVE5sQ0ZobTdPc2pVMXZHRjBCY3BPTElvUW1qUkZDWkVSYmhJMlNtRVZzRjRqRTZQWG1TVFE?oc=5)
+
+---
+
+### [Msb2 Links Iron Sensing to Signaling and Virulence in Candida](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZm9FbjZEREsxUVJNcllDbGt5TDFnX0pkbExBQlFxekRuUVlJLUZMTl92bi1rbUZ0eTh4ZXh2bE4tZnl1SlZMYmNkQ2g1UzBCUkRSeWRwbmE5ZHMxdmViTVRlajYxYXY2anhQdlI2bWFWRFRIaW1NOHBUenFDeEJCd05PdEwwNzV0MkwzQ1lsQQ?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZm9FbjZEREsxUVJNcllDbGt5TDFnX0pkbExBQlFxekRuUVlJLUZMTl92bi1rbUZ0eTh4ZXh2bE4tZnl1SlZMYmNkQ2g1UzBCUkRSeWRwbmE5ZHMxdmViTVRlajYxYXY2anhQdlI2bWFWRFRIaW1NOHBUenFDeEJCd05PdEwwNzV0MkwzQ1lsQQ?oc=5)
+
+---
 
 ### [Iron supplementation for children: Important things parents should know.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0NfTTkzMGt3Q09zWWQ2V0w0Zy00eVNEbW9sY2ZibHV2bkZKNDF0LWFpNmVsaDlhVlVfZmZWSTJTNFNMRWlRSjRybVU3eE5OVjkxd0FqdllDb2lCMTQ5TGJrRnhFbm1hSU9qYXhHU3JBcTNKcXZuU2hZOGF6cUExS0drdHAxSU93ZGc?oc=5)
 
@@ -66,16 +146,6 @@ Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigwFBVV95cUxQ
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXh4Y1dVNXBFYl9fZkdXUTIyejlTVFFsUFFJT2laNGhaSlU3X0NVU29QaHdkb0N4VGFra2NPUG9jel9PWWhibXZrWFcweEdmUGNqSjV6eGl3b3BKelRWeV9BcWpaeEtsMmxicHpSaldSbFZueXdCMzdQRVZ6UkNtTTg0S0pPY2pBNl9kTnI1MlljaDI0NlBiVGhoWUNMOUtzWkpV?oc=5)
-
----
-
-### [A Study of 50,000 Children Reveals the Real Impact of Daily Iron Pills](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVZnajVhdGRKd1VRQlYzaWhzUUt0TmVNa1ByRjN4N3ZMVmVuT2w1ejdaZzZ3ejFiVUZfeDg1VDFHZVJ4Z1J0TmlhS190MnUtSG93XzhTeWh1MENpQ0prWVNWQ1UxNmgxNC1FemFSa2NycVpLMHg0b19pYWtja2huRjdtU3hXRnp2M3RMVVhBblJScExIbHJMNEREdw?oc=5)
-
-2026-11-19 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVZnajVhdGRKd1VRQlYzaWhzUUt0TmVNa1ByRjN4N3ZMVmVuT2w1ejdaZzZ3ejFiVUZfeDg1VDFHZVJ4Z1J0TmlhS190MnUtSG93XzhTeWh1MENpQ0prWVNWQ1UxNmgxNC1FemFSa2NycVpLMHg0b19pYWtja2huRjdtU3hXRnp2M3RMVVhBblJScExIbHJMNEREdw?oc=5)
 
 ---
 

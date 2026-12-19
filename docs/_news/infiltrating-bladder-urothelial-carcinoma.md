@@ -3,9 +3,9 @@ layout: default
 title: "invasive bladder cancer (infiltrating bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about invasive bladder cancer (infiltrating bladder urothelial carcinoma). 3 articles, 2 related drugs."
+description: "Health news about invasive bladder cancer (infiltrating bladder urothelial carcinoma). 4 articles, 2 related drugs."
 permalink: /news/infiltrating-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # invasive bladder cancer (infiltrating bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about invasive bladder cancer (infiltrating bladder urothelial carcinoma)?">
-<strong>invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “invasive bladder cance
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Cretostimogene Clinical Program Across Non-Muscle Invasive Bladder Cancer - Mark Tyson & Jason Hafron](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
+
+2026-12-18
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
+
+---
 
 ### [CG Oncology Reports Positive Phase 3 PIVOT-006 and CORE-008 Data for Cretostimogene in Non-Muscle Invasive Bladder Cancer - Quiver Quantitative](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcTVDNEZHRERSVXRIbWhzRF9seEJPRDlISHFfQkdzeDduVlRzZ2pVVWhCUmE5SE5HeUR6V05nY0hZaV9BUmppbnlGOFBOOUlzTWx5dTFURVdPV2ExMEVGVl9DNjhGcHNzei1KNjZacmhuZ1EtUUw4cXJRelFOcVNkcTBHQzNOS09vc3lIWW5YRlN5VkRVZXdiT0JZVWFfYy11VEdKbTlDSFFtck9GUkJ2VGNIZmFuX014a09IU2haWDYyTHJzMnBRR1dZbG5fZHlRWHZ3LWt2ZVNDeDl0ZGVZZ2tIYmpXUnpfOGc?oc=5)
 

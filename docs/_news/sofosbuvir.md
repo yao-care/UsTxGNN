@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-18
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
+
+---
+
+### [Galamsey menace stoking new HIV infection rate — Dr Atuahene](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
+
+### [Innovating HIV infection prevention efforts in the community.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
+
+---
 
 ### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
 

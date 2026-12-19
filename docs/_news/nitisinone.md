@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <li class="indication-matched">galactosemia<span class="indication-tag">📰 galactosemia</span></li>
 <li>serpinopathy with toxic serpin polymerization</li>
 <li>C1 inhibitor deficiency</li>
-<li>glycogen storage disease</li>
+<li class="indication-matched">glycogen storage disease<span class="indication-tag">📰 glycogen storage disease</span></li>
 <li>adult polyglucosan body disease</li>
 <li>glycogen storage disease due to glucose-6-phosphatase deficiency</li>
 <li>Griscelli syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Swiss Study Finds Peer and Quality-of-Life Challenges in Galactosemia](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWpMZ0Rvd0dpZkxYdkZiXzZ5XzhVcFVrdWJzdnNrZjF4bV9tTC1aYjhhMVQ4elFTeERmSE1VdGpobjlQT3FvcnI5RVNfek9JN3dtX2pYSnNkcUhQMkd1X1hJcmlFWVhTRjRhQjcwRm5fWXhNWW8xWFE0OXhxbndjLVlzQVVja2lQM2lZUm5rS2N6V1lQbVgzTVBB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWpMZ0Rvd0dpZkxYdkZiXzZ5XzhVcFVrdWJzdnNrZjF4bV9tTC1aYjhhMVQ4elFTeERmSE1VdGpobjlQT3FvcnI5RVNfek9JN3dtX2pYSnNkcUhQMkd1X1hJcmlFWVhTRjRhQjcwRm5fWXhNWW8xWFE0OXhxbndjLVlzQVVja2lQM2lZUm5rS2N6V1lQbVgzTVBB?oc=5)
+
+---
+
+### [Gene Therapy Eases the Daily Burden of Glycogen Storage Disease - Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">glycogen storage disease</span>
+
+<span class="news-basis">Link: “glycogen storage disease” → predicted indication “glycogen storage disease” (L5)</span>
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1ZicjQ3UmJuNUdWbXVNay1JZWNVeTFENmotRXJmSDlGRU5jWU1GdVRlUzdnN1JkZ0FPS25CdU56cEkyYjM2YThaU05Sbk1Jb3RuUFNHRlpodS1ZN01CUFU2VFZJMXVEenhFNHZVdnE3alU2MVRfeHcwa2tGaUdUMDhMVTRRanhYcjB1XzdPcjhTdFI3a0NTUnRPMA?oc=5)
+
+---
 
 ### [Children with galactosemia lose access to govorestat after FDA rejection](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjRfLVV6YVN0UVdaU0xEaDFaWThQYkp1SWI4VDVXTjdYUGtIX1R5N1VWM2JHY2RyQzdhMW1vTXRPRW1XdGt3Z19aRUtaOVMyVmVLOGt4TEtYbzZ5S180RnRpalVFQ3A3UVFsTkJWb2NBaEREeG0xWWNmcDhkZG0zeEFwZzBhVXhfS1FCT2RuZ3FvLXJoRENOZA?oc=5)
 

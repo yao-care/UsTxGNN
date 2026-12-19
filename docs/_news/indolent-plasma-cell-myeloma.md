@@ -3,9 +3,9 @@ layout: default
 title: "smoldering myeloma (indolent plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about smoldering myeloma (indolent plasma cell myeloma). 4 articles, 2 related drugs."
+description: "Health news about smoldering myeloma (indolent plasma cell myeloma). 5 articles, 2 related drugs."
 permalink: /news/indolent-plasma-cell-myeloma/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # smoldering myeloma (indolent plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about smoldering myeloma (indolent plasma cell myeloma)?">
-<strong>smoldering myeloma (indolent plasma cell myeloma)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>smoldering myeloma (indolent plasma cell myeloma)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “smoldering myeloma” 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [EMBARGOED: Sylvester researchers chart new direction for smoldering myeloma treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+2026-12-15
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+---
 
 ### [Daratumumab Improves OS in High-Risk Smoldering Myeloma in Final AQUILA Analysis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPcFBFUEZiWWxUY0NYRTREVzUzVjFCS2t1UXB1Wkpta1FZZ1FKeFowMzNWaHZZLS1zcDlES2stSC05dl8wUDJrLUphM0g3Wm9zM0J2aXFjb1h0TzQ1VV9EbTFlQngwclRUQzZETTFZal8wOVZZWklsOWxRYVNYRm9wRFFuQW1BbnRQVm1RQXdUdGkzMEJtRWRHczFVM09yNXV4bVM5Yy13ZGc?oc=5)
 

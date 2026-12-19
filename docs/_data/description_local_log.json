@@ -56,11 +56,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "alclometasone_dipropionate": {
-      "tail": "In the US: 8 FDA applications (4 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "alirocumab": {
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -125,11 +120,6 @@
       "tail": "In the US: 11 FDA applications (5 active), plus 1 OTC monograph/unapproved NDC listing",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "aminophylline_dihydrate": {
-      "tail": "In the US: 66 FDA applications (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "amiodarone": {
       "tail": "In the US: 35 FDA applications (17 active)",
@@ -241,16 +231,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "azithromycin_dihydrate": {
-      "tail": "In the US: 73 FDA applications (43 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
-    "azithromycin_monohydrate": {
-      "tail": "In the US: 73 FDA applications (43 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "bacitracin": {
       "tail": "In the US: 14 FDA applications (0 active), plus 36 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
@@ -265,11 +245,6 @@
       "tail": "In the US: 3 FDA applications (2 active), plus 1 OTC monograph/unapproved NDC listing",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "bedaquiline_fumarate": {
-      "tail": "In the US: 1 FDA application (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "bempedoic_acid": {
       "tail": "In the US: 2 FDA applications (2 active)",
@@ -316,16 +291,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "betamethasone_dipropionate": {
-      "tail": "In the US: 78 FDA applications (40 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
-    "betamethasone_valerate": {
-      "tail": "In the US: 33 FDA applications (13 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "bevacizumab": {
       "tail": "In the US: 8 FDA applications (8 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -351,11 +316,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "bisoprolol_fumarate": {
-      "tail": "In the US: 30 FDA applications (21 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "bleomycin": {
       "tail": "In the US: 9 FDA applications (4 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -380,11 +340,6 @@
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "bromocriptine_mesylate": {
-      "tail": "In the US: 8 FDA applications (6 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "bumetanide": {
       "tail": "In the US: 26 FDA applications (22 active)",
@@ -536,11 +491,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "chloramphenicol_sodium_succinate": {
-      "tail": "In the US: 5 FDA applications (0 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "chlordiazepoxide": {
       "tail": "In the US: 110 FDA applications (23 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -586,30 +536,15 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "cisatracurium_besylate": {
-      "tail": "In the US: 28 FDA applications (19 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "citalopram": {
       "tail": "In the US: 37 FDA applications (15 active), plus 8 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "citric_acid_monohydrate": {
-      "tail": "In the US: 8 FDA applications (5 active), plus 153 OTC monograph/unapproved NDC listings",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "clarithromycin": {
       "tail": "In the US: 33 FDA applications (15 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "clemastine_fumarate": {
-      "tail": "In the US: 15 FDA applications (3 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "clindamycin": {
       "tail": "In the US: 141 FDA applications (85 active)",
@@ -650,11 +585,6 @@
       "tail": "In the US: 16 FDA applications (10 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "cobimetinib_fumarate": {
-      "tail": "In the US: 1 FDA application (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "codeine": {
       "tail": "In the US: 165 FDA applications (27 active), plus 14 OTC monograph/unapproved NDC listings",
@@ -725,11 +655,6 @@
       "tail": "In the US: 24 FDA applications (15 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "dabigatran_etexilate_mesylate": {
-      "tail": "In the US: 11 FDA applications (9 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "dacarbazine": {
       "tail": "In the US: 10 FDA applications (3 active)",
@@ -856,11 +781,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "diatrizoate_meglumine": {
-      "tail": "In the US: 22 FDA applications (5 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "diazepam": {
       "tail": "In the US: 97 FDA applications (31 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -931,11 +851,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "doxazosin_mesylate": {
-      "tail": "In the US: 21 FDA applications (11 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "doxercalciferol": {
       "tail": "In the US: 18 FDA applications (6 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -945,11 +860,6 @@
       "tail": "In the US: 31 FDA applications (21 active), plus 1 OTC monograph/unapproved NDC listing",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-25"
-    },
-    "doxylamine_succinate": {
-      "tail": "In the US: 16 FDA applications (8 active), plus 395 OTC monograph/unapproved NDC listings",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "dronabinol": {
       "tail": "In the US: 7 FDA applications (2 active)",
@@ -996,20 +906,10 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "econazole_nitrate": {
-      "tail": "In the US: 7 FDA applications (5 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "edaravone": {
       "tail": "In the US: 9 FDA applications (5 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "eletriptan_hydrobromide": {
-      "tail": "In the US: 10 FDA applications (8 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "emicizumab": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -1055,11 +955,6 @@
       "tail": "In the US: 23 FDA applications (5 active), plus 4 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "eribulin_mesylate": {
-      "tail": "In the US: 12 FDA applications (12 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "ertapenem": {
       "tail": "In the US: 7 FDA applications (6 active)",
@@ -1181,11 +1076,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "fenoprofen_calcium": {
-      "tail": "In the US: 34 FDA applications (2 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "ferric_maltol": {
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -1199,7 +1089,7 @@
     "fidaxomicin": {
       "tail": "In the US: 8 FDA applications (8 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
+      "date": "2026-12-15"
     },
     "filgrastim": {
       "tail": "In the US: 6 FDA applications (6 active)",
@@ -1276,11 +1166,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "formoterol_fumarate": {
-      "tail": "In the US: 25 FDA applications (20 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "fosinopril": {
       "tail": "In the US: 22 FDA applications (8 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -1290,16 +1175,6 @@
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "frovatriptan_succinate": {
-      "tail": "In the US: 6 FDA applications (4 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
-    "galantamine_hydrobromide": {
-      "tail": "In the US: 22 FDA applications (11 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "ganirelix": {
       "tail": "In the US: 8 FDA applications (7 active)",
@@ -1331,11 +1206,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "gilteritinib_fumarate": {
-      "tail": "In the US: 1 FDA application (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "glimepiride": {
       "tail": "In the US: 22 FDA applications (10 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -1359,7 +1229,7 @@
     "golimumab": {
       "tail": "In the US: 5 FDA applications (5 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
+      "date": "2026-12-15"
     },
     "golodirsen": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -1400,11 +1270,6 @@
       "tail": "In the US: 3 FDA applications (1 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "homatropine_hydrobromide": {
-      "tail": "In the US: no FDA application or NDC listing in this data",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "human_immunoglobulin_g": {
       "tail": "In the US: 17 FDA applications (17 active)",
@@ -1456,11 +1321,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-23"
     },
-    "ibutilide_fumarate": {
-      "tail": "In the US: 5 FDA applications (2 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "icatibant": {
       "tail": "In the US: 11 FDA applications (9 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -1470,11 +1330,6 @@
       "tail": "In the US: 3 FDA applications (2 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "imatinib_mesylate": {
-      "tail": "In the US: 19 FDA applications (15 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "imiglucerase": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -1526,11 +1381,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "ipratropium_bromide": {
-      "tail": "In the US: 45 FDA applications (22 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "irbesartan": {
       "tail": "In the US: 40 FDA applications (25 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -1580,11 +1430,6 @@
       "tail": "In the US: 15 FDA applications (3 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "ketorolac_tromethamine": {
-      "tail": "In the US: 66 FDA applications (35 active), plus 4 OTC monograph/unapproved NDC listings",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "labetalol": {
       "tail": "In the US: 34 FDA applications (21 active)",
@@ -1711,20 +1556,10 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "lithium": {
-      "tail": "In the US: 5 FDA applications (3 active), plus 58 OTC monograph/unapproved NDC listings",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "lithium_carbonate": {
       "tail": "In the US: 36 FDA applications (13 active), plus 71 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "lomitapide_mesylate": {
-      "tail": "In the US: 1 FDA application (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "lomustine": {
       "tail": "In the US: 2 FDA applications (2 active)",
@@ -1744,12 +1579,7 @@
     "losartan": {
       "tail": "In the US: 47 FDA applications (31 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
-    "loxapine_succinate": {
-      "tail": "In the US: 8 FDA applications (6 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
+      "date": "2026-12-15"
     },
     "luliconazole": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -1796,20 +1626,10 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "medroxyprogesterone": {
-      "tail": "In the US: 28 FDA applications (12 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "mefenamic_acid": {
       "tail": "In the US: 6 FDA applications (4 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "megestrol": {
-      "tail": "In the US: 18 FDA applications (7 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "meloxicam": {
       "tail": "In the US: 35 FDA applications (19 active)",
@@ -1906,16 +1726,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "metoprolol_succinate": {
-      "tail": "In the US: 31 FDA applications (20 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
-    "metoprolol_tartrate": {
-      "tail": "In the US: 43 FDA applications (22 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "mexiletine": {
       "tail": "In the US: 13 FDA applications (10 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -1950,11 +1760,6 @@
       "tail": "In the US: 6 FDA applications (5 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-23"
-    },
-    "milrinone_lactate": {
-      "tail": "In the US: 28 FDA applications (14 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "minocycline": {
       "tail": "In the US: 41 FDA applications (23 active)",
@@ -2056,11 +1861,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "nelfinavir_mesylate": {
-      "tail": "In the US: 3 FDA applications (2 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "nepafenac": {
       "tail": "In the US: 2 FDA applications (2 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -2075,11 +1875,6 @@
       "tail": "In the US: 30 FDA applications (20 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "niraparib_tosylate": {
-      "tail": "In the US: 3 FDA applications (2 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "nitrofurantoin": {
       "tail": "In the US: 49 FDA applications (26 active)",
@@ -2155,11 +1950,6 @@
       "tail": "In the US: 31 FDA applications (9 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "oxalic_acid_dihydrate": {
-      "tail": "In the US: no FDA-approved application; 32 OTC monograph/unapproved NDC listings",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "oxaliplatin": {
       "tail": "In the US: 31 FDA applications (13 active)",
@@ -2261,11 +2051,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-25"
     },
-    "phendimetrazine_tartrate": {
-      "tail": "In the US: 96 FDA applications (6 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "phenobarbital": {
       "tail": "In the US: 1 FDA application (1 active), plus 190 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
@@ -2286,20 +2071,10 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "phentolamine_mesylate": {
-      "tail": "In the US: 5 FDA applications (4 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "phenylephrine": {
       "tail": "In the US: 60 FDA applications (43 active), plus 1456 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
-    "pimavanserin_tartrate": {
-      "tail": "In the US: 5 FDA applications (2 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
+      "date": "2026-12-15"
     },
     "pimecrolimus": {
       "tail": "In the US: 3 FDA applications (3 active)",
@@ -2350,11 +2125,6 @@
       "tail": "In the US: no FDA-approved application; 10 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "porfimer": {
-      "tail": "In the US: 2 FDA applications (2 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "potassium": {
       "tail": "In the US: no FDA-approved application; 5 OTC monograph/unapproved NDC listings",
@@ -2444,7 +2214,7 @@
     "propranolol": {
       "tail": "In the US: 153 FDA applications (31 active)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
+      "date": "2026-12-15"
     },
     "propylene_glycol": {
       "tail": "In the US: no FDA-approved application; 98 OTC monograph/unapproved NDC listings",
@@ -2465,11 +2235,6 @@
       "tail": "In the US: 129 FDA applications (57 active), plus 83 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "pyridostigmine_bromide": {
-      "tail": "In the US: 21 FDA applications (16 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "quetiapine": {
       "tail": "In the US: 41 FDA applications (28 active)",
@@ -2501,11 +2266,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "rasagiline_mesylate": {
-      "tail": "In the US: 13 FDA applications (11 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "regorafenib": {
       "tail": "In the US: 3 FDA applications (2 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -2515,11 +2275,6 @@
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "remimazolam_besylate": {
-      "tail": "In the US: 1 FDA application (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "reslizumab": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -2535,11 +2290,6 @@
       "tail": "In the US: 16 FDA applications (5 active), plus 8 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "ribociclib_succinate": {
-      "tail": "In the US: 2 FDA applications (2 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "rifabutin": {
       "tail": "In the US: 6 FDA applications (5 active)",
@@ -2570,11 +2320,6 @@
       "tail": "In the US: 19 FDA applications (14 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "rocuronium_bromide": {
-      "tail": "In the US: 25 FDA applications (20 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "romiplostim": {
       "tail": "In the US: 1 FDA application (1 active)",
@@ -2611,20 +2356,10 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "safinamide_mesylate": {
-      "tail": "In the US: 5 FDA applications (4 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "salicylic_acid": {
       "tail": "In the US: no FDA-approved application; 1660 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "salmeterol_xinafoate": {
-      "tail": "In the US: 10 FDA applications (9 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "salsalate": {
       "tail": "In the US: no FDA-approved application; 4 OTC monograph/unapproved NDC listings",
@@ -2661,11 +2396,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "sertaconazole_nitrate": {
-      "tail": "In the US: 1 FDA application (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "sertraline": {
       "tail": "In the US: 39 FDA applications (24 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -2696,11 +2426,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "sodium_tetradecyl": {
-      "tail": "In the US: no FDA application or NDC listing in this data",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "solriamfetol": {
       "tail": "In the US: 4 FDA applications (3 active)",
       "original": "Approved use: Not recorded in the local data",
@@ -2720,11 +2445,6 @@
       "tail": "In the US: 17 FDA applications (7 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "sulconazole_nitrate": {
-      "tail": "In the US: 2 FDA applications (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "sulfacetamide": {
       "tail": "In the US: 55 FDA applications (6 active), plus 113 OTC monograph/unapproved NDC listings",
@@ -2775,11 +2495,6 @@
       "tail": "In the US: 36 FDA applications (22 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "tenofovir_alafenamide_fumarate": {
-      "tail": "In the US: 14 FDA applications (10 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "terazosin": {
       "tail": "In the US: 16 FDA applications (5 active)",
@@ -2946,11 +2661,6 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "tubocurarine_chloride": {
-      "tail": "In the US: 4 FDA applications (0 active), plus 6 OTC monograph/unapproved NDC listings",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "turpentine": {
       "tail": "In the US: no FDA-approved application; 4 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
@@ -2965,11 +2675,6 @@
       "tail": "In the US: no FDA-approved application; 24 OTC monograph/unapproved NDC listings",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "valbenazine_tosylate": {
-      "tail": "In the US: 4 FDA applications (3 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "valine": {
       "tail": "In the US: no FDA-approved application; 13 OTC monograph/unapproved NDC listings",
@@ -2990,16 +2695,6 @@
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "varenicline_tartrate": {
-      "tail": "In the US: 24 FDA applications (22 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
-    "vecuronium_bromide": {
-      "tail": "In the US: 13 FDA applications (9 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "venetoclax": {
       "tail": "In the US: 3 FDA applications (3 active)",
@@ -3026,30 +2721,15 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "vinorelbine_tartrate": {
-      "tail": "In the US: 12 FDA applications (5 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "vismodegib": {
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
-    "vonoprazan_fumarate": {
-      "tail": "In the US: 4 FDA applications (4 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
-    },
     "vorinostat": {
       "tail": "In the US: 1 FDA application (1 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "vortioxetine_hydrobromide": {
-      "tail": "In the US: 2 FDA applications (1 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     },
     "voxelotor": {
       "tail": "In the US: 2 FDA applications (0 active)",
@@ -3095,11 +2775,6 @@
       "tail": "In the US: 26 FDA applications (15 active)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
-    },
-    "zolpidem_tartrate": {
-      "tail": "In the US: 43 FDA applications (18 active)",
-      "original": "Approved use: Not recorded in the local data",
-      "date": "2026-12-19"
     }
   },
   "entries": [
@@ -7241,493 +6916,38 @@
       "tool": ".claude/drug_meta_description.py --apply"
     },
     {
-      "page": "docs/_drugs/alclometasone_dipropionate.md",
-      "date": "2026-12-19",
-      "from": "\"Alclometasone Dipropionate: predicted new indication Seborrheic keratosis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Alclometasone Dipropionate: predicted new indication Seborrheic keratosis (evidence level L5). In the US: 8 FDA applications (4 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/aminophylline_dihydrate.md",
-      "date": "2026-12-19",
-      "from": "\"Aminophylline Dihydrate: predicted new indication Migraine disorder (evidence level L3). Approved use: Not recorded in the local data\"",
-      "to": "\"Aminophylline Dihydrate: predicted new indication Migraine disorder (evidence level L3). In the US: 66 FDA applications (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/azithromycin_dihydrate.md",
-      "date": "2026-12-19",
-      "from": "\"Azithromycin Dihydrate: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Azithromycin Dihydrate: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). In the US: 73 FDA applications (43 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/azithromycin_monohydrate.md",
-      "date": "2026-12-19",
-      "from": "\"Azithromycin Monohydrate: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Azithromycin Monohydrate: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). In the US: 73 FDA applications (43 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/bedaquiline_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Bedaquiline Fumarate: predicted new indication Vulvovaginal candidiasis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Bedaquiline Fumarate: predicted new indication Vulvovaginal candidiasis (evidence level L5). In the US: 1 FDA application (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/betamethasone_dipropionate.md",
-      "date": "2026-12-19",
-      "from": "\"Betamethasone Dipropionate: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Betamethasone Dipropionate: predicted new indication Alopecia mucinosa (evidence level L5). In the US: 78 FDA applications (40 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/betamethasone_valerate.md",
-      "date": "2026-12-19",
-      "from": "\"Betamethasone Valerate: predicted new indication Alopecia mucinosa (evidence level L4). Approved use: Not recorded in the local data\"",
-      "to": "\"Betamethasone Valerate: predicted new indication Alopecia mucinosa (evidence level L4). In the US: 33 FDA applications (13 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/bisoprolol_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Bisoprolol Fumarate: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Bisoprolol Fumarate: predicted new indication Malignant hypertensive renal disease (evidence level L5). In the US: 30 FDA applications (21 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/bromocriptine_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Bromocriptine Mesylate: predicted new indication Congenital disorder of glycosylation with defective fucosylation (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Bromocriptine Mesylate: predicted new indication Congenital disorder of glycosylation with defective fucosylation (evidence level L5). In the US: 8 FDA applications (6 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/chloramphenicol_sodium_succinate.md",
-      "date": "2026-12-19",
-      "from": "\"Chloramphenicol Sodium Succinate: predicted new indication Diffuse scleroderma (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Chloramphenicol Sodium Succinate: predicted new indication Diffuse scleroderma (evidence level L5). In the US: 5 FDA applications (0 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/cisatracurium_besylate.md",
-      "date": "2026-12-19",
-      "from": "\"Cisatracurium Besylate: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Cisatracurium Besylate: predicted new indication Cauda equina syndrome (evidence level L5). In the US: 28 FDA applications (19 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/citric_acid_monohydrate.md",
-      "date": "2026-12-19",
-      "from": "\"Citric Acid Monohydrate: predicted new indication Stomach disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Citric Acid Monohydrate: predicted new indication Stomach disease (evidence level L5). In the US: 8 FDA applications (5 active), plus 153 OTC monograph/unapproved NDC listings\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/clemastine_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Clemastine Fumarate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Clemastine Fumarate: predicted new indication Nasal cavity disease (evidence level L5). In the US: 15 FDA applications (3 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/cobimetinib_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Cobimetinib Fumarate: predicted new indication Amyotrophic lateral sclerosis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Cobimetinib Fumarate: predicted new indication Amyotrophic lateral sclerosis (evidence level L5). In the US: 1 FDA application (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/dabigatran_etexilate_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Dabigatran Etexilate Mesylate: predicted new indication Sclerosing cholangitis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Dabigatran Etexilate Mesylate: predicted new indication Sclerosing cholangitis (evidence level L5). In the US: 11 FDA applications (9 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/diatrizoate_meglumine.md",
-      "date": "2026-12-19",
-      "from": "\"Diatrizoate Meglumine: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Diatrizoate Meglumine: predicted new indication Rheumatoid arthritis (evidence level L5). In the US: 22 FDA applications (5 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/doxazosin_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Doxazosin Mesylate: predicted new indication Migraine disorder (evidence level L4). Approved use: Not recorded in the local data\"",
-      "to": "\"Doxazosin Mesylate: predicted new indication Migraine disorder (evidence level L4). In the US: 21 FDA applications (11 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/doxylamine_succinate.md",
-      "date": "2026-12-19",
-      "from": "\"Doxylamine Succinate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Doxylamine Succinate: predicted new indication Nasal cavity disease (evidence level L5). In the US: 16 FDA applications (8 active), plus 395 OTC monograph/unapproved NDC listings\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/econazole_nitrate.md",
-      "date": "2026-12-19",
-      "from": "\"Econazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Econazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). In the US: 7 FDA applications (5 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/eletriptan_hydrobromide.md",
-      "date": "2026-12-19",
-      "from": "\"Eletriptan Hydrobromide: predicted new indication Atrophoderma vermiculata (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Eletriptan Hydrobromide: predicted new indication Atrophoderma vermiculata (evidence level L5). In the US: 10 FDA applications (8 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/eribulin_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Eribulin Mesylate: predicted new indication Autosomal recessive familial Mediterranean fever (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Eribulin Mesylate: predicted new indication Autosomal recessive familial Mediterranean fever (evidence level L5). In the US: 12 FDA applications (12 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/fenoprofen_calcium.md",
-      "date": "2026-12-19",
-      "from": "\"Fenoprofen Calcium: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Fenoprofen Calcium: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In the US: 34 FDA applications (2 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
       "page": "docs/_drugs/fidaxomicin.md",
-      "date": "2026-12-19",
+      "date": "2026-12-15",
       "from": "\"Fidaxomicin: predicted new indication Staphylococcal scalded skin syndrome (evidence level L5). In the US: 7 FDA applications (7 active)\"",
       "to": "\"Fidaxomicin: predicted new indication Staphylococcal scalded skin syndrome (evidence level L5). In the US: 8 FDA applications (8 active)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     },
     {
-      "page": "docs/_drugs/formoterol_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Formoterol Fumarate: predicted new indication Respiratory malformation (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Formoterol Fumarate: predicted new indication Respiratory malformation (evidence level L5). In the US: 25 FDA applications (20 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/frovatriptan_succinate.md",
-      "date": "2026-12-19",
-      "from": "\"Frovatriptan Succinate: predicted new indication Atrophoderma vermiculata (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Frovatriptan Succinate: predicted new indication Atrophoderma vermiculata (evidence level L5). In the US: 6 FDA applications (4 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/galantamine_hydrobromide.md",
-      "date": "2026-12-19",
-      "from": "\"Galantamine Hydrobromide: predicted new indication Psychogenic movement disorders (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Galantamine Hydrobromide: predicted new indication Psychogenic movement disorders (evidence level L5). In the US: 22 FDA applications (11 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/gilteritinib_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Gilteritinib Fumarate: predicted new indication Bulbar polio (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Gilteritinib Fumarate: predicted new indication Bulbar polio (evidence level L5). In the US: 1 FDA application (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
       "page": "docs/_drugs/golimumab.md",
-      "date": "2026-12-19",
+      "date": "2026-12-15",
       "from": "\"Golimumab: predicted new indication Hypermobility of coccyx (evidence level L5). In the US: 3 FDA applications (3 active)\"",
       "to": "\"Golimumab: predicted new indication Hypermobility of coccyx (evidence level L5). In the US: 5 FDA applications (5 active)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     },
     {
-      "page": "docs/_drugs/homatropine_hydrobromide.md",
-      "date": "2026-12-19",
-      "from": "\"Homatropine Hydrobromide: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Homatropine Hydrobromide: predicted new indication Cauda equina syndrome (evidence level L5). In the US: no FDA application or NDC listing in this data\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/ibutilide_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Ibutilide Fumarate: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Ibutilide Fumarate: predicted new indication Rheumatoid arthritis (evidence level L5). In the US: 5 FDA applications (2 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/imatinib_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Imatinib Mesylate: predicted new indication Heart fibrosarcoma (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Imatinib Mesylate: predicted new indication Heart fibrosarcoma (evidence level L5). In the US: 19 FDA applications (15 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/ipratropium_bromide.md",
-      "date": "2026-12-19",
-      "from": "\"Ipratropium Bromide: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Ipratropium Bromide: predicted new indication Nasal cavity disease (evidence level L5). In the US: 45 FDA applications (22 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/ketorolac_tromethamine.md",
-      "date": "2026-12-19",
-      "from": "\"Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). Approved use: Not recorded in the local data\"",
-      "to": "\"Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). In the US: 66 FDA applications (35 active), plus 4 OTC monograph/unapproved NDC listings\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/lithium.md",
-      "date": "2026-12-19",
-      "from": "\"Lithium: predicted new indication Malan overgrowth syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Lithium: predicted new indication Malan overgrowth syndrome (evidence level L5). In the US: 5 FDA applications (3 active), plus 58 OTC monograph/unapproved NDC listings\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/lomitapide_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Lomitapide Mesylate: predicted new indication Marcothrombocytopenia with mitral valve insufficiency (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Lomitapide Mesylate: predicted new indication Marcothrombocytopenia with mitral valve insufficiency (evidence level L5). In the US: 1 FDA application (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
       "page": "docs/_drugs/losartan.md",
-      "date": "2026-12-19",
+      "date": "2026-12-15",
       "from": "\"Losartan: predicted new indication Malignant hypertensive renal disease (evidence level L4). In the US: 46 FDA applications (30 active)\"",
       "to": "\"Losartan: predicted new indication Malignant hypertensive renal disease (evidence level L4). In the US: 47 FDA applications (31 active)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     },
     {
-      "page": "docs/_drugs/loxapine_succinate.md",
-      "date": "2026-12-19",
-      "from": "\"Loxapine Succinate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Loxapine Succinate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In the US: 8 FDA applications (6 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/medroxyprogesterone.md",
-      "date": "2026-12-19",
-      "from": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L3). Approved use: Not recorded in the local data\"",
-      "to": "\"Medroxyprogesterone: predicted new indication Breast fibrocystic disease (evidence level L3). In the US: 28 FDA applications (12 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/megestrol.md",
-      "date": "2026-12-19",
-      "from": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Megestrol: predicted new indication Hereditary breast ovarian cancer syndrome (evidence level L5). In the US: 18 FDA applications (7 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/metoprolol_succinate.md",
-      "date": "2026-12-19",
-      "from": "\"Metoprolol Succinate: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Metoprolol Succinate: predicted new indication Malignant hypertensive renal disease (evidence level L5). In the US: 31 FDA applications (20 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/metoprolol_tartrate.md",
-      "date": "2026-12-19",
-      "from": "\"Metoprolol Tartrate: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Metoprolol Tartrate: predicted new indication Malignant hypertensive renal disease (evidence level L5). In the US: 43 FDA applications (22 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/milrinone_lactate.md",
-      "date": "2026-12-19",
-      "from": "\"Milrinone Lactate: predicted new indication Alopecia (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Milrinone Lactate: predicted new indication Alopecia (evidence level L5). In the US: 28 FDA applications (14 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/nelfinavir_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Nelfinavir Mesylate: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Nelfinavir Mesylate: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). In the US: 3 FDA applications (2 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/niraparib_tosylate.md",
-      "date": "2026-12-19",
-      "from": "\"Niraparib Tosylate: predicted new indication Epiglottis neoplasm (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Niraparib Tosylate: predicted new indication Epiglottis neoplasm (evidence level L5). In the US: 3 FDA applications (2 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/oxalic_acid_dihydrate.md",
-      "date": "2026-12-19",
-      "from": "\"Oxalic Acid Dihydrate: predicted new indication Severe nonproliferative diabetic retinopathy (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Oxalic Acid Dihydrate: predicted new indication Severe nonproliferative diabetic retinopathy (evidence level L5). In the US: no FDA-approved application; 32 OTC monograph/unapproved NDC listings\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/phendimetrazine_tartrate.md",
-      "date": "2026-12-19",
-      "from": "\"Phendimetrazine Tartrate: predicted new indication Proximal 16p11.2 microdeletion syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Phendimetrazine Tartrate: predicted new indication Proximal 16p11.2 microdeletion syndrome (evidence level L5). In the US: 96 FDA applications (6 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/phentolamine_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Phentolamine Mesylate: predicted new indication Visceral calciphylaxis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Phentolamine Mesylate: predicted new indication Visceral calciphylaxis (evidence level L5). In the US: 5 FDA applications (4 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
       "page": "docs/_drugs/phenylephrine.md",
-      "date": "2026-12-19",
+      "date": "2026-12-15",
       "from": "\"Phenylephrine: predicted new indication Nasal cavity disease (evidence level L3). In the US: 59 FDA applications (42 active), plus 1456 OTC monograph/unapproved NDC listings\"",
       "to": "\"Phenylephrine: predicted new indication Nasal cavity disease (evidence level L3). In the US: 60 FDA applications (43 active), plus 1456 OTC monograph/unapproved NDC listings\"",
       "tool": ".claude/drug_meta_description.py --apply"
     },
     {
-      "page": "docs/_drugs/pimavanserin_tartrate.md",
-      "date": "2026-12-19",
-      "from": "\"Pimavanserin Tartrate: predicted new indication Rasmussen subacute encephalitis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Pimavanserin Tartrate: predicted new indication Rasmussen subacute encephalitis (evidence level L5). In the US: 5 FDA applications (2 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/porfimer.md",
-      "date": "2026-12-19",
-      "from": "\"Porfimer: predicted new indication Fibromatosis, gingival (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Porfimer: predicted new indication Fibromatosis, gingival (evidence level L5). In the US: 2 FDA applications (2 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
       "page": "docs/_drugs/propranolol.md",
-      "date": "2026-12-19",
+      "date": "2026-12-15",
       "from": "\"Propranolol: predicted new indication Distal myopathy, Tateyama type (evidence level L5). In the US: 153 FDA applications (30 active)\"",
       "to": "\"Propranolol: predicted new indication Distal myopathy, Tateyama type (evidence level L5). In the US: 153 FDA applications (31 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/pyridostigmine_bromide.md",
-      "date": "2026-12-19",
-      "from": "\"Pyridostigmine Bromide: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Pyridostigmine Bromide: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). In the US: 21 FDA applications (16 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/rasagiline_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Rasagiline Mesylate: predicted new indication PLA2G6-associated neurodegeneration (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Rasagiline Mesylate: predicted new indication PLA2G6-associated neurodegeneration (evidence level L5). In the US: 13 FDA applications (11 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/remimazolam_besylate.md",
-      "date": "2026-12-19",
-      "from": "\"Remimazolam Besylate: predicted new indication Insomnia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Remimazolam Besylate: predicted new indication Insomnia (disease) (evidence level L5). In the US: 1 FDA application (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/ribociclib_succinate.md",
-      "date": "2026-12-19",
-      "from": "\"Ribociclib Succinate: predicted new indication Myeloid leukemia (evidence level L4). Approved use: Not recorded in the local data\"",
-      "to": "\"Ribociclib Succinate: predicted new indication Myeloid leukemia (evidence level L4). In the US: 2 FDA applications (2 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/rocuronium_bromide.md",
-      "date": "2026-12-19",
-      "from": "\"Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). In the US: 25 FDA applications (20 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/safinamide_mesylate.md",
-      "date": "2026-12-19",
-      "from": "\"Safinamide Mesylate: predicted new indication Rasmussen subacute encephalitis (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Safinamide Mesylate: predicted new indication Rasmussen subacute encephalitis (evidence level L5). In the US: 5 FDA applications (4 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/salmeterol_xinafoate.md",
-      "date": "2026-12-19",
-      "from": "\"Salmeterol Xinafoate: predicted new indication Respiratory malformation (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Salmeterol Xinafoate: predicted new indication Respiratory malformation (evidence level L5). In the US: 10 FDA applications (9 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/sertaconazole_nitrate.md",
-      "date": "2026-12-19",
-      "from": "\"Sertaconazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Sertaconazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). In the US: 1 FDA application (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/sodium_tetradecyl.md",
-      "date": "2026-12-19",
-      "from": "\"Sodium Tetradecyl: predicted new indication Esophageal varices with bleeding (evidence level L1). Approved use: Not recorded in the local data\"",
-      "to": "\"Sodium Tetradecyl: predicted new indication Esophageal varices with bleeding (evidence level L1). In the US: no FDA application or NDC listing in this data\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/sulconazole_nitrate.md",
-      "date": "2026-12-19",
-      "from": "\"Sulconazole Nitrate: predicted new indication Post-bacterial disorder (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Sulconazole Nitrate: predicted new indication Post-bacterial disorder (evidence level L5). In the US: 2 FDA applications (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/tenofovir_alafenamide_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Tenofovir Alafenamide Fumarate: predicted new indication Simian immunodeficiency virus infection (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Tenofovir Alafenamide Fumarate: predicted new indication Simian immunodeficiency virus infection (evidence level L5). In the US: 14 FDA applications (10 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/tubocurarine_chloride.md",
-      "date": "2026-12-19",
-      "from": "\"Tubocurarine Chloride: predicted new indication Irritable bowel syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Tubocurarine Chloride: predicted new indication Irritable bowel syndrome (evidence level L5). In the US: 4 FDA applications (0 active), plus 6 OTC monograph/unapproved NDC listings\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/valbenazine_tosylate.md",
-      "date": "2026-12-19",
-      "from": "\"Valbenazine Tosylate: predicted new indication Psychogenic movement disorders (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Valbenazine Tosylate: predicted new indication Psychogenic movement disorders (evidence level L5). In the US: 4 FDA applications (3 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/varenicline_tartrate.md",
-      "date": "2026-12-19",
-      "from": "\"Varenicline Tartrate: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Varenicline Tartrate: predicted new indication Migraine disorder (evidence level L5). In the US: 24 FDA applications (22 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/vecuronium_bromide.md",
-      "date": "2026-12-19",
-      "from": "\"Vecuronium Bromide: predicted new indication Insomnia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Vecuronium Bromide: predicted new indication Insomnia (disease) (evidence level L5). In the US: 13 FDA applications (9 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/vinorelbine_tartrate.md",
-      "date": "2026-12-19",
-      "from": "\"Vinorelbine Tartrate: predicted new indication Ewing sarcoma (evidence level L2). Approved use: Not recorded in the local data\"",
-      "to": "\"Vinorelbine Tartrate: predicted new indication Ewing sarcoma (evidence level L2). In the US: 12 FDA applications (5 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/vonoprazan_fumarate.md",
-      "date": "2026-12-19",
-      "from": "\"Vonoprazan Fumarate: predicted new indication Peptic ulcer perforation (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Vonoprazan Fumarate: predicted new indication Peptic ulcer perforation (evidence level L5). In the US: 4 FDA applications (4 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/vortioxetine_hydrobromide.md",
-      "date": "2026-12-19",
-      "from": "\"Vortioxetine Hydrobromide: predicted new indication Neurotic disorder (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Vortioxetine Hydrobromide: predicted new indication Neurotic disorder (evidence level L5). In the US: 2 FDA applications (1 active)\"",
-      "tool": ".claude/drug_meta_description.py --apply"
-    },
-    {
-      "page": "docs/_drugs/zolpidem_tartrate.md",
-      "date": "2026-12-19",
-      "from": "\"Zolpidem Tartrate: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). Approved use: Not recorded in the local data\"",
-      "to": "\"Zolpidem Tartrate: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). In the US: 43 FDA applications (18 active)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

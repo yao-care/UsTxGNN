@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,114 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>aqueous misdirection</li>
-<li>traumatic glaucoma</li>
-<li>neovascular glaucoma</li>
+<li class="indication-matched">traumatic glaucoma<span class="indication-tag">📰 traumatic glaucoma</span></li>
+<li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (19)
+
+### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
+
+---
+
+### [Greyhound Ladbrokes Hosted Pots 520m Thu 17 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMipAFBVV95cUxOck9aVFBYWUxpM3huUFZ4RzV0RjJwdDFWekVKcWI0M1EtLXFZMklSUTZyRWpnMUVmM0dtblJVSTNVV0tCakE0Z2xqQ3pCaC15S2ExcFJVNVF2SzNpNi1TcjJVZEdQMkdNUnIwQm9IckRldTVqbk9RTll5TVprbUNZbFc5WjBaM3p2dGYzdjlCcEJNWU9NTG83OXU1SW92ZXI3SDlWWQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMipAFBVV95cUxOck9aVFBYWUxpM3huUFZ4RzV0RjJwdDFWekVKcWI0M1EtLXFZMklSUTZyRWpnMUVmM0dtblJVSTNVV0tCakE0Z2xqQ3pCaC15S2ExcFJVNVF2SzNpNi1TcjJVZEdQMkdNUnIwQm9IckRldTVqbk9RTll5TVprbUNZbFc5WjBaM3p2dGYzdjlCcEJNWU9NTG83OXU1SW92ZXI3SDlWWQ?oc=5)
+
+---
+
+### [Golden Knights' Trevor Connelly: Pots power-play tally - CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUNzNTFWRW42RjBhU3JYc293SzAxaktHdWtIamF3REhscV9PNF83YVBoeGI0WXJHTVlXbnNSQ2c0Ynl5QW9jemF3V2tKQlBfQ1F1YUlHTmFhV2ZBZEl3Yk1ONk9teHM2d25BOWx2cjNsRE9lSGlyODF3ZTlpMmJKbXVPMVcycGJZTDNyVktNS05BeUVqQzN0UldyT1NpQjc1?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUNzNTFWRW42RjBhU3JYc293SzAxaktHdWtIamF3REhscV9PNF83YVBoeGI0WXJHTVlXbnNSQ2c0Ynl5QW9jemF3V2tKQlBfQ1F1YUlHTmFhV2ZBZEl3Yk1ONk9teHM2d25BOWx2cjNsRE9lSGlyODF3ZTlpMmJKbXVPMVcycGJZTDNyVktNS05BeUVqQzN0UldyT1NpQjc1?oc=5)
+
+---
+
+### [Holiday Bites: A guide for people who think pots and pans are for banging, not cooking - Argonaut News](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM2QldiMXlia3MzNGtzQ2VraXRqSzAzcUdnbS1HNFhEWnZHb2ZYSTdvSDNfWjdjWV9pT3lnaEJnMkRBcF9jTXBfdXRIWmFLeUtzTVhsWGVPaGJ1a0Q4VG1GY1JRRjEwSkYtSEcwaFdqNzQ1TURBaDhqc2dTTnNKT2U5LUh4OVU0YjFYMHRMTklTSjFheGl3X0hwQmh3SVVSVVZmSWFKQmx5RDVuNE92Vmx6Q1ZYclFHM1ZUdmlRaENEX09qTVNVU3owZlYzamZ0NWxNLXNpdDZfaFhsWXhnWXI3MXpYRmJtWHJUeWJmS3MwWHVLd09aa0RB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Argonaut News](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM2QldiMXlia3MzNGtzQ2VraXRqSzAzcUdnbS1HNFhEWnZHb2ZYSTdvSDNfWjdjWV9pT3lnaEJnMkRBcF9jTXBfdXRIWmFLeUtzTVhsWGVPaGJ1a0Q4VG1GY1JRRjEwSkYtSEcwaFdqNzQ1TURBaDhqc2dTTnNKT2U5LUh4OVU0YjFYMHRMTklTSjFheGl3X0hwQmh3SVVSVVZmSWFKQmx5RDVuNE92Vmx6Q1ZYclFHM1ZUdmlRaENEX09qTVNVU3owZlYzamZ0NWxNLXNpdDZfaFhsWXhnWXI3MXpYRmJtWHJUeWJmS3MwWHVLd09aa0RB?oc=5)
+
+---
+
+### [Gauthier pots pass in tight](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG9JcDRxY2dFZ05TZ1Y2ZFJYdVZBTkxpdnpaNXktTThlWmZfNGF6aWxPbkthbWUxM1pOMnF2QjQ2LU95dGdaYkd0UWpuSVQ3OGZCMDZ6SmtWcXdOLUpTcVV2Z0ZwX0JRQ205YTdiUHgyODVKdWF1Qk5uSm44X3dGZklCUWMwSk1LSDVLalkwWnVnSjNFYzZPNg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [NHL.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG9JcDRxY2dFZ05TZ1Y2ZFJYdVZBTkxpdnpaNXktTThlWmZfNGF6aWxPbkthbWUxM1pOMnF2QjQ2LU95dGdaYkd0UWpuSVQ3OGZCMDZ6SmtWcXdOLUpTcVV2Z0ZwX0JRQ205YTdiUHgyODVKdWF1Qk5uSm44X3dGZklCUWMwSk1LSDVLalkwWnVnSjNFYzZPNg?oc=5)
+
+---
+
+### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">traumatic glaucoma</span>
+
+<span class="news-basis">Link: “traumatic glaucoma” → predicted indication “traumatic glaucoma” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
+
+### [Greyhound LADBROKES HOSTED POTS 350m Thu 17 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dsRVpSMUFpLXB6ZU4tOWpmWmR1VXVYVFdnc2ljRWVWWlRtUlZ1dU8td0dPNzJGelA3bEhkNXRGdUlZb3RKbGZlNGFyaDBiOEJ3cTVzRG1WdlQtTUtRWUltcG9vaEVHQzlzS3BKYzZYR2l6dUI1TlI1QzNZNW5OOUJLWWx6UFB1Z0JtZkhEMTRLUnJWTHlnVU10MF9fVVpFeXdQTjFKdi1RNl9WTmd1dmhB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dsRVpSMUFpLXB6ZU4tOWpmWmR1VXVYVFdnc2ljRWVWWlRtUlZ1dU8td0dPNzJGelA3bEhkNXRGdUlZb3RKbGZlNGFyaDBiOEJ3cTVzRG1WdlQtTUtRWUltcG9vaEVHQzlzS3BKYzZYR2l6dUI1TlI1QzNZNW5OOUJLWWx6UFB1Z0JtZkhEMTRLUnJWTHlnVU10MF9fVVpFeXdQTjFKdi1RNl9WTmd1dmhB?oc=5)
+
+---
+
+### [Prepare for all your holiday cooking with a fresh set of HexClad pots and pans while it’s more than $450 off - Fox News](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQmdZVHhsS1hGWmgwb3VJMkZYRDhwQl91WEJHTXMtWk9EeHl4MWJ0UjBtYzZOZmxBX1YySTg2OTR5MEh0UW1pMDBJaGx2SXhFbUpEekxpaC1aeHpDclI5ZQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQmdZVHhsS1hGWmgwb3VJMkZYRDhwQl91WEJHTXMtWk9EeHl4MWJ0UjBtYzZOZmxBX1YySTg2OTR5MEh0UW1pMDBJaGx2SXhFbUpEekxpaC1aeHpDclI5ZQ?oc=5)
+
+---
+
+### [Clinical outcomes and regional corneal endothelial changes with an integrated vitreous-cavity versus anterior-chamber Ahmed glaucoma valve strategy for PDR-related neovascular glaucoma: a retrospective cohort study](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">neovascular glaucoma</span>
+
+<span class="news-basis">Link: “neovascular glaucoma” → predicted indication “neovascular glaucoma” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+---
+
+### [Tyrosine-containing fungal HscA orthologues contribute to host membrane damage](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WE9icHk1MTdvSF96UDJCbUZ4MlZHUHJWV2x0TXQzRmZKR05yWV9YMkQ4bU03RHNyQ2hDc0ZDdzFTM3AtUklta0NjbFJUWktSWldMZFhqSGhqMFI2VjBV?oc=5)
+
+2026-12-13 <span class="news-drug-tag">Tyrosine</span>
+
+<span class="news-basis">Link: “tyrosine” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE93WE9icHk1MTdvSF96UDJCbUZ4MlZHUHJWV2x0TXQzRmZKR05yWV9YMkQ4bU03RHNyQ2hDc0ZDdzFTM3AtUklta0NjbFJUWktSWldMZFhqSGhqMFI2VjBV?oc=5)
+
+---
 
 ### [This 11-Piece Cookware Set Is the Price of One All-Clad, and It Cooks ‘Just Like Those Fancy Pots and Pans’](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGxQbnduMWJLQTlVNDlmWXVjd1ZlQWwzUjVnaDZKd3lmYUU0Wk0xNkNOeGxVNmk2TjRRTFAxQ0xZYTNJbFc3dkEyM3R5OHNoeHlBTXBnYmhHYUJyYXd4dGZGT21sWG0yU3FBTU9OVGxwYlF6VTRIekQ2ZDdtejFGYWl5NEQ?oc=5)
 

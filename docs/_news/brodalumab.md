@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (19)
+
+### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
+
+---
+
+### [EVERSANA INTOUCH teams up with RDH12 Alliance and Eyes on the Future to fight rare eye disease in kids](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [PharmaLive](https://news.google.com/rss/articles/CBMiygFBVV95cUxOcTFwQU9pSjVIdjZFZkZ1QmxnM0htVnYyNDlBWXhZdkJQSHhXRE0xQnRzTGdjTzdTMEp1UzhBMm9OQ3R0WEQxTzVlb2NSNWU1MWFSX0RGQWpXVjNRTlNSWmhlZzVrUmlJazV0cnBTNTBDVUR0azZiSVlLemJYZ1pfRWVpZF83RXZub0JCSDA3VURPMjRieV9MUUdhcHV5UjQ5WVctT1BLc1FIWjc0OHJ5N29ZLVVEM2tGam9SSmlOcEVfSkZQeW1LM0lR?oc=5)
+
+---
+
+### [Man Dies From Brain Condition Linked to GLP-1 Use](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMixAFBVV95cUxOelNvUVlNRGU5Q2RTT1hidWhHWW1FX1BwX09zN21kSUFjUzkwOHF1NEh4LUk4dDlsZmVBbHlkM2lEcEZPNHhLWEV6VDQ3bFlVMk9rNzRwdkJNQjJJeTZLZnBpU2tCNUk1cThvWUFiTXgtc1djQTJScWdOeThLZlBfRUVwdmV1RURtY3F2MGh5M2RrTGk4akpjWGUwYkpSV3NsbEtjZVdud3djR3F1cW9ZQ3U4X3U5MEU1eEd5dUFxUEl5bDJG?oc=5)
+
+---
+
+### [Popular Weight-Loss Drugs Linked to Rare, Potentially Fatal Brain Disorder](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWNIX2pPZ3hlXzZwOTdpMzdZOTRTMHVYV1NYcl8xT2ptcUYtbDlfbVBzOUN3OWVkVUkxdEVkSGNhS1BWSVptalEzU0hhTE50bS1OYk1zTjBOTjRmbEhiSXRWQmhSN0Z3ZW1uZDNicEpJWlJSNEpmTHRfUGpTcHJmdXk0YTViaG5weVdDSC1xSmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXZjdV92QWNIX2pPZ3hlXzZwOTdpMzdZOTRTMHVYV1NYcl8xT2ptcUYtbDlfbVBzOUN3OWVkVUkxdEVkSGNhS1BWSVptalEzU0hhTE50bS1OYk1zTjBOTjRmbEhiSXRWQmhSN0Z3ZW1uZDNicEpJWlJSNEpmTHRfUGpTcHJmdXk0YTViaG5weVdDSC1xSmc?oc=5)
+
+---
+
+### [69-year-old dies with severe neurological damage — likely due to rare GLP-1 complication - New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalRRSjZxWG1HRmh1QWFqN080UDFyX0FkT05JSENLTTBGM2ZPT3ZmT3JCV2hHbm9pOF9KanNZbWpwdGdkNEdzZHl2d0pDakludUpKWkxWWG11RXZOQ3FtbnFPdWFUQlZDcFR0NVQ4dlhkR28xMlRhY0tyUjZYM19ManF2TWk1X0I5TkRuX21EWXU?oc=5)
+
+---
+
+### [A child regains sight after free optic neuritis care at Kandivali hospital](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0JSOFBCWDZuLU5RLUFReGxGUHV5eXE1VVhmaUtlZkJuSTNjRzZtZ1IwNDVuVEZYMjBjcWFQS0w1SE8tQl9BdlNBelVnV3JMWjBKSmYzZHN1QmZMS0wwNmxHcVBEYTc4Z3ZTQ3h0X2JQR09mSlE0amhuZXpPd3M3SHFjYm1yV2RHUjlXN1dPemE2YzNXVm1xRXpPRG8?oc=5)
+
+2026-12-15 <span class="news-indication-tag">optic neuritis</span>
+
+<span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0JSOFBCWDZuLU5RLUFReGxGUHV5eXE1VVhmaUtlZkJuSTNjRzZtZ1IwNDVuVEZYMjBjcWFQS0w1SE8tQl9BdlNBelVnV3JMWjBKSmYzZHN1QmZMS0wwNmxHcVBEYTc4Z3ZTQ3h0X2JQR09mSlE0amhuZXpPd3M3SHFjYm1yV2RHUjlXN1dPemE2YzNXVm1xRXpPRG8?oc=5)
+
+---
 
 ### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
 

@@ -1,0 +1,47 @@
+---
+layout: default
+title: "clear cell renal cell carcinoma (clear cell renal carcinoma) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 1 articles, 2 related drugs."
+permalink: /news/clear-cell-renal-carcinoma/
+last_modified_at: 2026-12-14
+---
+
+# clear cell renal cell carcinoma (clear cell renal carcinoma) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about clear cell renal cell carcinoma (clear cell renal carcinoma)?">
+<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “clear cell renal cell carcinoma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/regorafenib/' | relative_url }}">Regorafenib</a></li>
+<li><a href="{{ '/drugs/vandetanib/' | relative_url }}">Vandetanib</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [NT5M-mediated DDX5 stabilization maintains R-loop homeostasis to promote clear cell renal cell carcinoma progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZEJOLXdSQm5ZYkdKbk1FRExFYXlQa19seXJNbjBPaEpRYlZqVWl6TFhLMk04enZ3TTE2VWFLR3o2NFQxc3JhelFOc041SlRod0tCOUxxd25pa1lMTXRN?oc=5)
+
+2026-12-10
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZEJOLXdSQm5ZYkdKbk1FRExFYXlQa19seXJNbjBPaEpRYlZqVWl6TFhLMk04enZ3TTE2VWFLR3o2NFQxc3JhelFOc041SlRod0tCOUxxd25pa1lMTXRN?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

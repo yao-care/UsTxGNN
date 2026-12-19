@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (22)
+
+### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
+
+---
+
+### [Simple diet shift before cancer surgery may improve patients’ outcomes - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhGV2ZRVWJRZndJSERSbnljSXNyQU5nWm83cFVzNnBNX25YSS1pQnJDQkdmZUFsVDFDSmRzVUhMWkxvQ3V0NGY1Y0lCeDE4X2RHUkxyWldHWlpCN2VIci1lWW9QSXZBaXBybTVxMGp2d3doS1UwUWMxbUl4c3Y4M0lVd0ozQTJHQXV5MEEzazJQTkR6MlFRbXVrQWoxbHFyaWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhGV2ZRVWJRZndJSERSbnljSXNyQU5nWm83cFVzNnBNX25YSS1pQnJDQkdmZUFsVDFDSmRzVUhMWkxvQ3V0NGY1Y0lCeDE4X2RHUkxyWldHWlpCN2VIci1lWW9QSXZBaXBybTVxMGp2d3doS1UwUWMxbUl4c3Y4M0lVd0ozQTJHQXV5MEEzazJQTkR6MlFRbXVrQWoxbHFyaWc?oc=5)
+
+---
+
+### [When scans can’t find where cancer began, how a blood test can offer clues - The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMjczTHlabVlsTld3X3YzZlE1UVdYZDJDVW1VdHFWRF9CQ3N5ekdkQTJJMk1ZcjRzSlVFbF8xTy1XWGVIOGJUekdMT0JWUk1ab3JXWGhMMFh4ZHRQSkVzaVNfZEpINWtHVVVUNm9VMVhJdXhRNFo0dUlKV3BLQUhjamxVMGRXYUxUdVRJSkZidm9BQWhGU2E0bVhxeFF4QkpQcGU5SHhnZ2RFNjZaRFV3aWpWZUtyY3RpLTdiSzU0ekk2dVlFbVFqSGc5Sy14UWUwcXJTN2RWdXNfRG4zYjlIMERXWkvSAeoBQVVfeXFMUHkwX1JKMFVMdnNLQmRpSmdYWloxY254eWJfX1BJaHMxdVdWUTVJck1Ub3I2X2t1MXRuUXpTMmtrM1NFckZBMkwyaDExWXNWUUp2MnJrR3EtRnFzSHlrZ3N1WjA4U2dIY2NCVjBFTXVrd0drNzBuWFpLbDZvZFkxbVo4V00wVEwwLWF3N0hIRWNKVWdsdXNpSWM0VDliN242OFk0bUV2QU5zdDR2bmJGd2RKMF8tWHJONk9sM25MMXhVVC0xSktDS1UxU0wycUNUbmZNVTI2RjI5cUZhUV9xZXJkaXVPVTdKdkJn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMjczTHlabVlsTld3X3YzZlE1UVdYZDJDVW1VdHFWRF9CQ3N5ekdkQTJJMk1ZcjRzSlVFbF8xTy1XWGVIOGJUekdMT0JWUk1ab3JXWGhMMFh4ZHRQSkVzaVNfZEpINWtHVVVUNm9VMVhJdXhRNFo0dUlKV3BLQUhjamxVMGRXYUxUdVRJSkZidm9BQWhGU2E0bVhxeFF4QkpQcGU5SHhnZ2RFNjZaRFV3aWpWZUtyY3RpLTdiSzU0ekk2dVlFbVFqSGc5Sy14UWUwcXJTN2RWdXNfRG4zYjlIMERXWkvSAeoBQVVfeXFMUHkwX1JKMFVMdnNLQmRpSmdYWloxY254eWJfX1BJaHMxdVdWUTVJck1Ub3I2X2t1MXRuUXpTMmtrM1NFckZBMkwyaDExWXNWUUp2MnJrR3EtRnFzSHlrZ3N1WjA4U2dIY2NCVjBFTXVrd0drNzBuWFpLbDZvZFkxbVo4V00wVEwwLWF3N0hIRWNKVWdsdXNpSWM0VDliN242OFk0bUV2QU5zdDR2bmJGd2RKMF8tWHJONk9sM25MMXhVVC0xSktDS1UxU0wycUNUbmZNVTI2RjI5cUZhUV9xZXJkaXVPVTdKdkJn?oc=5)
+
+---
+
+### [New blood test may detect deadly cancer in its earliest stages, researchers say - LiveNOW from FOX](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5)
+
+---
+
+### [New blood test could catch a deadly cancer before it’s too late, researchers say - Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5)
+
+---
 
 ### [A Pancreatic Neuroendocrine Tumor Mimicked a Cystic Neoplasm](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
 
@@ -51,6 +101,16 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <span class="news-basis">Link: “cystic neoplasm” → predicted indication “cystic neoplasm” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmpxRG9iYjgxZWZNTWhCc3AwY21ibEp3eldkbGdzVGtfTl9xOHBleGRRWTRnWXhndF9tOXZ2Mmp0bld2NEllWld4MmJiQUJDN20zNlVPelQwU1lWSXE5OWhhN3V6RkFEbUhhX3FhU1JLZGtybmFEdGo0SnpMQzdSekkzZWI4Q2hsbldrZ0lB?oc=5)
+
+---
+
+### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 
 ---
 
@@ -71,6 +131,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm9ncVA0
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdE8wSWU3VUNiS1g2VGVLTThWdFdzVVQwS0VhLWUtYVlVbDNuOW9kVFpxMVA0Ym4yeWpsWlRHampVampvU29HWkIxdnZVVERsTVFfUEJ6Mld0azZzdnlaODhsT0JmbVhWanpnTDZFMHh2UzMzNnRNLTdwVEFSWTBWSWs4WW1pb3pmMEY1QnRRSi1Fa3E2Szd1YllNemRPOVAxZVE?oc=5)
+
+---
+
+### [Metastatic Colorectal Cancer and Nausea: Management and Nutrition Tips - Everyday Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZOc3VtMmU0eS01WlFxSy11Mzk2WkFnWXRER2dZNDVYbWdNTkl6b1pRRzIxbUxKY0NHTExpR1ZjbVlmT1BuWjI5bEQ0dEdfTHNWY0RadW1BZGJocEQ4R1FVaW84YWkyTUd0ZFMwVUl0bzRHN2RScE9NM1FFUFZ3NXl6U0xGMFNDdUxvUA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZOc3VtMmU0eS01WlFxSy11Mzk2WkFnWXRER2dZNDVYbWdNTkl6b1pRRzIxbUxKY0NHTExpR1ZjbVlmT1BuWjI5bEQ0dEdfTHNWY0RadW1BZGJocEQ4R1FVaW84YWkyTUd0ZFMwVUl0bzRHN2RScE9NM1FFUFZ3NXl6U0xGMFNDdUxvUA?oc=5)
 
 ---
 
@@ -191,36 +261,6 @@ Source: [WRAL](https://news.google.com/rss/articles/CBMingFBVV95cUxQc003VDhXdkxh
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUDVFZlRneXUwaEROS3pwS3VQWmZJRkVRUVFLTklmbC14dlpUU3ZWTUtqOE1LNDczVFdiUExMVlR2d0Z6RDFrbHlNUXdPUERzQ2QxNXJmdnpkQUZxRVAyMklqVDdWOFRYS3dqRDhBN3I0VkRXbHotYVhadmQzZDkzQXFMaU1iYk9wMV9LQ2xPX3RFYU1mYldIbW9ZNHB1RzRrNkcwaA?oc=5)
-
----
-
-### [Bacterial toxin produced by E coli leading suspect in rise in bowel cancer among under-50s - The Guardian](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVBnYVppRkMtdUJrYWs3b0tESFNjTU4wOE5JeERpeFFtdUpGb3FLdlZCekxyY3JUNDVlM2dLZ2pLeTR6RGdVSXAzUllyRUU0NWh2T0tTWkZnMnFRY20tLVpEV05XbXFRT1dMUmtQM2l3cDlCWHdqWm1UM0p0THplVlJqM2xXZHllTk5XZ3M0bEtYeGY2Mkp0LQ?oc=5)
-
-2026-11-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVBnYVppRkMtdUJrYWs3b0tESFNjTU4wOE5JeERpeFFtdUpGb3FLdlZCekxyY3JUNDVlM2dLZ2pLeTR6RGdVSXAzUllyRUU0NWh2T0tTWkZnMnFRY20tLVpEV05XbXFRT1dMUmtQM2l3cDlCWHdqWm1UM0p0THplVlJqM2xXZHllTk5XZ3M0bEtYeGY2Mkp0LQ?oc=5)
-
----
-
-### [Ericka Hart reveals stage 4 colon cancer diagnosis more than a decade after breast cancer battle](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1pOGxIcUoydEtPOEg0ei0xMDVpb05uYk5iMkxVMEJJVTFlWUNuNHk0N2JiLVJiWlZoTTI3NkJpUFpYMTBPR0d3TDVGVzdTWnJMMHVaXzFfeEljaFlrMjd6TWUzQ3RfMGEtU1RmSmRUTzNhXzBlck5aZ2YteEl4THJuYTdnVHZO?oc=5)
-
-2026-11-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNy1pOGxIcUoydEtPOEg0ei0xMDVpb05uYk5iMkxVMEJJVTFlWUNuNHk0N2JiLVJiWlZoTTI3NkJpUFpYMTBPR0d3TDVGVzdTWnJMMHVaXzFfeEljaFlrMjd6TWUzQ3RfMGEtU1RmSmRUTzNhXzBlck5aZ2YteEl4THJuYTdnVHZO?oc=5)
-
----
-
-### [Study links microplastics with the rise in deadly colon cancer cases - NZ Herald](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzg4UnBGX2xaMWY1cHZSYzVNS0NhLUV6OG84eTM2WTJpVGZtU3R4R3VXUmlTaFdRNzBLaEVJU2dKU1dLUTBBcGxYZkU0cnJ6U0RLeTlCYWU1WjFJZHBIQi1PWVFVU0xCeWF0OXNCZ3N3V1ZQZUFHNEY2TVY0RjdBa3ZsanN0NlZaWl90XzRVd3NaXzZFOGcxek1qOEpWZUQteE1ZQm50RlpKR3cxTW55SmZEU3ByQ0E0NTJsV2kxd1I?oc=5)
-
-2026-11-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [NZ Herald](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzg4UnBGX2xaMWY1cHZSYzVNS0NhLUV6OG84eTM2WTJpVGZtU3R4R3VXUmlTaFdRNzBLaEVJU2dKU1dLUTBBcGxYZkU0cnJ6U0RLeTlCYWU1WjFJZHBIQi1PWVFVU0xCeWF0OXNCZ3N3V1ZQZUFHNEY2TVY0RjdBa3ZsanN0NlZaWl90XzRVd3NaXzZFOGcxek1qOEpWZUQteE1ZQm50RlpKR3cxTW55SmZEU3ByQ0E0NTJsV2kxd1I?oc=5)
 
 ---
 

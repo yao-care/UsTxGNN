@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Outlook on the Inflammatory Bowel Disease Treatment Market Reveals Major Growth Opportunities Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
+
+2026-12-16 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS19WLUNCN3FoNm9MenIySTU3dE81OXc5R0Y2VFlod2pjYzUyZFlEVDJLV3N4Y3JOaHhBd3E4cGs1ZTNQdTN5T28tcU1hcnJ4NEdKQlVlYWI0SG40ZUtJX3RZU0ItSEk5YjhJQ2N0UXdxZnVfYnB6aG1Ec1RkaURwbDBpYXphV3ZCVERrUERmZXk0TEhnX21B?oc=5)
+
+---
 
 ### [Popular salty snacks linked to 32% higher risk of chronic bowel disease - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOY1JsMUg3dUVpM3VkcEFqT2pvUVFCbXJCLXZ6T2ROUHZYcWRmZzBXaUZvOVUwMTlXSFdHdlowZHZFeFR3TVR1WGtDTE1acUV1dEJoMDE1MDNaWkRTclVrbzh0ZFVOMUV2aklDLVVvZw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 27 articles, 1 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 37 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>37 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (27)
+## Related News (37)
+
+### [Hidden Christmas traps Paragon Vets wants pet owners to spot - Cumbria Crack](https://news.google.com/rss/articles/CBMingFBVV95cUxQNi1TVDJNMHhTbXJDek9CQnBDdXM3aUhrSWl4cVhzdVloZU5hTUdlRkNBMUZfc3lFTVZPamVuOHJlNTFlckxSVm91VnZQT3hFRzhfbi1OdHVoZkNINUh2UDQ2MlpPSlZFNXBlZzAwdFRCVVZzLU4xeEJ1bmJHN2VIc1l3MXZXNkpaQ2RkTWN2REdFcWNtdi0tX2lqOVM3QQ?oc=5)
+
+2026-12-18
+
+Source: [Cumbria Crack](https://news.google.com/rss/articles/CBMingFBVV95cUxQNi1TVDJNMHhTbXJDek9CQnBDdXM3aUhrSWl4cVhzdVloZU5hTUdlRkNBMUZfc3lFTVZPamVuOHJlNTFlckxSVm91VnZQT3hFRzhfbi1OdHVoZkNINUh2UDQ2MlpPSlZFNXBlZzAwdFRCVVZzLU4xeEJ1bmJHN2VIc1l3MXZXNkpaQ2RkTWN2REdFcWNtdi0tX2lqOVM3QQ?oc=5)
+
+---
+
+### [“Death Traps”: Driverless Trucks Are Now Hauling IKEA Furniture Down Texas Highways at Night — and Truckers Say Their Jobs Are Next](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeEJSUGl2ZDVpLUZCMERFZFdNUUhNTXVsVUlGcmFYcVA5QUQ5SFpPc1p4XzRxTDRzZDROeDdmaExRVUR3ME9NN3lDaW5TZ3NIRHc5NmZleWFjZmlnWl9kY2hmS1F5T244Qms5QXAzb3V0UXY0YjdiSzBJSkZFR1I0d2xkVDZGSGxMb21DSGxUb0pWNFpndnNnb3ZKQzNsT3A2R2VTS1lCUVE5NllTZVRJQm9LbzBPOXZxNE5ucFNWWXBuaFFVVXlGbGhDbXBRY2R5X2l1azdCTzRySGppMkJjNXgwYllHU3M?oc=5)
+
+2026-12-17
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeEJSUGl2ZDVpLUZCMERFZFdNUUhNTXVsVUlGcmFYcVA5QUQ5SFpPc1p4XzRxTDRzZDROeDdmaExRVUR3ME9NN3lDaW5TZ3NIRHc5NmZleWFjZmlnWl9kY2hmS1F5T244Qms5QXAzb3V0UXY0YjdiSzBJSkZFR1I0d2xkVDZGSGxMb21DSGxUb0pWNFpndnNnb3ZKQzNsT3A2R2VTS1lCUVE5NllTZVRJQm9LbzBPOXZxNE5ucFNWWXBuaFFVVXlGbGhDbXBRY2R5X2l1azdCTzRySGppMkJjNXgwYllHU3M?oc=5)
+
+---
+
+### [Kevin’s Christmas traps leave the Wet Bandits with a headache - Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+2026-12-17
+
+Source: [Social Care Today](https://news.google.com/rss/articles/CBMingFBVV95cUxNNWtxSkg2U0dweUdsMGtWT0c2TUhxTXBPX0d0OENaNmUtRTNsb0FSZGJXc2RMYjZKQ0Z1TTZjZ09BMFJLTWtldkQ3TWVReTBuQXlkRDBKcV9uckhWbkN3aEEzMU1UZ3Vpc2pWVnZpWXpiTXpyRHkxUUp3QUFIekc2Q1lfRElaZDNMVFdNLTJ0NzZtTWRfV1NmQ1BkaDR3Zw?oc=5)
+
+---
+
+### [#NigeriaDecides2027: 10 election misinformation traps and how to spot them - Africa Check](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUZlZE53OU91amR2cDdKUVg2MWpwRXV2cVl5RGl6MFZEZDZ5NGstbk95ejVhOEM2THJTNHMyRnpzYTZEeEs3VFVMbFNJQkZJQ1hScEN3SlNiU0s1SzJScmU2NXRUNkFzc25jZFFlMzllemozSXJnMUZqRkdZQnRGR0U4TEVlUmRaOUJkV2VRRDNYb3dwbGRRUjdVYUNCVXpZcHctSFJvcDVaM1FNeFpJ?oc=5)
+
+2026-12-17
+
+Source: [Africa Check](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUZlZE53OU91amR2cDdKUVg2MWpwRXV2cVl5RGl6MFZEZDZ5NGstbk95ejVhOEM2THJTNHMyRnpzYTZEeEs3VFVMbFNJQkZJQ1hScEN3SlNiU0s1SzJScmU2NXRUNkFzc25jZFFlMzllemozSXJnMUZqRkdZQnRGR0U4TEVlUmRaOUJkV2VRRDNYb3dwbGRRUjdVYUNCVXpZcHctSFJvcDVaM1FNeFpJ?oc=5)
+
+---
+
+### [RareX homes in on potential copper traps - The Australian](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExzSWo1RERDU3VNd3VKNmtDMkhON3NyOVA4eWpIWFZMcXVuWEs2OVplbEd3MGFMSEVKbUhEU1N3aEVmRWU3YkRHZU4wYXpGQ1V5Y2pESE8ybGtrMUdsaVpQMFlpZ0xJYnlHamQyLTVVRTdmcUw5WHdsRS1IUTAyc3pnSHE0STN6VHNDSjY4T0dsZVVIeXBIQjFkc3lhVlBqRVdzVGpTckt5YXhLT1FxYU56OFlfN3l2WmczRGI5bnhPT0kxQVBESlZ6Z21WX2hUWklzT25PRlFpSjc3aXVn?oc=5)
+
+2026-12-17
+
+Source: [The Australian](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdExzSWo1RERDU3VNd3VKNmtDMkhON3NyOVA4eWpIWFZMcXVuWEs2OVplbEd3MGFMSEVKbUhEU1N3aEVmRWU3YkRHZU4wYXpGQ1V5Y2pESE8ybGtrMUdsaVpQMFlpZ0xJYnlHamQyLTVVRTdmcUw5WHdsRS1IUTAyc3pnSHE0STN6VHNDSjY4T0dsZVVIeXBIQjFkc3lhVlBqRVdzVGpTckt5YXhLT1FxYU56OFlfN3l2WmczRGI5bnhPT0kxQVBESlZ6Z21WX2hUWklzT25PRlFpSjc3aXVn?oc=5)
+
+---
+
+### [Musk Says GTA 6 Coil Traps Thieves: 1 Quote, 0 Licenses](https://news.google.com/rss/articles/CBMinwFBVV95cUxPakxKVUIxVGxNQkdGeUJpek1yM0tFMzltR0tzb1loUjRxZ0dhdmxxX3FnRVVCTGd1RUFiX3lCMjdyTkwzWVJ3WW5pSXRYWDBpTWxSTTVleUhIVU1BZElmeVV5ZUNBYWZZYm1OaWpQSXJ2bXEwYUl0X3VrZEU2ZnQ5eENKenQ2bk9FNl84UU5oTHIwY2JKR09aVVg1QjFPZU0?oc=5)
+
+2026-12-17
+
+Source: [shattered.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxPakxKVUIxVGxNQkdGeUJpek1yM0tFMzltR0tzb1loUjRxZ0dhdmxxX3FnRVVCTGd1RUFiX3lCMjdyTkwzWVJ3WW5pSXRYWDBpTWxSTTVleUhIVU1BZElmeVV5ZUNBYWZZYm1OaWpQSXJ2bXEwYUl0X3VrZEU2ZnQ5eENKenQ2bk9FNl84UU5oTHIwY2JKR09aVVg1QjFPZU0?oc=5)
+
+---
+
+### [We Deserve Streets That Aren’t Death Traps - California Globe](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRZzRZWWxzZUpyakV1ZEU3Ri10WGNZeU5DWThZVUtFeUZ0TU1IWndjaHRVaGwzVjA5WUpBd2VXelZNQVBkUXdyMjBIYlVwbV9NS2FHRS1tSWtDN2dKdG51ZkV5dzZOUnNRam5SVTBzSjNqUHhHWGZnb1VkbmJvZw?oc=5)
+
+2026-12-16
+
+Source: [California Globe](https://news.google.com/rss/articles/CBMifkFVX3lxTFBRZzRZWWxzZUpyakV1ZEU3Ri10WGNZeU5DWThZVUtFeUZ0TU1IWndjaHRVaGwzVjA5WUpBd2VXelZNQVBkUXdyMjBIYlVwbV9NS2FHRS1tSWtDN2dKdG51ZkV5dzZOUnNRam5SVTBzSjNqUHhHWGZnb1VkbmJvZw?oc=5)
+
+---
+
+### [Video: THE LOWDOWN Scene Traps Ethan Hawke's Lee in a Trunk](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHBwMkhfUGljSzBhTTlCSnc1VlV2bXNHOWluZnAtazNmbDU4c2Z0bEpPeEpKb3VSaG1DQ0RFRlI0TnNtM0hYb2VTdnZRYWxiaTR2OHVGZzF2MW1qZnhwejg2a0Fhc3NQbVBVVDlZVjMzMERfM19Tamd3OXQ0bjdWcHhuMXdvYlFJT3NIR2FOdmYta3VDTmowT1R3bUMxTmNJQUZXMmt2ejR3UlhhNFBN?oc=5)
+
+2026-12-16
+
+Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHBwMkhfUGljSzBhTTlCSnc1VlV2bXNHOWluZnAtazNmbDU4c2Z0bEpPeEpKb3VSaG1DQ0RFRlI0TnNtM0hYb2VTdnZRYWxiaTR2OHVGZzF2MW1qZnhwejg2a0Fhc3NQbVBVVDlZVjMzMERfM19Tamd3OXQ0bjdWcHhuMXdvYlFJT3NIR2FOdmYta3VDTmowT1R3bUMxTmNJQUZXMmt2ejR3UlhhNFBN?oc=5)
+
+---
+
+### [Private Credit Funds: Trips and Traps - Akin Gump Strauss Hauer & Feld LLP](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdGNaLUFjNmtQdkJpTVZENThrVkpHYlZPbWxjR0FtVDNzeWg4R0tXZXFaNlJ1bmw2M0RGbzNETV8yOXdqQU54N0prckcxa1Y2a3dTcVBPVkcyeHBqWHZPRHdacmZubFdBYUVrNEl1aUxaY2o4SHVfUjVBZ2VQQUNVVDZwZmp2Z3M?oc=5)
+
+2026-12-16
+
+Source: [Akin Gump Strauss Hauer & Feld LLP](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdGNaLUFjNmtQdkJpTVZENThrVkpHYlZPbWxjR0FtVDNzeWg4R0tXZXFaNlJ1bmw2M0RGbzNETV8yOXdqQU54N0prckcxa1Y2a3dTcVBPVkcyeHBqWHZPRHdacmZubFdBYUVrNEl1aUxaY2o4SHVfUjVBZ2VQQUNVVDZwZmp2Z3M?oc=5)
+
+---
+
+### [Victory! Hidden Hills, California, Bans Cruel Glue Traps - People for the Ethical Treatment of Animals (PETA)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk9MYXBOTjlhVEtNZVNGVU5pZTBOOVgwbTBrc0lRYUQ0cVpzS05OQWlnVjJ3YkJtN3l5ZWp6YW5vRFlHT2ozRUdYSHQ5bnZ2ZXR2RFNDSV94TnRtaHZSdVZYQjl2bFkxMjV4MHh0ZDRMWDJwc3pvallCY3A5M1BEVTNJZWxQMXJHai1tenM3d2FmbGJQakRoa25jZnY?oc=5)
+
+2026-12-16
+
+Source: [People for the Ethical Treatment of Animals (PETA)](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRk9MYXBOTjlhVEtNZVNGVU5pZTBOOVgwbTBrc0lRYUQ0cVpzS05OQWlnVjJ3YkJtN3l5ZWp6YW5vRFlHT2ozRUdYSHQ5bnZ2ZXR2RFNDSV94TnRtaHZSdVZYQjl2bFkxMjV4MHh0ZDRMWDJwc3pvallCY3A5M1BEVTNJZWxQMXJHai1tenM3d2FmbGJQakRoa25jZnY?oc=5)
+
+---
 
 ### [Spend $100 to save $20? Holiday shopping traps that cost you more - WCPO 9 News](https://news.google.com/rss/articles/CBMivAFBVV95cUxORWZfSW92MUJQYjdzREhqcHJDVV9LbE45SllYN212ZGZyYTVwVFBQcllReExWWWJENkg1NmIxb1k0eHJFZU80NWNYZlByTlp1dldmSU45Sk1NVEVISVRKekZDVC0xV2dHT19XcldfcFQ3cTc1SUFud2FJRjFSN0dnZkozbFNRaFNfdHF5N3FEWU5tdkpCTVJ1Z0lyazRDTDc1b0ZNX0hlWWNESkplM2Jub2d3ZVhvQ2FQWjZpZw?oc=5)
 
@@ -109,6 +189,14 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQV9HQWd3VHV
 2026-12-11
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMingFBVV95cUxOaUlZOWRaT3puZWVkbUVzeVB6Q0MwVmxnZmJueXVFNEhRSHRFUjJpS0hNcE9KaGEzMTNFSHJ0bFBGc0l0OGhDYS05dTVEZ3VsdWJneGdsWnF1TEEwUG5UY3lmNFNVc2pyWUFqemNBaEt6RUpiSTFiNEE3ZHhLSWFOUlpPMmNDLWJYa1hqRVp0XzBhR3Y1WHVUamp4YUxTdw?oc=5)
+
+---
+
+### [Glue traps can be death traps for wildlife - Inyo Register](https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxMZmhtLUFKdi1IdTZpS2ltVUM4NDFTYnhHNFVMc1ZfNjNrRnhNQTNDMEhWeHpOMk9uamZQWFhaLXFGd0FxQmxEaWViQ2p4S29YVU4zYndtS3BidHpmTzRrUkd6NEFSa21ZVDdLVGRSYmNncTRodUtsM0ZmZzB2OFFmOWh3alJuWHNaMUZFZUJoUnhadlRDOW9PSjBLb1JYYXdETUJvQmM2Wm54NVkzSU5LNjZiX1NEbXJrR0V0UkttWExu?oc=5)
+
+2026-12-10
+
+Source: [Inyo Register](https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxMZmhtLUFKdi1IdTZpS2ltVUM4NDFTYnhHNFVMc1ZfNjNrRnhNQTNDMEhWeHpOMk9uamZQWFhaLXFGd0FxQmxEaWViQ2p4S29YVU4zYndtS3BidHpmTzRrUkd6NEFSa21ZVDdLVGRSYmNncTRodUtsM0ZmZzB2OFFmOWh3alJuWHNaMUZFZUJoUnhadlRDOW9PSjBLb1JYYXdETUJvQmM2Wm54NVkzSU5LNjZiX1NEbXJrR0V0UkttWExu?oc=5)
 
 ---
 
@@ -237,14 +325,6 @@ Source: [CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3lOaGIz
 2026-12-03
 
 Source: [Andro-News](https://news.google.com/rss/articles/CBMiigFBVV95cUxPclNmclp2LU1xX2gyamJ3UjRJOHA3WWMxV3JTWHNueDhuUHI2SVJreVFncWFGWk56MUo2aUZvZ0xuQlRVSlR2QWV6YnhWUDFwdTRUUE5SVWZkcDFaWHhhaFlBelA4eWpiSEZFYjBWZGw3VTNOQjVXOG1DclY0S2FPVFk2T3hxLUtsSUE?oc=5)
-
----
-
-### [First-of-Its-Kind Drug Shows Early Promise Against Prostate Cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJzcUYzN3l4WU94eGRXYUtRdHpaZTNDNGptNnA5MWxuMy1MVjlqd3B3UUxXVUFpVk9BZGluUE5fZzZncmxiLVMxWlFrMmVxMlRyeW15MHBlbFFCcVp3T3R1a3dwNFBDRjJsc0JGdVh3TkQyaUZ1N25ObmlrUkNudVdyODk3bFdyMFJsNEViTlBWOE05SlI0OERUcjF0bGtNWV8wcmFoMTg0TmZ6MWVFUl9YMkc1ODhyRm50akNR?oc=5)
-
-2026-11-17
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJzcUYzN3l4WU94eGRXYUtRdHpaZTNDNGptNnA5MWxuMy1MVjlqd3B3UUxXVUFpVk9BZGluUE5fZzZncmxiLVMxWlFrMmVxMlRyeW15MHBlbFFCcVp3T3R1a3dwNFBDRjJsc0JGdVh3TkQyaUZ1N25ObmlrUkNudVdyODk3bFdyMFJsNEViTlBWOE05SlI0OERUcjF0bGtNWV8wcmFoMTg0TmZ6MWVFUl9YMkc1ODhyRm50akNR?oc=5)
 
 ---
 

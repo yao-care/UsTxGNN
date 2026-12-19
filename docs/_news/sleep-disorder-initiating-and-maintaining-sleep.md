@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 3 articles, 5 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 5 articles, 5 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Smoking weed to sleep? New study reveals a surprising risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jclhZaERLeEpMb1BSYkdwUWhxM3RHbG1JbUFZeGtGSkU5MGtjTDRhU2FrVGJRMl94NEtPU0xDWV9DenMwSFFrUURKcE83MGRpV0JsSmR4WmxneEhNZDI2VDRpQktqMzc2ZHZRVDhxam9WdmEtNkQ40gF8QVVfeXFMTWJQMVhPclBBRjIyay1CdjY1SXhfVGlnQ1lfWFJtWlByMzRTTy11SlVUdEM0bTdYNWdJT0NXX3ZpLVBWUnVXWUFhRWdld1ZTV0l2VHFRUnR4Z0dEb3dZWGVmZ0VjSXhwM2xCamhfZUlpUFF3Y014NnlIT1V6aA?oc=5)
+
+2026-12-17
+
+Source: [NewsNation](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jclhZaERLeEpMb1BSYkdwUWhxM3RHbG1JbUFZeGtGSkU5MGtjTDRhU2FrVGJRMl94NEtPU0xDWV9DenMwSFFrUURKcE83MGRpV0JsSmR4WmxneEhNZDI2VDRpQktqMzc2ZHZRVDhxam9WdmEtNkQ40gF8QVVfeXFMTWJQMVhPclBBRjIyay1CdjY1SXhfVGlnQ1lfWFJtWlByMzRTTy11SlVUdEM0bTdYNWdJT0NXX3ZpLVBWUnVXWUFhRWdld1ZTV0l2VHFRUnR4Z0dEb3dZWGVmZ0VjSXhwM2xCamhfZUlpUFF3Y014NnlIT1V6aA?oc=5)
+
+---
+
+### [Midlife sleep drug could almost double risk of heart failure - Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+2026-12-12
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZnRXExNkNSUjZFM08wSncyVTZHdmxVWEE0RUU3NEYxZHVrdUkwdzRsNFZodXEtS0JmX1lydU5ZSFEzMnlHbVphbER0aEUzdV9aY0dfUVM1LXNlbmc0eEdXX2M1aHFnbHVMNzFKQTRtT1BsZlRTdHRXQWVWaVVNc09zRHVnTS1sY24tclNBdnVpMDZCMFlRQnc5Y2Z6czhyZDZvaUVB?oc=5)
+
+---
 
 ### [Insomnia Health Risks: 5 Expert Sleep Strategies - Daily Beirut](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2c0c0VSZ0w0SGdBbXloWGMzdjk4VW85OUhjbGFxYWxZWTN3WERNMndRV0dMQjktS2ZfX21vWVRtc3NJNEtuSFlrTkkzSnpnekMyM19iY3JiVGo1TGpoSWI0bDdGQklhemRteVlwbWpqV2U1dEd6ZWhCS0kyLVN6TVpJSUdORUNSalVkbGlYVmxUZmlycUVob0J3?oc=5)
 

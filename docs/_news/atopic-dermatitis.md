@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dermatitis (atopic dermatitis) News"
+title: "eczema (atopic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis (atopic dermatitis). 20 articles, 1 related drugs."
+description: "Health news about eczema (atopic dermatitis). 21 articles, 1 related drugs."
 permalink: /news/atopic-dermatitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# dermatitis (atopic dermatitis) News
+# eczema (atopic dermatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dermatitis (atopic dermatitis)?">
-<strong>dermatitis (atopic dermatitis)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about eczema (atopic dermatitis)?">
+<strong>eczema (atopic dermatitis)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dermatitis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “eczema” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Mom's gut health and biology during pregnancy help predict child's eczema risk - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjg3bzVxTGNpVlQyTTlPYTBaeElUekk2dXYzTGtiVmZmT25CNjRjOEI3NUZTQW5hUlJnU2d0dUlnUEdoS2VCbk9rT0Y3amh2QWxfa0U0Zm9MaFUxaVhjVlYwVFZWaXhTUHNhV0ZMYUN1d0JiZVVvMU1BLURLeFR1UHBB?oc=5)
+
+2026-12-14
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjg3bzVxTGNpVlQyTTlPYTBaeElUekk2dXYzTGtiVmZmT25CNjRjOEI3NUZTQW5hUlJnU2d0dUlnUEdoS2VCbk9rT0Y3amh2QWxfa0U0Zm9MaFUxaVhjVlYwVFZWaXhTUHNhV0ZMYUN1d0JiZVVvMU1BLURLeFR1UHBB?oc=5)
+
+---
 
 ### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
 

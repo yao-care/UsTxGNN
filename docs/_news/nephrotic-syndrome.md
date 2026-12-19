@@ -3,9 +3,9 @@ layout: default
 title: "nephrotic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nephrotic syndrome. 2 articles, 2 related drugs."
+description: "Health news about nephrotic syndrome. 3 articles, 2 related drugs."
 permalink: /news/nephrotic-syndrome/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # nephrotic syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about nephrotic syndrome?">
-<strong>nephrotic syndrome</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>nephrotic syndrome</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “nephrotic syndrome” 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Rituximab May Improve Relapse-Free Survival in Children With Frequently Relapsing or Steroid-Dependent Nephrotic Syndrome](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWgtSzk3N3JLMDV5Yl9PVTgxcDRVS0R1TGlwX2tzQ2pseXBBYjhjS0tPc0EwTFEyeklic09xYk5CTFVhblVvNGs5UmQtSFVGR1ZIN0dfVTBGZC1BVFF3eHVKSDNMSFlUV0hQQlRzMENSYWN0VW9CNEUzYmlqRXVmTGIwcktxamk2VGdnWFZCNGdiSVFYVFNoZ2Jxb1djSDJpSHBIaVZ2dFltU25yYThZQW12ZG9yM1dGNThWOEwxcHk1WXowMWR2OWFEOGFQcTZnUGpLQk01VnlIR1NKd1lV?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWgtSzk3N3JLMDV5Yl9PVTgxcDRVS0R1TGlwX2tzQ2pseXBBYjhjS0tPc0EwTFEyeklic09xYk5CTFVhblVvNGs5UmQtSFVGR1ZIN0dfVTBGZC1BVFF3eHVKSDNMSFlUV0hQQlRzMENSYWN0VW9CNEUzYmlqRXVmTGIwcktxamk2VGdnWFZCNGdiSVFYVFNoZ2Jxb1djSDJpSHBIaVZ2dFltU25yYThZQW12ZG9yM1dGNThWOEwxcHk1WXowMWR2OWFEOGFQcTZnUGpLQk01VnlIR1NKd1lV?oc=5)
+
+---
 
 ### [Nephrotic Syndrome With Chylous Ascites Revealing AL Amyloidosis: A Case Report](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3NTRlY1TDlLN3QwNjRPUG5zaElRdzZLMDFNQ2FSbEFJdWVSQlNqMXFFZXRFajhmVng5ZHFCS1VaYVlLRHN4SlVzNWVsWjg5bDJ6dVlfYVFVMWo4NlRubDZUZ3dCTTY0enFGRUsySHRsNWRPQzVGNHFjOE5oQlpaWk5zQm9QWHE1dTUyRm5feDZ1U2hFN29FUFhYYWR0NVdwTG1odU9LZkpiZXFhX25zTUZOMVdQWDU0OW5WMHhtc1k2V2treXd1ZUlzakhWSjVudkE?oc=5)
 

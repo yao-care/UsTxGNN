@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 9 articles, 6 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 16 articles, 6 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>16 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,63 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (16)
+
+### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
+
+2026-12-17
+
+Source: [Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
+
+---
+
+### [Greyhound Ladbrokes Hosted Pots 520m Thu 17 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMipAFBVV95cUxOck9aVFBYWUxpM3huUFZ4RzV0RjJwdDFWekVKcWI0M1EtLXFZMklSUTZyRWpnMUVmM0dtblJVSTNVV0tCakE0Z2xqQ3pCaC15S2ExcFJVNVF2SzNpNi1TcjJVZEdQMkdNUnIwQm9IckRldTVqbk9RTll5TVprbUNZbFc5WjBaM3p2dGYzdjlCcEJNWU9NTG83OXU1SW92ZXI3SDlWWQ?oc=5)
+
+2026-12-17
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMipAFBVV95cUxOck9aVFBYWUxpM3huUFZ4RzV0RjJwdDFWekVKcWI0M1EtLXFZMklSUTZyRWpnMUVmM0dtblJVSTNVV0tCakE0Z2xqQ3pCaC15S2ExcFJVNVF2SzNpNi1TcjJVZEdQMkdNUnIwQm9IckRldTVqbk9RTll5TVprbUNZbFc5WjBaM3p2dGYzdjlCcEJNWU9NTG83OXU1SW92ZXI3SDlWWQ?oc=5)
+
+---
+
+### [Golden Knights' Trevor Connelly: Pots power-play tally - CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUNzNTFWRW42RjBhU3JYc293SzAxaktHdWtIamF3REhscV9PNF83YVBoeGI0WXJHTVlXbnNSQ2c0Ynl5QW9jemF3V2tKQlBfQ1F1YUlHTmFhV2ZBZEl3Yk1ONk9teHM2d25BOWx2cjNsRE9lSGlyODF3ZTlpMmJKbXVPMVcycGJZTDNyVktNS05BeUVqQzN0UldyT1NpQjc1?oc=5)
+
+2026-12-17
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUNzNTFWRW42RjBhU3JYc293SzAxaktHdWtIamF3REhscV9PNF83YVBoeGI0WXJHTVlXbnNSQ2c0Ynl5QW9jemF3V2tKQlBfQ1F1YUlHTmFhV2ZBZEl3Yk1ONk9teHM2d25BOWx2cjNsRE9lSGlyODF3ZTlpMmJKbXVPMVcycGJZTDNyVktNS05BeUVqQzN0UldyT1NpQjc1?oc=5)
+
+---
+
+### [Holiday Bites: A guide for people who think pots and pans are for banging, not cooking - Argonaut News](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM2QldiMXlia3MzNGtzQ2VraXRqSzAzcUdnbS1HNFhEWnZHb2ZYSTdvSDNfWjdjWV9pT3lnaEJnMkRBcF9jTXBfdXRIWmFLeUtzTVhsWGVPaGJ1a0Q4VG1GY1JRRjEwSkYtSEcwaFdqNzQ1TURBaDhqc2dTTnNKT2U5LUh4OVU0YjFYMHRMTklTSjFheGl3X0hwQmh3SVVSVVZmSWFKQmx5RDVuNE92Vmx6Q1ZYclFHM1ZUdmlRaENEX09qTVNVU3owZlYzamZ0NWxNLXNpdDZfaFhsWXhnWXI3MXpYRmJtWHJUeWJmS3MwWHVLd09aa0RB?oc=5)
+
+2026-12-17
+
+Source: [Argonaut News](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM2QldiMXlia3MzNGtzQ2VraXRqSzAzcUdnbS1HNFhEWnZHb2ZYSTdvSDNfWjdjWV9pT3lnaEJnMkRBcF9jTXBfdXRIWmFLeUtzTVhsWGVPaGJ1a0Q4VG1GY1JRRjEwSkYtSEcwaFdqNzQ1TURBaDhqc2dTTnNKT2U5LUh4OVU0YjFYMHRMTklTSjFheGl3X0hwQmh3SVVSVVZmSWFKQmx5RDVuNE92Vmx6Q1ZYclFHM1ZUdmlRaENEX09qTVNVU3owZlYzamZ0NWxNLXNpdDZfaFhsWXhnWXI3MXpYRmJtWHJUeWJmS3MwWHVLd09aa0RB?oc=5)
+
+---
+
+### [Gauthier pots pass in tight](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG9JcDRxY2dFZ05TZ1Y2ZFJYdVZBTkxpdnpaNXktTThlWmZfNGF6aWxPbkthbWUxM1pOMnF2QjQ2LU95dGdaYkd0UWpuSVQ3OGZCMDZ6SmtWcXdOLUpTcVV2Z0ZwX0JRQ205YTdiUHgyODVKdWF1Qk5uSm44X3dGZklCUWMwSk1LSDVLalkwWnVnSjNFYzZPNg?oc=5)
+
+2026-12-17
+
+Source: [NHL.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG9JcDRxY2dFZ05TZ1Y2ZFJYdVZBTkxpdnpaNXktTThlWmZfNGF6aWxPbkthbWUxM1pOMnF2QjQ2LU95dGdaYkd0UWpuSVQ3OGZCMDZ6SmtWcXdOLUpTcVV2Z0ZwX0JRQ205YTdiUHgyODVKdWF1Qk5uSm44X3dGZklCUWMwSk1LSDVLalkwWnVnSjNFYzZPNg?oc=5)
+
+---
+
+### [Greyhound LADBROKES HOSTED POTS 350m Thu 17 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dsRVpSMUFpLXB6ZU4tOWpmWmR1VXVYVFdnc2ljRWVWWlRtUlZ1dU8td0dPNzJGelA3bEhkNXRGdUlZb3RKbGZlNGFyaDBiOEJ3cTVzRG1WdlQtTUtRWUltcG9vaEVHQzlzS3BKYzZYR2l6dUI1TlI1QzNZNW5OOUJLWWx6UFB1Z0JtZkhEMTRLUnJWTHlnVU10MF9fVVpFeXdQTjFKdi1RNl9WTmd1dmhB?oc=5)
+
+2026-12-17
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dsRVpSMUFpLXB6ZU4tOWpmWmR1VXVYVFdnc2ljRWVWWlRtUlZ1dU8td0dPNzJGelA3bEhkNXRGdUlZb3RKbGZlNGFyaDBiOEJ3cTVzRG1WdlQtTUtRWUltcG9vaEVHQzlzS3BKYzZYR2l6dUI1TlI1QzNZNW5OOUJLWWx6UFB1Z0JtZkhEMTRLUnJWTHlnVU10MF9fVVpFeXdQTjFKdi1RNl9WTmd1dmhB?oc=5)
+
+---
+
+### [Prepare for all your holiday cooking with a fresh set of HexClad pots and pans while it’s more than $450 off - Fox News](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQmdZVHhsS1hGWmgwb3VJMkZYRDhwQl91WEJHTXMtWk9EeHl4MWJ0UjBtYzZOZmxBX1YySTg2OTR5MEh0UW1pMDBJaGx2SXhFbUpEekxpaC1aeHpDclI5ZQ?oc=5)
+
+2026-12-16
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQmdZVHhsS1hGWmgwb3VJMkZYRDhwQl91WEJHTXMtWk9EeHl4MWJ0UjBtYzZOZmxBX1YySTg2OTR5MEh0UW1pMDBJaGx2SXhFbUpEekxpaC1aeHpDclI5ZQ?oc=5)
+
+---
 
 ### [This 11-Piece Cookware Set Is the Price of One All-Clad, and It Cooks ‘Just Like Those Fancy Pots and Pans’](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGxQbnduMWJLQTlVNDlmWXVjd1ZlQWwzUjVnaDZKd3lmYUU0Wk0xNkNOeGxVNmk2TjRRTFAxQ0xZYTNJbFc3dkEyM3R5OHNoeHlBTXBnYmhHYUJyYXd4dGZGT21sWG0yU3FBTU9OVGxwYlF6VTRIekQ2ZDdtejFGYWl5NEQ?oc=5)
 

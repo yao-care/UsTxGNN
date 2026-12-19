@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felbamate. 2 predicted indications."
 permalink: /news/felbamate/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-19
 ---
 
 # Felbamate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Felbamate?">
-<strong>Felbamate</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Felbamate</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Felbamate with the latest he
 <p><a href="{{ '/drugs/felbamate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxORFBOd2lpNG15a2MzdXFvT3EtbWhTbE9CdzUyMWh4Y0NkeDJsdGJuUjRYMVFvQVF4cEMyTHdNYk9mTEJCcWg3ZnpPV0IxR0MzVzc0R3VaWlBkWFRTeUNaM19oUnpDT1hVMTRjazRWODJaYzB1bHd1R2ctQWZuQVpzVWs3RV90aHJHRVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">suicide disease</span>
+
+<span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxORFBOd2lpNG15a2MzdXFvT3EtbWhTbE9CdzUyMWh4Y0NkeDJsdGJuUjRYMVFvQVF4cEMyTHdNYk9mTEJCcWg3ZnpPV0IxR0MzVzc0R3VaWlBkWFRTeUNaM19oUnpDT1hVMTRjazRWODJaYzB1bHd1R2ctQWZuQVpzVWs3RV90aHJHRVE?oc=5) · [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
+
+---
 
 ### [Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yUi1tWHRvMkRqd2JRSDFidTZkb2otN2U4YURtODVmR0VLaWs4aExNWi1xX01fMnF4WmFvclVnLVNQN0JBNG5LSXNmTllRTzBZLVA5RW5iSVdvb0k1SFNMbA?oc=5)
 

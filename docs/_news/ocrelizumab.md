@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,17 +37,7 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
-
-### [Some Breast Cancer Patients May Be Able to Stop Treatment](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWxzNzVfcDQxR0t4R05fb05lVU5HOWI4THNYb3Y2WkJIdS16V3dIZ1A3VThCSER4QXdLY3RDeWlMeG9QLThfcHpqQmo3WDNxZzhSaUg1TGdvU2E2Y2Q3MGZvOWNHaHo5VjU0Y2FZV3lWdnRVVGdRazlPMlNsWTM1aUJSSlFvUVQ4RkhrRUc3eDgwODU3T2dUOHBVTzdhUjA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">HER2-positive breast cancer</span>
-
-<span class="news-basis">Link: “HER2-positive breast cancer” → predicted indication “HER2 positive breast carcinoma” (L5)</span>
-
-Source: [Newser](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWxzNzVfcDQxR0t4R05fb05lVU5HOWI4THNYb3Y2WkJIdS16V3dIZ1A3VThCSER4QXdLY3RDeWlMeG9QLThfcHpqQmo3WDNxZzhSaUg1TGdvU2E2Y2Q3MGZvOWNHaHo5VjU0Y2FZV3lWdnRVVGdRazlPMlNsWTM1aUJSSlFvUVQ4RkhrRUc3eDgwODU3T2dUOHBVTzdhUjA?oc=5)
-
----
+## Related News (20)
 
 ### [Multiple sclerosis: New study points to cause and route to prevention - Medical Xpress](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rVGh1ZmhhTjBqYzVvMmY2NVRDc0ZHUnFja1Z4X2xKMXpOMHhSR3JlMVZybjB4am9KU3lNS3VTYnAyeXk5OUg1RDFIVktpaVpncm1tRmEtaVBjSnM3czUxVmtLc24teWRYdFc4N3d0X2tUWndUb01j?oc=5)
 

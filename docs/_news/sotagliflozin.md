@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Sotagliflozin News
@@ -55,19 +55,9 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWZyR3I1VF
 
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
 
-2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-drug-tag">Sotagliflozin</span>
+2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
 
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sotagliflozin” → the news mentions this drug</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
-
----
-
-### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-drug-tag">Sotagliflozin</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication; “sotagliflozin” → the news mentions this drug</span>
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
 
@@ -540,6 +530,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
+
+---
+
+### [A New Way to Assess the Impact of Diabetic Retinal Disease | Newswise](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnEzOVdONDVydllGOGdpRGNUajJFTWdLelBNZTl1eVlwUkczbG5pTDBNOWduNVFkLUkwSjltb01nZl8tYU9kWFJiTmN3UUxTbXVRU0N4Z3BfeDVZXzlkLXAtbE9walNLWkI5WmtISVpvUkhDMU5BS1RsMTViTE5Rd3pDS0ptcG1GdXZ5aVhRdHZCbWUzOVNF0gGXAUFVX3lxTFBKcTM5V040NXJ2WUY4Z2lEY1RqMkVNZ0t6UE1lOXV5WXBSRzNsbmlMME05Z241UWQtSTBKOW1vTWdmXy1hT2RYUmJOY3dRTFNtdVFTQ3hncF94NVlfOWQtcC1sT3BqU0taQjlaa0hJWm9SSEMxTkFLVGwxNWJMTlF3ekNLSm1wbUZ1dnlpWFF0dkJtZTM5U0U?oc=5)
+
+2026-11-30 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnEzOVdONDVydllGOGdpRGNUajJFTWdLelBNZTl1eVlwUkczbG5pTDBNOWduNVFkLUkwSjltb01nZl8tYU9kWFJiTmN3UUxTbXVRU0N4Z3BfeDVZXzlkLXAtbE9walNLWkI5WmtISVpvUkhDMU5BS1RsMTViTE5Rd3pDS0ptcG1GdXZ5aVhRdHZCbWUzOVNF0gGXAUFVX3lxTFBKcTM5V040NXJ2WUY4Z2lEY1RqMkVNZ0t6UE1lOXV5WXBSRzNsbmlMME05Z241UWQtSTBKOW1vTWdmXy1hT2RYUmJOY3dRTFNtdVFTQ3hncF94NVlfOWQtcC1sT3BqU0taQjlaa0hJWm9SSEMxTkFLVGwxNWJMTlF3ekNLSm1wbUZ1dnlpWFF0dkJtZTM5U0U?oc=5)
 
 ---
 

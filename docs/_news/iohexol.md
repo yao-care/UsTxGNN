@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iohexol. 2 predicted indications."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Iohexol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Iohexol?">
-<strong>Iohexol</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Iohexol</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Iohexol with the latest heal
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Rescue dog spent 614 days waiting for someone to see past his nervousness. Then a couple showed up with bacon and changed his life - Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nervousness</span>
+
+<span class="news-basis">Link: “nervousness” → predicted indication “anxiety” (L5)</span>
+
+Source: [Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+---
 
 ### [Three months without a budget is bearable, longer than that brings nervousness](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
 

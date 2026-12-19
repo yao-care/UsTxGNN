@@ -3,9 +3,9 @@ layout: default
 title: "NMIBC (non-invasive bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 15 articles, 2 related drugs."
+description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 16 articles, 2 related drugs."
 permalink: /news/non-invasive-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # NMIBC (non-invasive bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about NMIBC (non-invasive bladder urothelial carcinoma)?">
-<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “NMIBC” and lists the
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Cystectomy-Free Survival, Safety, and Quality of Life in NMIBC - Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVZkUXdLTW9UWHZoVDR6SVhORFdVTGxsUUpxanZ6cF96MUJ5NDBPc1ZXTmZhTFFfMnpreEs4bGIzWFlzNUFPbFoxbXJIZkZXNk5iNUxUdklSUzYtQk9weVNTQy1Cd1JvUU1CeVQzc3QxZmdJVGxyUFZaU0xUNm1Qa3dBd1hjeXBrSzlvY0NBc0V6RHJRQWFlV2hR?oc=5)
 
@@ -54,6 +54,14 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWV
 2026-12-18
 
 Source: [Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNlRCVWVKUTB3NVhiN0wyN21wa1ppOTBsaThfVGtQaTNMR1FZWDRzNE9kQlRVdWExUF9DaERWQmV5eHRON0s1S2pSejYwanM3dy1UaU1ESV9XSGRQbFNvWExTQ3IyM0EtT2hpTXNmTzJQaU5QX2FiMk00bHZUdVdsdVN6VTdES1VpNGJ5YjVnekNvVjkwVkN3MlJn?oc=5)
+
+---
+
+### [Cretostimogene Clinical Program Across Non-Muscle Invasive Bladder Cancer - Mark Tyson & Jason Hafron](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
+
+2026-12-18
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
 
 ---
 

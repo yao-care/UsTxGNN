@@ -3,9 +3,9 @@ layout: default
 title: "bladder cancer (urinary bladder carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder cancer (urinary bladder carcinoma). 27 articles, 3 related drugs."
+description: "Health news about bladder cancer (urinary bladder carcinoma). 31 articles, 3 related drugs."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # bladder cancer (urinary bladder carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about bladder cancer (urinary bladder carcinoma)?">
-<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
+<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,39 @@ This page brings together the latest health news about “bladder cancer” and 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (31)
+
+### [Katie S. Murray, DO, recaps bladder cancer highlights from SUO 2026 - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalBfdzZHWnhHSXRaTWtJc0t0UDVhU1h4SDVjYTV1MDF5NmlUTGtTU2h3LWE3aEdSa3lJT2FWbWt3VmpKUUNWcTI2Z2NreEhFU2o3SmxTamM1T0dYbmhVWUhsOWRQNkVMQzRqVTkyS1VuMDNkNXlQVENCeVlYWVkzcGdtTkdreUJTdkgxclllOTNqZXp2OVFuaUFnbjk?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalBfdzZHWnhHSXRaTWtJc0t0UDVhU1h4SDVjYTV1MDF5NmlUTGtTU2h3LWE3aEdSa3lJT2FWbWt3VmpKUUNWcTI2Z2NreEhFU2o3SmxTamM1T0dYbmhVWUhsOWRQNkVMQzRqVTkyS1VuMDNkNXlQVENCeVlYWVkzcGdtTkdreUJTdkgxclllOTNqZXp2OVFuaUFnbjk?oc=5)
+
+---
+
+### [Cretostimogene Clinical Program Across Non-Muscle Invasive Bladder Cancer - Mark Tyson & Jason Hafron](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
+
+2026-12-18
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlNdlNVbk5hNmlCWkpWTk5uLWVjUzBBMm1Ic19MZW9va3hhU3RnRU1QZmE5Ykt6NmhNaUwxaXJGa3JsejZmaHdRdHVNbHY5azdXTzVqeko2X3dpY2szMm9DOUJqel9oY3NNTDJOTGZsdm9zLXNzb2JBVks0NjVKY2lRUlc2a09aVVhWNWt1U3pIYzVmZUx5SGNRSTY5ZFMzMUNBY29sc3JQMnN4R1hZa1pyZnJJOGZ3SWwwNDR0c29nYVd5T2FRYVgwcXhKSS1nZUgxbTlVQVRfbFRZYXp4a0lnN2ZhY3VFbmJDTjR3RE5sOGYtb2h2R2k?oc=5)
+
+---
+
+### [BCG Remains the Benchmark While Bladder Cancer Alternatives Await Trials](https://news.google.com/rss/articles/CBMingFBVV95cUxObTkzeXNHMm41eTVGdjVPT20wTm14V0lORWl5Y2xtMlVKMEp0RXpQMGZ0ekVUcXVWaTFxQXlPS3FlTE5zTzNpMWg3YzVwWkhja1BjVko1R3otd2gtNHFvcTBJaDJGakNoRGtlLWx6dllhT0UwYWwzM2RiTFQ4bU8xcDYzUHludEEwUzhHOWlyblBDU210cXBZMXBPd3Bqdw?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxObTkzeXNHMm41eTVGdjVPT20wTm14V0lORWl5Y2xtMlVKMEp0RXpQMGZ0ekVUcXVWaTFxQXlPS3FlTE5zTzNpMWg3YzVwWkhja1BjVko1R3otd2gtNHFvcTBJaDJGakNoRGtlLWx6dllhT0UwYWwzM2RiTFQ4bU8xcDYzUHludEEwUzhHOWlyblBDU210cXBZMXBPd3Bqdw?oc=5)
+
+---
+
+### [Tokyo BCG strain could help ease a U.S. bladder cancer treatment shortage - Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5idERwak92T2wyby1VS0hEZHNlbDM0cTVwMlA1ZnN6MHY2TVhqVlJJMk00YWlPM0RPUUI3dG1yTi12T3R0TUdVcUFTdnBWUVIzclQ3bWNmWF9ET253aDJVT1JoUFJHR3Jvd2ppaGVWWDZBOW5jSTA4WmhhcGVWdw?oc=5)
+
+2026-12-15
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMifkFVX3lxTE5idERwak92T2wyby1VS0hEZHNlbDM0cTVwMlA1ZnN6MHY2TVhqVlJJMk00YWlPM0RPUUI3dG1yTi12T3R0TUdVcUFTdnBWUVIzclQ3bWNmWF9ET253aDJVT1JoUFJHR3Jvd2ppaGVWWDZBOW5jSTA4WmhhcGVWdw?oc=5)
+
+---
 
 ### [The Bladder Cancer Drugs Market Is Projected to Grow to $8.89 Billion by 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWldVejR3cmxiX0NGYjB2NktIT2pkN3g2RmdrS21fUWhyRW5HSlo0c1VVLXNScUVmaXVqYTR4WHN3elJQXzNvUVNqUkpxSkJ3VmlIR29vQVlhc1lYSkxJRjlxT1FpMDRxTS01aUtpRVFHcDZuS2FoREtWUVhiOFBIaEZ2UDd5SFRIMVU3UjM5TlR3a2p0eXRtaWFQSlo?oc=5)
 

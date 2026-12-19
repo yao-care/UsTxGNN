@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "panic disorder (anxiety disorder) News"
+title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about panic disorder (anxiety disorder). 28 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 30 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# panic disorder (anxiety disorder) News
+# anxiety (anxiety disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about panic disorder (anxiety disorder)?">
-<strong>panic disorder (anxiety disorder)</strong> currently has <strong>28 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>30 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “panic disorder” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anxiety” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “panic disorder” and 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
 
 ### [Comedian Kim Young-hee credits market encounter for overcoming seven years of panic disorder](https://news.google.com/rss/articles/CBMickFVX3lxTE16TkZQOW1wWWpVWkpSRi1DamFCSVBmMnVYMzI0M3FNaEQwXzJNZ3JQUVJxeTNZbGNfM0lGODk2MUtBRnkyaURzckZlanF1b2hkaXBhalhwTjRSZnQzOVNjUzBKRi1GcWoxQ2R3bGpwcktMZw?oc=5)
 
@@ -65,6 +73,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnF
 2026-12-17
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxNRWM4aUd2MXQ1RXhzMUROaHpPVVMtRzlQakI3Ti1VWHVYWFBmZjhwRFVBOTR2UnVvQW9tVEttcHZfZlBmaGplLXN6RE9fV2w3QmNwN05NcW5rY3hZT2xIdXBmUzRBUmtzTWY1UGtKR3VycTFWcmxlelQxQUdZd2NQWGNZY0pLNWZTcVA4Q2FSM1Z0aW41Xy0zZXcwUlR1NXJGY2l3cFkxVExxUXVvTzBfeXNoQVR5aEtoeDZSUkRpbHpLaDVSVGU5UTl3VzhCRWNvbGtsRXZSUGdtUnZDYlhLaTk0aGQwcl9zWWxuaXNramQzVkdST0tnUHhacmhSUlFk?oc=5)
+
+---
+
+### [AI anxiety moves from layoff worries to existential fears - The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
+
+2026-12-16
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
 
 ---
 

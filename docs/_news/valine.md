@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valine. 10 predicted indications."
 permalink: /news/valine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Valine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Valine?">
-<strong>Valine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Valine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <li>hyperthyroidism</li>
 <li>aqueous misdirection</li>
 <li class="indication-matched">traumatic glaucoma<span class="indication-tag">📰 traumatic glaucoma</span></li>
-<li>neovascular glaucoma</li>
+<li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
 <li>glaucomatous atrophy of optic disc</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
 <li>obsolete bundle branch block</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <p><a href="{{ '/drugs/valine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Pickleball's Growing Popularity Brings Eye Injury Risks, Including Traumatic Glaucoma and Retinal Detachment](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <span class="news-basis">Link: “traumatic glaucoma” → predicted indication “traumatic glaucoma” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTljVld2OWh0NHBlSG5FVlBXMUFpbFpuVjZXWGdBa2tzYVAwNUtJWHh2aUJ1U2JlMk1ZbUtiSlJEcjJxdjlyMVVzaVVrOFZsUktQYWpwc3M4c2wtcEVxYVhwbUhaZkpqbU1kdDNLU3Byd0xCRi03cEFRQ1BvSlg5MEN2V2lJeW5hSWc?oc=5)
+
+---
+
+### [Clinical outcomes and regional corneal endothelial changes with an integrated vitreous-cavity versus anterior-chamber Ahmed glaucoma valve strategy for PDR-related neovascular glaucoma: a retrospective cohort study](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">neovascular glaucoma</span>
+
+<span class="news-basis">Link: “neovascular glaucoma” → predicted indication “neovascular glaucoma” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLTdVYkt3YlY1c1FpbXJtd1piOTdrM3E2XzFhZ3RiTkFDUDg4bktseWEtMzR1Y1B4bmZYdWs2VmkxSmlVdmhqMzBVdG1vVWhfZmtKXzBRaGNSRG1VRVNJSU5yOWJyTDZuSl85dllKQ2VnNjRzQTEwbWVucE9GcDVEOWxacFVwRk02ZWdWWkhHeEtyQUNSM2tKbTdybzdSY0xJY1VBeGhLV0NhTXZqZTc0b2VJX0d0NHZKcHIwRGJkNGVqalFVVFlWelhaY0Z1eFM5TkE?oc=5)
 
 ---
 

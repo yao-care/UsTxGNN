@@ -3,9 +3,9 @@ layout: default
 title: "lupus News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lupus. 9 articles, 2 related drugs."
+description: "Health news about lupus. 11 articles, 2 related drugs."
 permalink: /news/lupus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # lupus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about lupus?">
-<strong>lupus</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>lupus</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “lupus” and lists the
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Persistent flank pain led to a 14-year-old girl being diagnosed with a dangerous lupus complication.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
+
+---
+
+### [With abdominal pain and generalized edema, a young girl was diagnosed with renal vein thrombosis due to lupus.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPamJMVjB0T1dYV29SUnJ6cU1OSmFRNGJGT3lycF8ySGZHODloN1JYcGhUYU8yNzYxRFBEd1BzWElFUlR6UEZldlktVlNkTndaZXh1MHdQLUV1aXN1YTdUa0VtenpaejlsbThfRUZ2MXJBNjNJeE84d01kZ3NFVTFkRnhWV2NfR0NUNFJjRk9sazFqMk1mMmZtYnpNeHQ4VGZwNlE?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPamJMVjB0T1dYV29SUnJ6cU1OSmFRNGJGT3lycF8ySGZHODloN1JYcGhUYU8yNzYxRFBEd1BzWElFUlR6UEZldlktVlNkTndaZXh1MHdQLUV1aXN1YTdUa0VtenpaejlsbThfRUZ2MXJBNjNJeE84d01kZ3NFVTFkRnhWV2NfR0NUNFJjRk9sazFqMk1mMmZtYnpNeHQ4VGZwNlE?oc=5)
+
+---
 
 ### [Alumis files envudeucitinib NDA in psoriasis but cuts one-third of staff after lupus miss](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0lUSFlyY0t6NnVyVkJZcDRPYk1TcDIwSmREZUhwazNhM0ZLenZFUkIzY2x1MXhSZlBiZW5LQTNBSDJ1TGNVVW1aV2tzYU9YMXFsUjJTajhMX0VwOElKTlVaSUVaNklmU2c5ZTNsaE5lSFBCcU1JRmZDWXVnc0RFRGpnTnk?oc=5)
 

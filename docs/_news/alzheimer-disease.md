@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Alzheimer's (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# Alzheimer's (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
-<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Alzheimer's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -37,6 +37,14 @@ This page brings together the latest health news about “Alzheimer's” and lis
 2026-12-18
 
 Source: [USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+
+---
+
+### [AI could spot early signs of Alzheimer’s in under a minute - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
+
+2026-12-18
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
 
 ---
 
@@ -85,6 +93,14 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUx
 2026-12-15
 
 Source: [TODAY.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
+
+---
+
+### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [NPR](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDS
 2026-11-30
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
-
----
-
-### [Will we ever understand dementia? - DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN0xhN3l1dklTWHplNS01ME53R1VfSjl5Yk9CY3pLejM1Z0hCVThTcEJaTndxUHdrd0pyeWhLZUc0emJIa3htcUktYklVN2pRYTdoczY4eEctVUZheE0zUE5MRVY4MDFScXRJUTTSAYABQVVfeXFMTktnWGdvYjQ2VkZXZEUzZFdsUXllMlM5QlVjRERRRGxSSEJmd0gwZF8tS01vY3ZGWlFmMEhjUWVrZHBveXk3cFZwZXAxRW9selJ2WjI1Z0M2UnJNM2NOb1RqSjN3dmhnOTJlWHpOaThJSUk1U0E3OHBfVW00MWdtb3I?oc=5)
-
-2026-11-30
-
-Source: [DT Next](https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVWVjTmRYN0xhN3l1dklTWHplNS01ME53R1VfSjl5Yk9CY3pLejM1Z0hCVThTcEJaTndxUHdrd0pyeWhLZUc0emJIa3htcUktYklVN2pRYTdoczY4eEctVUZheE0zUE5MRVY4MDFScXRJUTTSAYABQVVfeXFMTktnWGdvYjQ2VkZXZEUzZFdsUXllMlM5QlVjRERRRGxSSEJmd0gwZF8tS01vY3ZGWlFmMEhjUWVrZHBveXk3cFZwZXAxRW9selJ2WjI1Z0M2UnJNM2NOb1RqSjN3dmhnOTJlWHpOaThJSUk1U0E3OHBfVW00MWdtb3I?oc=5)
-
----
-
-### [7 Daily Habits That Can Help Keep Your Memory Sharp](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVlY5M1VDd2lyVUJ5blozenJVNWFpeHJaMXhYcERzeldnbVZsaGNfdjRXdFFKVGNHYmR1OXNObV9TRVdEMnV1bEppaWNzMnluQWlDSDNHWWlOcGY2WVVTZXVyZGVKRDVzSUhOWnc2TjBiV3ByY1pwZXczR25BUQ?oc=5)
-
-2026-11-29
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVlY5M1VDd2lyVUJ5blozenJVNWFpeHJaMXhYcERzeldnbVZsaGNfdjRXdFFKVGNHYmR1OXNObV9TRVdEMnV1bEppaWNzMnluQWlDSDNHWWlOcGY2WVVTZXVyZGVKRDVzSUhOWnc2TjBiV3ByY1pwZXczR25BUQ?oc=5)
 
 ---
 

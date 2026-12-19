@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Bupropion News
@@ -54,6 +54,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOa
 
 ---
 
+### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
+
 ### [Comedian Kim Young-hee credits market encounter for overcoming seven years of panic disorder](https://news.google.com/rss/articles/CBMickFVX3lxTE16TkZQOW1wWWpVWkpSRi1DamFCSVBmMnVYMzI0M3FNaEQwXzJNZ3JQUVJxeTNZbGNfM0lGODk2MUtBRnkyaURzckZlanF1b2hkaXBhalhwTjRSZnQzOVNjUzBKRi1GcWoxQ2R3bGpwcktMZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">panic disorder</span>
@@ -94,6 +104,16 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGR
 
 ---
 
+### [Rescue dog spent 614 days waiting for someone to see past his nervousness. Then a couple showed up with bacon and changed his life - Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nervousness</span>
+
+<span class="news-basis">Link: “nervousness” → original (approved) indication</span>
+
+Source: [Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+---
+
 ### [COVID-19-Specific Anxiety Three to 12 Months After Hospitalization in Mongolia: A Complete-Pair Secondary Analysis](https://news.google.com/rss/articles/CBMigAJBVV95cUxNRWM4aUd2MXQ1RXhzMUROaHpPVVMtRzlQakI3Ti1VWHVYWFBmZjhwRFVBOTR2UnVvQW9tVEttcHZfZlBmaGplLXN6RE9fV2w3QmNwN05NcW5rY3hZT2xIdXBmUzRBUmtzTWY1UGtKR3VycTFWcmxlelQxQUdZd2NQWGNZY0pLNWZTcVA4Q2FSM1Z0aW41Xy0zZXcwUlR1NXJGY2l3cFkxVExxUXVvTzBfeXNoQVR5aEtoeDZSUkRpbHpLaDVSVGU5UTl3VzhCRWNvbGtsRXZSUGdtUnZDYlhLaTk0aGQwcl9zWWxuaXNramQzVkdST0tnUHhacmhSUlFk?oc=5)
 
 2026-12-17 <span class="news-indication-tag">anxiety</span>
@@ -111,6 +131,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxNRWM4aUd2MX
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
+
+---
+
+### [AI anxiety moves from layoff worries to existential fears - The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHpMMTAzVWNUaGJ5ekwtZ2dIYzZsRHpZcUI0QTVNVW9IUE53Z3d1V1lveXJWTnNCcXgzejFnSktQVzYzcFR4dGhiS1RSWVJoU3NPeU1uZTl0ODBQaWdCSjZhMTYzVjVxanJOaTlReFNldlg1Ym5MNzVRdUhhZ1pYSnFmcW82MDZWN0ZMLUdZVDB4ZGRJR2tKSl9JOFRLM3dENTRIS3UxNVo4ZWJuRHYwSHhDYllyMXlIN1l4TVliMEN6WllxTDBEYVRYZllPUklUUTlEaHJMMNIB3AFBVV95cUxPTHE2VVdiV1RjQl9ZNVUwT1l4bE5MSzVZS0wwdW9QVWFPbHRqZkpqZVcyZnlxSFZhV3IzSHhJYXNxanV1ejZTeDc3UUVNeXd5VWlQalVhbTZRXzRBTTZFakZkZDdCUUVIYy1fOWNKVHdkdzYtZnlxUzFmcHVaLWdnT29nVExPMk5fQl9DMHZFaWtselZ4WDl4SDl2WkVNR3RiQTJJWUpKREs5TzlHSnk4OG9fdUQ3ZWU2aGdKVXRkN3JKMWM3RHB5TDhjU19seTUwODdTYUwxNXNrSHVh?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHR
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
----
-
-### [Nebraska anxiety and sadness rates steady since 2020, but gaps persist by age and income](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
----
-
-### [ADHD Is the Disorder That Never Sleeps](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpPSjFuY2Rncy1mRDM1SkEtV211YXJBbVBpRExxVTBhTlRTZlRyb0xBQV9mMzJHdDNsanpoQkJvVXl5Z1pacEIyREJyeGd0dkJ4aWc1d09oMnYzTUF6QkQ2V2JKbkpKSjN3UVV5N2YwYlR5VGU5X2ZMM3gwWjgzSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpPSjFuY2Rncy1mRDM1SkEtV211YXJBbVBpRExxVTBhTlRTZlRyb0xBQV9mMzJHdDNsanpoQkJvVXl5Z1pacEIyREJyeGd0dkJ4aWc1d09oMnYzTUF6QkQ2V2JKbkpKSjN3UVV5N2YwYlR5VGU5X2ZMM3gwWjgzSQ?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

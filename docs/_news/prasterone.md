@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasterone. 10 predicted indications."
 permalink: /news/prasterone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Prasterone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Prasterone?">
-<strong>Prasterone</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Prasterone</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Prasterone with the latest h
 <p><a href="{{ '/drugs/prasterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Persistent flank pain led to a 14-year-old girl being diagnosed with a dangerous lupus complication.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
+
+---
+
+### [With abdominal pain and generalized edema, a young girl was diagnosed with renal vein thrombosis due to lupus.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPamJMVjB0T1dYV29SUnJ6cU1OSmFRNGJGT3lycF8ySGZHODloN1JYcGhUYU8yNzYxRFBEd1BzWElFUlR6UEZldlktVlNkTndaZXh1MHdQLUV1aXN1YTdUa0VtenpaejlsbThfRUZ2MXJBNjNJeE84d01kZ3NFVTFkRnhWV2NfR0NUNFJjRk9sazFqMk1mMmZtYnpNeHQ4VGZwNlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPamJMVjB0T1dYV29SUnJ6cU1OSmFRNGJGT3lycF8ySGZHODloN1JYcGhUYU8yNzYxRFBEd1BzWElFUlR6UEZldlktVlNkTndaZXh1MHdQLUV1aXN1YTdUa0VtenpaejlsbThfRUZ2MXJBNjNJeE84d01kZ3NFVTFkRnhWV2NfR0NUNFJjRk9sazFqMk1mMmZtYnpNeHQ4VGZwNlE?oc=5)
+
+---
 
 ### [Alumis files envudeucitinib NDA in psoriasis but cuts one-third of staff after lupus miss](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0lUSFlyY0t6NnVyVkJZcDRPYk1TcDIwSmREZUhwazNhM0ZLenZFUkIzY2x1MXhSZlBiZW5LQTNBSDJ1TGNVVW1aV2tzYU9YMXFsUjJTajhMX0VwOElKTlVaSUVaNklmU2c5ZTNsaE5lSFBCcU1JRmZDWXVnc0RFRGpnTnk?oc=5)
 

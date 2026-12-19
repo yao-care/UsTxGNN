@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>26 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (30)
+
+### [Educators need better tools to address nicotine addiction](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [Chalkbeat](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
+
+---
+
+### [MMA urges firm date for total vape ban, warns delays could fuel nicotine addiction among youths - The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
+
+---
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow to $6.21 Billion by 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVvWE9weGwzQzB2ZmNvUHV4Ml9xTUJHLTdpMmFYbDNpNjY5MlhzUXRPc2wySlA2bmdPaktRd2tYYi1VN01jU3k2SWZsQ1NLZlQ0U1ZEWTAxYWNsdXN4Zy13c2dBY2ZlY2p5em1lbFNFZ1MxTG11ODRpWHhaZ0lBalNqTjVrWlNxVkpldWpFUmtjUExLb0ZPZnhGcUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVvWE9weGwzQzB2ZmNvUHV4Ml9xTUJHLTdpMmFYbDNpNjY5MlhzUXRPc2wySlA2bmdPaktRd2tYYi1VN01jU3k2SWZsQ1NLZlQ0U1ZEWTAxYWNsdXN4Zy13c2dBY2ZlY2p5em1lbFNFZ1MxTG11ODRpWHhaZ0lBalNqTjVrWlNxVkpldWpFUmtjUExLb0ZPZnhGcUQ?oc=5)
+
+---
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow at a 10.1% CAGR Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTBpWEpkQmJvTzFQcEpOaDczekhibzA4S3lrak5BeXNGYThzdHFtR1FtN2l1MUNJYnh1SlNtdzZsODVMWmprVGQ1RHZBSWp1ejM2dl9UM2ZLakxqeGdYV1hydURKcXBFOGRnUHd5OE1la3JXa0R6V09LdERtSkduaW9mUm9hNkYzalNtaVBCTmFQU19teTgyN052SWRkTTcwWlNaYU5UdzY1NHl5dGpidUpHdXY3OTdHdFpJdWhaQ3hncGRpb3NLLWtGVnBXMVgy?oc=5)
+
+2026-12-16 <span class="news-indication-tag">nicotine addiction</span>
+
+<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTBpWEpkQmJvTzFQcEpOaDczekhibzA4S3lrak5BeXNGYThzdHFtR1FtN2l1MUNJYnh1SlNtdzZsODVMWmprVGQ1RHZBSWp1ejM2dl9UM2ZLakxqeGdYV1hydURKcXBFOGRnUHd5OE1la3JXa0R6V09LdERtSkduaW9mUm9hNkYzalNtaVBCTmFQU19teTgyN052SWRkTTcwWlNaYU5UdzY1NHl5dGpidUpHdXY3OTdHdFpJdWhaQ3hncGRpb3NLLWtGVnBXMVgy?oc=5) · [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+---
 
 ### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "nicotine addiction (nicotine dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nicotine addiction (nicotine dependence). 6 articles, 1 related drugs."
+description: "Health news about nicotine addiction (nicotine dependence). 10 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # nicotine addiction (nicotine dependence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about nicotine addiction (nicotine dependence)?">
-<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “nicotine addiction” 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Educators need better tools to address nicotine addiction](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
+
+2026-12-17
+
+Source: [Chalkbeat](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGs2U1BDaWVFUHhiYmlrUGI5T192UWNsWkgxY1R3dkUzUmdwQW5YbGwzaWNiUUxVMVpac2IyOHRPUGk2TVVIUWpfeG93TWREYVdTYUJkbHdiNkFOUHdFS0x5WVN5OWhVWGk0MFl2X0xxRzc3QVZBV2VjbmFuRFJwUkNGMS1DZnNpa0VfQmtOTnhXVmVzdEMwZjFOZw?oc=5)
+
+---
+
+### [MMA urges firm date for total vape ban, warns delays could fuel nicotine addiction among youths - The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
+
+2026-12-17
+
+Source: [The Sun Malaysia](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWhPaEtvdzN2SHJjNWhNWkliMEJESlZGUERrU2ZQOTl3T3c2MTNXbjJNUEpuRjJLMWNIVG9qTW1yQnBMRHhoTXhBa0NGWnhqS01uSHpibzlPalJJU1BzR3lZSHBZTHAzVU1EZDNMdGhIdXpIVTBWUjRaRnhHOUNvYVc2WGN0Z0VOekJVcFFWS1N0SWpvM0ZfYjVTWWIwdVRDdjdEaHVnOVQzTVB4elhIbmlURUpfblowNGc?oc=5)
+
+---
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow to $6.21 Billion by 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVvWE9weGwzQzB2ZmNvUHV4Ml9xTUJHLTdpMmFYbDNpNjY5MlhzUXRPc2wySlA2bmdPaktRd2tYYi1VN01jU3k2SWZsQ1NLZlQ0U1ZEWTAxYWNsdXN4Zy13c2dBY2ZlY2p5em1lbFNFZ1MxTG11ODRpWHhaZ0lBalNqTjVrWlNxVkpldWpFUmtjUExLb0ZPZnhGcUQ?oc=5)
+
+2026-12-17
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVvWE9weGwzQzB2ZmNvUHV4Ml9xTUJHLTdpMmFYbDNpNjY5MlhzUXRPc2wySlA2bmdPaktRd2tYYi1VN01jU3k2SWZsQ1NLZlQ0U1ZEWTAxYWNsdXN4Zy13c2dBY2ZlY2p5em1lbFNFZ1MxTG11ODRpWHhaZ0lBalNqTjVrWlNxVkpldWpFUmtjUExLb0ZPZnhGcUQ?oc=5)
+
+---
+
+### [The Nicotine Addiction Treatment Market Is Projected to Grow at a 10.1% CAGR Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTBpWEpkQmJvTzFQcEpOaDczekhibzA4S3lrak5BeXNGYThzdHFtR1FtN2l1MUNJYnh1SlNtdzZsODVMWmprVGQ1RHZBSWp1ejM2dl9UM2ZLakxqeGdYV1hydURKcXBFOGRnUHd5OE1la3JXa0R6V09LdERtSkduaW9mUm9hNkYzalNtaVBCTmFQU19teTgyN052SWRkTTcwWlNaYU5UdzY1NHl5dGpidUpHdXY3OTdHdFpJdWhaQ3hncGRpb3NLLWtGVnBXMVgy?oc=5)
+
+2026-12-16
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTBpWEpkQmJvTzFQcEpOaDczekhibzA4S3lrak5BeXNGYThzdHFtR1FtN2l1MUNJYnh1SlNtdzZsODVMWmprVGQ1RHZBSWp1ejM2dl9UM2ZLakxqeGdYV1hydURKcXBFOGRnUHd5OE1la3JXa0R6V09LdERtSkduaW9mUm9hNkYzalNtaVBCTmFQU19teTgyN052SWRkTTcwWlNaYU5UdzY1NHl5dGpidUpHdXY3OTdHdFpJdWhaQ3hncGRpb3NLLWtGVnBXMVgy?oc=5) · [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+---
 
 ### [Barnsley pupils explore the risks of smoking, vaping and nicotine addiction through live theatre performance - Barnsley Council](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS0zU05GbEltaWdFUkJ0MDhLRV9jdmE3UXkyWDlZcTJncFpHbFA2NlFTdVAyQ1FDcDlGWTZ4RGY4NXhKdGMxOHVsdFc2NjRoUlFNeUZZazhQSE9jcF9VUlQ5M3ZnNGhKQXc5Mk5BOEJoNU9HTDVDWUZTLVVlaWxpaUtMNDV6QnZKU080UHVlUzRZUDNocGFxb1NyMlNpSGhvQnBURUROODgzWVdkN2VXd0tjZ1RGQUxLM3lKNFNGMUFXcEF6dlRoU2VtWG9kVUlxSXNpUngyQVU?oc=5)
 

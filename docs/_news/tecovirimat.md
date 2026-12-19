@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (26)
+
+### [Technology should take on more work so you have to do less: Utsav Malhotra on NOMA and the IntelliFlow air purifier launch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Digit](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
+
+---
+
+### [Small Nigerian Survey Finds Mental Disorders Among Noma Caregivers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUENXSHJHaTBvNHFfSGpnMGJXdzVJWHhram5RelJ6SXlFVzRyZGpWbUlGeFo1REZIcWdKc2FSbGp6UGNTTFlvZEQ2bjBHajRLV2FSOVhtVGE3YVRxbmhPM3NES2lyclY5OFVtVGoweWZYZWdaMVRYTE9FU19BWlZkSTBxVnJBMzRjVWtjZ2Z0cUc2ZHBKLUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUENXSHJHaTBvNHFfSGpnMGJXdzVJWHhram5RelJ6SXlFVzRyZGpWbUlGeFo1REZIcWdKc2FSbGp6UGNTTFlvZEQ2bjBHajRLV2FSOVhtVGE3YVRxbmhPM3NES2lyclY5OFVtVGoweWZYZWdaMVRYTE9FU19BWlZkSTBxVnJBMzRjVWtjZ2Z0cUc2ZHBKLUE?oc=5)
+
+---
+
+### [Join Senator Darius Brown at the NoMa Holiday Reception - Bay to Bay News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa0REdnBjam41dXJHU2d3RUROYWhZTXgtR0NJYWVKQ0xfQjlEN0EzV0sxN3o0WWFjclVmN21yRE1leFFSTllRLUt6TGNKZlM1d2JlclQydDV1TW1JOWVCOWVsdEl4NFM5OHIyanYxdTg3UFFHN1liTWtDZTlyaHBvbWlRX2xjQVY3QzNnWnVhLUt3R3BjbmdEOTdfMndrSE41cFNDTWl3TmxzSmtSQVhwTUN3OGQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Bay to Bay News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa0REdnBjam41dXJHU2d3RUROYWhZTXgtR0NJYWVKQ0xfQjlEN0EzV0sxN3o0WWFjclVmN21yRE1leFFSTllRLUt6TGNKZlM1d2JlclQydDV1TW1JOWVCOWVsdEl4NFM5OHIyanYxdTg3UFFHN1liTWtDZTlyaHBvbWlRX2xjQVY3QzNnWnVhLUt3R3BjbmdEOTdfMndrSE41cFNDTWl3TmxzSmtSQVhwTUN3OGQ?oc=5)
+
+---
+
+### [Brain injury treatment home ‘beneficial to the whole region’: NOMA - Thunder Bay News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0o4bzNpeU5TZTNmSlFOOTA5Mzg2NUQ3YVh4SU92dUtYZ2QzR2dNNDRVYWU5QllTN3Jrel9TRnhuT19PVGRKYUV0NVZ5UHVyT202dzRJNUlJQ3FtNzZxYTVKaUY1dGpnTENueXlDaU9Ec244WFFfcjdMaTB1MGduUE5tMmlaemtnamZaX09hWHdPWlFhRE5NdlQtVnFRLXFTS2dMM2FOZFNVRnItYTZENg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Thunder Bay News - TBNewsWatch.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0o4bzNpeU5TZTNmSlFOOTA5Mzg2NUQ3YVh4SU92dUtYZ2QzR2dNNDRVYWU5QllTN3Jrel9TRnhuT19PVGRKYUV0NVZ5UHVyT202dzRJNUlJQ3FtNzZxYTVKaUY1dGpnTENueXlDaU9Ec244WFFfcjdMaTB1MGduUE5tMmlaemtnamZaX09hWHdPWlFhRE5NdlQtVnFRLXFTS2dMM2FOZFNVRnItYTZENg?oc=5)
+
+---
+
+### [Queen Noma – Count Your Blessings Ft. Nay Maps & Dj Maphorisa](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3B6cUtxcGxHcGFhdjl4bjJlMVVNM1IwRHNWREZmWmd0ZzJabXUyekdwWEFobGZaa1BzMmRybXgyN1VKaXhHWFprZmMtM1RLbm5oTXYyUlJHdmZBa0hqdThlLUY3bFVwWXNPV2xvR3AzX2ViWEh5eEJ4ZTZkX3NWNGZfdUlxa3FNZG9WRU9OTEFsY2EyNWF3Yw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [TrendyHipHop](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3B6cUtxcGxHcGFhdjl4bjJlMVVNM1IwRHNWREZmWmd0ZzJabXUyekdwWEFobGZaa1BzMmRybXgyN1VKaXhHWFprZmMtM1RLbm5oTXYyUlJHdmZBa0hqdThlLUY3bFVwWXNPV2xvR3AzX2ViWEh5eEJ4ZTZkX3NWNGZfdUlxa3FNZG9WRU9OTEFsY2EyNWF3Yw?oc=5)
+
+---
+
+### [Noise launches NOMA home brand with IntelliFlow purifiers](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkdqaTZldmVxZlhRNXBSZ1FnbV9PNzdYc3hBWUNtNUFYLUdwcExQd1c5YzRTUjRZSHNwSUFyeFQtZmRhdE85TW9oNUhnMHl0QVZtNGxRZmRNR25HNFBTQmptRmZkRDdSN0Z5ZElobGhxakZjRzRjN0JMQUNjaVhBQVdBTUFJempneEtmclEzUDI3TXpTUHdYRjZMMmR6SXc2cEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [t2ONLINE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkdqaTZldmVxZlhRNXBSZ1FnbV9PNzdYc3hBWUNtNUFYLUdwcExQd1c5YzRTUjRZSHNwSUFyeFQtZmRhdE85TW9oNUhnMHl0QVZtNGxRZmRNR25HNFBTQmptRmZkRDdSN0Z5ZElobGhxakZjRzRjN0JMQUNjaVhBQVdBTUFJempneEtmclEzUDI3TXpTUHdYRjZMMmR6SXc2cEE?oc=5)
+
+---
 
 ### [Deciphering the origin of lymphomas that appear in the skin - Universitat Autònoma de Barcelona](https://news.google.com/rss/articles/CBMizwJBVV95cUxOc3IzRlpNZFliWUlLLU5BMURDdFpGcy01dUF6YTNtd3Y2LUg4X3lQb3YtdDA5M3ZPZFpyLWtJQWJfdHkydGFsTWpPNndKYkFMTXJHSDZUdVpyM2pGRFlXYm0tMW9mRkYyZUJDS21uX0l4c0l3NFNLakprN2lhZVpYc3Vya3dsRnROUjFndnY0MTgydHB0VUpIeE9SNElUVkY5bzFHZ2RUdHZiem4yVWh0UFNReUVHb2tBRFltLV9qbWx3WFpTWWlyeWl0RVVLVEstZGhXblAwVS1PelpwYVk1WFgtR2pfVWhpN2J1UEUxRXhLaVE5SkZJVUc3Tms3cXF5c0dsZnQ5NGJmbEo2VGJYLS15eWhMd0ZOSjNrVExNRUFPVFQ3MmlWekdOMFU3WnpaRklid244U1BWYTZEWHRRQkxJQm5SYjJZRnI0U2NxQQ?oc=5)
 

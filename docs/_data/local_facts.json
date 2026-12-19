@@ -1,38 +1,38 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 953,
+ "drugs_total": 1025,
  "level_counts": {
-  "L1": 14,
-  "L2": 38,
-  "L3": 32,
-  "L4": 59,
-  "L5": 777
+  "L1": 15,
+  "L2": 40,
+  "L3": 34,
+  "L4": 62,
+  "L5": 834
  },
- "level_na": 33,
- "public_pages": 953,
+ "level_na": 40,
+ "public_pages": 1025,
  "licence_snapshot": "us_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 893,
-  "drugs_with_current": 872,
-  "drugs_none_current": 21,
-  "drugs_without_data": 60,
+  "drugs_with_data": 960,
+  "drugs_with_current": 937,
+  "drugs_none_current": 23,
+  "drugs_without_data": 65,
   "drugs_partial": 0,
-  "items_total": 19597,
-  "items_current": 9963
+  "items_total": 20851,
+  "items_current": 10593
  },
  "reviews": {
-  "records": 2612,
-  "pages": 1011,
-  "public_pages_with_records": 910,
+  "records": 2672,
+  "pages": 1071,
+  "public_pages_with_records": 970,
   "by_action": {
    "annotate": 1,
    "correct": 1772,
-   "mechanism": 839
+   "mechanism": 899
   }
  },
  "fhir": {
-  "medication_knowledge": 953,
-  "clinical_use_definition": 5340
+  "medication_knowledge": 1025,
+  "clinical_use_definition": 5715
  },
  "top_licensed": [
   {
@@ -146,6 +146,15 @@
    "i": "bronchitis"
   },
   {
+   "t": "Chloramphenicol Sodium Succinate",
+   "u": "/drugs/chloramphenicol-sodium-succinate/",
+   "l": "L5",
+   "lt": 5,
+   "lv": 0,
+   "r": 1,
+   "i": "diffuse scleroderma"
+  },
+  {
    "t": "Cortisone",
    "u": "/drugs/cortisone/",
    "l": "L4",
@@ -207,18 +216,9 @@
    "lv": 0,
    "r": 4,
    "i": "insomnia (disease)"
-  },
-  {
-   "t": "Phenazopyridine",
-   "u": "/drugs/phenazopyridine/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 0,
-   "r": 3,
-   "i": "bronchitis"
   }
  ],
- "no_current_more": 9,
+ "no_current_more": 11,
  "most_reviewed": [
   {
    "t": "Dexamethasone",
@@ -481,29 +481,29 @@
   }
  ],
  "files": {
-  "search_index": 953,
-  "drugs_json": 953
+  "search_index": 1025,
+  "drugs_json": 1025
  },
  "by_level": {
   "L1": {
-   "n": 14,
+   "n": 15,
    "current": 12
   },
   "L2": {
-   "n": 38,
-   "current": 38
+   "n": 40,
+   "current": 40
   },
   "L3": {
-   "n": 32,
-   "current": 28
+   "n": 34,
+   "current": 30
   },
   "L4": {
-   "n": 59,
-   "current": 51
+   "n": 62,
+   "current": 54
   },
   "L5": {
-   "n": 777,
-   "current": 712
+   "n": 834,
+   "current": 765
   }
  },
  "cross": {

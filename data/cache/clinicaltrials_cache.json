@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T04:22:35.233667",
+  "last_check": "2026-12-19T16:48:38.337203",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -8156,6 +8156,9 @@
     ],
     "Fluocinonide": [
       "NCT04207931"
+    ],
+    "Vinorelbine Tartrate": [
+      "NCT00180947"
     ]
   }
 }

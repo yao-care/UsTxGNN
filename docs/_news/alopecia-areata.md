@@ -3,9 +3,9 @@ layout: default
 title: "alopecia areata News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alopecia areata. 7 articles, 7 related drugs."
+description: "Health news about alopecia areata. 8 articles, 7 related drugs."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # alopecia areata News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about alopecia areata?">
-<strong>alopecia areata</strong> currently has <strong>7 news articles</strong> and 7 related drugs.
+<strong>alopecia areata</strong> currently has <strong>8 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ This page brings together the latest health news about “alopecia areata” and
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+2026-12-19
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+---
 
 ### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
 

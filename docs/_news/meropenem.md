@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+---
+
+### [Men Saw Gonorrhoea Resistance as Serious but Distant](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+---
 
 ### [CorMedix Therapeutics Announces Regulatory Approval of Vaborem® (Meropenem and Vaborbactam) in China - The Manila Times](https://news.google.com/rss/articles/CBMigAJBVV95cUxQbUlmVURfRmJmdHJWMWFGR2NPSHlXVFg0T1h6NlpSQlpxZDY4cGtoaEh2UW5kYkl1OWhmaGpqdkJXWXltdzEtbDJkdERiN3dCcFBYUDFOSEh2Zm10SDYxQXhJOWtOTFkxVlZfUWxwbS0yV09aYi1jaXVkWUhwUVRhT19xc0hOMlByTG9qaGVGb1JrYUNWSDJqR2tqR1d4dXpFdDZLRzNKOTBmWUdjLXhUeU02bXN1RjdNeDBaMWkyQUVPbmVQM2dYZHk1RXQzaEVpUW8yMFNWdFF1YTJveC1iSmIwSzB1NWl2SGNwVlBIYTlXaU1QamlMTjZkVzJjVzht0gGGAkFVX3lxTE8xM3hTcDJSNUpzU2N4LXpvbkpWcGdacmcwT1A5LVlkb0RkSklOMUdmV1dXY29vWnl4RzMyRkVkYmkxc0VyQTZvRThUbEdtbE9objFaZmhoMlRNdjA2YkJsNjRZZ2Z5d1UwTnQ2eFZ2M24xZEV4dDRIaFczb3ZFdzdYbVBSRHRRTUhjem0yc3dQTXJheVVwaTBjUXBUeFRWWkh6SzR0RHRXUV93UUQ4VDdlWk9oRm5tcHhJWTRWakhUVHpET29ZWUhDejhtRGlzWHltVm1zdFhmY04xLURzNFZPZTFPS2dhM2JfeWxTMUhibWxKTkVySkh2U0RVZzZaSlY4dmxydUE?oc=5)
 
@@ -98,16 +118,6 @@ Source: [Contagion Live](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUM3Q1lDSVhPd2xGUlZtZlh2b1JzSjhOMHUtUG5pU3VBdHB1TUVvZkpkc2FoU000Nk9WS3BJOTJ0YURiR2JSU3BxbDRaM3Q0SzZXcEgtVEJ6aFRDV3VRLTdTSDFPcmh0bG9QSzRwQTY2dkgtbXEwZTBndFhzUklaNFVBLWNwWC12SGY2TWZzV3ZIaW1ra2dGZ25nRzF4T21Ib2xmZDVOdlN2Mmk1M0JMU1RybXZQQQ?oc=5)
-
----
-
-### [Lyme disease infection imprints long-term changes in immune cells](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEhjdEFnUEE0ejdHTXZCRlJLSnVfOU4wZFpjQm1YbjNfcnBfR2lSVnpQTVRpQkVOMDJ4MGNGVVB2RFd0RjJvZi02SWZVeklGVEhDX1I2QXFnWFlBUFVaLWxHQmhXUWU5RW5NMDNpTndQaGVsQjJESGN5RFgzM1QtdmlNSmptQ3FTc1QtbTlCNUdFTGc3dEhqV3lUWFBoSlBxalZFMDZMYV94em5WZTU2Ukdhbw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">lyme disease</span>
-
-<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEhjdEFnUEE0ejdHTXZCRlJLSnVfOU4wZFpjQm1YbjNfcnBfR2lSVnpQTVRpQkVOMDJ4MGNGVVB2RFd0RjJvZi02SWZVeklGVEhDX1I2QXFnWFlBUFVaLWxHQmhXUWU5RW5NMDNpTndQaGVsQjJESGN5RFgzM1QtdmlNSmptQ3FTc1QtbTlCNUdFTGc3dEhqV3lUWFBoSlBxalZFMDZMYV94em5WZTU2Ukdhbw?oc=5)
 
 ---
 

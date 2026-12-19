@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+---
+
+### [Heart Failure Iron Deficiency Care Lags After First Dose, Faculty Say - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+---
 
 ### [Almost Half of US Women Under 50 May Be Iron-Deficient, Harvard Scientists Say](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVFxZ3BDMnZpcWFUMDIyX1dmeDA0dk81NDZudnRJazJiRktzME53TC1UbTVzNXVmTW9lT3pHRkdsQktpY2Y3UUd4UW1Bc3ljN0FMTmdBRHhoU0hYeDBxN0hzRmwzb3hhakJ4RnB6TG0wRGJZWF84dDFCc2tLbk9XbENTRENabThFYmY5dXpSanlnazBlWWNnSDA4VE1LTExxamc2QlFEczhrUQ?oc=5)
 
@@ -136,16 +156,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0NfTT
 <span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
 
 Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUFRVFJ0ZzgzaWhSbEZyV1JnMjFtRkJwSjJVQW8xemVHeVVmaUw1VmxEZHRhLUFScW9CeV82UTFBNUVvTGZ6aUF2b0lYMEo2b2dwSDdoVjZ2dG0zejhtNjdiTldpTkc0eUxFTmVCa0oxVUhVNE9XaDV0T0p3azIxMGdZOA?oc=5)
-
----
-
-### [Plenty of healthy people are low on iron. Here’s why it gets missed](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXh4Y1dVNXBFYl9fZkdXUTIyejlTVFFsUFFJT2laNGhaSlU3X0NVU29QaHdkb0N4VGFra2NPUG9jel9PWWhibXZrWFcweEdmUGNqSjV6eGl3b3BKelRWeV9BcWpaeEtsMmxicHpSaldSbFZueXdCMzdQRVZ6UkNtTTg0S0pPY2pBNl9kTnI1MlljaDI0NlBiVGhoWUNMOUtzWkpV?oc=5)
-
-2026-11-19 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXh4Y1dVNXBFYl9fZkdXUTIyejlTVFFsUFFJT2laNGhaSlU3X0NVU29QaHdkb0N4VGFra2NPUG9jel9PWWhibXZrWFcweEdmUGNqSjV6eGl3b3BKelRWeV9BcWpaeEtsMmxicHpSaldSbFZueXdCMzdQRVZ6UkNtTTg0S0pPY2pBNl9kTnI1MlljaDI0NlBiVGhoWUNMOUtzWkpV?oc=5)
 
 ---
 

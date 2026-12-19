@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 48 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 47 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [The FDA Just Approved Glemway, a New GLP-1 for Obesity - Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
 
@@ -407,14 +407,6 @@ Source: [The Conversation](https://news.google.com/rss/articles/CBMitAFBVV95cUxP
 2026-11-20
 
 Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdWVxaEZDcGQwZUk5cm9xOXNJdEZuUnNQejZmRVg1MVNaZEFSRTU1bUxTSE02azVFQUpqdENQLVBMUEJhYmF0Vm82cVBmN2IyclZCRDdtMnltLWplVjBZN3p3RVFUa1hFcmRBeXNpYw?oc=5)
-
----
-
-### [Dropped GLP-1 Coverage Leaves Workers 'Terrified'](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0l0ekEwNUVXb1ZqdExaWnFSSkFvRXRBV19NWDNoWjNaaXFaN09YZzRXTDg3U3hvOC1LQlJBZEJGRkZGSFdPaXdPZVk0Um5leHd4aF9ocTJyTmJ5al95cjdmVjQ4NGFrWTJWVTNJXzRoWU1POHh2bWlDWmJLbG91WlF4a25uRklOMGJ3aE9obVpaZw?oc=5)
-
-2026-11-19
-
-Source: [Newser](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0l0ekEwNUVXb1ZqdExaWnFSSkFvRXRBV19NWDNoWjNaaXFaN09YZzRXTDg3U3hvOC1LQlJBZEJGRkZGSFdPaXdPZVk0Um5leHd4aF9ocTJyTmJ5al95cjdmVjQ4NGFrWTJWVTNJXzRoWU1POHh2bWlDWmJLbG91WlF4a25uRklOMGJ3aE9obVpaZw?oc=5)
 
 ---
 

@@ -36,6 +36,76 @@ This page combines the AI-predicted indications for Spironolactone with the late
 
 ## Related News (50)
 
+### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+---
+
+### [SGLT2 Inhibitor Therapy Offers Greater CV Benefits among Patients with Type 2 Diabetes and Heart Failure: ... - Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
+
+---
+
+### [Oura Joins ARPA-H Initiative to Develop AI Tools for Heart Failure Treatment](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdpaTZ6dVFxSWRBUm1JQnVhUEo4YmhnY1dITTNYcFpfeUFjZHJkVkQzVy1xLXBHNXY5Rk5ReHM0b05JRGIwdkR2N253LUM0c0dobVFmQzdmRENTa1ppcXMwa2JWcjFDMVlzYl9DYmhqU1BVNWs4ejFjbEY4bDdaT3dQV3hvNk1vUFZKazNtbXN4RDdadzRNUHkxeTZFamNoZUV5SmEzNA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdpaTZ6dVFxSWRBUm1JQnVhUEo4YmhnY1dITTNYcFpfeUFjZHJkVkQzVy1xLXBHNXY5Rk5ReHM0b05JRGIwdkR2N253LUM0c0dobVFmQzdmRENTa1ppcXMwa2JWcjFDMVlzYl9DYmhqU1BVNWs4ejFjbEY4bDdaT3dQV3hvNk1vUFZKazNtbXN4RDdadzRNUHkxeTZFamNoZUV5SmEzNA?oc=5)
+
+---
+
+### [Early SGLT2i Use Linked to Fewer Six-Month Events in Ischemic Heart Failure](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk5UMGozUFZIZXJ5MG1yRTJ6czNCM1p2S0xkbldtdXlUczBZR0gtQVBLcXBhRkswOXppTWFIWUUxc2t5eTJlcVdDMDZNanhCem14S2tyVGdTVE9iVzZ4dEFkT1UyT3I0d0NGWm5IY09fQ0xjcEx3QzZCTFVkZ3EwUHQ5SlBRekpEOVJTU3A5OEt6cXpNaVRUM2VYZndOQVN5UVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk5UMGozUFZIZXJ5MG1yRTJ6czNCM1p2S0xkbldtdXlUczBZR0gtQVBLcXBhRkswOXppTWFIWUUxc2t5eTJlcVdDMDZNanhCem14S2tyVGdTVE9iVzZ4dEFkT1UyT3I0d0NGWm5IY09fQ0xjcEx3QzZCTFVkZ3EwUHQ5SlBRekpEOVJTU3A5OEt6cXpNaVRUM2VYZndOQVN5UVE?oc=5)
+
+---
+
+### [Heart Failure Iron Deficiency Care Lags After First Dose, Faculty Say - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+---
+
+### [Potential new treatment strategy for pregnancy-related heart failure - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3lpVGw5bGpLNkdxUGRGQXloM1FMcWpNNW9nSzF3bmVjWUFwNnNseVZrQ3p0bUFEbFlLMmlZVUFZWXI2aElvUl9mYWpRZE1tQjVuYnpaMnN4cEFzM0ZyaE1tdnhwb256MnhzclhKMXFtUTFJSk0wWGRCYzQwZlV2WDc4X0FHcmhVX2RtZ0dkdU9yQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3lpVGw5bGpLNkdxUGRGQXloM1FMcWpNNW9nSzF3bmVjWUFwNnNseVZrQ3p0bUFEbFlLMmlZVUFZWXI2aElvUl9mYWpRZE1tQjVuYnpaMnN4cEFzM0ZyaE1tdnhwb256MnhzclhKMXFtUTFJSk0wWGRCYzQwZlV2WDc4X0FHcmhVX2RtZ0dkdU9yQQ?oc=5)
+
+---
+
+### [Nanotechnology Enables Smartphone-Based Heart Failure Testing - Clinical Lab Products](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXJGakNPUm1VbTZRd0RWVGUtT2JwSHJzSldNU3h6cHFxaUxkUUdsUHZYVnRMM2czU3J6d2ZOYXM5MWo4YWR6QVBjaWxRZDFsQ3NybXY2RkU4dGJYc0xHNlhXdWU2VDdqNElUZlFCaUQwbTFCejlKc1dHZHhKLWRRMlpDMFAyanBidTkzbkQwVC1hTmV1RmwwN0ptMG1IVmdJSWNuRDhEc0M?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Clinical Lab Products](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXJGakNPUm1VbTZRd0RWVGUtT2JwSHJzSldNU3h6cHFxaUxkUUdsUHZYVnRMM2czU3J6d2ZOYXM5MWo4YWR6QVBjaWxRZDFsQ3NybXY2RkU4dGJYc0xHNlhXdWU2VDdqNElUZlFCaUQwbTFCejlKc1dHZHhKLWRRMlpDMFAyanBidTkzbkQwVC1hTmV1RmwwN0ptMG1IVmdJSWNuRDhEc0M?oc=5)
+
+---
+
 ### [Building a bridge to recovery after heart failure - Duke University School of Medicine](https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1dUSlFTSXVGS01Wam54WkMzRjN4b0ktd1ZkVlUxdXhuRlBaUlZxMEswRTdGb09VRWVrMjlpNmFGZ3otTkQyWlRoUzAyb3V5YnFsbGZGSlR2ZU5WUTBsS1ZWWGUyYWUzTEZJM3duZ1Ztb29USVZJTmduQWF3VmNIR2V3?oc=5)
 
 2026-12-17 <span class="news-indication-tag">heart failure</span>
@@ -463,76 +533,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzbkZRQm1sRk
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
----
-
-### [Heart Attack, Stroke Risk Seen After High Blood Pressure in Pregnancy - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
----
-
-### [Obesity, High Blood Pressure And Other Factors May Be Driving Heart Failure In Young Adults - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication; “heart failure” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
----
-
-### [From Waistline to Heart: GLP-1s for Heart Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
-
----
-
-### [Pregnancy High Blood Pressure Raises Long Term Heart Risks](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [CalciMedica (CALC) Clears FDA IND for Auxora in Pulmonary Hypertension Study](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
-
----
-
-### [CalciMedica to Initiate a POC Phase 1b/2a Trial of Auxora™ in Patients with Group 4 Pulmonary Hypertension (CTEPH) - The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
 
 ---
 

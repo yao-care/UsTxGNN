@@ -3,9 +3,9 @@ layout: default
 title: "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hemolytic uremic syndrome (infection-related hemolytic uremic syndrome). 1 articles, 12 related drugs."
+description: "Health news about hemolytic uremic syndrome (infection-related hemolytic uremic syndrome). 1 articles, 14 related drugs."
 permalink: /news/infection-related-hemolytic-uremic-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about hemolytic uremic syndrome (infection-related hemolytic uremic syndrome)?">
-<strong>hemolytic uremic syndrome (infection-related hemolytic uremic syndrome)</strong> currently has <strong>1 news articles</strong> and 12 related drugs.
+<strong>hemolytic uremic syndrome (infection-related hemolytic uremic syndrome)</strong> currently has <strong>1 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">

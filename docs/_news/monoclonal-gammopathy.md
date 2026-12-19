@@ -3,9 +3,9 @@ layout: default
 title: "monoclonal gammopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about monoclonal gammopathy. 1 articles, 9 related drugs."
+description: "Health news about monoclonal gammopathy. 1 articles, 11 related drugs."
 permalink: /news/monoclonal-gammopathy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # monoclonal gammopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about monoclonal gammopathy?">
-<strong>monoclonal gammopathy</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
+<strong>monoclonal gammopathy</strong> currently has <strong>1 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

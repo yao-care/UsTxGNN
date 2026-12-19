@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
+
+---
+
+### [Men Saw Gonorrhoea Resistance as Serious but Distant](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+---
 
 ### [Ceftazidime–Avibactam Shows Favorable Response in Multidrug-Resistant Pneumonia: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVDdkZnQ4Y21WeDQxTTlnTHhQUW9uN2JfNDRYS2ZRTGtkTGpYTFg1Z3B0RXRfVFpjZm1nelZnRzcxd0g0UmZPVlVBNEdTSWxjaXVUYjl2bTI0WE45dDJVQUdoUE5Sc2oxVlQ4QVFYX09WbTdwM0ZiZV90dU1udHVTOTJ0VlVGT25WbVd1WGhzUHNxU19WNDVOZDlCYnNaMXBfX19NM1piZF9CNHJMbGU2VTJGd0xVTEgwdWdha2h6T1Vqc25WaU1EMlowamhMX012RXfSAdcBQVVfeXFMT0hzTzFDZHJXN2hyMEZIbE90eHp6RDlSVFRKSFA3eWEwZ1N5VjEzZUkxS1dLdHZqaHJTM2k0ZHBoZkFsY2piWDRLelgwcEh3LXF5SlhBOVdIQmFDd3Azakl5RlpqVWtUVFBxLUxGV0tkbU9Yd1lzbGJaaEZWdVNpTkJLLVFxQkFHUHdqM3Rta1d3a2JZTW13Y01ZM0JRZVJXNW1BamZ0Q0ptX2E1SzRSYmlhcTk2RWoxaGxsWXhnMjU1Qzk3Y3pmRXMxTmdIOHoyME5mdXRfSnc?oc=5)
 

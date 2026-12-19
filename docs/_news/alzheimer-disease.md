@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dementia (alzheimer disease) News"
+title: "Alzheimer's (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-19
 ---
 
-# dementia (alzheimer disease) News
+# Alzheimer's (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
+<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Alzheimer's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,11 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
-### [Can foods really improve your memory? Here’s what the science says - USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+### [Early Warning Signs of Alzheimer’s May Be Easier to Miss in Women](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
 
 2026-12-18
 
-Source: [USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
 
 ---
 

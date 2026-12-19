@@ -42,21 +42,21 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
-### [Can foods really improve your memory? Here’s what the science says - USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+### [Early Warning Signs of Alzheimer’s May Be Easier to Miss in Women](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
 
-2026-12-18 <span class="news-indication-tag">dementia</span>
+2026-12-18 <span class="news-indication-tag">Alzheimer's</span>
 
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
-Source: [USA Today](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGxfVkZuenpUcGZNX2w2cHhaSFNVcnJoZk1pWFRXbzVLaWI4S3RPZ1BiYkJ2OUMyV3VUTWNZLWg4WWhqUkNnZE9Fc3d4b1dHZVRJNHdXYTFHTUFJbmVPWjNITDZBQXJnWVBwdURWR3JJTWp6VWhsMHRZTk80MXluWlptYmdnYlpLekJiMDJzeUplRzg1LTBlR19SdkRYLS00YlBad0h4ai1VVUJwY3k5S2NPV2xGS0tPYXQzWDNYTQ?oc=5)
+Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
 
 ---
 
 ### [AI could spot early signs of Alzheimer’s in under a minute - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
 
-2026-12-18 <span class="news-indication-tag">dementia</span>
+2026-12-18 <span class="news-indication-tag">Alzheimer's</span>
 
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
 

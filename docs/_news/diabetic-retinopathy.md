@@ -3,9 +3,9 @@ layout: default
 title: "diabetic retinopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic retinopathy. 2 articles, 18 related drugs."
+description: "Health news about diabetic retinopathy. 2 articles, 19 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # diabetic retinopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic retinopathy?">
-<strong>diabetic retinopathy</strong> currently has <strong>2 news articles</strong> and 18 related drugs.
+<strong>diabetic retinopathy</strong> currently has <strong>2 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Canakinumab?">
-<strong>Canakinumab</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Canakinumab</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Canakinumab with the latest 
 <p><a href="{{ '/drugs/canakinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Hepatic Angiosarcoma Initially Suspected to Be Hepatocellular Carcinoma in Decompensated Cirrhosis](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSExrYzUzTl9NajNZLVZyREFlaUtPWlZhMG82TnV3OGlrcHU4M2w1b1JzdlJ2dFNxcnpGVmNWT3dVdUo2aVp0aDMxUGMwTDE0VmJ3aVBER3ZvdTBXTjNERmR6SVVjWndDNW1PMGYwU3JNYVNBeEpwM0pPRVVIX0pETGVNOU5rRUtOSVZFMnQzOGZDalVzLVYzSzNaOFlQM1hDeVNUWk9aTkk3ZU1rMk0xWnhpRGpvZjNlMlhsRzhYQTI4aWtGbW1aWmNBNFFBQUs0b05V?oc=5)
+
+2026-12-17 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">hepatic angiosarcoma</span>
+
+<span class="news-basis">Link: “hepatic angiosarcoma” → predicted indication “liver angiosarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSExrYzUzTl9NajNZLVZyREFlaUtPWlZhMG82TnV3OGlrcHU4M2w1b1JzdlJ2dFNxcnpGVmNWT3dVdUo2aVp0aDMxUGMwTDE0VmJ3aVBER3ZvdTBXTjNERmR6SVVjWndDNW1PMGYwU3JNYVNBeEpwM0pPRVVIX0pETGVNOU5rRUtOSVZFMnQzOGZDalVzLVYzSzNaOFlQM1hDeVNUWk9aTkk3ZU1rMk0xWnhpRGpvZjNlMlhsRzhYQTI4aWtGbW1aWmNBNFFBQUs0b05V?oc=5)
+
+---
 
 ### [Hepatic Angiosarcoma Initially Suspected to Be Hepatocellular Carcinoma in Decompensated Cirrhosis](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVmRnTkZaUzMyc1JudzQ0ckFMTkRDajJ2bWItZGx6NUFPOXUzNzhHMEIyYkVGOHdjd1ducUwtZS02djFNV0lMcUFYQm83Y2s0SjJxZDNBaHBSYkQ4T0dZOFFVNmMzVWUxLXJTZDU0QkFwSGR6SUZMNWJrWXZYWjN3dllVZkFINmdyM0NndHczcmVrTnc1dlh0ZmxZUHZ3WFVYOWo5ZzVHWkxfZnB3UGxjMTgyOUtpVEMzc3daTW1EaTJXUWJaQnA2aGFhTWxVa3lyRlJhQ2d5ZGh0ZXZLNHZCZmJLOHF1YXVMNk1Qaw?oc=5)
 

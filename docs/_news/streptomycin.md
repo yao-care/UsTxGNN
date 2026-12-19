@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Analysis of the Atypical Hemolytic Uremic Syndrome Treatment Market Reveals Major Growth Opportunities](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzZ5dl9VbG81UTRQZ3BQT3U4VThrdmRXR0xSTWdCQl9JNmFkZzY5TjE1bjh6TnZucjdDYUYtVldTcjYzRFI2S2RKM3QydEZ2V0UzMnlJODE4N0Z4Wmh4RkZIU0gzTjBWOGpXTGRNUnRuQ0dtNGVKM1NFN3AxeVhCMWZreFpTaU9vcUxFaFNzREo0YUlCSWQ2ZWIwUjE?oc=5)
 
@@ -131,16 +131,6 @@ Source: [Wales Online](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVy02
 <span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
 
 Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BeHVOUDE0VjRCVXVVTU5KZTdZWGUwX2g4b3d2N0RuQ2J0enlweVJUOTd5OGZld2xxSFFJMDdOVE1vQ0Y1Q29QemhmX2p4QzdwdGxQdTFYU3ZxVnFQQTVzVjltMkt3anZnaHp4WkY5OTdvWU1BR1RKaU9mb1lWZFnSAYQBQVVfeXFMT1VhN2dXRVR0UGFkZHd2TC1YVjNIbGEwUHNPM05EQzAtSUNPdC1jeGFVMXRLWTZJUDN1eGVjTXQ2TExURGFWS3pVY2tHNFRHNmlmNk1aRmx4LXlFT2VGemc0UWtmT1UxMk5OUFpreXFNYWVmQUF6WFY0aHAzZnJuUFk5Ynlv?oc=5)
-
----
-
-### [Lyme disease infection imprints long-term changes in immune cells](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEhjdEFnUEE0ejdHTXZCRlJLSnVfOU4wZFpjQm1YbjNfcnBfR2lSVnpQTVRpQkVOMDJ4MGNGVVB2RFd0RjJvZi02SWZVeklGVEhDX1I2QXFnWFlBUFVaLWxHQmhXUWU5RW5NMDNpTndQaGVsQjJESGN5RFgzM1QtdmlNSmptQ3FTc1QtbTlCNUdFTGc3dEhqV3lUWFBoSlBxalZFMDZMYV94em5WZTU2Ukdhbw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">lyme disease</span>
-
-<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L4)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEhjdEFnUEE0ejdHTXZCRlJLSnVfOU4wZFpjQm1YbjNfcnBfR2lSVnpQTVRpQkVOMDJ4MGNGVVB2RFd0RjJvZi02SWZVeklGVEhDX1I2QXFnWFlBUFVaLWxHQmhXUWU5RW5NMDNpTndQaGVsQjJESGN5RFgzM1QtdmlNSmptQ3FTc1QtbTlCNUdFTGc3dEhqV3lUWFBoSlBxalZFMDZMYV94em5WZTU2Ukdhbw?oc=5)
 
 ---
 

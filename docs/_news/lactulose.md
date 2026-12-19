@@ -104,7 +104,7 @@ Source: [European Medicines Agency (EMA)](https://news.google.com/rss/articles/C
 
 ### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
 
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span> <span class="news-indication-tag">liver fluke</span>
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span> <span class="news-indication-tag">bile duct cancer</span>
 
 <span class="news-basis">Link: “bile duct cancer” → predicted indication “bile duct neoplasm” (L5)</span>
 

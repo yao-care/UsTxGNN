@@ -3,9 +3,9 @@ layout: default
 title: "vulvovaginal candidiasis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vulvovaginal candidiasis. 1 articles, 7 related drugs."
+description: "Health news about vulvovaginal candidiasis. 1 articles, 8 related drugs."
 permalink: /news/vulvovaginal-candidiasis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # vulvovaginal candidiasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about vulvovaginal candidiasis?">
-<strong>vulvovaginal candidiasis</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
+<strong>vulvovaginal candidiasis</strong> currently has <strong>1 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

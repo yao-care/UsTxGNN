@@ -3,9 +3,9 @@ layout: default
 title: "soldier's heart (neurocirculatory asthenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about soldier's heart (neurocirculatory asthenia). 1 articles, 2 related drugs."
+description: "Health news about soldier's heart (neurocirculatory asthenia). 1 articles, 3 related drugs."
 permalink: /news/neurocirculatory-asthenia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # soldier's heart (neurocirculatory asthenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about soldier's heart (neurocirculatory asthenia)?">
-<strong>soldier's heart (neurocirculatory asthenia)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>soldier's heart (neurocirculatory asthenia)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

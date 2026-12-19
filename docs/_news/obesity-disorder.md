@@ -3,7 +3,7 @@ layout: default
 title: "obesity (obesity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity (obesity disorder). 49 articles, 3 related drugs."
+description: "Health news about obesity (obesity disorder). 48 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about obesity (obesity disorder)?">
-<strong>obesity (obesity disorder)</strong> currently has <strong>49 news articles</strong> and 3 related drugs.
+<strong>obesity (obesity disorder)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (49)
+## Related News (48)
 
 ### [The FDA Just Approved Glemway, a New GLP-1 for Obesity - Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
 
@@ -415,14 +415,6 @@ Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdWVx
 2026-11-19
 
 Source: [Newser](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0l0ekEwNUVXb1ZqdExaWnFSSkFvRXRBV19NWDNoWjNaaXFaN09YZzRXTDg3U3hvOC1LQlJBZEJGRkZGSFdPaXdPZVk0Um5leHd4aF9ocTJyTmJ5al95cjdmVjQ4NGFrWTJWVTNJXzRoWU1POHh2bWlDWmJLbG91WlF4a25uRklOMGJ3aE9obVpaZw?oc=5)
-
----
-
-### [TOI Medithon: Why managing diabetes means looking beyond blood sugar, from heart health and obesity to ki - The Times of India](https://news.google.com/rss/articles/CBMiugJBVV95cUxOZjlEMWJGV2V5VlFEaFJ1VzQ0Nmt5OHRhSVlHMUZ4NFFZMXVMeTdXd2k2b1U1TGFseGdoVVJWemR0MDdBVG5tYmZnNTI0aGtDdllqdFZaWUxiMTNCQWE2a18tZXJiLUhPSzlQWF9OV2w3dVNzeG8xcjNqUV9EODZWOEV4eDl0ZmpwM3ZjbmQ0TTFLcmY2aVltWlZxTElKUFNwVnFzRm12UEotTUhtSW1KbkVPWjFxSWloLXRiZkhnMlFOUElDWmg1WG4wYVhzb3I3dXdyVkpVb0hBWG9fUUhpeWc4bVdVd0xlRmV0dlZxNXVDTkUxUUhEWVJucUhuYmNEQnVvU0w3TjZmNU5jXzYwWUdmX04yc0FKemd3dHBOdXNyelZrZFlvTjZaUGlOd0tMbWpkbFR3QmtZUdIBvwJBVV95cUxOTkJpVUdNVTNERHB0eURuN3lLX05tN3BmZ013MjFoQUJnR1FrOGM5OFVBU1pvdHF3amU5b3pXMlhVZ0ZfUXhJWnVTWk1WMkZENkZDd084S1dpbkQzVEk2Zm1GMl84a1JnMnVkdV9LMjRVNjhvWVBkMFFnZmpZLVppck5CSDRBbHdWSGh2aUhEQ0hhSmpMUjNRWUdZbm9MclZmT243RUFXUG8wTkhiTUNNVUg0dWZHQW9neVBCZ2dzNS1BeEZXTjhRQzRUendKX29zSUQ1bVZNSnRxMFB5LWZjdk03V1RUS0JSYm9nQzlOczladG05aW5VN2VQNTF6Y3VsbC1zaVVLRTZQRnBFbF9QNHNJa1p6UUJjQ3k4RlhDelJ6ZURaWG0wLVhSUDRhN3ZiMi14aEpCblFQUFM2V25F?oc=5)
-
-2026-11-19
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiugJBVV95cUxOZjlEMWJGV2V5VlFEaFJ1VzQ0Nmt5OHRhSVlHMUZ4NFFZMXVMeTdXd2k2b1U1TGFseGdoVVJWemR0MDdBVG5tYmZnNTI0aGtDdllqdFZaWUxiMTNCQWE2a18tZXJiLUhPSzlQWF9OV2w3dVNzeG8xcjNqUV9EODZWOEV4eDl0ZmpwM3ZjbmQ0TTFLcmY2aVltWlZxTElKUFNwVnFzRm12UEotTUhtSW1KbkVPWjFxSWloLXRiZkhnMlFOUElDWmg1WG4wYVhzb3I3dXdyVkpVb0hBWG9fUUhpeWc4bVdVd0xlRmV0dlZxNXVDTkUxUUhEWVJucUhuYmNEQnVvU0w3TjZmNU5jXzYwWUdmX04yc0FKemd3dHBOdXNyelZrZFlvTjZaUGlOd0tMbWpkbFR3QmtZUdIBvwJBVV95cUxOTkJpVUdNVTNERHB0eURuN3lLX05tN3BmZ013MjFoQUJnR1FrOGM5OFVBU1pvdHF3amU5b3pXMlhVZ0ZfUXhJWnVTWk1WMkZENkZDd084S1dpbkQzVEk2Zm1GMl84a1JnMnVkdV9LMjRVNjhvWVBkMFFnZmpZLVppck5CSDRBbHdWSGh2aUhEQ0hhSmpMUjNRWUdZbm9MclZmT243RUFXUG8wTkhiTUNNVUg0dWZHQW9neVBCZ2dzNS1BeEZXTjhRQzRUendKX29zSUQ1bVZNSnRxMFB5LWZjdk03V1RUS0JSYm9nQzlOczladG05aW5VN2VQNTF6Y3VsbC1zaVVLRTZQRnBFbF9QNHNJa1p6UUJjQ3k4RlhDelJ6ZURaWG0wLVhSUDRhN3ZiMi14aEpCblFQUFM2V25F?oc=5)
 
 ---
 

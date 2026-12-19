@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
 
@@ -261,16 +261,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREM
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Archaeology News Online Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXM1ekx0NHI5TGR5S0ZiaTdTSmhHMEFyM1VsMDRqQklsWS1nRFlBYmViRkdXYnN6VThWMG9ic25wQ3FGb2czVFpMeHFTVUJzLU5ualA1NXRCcjh1ME91YVhQSXctMW43VHFoV0drSjVsSGxNcDFXTmNFN2xEdk9wS3R2VmYzZHFIQmU3MQ?oc=5)
-
----
-
-### ['We would find him upset and he couldn't tell us why'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
-
-2026-11-19 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
 
 ---
 

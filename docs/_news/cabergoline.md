@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Cabergoline?">
-<strong>Cabergoline</strong> currently has <strong>36 news articles</strong>, with 4 predicted indications.
+<strong>Cabergoline</strong> currently has <strong>37 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Cabergoline with the latest 
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+---
 
 ### [Glaucoma: Understanding the disease - Bowie News -](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSWppdFpNTHhhVTNvVUN2RHRGTGlDWGx0aGg2ZFpnUnhHOHBsQWdFOVpRX0dka3JFRGlDejd3MVdCSlJGUWR5ejVOVmRpeHpzbFVSS29LNDIyLVhtMHJuT3ZJSXczcFRYa0F2bXBtZVl2STduSy1xY21PSQ?oc=5)
 

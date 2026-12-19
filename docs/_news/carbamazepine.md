@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbamazepine. 3 predicted indications."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Carbamazepine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Carbamazepine?">
-<strong>Carbamazepine</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
+<strong>Carbamazepine</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 <p><a href="{{ '/drugs/carbamazepine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [EMA Widens Epilepsy Options in Dravet’s, CDKL5 Disorder](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
+
+---
 
 ### [nanocrystals from self-trapped excitons to bipolar resistive random-access memory](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
 

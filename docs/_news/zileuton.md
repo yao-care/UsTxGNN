@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 <li>atopic eczema</li>
 <li>bronchial neoplasm (disease)</li>
 <li>Laubry-Pezzi syndrome</li>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 heart condition</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 cardiovascular disease</span></li>
 <li>interventricular septum aneurysm</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
 </ul></li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Anaesthetic Management of Caesarean Delivery in a Patient With Severe Mitral Stenosis After Previous Mitral Valve Repair for Rheumatic Heart Disease](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
+
+---
 
 ### [Erectile dysfunction linked to serious health risks, new study finds](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVFLWURJTnY2b1ZQeXdSei1vbWlDSHhDcFBUVVZkMmdmVDdrdmdGTFhCbDRFX3BhSkZMZFpuSzFlOFRKbklxUFpKVnRWVXBEVzEwTTRQUlBnLVp6LW5vblAwMnlaVHNVX3NDRV95UzhfblYzWVV5YUc4T0lic29oQ3llSHRVRm5OcnM5a18tUWxOMi1VOVBwZ3pTTmxhRl9xMnhwclNYTdIBuwFBVV95cUxQMmduZ01OeFF3RzZlUmRwVlQ4VFRIdTg1MUFmY3VqTF9Gd2RfQWs1aEVRM1d3R0hSZmJ4R0JyQTlOcnhEc1pLZEpyUlo5NXg1aF9HZy1OY1ViWUZjcWxrbnIxSE1LbENXTnhlYUpIQjhtUGJ1S2NyaVJZNThJZEZWTm5SNzV3LXp2V0NmMEl1dTB1ZmRVUElkTXlWUnVlRFhlLVl1bFlFWGQwakRHTjQ4VVc4Vl9IQVk0Z3pR?oc=5)
 
@@ -201,6 +211,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cognitive decline</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+---
+
 ### [Parent Reports Reveal Selective Quality-of-Life Patterns in Pediatric Heart Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzN4VHhGM0IydExKTHlOQlRNaWtWRnRPdGFJaUg0TTNrNjFXUlNueTU0Nlp2eDFYMURiTW5IOVFUMU1oX0lydUgxbGNjM0dvVkpZbk45MUZwWnNwcUlrZ1d0U0ljSmNXcnFHczBCMkpOTXhKUVg1bC1jUUZiRHplUk9pQmg5My0ySk1ELXl5cjNIWm5sWE5HU0htQkpmZlVxYTJhMDZhS1lJSWZS?oc=5)
 
 2026-12-16 <span class="news-indication-tag">heart disease</span>
@@ -328,6 +348,16 @@ Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZ
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeG5QSDhEZHcwQlROMHpwTnlKZW5BdFJBRGFOaEY5OXM5ZFZpUEd0RVkzRWJKTmhJRDNob0dwcG1BMGk0aWhJYWY5c1dBT2NMSmtsQXlXY2c1WTR1T0NjazAwdXUwR1FnLWVaemM0UFoxNHB1ODlWWWFTeU1DcHJYZ2o3UFJpVF9iRGstcXVGOGQtc0w5ci01a1ZHd3pnSWNxRDU0RlZJR3JoeG5IOHIwQnl2SklpM25KN1dR?oc=5)
+
+---
+
+### [Transcatheter heart valve replacement saves 73-year-old man with severe heart disease.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Reuters](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1doNVJUS
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMib0FVX3lxTE45UTVidk9fSTZTSHVza0VGTDMyQ2pTT0RNLV9jVGI5TW1IQkxXZVRQbk5qUTFxT0djYXg3eHE5QlVPdUFoUmVUMnRzaVVyWWpZaXhLV3lsTnItMzdLVmR4Y1YyQW9Fa1Awa1hBQWJkYw?oc=5)
-
----
-
-### [Statins for Primary Cardiovascular Disease Prevention in Men](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
-
-2026-12-09 <span class="news-drug-tag">Pravastatin</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5); “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZLUFla3VOdW44M2NOaXd1VzVob2xyLS1jdnZGd1hhR0tBWEdZTy1ZSWVuMjRCSGJJYzU0Sm5Hcy16T3FVWG03X2dweGpHZVJFb3ppRDRkTFNIR1E0N2ZGdmFzeVRSQV9V?oc=5)
-
----
-
-### [‘Natural’ food dye use may dramatically raise blood pressure and contribute to heart disease](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5); “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [CNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXMzFndUJLNjZOQWM3Z0dmSzdXVWFqaGplNzZsQ0lnSzl6MzlhTVdKYzExdnBIaVhBUndDalBYcmRublpqMXJ5UlRYbXFDTzhvdkloc2VZWHNab1d2cUtsTWxTTHlJeXNfbG1aZTVwUFJqVmYxRno5WjlIMHl6dw?oc=5)
-
----
-
-### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart condition</span>
-
-<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
 
 ---
 

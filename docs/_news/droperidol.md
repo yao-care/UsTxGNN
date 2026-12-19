@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Droperidol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Droperidol?">
-<strong>Droperidol</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Droperidol</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (36)
 
 ### [The 3 Flu Symptoms Doctors REALLY Don’t Want You To Ignore](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmxwSllLNDdvQkRQcWY4UWxjWDNiNHE1VE5MWEtwaTNOcjdvREtZcmk5VzBpdUhaSXJlWFptdERtbkF5V2FUdTU4Q29Nb0FBQkxnMmJnQnMtUUNaa3hyNEVBQ2lpdU5Fa0hfdDJ2QUpTbEE5aGdVQUdlbXR6dVBXdVlBYzRxYXdZMzFoUGZCTdIBlAFBVV95cUxNZVo4NkNOc2ZMbkZLbGdxM0psYzA2S1lOUXZxckxMQzdxWVQxNEZxT3FQeFRFTjJRTUwxeXhZSXhHMzJTWTQ4TWJFZjVUN2pkSWcyX3I3bEdMOUpfSnUzRzJOWUdhd29kQVlBVGt3d1JzRTZWc3V6N0lGRi00T0NQa2EwUWZVNXcyQS01cHJYNGVyTkVM?oc=5)
 
@@ -401,16 +401,6 @@ Source: [People.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTE
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [LiveWire Calgary](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5)
-
----
-
-### ['We would find him upset and he couldn't tell us why'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
-
-2026-11-19 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
 
 ---
 

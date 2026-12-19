@@ -234,6 +234,16 @@ Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FV
 
 ---
 
+### [Woman with anxiety and shortness of breath after funeral, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
+
+---
+
 ### [Wayne State study could change how we think about and treat anxiety - WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
 
 2026-12-11 <span class="news-indication-tag">anxiety</span>
@@ -531,16 +541,6 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc
 <span class="news-basis">Link: “nervousness” → original (approved) indication</span>
 
 Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
 ---
 

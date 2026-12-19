@@ -3,7 +3,7 @@ layout: default
 title: "atopic keratoconjunctivitis (atopic conjunctivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic keratoconjunctivitis (atopic conjunctivitis). 1 articles, 4 related drugs."
+description: "Health news about atopic keratoconjunctivitis (atopic conjunctivitis). 2 articles, 4 related drugs."
 permalink: /news/atopic-conjunctivitis/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about atopic keratoconjunctivitis (atopic conjunctivitis)?">
-<strong>atopic keratoconjunctivitis (atopic conjunctivitis)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>atopic keratoconjunctivitis (atopic conjunctivitis)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “atopic keratoconjuncti
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Atopic Keratoconjunctivitis Market Outlook 2026-2036: FDA](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkhyUzVRZWFSWU1ha3BOb2ttUmx0bDdRa0ZQcjlXdDJzT2hHR2Jsb1I0MEJyWjBxaEtFX0NvYVdhRmthN19qa0xhZGdLZFk4YnVyMVBBR1NLYk5hTkdjeVVUdmNjOWg0UkgxdTU5T2l6eWxwVVBhV3VJcXY4OXdYc29KS1hmeGFmU0E4NVZYZEx0Njh2Y0Rj?oc=5)
+
+2026-12-18
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkhyUzVRZWFSWU1ha3BOb2ttUmx0bDdRa0ZQcjlXdDJzT2hHR2Jsb1I0MEJyWjBxaEtFX0NvYVdhRmthN19qa0xhZGdLZFk4YnVyMVBBR1NLYk5hTkdjeVVUdmNjOWg0UkgxdTU5T2l6eWxwVVBhV3VJcXY4OXdYc29KS1hmeGFmU0E4NVZYZEx0Njh2Y0Rj?oc=5)
+
+---
 
 ### [Dompé Receives US FDA Breakthrough Therapy Designation for Isociclosporin HCl in Atopic Keratoconjunctivitis - Business Wire](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdktvU0dKbF9leERiOEg2aHppU0txbkdPbTJMUkJaQ1pJX29vMV9yOVFxRVY5R0Y0SUQ2LWloTG5obDMzaG5SSnprbXpiYTFmeTZMcnp2S0lUX1pnRHFIYlpCanFCTjVpdjZZd1dkbE12ZnBxeWN4ZUltRWNsbFdOZTNqWUd2WUZ0SjZSZWY3YzRTdUp1VjhPanR4WTM1VXJlV2xWeU5uT1Zicnd4azdONldITFhlZWxvbDVVMDN3blc1RFkyNW5GY3NidjljNHQ4OXZVRmVmRGhNWDhvN0RRanlDMWVLd3lqWGl3a0xXVVBuVDNCZk1V?oc=5)
 

@@ -72,6 +72,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXR
 
 ---
 
+### [Newly designed Alzheimer's drug restores memory and learning in mice](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5)
+
+---
+
 ### [Early Alzheimer’s warning signs may differ between men and women: study - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
 
 2026-12-17 <span class="news-indication-tag">Alzheimer's</span>
@@ -99,6 +109,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZM
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
+
+---
+
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cognitive decline</span>
+
+<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
 
 ---
 
@@ -139,6 +159,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUx
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [TODAY.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
+
+---
+
+### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
-
----
-
-### [People with Alzheimer's were given this simple test—scientists noticed a pattern](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUJvc0NoZV84VE1OdjdFT1c0TThyZXZUejZCTkpnMHZkeXV4d2tCa1h5N2ZEMDNPRncxOVlYd1A5N3pxaWtqaGdEMU1oMnhYdW5zZjN5dU5PNjU5T0JNMDlMemkwcFB4Y2VXWXp2UEhDWFpZTWNxa0FzNl9VakhhUXlSakVSa0QtT1hDMlFnb0Q4UQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Newsweek](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUJvc0NoZV84VE1OdjdFT1c0TThyZXZUejZCTkpnMHZkeXV4d2tCa1h5N2ZEMDNPRncxOVlYd1A5N3pxaWtqaGdEMU1oMnhYdW5zZjN5dU5PNjU5T0JNMDlMemkwcFB4Y2VXWXp2UEhDWFpZTWNxa0FzNl9VakhhUXlSakVSa0QtT1hDMlFnb0Q4UQ?oc=5)
-
----
-
-### [Tissue reconstruction with generative AI](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdWxsVl9vMnoteW9qUzg0bk5UNFZRc1hqeVBOblRzTmtSM2RXUE9yN2lfR1hYdER1TlZLZ1ZnbWcyVFllcU5PejZOb0pMQ1hrRzRMTXIzbS1pd1VicHZF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdWxsVl9vMnoteW9qUzg0bk5UNFZRc1hqeVBOblRzTmtSM2RXUE9yN2lfR1hYdER1TlZLZ1ZnbWcyVFllcU5PejZOb0pMQ1hrRzRMTXIzbS1pd1VicHZF?oc=5)
-
----
-
-### [Common Herpes Virus Linked to 44% Higher Odds of Alzheimer's, Major Study Finds](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhDMDA1MnZvLTVyUHlTUmpTYWJ6RVkwNXdjeU4ydTJWSldtSDRNdk93cnFSMk5TQTkxUjZmcW1iZGpTck1VblJ3eWhtbEw1b1d0UWtCSWZ0STdzMmRaZ3hSc2tHbDJUWVVoWjFoSzllWURmeHgxVmE4Tl9NbHZvczJUcjVTanZzY1lmek9GQlZVcGJiY3VaRTRJd2JvcHhuaTNQUXF2WGM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhDMDA1MnZvLTVyUHlTUmpTYWJ6RVkwNXdjeU4ydTJWSldtSDRNdk93cnFSMk5TQTkxUjZmcW1iZGpTck1VblJ3eWhtbEw1b1d0UWtCSWZ0STdzMmRaZ3hSc2tHbDJUWVVoWjFoSzllWURmeHgxVmE4Tl9NbHZvczJUcjVTanZzY1lmek9GQlZVcGJiY3VaRTRJd2JvcHhuaTNQUXF2WGM?oc=5)
 
 ---
 

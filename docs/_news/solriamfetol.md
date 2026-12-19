@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Solriamfetol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Solriamfetol?">
-<strong>Solriamfetol</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Solriamfetol</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
 
@@ -421,16 +421,6 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpP
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
----
-
-### ['We would find him upset and he couldn't tell us why'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
-
-2026-11-19 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
 
 ---
 

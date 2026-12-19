@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>32 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>34 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
 
 ### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
 
@@ -105,6 +105,16 @@ Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhu
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
+
+---
+
+### [Review Suggests Fewer Major Clots With Rivaroxaban After Knee Replacement](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeV9HNHVnVlNfeUZtSkxSYWUzRkdIaUZXODlIX2VsMkRSSHMxLVdYWmpPcWRfV2dzODNBUGU0aFZMREFTaXpnNDF3Tmd2WUNxOU92LTVQTEZSUmRmZXMwTWlPNlVPT3VmRUdla2VrdDJqajBQbzkzcjktV3RRNUdhYXlic2lQZ0Z4andLQ0NQZmZxeE5Vcl9wZXJDUTdMbTQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Rivaroxaban</span>
+
+<span class="news-basis">Link: “rivaroxaban” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeV9HNHVnVlNfeUZtSkxSYWUzRkdIaUZXODlIX2VsMkRSSHMxLVdYWmpPcWRfV2dzODNBUGU0aFZMREFTaXpnNDF3Tmd2WUNxOU92LTVQTEZSUmRmZXMwTWlPNlVPT3VmRUdla2VrdDJqajBQbzkzcjktV3RRNUdhYXlic2lQZ0Z4andLQ0NQZmZxeE5Vcl9wZXJDUTdMbTQ?oc=5)
 
 ---
 
@@ -195,6 +205,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UF
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [KITV](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnp0TE5lY1ZmVF9RaVp2bjFLVGVXbElvaTU3ekhCbmcyVm9XOXpxOXJzVW12c21uV1ZXZFRleWdZWWdIYzFVZ0Rxb215NUpJUG5DVjRDckdEUnVhV2c2ajNFVmQ0X1dOaS1Kb3VnQW5YZ0RVVmJrOV9EQjZYNGdleXY4TTM3bFdIU190RUloU0NGY095d3YwdUNGa1BaSE5zTG5HWWpBLWpzY3NQdDdRRnhXUXpuemw3cXZGaW5xTVdxaXJWaERVdmNYU1M3VjdH?oc=5)
+
+---
+
+### [Risk of Clinically Relevant Bleeding Is Lower With Apixaban Than With Rivaroxaban for Symptomatic Acute VTE - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmx3S0ctU0tvY3g5UUxlRS1Dak5SUld4NURvczJmSHVXY3MtOWY4UG40MlpDVlktVHdxNkdHVmY5d3dRRnZINzlDOTVmbzZsOU4waGFNbXVYN2VRRVlhZzV0WkYtcllVY2oyUFk2Z0JiVXJSYW5OVlpvbUkwZ0Zld21VVGlGaHM?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Apixaban</span> <span class="news-drug-tag">Rivaroxaban</span>
+
+<span class="news-basis">Link: “rivaroxaban” → the news mentions this drug</span>
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmx3S0ctU0tvY3g5UUxlRS1Dak5SUld4NURvczJmSHVXY3MtOWY4UG40MlpDVlktVHdxNkdHVmY5d3dRRnZINzlDOTVmbzZsOU4waGFNbXVYN2VRRVlhZzV0WkYtcllVY2oyUFk2Z0JiVXJSYW5OVlpvbUkwZ0Zld21VVGlGaHM?oc=5)
 
 ---
 

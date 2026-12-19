@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 
 ## Related News (37)
 
+### [Some patients ‘more likely to die’ if they take widely used flu treatment: study - New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWxCTU9waTVfbE9wQUVyZHJIUjZ2TjNUTDRsUU1VYUJjU1pMbmhnbjN1RDhycnNqOWxZTDQ1Qmx5X2VfRDhFMnZoUG8yYWdEcWM5aTJEWENFT0U3V2UxdFM2eUZLc0ZNQkYya001RV85MTNZY2FXVkxtMlR2c0NSZXNsTE5fNHZuM1E0Vy1PT3dtWDAzR3FKU3l0MHgwNXk0VVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWxCTU9waTVfbE9wQUVyZHJIUjZ2TjNUTDRsUU1VYUJjU1pMbmhnbjN1RDhycnNqOWxZTDQ1Qmx5X2VfRDhFMnZoUG8yYWdEcWM5aTJEWENFT0U3V2UxdFM2eUZLc0ZNQkYya001RV85MTNZY2FXVkxtMlR2c0NSZXNsTE5fNHZuM1E0Vy1PT3dtWDAzR3FKU3l0MHgwNXk0VVE?oc=5)
+
+---
+
 ### [Tamiflu does not improve survival in patients critically ill with flu, study finds - The BMJ](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Mdl9wT2hWdklDWkR4R1FldDBTQ2RhZk84Q0t6RWtkZVNRdVhBVUhTZHE2WldBSzBXUTJzLW9JTUtWOFVKaTQya3dRSTZUdVZPcDJFV2w1UzRKcVk?oc=5)
 
 2026-12-17 <span class="news-indication-tag">influenza</span>
@@ -393,16 +403,6 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95c
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [OregonLive.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxOcnpoWTlzZXJKQW5lX2hyR1FhU2ttS3hlMGZUZ054MVJ2WXdRRFFCNTlEYVhpS0doQVpRUGJ5V2Vsd1duWmZlTXRJd2l1aHE2bHhfTHhZMEE4VmpQc19uZDBxX1EySzNocy1LTjF6WkhteDZENVd3MjA5SU54TTVrRHVJRjdvdVZIT3RXNUlVSlFYM2Zta09fNWljNDVVVS1Nc2FwaDRLczFCaEhsNHJzMm43cTl3cmlEaHFkOUZqN3ZSLXlIS1RsSmxiY0nSAeABQVVfeXFMTmRTWUNiZTNXLVZOWTl2eHJKODdEX0ZkTWhrMGl2WFZoLVNia2o2U2VVbi1nUnVfVklSUzhrZUNoY25kMHVmcE1OaV9HV082QTc5NWFORjg1VFJfUGlrbzZ1YjZxQTlRRTktWFBkeEV2WDlkQ2F1dGJibzdfdFl4RXlETkdvUUd0aElGckJfcmVaemxrMmVqZVJVenU2QTlqY0xfQ3E4ZEVPb2NnRFpaSVZZcmk1eTRNNmkzUmJXOUxzeXYxV3NaNUdGOHh4RGVsNjlxZ3lPR0Jzekw5TUczc20?oc=5)
-
----
-
-### [Dear Doctor: Should I get my COVID and flu shots together or spread them out?](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZmxNTl95VUtrRnM1NTJkWU1qRVF6dE81OHlnczFIcnFFTE9WZzBwdXVqS3VZTHRqc2NnVHV1SlpRdEU4a3VVRWNPdWVpbjRqWjE2OTd2YUJlN3kwOF9wZ3RGV3hOd241aDAtekxxSDdnU3pFRGJsVDdjanRheHRueGphdWZNbmhEbjJaLW1PM1U0UlliVlFVMVo1djhFMktpV0RpN0VkeTgzai1lYW04T3lqXzRTMXJwM1hqRFZR0gHSAUFVX3lxTFBiTGtHb1hBempOOV96dTZGSjYzQWxuY05hYjBlQlNaMXJDcUVlNDFNYml2RUVXTEt4dlktSEtoSVE2NUduN2VUbGN4TkZQQ2FVX3FSYzFJSDNRM20wN0N5SjQ3VmRCQ2RCMGtoY0x5bFFoRTRHNnFRT3hIbDlXYmVPWTE2MjZzeUxyUjRZOEppaFFFbzBOOWhfWnNxOXdpMWFaaW9rNVVMaWVTcGRoWXllSW9pbld1NU5teTg5NVFaU2lyMjBKRGFvNTA3bXdocmVqZw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [Cleveland.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZmxNTl95VUtrRnM1NTJkWU1qRVF6dE81OHlnczFIcnFFTE9WZzBwdXVqS3VZTHRqc2NnVHV1SlpRdEU4a3VVRWNPdWVpbjRqWjE2OTd2YUJlN3kwOF9wZ3RGV3hOd241aDAtekxxSDdnU3pFRGJsVDdjanRheHRueGphdWZNbmhEbjJaLW1PM1U0UlliVlFVMVo1djhFMktpV0RpN0VkeTgzai1lYW04T3lqXzRTMXJwM1hqRFZR0gHSAUFVX3lxTFBiTGtHb1hBempOOV96dTZGSjYzQWxuY05hYjBlQlNaMXJDcUVlNDFNYml2RUVXTEt4dlktSEtoSVE2NUduN2VUbGN4TkZQQ2FVX3FSYzFJSDNRM20wN0N5SjQ3VmRCQ2RCMGtoY0x5bFFoRTRHNnFRT3hIbDlXYmVPWTE2MjZzeUxyUjRZOEppaFFFbzBOOWhfWnNxOXdpMWFaaW9rNVVMaWVTcGRoWXllSW9pbld1NU5teTg5NVFaU2lyMjBKRGFvNTA3bXdocmVqZw?oc=5)
 
 ---
 

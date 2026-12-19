@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "myeloma (plasma cell myeloma) News"
+title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 29 articles, 4 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 30 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# myeloma (plasma cell myeloma) News
+# multiple myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>29 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>30 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “myeloma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “multiple myeloma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Low-Dose DOACs Improve VTE Prevention Vs Aspirin in Multiple Myeloma Group](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+2026-12-16
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+---
 
 ### [EMBARGOED: Sylvester researchers chart new direction for smoldering myeloma treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
 

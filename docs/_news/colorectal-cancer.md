@@ -3,9 +3,9 @@ layout: default
 title: "bowel cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel cancer (colorectal cancer). 19 articles, 1 related drugs."
+description: "Health news about bowel cancer (colorectal cancer). 20 articles, 1 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # bowel cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about bowel cancer (colorectal cancer)?">
-<strong>bowel cancer (colorectal cancer)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>bowel cancer (colorectal cancer)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bowel cancer” and li
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
+
+2026-12-19
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
+
+---
 
 ### [Simple diet shift before cancer surgery may improve patients’ outcomes - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhGV2ZRVWJRZndJSERSbnljSXNyQU5nWm83cFVzNnBNX25YSS1pQnJDQkdmZUFsVDFDSmRzVUhMWkxvQ3V0NGY1Y0lCeDE4X2RHUkxyWldHWlpCN2VIci1lWW9QSXZBaXBybTVxMGp2d3doS1UwUWMxbUl4c3Y4M0lVd0ozQTJHQXV5MEEzazJQTkR6MlFRbXVrQWoxbHFyaWc?oc=5)
 

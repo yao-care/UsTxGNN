@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # diabetes (diabetes mellitus) News
@@ -62,6 +62,14 @@ Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMitAFBVV95cU
 2026-12-16
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzdhTzNUR29DczFVZC1XZUlYcjg2bGFaNTJDQW80R2hYaUVaYl9IOFpBSkNlSTBvdlVWNlhEUHVCR2pWT1lXaE9JaUxmRFRwVG55TGdNc29ELUVOYVFXN0dWQ2NpRWN5RmlCVkUxWjZKT1RKd0JCbzdaSnFjSURpWFZVcHJJUVg2UFhmOFF1U1B3T1JHamN4LXdpbw?oc=5)
+
+---
+
+### [Advanced Diabetic Foot and Vein Care Now Available at Ikigai Hospitals Manikonda](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXZLeldjZWl6TGpXNTZubGdFTkNodkY0cWE4QW1oRlhMS1ZfRkhJck9pR01iOFN6WEVOV0wwVjJDQkRneUt5bnJxNEZ5NXg1UUZkd282TTVJNmpSZF82UlVSakQtMENsaTJmUXpOWnpkRU0wVzJIZTJtMWZrOEdndDlRc1IyRkZjemJJaHlHNzhxbTRIUFRISGx0U1dDM2RVY2xvRk1kMVRlNGJtUFl3NmFn?oc=5)
+
+2026-12-16
+
+Source: [OneArabia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXZLeldjZWl6TGpXNTZubGdFTkNodkY0cWE4QW1oRlhMS1ZfRkhJck9pR01iOFN6WEVOV0wwVjJDQkRneUt5bnJxNEZ5NXg1UUZkd282TTVJNmpSZF82UlVSakQtMENsaTJmUXpOWnpkRU0wVzJIZTJtMWZrOEdndDlRc1IyRkZjemJJaHlHNzhxbTRIUFRISGx0U1dDM2RVY2xvRk1kMVRlNGJtUFl3NmFn?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY
 2026-12-01
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMVVvaENFZmZWd3dDSl9sOGpxR09EMFdid2ttbDhoRllXb0t1TjUwaWtST3FVWk1CSzBpYUxEd2FDUGtqTEMySkxHZmI4eEJGX2FGeGJ5dnVwOFk?oc=5)
-
----
-
-### [A New Way to Assess the Impact of Diabetic Retinal Disease | Newswise](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnEzOVdONDVydllGOGdpRGNUajJFTWdLelBNZTl1eVlwUkczbG5pTDBNOWduNVFkLUkwSjltb01nZl8tYU9kWFJiTmN3UUxTbXVRU0N4Z3BfeDVZXzlkLXAtbE9walNLWkI5WmtISVpvUkhDMU5BS1RsMTViTE5Rd3pDS0ptcG1GdXZ5aVhRdHZCbWUzOVNF0gGXAUFVX3lxTFBKcTM5V040NXJ2WUY4Z2lEY1RqMkVNZ0t6UE1lOXV5WXBSRzNsbmlMME05Z241UWQtSTBKOW1vTWdmXy1hT2RYUmJOY3dRTFNtdVFTQ3hncF94NVlfOWQtcC1sT3BqU0taQjlaa0hJWm9SSEMxTkFLVGwxNWJMTlF3ekNLSm1wbUZ1dnlpWFF0dkJtZTM5U0U?oc=5)
-
-2026-11-30
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnEzOVdONDVydllGOGdpRGNUajJFTWdLelBNZTl1eVlwUkczbG5pTDBNOWduNVFkLUkwSjltb01nZl8tYU9kWFJiTmN3UUxTbXVRU0N4Z3BfeDVZXzlkLXAtbE9walNLWkI5WmtISVpvUkhDMU5BS1RsMTViTE5Rd3pDS0ptcG1GdXZ5aVhRdHZCbWUzOVNF0gGXAUFVX3lxTFBKcTM5V040NXJ2WUY4Z2lEY1RqMkVNZ0t6UE1lOXV5WXBSRzNsbmlMME05Z241UWQtSTBKOW1vTWdmXy1hT2RYUmJOY3dRTFNtdVFTQ3hncF94NVlfOWQtcC1sT3BqU0taQjlaa0hJWm9SSEMxTkFLVGwxNWJMTlF3ekNLSm1wbUZ1dnlpWFF0dkJtZTM5U0U?oc=5)
 
 ---
 

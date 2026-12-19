@@ -152,6 +152,16 @@ Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FV
 
 ---
 
+### [Woman with anxiety and shortness of breath after funeral, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
+
+---
+
 ### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
 
 2026-12-11 <span class="news-indication-tag">agoraphobia</span>
@@ -529,16 +539,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cU
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
----
-
-### [Feeling more anxious? Researchers may know what’s driving it : Short Wave](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [NPR](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
 
 ---
 

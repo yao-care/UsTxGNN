@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [Smoking weed to sleep? New study reveals a surprising risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jclhZaERLeEpMb1BSYkdwUWhxM3RHbG1JbUFZeGtGSkU5MGtjTDRhU2FrVGJRMl94NEtPU0xDWV9DenMwSFFrUURKcE83MGRpV0JsSmR4WmxneEhNZDI2VDRpQktqMzc2ZHZRVDhxam9WdmEtNkQ40gF8QVVfeXFMTWJQMVhPclBBRjIyay1CdjY1SXhfVGlnQ1lfWFJtWlByMzRTTy11SlVUdEM0bTdYNWdJT0NXX3ZpLVBWUnVXWUFhRWdld1ZTV0l2VHFRUnR4Z0dEb3dZWGVmZ0VjSXhwM2xCamhfZUlpUFF3Y014NnlIT1V6aA?oc=5)
 
@@ -281,16 +281,6 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpP
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
----
-
-### ['We would find him upset and he couldn't tell us why'](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
-
-2026-11-19 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE51THVYTDRIdTNFdGhJTUgtV2lBT2NDQ2dLZmNIQm42MmJ0SlJZZ25DZGtYZ3NvT1NuWjloYV9YbkNyZURFRGpRc0d3TzVpQ25uX3luREVlWlBlN28?oc=5)
 
 ---
 

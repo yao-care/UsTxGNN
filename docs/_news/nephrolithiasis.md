@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "kidney stone (nephrolithiasis) News"
+title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stone (nephrolithiasis). 2 articles, 1 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 3 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
-# kidney stone (nephrolithiasis) News
+# kidney stones (nephrolithiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about kidney stone (nephrolithiasis)?">
-<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “kidney stone” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “kidney stones” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney stone” and li
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [High-Protein Diets and Kidney Stone Risk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
+
+2026-12-17
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5)
+
+---
 
 ### [This Habit Could Lower Your Kidney Stone Risk, New Study Suggests](https://news.google.com/rss/articles/CBMic0FVX3lxTE5wbU90Nm1PbVBxYXUySE9UV0JuNDIzTExWZHJxRWpfSkhEeV9aTU1ybVZvdDNHcHliQkdMc2JCR05IUjdjaDJaZTlhUmh6MXBUYlk4eU9EV2tuTEYyUGxjelcyOWJCb3BkWjVhNU5jYTJEaEE?oc=5)
 

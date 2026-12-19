@@ -56,6 +56,14 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXR
 
 ---
 
+### [Newly designed Alzheimer's drug restores memory and learning in mice](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5)
+
+2026-12-18
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5)
+
+---
+
 ### [Early Alzheimer’s warning signs may differ between men and women: study - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
 
 2026-12-17
@@ -80,6 +88,14 @@ Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YV
 
 ---
 
+### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+2026-12-16
+
+Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+---
+
 ### [Napping and Brain Health; Alzheimer's Blood Tests Rising; JAMA Expression of Concern - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
 
 2026-12-15
@@ -93,6 +109,14 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUx
 2026-12-15
 
 Source: [TODAY.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
+
+---
+
+### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhD
 2026-11-30
 
 Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
-
----
-
-### [Most Americans mistake two major dementia warning signs for normal parts of aging - Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1ZFWkpmRFR6Z3BHRDUzcVZkRmliQXpOUUxGX3NDaDc4dm1oZVBmdHBDdktmTUhLZGlqcUZqVmg1ODlGV0l3aXFoS2h4QlYtTFFMYmJjakVaZlRYNlBPaUdOV2sxQ0tXdEhaX2JkR1d0Y0g3eWo2UkcwUVJRbUNydEpKOTRaWGxicUdTUEpCeFQwNjV6WXZSVk9URjdNSzVEOGZIMUwxTGrSAa4BQVVfeXFMT2hycDM4MzQxT2VubDRNdlI5Mml4dTFRNTRqbzlERkRLXzZMV0dLdXFXSkNhdk1uNFJsdGtpR01hQlJ4NkluM2EyNXlldWxlZjNTU25XcThBRWdFblp4a1BvUkZFa3NqLXpRenlwei1SX3RPU0pJdlNuajQyUFVjUVZKZDdrVWdXM1RkLWFiNDNWbzlqM0FaR29sLW5iMmZTbGhrVTdUbWFFSGxueWNR?oc=5)
-
-2026-11-30
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1ZFWkpmRFR6Z3BHRDUzcVZkRmliQXpOUUxGX3NDaDc4dm1oZVBmdHBDdktmTUhLZGlqcUZqVmg1ODlGV0l3aXFoS2h4QlYtTFFMYmJjakVaZlRYNlBPaUdOV2sxQ0tXdEhaX2JkR1d0Y0g3eWo2UkcwUVJRbUNydEpKOTRaWGxicUdTUEpCeFQwNjV6WXZSVk9URjdNSzVEOGZIMUwxTGrSAa4BQVVfeXFMT2hycDM4MzQxT2VubDRNdlI5Mml4dTFRNTRqbzlERkRLXzZMV0dLdXFXSkNhdk1uNFJsdGtpR01hQlJ4NkluM2EyNXlldWxlZjNTU25XcThBRWdFblp4a1BvUkZFa3NqLXpRenlwei1SX3RPU0pJdlNuajQyUFVjUVZKZDdrVWdXM1RkLWFiNDNWbzlqM0FaR29sLW5iMmZTbGhrVTdUbWFFSGxueWNR?oc=5)
-
----
-
-### [A simple sleep hack could improve your health](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDSXF6VU5sUFROU2dZUXdXNVVlanhibWRVMHI2cWZxQUtuUUF4ZmxuNTNIRHpvbk9OY19WbFRTcjRXRkszVHpCSU10b0tTN1JQc3hFdzJybDFvSUZDbDFYRG9BWXZmSnN3dnc?oc=5)
-
-2026-11-30
-
-Source: [NPR](https://news.google.com/rss/articles/CBMic0FVX3lxTE1TZk9FVVRqX2hDSXF6VU5sUFROU2dZUXdXNVVlanhibWRVMHI2cWZxQUtuUUF4ZmxuNTNIRHpvbk9OY19WbFRTcjRXRkszVHpCSU10b0tTN1JQc3hFdzJybDFvSUZDbDFYRG9BWXZmSnN3dnc?oc=5)
-
----
-
-### [The Alzheimer’s sign that shows up long before memory loss revealed - The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
-
-2026-11-30
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMingFBVV95cUxQdHFzOGpKWmxoU0dDR2lyQThvTktWY1lBN215S3JGbWF0aWM3dTZhSWk4emNrZ1FmdXZuaEQ5cGFhQndjenRkY2U5WkQ3NEFibUFwREF5YUk0QUV6TzBUX014aW81Ymk0Q2Y4Q2p5ZDVibkM1M2ZmR0FMZ2ZCZTdIa2V6TWt6cGJVc0xPV2wwS1hUaUZvbkhYNWp0TmRxUQ?oc=5)
 
 ---
 

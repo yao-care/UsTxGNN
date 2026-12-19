@@ -6,9 +6,9 @@
   "name": "UsTxGNNFHIRServer",
   "title": "UsTxGNN Drug Repurposing Reports - FHIR Server",
   "status": "active",
-  "date": "2026-11-15",
+  "date": "2026-12-19",
   "publisher": "UsTxGNN Project",
-  "description": "US FDA Drug Repurposing Predictions - FHIR R4 API. Contains 953 drugs and 5340 predicted indications.",
+  "description": "US FDA Drug Repurposing Predictions - FHIR R4 API. Contains 1025 drugs and 5715 predicted indications.",
   "kind": "instance",
   "fhirVersion": "4.0.1",
   "format": [
@@ -43,15 +43,15 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 953
+          "valueInteger": 1025
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 5340
+          "valueInteger": 5715
         },
         {
           "url": "countedAt",
-          "valueDate": "2026-11-15"
+          "valueDate": "2026-12-19"
         }
       ]
     }

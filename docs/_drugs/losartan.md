@@ -8,7 +8,7 @@ indication_count: 7
 last_modified_at: 2026-11-24
 monitor_inn: "LOSARTAN"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "Prinzmetal angina", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies"]
-description: "Losartan: predicted new indication Malignant hypertensive renal disease (evidence level L4). In the US: 46 FDA applications (30 active)"
+description: "Losartan: predicted new indication Malignant hypertensive renal disease (evidence level L4). In the US: 47 FDA applications (31 active)"
 ---
 
 # Losartan
@@ -50,8 +50,8 @@ but the data compiled for this report show **0 clinical trials** and only **1 pu
 | Predicted New Indication | Malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9973 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 30 of 46) |
-| Number of FDA Applications | 46 (active: 30) |
+| US Market Status | Marketed (active FDA-approved applications: 31 of 47) |
+| Number of FDA Applications | 47 (active: 31) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -103,7 +103,7 @@ No approved indication text is available in the compiled data.
 | ANDA090083 | LOSARTAN POTASSIUM | AUROBINDO PHARMA | Tablet; oral | Valid |
 | ANDA090382 | LOSARTAN POTASSIUM | STRIDES PHARMA | Tablet; oral | Valid |
 
-Showing 5 of 46 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 47 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

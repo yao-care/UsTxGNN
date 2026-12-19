@@ -108768,6 +108768,1445 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-aminophylline_dihydrate-1",
+   "drug": "aminophylline_dihydrate",
+   "file": "aminophylline_dihydrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for aminophylline dihydrate: \"Theophylline has two distinct actions in the airways of patients with reversible obstruction; smooth muscle relaxation (i.e., bronchodilation) and suppression of the response of the airways to stimuli (i.e., nonbronchodilator prophylactic effects).\" ([DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d), label version 2026-05-26; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d",
+     "accessed": "2026-12-19",
+     "excerpt": "Theophylline has two distinct actions in the airways of patients with reversible obstruction; smooth muscle relaxation (i.e., bronchodilation) and suppression of the response of the airways to stimuli (i.e., nonbronchodilator prophylactic effects).",
+     "label_version": "2026-05-26",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "52bbc6cd-4baf-7859-e063-6394a90ac87d"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-azithromycin_dihydrate-1",
+   "drug": "azithromycin_dihydrate",
+   "file": "azithromycin_dihydrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not currently available for this drug.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for azithromycin dihydrate: \"Azithromycin is a macrolide antibacterial drug. […] Azithromycin acts by binding to the 23S rRNA of the 50S ribosomal subunit of susceptible microorganisms inhibiting bacterial protein synthesis and impeding the assembly of the 50S ribosomal subunit.\" ([DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a), label version 2026-09-09; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not currently available for this drug\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a",
+     "accessed": "2026-12-19",
+     "excerpt": "Azithromycin is a macrolide antibacterial drug. […] Azithromycin acts by binding to the 23S rRNA of the 50S ribosomal subunit of susceptible microorganisms inhibiting bacterial protein synthesis and impeding the assembly of the 50S ribosomal subunit.",
+     "label_version": "2026-09-09",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8d24bacb-feff-4c6a-b8df-625e1435387a"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-azithromycin_monohydrate-1",
+   "drug": "azithromycin_monohydrate",
+   "file": "azithromycin_monohydrate.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for azithromycin monohydrate: \"Azithromycin is a macrolide antibacterial drug. […] Azithromycin acts by binding to the 23S rRNA of the 50S ribosomal subunit of susceptible microorganisms inhibiting bacterial protein synthesis and impeding the assembly of the 50S ribosomal subunit.\" ([DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a), label version 2026-09-09; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a",
+     "accessed": "2026-12-19",
+     "excerpt": "Azithromycin is a macrolide antibacterial drug. […] Azithromycin acts by binding to the 23S rRNA of the 50S ribosomal subunit of susceptible microorganisms inhibiting bacterial protein synthesis and impeding the assembly of the 50S ribosomal subunit.",
+     "label_version": "2026-09-09",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8d24bacb-feff-4c6a-b8df-625e1435387a"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-bedaquiline_fumarate-1",
+   "drug": "bedaquiline_fumarate",
+   "file": "bedaquiline_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for bedaquiline fumarate: \"Bedaquiline is a diarylquinoline antimycobacterial drug. […] SIRTURO is a diarylquinoline antimycobacterial drug that inhibits mycobacterial ATP (adenosine 5'- triphosphate) synthase, by binding to subunit c of the enzyme that is essential for the generation of energy in M. tuberculosis.\" ([DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e), label version 2025-10-17; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e",
+     "accessed": "2026-12-19",
+     "excerpt": "Bedaquiline is a diarylquinoline antimycobacterial drug. […] SIRTURO is a diarylquinoline antimycobacterial drug that inhibits mycobacterial ATP (adenosine 5'- triphosphate) synthase, by binding to subunit c of the enzyme that is essential for the generation of energy in M. tuberculosis.",
+     "label_version": "2025-10-17",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "1534c9ae-4948-4cf4-9f66-222a99db6d0e"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-betamethasone_dipropionate-1",
+   "drug": "betamethasone_dipropionate",
+   "file": "betamethasone_dipropionate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for betamethasone dipropionate: \"Corticosteroids play a role in cellular signaling, immune function, inflammation, and protein regulation; however, the precise mechanism of action of SERNIVO Spray in the treatment of adults with mild to moderate plaque psoriasis is unknown.\" ([DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66), label version 2026-12-11; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66",
+     "accessed": "2026-12-19",
+     "excerpt": "Corticosteroids play a role in cellular signaling, immune function, inflammation, and protein regulation; however, the precise mechanism of action of SERNIVO Spray in the treatment of adults with mild to moderate plaque psoriasis is unknown.",
+     "label_version": "2026-12-11",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b1b3d1b0-da9b-11eb-ad76-0800200c9a66"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-betamethasone_valerate-1",
+   "drug": "betamethasone_valerate",
+   "file": "betamethasone_valerate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for betamethasone valerate: \"Corticosteroids play a role in cellular signaling, immune function, inflammation, and protein regulation; however, the precise mechanism of action of SERNIVO Spray in the treatment of adults with mild to moderate plaque psoriasis is unknown.\" ([DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66), label version 2026-12-11; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66",
+     "accessed": "2026-12-19",
+     "excerpt": "Corticosteroids play a role in cellular signaling, immune function, inflammation, and protein regulation; however, the precise mechanism of action of SERNIVO Spray in the treatment of adults with mild to moderate plaque psoriasis is unknown.",
+     "label_version": "2026-12-11",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b1b3d1b0-da9b-11eb-ad76-0800200c9a66"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-bisoprolol_fumarate-1",
+   "drug": "bisoprolol_fumarate",
+   "file": "bisoprolol_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for bisoprolol fumarate: \"BISOPROLOL FUMARATE is a beta 1 -selective (cardioselective) adrenoceptor blocking agent without significant membrane stabilizing activity or intrinsic sympathomimetic activity in its therapeutic dosage range. Cardioselectivity is not absolute, however, and at higher doses (≥ 20 mg) bisoprolol fumarate also inhibits beta 2 -adrenoceptors, chiefly located in the bronchial and vascular musculature; to retain selectivity it is therefore important to use the lowest effective dose.\" ([DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e), label version 2026-11-11; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e",
+     "accessed": "2026-12-19",
+     "excerpt": "BISOPROLOL FUMARATE is a beta 1 -selective (cardioselective) adrenoceptor blocking agent without significant membrane stabilizing activity or intrinsic sympathomimetic activity in its therapeutic dosage range. Cardioselectivity is not absolute, however, and at higher doses (≥ 20 mg) bisoprolol fumarate also inhibits beta 2 -adrenoceptors, chiefly located in the bronchial and vascular musculature; to retain selectivity it is therefore important to use the lowest effective dose.",
+     "label_version": "2026-11-11",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6517d564-ea55-4084-a8ab-34fea548c24e"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-bromocriptine_mesylate-1",
+   "drug": "bromocriptine_mesylate",
+   "file": "bromocriptine_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for bromocriptine mesylate: \"CYCLOSET contains bromocriptine mesylate, a sympatholytic, dopamine D2 receptor agonist. In patients with type 2 diabetes, timed morning administration of CYCLOSET is associated with increased insulin sensitivity and glucose disposal and reduced fasting and postprandial hyperglycemia throughout the meals of the day without raising plasma insulin levels.\" ([DailyMed: Cycloset (bromocriptine mesylate) prescribing information, Avvisto Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e42ba916-16b9-4d1c-8d09-9d2fbb1b6c20), label version 2026-01-12; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Cycloset (bromocriptine mesylate) prescribing information, Avvisto Therapeutics LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e42ba916-16b9-4d1c-8d09-9d2fbb1b6c20",
+     "accessed": "2026-12-19",
+     "excerpt": "CYCLOSET contains bromocriptine mesylate, a sympatholytic, dopamine D2 receptor agonist. In patients with type 2 diabetes, timed morning administration of CYCLOSET is associated with increased insulin sensitivity and glucose disposal and reduced fasting and postprandial hyperglycemia throughout the meals of the day without raising plasma insulin levels.",
+     "label_version": "2026-01-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "e42ba916-16b9-4d1c-8d09-9d2fbb1b6c20"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-chloramphenicol_sodium_succinate-1",
+   "drug": "chloramphenicol_sodium_succinate",
+   "file": "chloramphenicol_sodium_succinate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available for this drug.",
+   "replacement": "According to the Clinical Pharmacology and Microbiology sections of the FDA-approved prescribing information for chloramphenicol sodium succinate: \"Chloramphenicol is a broad-spectrum antibiotic originally isolated from Streptomyces venezuelae. It inhibits bacterial protein synthesis by interfering with the transfer of activated amino acids from soluble RNA to ribosomes.\" ([DailyMed: chloramphenicol sodium succinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3), label version 2024-10-10; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data are not available for this drug\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology; Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: chloramphenicol sodium succinate prescribing information, Fresenius Kabi USA, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3",
+     "accessed": "2026-12-19",
+     "excerpt": "Chloramphenicol is a broad-spectrum antibiotic originally isolated from Streptomyces venezuelae. It inhibits bacterial protein synthesis by interfering with the transfer of activated amino acids from soluble RNA to ribosomes.",
+     "label_version": "2024-10-10",
+     "section": "Clinical Pharmacology; Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "aed29594-211d-49ef-813f-131975a8d0e3"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-cisatracurium_besylate-1",
+   "drug": "cisatracurium_besylate",
+   "file": "cisatracurium_besylate.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the compiled data.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for cisatracurium besylate: \"Cisatracurium Besylate Injection binds competitively to cholinergic receptors on the motor end-plate to antagonize the action of acetylcholine, resulting in blockade of neuromuscular transmission. This action is antagonized by acetylcholinesterase inhibitors such as neostigmine.\" ([DailyMed: Cisatracurium (cisatracurium besylate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f78a07e2-0d3b-4460-b29e-8c10c90afbda), label version 2026-11-13; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Cisatracurium (cisatracurium besylate) prescribing information, Fresenius Kabi USA, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f78a07e2-0d3b-4460-b29e-8c10c90afbda",
+     "accessed": "2026-12-19",
+     "excerpt": "Cisatracurium Besylate Injection binds competitively to cholinergic receptors on the motor end-plate to antagonize the action of acetylcholine, resulting in blockade of neuromuscular transmission. This action is antagonized by acetylcholinesterase inhibitors such as neostigmine.",
+     "label_version": "2026-11-13",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "f78a07e2-0d3b-4460-b29e-8c10c90afbda"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-citric_acid_monohydrate-1",
+   "drug": "citric_acid_monohydrate",
+   "file": "citric_acid_monohydrate.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for sodium picosulfate, magnesium oxide, and anhydrous citric acid (a combination product containing citric acid monohydrate): \"Magnesium oxide and citric acid react to create magnesium citrate in solution, which is an osmotic agent that causes water to be retained within the gastrointestinal tract.\" ([DailyMed: Clenpiq (sodium picosulfate, magnesium oxide, and anhydrous citric acid) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5), label version 2026-04-15; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Clenpiq (sodium picosulfate, magnesium oxide, and anhydrous citric acid) prescribing information, Ferring Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5",
+     "accessed": "2026-12-19",
+     "excerpt": "Magnesium oxide and citric acid react to create magnesium citrate in solution, which is an osmotic agent that causes water to be retained within the gastrointestinal tract.",
+     "label_version": "2026-04-15",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "e95fff66-4ec0-4001-a727-33e66a5ec7d5"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-clemastine_fumarate-1",
+   "drug": "clemastine_fumarate",
+   "file": "clemastine_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for clemastine fumarate: \"Clemastine fumarate is an antihistamine with anticholinergic (drying) and sedative side effects. Antihistamines appear to compete with histamine for cell receptor sites on effector cells. The inherently long duration of antihistaminic effects of clemastine fumarate has been demonstrated in wheal and flare studies.\" ([DailyMed: Clemsza (clemastine fumarate) prescribing information, IPG Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a35ed77-e35c-4c54-ad7f-1b92e450fa20), label version 2026-10-05; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Clemsza (clemastine fumarate) prescribing information, IPG Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a35ed77-e35c-4c54-ad7f-1b92e450fa20",
+     "accessed": "2026-12-19",
+     "excerpt": "Clemastine fumarate is an antihistamine with anticholinergic (drying) and sedative side effects. Antihistamines appear to compete with histamine for cell receptor sites on effector cells. The inherently long duration of antihistaminic effects of clemastine fumarate has been demonstrated in wheal and flare studies.",
+     "label_version": "2026-10-05",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "9a35ed77-e35c-4c54-ad7f-1b92e450fa20"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-cobimetinib_fumarate-1",
+   "drug": "cobimetinib_fumarate",
+   "file": "cobimetinib_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for cobimetinib fumarate: \"Cobimetinib is a reversible inhibitor of mitogen-activated protein kinase (MAPK)/extracellular signal regulated kinase 1 (MEK1) and MEK2. MEK proteins are upstream regulators of the extracellular signal-related kinase (ERK) pathway, which promotes cellular proliferation.\" ([DailyMed: Cotellic (cobimetinib) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c387579e-cee0-4334-bd1e-73f93ac1bde6), label version 2026-12-09; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Cotellic (cobimetinib) prescribing information, Genentech, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c387579e-cee0-4334-bd1e-73f93ac1bde6",
+     "accessed": "2026-12-19",
+     "excerpt": "Cobimetinib is a reversible inhibitor of mitogen-activated protein kinase (MAPK)/extracellular signal regulated kinase 1 (MEK1) and MEK2. MEK proteins are upstream regulators of the extracellular signal-related kinase (ERK) pathway, which promotes cellular proliferation.",
+     "label_version": "2026-12-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "c387579e-cee0-4334-bd1e-73f93ac1bde6"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-dabigatran_etexilate_mesylate-1",
+   "drug": "dabigatran_etexilate_mesylate",
+   "file": "dabigatran_etexilate_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for dabigatran etexilate mesylate: \"Dabigatran and its acyl glucuronides are competitive, direct thrombin inhibitors. Because thrombin (serine protease) enables the conversion of fibrinogen into fibrin during the coagulation cascade, its inhibition prevents the development of a thrombus.\" ([DailyMed: Pradaxa (dabigatran etexilate) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ac0a64a-8666-45f7-9d4f-40fd894f7e6d), label version 2026-12-01; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Pradaxa (dabigatran etexilate) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ac0a64a-8666-45f7-9d4f-40fd894f7e6d",
+     "accessed": "2026-12-19",
+     "excerpt": "Dabigatran and its acyl glucuronides are competitive, direct thrombin inhibitors. Because thrombin (serine protease) enables the conversion of fibrinogen into fibrin during the coagulation cascade, its inhibition prevents the development of a thrombus.",
+     "label_version": "2026-12-01",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "9ac0a64a-8666-45f7-9d4f-40fd894f7e6d"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-doxazosin_mesylate-1",
+   "drug": "doxazosin_mesylate",
+   "file": "doxazosin_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for doxazosin mesylate: \"Benign Prostatic Hyperplasia (BPH) The symptoms associated with benign prostatic hyperplasia (BPH), such as urinary frequency, nocturia, weak stream, hesitancy, and incomplete emptying are related to two components, anatomical (static) and functional (dynamic). The static component is related to an increase in prostate size caused, in part, by a proliferation of smooth muscle cells in the prostatic stroma. […] Studies in normal human subjects have shown that doxazosin competitively antagonized the pressor effects of phenylephrine (an alpha 1 agonist) and the systolic pressor effect of norepinephrine.\" ([DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82), label version 2023-10-15; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82",
+     "accessed": "2026-12-19",
+     "excerpt": "Benign Prostatic Hyperplasia (BPH) The symptoms associated with benign prostatic hyperplasia (BPH), such as urinary frequency, nocturia, weak stream, hesitancy, and incomplete emptying are related to two components, anatomical (static) and functional (dynamic). The static component is related to an increase in prostate size caused, in part, by a proliferation of smooth muscle cells in the prostatic stroma. […] Studies in normal human subjects have shown that doxazosin competitively antagonized the pressor effects of phenylephrine (an alpha 1 agonist) and the systolic pressor effect of norepinephrine.",
+     "label_version": "2023-10-15",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5e1f5e49-2da1-43ab-9795-228a8bcc5a82"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-doxylamine_succinate-1",
+   "drug": "doxylamine_succinate",
+   "file": "doxylamine_succinate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of doxylamine succinate as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392), CC BY-SA 3.0; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392",
+     "accessed": "2026-12-19",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200392",
+     "note": "ChEMBL records this mechanism under the salt form (doxylamine succinate) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-econazole_nitrate-1",
+   "drug": "econazole_nitrate",
+   "file": "econazole_nitrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for econazole nitrate: \"Ecoza topical foam is an azole antifungal. […] Econazole nitrate, an azole antifungal agent, inhibits fungal cytochrome P-450-mediated 14 alpha-lanosterol demethylase enzyme. This enzyme functions to convert lanosterol to ergosterol. The accumulation of 14 alpha-methyl sterols correlates with the subsequent loss of ergosterol in the fungal cell wall and may be responsible for the fungistatic activity of econazole.\" ([DailyMed: Ecoza (econazole nitrate) prescribing information, Resilia Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bb5fa27-32ed-ed13-e063-6394a90a1577), label version 2023-12-04; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Ecoza (econazole nitrate) prescribing information, Resilia Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bb5fa27-32ed-ed13-e063-6394a90a1577",
+     "accessed": "2026-12-19",
+     "excerpt": "Ecoza topical foam is an azole antifungal. […] Econazole nitrate, an azole antifungal agent, inhibits fungal cytochrome P-450-mediated 14 alpha-lanosterol demethylase enzyme. This enzyme functions to convert lanosterol to ergosterol. The accumulation of 14 alpha-methyl sterols correlates with the subsequent loss of ergosterol in the fungal cell wall and may be responsible for the fungistatic activity of econazole.",
+     "label_version": "2023-12-04",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0bb5fa27-32ed-ed13-e063-6394a90a1577"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-eletriptan_hydrobromide-1",
+   "drug": "eletriptan_hydrobromide",
+   "file": "eletriptan_hydrobromide.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for eletriptan hydrobromide: \"Eletriptan binds with high affinity to 5-HT 1B, 5-HT 1D and 5-HT 1F receptors, has modest affinity for 5-HT 1A, 5-HT 1E, 5-HT 2B and 5-HT 7 receptors. Migraines are likely due to local cranial vasodilatation and/or to the release of sensory neuropeptides (vasoactive intestinal peptide, substance P and calcitonin gene-related peptide) through nerve endings in the trigeminal system.\" ([DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e), label version 2024-01-15; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e",
+     "accessed": "2026-12-19",
+     "excerpt": "Eletriptan binds with high affinity to 5-HT 1B, 5-HT 1D and 5-HT 1F receptors, has modest affinity for 5-HT 1A, 5-HT 1E, 5-HT 2B and 5-HT 7 receptors. Migraines are likely due to local cranial vasodilatation and/or to the release of sensory neuropeptides (vasoactive intestinal peptide, substance P and calcitonin gene-related peptide) through nerve endings in the trigeminal system.",
+     "label_version": "2024-01-15",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-eribulin_mesylate-1",
+   "drug": "eribulin_mesylate",
+   "file": "eribulin_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data was not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for eribulin mesylate: \"Eribulin inhibits the growth phase of microtubules without affecting the shortening phase and sequesters tubulin into nonproductive aggregates. Eribulin exerts its effects via a tubulin-based antimitotic mechanism leading to G 2 /M cell-cycle block, disruption of mitotic spindles, and, ultimately, apoptotic cell death after prolonged mitotic blockage.\" ([DailyMed: Halaven (eribulin mesylate) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31ce4750-ded5-4a0b-95e9-f229fa6bc822), label version 2025-11-07; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data was not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Halaven (eribulin mesylate) prescribing information, Eisai Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31ce4750-ded5-4a0b-95e9-f229fa6bc822",
+     "accessed": "2026-12-19",
+     "excerpt": "Eribulin inhibits the growth phase of microtubules without affecting the shortening phase and sequesters tubulin into nonproductive aggregates. Eribulin exerts its effects via a tubulin-based antimitotic mechanism leading to G 2 /M cell-cycle block, disruption of mitotic spindles, and, ultimately, apoptotic cell death after prolonged mitotic blockage.",
+     "label_version": "2025-11-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "31ce4750-ded5-4a0b-95e9-f229fa6bc822"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-fenoprofen_calcium-1",
+   "drug": "fenoprofen_calcium",
+   "file": "fenoprofen_calcium.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data for fenoprofen is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for fenoprofen calcium: \"Fenoprofen has analgesic, anti-inflammatory, and antipyretic properties. The mechanism of action of FENOPRON TM, like that of other NSAIDs, is not completely understood but involves inhibition of cyclooxygenase (COX-1 and COX-2).\" ([DailyMed: Fenopron Tm (fenoprofen calcium) prescribing information, Galt Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ed1a69a-2375-4cc8-ac2f-1201d7e0b9d0), label version 2026-02-16; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data for fenoprofen is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Fenopron Tm (fenoprofen calcium) prescribing information, Galt Pharmaceuticals, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ed1a69a-2375-4cc8-ac2f-1201d7e0b9d0",
+     "accessed": "2026-12-19",
+     "excerpt": "Fenoprofen has analgesic, anti-inflammatory, and antipyretic properties. The mechanism of action of FENOPRON TM, like that of other NSAIDs, is not completely understood but involves inhibition of cyclooxygenase (COX-1 and COX-2).",
+     "label_version": "2026-02-16",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2ed1a69a-2375-4cc8-ac2f-1201d7e0b9d0"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-formoterol_fumarate-1",
+   "drug": "formoterol_fumarate",
+   "file": "formoterol_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for formoterol fumarate: \"Formoterol fumarate is a long-acting, beta 2 -adrenergic receptor agonist (beta 2 -agonist). Inhaled formoterol fumarate acts locally in the lung as a bronchodilator. In vitro studies have shown that formoterol has more than 200-fold greater agonist activity at beta 2 -receptors than at beta 1 -receptors.\" ([DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79), label version 2025-12-10; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79",
+     "accessed": "2026-12-19",
+     "excerpt": "Formoterol fumarate is a long-acting, beta 2 -adrenergic receptor agonist (beta 2 -agonist). Inhaled formoterol fumarate acts locally in the lung as a bronchodilator. In vitro studies have shown that formoterol has more than 200-fold greater agonist activity at beta 2 -receptors than at beta 1 -receptors.",
+     "label_version": "2025-12-10",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2d9bf685-8886-4865-834b-2748af124b79"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-frovatriptan_succinate-1",
+   "drug": "frovatriptan_succinate",
+   "file": "frovatriptan_succinate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for frovatriptan succinate: \"Frovatriptan binds with high affinity to 5-HT 1B/1D receptors. The therapeutic activity of frovatriptan succinate is thought to be due to the agonist effects at the 5-HT 1B/1D receptors on intracranial blood vessels (including the arterio-venous anastomoses) and sensory nerves of the trigeminal system which result in cranial vessel constriction and inhibition of pro-inflammatory neuropeptide release.\" ([DailyMed: Frovatriptan (frovatriptan succinate) prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92c91060-c06e-4a8a-b586-a3fb25c33433), label version 2026-11-17; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Frovatriptan (frovatriptan succinate) prescribing information, Ingenus Pharmaceuticals, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92c91060-c06e-4a8a-b586-a3fb25c33433",
+     "accessed": "2026-12-19",
+     "excerpt": "Frovatriptan binds with high affinity to 5-HT 1B/1D receptors. The therapeutic activity of frovatriptan succinate is thought to be due to the agonist effects at the 5-HT 1B/1D receptors on intracranial blood vessels (including the arterio-venous anastomoses) and sensory nerves of the trigeminal system which result in cranial vessel constriction and inhibition of pro-inflammatory neuropeptide release.",
+     "label_version": "2026-11-17",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "92c91060-c06e-4a8a-b586-a3fb25c33433"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-galantamine_hydrobromide-1",
+   "drug": "galantamine_hydrobromide",
+   "file": "galantamine_hydrobromide.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for galantamine hydrobromide: \"Although the etiology of cognitive impairment in Alzheimer's disease (AD) is not fully understood, it has been reported that acetylcholine-producing neurons degenerate in the brains of patients with Alzheimer's disease. The degree of this cholinergic loss has been correlated with degree of cognitive impairment and density of amyloid plaques (a neuropathological hallmark of Alzheimer's disease). […] Galantamine, a tertiary alkaloid, is a competitive and reversible inhibitor of acetylcholinesterase.\" ([DailyMed: galantamine prescribing information, Slate Run Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56f365e5-0a23-4f69-e054-00144ff8d46c), label version 2026-12-03; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: galantamine prescribing information, Slate Run Pharmaceuticals, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56f365e5-0a23-4f69-e054-00144ff8d46c",
+     "accessed": "2026-12-19",
+     "excerpt": "Although the etiology of cognitive impairment in Alzheimer's disease (AD) is not fully understood, it has been reported that acetylcholine-producing neurons degenerate in the brains of patients with Alzheimer's disease. The degree of this cholinergic loss has been correlated with degree of cognitive impairment and density of amyloid plaques (a neuropathological hallmark of Alzheimer's disease). […] Galantamine, a tertiary alkaloid, is a competitive and reversible inhibitor of acetylcholinesterase.",
+     "label_version": "2026-12-03",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "56f365e5-0a23-4f69-e054-00144ff8d46c"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-gilteritinib_fumarate-1",
+   "drug": "gilteritinib_fumarate",
+   "file": "gilteritinib_fumarate.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for gilteritinib fumarate: \"Gilteritinib is a small molecule that inhibits multiple receptor tyrosine kinases, including FMS-like tyrosine kinase 3 (FLT3). Gilteritinib demonstrated the ability to inhibit FLT3 receptor signaling and proliferation in cells exogenously expressing FLT3 including FLT3-ITD, tyrosine kinase domain mutations (TKD) FLT3-D835Y and FLT3-ITD-D835Y, and it induced apoptosis in leukemic cells expressing FLT3-ITD.\" ([DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383), label version 2026-10-01; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Xospata (gilteritinib) prescribing information, Astellas Pharma US, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383",
+     "accessed": "2026-12-19",
+     "excerpt": "Gilteritinib is a small molecule that inhibits multiple receptor tyrosine kinases, including FMS-like tyrosine kinase 3 (FLT3). Gilteritinib demonstrated the ability to inhibit FLT3 receptor signaling and proliferation in cells exogenously expressing FLT3 including FLT3-ITD, tyrosine kinase domain mutations (TKD) FLT3-D835Y and FLT3-ITD-D835Y, and it induced apoptosis in leukemic cells expressing FLT3-ITD.",
+     "label_version": "2026-10-01",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b5ff59aa-9c0d-49a8-9053-1f179b482383"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-ibutilide_fumarate-1",
+   "drug": "ibutilide_fumarate",
+   "file": "ibutilide_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for ibutilide fumarate: \"CORVERT Injection prolongs action potential duration in isolated adult cardiac myocytes and increases both atrial and ventricular refractoriness in vivo, ie, class III electrophysiologic effects. Voltage clamp studies indicate that CORVERT, at nanomolar concentrations, delays repolarization by activation of a slow, inward current (predominantly sodium), rather than by blocking outward potassium currents, which is the mechanism by which most other class III antiarrhythmics act.\" ([DailyMed: Corvert (ibutilide fumarate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2428969a-7431-4e94-9503-ad5c680e2ea4), label version 2024-01-25; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Corvert (ibutilide fumarate) prescribing information, Pharmacia & Upjohn Company LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2428969a-7431-4e94-9503-ad5c680e2ea4",
+     "accessed": "2026-12-19",
+     "excerpt": "CORVERT Injection prolongs action potential duration in isolated adult cardiac myocytes and increases both atrial and ventricular refractoriness in vivo, ie, class III electrophysiologic effects. Voltage clamp studies indicate that CORVERT, at nanomolar concentrations, delays repolarization by activation of a slow, inward current (predominantly sodium), rather than by blocking outward potassium currents, which is the mechanism by which most other class III antiarrhythmics act.",
+     "label_version": "2024-01-25",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2428969a-7431-4e94-9503-ad5c680e2ea4"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-imatinib_mesylate-1",
+   "drug": "imatinib_mesylate",
+   "file": "imatinib_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the compiled data.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for imatinib mesylate: \"Imatinib mesylate is a protein-tyrosine kinase inhibitor that inhibits the BCR-ABL tyrosine kinase, the constitutive abnormal tyrosine kinase created by the Philadelphia chromosome abnormality in CML. Imatinib inhibits proliferation and induces apoptosis in BCR-ABL positive cell lines as well as fresh leukemic cells from Philadelphia chromosome positive chronic myeloid leukemia.\" ([DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b), label version 2026-12-08; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the compiled data\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b",
+     "accessed": "2026-12-19",
+     "excerpt": "Imatinib mesylate is a protein-tyrosine kinase inhibitor that inhibits the BCR-ABL tyrosine kinase, the constitutive abnormal tyrosine kinase created by the Philadelphia chromosome abnormality in CML. Imatinib inhibits proliferation and induces apoptosis in BCR-ABL positive cell lines as well as fresh leukemic cells from Philadelphia chromosome positive chronic myeloid leukemia.",
+     "label_version": "2026-12-08",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "211ef2da-2868-4a77-8055-1cb2cd78e24b"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-ipratropium_bromide-1",
+   "drug": "ipratropium_bromide",
+   "file": "ipratropium_bromide.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for ipratropium bromide: \"Ipratropium bromide is an anticholinergic (parasympatholytic) agent which, based on animal studies, appears to inhibit vagally-mediated reflexes by antagonizing the action of acetylcholine, the transmitter agent released at the neuromuscular junctions in the lung. Anticholinergics prevent the increases in intracellular concentration of Ca++ which is caused by interaction of acetylcholine with the muscarinic receptors on bronchial smooth muscle.\" ([DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884), label version 2025-11-05; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884",
+     "accessed": "2026-12-19",
+     "excerpt": "Ipratropium bromide is an anticholinergic (parasympatholytic) agent which, based on animal studies, appears to inhibit vagally-mediated reflexes by antagonizing the action of acetylcholine, the transmitter agent released at the neuromuscular junctions in the lung. Anticholinergics prevent the increases in intracellular concentration of Ca++ which is caused by interaction of acetylcholine with the muscarinic receptors on bronchial smooth muscle.",
+     "label_version": "2025-11-05",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "170e98ef-5560-4068-be7d-e649068eb884"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-ketorolac_tromethamine-1",
+   "drug": "ketorolac_tromethamine",
+   "file": "ketorolac_tromethamine.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for ketorolac tromethamine: \"Ketorolac tromethamine is a nonsteroidal anti-inflammatory drug (NSAID) that exhibits analgesic activity in animal models. The mechanism of action of ketorolac, like that of other NSAIDs, is not completely understood but may be related to prostaglandin synthetase inhibition.\" ([DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f), label version 2026-11-13; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f",
+     "accessed": "2026-12-19",
+     "excerpt": "Ketorolac tromethamine is a nonsteroidal anti-inflammatory drug (NSAID) that exhibits analgesic activity in animal models. The mechanism of action of ketorolac, like that of other NSAIDs, is not completely understood but may be related to prostaglandin synthetase inhibition.",
+     "label_version": "2026-11-13",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "49dd153c-10e8-505b-e063-6394a90a595f"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-lithium-1",
+   "drug": "lithium",
+   "file": "lithium.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data for lithium is not available in the data compiled for this report, so t",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for lithium: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: lithium prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5), label version 2026-10-23; accessed 2026-12-19.) T",
+   "summary": "\"Detailed mechanism of action data for lithium is not available in the data compiled for this report, so t\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: lithium prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5",
+     "accessed": "2026-12-19",
+     "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
+     "label_version": "2026-10-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "be1346df-4a39-45e8-874b-e2a496847fd5",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-19: no approved ChEMBL molecule named 'lithium')"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-lomitapide_mesylate-1",
+   "drug": "lomitapide_mesylate",
+   "file": "lomitapide_mesylate.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for lomitapide mesylate: \"JUXTAPID directly binds and inhibits microsomal triglyceride transfer protein (MTP), which resides in the lumen of the endoplasmic reticulum, thereby preventing the assembly of apo B-containing lipoproteins in enterocytes and hepatocytes. This inhibits the synthesis of chylomicrons and VLDL.\" ([DailyMed: Juxtapid (lomitapide mesylate) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081), label version 2026-03-30; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Juxtapid (lomitapide mesylate) prescribing information, Chiesi USA, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081",
+     "accessed": "2026-12-19",
+     "excerpt": "JUXTAPID directly binds and inhibits microsomal triglyceride transfer protein (MTP), which resides in the lumen of the endoplasmic reticulum, thereby preventing the assembly of apo B-containing lipoproteins in enterocytes and hepatocytes. This inhibits the synthesis of chylomicrons and VLDL.",
+     "label_version": "2026-03-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "61a0be9d-ee58-43e0-b5cb-141011835081"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-loxapine_succinate-1",
+   "drug": "loxapine_succinate",
+   "file": "loxapine_succinate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for loxapine succinate: \"Pharmacologically, loxapine is an antipsychotic for which the exact mode of action has not been established. However, changes in the level of excitability of subcortical inhibitory areas have been observed in several animal species in association with such manifestations of tranquilization as calming effects and suppression of aggressive behavior.\" ([DailyMed: loxapine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e), label version 2026-11-03; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: loxapine prescribing information, Chartwell RX, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e",
+     "accessed": "2026-12-19",
+     "excerpt": "Pharmacologically, loxapine is an antipsychotic for which the exact mode of action has not been established. However, changes in the level of excitability of subcortical inhibitory areas have been observed in several animal species in association with such manifestations of tranquilization as calming effects and suppression of aggressive behavior.",
+     "label_version": "2026-11-03",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "3e412c36-66b0-444b-833b-cea79976844e"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-medroxyprogesterone-1",
+   "drug": "medroxyprogesterone",
+   "file": "medroxyprogesterone.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for medroxyprogesterone: \"Depo-Provera CI (medroxyprogesterone acetate [MPA]) inhibits the secretion of gonadotropins which primarily prevents follicular maturation and ovulation and causes thickening of cervical mucus. These actions contribute to its contraceptive effect.\" ([DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049), label version 2026-08-25; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049",
+     "accessed": "2026-12-19",
+     "excerpt": "Depo-Provera CI (medroxyprogesterone acetate [MPA]) inhibits the secretion of gonadotropins which primarily prevents follicular maturation and ovulation and causes thickening of cervical mucus. These actions contribute to its contraceptive effect.",
+     "label_version": "2026-08-25",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "199cf13e-0859-4a73-9b45-e700d0cd1049"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-megestrol-1",
+   "drug": "megestrol",
+   "file": "megestrol.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for megestrol: \"Several investigators have reported on the appetite enhancing property of megestrol acetate and its possible use in cachexia. The precise mechanism by which megestrol acetate produces effects in anorexia and cachexia is unknown at the present time.\" ([DailyMed: megestrol acetate prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc921d5-e423-4379-a345-151e87d13651), label version 2026-04-14; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: megestrol acetate prescribing information, Upsher-Smith Laboratories, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc921d5-e423-4379-a345-151e87d13651",
+     "accessed": "2026-12-19",
+     "excerpt": "Several investigators have reported on the appetite enhancing property of megestrol acetate and its possible use in cachexia. The precise mechanism by which megestrol acetate produces effects in anorexia and cachexia is unknown at the present time.",
+     "label_version": "2026-04-14",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2dc921d5-e423-4379-a345-151e87d13651"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-metoprolol_succinate-1",
+   "drug": "metoprolol_succinate",
+   "file": "metoprolol_succinate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for metoprolol succinate: \"Metoprolol is a beta 1 -selective (cardioselective) adrenergic receptor blocking agent. This preferential effect is not absolute, however, and at higher plasma concentrations, metoprolol also inhibits beta 2 -adrenoreceptors, chiefly located in the bronchial and vascular musculature.\" ([DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111), label version 2023-09-14; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111",
+     "accessed": "2026-12-19",
+     "excerpt": "Metoprolol is a beta 1 -selective (cardioselective) adrenergic receptor blocking agent. This preferential effect is not absolute, however, and at higher plasma concentrations, metoprolol also inhibits beta 2 -adrenoreceptors, chiefly located in the bronchial and vascular musculature.",
+     "label_version": "2023-09-14",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0283bc9d-6998-493a-824a-d4c85f704111"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-metoprolol_tartrate-1",
+   "drug": "metoprolol_tartrate",
+   "file": "metoprolol_tartrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for metoprolol tartrate: \"Metoprolol is a beta 1 -selective (cardioselective) adrenergic receptor blocking agent. This preferential effect is not absolute, however, and at higher plasma concentrations, metoprolol also inhibits beta 2 -adrenoreceptors, chiefly located in the bronchial and vascular musculature.\" ([DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111), label version 2023-09-14; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Lopressor (metoprolol tartrate) prescribing information, Validus Pharmaceuticals LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0283bc9d-6998-493a-824a-d4c85f704111",
+     "accessed": "2026-12-19",
+     "excerpt": "Metoprolol is a beta 1 -selective (cardioselective) adrenergic receptor blocking agent. This preferential effect is not absolute, however, and at higher plasma concentrations, metoprolol also inhibits beta 2 -adrenoreceptors, chiefly located in the bronchial and vascular musculature.",
+     "label_version": "2023-09-14",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0283bc9d-6998-493a-824a-d4c85f704111"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-milrinone_lactate-1",
+   "drug": "milrinone_lactate",
+   "file": "milrinone_lactate.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for milrinone lactate: \"Milrinone is a positive inotrope and vasodilator, with little chronotropic activity different in structure and mode of action from either the digitalis glycosides or catecholamines.\" ([DailyMed: Milrinone Lactate In Dextrose (milrinone lactate) prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=838da14b-c070-4c09-b088-99e7c64d9964), label version 2021-08-25; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Milrinone Lactate In Dextrose (milrinone lactate) prescribing information, Gland Pharma Limited",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=838da14b-c070-4c09-b088-99e7c64d9964",
+     "accessed": "2026-12-19",
+     "excerpt": "Milrinone is a positive inotrope and vasodilator, with little chronotropic activity different in structure and mode of action from either the digitalis glycosides or catecholamines.",
+     "label_version": "2021-08-25",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "838da14b-c070-4c09-b088-99e7c64d9964"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-nelfinavir_mesylate-1",
+   "drug": "nelfinavir_mesylate",
+   "file": "nelfinavir_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for nelfinavir mesylate: \"Nelfinavir is an inhibitor of the HIV-1 protease. […] Nelfinavir is an inhibitor of the HIV-1 protease. Inhibition of the viral protease prevents cleavage of the gag and gag-pol polyprotein resulting in the production of immature, non-infectious virus.\" ([DailyMed: Viracept (nelfinavir mesylate) prescribing information, AGOURON](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e72c2bc6-9462-4a2e-8e1d-b97592376cbd), label version 2025-12-11; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Viracept (nelfinavir mesylate) prescribing information, AGOURON",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e72c2bc6-9462-4a2e-8e1d-b97592376cbd",
+     "accessed": "2026-12-19",
+     "excerpt": "Nelfinavir is an inhibitor of the HIV-1 protease. […] Nelfinavir is an inhibitor of the HIV-1 protease. Inhibition of the viral protease prevents cleavage of the gag and gag-pol polyprotein resulting in the production of immature, non-infectious virus.",
+     "label_version": "2025-12-11",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "e72c2bc6-9462-4a2e-8e1d-b97592376cbd"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-niraparib_tosylate-1",
+   "drug": "niraparib_tosylate",
+   "file": "niraparib_tosylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for niraparib tosylate: \"Niraparib is an inhibitor of PARP enzymes, including PARP-1 and PARP-2, that play a role in DNA repair. In vitro studies have shown that niraparib-induced cytotoxicity may involve inhibition of PARP enzymatic activity and increased formation of PARP-DNA complexes resulting in DNA damage, apoptosis, and cell death.\" ([DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d), label version 2026-07-28; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d",
+     "accessed": "2026-12-19",
+     "excerpt": "Niraparib is an inhibitor of PARP enzymes, including PARP-1 and PARP-2, that play a role in DNA repair. In vitro studies have shown that niraparib-induced cytotoxicity may involve inhibition of PARP enzymatic activity and increased formation of PARP-DNA complexes resulting in DNA damage, apoptosis, and cell death.",
+     "label_version": "2026-07-28",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b7f675e2-159c-490c-b6f4-3f16d9492b7d"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-phendimetrazine_tartrate-1",
+   "drug": "phendimetrazine_tartrate",
+   "file": "phendimetrazine_tartrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for phendimetrazine tartrate: \"Phendimetrazine tartrate is a phenylalkylamine sympathomimetic amine with pharmacological activity similar to the prototype drugs of this class used in obesity, the amphetamines. Actions include central nervous system stimulation and elevation of blood pressure.\" ([DailyMed: phendimetrazine tartrate prescribing information, Virtus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc9a0cd2-6fb9-47ab-8e39-146d2fa361c2), label version 2026-12-15; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: phendimetrazine tartrate prescribing information, Virtus Pharmaceuticals, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc9a0cd2-6fb9-47ab-8e39-146d2fa361c2",
+     "accessed": "2026-12-19",
+     "excerpt": "Phendimetrazine tartrate is a phenylalkylamine sympathomimetic amine with pharmacological activity similar to the prototype drugs of this class used in obesity, the amphetamines. Actions include central nervous system stimulation and elevation of blood pressure.",
+     "label_version": "2026-12-15",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "cc9a0cd2-6fb9-47ab-8e39-146d2fa361c2"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-phentolamine_mesylate-1",
+   "drug": "phentolamine_mesylate",
+   "file": "phentolamine_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for phentolamine mesylate: \"Phentolamine Mesylate for Injection, USP produces an alpha-adrenergic block of relatively short duration. It also has direct, but less marked, positive inotropic and chronotropic effects on cardiac muscle and vasodilator effects on vascular smooth muscle.\" ([DailyMed: phentolamine mesylate prescribing information, Precision Dose Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e146c7ee-d2fa-433c-8768-0945e4ff0990), label version 2024-08-19; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: phentolamine mesylate prescribing information, Precision Dose Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e146c7ee-d2fa-433c-8768-0945e4ff0990",
+     "accessed": "2026-12-19",
+     "excerpt": "Phentolamine Mesylate for Injection, USP produces an alpha-adrenergic block of relatively short duration. It also has direct, but less marked, positive inotropic and chronotropic effects on cardiac muscle and vasodilator effects on vascular smooth muscle.",
+     "label_version": "2024-08-19",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "e146c7ee-d2fa-433c-8768-0945e4ff0990"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-pimavanserin_tartrate-1",
+   "drug": "pimavanserin_tartrate",
+   "file": "pimavanserin_tartrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for pimavanserin tartrate: \"The mechanism of action of pimavanserin in the treatment of hallucinations and delusions associated with PDP is unclear. However, the effect of pimavanserin could be mediated through a combination of inverse agonist and antagonist activity at serotonin 5-HT 2A receptors and to a lesser extent at serotonin 5-HT 2C receptors.\" ([DailyMed: Nuplazid (pimavanserin tartrate) prescribing information, Acadia Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b), label version 2026-06-18; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Nuplazid (pimavanserin tartrate) prescribing information, Acadia Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6bea44-57d6-4bac-9328-46e1ee59f83b",
+     "accessed": "2026-12-19",
+     "excerpt": "The mechanism of action of pimavanserin in the treatment of hallucinations and delusions associated with PDP is unclear. However, the effect of pimavanserin could be mediated through a combination of inverse agonist and antagonist activity at serotonin 5-HT 2A receptors and to a lesser extent at serotonin 5-HT 2C receptors.",
+     "label_version": "2026-06-18",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "1e6bea44-57d6-4bac-9328-46e1ee59f83b"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-porfimer-1",
+   "drug": "porfimer",
+   "file": "porfimer.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for porfimer: \"The cytotoxic and antitumor actions of PHOTOFRIN are light and oxygen dependent. Photodynamic therapy (PDT) with PHOTOFRIN is a two-stage process. The first stage is the intravenous administration of PHOTOFRIN. Clearance from a variety of tissues occurs over 40-72 hours, but tumors, skin, and organs of the reticuloendothelial system (including liver and spleen) retain PHOTOFRIN for a longer period.\" ([DailyMed: Photofrin (porfimer sodium) prescribing information, Pinnacle Biologics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c4841b4-fbc0-4163-8ee1-cb28629cbfbf), label version 2026-04-28; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Photofrin (porfimer sodium) prescribing information, Pinnacle Biologics, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c4841b4-fbc0-4163-8ee1-cb28629cbfbf",
+     "accessed": "2026-12-19",
+     "excerpt": "The cytotoxic and antitumor actions of PHOTOFRIN are light and oxygen dependent. Photodynamic therapy (PDT) with PHOTOFRIN is a two-stage process. The first stage is the intravenous administration of PHOTOFRIN. Clearance from a variety of tissues occurs over 40-72 hours, but tumors, skin, and organs of the reticuloendothelial system (including liver and spleen) retain PHOTOFRIN for a longer period.",
+     "label_version": "2026-04-28",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5c4841b4-fbc0-4163-8ee1-cb28629cbfbf"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-pyridostigmine_bromide-1",
+   "drug": "pyridostigmine_bromide",
+   "file": "pyridostigmine_bromide.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for pyridostigmine bromide: \"Pyridostigmine bromide oral solution inhibits the destruction of acetylcholine by cholinesterase and thereby permits freer transmission of nerve impulses across the neuromuscular junction. Pyridostigmine is an analog of neostigmine (Prostigmine TM ), but differs from it in certain clinically significant respects; for example, pyridostigmine is characterized by a longer duration of action and fewer gastrointestinal side effects.\" ([DailyMed: Pryidostigmine Bromide (pyridostigmine bromide) prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=beda905e-005a-439d-ac74-92db4e269780), label version 2022-09-07; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Pryidostigmine Bromide (pyridostigmine bromide) prescribing information, Rising Pharma Holdings, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=beda905e-005a-439d-ac74-92db4e269780",
+     "accessed": "2026-12-19",
+     "excerpt": "Pyridostigmine bromide oral solution inhibits the destruction of acetylcholine by cholinesterase and thereby permits freer transmission of nerve impulses across the neuromuscular junction. Pyridostigmine is an analog of neostigmine (Prostigmine TM ), but differs from it in certain clinically significant respects; for example, pyridostigmine is characterized by a longer duration of action and fewer gastrointestinal side effects.",
+     "label_version": "2022-09-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "beda905e-005a-439d-ac74-92db4e269780"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-rasagiline_mesylate-1",
+   "drug": "rasagiline_mesylate",
+   "file": "rasagiline_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for rasagiline mesylate: \"AZILECT is a selective, irreversible MAO-B inhibitor indicated for the treatment of idiopathic Parkinson’s disease. The results of a clinical trial designed to examine the effects of AZILECT on blood pressure when it is administered with increasing doses of tyramine indicates the functional selectivity can be incomplete when healthy subjects ingest large amounts of tyramine while receiving recommended doses of AZILECT. […] In ex vivo animal studies in brain, liver, and intestinal tissues, rasagiline was shown to be a potent, irreversible monoamine oxidase type B (MAO-B) selective inhibitor.\" ([DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60), label version 2020-06-30; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60",
+     "accessed": "2026-12-19",
+     "excerpt": "AZILECT is a selective, irreversible MAO-B inhibitor indicated for the treatment of idiopathic Parkinson’s disease. The results of a clinical trial designed to examine the effects of AZILECT on blood pressure when it is administered with increasing doses of tyramine indicates the functional selectivity can be incomplete when healthy subjects ingest large amounts of tyramine while receiving recommended doses of AZILECT. […] In ex vivo animal studies in brain, liver, and intestinal tissues, rasagiline was shown to be a potent, irreversible monoamine oxidase type B (MAO-B) selective inhibitor.",
+     "label_version": "2020-06-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "a40d0e73-3f9f-4b01-979d-402c9cdaeb60"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-remimazolam_besylate-1",
+   "drug": "remimazolam_besylate",
+   "file": "remimazolam_besylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for remimazolam besylate: \"BYFAVO is a benzodiazepine. BYFAVO binds to brain benzodiazepine sites (gamma amino butyric acid type A [GABA A ] receptors), while its carboxylic acid metabolite (CNS7054) has a 300 times lower affinity for the receptor.\" ([DailyMed: Byfavo (remimazolam besylate) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f), label version 2025-02-20; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Byfavo (remimazolam besylate) prescribing information, Acacia Pharma, Ltd.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f",
+     "accessed": "2026-12-19",
+     "excerpt": "BYFAVO is a benzodiazepine. BYFAVO binds to brain benzodiazepine sites (gamma amino butyric acid type A [GABA A ] receptors), while its carboxylic acid metabolite (CNS7054) has a 300 times lower affinity for the receptor.",
+     "label_version": "2025-02-20",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "4e1838f2-b999-41a7-a761-d94f09aa531f"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-ribociclib_succinate-1",
+   "drug": "ribociclib_succinate",
+   "file": "ribociclib_succinate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for ribociclib succinate: \"Ribociclib is an inhibitor of cyclin-dependent kinase (CDK) 4 and 6. These kinases are activated upon binding to D-cyclins and are downstream of signaling pathways which lead to cell cycle progression and cellular proliferation.\" ([DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8), label version 2026-07-01; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8",
+     "accessed": "2026-12-19",
+     "excerpt": "Ribociclib is an inhibitor of cyclin-dependent kinase (CDK) 4 and 6. These kinases are activated upon binding to D-cyclins and are downstream of signaling pathways which lead to cell cycle progression and cellular proliferation.",
+     "label_version": "2026-07-01",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "aaeaef94-f3f5-4367-8ea2-b181d7be2da8"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-rocuronium_bromide-1",
+   "drug": "rocuronium_bromide",
+   "file": "rocuronium_bromide.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for rocuronium bromide: \"Rocuronium bromide is a nondepolarizing neuromuscular blocking agent with a rapid to intermediate onset depending on dose and intermediate duration. It acts by competing for cholinergic receptors at the motor end-plate. This action is antagonized by acetylcholinesterase inhibitors, such as neostigmine and edrophonium.\" ([DailyMed: rocuronium bromide prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c), label version 2026-12-04; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: rocuronium bromide prescribing information, Hospira, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c",
+     "accessed": "2026-12-19",
+     "excerpt": "Rocuronium bromide is a nondepolarizing neuromuscular blocking agent with a rapid to intermediate onset depending on dose and intermediate duration. It acts by competing for cholinergic receptors at the motor end-plate. This action is antagonized by acetylcholinesterase inhibitors, such as neostigmine and edrophonium.",
+     "label_version": "2026-12-04",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "309aeb1b-8022-4df7-8194-ae6529e3395c"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-safinamide_mesylate-1",
+   "drug": "safinamide_mesylate",
+   "file": "safinamide_mesylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data for the original drug are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for safinamide mesylate: \"The precise mechanism by which XADAGO exerts its therapeutic effects in PD is unknown. XADAGO is an inhibitor of monoamine oxidase B (MAO-B). Inhibition of MAO-B activity, by blocking the catabolism of dopamine, is thought to result in an increase in dopamine levels and a subsequent increase in dopaminergic activity in the brain.\" ([DailyMed: Xadago (safinamide mesylate) prescribing information, MDD US Operations LLC, a subsidiary of Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4d65f28-983f-42b4-bb23-023ae0fe81b2), label version 2026-10-05; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data for the original drug are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Xadago (safinamide mesylate) prescribing information, MDD US Operations LLC, a subsidiary of Supernus Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4d65f28-983f-42b4-bb23-023ae0fe81b2",
+     "accessed": "2026-12-19",
+     "excerpt": "The precise mechanism by which XADAGO exerts its therapeutic effects in PD is unknown. XADAGO is an inhibitor of monoamine oxidase B (MAO-B). Inhibition of MAO-B activity, by blocking the catabolism of dopamine, is thought to result in an increase in dopamine levels and a subsequent increase in dopaminergic activity in the brain.",
+     "label_version": "2026-10-05",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "c4d65f28-983f-42b4-bb23-023ae0fe81b2"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-salmeterol_xinafoate-1",
+   "drug": "salmeterol_xinafoate",
+   "file": "salmeterol_xinafoate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for salmeterol xinafoate: \"Salmeterol is a selective LABA. In vitro studies show salmeterol to be at least 50 times more selective for beta 2 -adrenoceptors than albuterol. Although beta 2 -adrenoceptors are the predominant adrenergic receptors in bronchial smooth muscle and beta 1 -adrenoceptors are the predominant receptors in the heart, there are also beta 2 -adrenoceptors in the human heart comprising 10% to 50% of the total beta-adrenoceptors.\" ([DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4), label version 2022-10-10; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4",
+     "accessed": "2026-12-19",
+     "excerpt": "Salmeterol is a selective LABA. In vitro studies show salmeterol to be at least 50 times more selective for beta 2 -adrenoceptors than albuterol. Although beta 2 -adrenoceptors are the predominant adrenergic receptors in bronchial smooth muscle and beta 1 -adrenoceptors are the predominant receptors in the heart, there are also beta 2 -adrenoceptors in the human heart comprising 10% to 50% of the total beta-adrenoceptors.",
+     "label_version": "2022-10-10",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "12d9728e-6b5c-4aee-bfb0-745e542ed2e4"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-sertaconazole_nitrate-1",
+   "drug": "sertaconazole_nitrate",
+   "file": "sertaconazole_nitrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for sertaconazole nitrate: \"Sertaconazole nitrate is an azole antifungal. […] Sertaconazole, an azole antifungal agent, inhibits fungal cytochrome P-450-mediated 14 alpha-lanosterol demethylase enzyme. This enzyme functions to convert lanosterol to ergosterol. Ergosterol is a key component of fungal cell membranes and lack of this component leads to fungal cell injury by leakage of key constituents in the cytoplasm from the cell.\" ([DailyMed: Ertaczo (sertaconazole nitrate) prescribing information, Coral Way Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6fa8dc4-2620-474e-a9b4-6657d9cbfa96), label version 2026-11-17; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Ertaczo (sertaconazole nitrate) prescribing information, Coral Way Pharma, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6fa8dc4-2620-474e-a9b4-6657d9cbfa96",
+     "accessed": "2026-12-19",
+     "excerpt": "Sertaconazole nitrate is an azole antifungal. […] Sertaconazole, an azole antifungal agent, inhibits fungal cytochrome P-450-mediated 14 alpha-lanosterol demethylase enzyme. This enzyme functions to convert lanosterol to ergosterol. Ergosterol is a key component of fungal cell membranes and lack of this component leads to fungal cell injury by leakage of key constituents in the cytoplasm from the cell.",
+     "label_version": "2026-11-17",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "c6fa8dc4-2620-474e-a9b4-6657d9cbfa96"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-sulconazole_nitrate-1",
+   "drug": "sulconazole_nitrate",
+   "file": "sulconazole_nitrate.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the compiled record.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for sulconazole nitrate: \"Sulconazole nitrate is an imidazole derivative that inhibits the growth of the common pathogenic dermatophytes including Trichophyton rubrum, Trichophyton mentagrophytes, Epidermophyton floccosum, and Microsporum canis. It also inhibits the organism responsible for tinea versicolor, Malassezia furfur, and certain gram-positive bacteria.\" ([DailyMed: Exelderm (sulconazole nitrate) prescribing information, Journey Medical Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b73e83e-8d3c-4d96-b4f6-9f854430add8), label version 2026-06-08; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the compiled record\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Exelderm (sulconazole nitrate) prescribing information, Journey Medical Corporation",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b73e83e-8d3c-4d96-b4f6-9f854430add8",
+     "accessed": "2026-12-19",
+     "excerpt": "Sulconazole nitrate is an imidazole derivative that inhibits the growth of the common pathogenic dermatophytes including Trichophyton rubrum, Trichophyton mentagrophytes, Epidermophyton floccosum, and Microsporum canis. It also inhibits the organism responsible for tinea versicolor, Malassezia furfur, and certain gram-positive bacteria.",
+     "label_version": "2026-06-08",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "5b73e83e-8d3c-4d96-b4f6-9f854430add8"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-tenofovir_alafenamide_fumarate-1",
+   "drug": "tenofovir_alafenamide_fumarate",
+   "file": "tenofovir_alafenamide_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action and Microbiology sections of the FDA-approved prescribing information for tenofovir alafenamide fumarate: \"Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3.\" ([DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2), label version 2026-11-20; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2",
+     "accessed": "2026-12-19",
+     "excerpt": "Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3.",
+     "label_version": "2026-11-20",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "72e6b33c-0351-4070-9172-eeaa186c01d2"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-tubocurarine_chloride-1",
+   "drug": "tubocurarine_chloride",
+   "file": "tubocurarine_chloride.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism-of-action data for this drug is not available in the data compiled for this report.",
+   "replacement": "ChEMBL (EMBL-EBI) records the mechanism of action of tubocurarine chloride as: Muscle-type nicotinic acetylcholine receptor antagonist ([ChEMBL CHEMBL3989821 (tubocurarine chloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989821), CC BY-SA 3.0; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism-of-action data for this drug is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3989821 (tubocurarine chloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989821",
+     "accessed": "2026-12-19",
+     "excerpt": "Muscle-type nicotinic acetylcholine receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3989821",
+     "note": "ChEMBL records this mechanism under the salt form (tubocurarine chloride) of the same active substance"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-valbenazine_tosylate-1",
+   "drug": "valbenazine_tosylate",
+   "file": "valbenazine_tosylate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for valbenazine tosylate: \"The mechanism of action of valbenazine for the treatment of tardive dyskinesia and chorea in patients with Huntington’s disease is unclear, but is thought to be mediated through the reversible inhibition of vesicular monoamine transporter 2 (VMAT2), a transporter that regulates monoamine uptake from the cytoplasm to the synaptic vesicle for storage and release.\" ([DailyMed: Ingrezza (valbenazine) prescribing information, Neurocrine Biosciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c970164-cafb-421f-9eb5-c226ef0a3417), label version 2026-04-17; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Ingrezza (valbenazine) prescribing information, Neurocrine Biosciences, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c970164-cafb-421f-9eb5-c226ef0a3417",
+     "accessed": "2026-12-19",
+     "excerpt": "The mechanism of action of valbenazine for the treatment of tardive dyskinesia and chorea in patients with Huntington’s disease is unclear, but is thought to be mediated through the reversible inhibition of vesicular monoamine transporter 2 (VMAT2), a transporter that regulates monoamine uptake from the cytoplasm to the synaptic vesicle for storage and release.",
+     "label_version": "2026-04-17",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "4c970164-cafb-421f-9eb5-c226ef0a3417"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-varenicline_tartrate-1",
+   "drug": "varenicline_tartrate",
+   "file": "varenicline_tartrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for varenicline tartrate: \"Varenicline binds with high affinity and selectivity at α4β2 neuronal nicotinic acetylcholine receptors. The efficacy of CHANTIX in smoking cessation is believed to be the result of varenicline's activity at α4β2 sub-type of the nicotinic receptor where its binding produces agonist activity, while simultaneously preventing nicotine binding to these receptors.\" ([DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696), label version 2026-01-23; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696",
+     "accessed": "2026-12-19",
+     "excerpt": "Varenicline binds with high affinity and selectivity at α4β2 neuronal nicotinic acetylcholine receptors. The efficacy of CHANTIX in smoking cessation is believed to be the result of varenicline's activity at α4β2 sub-type of the nicotinic receptor where its binding produces agonist activity, while simultaneously preventing nicotine binding to these receptors.",
+     "label_version": "2026-01-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "f0ff4f27-5185-4881-a749-c6b7a0ca5696"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-vecuronium_bromide-1",
+   "drug": "vecuronium_bromide",
+   "file": "vecuronium_bromide.md",
+   "action": "mechanism",
+   "claim": "Currently, detailed mechanism of action data is not available in the compiled data.",
+   "replacement": "According to the Clinical Pharmacology section of the FDA-approved prescribing information for vecuronium bromide: \"Vecuronium is a nondepolarizing neuromuscular blocking agent possessing all of the characteristic pharmacological actions of this class of drugs (curariform). It acts by competing for cholinergic receptors at the motor end-plate.\" ([DailyMed: vecuronium bromide prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b012b1b1-9e59-4525-8f4d-dae98344d15f), label version 2026-10-23; accessed 2026-12-19.)",
+   "summary": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: vecuronium bromide prescribing information, Phlow Corp.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b012b1b1-9e59-4525-8f4d-dae98344d15f",
+     "accessed": "2026-12-19",
+     "excerpt": "Vecuronium is a nondepolarizing neuromuscular blocking agent possessing all of the characteristic pharmacological actions of this class of drugs (curariform). It acts by competing for cholinergic receptors at the motor end-plate.",
+     "label_version": "2026-10-23",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "b012b1b1-9e59-4525-8f4d-dae98344d15f"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-vinorelbine_tartrate-1",
+   "drug": "vinorelbine_tartrate",
+   "file": "vinorelbine_tartrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the compiled data.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for vinorelbine tartrate: \"Vinorelbine is a vinca alkaloid that interferes with microtubule assembly. The antitumor activity of vinorelbine is thought to be due primarily to inhibition of mitosis at metaphase through its interaction with tubulin. Vinorelbine may also interfere with: 1) amino acid, cyclic AMP and glutathione metabolism, 2) calmodulin-dependent Ca++-transport ATPase activity, 3) cellular respiration, and 4) nucleic acid and lipid biosynthesis.\" ([DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397), label version 2026-09-28; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: vinorelbine prescribing information, Sagent Pharmaceuticals",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397",
+     "accessed": "2026-12-19",
+     "excerpt": "Vinorelbine is a vinca alkaloid that interferes with microtubule assembly. The antitumor activity of vinorelbine is thought to be due primarily to inhibition of mitosis at metaphase through its interaction with tubulin. Vinorelbine may also interfere with: 1) amino acid, cyclic AMP and glutathione metabolism, 2) calmodulin-dependent Ca++-transport ATPase activity, 3) cellular respiration, and 4) nucleic acid and lipid biosynthesis.",
+     "label_version": "2026-09-28",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "10a70995-e04d-4044-b1dc-c9aa27460397"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-vonoprazan_fumarate-1",
+   "drug": "vonoprazan_fumarate",
+   "file": "vonoprazan_fumarate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data is not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for vonoprazan fumarate: \"Vonoprazan suppresses basal and stimulated gastric acid secretion at the secretory surface of the gastric parietal cell through inhibition of the H +, K + -ATPase enzyme system in a potassium-competitive manner. Because this enzyme is regarded as the acid (proton) pump within the parietal cell, vonoprazan has been characterized as a type of gastric proton-pump inhibitor, in that it blocks the final step of acid production.\" ([DailyMed: Voquezna (vonoprazan fumarate) prescribing information, Phathom Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914), label version 2026-07-16; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Voquezna (vonoprazan fumarate) prescribing information, Phathom Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914",
+     "accessed": "2026-12-19",
+     "excerpt": "Vonoprazan suppresses basal and stimulated gastric acid secretion at the secretory surface of the gastric parietal cell through inhibition of the H +, K + -ATPase enzyme system in a potassium-competitive manner. Because this enzyme is regarded as the acid (proton) pump within the parietal cell, vonoprazan has been characterized as a type of gastric proton-pump inhibitor, in that it blocks the final step of acid production.",
+     "label_version": "2026-07-16",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "0cc52ac5-77ec-4d66-a770-762a1a960914"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-vortioxetine_hydrobromide-1",
+   "drug": "vortioxetine_hydrobromide",
+   "file": "vortioxetine_hydrobromide.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report, so t",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for vortioxetine hydrobromide: \"The mechanism of the antidepressant effect of vortioxetine is not fully understood, but is thought to be related to its enhancement of serotonergic activity in the CNS through inhibition of the reuptake of serotonin (5-HT). It also has several other activities including 5-HT3 receptor antagonism and 5-HT1A receptor agonism.\" ([DailyMed: Trintellix (vortioxetine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=239215eb-be32-4286-9677-1e5556c6cccf), label version 2026-04-23; accessed 2026-12-19.) T",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report, so t\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Trintellix (vortioxetine) prescribing information, REMEDYREPACK INC.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=239215eb-be32-4286-9677-1e5556c6cccf",
+     "accessed": "2026-12-19",
+     "excerpt": "The mechanism of the antidepressant effect of vortioxetine is not fully understood, but is thought to be related to its enhancement of serotonergic activity in the CNS through inhibition of the reuptake of serotonin (5-HT). It also has several other activities including 5-HT3 receptor antagonism and 5-HT1A receptor agonism.",
+     "label_version": "2026-04-23",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "239215eb-be32-4286-9677-1e5556c6cccf"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "us-moa-20261219-zolpidem_tartrate-1",
+   "drug": "zolpidem_tartrate",
+   "file": "zolpidem_tartrate.md",
+   "action": "mechanism",
+   "claim": "Detailed mechanism of action data are not available in the data compiled for this report.",
+   "replacement": "According to the Mechanism of Action section of the FDA-approved prescribing information for zolpidem tartrate: \"Zolpidem is a GABA A receptor positive modulator presumed to exert its therapeutic effects in the short-term treatment of insomnia through binding to the benzodiazepine site of α1 subunit containing GABA A receptors, increasing the frequency of chloride channel opening resulting in the inhibition of neuronal excitation.\" ([DailyMed: Ambien Cr (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d934da3-bd77-4470-e063-6294a90a64f5), label version 2025-02-07; accessed 2026-12-19.)",
+   "summary": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a sourced mechanism-of-action statement",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上，模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Ambien Cr (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d934da3-bd77-4470-e063-6294a90a64f5",
+     "accessed": "2026-12-19",
+     "excerpt": "Zolpidem is a GABA A receptor positive modulator presumed to exert its therapeutic effects in the short-term treatment of insomnia through binding to the benzodiazepine site of α1 subunit containing GABA A receptors, increasing the frequency of chloride channel opening resulting in the inhibition of neuronal excitation.",
+     "label_version": "2025-02-07",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "2d934da3-bd77-4470-e063-6294a90a64f5"
+    }
+   ],
+   "checked": "2026-12-19",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

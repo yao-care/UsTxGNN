@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-19",
   "synonyms": {
     "2-hydroxyethyl methacrylate sensitization": {
       "terms": [
@@ -528,6 +528,16 @@
       ],
       "sources": {
         "Paget's disease of bone": "llm"
+      }
+    },
+    "borderline epithelial tumor of ovary": {
+      "terms": [
+        "borderline ovarian tumor",
+        "low malignant potential tumor"
+      ],
+      "sources": {
+        "borderline ovarian tumor": "llm",
+        "low malignant potential tumor": "llm"
       }
     },
     "brachial plexus neuritis": {
@@ -1500,6 +1510,14 @@
         "GAPPS": "llm"
       }
     },
+    "gastric dilatation": {
+      "terms": [
+        "acute gastric dilatation"
+      ],
+      "sources": {
+        "acute gastric dilatation": "llm"
+      }
+    },
     "gaucher disease": {
       "terms": [
         "Gaucher's disease"
@@ -2232,6 +2250,16 @@
       ],
       "sources": {
         "Malan syndrome": "llm"
+      }
+    },
+    "malignant dysgerminomatous germ cell tumor of ovary": {
+      "terms": [
+        "ovarian dysgerminoma",
+        "dysgerminoma"
+      ],
+      "sources": {
+        "ovarian dysgerminoma": "llm",
+        "dysgerminoma": "llm"
       }
     },
     "malignant hypertensive renal disease": {
@@ -3026,6 +3054,16 @@
         "tinea versicolor": "llm"
       }
     },
+    "placenta cancer": {
+      "terms": [
+        "choriocarcinoma",
+        "placental site trophoblastic tumor"
+      ],
+      "sources": {
+        "choriocarcinoma": "llm",
+        "placental site trophoblastic tumor": "llm"
+      }
+    },
     "plasma cell myeloma": {
       "terms": [
         "multiple myeloma",
@@ -3116,6 +3154,14 @@
       ],
       "sources": {
         "PRES": "llm"
+      }
+    },
+    "postgastrectomy syndrome": {
+      "terms": [
+        "dumping syndrome"
+      ],
+      "sources": {
+        "dumping syndrome": "llm"
       }
     },
     "postmenopausal atrophic vaginitis": {
@@ -3530,6 +3576,16 @@
         "schizotypal": "llm"
       }
     },
+    "sciatic neuropathy": {
+      "terms": [
+        "sciatic nerve injury",
+        "sciatica"
+      ],
+      "sources": {
+        "sciatic nerve injury": "llm",
+        "sciatica": "llm"
+      }
+    },
     "seborrheic dermatitis": {
       "terms": [
         "cradle cap"
@@ -3866,6 +3922,14 @@
         "enteric fever": "llm"
       }
     },
+    "urea cycle disorder": {
+      "terms": [
+        "urea cycle disorders"
+      ],
+      "sources": {
+        "urea cycle disorders": "llm"
+      }
+    },
     "urinary bladder carcinoma": {
       "terms": [
         "bladder cancer"
@@ -3890,6 +3954,14 @@
       "sources": {
         "genitourinary tuberculosis": "llm",
         "genitourinary TB": "llm"
+      }
+    },
+    "uterine carcinosarcoma": {
+      "terms": [
+        "malignant mixed mullerian tumor"
+      ],
+      "sources": {
+        "malignant mixed mullerian tumor": "llm"
       }
     },
     "uterine polyp": {
@@ -4292,6 +4364,9 @@
     "dermatitis, atopic": {
       "eczema": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）；人工同義詞表已把這個詞給「atopic dermatitis」"
     },
+    "dieulafoy lesion": {
+      "Dieulafoy lesion": "跟英文標準名相同（已是比對鍵）"
+    },
     "disorder of peroxisomal alpha-, beta- and omega-oxidation": {
       "adrenoleukodystrophy": "同一個詞指到 2 個預測病名（['disorder of peroxisomal alpha-, beta- and omega-oxidation', 'x-linked adrenoleukodystrophy']）"
     },
@@ -4423,6 +4498,10 @@
     },
     "hypertrophic cardiomyopathy": {
       "HCM": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "hypophosphatasia": {
+      "hypophosphatasia": "跟英文標準名相同（已是比對鍵）",
+      "HPP": "長度不在 4～60 字或超過 6 個詞"
     },
     "imperforate anus": {
       "imperforate anus": "跟英文標準名相同（已是比對鍵）"
@@ -4561,6 +4640,9 @@
     "osteoarthritis": {
       "OA": "長度不在 4～60 字或超過 6 個詞；人工同義詞表已把這個詞給「arthritis」"
     },
+    "ovarian cancer": {
+      "ovarian cancer": "跟英文標準名相同（已是比對鍵）"
+    },
     "pancreatitis": {
       "pancreatitis": "跟英文標準名相同（已是比對鍵）"
     },
@@ -4641,6 +4723,9 @@
     "pyelonephritis": {
       "pyelonephritis": "跟英文標準名相同（已是比對鍵）"
     },
+    "pylorospasm": {
+      "pylorospasm": "跟英文標準名相同（已是比對鍵）"
+    },
     "renal osteodystrophy": {
       "renal osteodystrophy": "跟英文標準名相同（已是比對鍵）"
     },
@@ -4693,6 +4778,12 @@
     },
     "thrombotic thrombocytopenic purpura": {
       "TTP": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "urea cycle disorder": {
+      "urea cycle disorder": "跟英文標準名相同（已是比對鍵）"
+    },
+    "uterine carcinosarcoma": {
+      "uterine carcinosarcoma": "跟英文標準名相同（已是比對鍵）"
     },
     "uveitis": {
       "uveitis": "跟英文標準名相同（已是比對鍵）"
@@ -5961,6 +6052,26 @@
     "xanthogranulomatous pyelonephritis": "2026-12-02",
     "xeroderma pigmentosum": "2026-12-02",
     "xerophthalmia": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "atypical hemolytic-uremic syndrome with b factor anomaly": "2026-12-19",
+    "autoimmune disease of peripheral nervous system": "2026-12-19",
+    "blepharoconjunctivitis": "2026-12-19",
+    "borderline epithelial tumor of ovary": "2026-12-19",
+    "cascade stomach": "2026-12-19",
+    "dieulafoy lesion": "2026-12-19",
+    "disease of receptor activity": "2026-12-19",
+    "gastric dilatation": "2026-12-19",
+    "hemorrhagic duodenitis": "2026-12-19",
+    "hypophosphatasia": "2026-12-19",
+    "liver fibrosarcoma": "2026-12-19",
+    "lung fibrosis-immunodeficiency-46,xx gonadal dysgenesis syndrome": "2026-12-19",
+    "malignant dysgerminomatous germ cell tumor of ovary": "2026-12-19",
+    "ovarian cancer": "2026-12-19",
+    "placenta cancer": "2026-12-19",
+    "postgastrectomy syndrome": "2026-12-19",
+    "pylorospasm": "2026-12-19",
+    "sciatic neuropathy": "2026-12-19",
+    "urea cycle disorder": "2026-12-19",
+    "uterine carcinosarcoma": "2026-12-19"
   }
 }

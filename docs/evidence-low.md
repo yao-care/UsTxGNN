@@ -3,7 +3,7 @@ layout: default
 title: Model Prediction Only (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "777 medicines at evidence level L5 on this site (United States), e.g. Ibuprofen, Metformin, Lidocaine, with the main predicted new indication, local FDA applications (NDA/ANDA/BLA) and review-log entries for each."
+description: "834 medicines at evidence level L5 on this site (United States), e.g. Ibuprofen, Metformin, Lidocaine, with the main predicted new indication, local FDA applications (NDA/ANDA/BLA) and review-log entries for each."
 ---
 
 # Model Prediction Only (L5)

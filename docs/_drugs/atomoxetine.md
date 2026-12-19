@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **specific developmental disord
 | Predicted New Indication | Specific developmental disorder |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 10 of 11) |
-| Number of FDA Applications | 11 (active: 10) |
+| US Market Status | Marketed (active FDA-approved applications: 11 of 12) |
+| Number of FDA Applications | 12 (active: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -108,7 +108,7 @@ The approved indication text is not specified in the compiled data.
 | ANDA079019 | ATOMOXETINE HYDROCHLORIDE | GLENMARK PHARMS LTD | Capsule; oral | Valid |
 | ANDA079021 | ATOMOXETINE HYDROCHLORIDE | STRIDES PHARMA | Capsule; oral | Valid |
 
-Showing 5 of 11 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 12 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

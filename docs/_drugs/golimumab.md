@@ -8,7 +8,7 @@ indication_count: 2
 last_modified_at: 2026-11-24
 monitor_inn: "GOLIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease"]
-description: "Golimumab: predicted new indication Hypermobility of coccyx (evidence level L5). In the US: 3 FDA applications (3 active)"
+description: "Golimumab: predicted new indication Hypermobility of coccyx (evidence level L5). In the US: 5 FDA applications (5 active)"
 ---
 
 # Golimumab
@@ -50,8 +50,8 @@ Golimumab is an anti-TNF-alpha monoclonal antibody originally used for inflammat
 | Predicted New Indication | Hypermobility of coccyx |
 | TxGNN Prediction Score | 0.9967 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 3 of 3) |
-| Number of FDA Applications | 3 (active: 3) |
+| US Market Status | Marketed (active FDA-approved applications: 5 of 5) |
+| Number of FDA Applications | 5 (active: 5) |
 | Recommended Decision | Hold |
 
 ---
@@ -96,6 +96,8 @@ The supporting evidence is indirect, though. No trial or paper provided here tes
 | BLA125289 | SIMPONI | CENTOCOR ORTHO BIOTECH INC | Injectable; injection | Valid |
 | BLA125433 | SIMPONI ARIA | JANSSEN BIOTECH | Injectable; injection | Valid |
 | BLA761452 | IMMGOLIS | ACCORD BIOPHARMA INC. | Injection; solution | Valid |
+| BLA761461 | GOMOSDI VICI | ALVOTECH USA INC | Injectable; intravenous | Valid |
+| BLA761462 | GOMOSDI | ALVOTECH USA INC | Injectable; subcutaneous | Valid |
 
 <!-- licenses:end -->
 

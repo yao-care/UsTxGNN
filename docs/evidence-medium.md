@@ -3,7 +3,7 @@ layout: default
 title: Moderate Evidence (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "91 medicines at evidence level L3–L4 on this site (United States), e.g. Abatacept, Alprazolam, Beclomethasone Dipropionate, with the main predicted new indication, local FDA applications (NDA/ANDA/BLA) and review-log entries for each."
+description: "96 medicines at evidence level L3–L4 on this site (United States), e.g. Abatacept, Alprazolam, Aminophylline Dihydrate, with the main predicted new indication, local FDA applications (NDA/ANDA/BLA) and review-log entries for each."
 ---
 
 # Moderate Evidence (L3-L4)

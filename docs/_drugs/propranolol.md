@@ -8,7 +8,7 @@ indication_count: 4
 last_modified_at: 2026-11-24
 monitor_inn: "PROPRANOLOL"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
-description: "Propranolol: predicted new indication Distal myopathy, Tateyama type (evidence level L5). In the US: 153 FDA applications (30 active)"
+description: "Propranolol: predicted new indication Distal myopathy, Tateyama type (evidence level L5). In the US: 153 FDA applications (31 active)"
 ---
 
 # Propranolol
@@ -50,8 +50,8 @@ This is a model-only prediction with no supporting evidence in the data compiled
 | Predicted New Indication | Distal myopathy, Tateyama type |
 | TxGNN Prediction Score | 0.9940 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 30 of 153) |
-| Number of FDA Applications | 153 (active: 30) |
+| US Market Status | Marketed (active FDA-approved applications: 31 of 153) |
+| Number of FDA Applications | 153 (active: 31) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

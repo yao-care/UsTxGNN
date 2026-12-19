@@ -1,0 +1,62 @@
+---
+layout: default
+title: Netarsudil Mesylate
+parent: Known Uses Only (No New Predictions)
+nav_order: 999
+drugbank_id: DB13931
+last_modified_at: 2026-12-19
+description: "Netarsudil Mesylate: known uses and market status in the United States; currently no new candidate indication"
+predicted_indications: []
+indication_count: 0
+evidence_level: N/A
+---
+
+# Netarsudil Mesylate
+{: .fs-9 }
+
+Evidence Level: **N/A** | Predicted Indications: **0** 
+{: .fs-6 .fw-300 }
+
+---
+
+## Table of Contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+<div id="pharmacist" markdown="1">
+
+## Pharmacist Assessment Report
+
+</div>
+
+## Netarsudil Mesylate
+{: .text-alpha }
+
+## Quick Overview
+
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| US Market Status | Marketed (active FDA-approved applications: 1 of 1) |
+
+## US Market Information
+
+<!-- licenses:begin -->
+
+| Application / NDC | Product | Holder | Dosage form | Status |
+|------|------|------|------|------|
+| NDA208254 | RHOPRESSA | ALCON LABS INC | Solution/drops; ophthalmic | Valid |
+
+<!-- licenses:end -->
+
+## Disclaimer
+
+This content is for research purposes only and does not constitute medical advice.
+Clinical validation is required before any clinical application.
+
+---
+

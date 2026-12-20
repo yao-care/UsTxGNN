@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-11",
-  "drug_count": 1196,
+  "drug_count": 1198,
   "drugs": [
     {
       "slug": "abacavir",
@@ -5490,6 +5490,17 @@
         "local": []
       },
       "url": "/drugs/glucarpidase/"
+    },
+    {
+      "slug": "glutamine",
+      "name": "Glutamine",
+      "keywords": {
+        "en": [
+          "glutamine"
+        ],
+        "local": []
+      },
+      "url": "/drugs/glutamine/"
     },
     {
       "slug": "glycerin",
@@ -13126,6 +13137,17 @@
       "url": "/drugs/ziprasidone/"
     },
     {
+      "slug": "ziprasidone-mesylate",
+      "name": "Ziprasidone Mesylate",
+      "keywords": {
+        "en": [
+          "ziprasidone mesylate"
+        ],
+        "local": []
+      },
+      "url": "/drugs/ziprasidone-mesylate/"
+    },
+    {
       "slug": "zolmitriptan",
       "name": "Zolmitriptan",
       "keywords": {
@@ -19229,6 +19251,7 @@
         "acetic-acid",
         "adenine",
         "bempedoic-acid",
+        "glutamine",
         "guselkumab",
         "human-immunoglobulin-g",
         "margetuximab",
@@ -19261,6 +19284,12 @@
         "bempedoic-acid": [
           {
             "name": "drug-induced osteoporosis",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
+          {
+            "name": "Drug-induced osteoporosis",
             "level": "L5"
           }
         ],
@@ -26503,6 +26532,7 @@
         "elapegademase",
         "ferumoxytol",
         "ferumoxytol-non-stoichiometric-magnetite",
+        "glutamine",
         "guselkumab",
         "human-c1-esterase-inhibitor",
         "human-immunoglobulin-g",
@@ -26601,6 +26631,12 @@
           }
         ],
         "ferumoxytol-non-stoichiometric-magnetite": [
+          {
+            "name": "severe nonproliferative diabetic retinopathy",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
           {
             "name": "severe nonproliferative diabetic retinopathy",
             "level": "L5"
@@ -26801,6 +26837,7 @@
         "clobetasol-propionate",
         "dupilumab",
         "dyclonine",
+        "glutamine",
         "hyaluronidase",
         "omalizumab",
         "phenol",
@@ -26861,6 +26898,12 @@
           }
         ],
         "dyclonine": [
+          {
+            "name": "acrodermatitis chronica atrophicans",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
           {
             "name": "acrodermatitis chronica atrophicans",
             "level": "L5"
@@ -26941,6 +26984,7 @@
         "clobetasol-propionate",
         "dupilumab",
         "dyclonine",
+        "glutamine",
         "hyaluronidase",
         "omalizumab",
         "phenol",
@@ -27000,6 +27044,12 @@
           }
         ],
         "dyclonine": [
+          {
+            "name": "neonatal dermatomyositis",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
           {
             "name": "neonatal dermatomyositis",
             "level": "L5"
@@ -27081,6 +27131,7 @@
         "clobetasol-propionate",
         "dupilumab",
         "dyclonine",
+        "glutamine",
         "omalizumab",
         "phenol",
         "risankizumab",
@@ -27139,6 +27190,12 @@
           }
         ],
         "dyclonine": [
+          {
+            "name": "acne keloid",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
           {
             "name": "acne keloid",
             "level": "L5"
@@ -27206,6 +27263,7 @@
         "clobetasol-propionate",
         "dupilumab",
         "dyclonine",
+        "glutamine",
         "omalizumab",
         "phenol",
         "risankizumab",
@@ -27258,6 +27316,12 @@
           }
         ],
         "dyclonine": [
+          {
+            "name": "secondary interstitial lung disease specific to childhood associated with a connective tissue disease",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
           {
             "name": "secondary interstitial lung disease specific to childhood associated with a connective tissue disease",
             "level": "L5"
@@ -27326,6 +27390,7 @@
         "clobetasol-propionate",
         "dupilumab",
         "dyclonine",
+        "glutamine",
         "phenol",
         "risankizumab",
         "tetracaine",
@@ -27388,6 +27453,12 @@
             "level": "L5"
           }
         ],
+        "glutamine": [
+          {
+            "name": "amyopathic dermatomyositis",
+            "level": "L5"
+          }
+        ],
         "phenol": [
           {
             "name": "amyopathic dermatomyositis",
@@ -27442,6 +27513,7 @@
         "ammonia",
         "dupilumab",
         "dyclonine",
+        "glutamine",
         "omalizumab",
         "phenol",
         "risankizumab",
@@ -27482,6 +27554,12 @@
           }
         ],
         "dyclonine": [
+          {
+            "name": "hydroa vacciniforme, familial",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
           {
             "name": "hydroa vacciniforme, familial",
             "level": "L5"
@@ -33320,6 +33398,7 @@
         "sevoflurane",
         "thioridazine",
         "ziprasidone",
+        "ziprasidone-mesylate",
         "zonisamide"
       ],
       "related_basis": {
@@ -33518,6 +33597,12 @@
         "ziprasidone": [
           {
             "name": "trichotillomania",
+            "level": "L5"
+          }
+        ],
+        "ziprasidone-mesylate": [
+          {
+            "name": "Trichotillomania",
             "level": "L5"
           }
         ],
@@ -36806,7 +36891,8 @@
         "thiothixene",
         "tolcapone",
         "trihexyphenidyl",
-        "ziprasidone"
+        "ziprasidone",
+        "ziprasidone-mesylate"
       ],
       "related_basis": {
         "apomorphine": [
@@ -37018,6 +37104,12 @@
             "name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
             "level": "L5"
           }
+        ],
+        "ziprasidone-mesylate": [
+          {
+            "name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -37061,7 +37153,8 @@
         "tetrabenazine",
         "thiothixene",
         "trihexyphenidyl",
-        "ziprasidone"
+        "ziprasidone",
+        "ziprasidone-mesylate"
       ],
       "related_basis": {
         "apomorphine": [
@@ -37249,6 +37342,12 @@
             "name": "congenital disorder of glycosylation with defective fucosylation",
             "level": "L5"
           }
+        ],
+        "ziprasidone-mesylate": [
+          {
+            "name": "congenital disorder of glycosylation with defective fucosylation",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -37292,7 +37391,8 @@
         "selegiline",
         "thiothixene",
         "trihexyphenidyl",
-        "ziprasidone"
+        "ziprasidone",
+        "ziprasidone-mesylate"
       ],
       "related_basis": {
         "apomorphine": [
@@ -37476,6 +37576,12 @@
           }
         ],
         "ziprasidone": [
+          {
+            "name": "retinal dystrophy with or without extraocular anomalies",
+            "level": "L5"
+          }
+        ],
+        "ziprasidone-mesylate": [
           {
             "name": "retinal dystrophy with or without extraocular anomalies",
             "level": "L5"
@@ -37795,7 +37901,8 @@
         "ropinirole",
         "rotigotine",
         "thiothixene",
-        "ziprasidone"
+        "ziprasidone",
+        "ziprasidone-mesylate"
       ],
       "related_basis": {
         "apomorphine": [
@@ -37955,6 +38062,12 @@
           }
         ],
         "ziprasidone": [
+          {
+            "name": "myopia X-linked",
+            "level": "L5"
+          }
+        ],
+        "ziprasidone-mesylate": [
           {
             "name": "myopia X-linked",
             "level": "L5"
@@ -38187,7 +38300,8 @@
         "ropinirole",
         "rotigotine",
         "thiothixene",
-        "ziprasidone"
+        "ziprasidone",
+        "ziprasidone-mesylate"
       ],
       "related_basis": {
         "apomorphine": [
@@ -38351,6 +38465,12 @@
             "name": "myopia 26, X-linked, female-limited",
             "level": "L5"
           }
+        ],
+        "ziprasidone-mesylate": [
+          {
+            "name": "myopia 26, X-linked, female-limited",
+            "level": "L5"
+          }
         ]
       },
       "original_drugs": []
@@ -38387,7 +38507,8 @@
         "quetiapine",
         "quetiapine-fumarate",
         "thiothixene",
-        "ziprasidone"
+        "ziprasidone",
+        "ziprasidone-mesylate"
       ],
       "related_basis": {
         "apomorphine": [
@@ -38529,6 +38650,12 @@
           }
         ],
         "ziprasidone": [
+          {
+            "name": "syndromic myopia",
+            "level": "L5"
+          }
+        ],
+        "ziprasidone-mesylate": [
           {
             "name": "syndromic myopia",
             "level": "L5"
@@ -41671,6 +41798,7 @@
         "thioridazine",
         "tizanidine",
         "ziprasidone",
+        "ziprasidone-mesylate",
         "zonisamide"
       ],
       "related_basis": {
@@ -41813,6 +41941,12 @@
           }
         ],
         "ziprasidone": [
+          {
+            "name": "Tourette syndrome",
+            "level": "L5"
+          }
+        ],
+        "ziprasidone-mesylate": [
           {
             "name": "Tourette syndrome",
             "level": "L5"
@@ -46053,6 +46187,7 @@
       },
       "related_drugs": [
         "benralizumab",
+        "glutamine",
         "hyaluronidase",
         "omalizumab",
         "risankizumab",
@@ -46063,6 +46198,12 @@
       ],
       "related_basis": {
         "benralizumab": [
+          {
+            "name": "dermatitis",
+            "level": "L5"
+          }
+        ],
+        "glutamine": [
           {
             "name": "dermatitis",
             "level": "L5"
@@ -69060,6 +69201,41 @@
       "original_drugs": []
     },
     {
+      "name": "hemorrhagic disease of newborn",
+      "keywords": {
+        "en": [
+          "hemorrhagic disease of newborn"
+        ],
+        "local": [
+          "vitamin K deficiency bleeding",
+          "haemorrhagic disease of the newborn"
+        ]
+      },
+      "auto_terms": [
+        "vitamin K deficiency bleeding",
+        "haemorrhagic disease of the newborn"
+      ],
+      "related_drugs": [
+        "glutamine",
+        "ranibizumab"
+      ],
+      "related_basis": {
+        "glutamine": [
+          {
+            "name": "hemorrhagic disease of newborn",
+            "level": "L5"
+          }
+        ],
+        "ranibizumab": [
+          {
+            "name": "hemorrhagic disease of newborn",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
       "name": "distal myopathy, welander type",
       "keywords": {
         "en": [
@@ -76567,34 +76743,6 @@
         "tivozanib": [
           {
             "name": "uterine ligament mucinous adenocarcinoma",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
-    },
-    {
-      "name": "hemorrhagic disease of newborn",
-      "keywords": {
-        "en": [
-          "hemorrhagic disease of newborn"
-        ],
-        "local": [
-          "vitamin K deficiency bleeding",
-          "haemorrhagic disease of the newborn"
-        ]
-      },
-      "auto_terms": [
-        "vitamin K deficiency bleeding",
-        "haemorrhagic disease of the newborn"
-      ],
-      "related_drugs": [
-        "ranibizumab"
-      ],
-      "related_basis": {
-        "ranibizumab": [
-          {
-            "name": "hemorrhagic disease of newborn",
             "level": "L5"
           }
         ]

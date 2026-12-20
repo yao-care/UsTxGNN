@@ -1928,14 +1928,14 @@
   }
  },
  "low": {
-  "count": 983,
+  "count": 985,
   "by_level": {
-   "L5": 983
+   "L5": 985
   },
-  "with_current": 873,
+  "with_current": 874,
   "none_current": 22,
-  "without_data": 88,
-  "with_reviews": 941,
+  "without_data": 89,
+  "with_reviews": 943,
   "rows": [
    {
     "t": "Ibuprofen",
@@ -7944,6 +7944,17 @@
     "x": 0
    },
    {
+    "t": "Ziprasidone Mesylate",
+    "u": "/drugs/ziprasidone-mesylate/",
+    "l": "L5",
+    "i": "trichotillomania",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Almotriptan Malate",
     "u": "/drugs/almotriptan-malate/",
     "l": "L5",
@@ -11967,6 +11978,17 @@
     "lv": 0,
     "r": 0,
     "rs": "",
+    "x": null
+   },
+   {
+    "t": "Glutamine",
+    "u": "/drugs/glutamine/",
+    "l": "L5",
+    "i": "drug-induced osteoporosis",
+    "lt": 0,
+    "lv": 0,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not currently available for glutamine, so t\" replaced with a sourced…",
     "x": null
    },
    {

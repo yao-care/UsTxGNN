@@ -1,0 +1,14 @@
+{
+  "note": "2026-12-19：check_dl_coverage.py 改成「沒有頁面的證據包也檢查」之後，這些證據包的 resolve_dl_drug 對到的不是同一個藥（多為 drug_mapping.csv 子字串對錯），不補預測、不產頁面。每筆附理由。",
+  "exclusions": {
+    "aspirin": "DL 對到 Nitroaspirin（硝基阿斯匹靈），另一個分子",
+    "clomiphene": "DL 對到 Enclomiphene；clomiphene 是 en-／zu- 兩個異構物的混合物",
+    "cresol": "DL 對到 Amylmetacresol，另一個分子",
+    "ether": "DL 對到 Artemether，只是字串包含 ether",
+    "indium_in-111_pentetate_disodium": "DL 對到 Sodium acetate，對照錯誤",
+    "isoproterenol": "DL 對到 Dichloroisoproterenol（β 阻斷劑），另一個分子",
+    "pectin": "DL 對到 Spectinomycin，只是字串包含 pectin",
+    "retinol": "DL 對到 4-Oxoretinol（代謝物），另一個分子",
+    "silica": "DL 對到 Magnesium trisilicate，另一個物質"
+  }
+}

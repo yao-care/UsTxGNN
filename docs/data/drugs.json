@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-20",
-  "total_count": 1196,
+  "total_count": 1198,
   "source": "UsTxGNN",
   "drugs": [
     {
@@ -4992,6 +4992,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/glucarpidase/"
+    },
+    {
+      "slug": "glutamine",
+      "name": "Glutamine",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/glutamine/"
     },
     {
       "slug": "glycerin",
@@ -11932,6 +11942,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ziprasidone/"
+    },
+    {
+      "slug": "ziprasidone-mesylate",
+      "name": "Ziprasidone Mesylate",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ziprasidone-mesylate/"
     },
     {
       "slug": "zolmitriptan",

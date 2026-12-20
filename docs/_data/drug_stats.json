@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-20",
-  "total_drugs": 1196,
+  "total_drugs": 1198,
   "level_counts": {
     "L1": 18,
     "L2": 49,
     "L3": 35,
     "L4": 68,
-    "L5": 983
+    "L5": 985
   },
   "all_drugs": [
     {
@@ -3000,6 +3000,12 @@
     {
       "name": "Glucarpidase",
       "slug": "glucarpidase",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Glutamine",
+      "slug": "glutamine",
       "level": "L5",
       "indication_count": 10
     },
@@ -7164,6 +7170,12 @@
     {
       "name": "Ziprasidone",
       "slug": "ziprasidone",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Ziprasidone Mesylate",
+      "slug": "ziprasidone_mesylate",
       "level": "L5",
       "indication_count": 9
     },

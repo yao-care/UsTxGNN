@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Talc. 10 predicted indications."
 permalink: /news/talc/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Talc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Talc?">
-<strong>Talc</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Talc</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Talc with the latest health 
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>thrombotic disease</li>
 <li>exostosis</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li>rheumatoid arthritis</li>
 <li>bronchitis</li>
 <li>heparin cofactor 2 deficiency</li>
 <li>factor 5 excess with spontaneous thrombosis</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Talc with the latest health 
 <p><a href="{{ '/drugs/talc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
 
@@ -311,16 +311,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGFs
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdWVxaEZDcGQwZUk5cm9xOXNJdEZuUnNQejZmRVg1MVNaZEFSRTU1bUxTSE02azVFQUpqdENQLVBMUEJhYmF0Vm82cVBmN2IyclZCRDdtMnltLWplVjBZN3p3RVFUa1hFcmRBeXNpYw?oc=5)
-
----
-
-### [Why your joints may act up in the winter — and what can help - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGlSUEZzRTc1TTc3ZmF5NDVZb0tNTlE4QWd3a2pvVGhJaDYtblZwM1lkT1ZtdUtfV25SUk10Ri1HQ05wblpkTlVGMXBTajAtM09NbG1LYmVXd21pTUt2QWY3enJqNVZFeVl4SnJOZU5rRVpQM1BNWVZZcXotRS1TVVliV3ZkVkUyQU1NUDB6N2ZqeFRsTk1fNWdiVGZCR0Yw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGlSUEZzRTc1TTc3ZmF5NDVZb0tNTlE4QWd3a2pvVGhJaDYtblZwM1lkT1ZtdUtfV25SUk10Ri1HQ05wblpkTlVGMXBTajAtM09NbG1LYmVXd21pTUt2QWY3enJqNVZFeVl4SnJOZU5rRVpQM1BNWVZZcXotRS1TVVliV3ZkVkUyQU1NUDB6N2ZqeFRsTk1fNWdiVGZCR0Yw?oc=5)
 
 ---
 

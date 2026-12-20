@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Levocarnitine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
 <li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li>rheumatoid arthritis</li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
+
+2026-12-19 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
+
+---
+
+### [GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+---
 
 ### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
 
@@ -371,16 +391,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGFs
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdWVxaEZDcGQwZUk5cm9xOXNJdEZuUnNQejZmRVg1MVNaZEFSRTU1bUxTSE02azVFQUpqdENQLVBMUEJhYmF0Vm82cVBmN2IyclZCRDdtMnltLWplVjBZN3p3RVFUa1hFcmRBeXNpYw?oc=5)
-
----
-
-### [Why your joints may act up in the winter — and what can help - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGlSUEZzRTc1TTc3ZmF5NDVZb0tNTlE4QWd3a2pvVGhJaDYtblZwM1lkT1ZtdUtfV25SUk10Ri1HQ05wblpkTlVGMXBTajAtM09NbG1LYmVXd21pTUt2QWY3enJqNVZFeVl4SnJOZU5rRVpQM1BNWVZZcXotRS1TVVliV3ZkVkUyQU1NUDB6N2ZqeFRsTk1fNWdiVGZCR0Yw?oc=5)
-
-2026-11-19 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGlSUEZzRTc1TTc3ZmF5NDVZb0tNTlE4QWd3a2pvVGhJaDYtblZwM1lkT1ZtdUtfV25SUk10Ri1HQ05wblpkTlVGMXBTajAtM09NbG1LYmVXd21pTUt2QWY3enJqNVZFeVl4SnJOZU5rRVpQM1BNWVZZcXotRS1TVVliV3ZkVkUyQU1NUDB6N2ZqeFRsTk1fNWdiVGZCR0Yw?oc=5)
 
 ---
 

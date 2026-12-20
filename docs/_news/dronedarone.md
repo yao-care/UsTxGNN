@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [The Common Heart Condition Cardiologists Say Raises Stroke Risk - Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDRhdktXSGx4c3gzbm94QWJzcEQ3V2lOTFEwa3ROUGhBLW5ERGFDOHNJcG1uQzBDaGFoZk9wZlloZTFGWXBUTDlQa25hV2tOd1hVMV9vVm1sWDc5bXJtd3lncFlocEszRXlyeThxR0hpZENUVldKay1zWUxEWUluZ1RuSDZHelpQQWZEc2xLR24?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDRhdktXSGx4c3gzbm94QWJzcEQ3V2lOTFEwa3ROUGhBLW5ERGFDOHNJcG1uQzBDaGFoZk9wZlloZTFGWXBUTDlQa25hV2tOd1hVMV9vVm1sWDc5bXJtd3lncFlocEszRXlyeThxR0hpZENUVldKay1zWUxEWUluZ1RuSDZHelpQQWZEc2xLR24?oc=5)
+
+---
+
+### [American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care - PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5)
+
+---
+
 ### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">stroke</span>
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+---
+
+### [Five Routine Markers Discriminated Incident Stroke in a Chinese Cohort](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2tsckw4YkRFVVBSS1o0S1NFcWRVTF92ai1KM2RoTHUxczY3V2RmcllvRUxWSjd1TXkxZE9pTFBmMHRyX2p4RlVKOGljNHFvMThocE5LcU04WEtmNzhkdVdIeTQwbmRfNXdpV0FJYkYtdTdzMl9CaEttbzVHWkZ6cVVIQS1oUVkxWkQtVUcydTNnbmxMTVBHV2Jxbw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTF3NXhfM2pHaXcxa3BtcTFGanhRNkl5WVJmTlplSUZtejF6SG5xRnFLd05BSTJwMUFZZVVHdWdWeXpBYm5VTndQVEJRZ3BiR3VHWXNWSVM4QlZDQXhRQWIzU0tTUExrRmlXdm91a0lhNTBPRXNwRS15WG5JSWV3ak1MczNvSjMxUDJVRnoxMEgtcVRFenZwWFlMbEZ1d3M?oc=5)
-
----
-
-### [ChatGPT saves man after spotting stroke symptoms during conversation about his computer](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zM3NyOEFMaFlpNkViTERLUkdZeFpHRWtlNWZob0ZyYWhxdHZaN2l3c0RpRTU0LUhackRVREduQTJVQmlzU1F6dGsyelRaN2NHRXQ3STNNSEZncm5vUmlWZ1U4ODBmWXJFVHc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zM3NyOEFMaFlpNkViTERLUkdZeFpHRWtlNWZob0ZyYWhxdHZaN2l3c0RpRTU0LUhackRVREduQTJVQmlzU1F6dGsyelRaN2NHRXQ3STNNSEZncm5vUmlWZ1U4ODBmWXJFVHc?oc=5)
-
----
-
-### [Climate Change Cuts Cold-Related Heart and Stroke Cases as Rainy-Day Falls and Enteritis Rise](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWMEo2YThSY25FR04yZ0xHSlB4ajA3YXpDRy1ha2RTeXRhMWtzak9MWHdZUG5OMkFhdFJ3V3ltcjJZNWgyVXVOenpiNE9YUHJoTVlyWHZ0ajk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWMEo2YThSY25FR04yZ0xHSlB4ajA3YXpDRy1ha2RTeXRhMWtzak9MWHdZUG5OMkFhdFJ3V3ltcjJZNWgyVXVOenpiNE9YUHJoTVlyWHZ0ajk?oc=5)
-
----
-
-### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 
 ---
 

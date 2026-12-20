@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Paclitaxel News
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 
 ### [(Relacorilant) Plus Nab-Paclitaxel for Patients with Platinum-Resistant Ovarian Cancer - Business Wire](https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2dIZGpxUkU3cWs2TUtYUmlfWGhjd1NDZThheFZTQlJMSkFaT2lrTHUzM05SOFlwVjAyS3lPd3RUb2Nrci00ekFXMWl1eW5zRjl3UEdTV05kTEZLRDRtRFVscmlWNUhxSl9TUzBLaDNqbEk5SXFCamN1aHNFOTJnbXRmZ1ZpQWtsQy1vakxvZGptNUtPSnhYOWRDblZTUzk0S2FtWUgzX1hIZHMxZGd2SXNGS3hFZ2ZUd0FXeC0zbGxPR0lRcEwwV2FtVU1TcVVTMWJXMWM4cmFLWmUzVFFGZF9POWY2Skkybmc3RDQzZHNTVUdQcnNHSnZtXzRUTDNmUGpEQUxQUmRpRmtScHNha3FoM3lyRGs?oc=5)
 
-2026-12-07 <span class="news-drug-tag">Paclitaxel</span> <span class="news-drug-tag">Platinum</span> <span class="news-indication-tag">cancer</span>
+2026-12-07 <span class="news-drug-tag">Paclitaxel</span> <span class="news-drug-tag">Platinum</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
 
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 
@@ -48,7 +48,7 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2d
 
 ### [European Commission Approves Corcept’s Lifyorli® (Relacorilant) Plus Nab-Paclitaxel for Patients with Platinum-Resistant Ovarian Cancer - Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
 
-2026-12-07 <span class="news-drug-tag">Paclitaxel</span> <span class="news-drug-tag">Platinum</span> <span class="news-indication-tag">cancer</span>
+2026-12-07 <span class="news-drug-tag">Paclitaxel</span> <span class="news-drug-tag">Platinum</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
 
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 

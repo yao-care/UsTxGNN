@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Nerve Fresh Review 2027 Does It Really Relieve Nerve Pain.png - The Arab Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclNaa1Q4OVEwOXZ3WDVMX3lmSF9kLW9ScFVGdXBaMjU3bWdGTGVDclowSlJCWmVTeV9lTGw3R19GZ3hEMklhaENoR2NERC1MZzhLRUFwQ05PWFRkODVvSmlIVlNxSEYzSmdPaFFTQ2JXcVJRSE1xcHB0encyS0FVQnRBX1ZxNXJvbGVER0hNM2FwVFk0VW9ld0RjNVlkb2YyVDdVRF9yUVhLR2dMZHg3bEh6VWZyT2drZk91QTUwaTJ6OTRHbk9FcEM0eUptVzRzdFZFQk1ZUQ?oc=5)
 
@@ -59,6 +59,16 @@ Source: [The Arab Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQ
 <span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWdvNVUwVzRIZXl1Y2lZRl9hTU83eHJ5VGJyZGZzZzBfdThCeEZueXJIQ0d2dmVsN3pVR0lWZEJjR2NFZklkVlNVa01vajQ3a01BR005Z1AxWDBBSGxlMHN0VEtRRXFFdktDVC13TEpYSmk4WjJyVmlFSTFHLV9Yb1FzUnZLTXBmaEdNUU9pRFNLY1NpaGc?oc=5)
+
+---
+
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
 
 ---
 

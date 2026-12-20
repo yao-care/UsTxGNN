@@ -3,9 +3,9 @@ layout: default
 title: "pre-eclampsia (preeclampsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pre-eclampsia (preeclampsia). 9 articles, 2 related drugs."
+description: "Health news about pre-eclampsia (preeclampsia). 9 articles, 3 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # pre-eclampsia (preeclampsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about pre-eclampsia (preeclampsia)?">
-<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

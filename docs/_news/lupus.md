@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "lupus News"
+title: "autoimmune disease (lupus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lupus. 11 articles, 2 related drugs."
+description: "Health news about autoimmune disease (lupus). 12 articles, 2 related drugs."
 permalink: /news/lupus/
 last_modified_at: 2026-12-19
 ---
 
-# lupus News
+# autoimmune disease (lupus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about lupus?">
-<strong>lupus</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about autoimmune disease (lupus)?">
+<strong>autoimmune disease (lupus)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “lupus” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “autoimmune disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “lupus” and lists the
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [She noticed a red spot on her thigh. Then came agonizing pain. It took months to learn why. - CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)
+
+2026-12-19
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)
+
+---
 
 ### [Persistent flank pain led to a 14-year-old girl being diagnosed with a dangerous lupus complication.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
 

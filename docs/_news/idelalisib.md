@@ -70,6 +70,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU0TGZ4W
 
 ---
 
+### [There's One Simple Strategy to Lower Alcohol Intake, Scientists Say, And It Works](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGZ3U0NMMjYzZi1UaXV6OWdCSERyYzFqanZRNy1yVjZwRGM5Q05Mc3NDVFZJZWR1UUZXNi10NzBZNUQ4WW84RzZMZGtzOFBHUkhTTEh6RWgwX2xDYzU2LXVZTTM5M1Q3cTlfTnJBN0tyTnVaYXlUS2pXNmVWQUxEUWtuTEI4MHB5YWRFRFdXakhRaVdMR3dwYUNENldHblBBOE9CZ3FwOXZFRHM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGZ3U0NMMjYzZi1UaXV6OWdCSERyYzFqanZRNy1yVjZwRGM5Q05Mc3NDVFZJZWR1UUZXNi10NzBZNUQ4WW84RzZMZGtzOFBHUkhTTEh6RWgwX2xDYzU2LXVZTTM5M1Q3cTlfTnJBN0tyTnVaYXlUS2pXNmVWQUxEUWtuTEI4MHB5YWRFRFdXakhRaVdMR3dwYUNENldHblBBOE9CZ3FwOXZFRHM?oc=5)
+
+---
+
 ### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -157,6 +167,16 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalB
 <span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHYtWmhyV2tqeGprbkJIenJab0RETW5hcXg0Y1RzMWRoeUZ2NGxUVnRIc1o4aGh2ZjJnNkUzSXJwVGQ3a0k2U1dMSG51N1VBSU8yMVp2QUFuU0pWUTVsNDFRLVNpbDVTemxFbk05d0prclVjc1I0QXRmU203Tm80M2xtenRidlROOUJ4ZVh0SFU0YlZzNzU5Z0NhTHdzTk0?oc=5)
+
+---
+
+### [Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening - Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnhRVDRqVC0wUTBJOUIwV01fcmdqT2tsdHVJN01ZNmpTYThlWnF1QzNkX1lEYTlORVJZdWRsdXdaN2VoblA3WnhXX2tSSnlvc0VQVmJ0bFpMald3Ym9hcFJoMW05RGtuY2tkcmFtRmZIM0xiLWp4eU1TR1Z6YzhKclJkd2ZMbVZNWm5V?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnhRVDRqVC0wUTBJOUIwV01fcmdqT2tsdHVJN01ZNmpTYThlWnF1QzNkX1lEYTlORVJZdWRsdXdaN2VoblA3WnhXX2tSSnlvc0VQVmJ0bFpMald3Ym9hcFJoMW05RGtuY2tkcmFtRmZIM0xiLWp4eU1TR1Z6YzhKclJkd2ZMbVZNWm5V?oc=5)
 
 ---
 
@@ -307,6 +327,16 @@ Source: [Tyla](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0dmMTlwb3Vp
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDlDaVgwVVl2NjRsQkxfU2FtUjk0c1dpMDUwVzNOX2cxWXBnZzU1M1RUTVB0azZTYlY3b3dDSzJvY213Y2h2VGJWdWIwOV9MMHdMdnk2OGVMUmpOcWJHcm5seFB0OWZMXzJOaEhCRDZSY2Z2ek1pSWdXWnFFeFI4SzBualNDNnZPdXNCcGgwMU9BOFR3VnZJS1pqcU5ZNzdwSkNPVmdIVQ?oc=5)
+
+---
+
+### [A chest lump present for 70 years began growing—and scans found an early thymus cancer nearby - Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG1pc1NIblcwc0hDX05Rci04RXBNald4Wm50R0pDMkEyQzlpb2tHUUpwWE5xUGJTQVVNbFV6SzhwSFE3ajhkU2MwNnBqRFY0cVpkbnlkT05ENjE1YWJnelphWURrbHJUZTJ3Vlp2Mk8wY0ZQLW5oZExpWHFFcGdOcU1YTXJFTEZGS3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG1pc1NIblcwc0hDX05Rci04RXBNald4Wm50R0pDMkEyQzlpb2tHUUpwWE5xUGJTQVVNbFV6SzhwSFE3ajhkU2MwNnBqRFY0cVpkbnlkT05ENjE1YWJnelphWURrbHJUZTJ3Vlp2Mk8wY0ZQLW5oZExpWHFFcGdOcU1YTXJFTEZGS3c?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5) · [Kalkine](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQczh4UGZTVjZvRnNISm5UOGphM2RkLWpKRmxUR2lSRmFKTXlwNzFydjJNaHhXS0RQQktXLUZ2aGdpS0RvaXNuSGp2bWhKTTVLbnR2OG5hTGJqRHEwTWFTRkM0VUNDMlcwTHotTnNBWExSUUpudVc5Mzc1WHk0ejhpMkJjMXA2dWt3MmtBVG5WUVdST1M1S2xUbDFSLXJMVExKMTNFXzQwRmhpSTdha01jdUwtbmNqdVdEcGYybDNRNGxXN3JCbGpoVnZRbGs5b2NxanBwMTNBbXlLMEhjdkdyeXN3NkVjNDdtQmx5YTdnX3R0bUNDSk5TcXAxZ3FoNXRiMVBVREc4bTRfcGFPVFF0VVdEc2RsLUFYTjYwUlNzUk5FWHRnWER4cTZQYVVJcV93el9xZzJCNXZOc3JVcEg4M1dJc2NDZUlVWUpfN0FDU3BwWVZOQ0paZmJBem92b0ZUdlh0ekQ5NjU?oc=5)
-
----
-
-### [IASLC Appoints Tom John, MBBS, PhD, FRACP, as Editor-in-Chief of the Journal of Thoracic Oncology - The ASCO Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDkzQS1KellhZDljQndQbnlKdHhteXNyTjAxcVBVWFo0UXZ2WFdHcU5aT216eWpUaDJsNFVCZnpfOVhGMlQ4SFBXbEw3TERTLThXUFRLeTUxRFI5N3BDTXlfeXh6SUhHMWY2WnAyUEFhS2Y0OWhJUWpHcHRTOHZvNXhzVlcwUE5BU3B0RC1UeFRUNGM2ejNzWFdLclFyNW9NU2Z6ZlFTTFJWN004RVcxZW5uNFowcmRzWGJKR0lBTGdRTEpZ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDkzQS1KellhZDljQndQbnlKdHhteXNyTjAxcVBVWFo0UXZ2WFdHcU5aT216eWpUaDJsNFVCZnpfOVhGMlQ4SFBXbEw3TERTLThXUFRLeTUxRFI5N3BDTXlfeXh6SUhHMWY2WnAyUEFhS2Y0OWhJUWpHcHRTOHZvNXhzVlcwUE5BU3B0RC1UeFRUNGM2ejNzWFdLclFyNW9NU2Z6ZlFTTFJWN004RVcxZW5uNFowcmRzWGJKR0lBTGdRTEpZ?oc=5)
-
----
-
-### [Khloé Kardashian's Good American Vows to Appeal $9Million Verdict After Employee Claimed She Was Fired for Asking to Work From Home During Cancer Treatment](https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2l3bWR6OFFEMlN0MnVMRWFaSTdxY2c5SGhHUzJHdkVJQzBYWlUxNC1IOUhvbDB4NXVwUkNXbndXTVQtcjA0cmtVMTRBZXpnZnRaUkxjODIxbUhVSUtpa3dfdUVEMzhKYngyRFlvMy1oY1lHYVlrbUZ2QlptVF9CR25YVVh1QQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2l3bWR6OFFEMlN0MnVMRWFaSTdxY2c5SGhHUzJHdkVJQzBYWlUxNC1IOUhvbDB4NXVwUkNXbndXTVQtcjA0cmtVMTRBZXpnZnRaUkxjODIxbUhVSUtpa3dfdUVEMzhKYngyRFlvMy1oY1lHYVlrbUZ2QlptVF9CR25YVVh1QQ?oc=5)
-
----
-
-### [Intismeran plus pembrolizumab meets interim efficacy threshold in high-risk muscle-invasive urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
 
 ---
 

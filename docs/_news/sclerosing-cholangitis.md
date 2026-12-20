@@ -3,9 +3,9 @@ layout: default
 title: "sclerosing cholangitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sclerosing cholangitis. 1 articles, 14 related drugs."
+description: "Health news about sclerosing cholangitis. 1 articles, 15 related drugs."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # sclerosing cholangitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about sclerosing cholangitis?">
-<strong>sclerosing cholangitis</strong> currently has <strong>1 news articles</strong> and 14 related drugs.
+<strong>sclerosing cholangitis</strong> currently has <strong>1 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">

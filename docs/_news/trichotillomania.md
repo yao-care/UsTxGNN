@@ -3,9 +3,9 @@ layout: default
 title: "trichotillomania News"
 parent: Health News
 nav_exclude: true
-description: "Health news about trichotillomania. 1 articles, 29 related drugs."
+description: "Health news about trichotillomania. 1 articles, 31 related drugs."
 permalink: /news/trichotillomania/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # trichotillomania News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about trichotillomania?">
-<strong>trichotillomania</strong> currently has <strong>1 news articles</strong> and 29 related drugs.
+<strong>trichotillomania</strong> currently has <strong>1 news articles</strong> and 31 related drugs.
 </p>
 
 <div class="key-takeaway">

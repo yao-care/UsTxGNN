@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Prasterone?">
-<strong>Prasterone</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Prasterone</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prasterone with the latest h
 <p><a href="{{ '/drugs/prasterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [She noticed a red spot on her thigh. Then came agonizing pain. It took months to learn why. - CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">autoimmune disease</span>
+
+<span class="news-basis">Link: “autoimmune disease” → original (approved) indication</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)
+
+---
 
 ### [Persistent flank pain led to a 14-year-old girl being diagnosed with a dangerous lupus complication.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWk5PNDdlV0FfX2hDYzFsWkdSa2w4MVBUYldiLW5Ld1NKaW85ci0yYTBZS0lBa0hFeTZzaWhBWmUyMnFkQlVWVEpzNER1bE1wc3U3TFF2Q0VEcHI5ckxwVFZPWDB0bEI0TE0wVWVoTDRHSlVQUm41VVAxdk9ldWxkTUpiTVZLaGxQNFQ0ZVl1cW1majdnb3FOUnZVT3p5YjQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Penciclovir. 1 predicted indications."
 permalink: /news/penciclovir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Penciclovir News
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Penciclovir with the latest 
 
 ### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
 
-2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bile duct cancer</span> <span class="news-indication-tag">liver fluke</span>
+2026-12-11 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span> <span class="news-indication-tag">bile duct cancer</span>
 
 <span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
 

@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary hypertension News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary hypertension. 12 articles, 19 related drugs."
+description: "Health news about pulmonary hypertension. 12 articles, 21 related drugs."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # pulmonary hypertension News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary hypertension?">
-<strong>pulmonary hypertension</strong> currently has <strong>12 news articles</strong> and 19 related drugs.
+<strong>pulmonary hypertension</strong> currently has <strong>12 news articles</strong> and 21 related drugs.
 </p>
 
 <div class="key-takeaway">

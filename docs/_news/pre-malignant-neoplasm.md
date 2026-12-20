@@ -3,9 +3,9 @@ layout: default
 title: "precancerous growth (pre-malignant neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about precancerous growth (pre-malignant neoplasm). 1 articles, 3 related drugs."
+description: "Health news about precancerous growth (pre-malignant neoplasm). 1 articles, 4 related drugs."
 permalink: /news/pre-malignant-neoplasm/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
 # precancerous growth (pre-malignant neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about precancerous growth (pre-malignant neoplasm)?">
-<strong>precancerous growth (pre-malignant neoplasm)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>precancerous growth (pre-malignant neoplasm)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

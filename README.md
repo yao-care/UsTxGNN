@@ -19,7 +19,7 @@ Drug repurposing predictions for United States FDA-approved drugs using the TxGN
 
 | Item | Count |
 |------|------|
-| **Drug Reports** | 1,025 |
+| **Drug Reports** | 1,196 |
 | **Total Predictions** | 3,749,899 |
 | **Unique Drugs** | 1,666 |
 | **Unique Indications** | 17,041 |

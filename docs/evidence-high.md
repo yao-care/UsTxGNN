@@ -3,7 +3,7 @@ layout: default
 title: High Evidence (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "55 medicines at evidence level L1–L2 on this site (United States), e.g. Bendamustine, Bromfenac, Bupropion, with the main predicted new indication, local FDA applications (NDA/ANDA/BLA) and review-log entries for each."
+description: "67 medicines at evidence level L1–L2 on this site (United States), e.g. Bendamustine, Bromfenac, Bupropion, with the main predicted new indication, local FDA applications (NDA/ANDA/BLA) and review-log entries for each."
 ---
 
 # High Evidence (L1-L2)

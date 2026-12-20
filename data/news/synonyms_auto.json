@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "synonyms": {
     "2-hydroxyethyl methacrylate sensitization": {
       "terms": [
@@ -66,6 +66,18 @@
       "sources": {
         "acne keloidalis nuchae": "llm",
         "razor bumps on the neck": "llm"
+      }
+    },
+    "actinic cheilitis": {
+      "terms": [
+        "farmer's lip",
+        "sailor's lip",
+        "solar cheilitis"
+      ],
+      "sources": {
+        "farmer's lip": "llm",
+        "sailor's lip": "llm",
+        "solar cheilitis": "llm"
       }
     },
     "acute hemorrhagic conjunctivitis": {
@@ -198,6 +210,18 @@
       ],
       "sources": {
         "narrow-angle glaucoma": "llm"
+      }
+    },
+    "angular cheilitis": {
+      "terms": [
+        "cracked corners of the mouth",
+        "perleche",
+        "angular stomatitis"
+      ],
+      "sources": {
+        "cracked corners of the mouth": "llm",
+        "perleche": "llm",
+        "angular stomatitis": "llm"
       }
     },
     "anogenital human papillomavirus infection": {
@@ -1034,6 +1058,24 @@
         "cytomegalovirus": "llm"
       }
     },
+    "dental pulp calcification": {
+      "terms": [
+        "pulp stones",
+        "calcified root canal"
+      ],
+      "sources": {
+        "pulp stones": "llm",
+        "calcified root canal": "llm"
+      }
+    },
+    "dentin dysplasia": {
+      "terms": [
+        "rootless teeth"
+      ],
+      "sources": {
+        "rootless teeth": "llm"
+      }
+    },
     "dermatitis, atopic": {
       "terms": [
         "atopic eczema"
@@ -1448,6 +1490,14 @@
         "genital TB": "llm"
       }
     },
+    "fetal akinesia deformation sequence": {
+      "terms": [
+        "Pena-Shokeir syndrome"
+      ],
+      "sources": {
+        "Pena-Shokeir syndrome": "llm"
+      }
+    },
     "fetal erythroblastosis": {
       "terms": [
         "haemolytic disease of the newborn",
@@ -1820,6 +1870,14 @@
       "sources": {
         "Kaposi sarcoma": "llm",
         "Kaposi's sarcoma": "llm"
+      }
+    },
+    "hyperphenylalaninemia due to tetrahydrobiopterin deficiency": {
+      "terms": [
+        "BH4 deficiency"
+      ],
+      "sources": {
+        "BH4 deficiency": "llm"
       }
     },
     "hypertensive disorder": {
@@ -2350,6 +2408,14 @@
       "sources": {
         "methaemoglobinaemia": "llm",
         "blue baby syndrome": "llm"
+      }
+    },
+    "mevalonic aciduria": {
+      "terms": [
+        "mevalonate kinase deficiency"
+      ],
+      "sources": {
+        "mevalonate kinase deficiency": "llm"
       }
     },
     "middle ear cholesterol granuloma": {
@@ -3696,6 +3762,38 @@
         "spinal cord tumor": "llm"
       }
     },
+    "spinocerebellar degeneration with slow eye movements": {
+      "terms": [
+        "spinocerebellar ataxia type 2",
+        "SCA2"
+      ],
+      "sources": {
+        "spinocerebellar ataxia type 2": "llm",
+        "SCA2": "llm"
+      }
+    },
+    "squamous cell carcinoma": {
+      "terms": [
+        "squamous cell cancer",
+        "squamous cell skin cancer"
+      ],
+      "sources": {
+        "squamous cell cancer": "llm",
+        "squamous cell skin cancer": "llm"
+      }
+    },
+    "squamous cell lung carcinoma": {
+      "terms": [
+        "squamous cell lung cancer",
+        "squamous cell carcinoma of the lung",
+        "squamous lung cancer"
+      ],
+      "sources": {
+        "squamous cell lung cancer": "llm",
+        "squamous cell carcinoma of the lung": "llm",
+        "squamous lung cancer": "llm"
+      }
+    },
     "staphylococcal scalded skin syndrome": {
       "terms": [
         "scalded skin syndrome",
@@ -3782,6 +3880,16 @@
       ],
       "sources": {
         "tendonitis": "llm"
+      }
+    },
+    "testicular germ cell tumor": {
+      "terms": [
+        "testicular germ cell cancer",
+        "germ cell tumor of the testicle"
+      ],
+      "sources": {
+        "testicular germ cell cancer": "llm",
+        "germ cell tumor of the testicle": "llm"
       }
     },
     "thiamine-responsive dysfunction syndrome": {
@@ -4136,6 +4244,9 @@
     }
   },
   "rejected": {
+    "actinic cheilitis": {
+      "actinic cheilitis": "跟英文標準名相同（已是比對鍵）"
+    },
     "acute contagious conjunctivitis": {
       "pink eye": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'conjunctivitis']）"
     },
@@ -4175,6 +4286,9 @@
     "angle-closure glaucoma": {
       "angle-closure glaucoma": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['angle-closure glaucoma', 'closed-angle glaucoma']）",
       "acute glaucoma": "同一個詞指到 2 個預測病名（['angle-closure glaucoma', 'closed-angle glaucoma']）"
+    },
+    "angular cheilitis": {
+      "angular cheilitis": "跟英文標準名相同（已是比對鍵）"
     },
     "ankylosing spondylitis": {
       "ankylosing spondylitis": "跟英文標準名相同（已是比對鍵）"
@@ -4357,6 +4471,9 @@
     },
     "cytomegalovirus infection": {
       "CMV": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "dentinogenesis imperfecta": {
+      "dentinogenesis imperfecta": "跟英文標準名相同（已是比對鍵）"
     },
     "dependent personality disorder": {
       "dependent personality disorder": "跟英文標準名相同（已是比對鍵）"
@@ -4625,6 +4742,9 @@
       "narcissistic personality disorder": "跟英文標準名相同（已是比對鍵）",
       "NPD": "長度不在 4～60 字或超過 6 個詞"
     },
+    "narcolepsy": {
+      "narcolepsy": "跟英文標準名相同（已是比對鍵）"
+    },
     "non-suppurative otitis media": {
       "glue ear": "同一個詞指到 2 個預測病名（['chronic otitis media', 'non-suppurative otitis media']）"
     },
@@ -4765,6 +4885,12 @@
     },
     "small cell lung carcinoma": {
       "small cell lung cancer": "人工同義詞表已把這個詞給「lung cancer」"
+    },
+    "squamous cell carcinoma": {
+      "squamous cell carcinoma": "跟英文標準名相同（已是比對鍵）"
+    },
+    "testicular germ cell tumor": {
+      "testicular germ cell tumor": "跟英文標準名相同（已是比對鍵）"
     },
     "thrombocytopenia due to immune destruction": {
       "ITP": "長度不在 4～60 字或超過 6 個詞；同一個詞指到 3 個預測病名（['autoimmune thrombocytopenic', 'thrombocytopenia due to immune destruction', 'thrombocytopenic purpura']）",
@@ -6072,6 +6198,27 @@
     "pylorospasm": "2026-12-19",
     "sciatic neuropathy": "2026-12-19",
     "urea cycle disorder": "2026-12-19",
-    "uterine carcinosarcoma": "2026-12-19"
+    "uterine carcinosarcoma": "2026-12-19",
+    "acantholytic variant squamous cell breast carcinoma": "2026-12-20",
+    "actinic cheilitis": "2026-12-20",
+    "adenosquamous breast carcinoma": "2026-12-20",
+    "angular cheilitis": "2026-12-20",
+    "childhood testicular choriocarcinoma": "2026-12-20",
+    "childhood testicular mixed germ cell cancer": "2026-12-20",
+    "dental pulp calcification": "2026-12-20",
+    "dentin dysplasia": "2026-12-20",
+    "dentinogenesis imperfecta": "2026-12-20",
+    "ethmoid sinus squamous cell carcinoma": "2026-12-20",
+    "fetal akinesia deformation sequence": "2026-12-20",
+    "hyperphenylalaninemia due to tetrahydrobiopterin deficiency": "2026-12-20",
+    "large cell keratinizing variant squamous cell breast carcinoma": "2026-12-20",
+    "mevalonic aciduria": "2026-12-20",
+    "myasthenia, congenital, refractory to acetylcholinesterase inhibitors": "2026-12-20",
+    "narcolepsy": "2026-12-20",
+    "spinocerebellar degeneration with slow eye movements": "2026-12-20",
+    "squamous cell carcinoma": "2026-12-20",
+    "squamous cell lung carcinoma": "2026-12-20",
+    "teratogenic pierre robin syndrome": "2026-12-20",
+    "testicular germ cell tumor": "2026-12-20"
   }
 }

@@ -3,7 +3,7 @@ layout: default
 title: Drug Repurposing Predictions — United States
 nav_order: 1
 description: "UsTxGNN - US FDA Drug Repurposing Predictions using the TxGNN graph neural network"
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 permalink: /
 ---
 

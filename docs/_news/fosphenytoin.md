@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosphenytoin. 7 predicted indications."
 permalink: /news/fosphenytoin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Fosphenytoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Fosphenytoin?">
-<strong>Fosphenytoin</strong> currently has <strong>29 news articles</strong>, with 7 predicted indications.
+<strong>Fosphenytoin</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Fosphenytoin with the latest
 <p><a href="{{ '/drugs/fosphenytoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
 
@@ -128,6 +128,16 @@ Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAyS
 <span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
+
+---
+
+### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
 
 ---
 

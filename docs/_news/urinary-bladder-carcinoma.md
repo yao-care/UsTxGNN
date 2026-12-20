@@ -3,9 +3,9 @@ layout: default
 title: "bladder cancer (urinary bladder carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder cancer (urinary bladder carcinoma). 31 articles, 3 related drugs."
+description: "Health news about bladder cancer (urinary bladder carcinoma). 32 articles, 3 related drugs."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # bladder cancer (urinary bladder carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about bladder cancer (urinary bladder carcinoma)?">
-<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
+<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “bladder cancer” and 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Bladder cancer vaccine being developed after melanoma vaccine results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+2026-12-19
+
+Source: [Newstalk](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+---
 
 ### [Katie S. Murray, DO, recaps bladder cancer highlights from SUO 2026 - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalBfdzZHWnhHSXRaTWtJc0t0UDVhU1h4SDVjYTV1MDF5NmlUTGtTU2h3LWE3aEdSa3lJT2FWbWt3VmpKUUNWcTI2Z2NreEhFU2o3SmxTamM1T0dYbmhVWUhsOWRQNkVMQzRqVTkyS1VuMDNkNXlQVENCeVlYWVkzcGdtTkdreUJTdkgxclllOTNqZXp2OVFuaUFnbjk?oc=5)
 

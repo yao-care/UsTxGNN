@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [An experimental mRNA vaccine cut neuroblastoma tumor size by about 70% in mice—but no child has received it - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+---
+
+### [Reversible Dilated Cardiomyopathy Caused by Neuroblastoma: - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
 
 ---
 

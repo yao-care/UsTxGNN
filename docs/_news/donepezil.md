@@ -82,16 +82,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmg
 
 ---
 
-### [Your voice may reveal how fast your brain and body are aging - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
-
----
-
 ### [Newly designed Alzheimer's drug restores memory and learning in mice](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Alzheimer's</span>
@@ -539,6 +529,16 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFB
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
+
+---
+
+### [Scientists Link Herpes Virus to 44% Higher Risk of Alzheimer’s](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN3pNMmNVcjhEeXl6TThfa3RGc2V4UkZEaDlqcUktTjlKYUNSbWZYWGhXa3h4eVdFZy0wdUJpYUNudWY3LTVPblhEVlhPT1BGckI5UWpiSFQ2ZlR5cUlEQXBiQ2g0Y1AtRkhPZ1cyd2VCSmNWT3poTlhXbUoxbDRkNXNyZUo5c0tYWW9CaVNhdkE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN3pNMmNVcjhEeXl6TThfa3RGc2V4UkZEaDlqcUktTjlKYUNSbWZYWGhXa3h4eVdFZy0wdUJpYUNudWY3LTVPblhEVlhPT1BGckI5UWpiSFQ2ZlR5cUlEQXBiQ2g0Y1AtRkhPZ1cyd2VCSmNWT3poTlhXbUoxbDRkNXNyZUo5c0tYWW9CaVNhdkE?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Bexarotene?">
-<strong>Bexarotene</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
+<strong>Bexarotene</strong> currently has <strong>40 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Bexarotene with the latest h
 <p><a href="{{ '/drugs/bexarotene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (40)
+
+### [BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win, Eyes 2027 FDA Filing](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5)
+
+---
+
+### [What to Know About Breyanzi, a CAR T-Cell Therapy for Large B-Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
+
+---
 
 ### [High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
 
@@ -86,6 +106,26 @@ Source: [thenational.co.za](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 
 ---
 
+### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
+
+---
+
+### [Long-Term CAR T, Chemo-Free Options Reshape Mantle Cell Lymphoma Care - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+---
+
 ### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
@@ -106,6 +146,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Pulmonary and Gastrointestinal Amyloidosis Mimicking Sarcoidosis in a Young Adult With Suspected Mucosa-Associated Lymphoid Tissue (MALT) Lymphoma](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
+
+---
+
 ### [ASH 2026: Lunsumio proposes new standard of care in second-line follicular lymphoma - Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjRhdkNkWjBXWEIwVy1nUE82cFo0c2duZzZ5a2Z1QnFxV2kxUUZCNC01N1d0RmVyNFhjWXFvQ2pUQTItSW83bHBTM3FJVENWU0RUdWdGTnA5VXkwM1RyWmxxaGFyN01rUVNoOG9PZHRSd1lFSjFiZGU2aTNQZmtJWnhKVUxlNUF6WW9tUmtmb2stVzR4STNoLWFKZVppeWtvZFNWeDBHZFgxRGtFU092TWQyZVFrTGU1Y3dWbWpKUUt1ZU5FUWFGNTgtZEF1c0dqNmc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
@@ -123,6 +173,26 @@ Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMi0gFBVV9
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHpDN2h2QVZQY0pPV2lTbkFZaFFRbUtTYWRMUmVtaEt2OHlwVGRFZjNUQnlzMFRrOXprWHVCTzhmVjRjemtVdHkzYm4wd3d5c21qMGJIb0YwWlhGb2Y3YUl2WmNmd0otTmZhakJGaHBucHh2aldNc2loU2Y2X09reldyNmVEZkt2NWFDY05ybVNyVVBKamplelBsNW5STVhORklIbG11LWxWNHdxUFgyQUhSUERyQi1QSmJzS3VxNlFROE80SU9kWnk0WHFaaHhmVkMyN19od1pxWGhsRnJ4SDJycHA?oc=5)
+
+---
+
+### [LV20.19 CAR T-Cell Therapy Yields Long-Term Remissions in Relapsed/Refractory Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+---
+
+### [Genetic Analysis Finds Inverse PM10 Association With Marginal Zone Lymphoma](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGFHWV8tMm1wVExfU0RFbmJHdWpUSkhMT1duYVQ2alBQSWRMb2ttMndoZDB1YzRMQk1wbHFrcnJkbG5xbVRrOW9vVFp3b243bFNxNXRMczl3Zk00Nm1mdDhYbXZjT05VTzNZaTIwaF9TR2VTV25YeDdRcUNDeVA5UVNudy1kWDJ1WEFPa0RIX01lc0lqaTJoNEdsN1pLVHU1TWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGFHWV8tMm1wVExfU0RFbmJHdWpUSkhMT1duYVQ2alBQSWRMb2ttMndoZDB1YzRMQk1wbHFrcnJkbG5xbVRrOW9vVFp3b243bFNxNXRMczl3Zk00Nm1mdDhYbXZjT05VTzNZaTIwaF9TR2VTV25YeDdRcUNDeVA5UVNudy1kWDJ1WEFPa0RIX01lc0lqaTJoNEdsN1pLVHU1TWc?oc=5)
 
 ---
 

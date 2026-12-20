@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dinutuximab. 3 predicted indications."
 permalink: /news/dinutuximab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dinutuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dinutuximab?">
-<strong>Dinutuximab</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
+<strong>Dinutuximab</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Dinutuximab with the latest 
 <p><a href="{{ '/drugs/dinutuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [An experimental mRNA vaccine cut neuroblastoma tumor size by about 70% in mice—but no child has received it - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Dinutuximab with the latest 
 <span class="news-basis">Link: “neuroblastoma” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
+
+---
+
+### [Reversible Dilated Cardiomyopathy Caused by Neuroblastoma: - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → original (approved) indication</span>
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
 
 ---
 

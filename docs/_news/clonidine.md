@@ -264,6 +264,16 @@ Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNH
 
 ---
 
+### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L3)</span>
+
+Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+---
+
 ### [Natural food dyes linked to higher blood pressure risk, study finds - The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
@@ -531,16 +541,6 @@ Source: [STAT](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3Ji
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlmVlRfdFpGbkdpNnRVUERBZ1pxaktwbmZlcE8xUndjblByN3FWb2w4eWpORndqU25ZMHo3Q2xpYnVWbktlWGg2cUJTRlRCTTVScWw4Um1leTFnRFl2VkN2endZb3FyamVNUQ?oc=5)
-
----
-
-### [Palatin's MC4R Expertise Stands Out as KKR and Blackstone Back Rare Obesity (NASDAQ: PTN)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
 
 ---
 

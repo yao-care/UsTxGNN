@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valrubicin. 10 predicted indications."
 permalink: /news/valrubicin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Valrubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Valrubicin?">
-<strong>Valrubicin</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Valrubicin</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Valrubicin with the latest h
 <p><a href="{{ '/drugs/valrubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Bladder cancer vaccine being developed after melanoma vaccine results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Newstalk](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+---
 
 ### [Katie S. Murray, DO, recaps bladder cancer highlights from SUO 2026 - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalBfdzZHWnhHSXRaTWtJc0t0UDVhU1h4SDVjYTV1MDF5NmlUTGtTU2h3LWE3aEdSa3lJT2FWbWt3VmpKUUNWcTI2Z2NreEhFU2o3SmxTamM1T0dYbmhVWUhsOWRQNkVMQzRqVTkyS1VuMDNkNXlQVENCeVlYWVkzcGdtTkdreUJTdkgxclllOTNqZXp2OVFuaUFnbjk?oc=5)
 

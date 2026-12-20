@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,67 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [4 signs a mole could be melanoma — and when to see a doctor - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+---
+
+### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+---
+
+### [Melanoma took her sister and dad. Now Alex is asking for one thing this summer](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+---
+
+### [Bladder cancer vaccine being developed after melanoma vaccine results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Newstalk](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+---
+
+### [MDCE advances melanoma scan beta using AI optimization](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEQydmx0aFVPaUxvTlc5R0RTRk5Wb0V0NkhGeno1R2RLTzlnNTJYWW1KQkFpTm9JQVBIRGNJN0dVZ2IycGxHbFFzbV9nNWs5UGN0aVNkTVdOTk1ocWNvWVB6SklBdHRNbWtEN0RVNUVrUWZ5SjhNTEJ3LW5qNmFLa05HT183Yi1VNVlzckszeVN1aDBmYmJBclRWSUZ4YTJSUzFFREZudE9lUGE3bnY1UUJRRHlBNFdR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEQydmx0aFVPaUxvTlc5R0RTRk5Wb0V0NkhGeno1R2RLTzlnNTJYWW1KQkFpTm9JQVBIRGNJN0dVZ2IycGxHbFFzbV9nNWs5UGN0aVNkTVdOTk1ocWNvWVB6SklBdHRNbWtEN0RVNUVrUWZ5SjhNTEJ3LW5qNmFLa05HT183Yi1VNVlzckszeVN1aDBmYmJBclRWSUZ4YTJSUzFFREZudE9lUGE3bnY1UUJRRHlBNFdR?oc=5)
+
+---
+
+### [Gottlieb Says Merck and Moderna Could Win 2027 Melanoma Vaccine Approval](https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RwbldlTGc2ZUc2WlpsZXRyVnBMeVFYMTFLeUlaUFIxRzhuV3lZNnNld2hTai1tREE5aDd2Tk1LSlhQNTJXMzgtZVJDOVNaV2FqNWszZjlEaUlVY1F3SUFQQWtNSVpGZkFGMHJyOWhVT0xGZXBoUmpBa3NUd0NZY2ZMOHlIMG9GeVRpYXA0UnV5YkZjbFRybEFMdHFUQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RwbldlTGc2ZUc2WlpsZXRyVnBMeVFYMTFLeUlaUFIxRzhuV3lZNnNld2hTai1tREE5aDd2Tk1LSlhQNTJXMzgtZVJDOVNaV2FqNWszZjlEaUlVY1F3SUFQQWtNSVpGZkFGMHJyOWhVT0xGZXBoUmpBa3NUd0NZY2ZMOHlIMG9GeVRpYXA0UnV5YkZjbFRybEFMdHFUQQ?oc=5)
+
+---
 
 ### [Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model - The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
 
@@ -66,6 +126,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5
 <span class="news-basis">Link: “myeloma” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+---
+
+### [Rethinking Smoldering Myeloma: What We Know, What Comes Next - University of Miami](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5)
+
+2026-12-15 <span class="news-indication-tag">myeloma</span> <span class="news-indication-tag">smoldering myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [University of Miami](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5)
 
 ---
 
@@ -466,66 +536,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
-
----
-
-### [Fred Hutch ASH Studies Report Microbiome, CAR-T, and Myeloma Trial Findings](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1JTa21CQTlURGNVRjdTMDNUb3htVnJEZ3ZoT2NEdExPM2lVM2RSLWs5MVZjeDMwZ0pmbnlJV2Y3V2M1OEZRcnozTFZnZmN4SU52bklGQ0UySW1xQWs5UFAxeFNPVk81Yms1aHpMak0zSTZyZUFjOGUyWGZsWXh3NElodFItbzZTWmZDN2VSTzQ4RXpsNDNuLXFnNXV0clE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1JTa21CQTlURGNVRjdTMDNUb3htVnJEZ3ZoT2NEdExPM2lVM2RSLWs5MVZjeDMwZ0pmbnlJV2Y3V2M1OEZRcnozTFZnZmN4SU52bklGQ0UySW1xQWs5UFAxeFNPVk81Yms1aHpMak0zSTZyZUFjOGUyWGZsWXh3NElodFItbzZTWmZDN2VSTzQ4RXpsNDNuLXFnNXV0clE?oc=5)
-
----
-
-### [The future of cancer treatment might be a single shot](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [Vox](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
-
----
-
-### [Beware skin cancer screening apps, doctors warn — can have ‘life-threatening consequences’ - New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnA0N3BEekFId3pRMjQ2R0ZXeUNzVEh1MzZjODkycXlXN2RPQm1ET0IxLTRZOXprTnZOTlpOOThoNkNDWnozQ1dIR3JmWERsZDR0UWVhYm9FRUVITEszUkVqcVZmeEdVSkZrS3NEWXUzSHlSSnp0clNUclBKbTEwQk1paGxGU25DR281OUp5TG1CTUozTDk0LWpTN0lDM2hvcGVR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnA0N3BEekFId3pRMjQ2R0ZXeUNzVEh1MzZjODkycXlXN2RPQm1ET0IxLTRZOXprTnZOTlpOOThoNkNDWnozQ1dIR3JmWERsZDR0UWVhYm9FRUVITEszUkVqcVZmeEdVSkZrS3NEWXUzSHlSSnp0clNUclBKbTEwQk1paGxGU25DR281OUp5TG1CTUozTDk0LWpTN0lDM2hvcGVR?oc=5)
-
----
-
-### [Myeloma Paper of the Day, November 30th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
-
----
-
-### [Scientists ‘reprogramme’ immune system to fight melanoma - The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGtzWVg5LUtZcFBOWjd6bE5XMDNoc2pLanI2blJ1MnlOVm93c21JR1F5SDRZZlk4ODZsaHpzc1IwTWFpdU9GbnhRMkd3ZjlqWWVwclo5M0ZHOThMRTQ3b1ZVa28wZURzWlVOQ1ZZd2lhN2FqdWFNR1ZTbHBZYVEtTHRKaDdrT2dWNlpzT2RqeEx5aUpoQ3Vjak9iQ0VEQ0E?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGtzWVg5LUtZcFBOWjd6bE5XMDNoc2pLanI2blJ1MnlOVm93c21JR1F5SDRZZlk4ODZsaHpzc1IwTWFpdU9GbnhRMkd3ZjlqWWVwclo5M0ZHOThMRTQ3b1ZVa28wZURzWlVOQ1ZZd2lhN2FqdWFNR1ZTbHBZYVEtTHRKaDdrT2dWNlpzT2RqeEx5aUpoQ3Vjak9iQ0VEQ0E?oc=5)
-
----
-
-### [Cancer mRNA Vaccines Are on the Horizon - McGill University](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUk1a0ItLXJaczFETWY3WTAwM3B1RVVlT3hPR25kNnJvSXpPek9NNnZRV01HbzJFQmdMMnJVUGxGR2FoTDZBdHdOM3JXVVdzRGZ2X1dQTXV1bVI3U0swNDk0bGZvQV8zSTdIdGZUdGRkVy05X1k2NHREZ3VsYVA3d3hpQXhnNzVHdTFQQ3N3?oc=5)
-
-2026-11-20 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [McGill University](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUk1a0ItLXJaczFETWY3WTAwM3B1RVVlT3hPR25kNnJvSXpPek9NNnZRV01HbzJFQmdMMnJVUGxGR2FoTDZBdHdOM3JXVVdzRGZ2X1dQTXV1bVI3U0swNDk0bGZvQV8zSTdIdGZUdGRkVy05X1k2NHREZ3VsYVA3d3hpQXhnNzVHdTFQQ3N3?oc=5)
 
 ---
 

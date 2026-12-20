@@ -296,6 +296,16 @@ Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV
 
 ---
 
+### [One Drug Has Been Approved to Be Used on Only One Race. Its Inventor Has Died. - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
+
+---
+
 ### [Pregnancy-related hypertension threatens maternal lives – Dr Boafor - Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">hypertension</span>
@@ -523,16 +533,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOM
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
-
----
-
-### [‘Exciting times’: stem-cell treatments for heart failure show promise](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzbkZRQm1sRk1meDIxQjduenVOUnNHTDh0OTNqNXoyMjlNUkFNWk5UOFpRS3NyTzlRYlkwNnFkOUkxR1lSbkhQR3F1ZXUzRDM4dmNxQ2oxRFdPQ0NmMFdF?oc=5)
-
-2026-12-05 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzbkZRQm1sRk1meDIxQjduenVOUnNHTDh0OTNqNXoyMjlNUkFNWk5UOFpRS3NyTzlRYlkwNnFkOUkxR1lSbkhQR3F1ZXUzRDM4dmNxQ2oxRFdPQ0NmMFdF?oc=5)
 
 ---
 

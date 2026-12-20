@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Two more monkey fever cases reported in Shivamogga, total rises to 10 - Vartha Bharati](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjM5OWM5b296ajRmTUxpSnNBNFU2OWlwbWRvakh2YWVfYlh5WE16Q0s4eXozU2FrX1FUYWR0dmxqOGxkREJYTDhDZS1ncHpDTXBDTUFMX05LX3NMbkxpYnVCMm5yNVR6cmZnSlNOYWxTRm9BVGtfTVhWRm9VS1RpcUs0NXAxQWZaUkNfYmtkd0h0UTR3WTdabE5jM3R3T2dVdEk1ZEdKYXNwZzZqLWRNcDVSVXpaeDN2M2840gHAAUFVX3lxTFBOOEs2ajFLbGkzWXZUMXRsYUxjR05SODlsdGpYRDZOalhUaS0wZHBqUkdLaUpJeFRSdWRzdHFNMlJXNlR3c1k0X3N0U0xQNzFpdnY0bU1XNnVmQld2V210WVhYVHNiRl9USTdhRDdSX3BkU1R6YVViRVBPRUgtZktQbkozdG8zZFV5bUpMSmRYQ3ZIRGt0MjRSUnEwY3hOVWlHT3Nod3ZTS3RLMDdSeHU4WHhmZDlOS3FxR2tnUmFCNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Vartha Bharati](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjM5OWM5b296ajRmTUxpSnNBNFU2OWlwbWRvakh2YWVfYlh5WE16Q0s4eXozU2FrX1FUYWR0dmxqOGxkREJYTDhDZS1ncHpDTXBDTUFMX05LX3NMbkxpYnVCMm5yNVR6cmZnSlNOYWxTRm9BVGtfTVhWRm9VS1RpcUs0NXAxQWZaUkNfYmtkd0h0UTR3WTdabE5jM3R3T2dVdEk1ZEdKYXNwZzZqLWRNcDVSVXpaeDN2M2840gHAAUFVX3lxTFBOOEs2ajFLbGkzWXZUMXRsYUxjR05SODlsdGpYRDZOalhUaS0wZHBqUkdLaUpJeFRSdWRzdHFNMlJXNlR3c1k0X3N0U0xQNzFpdnY0bU1XNnVmQld2V210WVhYVHNiRl9USTdhRDdSX3BkU1R6YVViRVBPRUgtZktQbkozdG8zZFV5bUpMSmRYQ3ZIRGt0MjRSUnEwY3hOVWlHT3Nod3ZTS3RLMDdSeHU4WHhmZDlOS3FxR2tnUmFCNA?oc=5)
+
+---
 
 ### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 30 articles, 2 related drugs."
+description: "Health news about heart failure. 31 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
 
@@ -190,6 +190,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ
 2026-12-16
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTlRsYmVrd3FfcmNoNnhfTmtsSU9tcl9OWl9UZTFnN1laY3hsdEhJZkhxbFZ4WVBfRE1ISDhLQnR4d1hXQjNpWDBQc2RyUUtvV1ZMbW10TmJCWnNEOE1oam45X1p2SzRkNWh0Z09SUXczVmZrV2tJ?oc=5)
+
+---
+
+### [One Drug Has Been Approved to Be Used on Only One Race. Its Inventor Has Died. - The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
+
+2026-12-16
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5)
 
 ---
 

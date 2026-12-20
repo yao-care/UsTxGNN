@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 19 articles, 3 related drugs."
+description: "Health news about melanoma. 25 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,55 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (25)
+
+### [4 signs a mole could be melanoma — and when to see a doctor - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+2026-12-20
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
+
+---
+
+### [How Capsaicin in Red Hot Chili Peppers Triggers Melanoma Skin Cancer Cells to Self-Destruct in Lab Studies](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+2026-12-20
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMiekFVX3lxTE04S0lrM3NQblNwWUZoMkpZRnNOR2VZc080N0EzYzhUQlVKRUMxaHRDQXhBZEcwb1FlOVhRNE03R3d0cDNnZWhEckhiYjdPS20yc2ZaTEhBNGpPVXNMMHV2QkN0bmlBdUdCSV93S0tqdmhkYzJSQmVaNFJn?oc=5)
+
+---
+
+### [Melanoma took her sister and dad. Now Alex is asking for one thing this summer](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+2026-12-19
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMXVBU0x2eWlKYkE4bi1uenBDeHNKaVRQbXY0TVZKVER4LUFqWXZ5d3BnUlcxOEpLdi1lLVUwNlhHY29FVVNrbDU5Z0lmalpwZC1XajJsM005ZG5WUlllaXozWWxQeW5GSWVyTkQ5eEdxRVVGdVN6ZkE1MHBXTk5VS3VRRTh1ckJaT1hQX0JEMWZFNndQMk5CSnJrdWVXWmk4YXJOY2NEUkNabWVFX3pxZGRmMHlaOUVrajNucFdjMkQzXzNvaUFoc1o0cHlRMjhiQ0xn?oc=5)
+
+---
+
+### [Bladder cancer vaccine being developed after melanoma vaccine results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+2026-12-19
+
+Source: [Newstalk](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+---
+
+### [MDCE advances melanoma scan beta using AI optimization](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEQydmx0aFVPaUxvTlc5R0RTRk5Wb0V0NkhGeno1R2RLTzlnNTJYWW1KQkFpTm9JQVBIRGNJN0dVZ2IycGxHbFFzbV9nNWs5UGN0aVNkTVdOTk1ocWNvWVB6SklBdHRNbWtEN0RVNUVrUWZ5SjhNTEJ3LW5qNmFLa05HT183Yi1VNVlzckszeVN1aDBmYmJBclRWSUZ4YTJSUzFFREZudE9lUGE3bnY1UUJRRHlBNFdR?oc=5)
+
+2026-12-19
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEQydmx0aFVPaUxvTlc5R0RTRk5Wb0V0NkhGeno1R2RLTzlnNTJYWW1KQkFpTm9JQVBIRGNJN0dVZ2IycGxHbFFzbV9nNWs5UGN0aVNkTVdOTk1ocWNvWVB6SklBdHRNbWtEN0RVNUVrUWZ5SjhNTEJ3LW5qNmFLa05HT183Yi1VNVlzckszeVN1aDBmYmJBclRWSUZ4YTJSUzFFREZudE9lUGE3bnY1UUJRRHlBNFdR?oc=5)
+
+---
+
+### [Gottlieb Says Merck and Moderna Could Win 2027 Melanoma Vaccine Approval](https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RwbldlTGc2ZUc2WlpsZXRyVnBMeVFYMTFLeUlaUFIxRzhuV3lZNnNld2hTai1tREE5aDd2Tk1LSlhQNTJXMzgtZVJDOVNaV2FqNWszZjlEaUlVY1F3SUFQQWtNSVpGZkFGMHJyOWhVT0xGZXBoUmpBa3NUd0NZY2ZMOHlIMG9GeVRpYXA0UnV5YkZjbFRybEFMdHFUQQ?oc=5)
+
+2026-12-19
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RwbldlTGc2ZUc2WlpsZXRyVnBMeVFYMTFLeUlaUFIxRzhuV3lZNnNld2hTai1tREE5aDd2Tk1LSlhQNTJXMzgtZVJDOVNaV2FqNWszZjlEaUlVY1F3SUFQQWtNSVpGZkFGMHJyOWhVT0xGZXBoUmpBa3NUd0NZY2ZMOHlIMG9GeVRpYXA0UnV5YkZjbFRybEFMdHFUQQ?oc=5)
+
+---
 
 ### [Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model - The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
 

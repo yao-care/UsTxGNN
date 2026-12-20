@@ -3,9 +3,9 @@ layout: default
 title: "Potter syndrome (potter sequence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Potter syndrome (potter sequence). 1 articles, 2 related drugs."
+description: "Health news about Potter syndrome (potter sequence). 1 articles, 3 related drugs."
 permalink: /news/potter-sequence/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-20
 ---
 
 # Potter syndrome (potter sequence) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Potter syndrome (potter sequence)?">
-<strong>Potter syndrome (potter sequence)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>Potter syndrome (potter sequence)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

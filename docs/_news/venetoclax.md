@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Residents concerned as cases of rare cancer emerge in Riverside County](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [KTLA](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
+
+---
 
 ### [California finds cluster of rare childhood bone cancer in Orange county community - The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
 

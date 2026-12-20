@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ecallantide. 5 predicted indications."
 permalink: /news/ecallantide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Ecallantide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ecallantide?">
-<strong>Ecallantide</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Ecallantide</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ecallantide with the latest 
 <p><a href="{{ '/drugs/ecallantide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Pancreatitis Scan Revealed Cysts in 3 Organs and a Rare Fluid-Filled Adrenal Tumor](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVJOenFtdXQwQ1MwYXJvX3BPaWlYTDlqc1FoanhBbDd3ekZyY29ZNHJFa1hHX0E1Mm41aVhjNXBiM19VaWFIbTRtWFdMRmxKai1HR0xMcVJwSnBaYktCd29ad3VJR0RlYUZhcnlidS1CTFNhZWdJak92QmlUUFkyRVk5UzV4OG1XQ0hYLU52RHB4d1BYVEpjOUtHTF9nUndFbG5YcTJhT28wUF8z?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Ecallantide with the latest 
 <span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
 
 Source: [inkl](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVJOenFtdXQwQ1MwYXJvX3BPaWlYTDlqc1FoanhBbDd3ekZyY29ZNHJFa1hHX0E1Mm41aVhjNXBiM19VaWFIbTRtWFdMRmxKai1HR0xMcVJwSnBaYktCd29ad3VJR0RlYUZhcnlidS1CTFNhZWdJak92QmlUUFkyRVk5UzV4OG1XQ0hYLU52RHB4d1BYVEpjOUtHTF9nUndFbG5YcTJhT28wUF8z?oc=5)
+
+---
+
+### [Acute pancreatitis caused by gallstones; additional ovarian cyst discovered in young girl.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
 
 ---
 

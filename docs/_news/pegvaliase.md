@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegvaliase. 3 predicted indications."
 permalink: /news/pegvaliase/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Pegvaliase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Pegvaliase?">
-<strong>Pegvaliase</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Pegvaliase</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Pegvaliase with the latest h
 <p><a href="{{ '/drugs/pegvaliase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
+
+---
+
+### [Nonprofit awards Dr. Renu Kowluru 27th grant for diabetic retinopathy research](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNy1ReDhOYjdXdkc3UnRvZC0tMUl2QXFVQ2g5TFVPZVQwdWprWm56RzJsVGc0bmVHLWU0NVRPTDNkYzk5U2FJRDNISnRIeF9KSkZaaE5OUEhPLTBWM0l4QXRLd1o3M3VFUGZEWEttNTVKUkllQ0p2RHdKTEYza0lFc245S3ZYTGRDenB1dnBNMmxCRm5yaXR4Y3FkbWpUSzRUU0dHZkhCeF9KWE9zemRoNVVUZldKNkFEb19SMFYycU9NeG14V2lWcDdJbUc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Today@Wayne](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNy1ReDhOYjdXdkc3UnRvZC0tMUl2QXFVQ2g5TFVPZVQwdWprWm56RzJsVGc0bmVHLWU0NVRPTDNkYzk5U2FJRDNISnRIeF9KSkZaaE5OUEhPLTBWM0l4QXRLd1o3M3VFUGZEWEttNTVKUkllQ0p2RHdKTEYza0lFc245S3ZYTGRDenB1dnBNMmxCRm5yaXR4Y3FkbWpUSzRUU0dHZkhCeF9KWE9zemRoNVVUZldKNkFEb19SMFYycU9NeG14V2lWcDdJbUc?oc=5)
+
+---
+
+### [Walkathon held in Chennai to raise awareness on diabetic retinopathy - The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
+
+---
 
 ### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
 

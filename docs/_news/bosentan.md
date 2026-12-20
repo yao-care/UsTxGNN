@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Bosentan News
@@ -209,6 +209,16 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication; “pulmonary arterial hypertension” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
+### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
 
 ---
 
@@ -464,7 +474,7 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFS
 
 ### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
 
-2026-12-07 <span class="news-drug-tag">Potassium</span> <span class="news-indication-tag">hypertension</span>
+2026-12-07 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">hypertension</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -529,16 +539,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1o
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
----
-
-### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
 
 ---
 

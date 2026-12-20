@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>44 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>46 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
+
+### [Watery Eyes, Yet Dry Eyes? The Hidden Eye Health Problem That Gets Worse In Winter - Times Now](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → original (approved) indication</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5)
+
+---
 
 ### [Two Blood Indices Were Associated With Aqueous-Deficient Dry Eye](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk9RV3piUDBUWmtFX0dtSHFfOW10U0NKSUNuMS13MS1CVHBuc2p1bVZIN1N0enBpNnBPQWdzUXhFaW1YYTNKaERKUGd4MW9pSU16X0ZPVW40b2Ixdko3bWkyYTE1d3JPQmhjcWZkeXBHRi1uVDU3MGt2bGFaVVRMdVRKLVFfRUtMQ0hwMmFHNHBXeWc?oc=5)
 
@@ -81,6 +91,16 @@ Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxO
 
 ---
 
+### [Dry Eyes-Ac News: Latest Dry Eyes-Ac News and Updates at News18](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZVnJmZTF4R2JnOTk2eGNoeF9NNHVnWHNzb2pIZDRxM0swR0VfSXdaWlZZWHY1emlzTW5iWDdGVUZ6aFVYM01BYkx2Z1k2aHFqVFpCYg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → original (approved) indication</span>
+
+Source: [News18](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZVnJmZTF4R2JnOTk2eGNoeF9NNHVnWHNzb2pIZDRxM0swR0VfSXdaWlZZWHY1emlzTW5iWDdGVUZ6aFVYM01BYkx2Z1k2aHFqVFpCYg?oc=5)
+
+---
+
 ### [Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
@@ -108,6 +128,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0Q
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
+
+---
+
+### [OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5)
 
 ---
 
@@ -468,16 +498,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkF1
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGFsNENlcU52N19fVkx3VzBURktmdXlXQXg3b1pqdEFwTnA0MGMtcV9HeXJSQVhjRC02Rkp5N0RSZnFpUlExajFoWVlXdTE0czZkYUR0X2FyNXR4STdfRUZQcXEwc3Y0TkR0THRCc2V2VVM3bkJzTUhRd3pqS2hJcTJzZDk4NHdVOUdVamVxLWJZS2E2a2w0c1pPazUybE1wVlpzTDJLbmRzbURtUVNYbEhzZUtFQU5sS19oMDZRN3doa2RwdXc?oc=5)
-
----
-
-### [Powerful new weight-loss drug helps patients cut knee pain in half](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdWVxaEZDcGQwZUk5cm9xOXNJdEZuUnNQejZmRVg1MVNaZEFSRTU1bUxTSE02azVFQUpqdENQLVBMUEJhYmF0Vm82cVBmN2IyclZCRDdtMnltLWplVjBZN3p3RVFUa1hFcmRBeXNpYw?oc=5)
-
-2026-11-20 <span class="news-indication-tag">osteoarthritis</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdWVxaEZDcGQwZUk5cm9xOXNJdEZuUnNQejZmRVg1MVNaZEFSRTU1bUxTSE02azVFQUpqdENQLVBMUEJhYmF0Vm82cVBmN2IyclZCRDdtMnltLWplVjBZN3p3RVFUa1hFcmRBeXNpYw?oc=5)
 
 ---
 

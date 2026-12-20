@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
 
 ### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
 
@@ -101,6 +101,26 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPalR
 <span class="news-basis">Link: “optic neuritis” → predicted indication “isolated optic neuritis” (L5)</span>
 
 Source: [NYOOOZ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0JSOFBCWDZuLU5RLUFReGxGUHV5eXE1VVhmaUtlZkJuSTNjRzZtZ1IwNDVuVEZYMjBjcWFQS0w1SE8tQl9BdlNBelVnV3JMWjBKSmYzZHN1QmZMS0wwNmxHcVBEYTc4Z3ZTQ3h0X2JQR09mSlE0amhuZXpPd3M3SHFjYm1yV2RHUjlXN1dPemE2YzNXVm1xRXpPRG8?oc=5)
+
+---
+
+### [Eye disease - Retinal Detachment, Symptoms, Treatment](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMic0FVX3lxTE5iQ09fbFR5SGVuN1NUcHh1OEYyYnI4LVpZOVNXdkJYck1WYmsyNks3N0VmT1JZajdKNnBtSTA4N25xV3RXNWI5X0dMN3p0ME54YjVyR2JnSlB2YzRvU2d6RGt4b193bmRxTGR5LW5NYWlXRTA?oc=5)
+
+---
+
+### [Chennai walkathon spotlights diabetes-related eye disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
 
 ---
 

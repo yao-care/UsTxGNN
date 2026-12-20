@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Vilazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Vilazodone?">
-<strong>Vilazodone</strong> currently has <strong>40 news articles</strong>, with 7 predicted indications.
+<strong>Vilazodone</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 <p><a href="{{ '/drugs/vilazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (43)
+
+### [This Food Was Linked To Fewer Depression Symptoms, Study Reveals](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
+
+---
 
 ### [How Neurosis returned from the darkest period of their career to make 2026’s greatest comeback album](https://news.google.com/rss/articles/CBMi1gJBVV95cUxObFNHMnNSN1pCbVEyQ0lJTHlLazB5b29XREpaR1JWVFB1MklrdFhDaUI0Q3lMNHZScUxqZ3lmWXR4Y0czWUUwb0w0aXBySXA3YlhKYlNOYldyMXIyRDd4RU9TdVJ4Nm5fTGRLVGRONXZCM3J3Y084bS1NMmNmQkFDdmNIOWtTVUMzTHdPSUdOdjZWTU5HbXNydmNPb3ZrQlk2bmNDY2NqMlVSMDZFbHE4M202N2tJY1Jnemg2Q2g5aEZQU0Y0QUlPSlozTmZIRWlNczIyRXJhS3JENnFTd1BJYU9EOVBMZ2FMU0Y5Mlk0cGNITm4ybTl1UDhtY0RYVVB6b1NEQnp6STBhaExVN29CaWJkUE55aHNpZUFkeTJLQkdSTmNJaUtwSHRkVXJ2SUdwN3lwQWtNUzJqMnkzb202LUdYaVJscE5sN08wRExIclltS0lNUGc?oc=5)
 
@@ -151,6 +161,16 @@ Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFU
 
 ---
 
+### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
+
+---
+
 ### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
 
 2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -168,6 +188,16 @@ Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/r
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXdVd3FuU1BJSFFYdzF5V2pmZHdZY0ZvZGlNRVJSZjk5aWFUN1VHamM4UDJ5WnczeG9jdWNOMk04eHlscXdyRmV5b0MyTDI4Nm1XdWVYZkdZNTZidWkzckxyb3JKZUk0alcwUHN0eVVHQkxENkRhTVN6NjA2RFU1NW5hbDExMUoxUlhQblFYRGtMalpoYU54NEVuRnBHUjBwYUpsUmh2MU81Y1VCNW13U2tvbHQtbUpzNzl4UGlFZ1BDVDUxckdHYUlHSmFGMWZhNFRSSHBjRkxJTVZQNnhoaUhkcw?oc=5)
+
+---
+
+### [“Circadian Depression” May Affect 1 in 4 People with Depressive Symptoms](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
 
 ---
 

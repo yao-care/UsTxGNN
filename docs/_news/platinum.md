@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Platinum. 10 predicted indications."
 permalink: /news/platinum/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Platinum News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Platinum with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Residents concerned as cases of rare cancer emerge in Riverside County](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [KTLA](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
+
+---
+
+### [Weight-loss drug users flocking to plastic surgeons to fix droopy ‘Ozempic breasts’ - New York Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMzZiS3NiN2FLMzV5aTItbzBvTHM3RlBtMjRTcGNadHJDazJwVFhwdWtFcnNMcmZvc0hHMkhVRnFtaDNmMjVZcDc2RHdISlFZM1FlZzAtU0tFWDBiOUd4YWFHU005S0hselJFQk9ZTXl2WlRSS3J2bm5PcWRnZ3NfQ0tZbE9BN3NxeHJFdVhocXNtRW9YTS1URjdDWkpYV0hxdEFsdUhROA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMzZiS3NiN2FLMzV5aTItbzBvTHM3RlBtMjRTcGNadHJDazJwVFhwdWtFcnNMcmZvc0hHMkhVRnFtaDNmMjVZcDc2RHdISlFZM1FlZzAtU0tFWDBiOUd4YWFHU005S0hselJFQk9ZTXl2WlRSS3J2bm5PcWRnZ3NfQ0tZbE9BN3NxeHJFdVhocXNtRW9YTS1URjdDWkpYV0hxdEFsdUhROA?oc=5)
+
+---
 
 ### [Torin2 impairs PINK1-Parkin-mediated mitophagy to promote tumor pyroptosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
 
@@ -354,6 +374,16 @@ Source: [inkl](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVJOenFtdXQw
 
 ---
 
+### [Suspected Thymus Tumor Was Rogue Lung Tissue, and Surgeons Found Half Her Heart Sac Missing - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEN5eWpXeEs5YXZidXVTUkRvSmdXLXRDc1VnY2tQRjVJY0FRQ2Q2NHRNUGU1Ry1PTDZpbGxhQm9kUzFPaGlLY1NpdjVTUlY5eXd3aWNJbkdVS3pYcXExTE9aT2IzWExYN0ZEQk9POERKa2Iwd0Q0Z0gwLW5OdUpiN09ZcjczUmV2U0VLeGVIelU0UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEN5eWpXeEs5YXZidXVTUkRvSmdXLXRDc1VnY2tQRjVJY0FRQ2Q2NHRNUGU1Ry1PTDZpbGxhQm9kUzFPaGlLY1NpdjVTUlY5eXd3aWNJbkdVS3pYcXExTE9aT2IzWExYN0ZEQk9POERKa2Iwd0Q0Z0gwLW5OdUpiN09ZcjczUmV2U0VLeGVIelU0UQ?oc=5)
+
+---
+
 ### [New tools for risk stratification and early diagnosis of pancreatic cancer in high-risk settings](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YRXlYZ3lRMzhJemRsTDIxSjd2WjBsdlR3eHB4QjNKQy1DMEJNdDZ2VEdDbzVWUmx5cFZrQU9SM0puWUZyRlVlTUY0UlNVTGI5SWtTaXpXVXBSUFE4cmY4?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -511,36 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rd29aZ2h
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVFrZ1FVbmFUblBtVzRhNkxVWHk0NmN6TnlDMURWcWxYRlpDSFNDT1lVMTlqNC1zSlZSY3oyQ1dHcUZRTEM2ZVlXQXhrOG1fTDF3UVRSdXpSMEthZlY4cWZFNWtzMTVERVFzaTQ5clRFWjZVUDVXdmh6a3VEN2xPOERnQ3hfb01seVJpSDNVbkktRk9rV082Vmg5R3g0MFZHTWpMdA?oc=5)
-
----
-
-### [Top 5 Cancer and Immunology Shares Up Thursday: Kura Oncology (NASDAQ:KURA), Immunome (NASDAQ:IMNM), Generate Biomedicines (NASDAQ:GENB), Indaptus Therapeutics (NASDAQ:INDP) and Novavax (NASDAQ:NVAX): What Lifted Them?](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5) · [Kalkine](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQczh4UGZTVjZvRnNISm5UOGphM2RkLWpKRmxUR2lSRmFKTXlwNzFydjJNaHhXS0RQQktXLUZ2aGdpS0RvaXNuSGp2bWhKTTVLbnR2OG5hTGJqRHEwTWFTRkM0VUNDMlcwTHotTnNBWExSUUpudVc5Mzc1WHk0ejhpMkJjMXA2dWt3MmtBVG5WUVdST1M1S2xUbDFSLXJMVExKMTNFXzQwRmhpSTdha01jdUwtbmNqdVdEcGYybDNRNGxXN3JCbGpoVnZRbGs5b2NxanBwMTNBbXlLMEhjdkdyeXN3NkVjNDdtQmx5YTdnX3R0bUNDSk5TcXAxZ3FoNXRiMVBVREc4bTRfcGFPVFF0VVdEc2RsLUFYTjYwUlNzUk5FWHRnWER4cTZQYVVJcV93el9xZzJCNXZOc3JVcEg4M1dJc2NDZUlVWUpfN0FDU3BwWVZOQ0paZmJBem92b0ZUdlh0ekQ5NjU?oc=5)
-
----
-
-### [IASLC Appoints Tom John, MBBS, PhD, FRACP, as Editor-in-Chief of the Journal of Thoracic Oncology - The ASCO Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDkzQS1KellhZDljQndQbnlKdHhteXNyTjAxcVBVWFo0UXZ2WFdHcU5aT216eWpUaDJsNFVCZnpfOVhGMlQ4SFBXbEw3TERTLThXUFRLeTUxRFI5N3BDTXlfeXh6SUhHMWY2WnAyUEFhS2Y0OWhJUWpHcHRTOHZvNXhzVlcwUE5BU3B0RC1UeFRUNGM2ejNzWFdLclFyNW9NU2Z6ZlFTTFJWN004RVcxZW5uNFowcmRzWGJKR0lBTGdRTEpZ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDkzQS1KellhZDljQndQbnlKdHhteXNyTjAxcVBVWFo0UXZ2WFdHcU5aT216eWpUaDJsNFVCZnpfOVhGMlQ4SFBXbEw3TERTLThXUFRLeTUxRFI5N3BDTXlfeXh6SUhHMWY2WnAyUEFhS2Y0OWhJUWpHcHRTOHZvNXhzVlcwUE5BU3B0RC1UeFRUNGM2ejNzWFdLclFyNW9NU2Z6ZlFTTFJWN004RVcxZW5uNFowcmRzWGJKR0lBTGdRTEpZ?oc=5)
-
----
-
-### [Khloé Kardashian's Good American Vows to Appeal $9Million Verdict After Employee Claimed She Was Fired for Asking to Work From Home During Cancer Treatment](https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2l3bWR6OFFEMlN0MnVMRWFaSTdxY2c5SGhHUzJHdkVJQzBYWlUxNC1IOUhvbDB4NXVwUkNXbndXTVQtcjA0cmtVMTRBZXpnZnRaUkxjODIxbUhVSUtpa3dfdUVEMzhKYngyRFlvMy1oY1lHYVlrbUZ2QlptVF9CR25YVVh1QQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2l3bWR6OFFEMlN0MnVMRWFaSTdxY2c5SGhHUzJHdkVJQzBYWlUxNC1IOUhvbDB4NXVwUkNXbndXTVQtcjA0cmtVMTRBZXpnZnRaUkxjODIxbUhVSUtpa3dfdUVEMzhKYngyRFlvMy1oY1lHYVlrbUZ2QlptVF9CR25YVVh1QQ?oc=5)
 
 ---
 

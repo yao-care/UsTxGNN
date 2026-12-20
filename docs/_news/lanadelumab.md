@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [InvestingPro’s overvalued call on IMNM proved right with a 45% drop By Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
 
@@ -110,6 +110,16 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm5RNTB2N
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1RMVptSVV5QnByalR5eEVtWjgwbk9pYW41Zmk4OU10VGxQcVZEblQzdlIza2REWHJSX1BHbFFaZ1YxUThXRGxLcy16c3lIYmZFVXczZDl0NmxrSndaNjJtdVJtb1ViRjFmMUdIdEhB?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qcXVwLVVaVDJveG1VbnI4bVIzTnpNaHZPMFhTTDNpTmcyTnhmR2ZZUzV1ZnVnV0NIRHM4OXZPYTcycVJIUVB6QUxDMklIYU5lT2ZKZl82dlhqNi1uLTFOS2ItSGMtRDkxT1VrRmJ3?oc=5)
+
+---
+
+### [Acute pancreatitis caused by gallstones; additional ovarian cyst discovered in young girl.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXRybnU5dVlMS3VxNU1rWVluN3hJeW1qNWcxTWw4bEFwakp6M2ZiWU93ZVVFYmRCWUtjN0FWb20weTVKM2sxN1lobkp0VzYza1ctcW8wTjJHeVhrQW5SVHBkNVlBVTd0clU0WWZ2cUViZEtCcGhRRTA1bEVDUEcwdWlEMHFKWXFsOGxGamNLVjJObmpQNjA2TEFR?oc=5)
 
 ---
 

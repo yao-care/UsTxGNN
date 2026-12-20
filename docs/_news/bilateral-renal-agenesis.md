@@ -3,9 +3,9 @@ layout: default
 title: "bilateral renal agenesis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bilateral renal agenesis. 2 articles, 2 related drugs."
+description: "Health news about bilateral renal agenesis. 2 articles, 3 related drugs."
 permalink: /news/bilateral-renal-agenesis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-20
 ---
 
 # bilateral renal agenesis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about bilateral renal agenesis?">
-<strong>bilateral renal agenesis</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>bilateral renal agenesis</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

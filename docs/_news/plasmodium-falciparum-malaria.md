@@ -3,9 +3,9 @@ layout: default
 title: "falciparum malaria (plasmodium falciparum malaria) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about falciparum malaria (plasmodium falciparum malaria). 1 articles, 2 related drugs."
+description: "Health news about falciparum malaria (plasmodium falciparum malaria). 1 articles, 3 related drugs."
 permalink: /news/plasmodium-falciparum-malaria/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # falciparum malaria (plasmodium falciparum malaria) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about falciparum malaria (plasmodium falciparum malaria)?">
-<strong>falciparum malaria (plasmodium falciparum malaria)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>falciparum malaria (plasmodium falciparum malaria)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

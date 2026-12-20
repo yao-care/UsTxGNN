@@ -3,9 +3,9 @@ layout: default
 title: "septic arthritis (bacterial arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about septic arthritis (bacterial arthritis). 1 articles, 4 related drugs."
+description: "Health news about septic arthritis (bacterial arthritis). 1 articles, 6 related drugs."
 permalink: /news/bacterial-arthritis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # septic arthritis (bacterial arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about septic arthritis (bacterial arthritis)?">
-<strong>septic arthritis (bacterial arthritis)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>septic arthritis (bacterial arthritis)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">

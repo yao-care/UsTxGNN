@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Alzheimer's (alzheimer disease) News"
+title: "cognitive decline (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about cognitive decline (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# Alzheimer's (alzheimer disease) News
+# cognitive decline (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
-<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cognitive decline (alzheimer disease)?">
+<strong>cognitive decline (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Alzheimer's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cognitive decline” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,27 @@ This page brings together the latest health news about “Alzheimer's” and lis
 
 ## Related News (50)
 
+### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
+
+2026-12-20
+
+Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
+
+---
+
 ### [Early Warning Signs of Alzheimer’s May Be Easier to Miss in Women](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
 
 2026-12-18
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
+
+---
+
+### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+2026-12-18
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
 ---
 
@@ -72,6 +88,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnR
 
 ---
 
+### [Dementia Was Underlying Cause in 5.1% of Lithuanian Decedents With Dementia](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
+
+---
+
 ### [Early Alzheimer’s signs differ between men and women, new study finds - Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZMemQ0dl9nRl9TYmpCZGEzNUtDaTZ0SVBnWTIzSlgtcWlOdXFKTjhoenkzSWpabHRDZ1o0WFNnbl9KWkZ3UFotUjYtbkJ2REVQSV85eFBKLXBHUGQxUkNZSTRCVkVQbkl5M0tWNk1VVDhBTDVqR2JCSEYtUnBZUVZUYWJLeERvVmxMRXp6S0ZyaWE5WVBB0gGfAUFVX3lxTE55QjE4OFNLQm1RV18xN2tFN3dudVZUZktqRV9nQWdHWXkwRFhFV0tVU0dDWk9OQ2tzZWJ0OGVVMmQ2bzRaZTdYRkh6OEoySHBIV3N3SXpxeG5zZ3VYRTNINmNTVTJUT3R1aDgwaVg0VF9lSVR4dnZBbHNfY2Ixa0YtYzB5UWVYUldJaFBLUW1hbnRPTG1qOS1ITms2Z2x4MA?oc=5)
 
 2026-12-17
@@ -93,6 +117,14 @@ Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YV
 2026-12-16
 
 Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
+
+---
+
+### [Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
+
+2026-12-16
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
 
 ---
 
@@ -125,6 +157,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+---
+
+### [Higher risk of acute kidney injury both before and after dementia diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
+
+2026-12-14
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
 
 ---
 
@@ -389,46 +429,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdE
 2026-12-02
 
 Source: [London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
-
----
-
-### [What is childhood dementia? New treatments are giving families hope - USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
-
-2026-12-01
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
-
----
-
-### [People with Alzheimer's were given this simple test—scientists noticed a pattern](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUJvc0NoZV84VE1OdjdFT1c0TThyZXZUejZCTkpnMHZkeXV4d2tCa1h5N2ZEMDNPRncxOVlYd1A5N3pxaWtqaGdEMU1oMnhYdW5zZjN5dU5PNjU5T0JNMDlMemkwcFB4Y2VXWXp2UEhDWFpZTWNxa0FzNl9VakhhUXlSakVSa0QtT1hDMlFnb0Q4UQ?oc=5)
-
-2026-12-01
-
-Source: [Newsweek](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUJvc0NoZV84VE1OdjdFT1c0TThyZXZUejZCTkpnMHZkeXV4d2tCa1h5N2ZEMDNPRncxOVlYd1A5N3pxaWtqaGdEMU1oMnhYdW5zZjN5dU5PNjU5T0JNMDlMemkwcFB4Y2VXWXp2UEhDWFpZTWNxa0FzNl9VakhhUXlSakVSa0QtT1hDMlFnb0Q4UQ?oc=5)
-
----
-
-### [Tissue reconstruction with generative AI](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdWxsVl9vMnoteW9qUzg0bk5UNFZRc1hqeVBOblRzTmtSM2RXUE9yN2lfR1hYdER1TlZLZ1ZnbWcyVFllcU5PejZOb0pMQ1hrRzRMTXIzbS1pd1VicHZF?oc=5)
-
-2026-12-01
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdWxsVl9vMnoteW9qUzg0bk5UNFZRc1hqeVBOblRzTmtSM2RXUE9yN2lfR1hYdER1TlZLZ1ZnbWcyVFllcU5PejZOb0pMQ1hrRzRMTXIzbS1pd1VicHZF?oc=5)
-
----
-
-### [Common Herpes Virus Linked to 44% Higher Odds of Alzheimer's, Major Study Finds](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhDMDA1MnZvLTVyUHlTUmpTYWJ6RVkwNXdjeU4ydTJWSldtSDRNdk93cnFSMk5TQTkxUjZmcW1iZGpTck1VblJ3eWhtbEw1b1d0UWtCSWZ0STdzMmRaZ3hSc2tHbDJUWVVoWjFoSzllWURmeHgxVmE4Tl9NbHZvczJUcjVTanZzY1lmek9GQlZVcGJiY3VaRTRJd2JvcHhuaTNQUXF2WGM?oc=5)
-
-2026-12-01
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhDMDA1MnZvLTVyUHlTUmpTYWJ6RVkwNXdjeU4ydTJWSldtSDRNdk93cnFSMk5TQTkxUjZmcW1iZGpTck1VblJ3eWhtbEw1b1d0UWtCSWZ0STdzMmRaZ3hSc2tHbDJUWVVoWjFoSzllWURmeHgxVmE4Tl9NbHZvczJUcjVTanZzY1lmek9GQlZVcGJiY3VaRTRJd2JvcHhuaTNQUXF2WGM?oc=5)
-
----
-
-### [Type 2 diabetes linked to 53% higher Alzheimer's disease risk, review shows - Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
-
-2026-11-30
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU5uclkwMHFjWEZWZHE5LTYySXVqYWE2WWtRSUVYdWpfcHJjcmotTjJvMU85YU5yS195bU83VEx1LUNoa0kxUjhJUzdYalV3RHRyZ1ltNkFWVGVreWt1ajNrSWRTSHJickZuX1Z4cTBpTHV2SkFVdXgtakZRZHBvV0VWT2czU1ZtT1kyNHR0d1FnbVh0MjlmSmhfS19iNG50d2N4bGNuUnltSmhLN21sX245dnU0VVN4MWpV?oc=5)
 
 ---
 

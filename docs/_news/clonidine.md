@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Clonidine News
@@ -181,6 +181,26 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
+### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+---
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span> <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L3)</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlm
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
-
----
-
-### [Lilly's retatrutide beats Zepbound in head-to-head obesity trial, with BLA incoming - The Pharma Letter](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWl3RHdvS2V0dEUtT2NwT1VNQkpFd2JON1hjVEtGWElkNVpINGFBRW9WMlczaTBGUEo2amlFOUdRUTJPMjY0MTZ1YlpQcDZJMkJVTHQ5S2V0MXBZb2Y3UUptZUpBRF8yMk9MNEtUdU5ZSkZ6UFFMRXZqUFdfbFlwWkY2cGNjeFM2Y2pac1ZnZ2RqOF9laWtwcm5lSUliTFRxRXhWOG03RXNRRVdqck04T29vUm1pR2l3bS00cThFQnNZa1k?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWl3RHdvS2V0dEUtT2NwT1VNQkpFd2JON1hjVEtGWElkNVpINGFBRW9WMlczaTBGUEo2amlFOUdRUTJPMjY0MTZ1YlpQcDZJMkJVTHQ5S2V0MXBZb2Y3UUptZUpBRF8yMk9MNEtUdU5ZSkZ6UFFMRXZqUFdfbFlwWkY2cGNjeFM2Y2pac1ZnZ2RqOF9laWtwcm5lSUliTFRxRXhWOG03RXNRRVdqck04T29vUm1pR2l3bS00cThFQnNZa1k?oc=5)
-
----
-
-### [High-Sensitivity Cardiac Troponin T and Mortality in Adults With Obesity and Low N-Terminal Pro-B-Type Natriuretic Peptide](https://news.google.com/rss/articles/CBMijAJBVV95cUxNTjUtXzZraFpPT3Q5OUd1LW5ESEtlSUJYYXRwTGxrNGtBTGRyc1J6aElDSExEc1NaNy1PSV9pQ3JUOGtXaVBIVFo0SW9kUEtxRVBXb3EwcXFVSEVPSzVQckhCV0laRHRuNFhqd2M3Rk1VdGhjTl9aVzc3ckRXY002cVFjTzlTb1lQVXlOb3JJb1VYYUllbHpOTXBicTB4WW91YmI1bXZ6U09rZlFhRDZrSFB4MU9leXVEbzZxbXdpMTdsdFotVG5yc3BqZ2xQN1RGMXhwbWVnS3Z2X3hKWXMxMERaWWU4Q1hheWZXd2E5akpOSmtTMVU3T3pGd01CclpMc2JSVHhJWU94MGUy?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijAJBVV95cUxNTjUtXzZraFpPT3Q5OUd1LW5ESEtlSUJYYXRwTGxrNGtBTGRyc1J6aElDSExEc1NaNy1PSV9pQ3JUOGtXaVBIVFo0SW9kUEtxRVBXb3EwcXFVSEVPSzVQckhCV0laRHRuNFhqd2M3Rk1VdGhjTl9aVzc3ckRXY002cVFjTzlTb1lQVXlOb3JJb1VYYUllbHpOTXBicTB4WW91YmI1bXZ6U09rZlFhRDZrSFB4MU9leXVEbzZxbXdpMTdsdFotVG5yc3BqZ2xQN1RGMXhwbWVnS3Z2X3hKWXMxMERaWWU4Q1hheWZXd2E5akpOSmtTMVU3T3pGd01CclpMc2JSVHhJWU94MGUy?oc=5)
 
 ---
 

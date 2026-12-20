@@ -3,9 +3,9 @@ layout: default
 title: "echinococcosis (echinococcus granulosus infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about echinococcosis (echinococcus granulosus infectious disease). 3 articles, 3 related drugs."
+description: "Health news about echinococcosis (echinococcus granulosus infectious disease). 3 articles, 4 related drugs."
 permalink: /news/echinococcus-granulosus-infectious-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-20
 ---
 
 # echinococcosis (echinococcus granulosus infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about echinococcosis (echinococcus granulosus infectious disease)?">
-<strong>echinococcosis (echinococcus granulosus infectious disease)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>echinococcosis (echinococcus granulosus infectious disease)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ This page brings together the latest health news about “echinococcosis” and 
 <ul>
 <li><a href="{{ '/drugs/griseofulvin/' | relative_url }}">Griseofulvin</a></li>
 <li><a href="{{ '/drugs/miltefosine/' | relative_url }}">Miltefosine</a></li>
+<li><a href="{{ '/drugs/peppermint/' | relative_url }}">Peppermint</a></li>
 </ul>
 </div>
 

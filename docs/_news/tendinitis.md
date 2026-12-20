@@ -3,9 +3,9 @@ layout: default
 title: "tendonitis (tendinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tendonitis (tendinitis). 1 articles, 6 related drugs."
+description: "Health news about tendonitis (tendinitis). 1 articles, 7 related drugs."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # tendonitis (tendinitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about tendonitis (tendinitis)?">
-<strong>tendonitis (tendinitis)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<strong>tendonitis (tendinitis)</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">

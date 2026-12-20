@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Atenolol News
@@ -86,6 +86,16 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
+
+---
+
+### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
 
 ---
 
@@ -371,7 +381,7 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFS
 
 ### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
 
-2026-12-07 <span class="news-drug-tag">Potassium</span> <span class="news-indication-tag">hypertension</span>
+2026-12-07 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">hypertension</span>
 
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
@@ -526,16 +536,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUh
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [marketscreener.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
-
----
-
-### [Cardio Diagnostics Awarded Japan Patent, Advancing Global Expansion of AI-Driven Heart Attack Risk Test - Business Wire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUWxpY00xNW5xZ1o5bnhTTEdKZ05kVHpzdmFFLVllQzVXNVVteC1HdXBhMmNLMHJHUHZ4WTB5UGRodWFNVjJleEZVak9UOTJ5R0EzMmFxNFFuTDBUSm9lY2M3QWN4bkY5S19rSllMZWx3QS14d21PRFZQLTkxOVJ2SVZwUVh5SFo4N0dPdTNRdzRuUXVyMkl0MGdnMEZvZU8zcldZTFBIVmpYQi01NnFPNGNCSVpoQXJ4M0MwX2Y5WGc2VGt5UnFXUGM2SE5acnFCdkRQN3ZlcVNiZHhLUjZWRC1LLUp3djFhSGoyZFVyTWo?oc=5)
-
-2026-12-02 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUWxpY00xNW5xZ1o5bnhTTEdKZ05kVHpzdmFFLVllQzVXNVVteC1HdXBhMmNLMHJHUHZ4WTB5UGRodWFNVjJleEZVak9UOTJ5R0EzMmFxNFFuTDBUSm9lY2M3QWN4bkY5S19rSllMZWx3QS14d21PRFZQLTkxOVJ2SVZwUVh5SFo4N0dPdTNRdzRuUXVyMkl0MGdnMEZvZU8zcldZTFBIVmpYQi01NnFPNGNCSVpoQXJ4M0MwX2Y5WGc2VGt5UnFXUGM2SE5acnFCdkRQN3ZlcVNiZHhLUjZWRC1LLUp3djFhSGoyZFVyTWo?oc=5)
 
 ---
 

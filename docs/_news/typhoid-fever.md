@@ -3,9 +3,9 @@ layout: default
 title: "typhoid (typhoid fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about typhoid (typhoid fever). 8 articles, 5 related drugs."
+description: "Health news about typhoid (typhoid fever). 8 articles, 6 related drugs."
 permalink: /news/typhoid-fever/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # typhoid (typhoid fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about typhoid (typhoid fever)?">
-<strong>typhoid (typhoid fever)</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
+<strong>typhoid (typhoid fever)</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “typhoid” and lists t
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/amikacin/' | relative_url }}">Amikacin</a></li>
+<li><a href="{{ '/drugs/bismuth/' | relative_url }}">Bismuth</a></li>
 <li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
 </ul>
 </div>

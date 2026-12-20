@@ -3,9 +3,9 @@ layout: default
 title: "HIV infection (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about HIV infection (hiv infectious disease). 3 articles, 34 related drugs."
+description: "Health news about HIV infection (hiv infectious disease). 3 articles, 43 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # HIV infection (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about HIV infection (hiv infectious disease)?">
-<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>3 news articles</strong> and 34 related drugs.
+<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>3 news articles</strong> and 43 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,6 +37,7 @@ This page brings together the latest health news about “HIV infection” and l
 <li><a href="{{ '/drugs/garlic/' | relative_url }}">Garlic</a></li>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
 <li><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">Lurbinectedin</a></li>
+<li><a href="{{ '/drugs/mycophenolate/' | relative_url }}">Mycophenolate</a></li>
 <li><a href="{{ '/drugs/pitavastatin/' | relative_url }}">Pitavastatin</a></li>
 <li><a href="{{ '/drugs/pravastatin/' | relative_url }}">Pravastatin</a></li>
 <li><a href="{{ '/drugs/prucalopride/' | relative_url }}">Prucalopride</a></li>

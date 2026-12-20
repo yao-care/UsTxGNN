@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Interstitial Cystitis Market Forecast to 2030: Analysis of Market Size, Growth Rate, Trends, and Projections - EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektpZ3oyQlZjMmJzLXg4RmUyTkIwZWtKSjFDZVcxeHhpOWYtODQ1dDBvU21mQzF4bEhpVDdhOF9yR1hhTWozc2ZnRXZCNUZSVlBvaXcxai1EREQ3R3oyeXhPWDYyUWdtN0FSWVVmTWJlSG5EQUdVNGZNTzZtc3RVc1RrRTluNlZVVE1xTnJRU1ZrWDJaMnI0M0lMeW4tWTIweVd0UlpRbWVrQXZLRDJrMktiNlJvaEgtY1ZlNVg1TzZiczJqMFNQU1VrNGduNXI3VEptR3NwWWI4U1lr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cystitis</span>
+
+<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektpZ3oyQlZjMmJzLXg4RmUyTkIwZWtKSjFDZVcxeHhpOWYtODQ1dDBvU21mQzF4bEhpVDdhOF9yR1hhTWozc2ZnRXZCNUZSVlBvaXcxai1EREQ3R3oyeXhPWDYyUWdtN0FSWVVmTWJlSG5EQUdVNGZNTzZtc3RVc1RrRTluNlZVVE1xTnJRU1ZrWDJaMnI0M0lMeW4tWTIweVd0UlpRbWVrQXZLRDJrMktiNlJvaEgtY1ZlNVg1TzZiczJqMFNQU1VrNGduNXI3VEptR3NwWWI4U1lr?oc=5)
+
+---
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 

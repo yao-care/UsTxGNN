@@ -3,9 +3,9 @@ layout: default
 title: "gonorrhoea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 4 articles, 8 related drugs."
+description: "Health news about gonorrhoea (gonococcal urethritis). 4 articles, 14 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # gonorrhoea (gonococcal urethritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
+<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>4 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,6 +31,7 @@ This page brings together the latest health news about “gonorrhoea” and list
 <li><a href="{{ '/drugs/ceftazidime/' | relative_url }}">Ceftazidime</a></li>
 <li><a href="{{ '/drugs/meropenem/' | relative_url }}">Meropenem</a></li>
 <li><a href="{{ '/drugs/plazomicin/' | relative_url }}">Plazomicin</a></li>
+<li><a href="{{ '/drugs/sodium/' | relative_url }}">Sodium</a></li>
 </ul>
 </div>
 

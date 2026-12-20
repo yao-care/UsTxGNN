@@ -3,9 +3,9 @@ layout: default
 title: "alopecia areata News"
 parent: Health News
 nav_exclude: true
-description: "Health news about alopecia areata. 8 articles, 7 related drugs."
+description: "Health news about alopecia areata. 8 articles, 10 related drugs."
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # alopecia areata News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about alopecia areata?">
-<strong>alopecia areata</strong> currently has <strong>8 news articles</strong> and 7 related drugs.
+<strong>alopecia areata</strong> currently has <strong>8 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">

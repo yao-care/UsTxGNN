@@ -3,9 +3,9 @@ layout: default
 title: "peptic ulcer (peptic ulcer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about peptic ulcer (peptic ulcer disease). 7 articles, 7 related drugs."
+description: "Health news about peptic ulcer (peptic ulcer disease). 7 articles, 8 related drugs."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # peptic ulcer (peptic ulcer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about peptic ulcer (peptic ulcer disease)?">
-<strong>peptic ulcer (peptic ulcer disease)</strong> currently has <strong>7 news articles</strong> and 7 related drugs.
+<strong>peptic ulcer (peptic ulcer disease)</strong> currently has <strong>7 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

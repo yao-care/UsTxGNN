@@ -3,9 +3,9 @@ layout: default
 title: "bleed on the brain (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bleed on the brain (intracerebral hemorrhage). 12 articles, 3 related drugs."
+description: "Health news about bleed on the brain (intracerebral hemorrhage). 12 articles, 5 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # bleed on the brain (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about bleed on the brain (intracerebral hemorrhage)?">
-<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
+<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

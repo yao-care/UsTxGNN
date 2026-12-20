@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 4 articles, 10 related drugs."
+description: "Health news about leprosy. 4 articles, 15 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>4 news articles</strong> and 10 related drugs.
+<strong>leprosy</strong> currently has <strong>4 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,7 @@ This page brings together the latest health news about “leprosy” and lists t
 <li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
 <li><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Bicalutamide</a></li>
 <li><a href="{{ '/drugs/lonafarnib/' | relative_url }}">Lonafarnib</a></li>
+<li><a href="{{ '/drugs/peppermint/' | relative_url }}">Peppermint</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/pretomanid/' | relative_url }}">Pretomanid</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>

@@ -3,9 +3,9 @@ layout: default
 title: "obstructive lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obstructive lung disease. 1 articles, 2 related drugs."
+description: "Health news about obstructive lung disease. 1 articles, 4 related drugs."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-20
 ---
 
 # obstructive lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about obstructive lung disease?">
-<strong>obstructive lung disease</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>obstructive lung disease</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

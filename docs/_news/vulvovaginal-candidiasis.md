@@ -3,9 +3,9 @@ layout: default
 title: "vulvovaginal candidiasis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vulvovaginal candidiasis. 1 articles, 8 related drugs."
+description: "Health news about vulvovaginal candidiasis. 1 articles, 9 related drugs."
 permalink: /news/vulvovaginal-candidiasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # vulvovaginal candidiasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about vulvovaginal candidiasis?">
-<strong>vulvovaginal candidiasis</strong> currently has <strong>1 news articles</strong> and 8 related drugs.
+<strong>vulvovaginal candidiasis</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,6 +33,7 @@ This page brings together the latest health news about “vulvovaginal candidias
 <li><a href="{{ '/drugs/podofilox/' | relative_url }}">Podofilox</a></li>
 <li><a href="{{ '/drugs/rutin/' | relative_url }}">Rutin</a></li>
 <li><a href="{{ '/drugs/secnidazole/' | relative_url }}">Secnidazole</a></li>
+<li><a href="{{ '/drugs/valacyclovir/' | relative_url }}">Valacyclovir</a></li>
 </ul>
 </div>
 

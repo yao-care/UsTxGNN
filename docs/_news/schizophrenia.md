@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenia. 3 articles, 10 related drugs."
+description: "Health news about schizophrenia. 3 articles, 11 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # schizophrenia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenia?">
-<strong>schizophrenia</strong> currently has <strong>3 news articles</strong> and 10 related drugs.
+<strong>schizophrenia</strong> currently has <strong>3 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

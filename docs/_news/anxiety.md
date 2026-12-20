@@ -3,9 +3,9 @@ layout: default
 title: "nervousness (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nervousness (anxiety). 2 articles, 8 related drugs."
+description: "Health news about nervousness (anxiety). 2 articles, 11 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # nervousness (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about nervousness (anxiety)?">
-<strong>nervousness (anxiety)</strong> currently has <strong>2 news articles</strong> and 8 related drugs.
+<strong>nervousness (anxiety)</strong> currently has <strong>2 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

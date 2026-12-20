@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sevoflurane. 10 predicted indications."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Sevoflurane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Sevoflurane?">
-<strong>Sevoflurane</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Sevoflurane</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sevoflurane with the latest 
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
 
@@ -91,6 +91,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0d9IBwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0dw?oc=5)
+
+---
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span> <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxazepam. 1 predicted indications."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Oxazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Oxazepam?">
-<strong>Oxazepam</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Oxazepam</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Oxazepam with the latest hea
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [This Food Was Linked To Fewer Depression Symptoms, Study Reveals](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
+
+---
 
 ### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
 

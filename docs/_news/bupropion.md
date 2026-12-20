@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Bupropion News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFWTmxFbEpNRnYxYjVaa2QtV1FNM0lxZDZMN1BjcUE5c2NrSWNlbFhFRmpvT3d2UEVMRldPQzA3YnpyZlUzZHBqSmJkUlhIeG4yZ1Y1LWpRN19HTXNjZXBIMVQxWmtWa0hFM0pzdnQ2TWxQX0tFM1JvaVVZeGdOb29UQ3pKNGItdjdpOUlRUDd6SG0yNGp1UzJtcEg3SHRfenNMNE5Gclo5ZmJuaFlZSHFNWEc?oc=5)
+
+---
+
+### [This Food Was Linked To Fewer Depression Symptoms, Study Reveals](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
 
 ---
 
@@ -174,6 +184,16 @@ Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFU
 
 ---
 
+### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
+
+---
+
 ### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
 
 2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -191,6 +211,16 @@ Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/r
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXdVd3FuU1BJSFFYdzF5V2pmZHdZY0ZvZGlNRVJSZjk5aWFUN1VHamM4UDJ5WnczeG9jdWNOMk04eHlscXdyRmV5b0MyTDI4Nm1XdWVYZkdZNTZidWkzckxyb3JKZUk0alcwUHN0eVVHQkxENkRhTVN6NjA2RFU1NW5hbDExMUoxUlhQblFYRGtMalpoYU54NEVuRnBHUjBwYUpsUmh2MU81Y1VCNW13U2tvbHQtbUpzNzl4UGlFZ1BDVDUxckdHYUlHSmFGMWZhNFRSSHBjRkxJTVZQNnhoaUhkcw?oc=5)
+
+---
+
+### [“Circadian Depression” May Affect 1 in 4 People with Depressive Symptoms](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5)
-
----
-
-### [Flintshire author's ADHD diagnosis inspired challenge to idea of 'normal' - Leader Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yLUI0S040SHJjS05qbDZJTzlBeC1wSmhySVN3UkxfRlVCSHhOYVV3VWN3bWVzVzVvQlNnaThWeUJNT0YzRXo0RUpwX2tDVW5palk0Um5NWjIxNWdkYmREbXZQbEdmbkRBUTJnTzI3cldTZTV3aTVqY2dqSlMyWERfU19BQ2VhX1g3RHpVOUJFLUU3S0ZodDItMG9VZHhC?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [Leader Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yLUI0S040SHJjS05qbDZJTzlBeC1wSmhySVN3UkxfRlVCSHhOYVV3VWN3bWVzVzVvQlNnaThWeUJNT0YzRXo0RUpwX2tDVW5palk0Um5NWjIxNWdkYmREbXZQbEdmbkRBUTJnTzI3cldTZTV3aTVqY2dqSlMyWERfU19BQ2VhX1g3RHpVOUJFLUU3S0ZodDItMG9VZHhC?oc=5)
-
----
-
-### [Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
-
----
-
-### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
 ---
 

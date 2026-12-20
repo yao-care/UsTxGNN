@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 29 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 30 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>29 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>30 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [This Food Was Linked To Fewer Depression Symptoms, Study Reveals](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
+
+2026-12-19
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
+
+---
 
 ### [Retrospective Tourette Study Links Learning Disorders With Lower IQ, Higher Anxiety](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amoxicillin. 8 predicted indications."
 permalink: /news/amoxicillin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Amoxicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Amoxicillin?">
-<strong>Amoxicillin</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Amoxicillin</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Amoxicillin with the latest 
 <p><a href="{{ '/drugs/amoxicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Teen with ear infection acting aggressively toward family, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnBaeV9vLUl5MW01bkFtc3Q0MTdIbm1Dby14bFpLWk5aN3dQM3Y3N00zUjFKZF85Ml9JTTljOTJYUmlJM2NYZ3R4ZGdudVJKR0NSYXowWXRVb2s2X3U4QWJZbV9Ma08tSk9ING9PUVJ1dnhqczBCbkxCeUtYcVZhc3d3SGRkN09zanI5cXM2a3NROUd2enRtd2RUSDNiSDBQZHpZOXZhSmRRWUZVLVZpUTQ0dnJZdUZxeHNDb2hTalN4ZzVWMnFfM1lRS1dxS2s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnBaeV9vLUl5MW01bkFtc3Q0MTdIbm1Dby14bFpLWk5aN3dQM3Y3N00zUjFKZF85Ml9JTTljOTJYUmlJM2NYZ3R4ZGdudVJKR0NSYXowWXRVb2s2X3U4QWJZbV9Ma08tSk9ING9PUVJ1dnhqczBCbkxCeUtYcVZhc3d3SGRkN09zanI5cXM2a3NROUd2enRtd2RUSDNiSDBQZHpZOXZhSmRRWUZVLVZpUTQ0dnJZdUZxeHNDb2hTalN4ZzVWMnFfM1lRS1dxS2s?oc=5)
+
+---
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span> <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+---
+
+### [Mum-of-six dies from brain tumour after headaches mistaken for ear infection - The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmlTOE9iOUFtVEJzSTVLVkNXazB0VkE3eVNNcEVVY3NVMmZmRFE3d0cyZzBzUUhaanhvVlREVDIxVzlWeS1JdE13ZlI3R3ZwdDV2c1IyT0ZaZkNuQ1Z5M1JuQjJHeEF6NTVjLS02SThkYUtud09EZ0o3Y1RrWFpXU2NBNUN6dkU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmlTOE9iOUFtVEJzSTVLVkNXazB0VkE3eVNNcEVVY3NVMmZmRFE3d0cyZzBzUUhaanhvVlREVDIxVzlWeS1JdE13ZlI3R3ZwdDV2c1IyT0ZaZkNuQ1Z5M1JuQjJHeEF6NTVjLS02SThkYUtud09EZ0o3Y1RrWFpXU2NBNUN6dkU?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
 

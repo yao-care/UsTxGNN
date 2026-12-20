@@ -3,9 +3,9 @@ layout: default
 title: "functional neurological disorder (psychogenic movement disorders) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about functional neurological disorder (psychogenic movement disorders). 2 articles, 4 related drugs."
+description: "Health news about functional neurological disorder (psychogenic movement disorders). 2 articles, 5 related drugs."
 permalink: /news/psychogenic-movement-disorders/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # functional neurological disorder (psychogenic movement disorders) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about functional neurological disorder (psychogenic movement disorders)?">
-<strong>functional neurological disorder (psychogenic movement disorders)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>functional neurological disorder (psychogenic movement disorders)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “functional neurologica
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/benzgalantamine/' | relative_url }}">Benzgalantamine</a></li>
 <li><a href="{{ '/drugs/donepezil/' | relative_url }}">Donepezil</a></li>
 <li><a href="{{ '/drugs/landiolol/' | relative_url }}">Landiolol</a></li>
 </ul>

@@ -3,9 +3,9 @@ layout: default
 title: "myelodysplastic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myelodysplastic syndrome. 2 articles, 6 related drugs."
+description: "Health news about myelodysplastic syndrome. 2 articles, 7 related drugs."
 permalink: /news/myelodysplastic-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-20
 ---
 
 # myelodysplastic syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about myelodysplastic syndrome?">
-<strong>myelodysplastic syndrome</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>myelodysplastic syndrome</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “myelodysplastic syndro
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/arsenic/' | relative_url }}">Arsenic</a></li>
 <li><a href="{{ '/drugs/busulfan/' | relative_url }}">Busulfan</a></li>
 <li><a href="{{ '/drugs/cortisone/' | relative_url }}">Cortisone</a></li>
 <li><a href="{{ '/drugs/fludarabine/' | relative_url }}">Fludarabine</a></li>

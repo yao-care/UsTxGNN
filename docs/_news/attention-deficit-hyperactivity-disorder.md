@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 20 articles, 22 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 20 articles, 25 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>20 news articles</strong> and 22 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>20 news articles</strong> and 25 related drugs.
 </p>
 
 <div class="key-takeaway">

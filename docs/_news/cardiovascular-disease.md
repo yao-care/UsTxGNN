@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease. 8 articles, 4 related drugs."
+description: "Health news about cardiovascular disease. 8 articles, 5 related drugs."
 permalink: /news/cardiovascular-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # cardiovascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease?">
-<strong>cardiovascular disease</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>cardiovascular disease</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “cardiovascular disease
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/peppermint/' | relative_url }}">Peppermint</a></li>
 <li><a href="{{ '/drugs/zileuton/' | relative_url }}">Zileuton</a></li>
 </ul>
 </div>

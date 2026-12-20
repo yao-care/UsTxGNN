@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metronidazole. 10 predicted indications."
 permalink: /news/metronidazole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-20
 ---
 
 # Metronidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Metronidazole?">
-<strong>Metronidazole</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Metronidazole</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <p><a href="{{ '/drugs/metronidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [CSF Chloride Linked to Outcomes in Cryptococcal Meningitis Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
+
+---
+
+### [Elion Therapeutics Reports Positive Phase 2b Results in HIV-associated Cryptococcal Meningitis and Completes Enrollment in Phase 2 Early Antifungal Therapy Clinical Trial - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
+
+---
+
+### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+---
 
 ### [A Case of Iatrogenic Propofol Withdrawal Syndrome During Recovery From Cryptococcal Meningitis](https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0FkWUVvQ0RyNXdaYUk3cEVqR3JkS0l3NWp3dGt0ZjN3cEc1eC12dFVZMWhnSkcweTVEUXZEeEpnNkhvb3NhQkxSbEI5eTc0VGpOX0dodW1lRjdLUWZjZjRhZnJWYVgxTmtRaHhuRXRpQTV1Vms3XzRTcVhrX05kc1pHSXZsc3ZSOEd5elZ1UWJYbzJmNFliYUtQejc1ZVk4ZVZiTGlKUmVLX2hVS3Z3V2VHVWYxNTVfVWdwS09oRHNvZFpHUVZBN3lOWXFxUQ?oc=5)
 

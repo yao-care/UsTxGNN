@@ -3,9 +3,9 @@ layout: default
 title: "vitamin deficiency (vitamin deficiency disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin deficiency (vitamin deficiency disorder). 4 articles, 5 related drugs."
+description: "Health news about vitamin deficiency (vitamin deficiency disorder). 4 articles, 6 related drugs."
 permalink: /news/vitamin-deficiency-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # vitamin deficiency (vitamin deficiency disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin deficiency (vitamin deficiency disorder)?">
-<strong>vitamin deficiency (vitamin deficiency disorder)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
+<strong>vitamin deficiency (vitamin deficiency disorder)</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">

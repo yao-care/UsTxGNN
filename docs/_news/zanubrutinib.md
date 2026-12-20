@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Zanubrutinib News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 </div>
 
 ## Related News (50)
+
+### [Residents concerned as cases of rare cancer emerge in Riverside County](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [KTLA](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)
+
+---
 
 ### [An experimental mRNA vaccine cut neuroblastoma tumor size by about 70% in mice—but no child has received it - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
 
@@ -230,6 +240,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQ
 
 ---
 
+### [Allogene CEO Zach Roberts: Off-the-Shelf CAR-T Meets MRD Testing in Frontline Lymphoma - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbFllVnFVQmZpcEVldHoyeHdXMDdwaE1aX29DenZFT3hoeXUxMDdVNW1tZjZHUU5ERzlBTk9KdXdyRXJqWFlDU0NTc2FoWERtd2lSMzV0Z2k1ck0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbFllVnFVQmZpcEVldHoyeHdXMDdwaE1aX29DenZFT3hoeXUxMDdVNW1tZjZHUU5ERzlBTk9KdXdyRXJqWFlDU0NTc2FoWERtd2lSMzV0Z2k1ck0?oc=5)
+
+---
+
 ### [Top 3 T-Cell–Redirecting Therapy Poster Takeaways in Lymphoma From ASH 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa01ELTJHNUpjRUI2U21ZY21xTEFPeGJIR09XS2MtbjExZ01SakZkaGVsVmlQb1gyQ0I2NnBFb1ppV2dkMGJ1eDhQQ0xqSTgzUlMta1NDNXdDUDE1ZFloZ1ppS25ZV290SkdQS0JBOXBzRjRLYWRMWTdjM3pfNk5VcDc5TFNQaDVyTDh3SUNyQnB2V2k0TEVIR2lxUEFSUE9NSzJtYW5VVXhaQ255M3c4?oc=5)
 
 2026-12-13 <span class="news-indication-tag">lymphoma</span>
@@ -247,6 +267,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa01
 <span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1Q3dpOXpCQlpQWmYyVWJqSVJXQ0c1d1FZX3Y5Yl9DSDEzLWlWbUJCUHlJMlI1UFozR1NZ?oc=5)
+
+---
+
+### [City of Hope Vaccine Boosts CAR T Cells in Lymphoma Patients, Study Finds - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGowUXdzZEVhQ3ZITl9tOGpQcVllaGY2VjN3ckZLNFVqblhFZTNBeWdZY3o4QTVSM3RYUExZTU94V3pDd0RZOG9vS25DaDBYYjNGS2NwMGRwZ1lickVyOE0zdURuTDJEUW9KS2Z2RURSUzVveGJfTmxKVERVbkZXZlQwS3E?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdWMxdVV
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
----
-
-### [Case report describes indolent gastrointestinal T-cell lymphoma involving marrow and CNS](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1FROVpTQmdlZ3hGU3RBckhuSlUtdERmVVByNHBMQVRWNUFyX2l5RGpXUXJEd08zUHNQenlwTmZKOGpyU2Y4UnVZQ05MOGVvamE4SnI5SThnTXN2V0U2cTJ0SXNKUmhzV0EwT3FkcnRjZWl0c0xtVm1KS1JrSEc2eUw0SzI5WXRPTjh5ZWVrT2lYTjFZYnU5TGN6X2hKNDlRam96dkgzakZsRTdoazJYcEltMA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1FROVpTQmdlZ3hGU3RBckhuSlUtdERmVVByNHBMQVRWNUFyX2l5RGpXUXJEd08zUHNQenlwTmZKOGpyU2Y4UnVZQ05MOGVvamE4SnI5SThnTXN2V0U2cTJ0SXNKUmhzV0EwT3FkcnRjZWl0c0xtVm1KS1JrSEc2eUw0SzI5WXRPTjh5ZWVrT2lYTjFZYnU5TGN6X2hKNDlRam96dkgzakZsRTdoazJYcEltMA?oc=5)
-
----
-
-### [Retrospective Study Links Baseline PET Volume to Pediatric Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
-
----
-
-### [Kyowa Kirin to Share New Mogamulizumab Dosing and Patient Experience Research in Cutaneous T-Cell Lymphoma at 2026 ASH - Macau Business](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEdpelZEbjJaNGlXR2padlFvV1UtdzdheW9Bck9keGdnSE9kYXFZSHZ6WVh5cS1CeVlYMTlZX1hZcnZLVzdCWGZ0MzBhU1BLb2xUMl9TWlZVdTNQM2dHQUpsS285LWpsTE5jLVlKTUdNN1E5VlhHUC01T2dlbkZrcVZvUWtsanJXT3dCekdFWjR4V1NPOGdNYTV0NnE1aE9VYklHb0dHZTg3TlA2cGpTeG5uTVcwejRfU0Ywc3VHMnZvUFppYXFwMF9YaW1Zb01kUWdoU0h4Skd4OFZ0b2c?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Mogamulizumab</span> <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Macau Business](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEdpelZEbjJaNGlXR2padlFvV1UtdzdheW9Bck9keGdnSE9kYXFZSHZ6WVh5cS1CeVlYMTlZX1hZcnZLVzdCWGZ0MzBhU1BLb2xUMl9TWlZVdTNQM2dHQUpsS285LWpsTE5jLVlKTUdNN1E5VlhHUC01T2dlbkZrcVZvUWtsanJXT3dCekdFWjR4V1NPOGdNYTV0NnE1aE9VYklHb0dHZTg3TlA2cGpTeG5uTVcwejRfU0Ywc3VHMnZvUFppYXFwMF9YaW1Zb01kUWdoU0h4Skd4OFZ0b2c?oc=5)
 
 ---
 

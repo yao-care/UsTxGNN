@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint Oil. 10 predicted indications."
 permalink: /news/peppermint-oil/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-20
 ---
 
 # Peppermint Oil News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Peppermint Oil with the late
 
 ### [Peppermint oil significantly lowers blood pressure in just 20 days - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nZGJCQmV6Y040Y0N2MGhWMkJpWms2SmZzem43RUVTRlRLR2plWklQaVIteGxKb1pldGY2OGpBUk1YLVpRVFEzd3NBUDBZRnNhdjRlcVhUcGJRZWZGV2xjTnZzZjlEd2JxLTdLNVdBTQ?oc=5)
 
-2026-11-25 <span class="news-drug-tag">Peppermint Oil</span> <span class="news-indication-tag">high blood pressure</span>
+2026-11-25 <span class="news-drug-tag">Peppermint</span> <span class="news-drug-tag">Peppermint Oil</span> <span class="news-indication-tag">high blood pressure</span>
 
 <span class="news-basis">Link: “peppermint oil” → the news mentions this drug</span>
 

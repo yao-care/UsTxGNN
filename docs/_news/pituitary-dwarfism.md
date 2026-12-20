@@ -3,9 +3,9 @@ layout: default
 title: "growth hormone deficiency (pituitary dwarfism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about growth hormone deficiency (pituitary dwarfism). 1 articles, 1 related drugs."
+description: "Health news about growth hormone deficiency (pituitary dwarfism). 1 articles, 2 related drugs."
 permalink: /news/pituitary-dwarfism/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # growth hormone deficiency (pituitary dwarfism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about growth hormone deficiency (pituitary dwarfism)?">
-<strong>growth hormone deficiency (pituitary dwarfism)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>growth hormone deficiency (pituitary dwarfism)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “growth hormone deficie
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/bremelanotide/' | relative_url }}">Bremelanotide</a></li>
+<li><a href="{{ '/drugs/lutetium/' | relative_url }}">Lutetium</a></li>
 </ul>
 </div>
 

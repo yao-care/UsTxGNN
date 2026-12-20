@@ -3,9 +3,9 @@ layout: default
 title: "restless legs syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about restless legs syndrome. 1 articles, 12 related drugs."
+description: "Health news about restless legs syndrome. 1 articles, 13 related drugs."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # restless legs syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about restless legs syndrome?">
-<strong>restless legs syndrome</strong> currently has <strong>1 news articles</strong> and 12 related drugs.
+<strong>restless legs syndrome</strong> currently has <strong>1 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">

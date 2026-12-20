@@ -3,9 +3,9 @@ layout: default
 title: "arrhythmogenic right ventricular cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arrhythmogenic right ventricular cardiomyopathy. 1 articles, 2 related drugs."
+description: "Health news about arrhythmogenic right ventricular cardiomyopathy. 1 articles, 3 related drugs."
 permalink: /news/arrhythmogenic-right-ventricular-cardiomyopathy/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-20
 ---
 
 # arrhythmogenic right ventricular cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about arrhythmogenic right ventricular cardiomyopathy?">
-<strong>arrhythmogenic right ventricular cardiomyopathy</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>arrhythmogenic right ventricular cardiomyopathy</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “arrhythmogenic right v
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/mercuric/' | relative_url }}">Mercuric</a></li>
 <li><a href="{{ '/drugs/propafenone/' | relative_url }}">Propafenone</a></li>
 </ul>
 </div>

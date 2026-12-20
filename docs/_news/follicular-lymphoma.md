@@ -3,9 +3,9 @@ layout: default
 title: "follicular lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about follicular lymphoma. 4 articles, 7 related drugs."
+description: "Health news about follicular lymphoma. 4 articles, 8 related drugs."
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # follicular lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about follicular lymphoma?">
-<strong>follicular lymphoma</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
+<strong>follicular lymphoma</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “follicular lymphoma”
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/asparaginase/' | relative_url }}">Asparaginase</a></li>
 <li><a href="{{ '/drugs/mechlorethamine/' | relative_url }}">Mechlorethamine</a></li>
 <li><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Ofatumumab</a></li>
 <li><a href="{{ '/drugs/pegaspargase/' | relative_url }}">Pegaspargase</a></li>

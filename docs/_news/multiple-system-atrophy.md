@@ -3,9 +3,9 @@ layout: default
 title: "multiple system atrophy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple system atrophy. 3 articles, 3 related drugs."
+description: "Health news about multiple system atrophy. 3 articles, 4 related drugs."
 permalink: /news/multiple-system-atrophy/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-20
 ---
 
 # multiple system atrophy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about multiple system atrophy?">
-<strong>multiple system atrophy</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>multiple system atrophy</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

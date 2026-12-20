@@ -3,9 +3,9 @@ layout: default
 title: "coronary artery disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about coronary artery disease. 2 articles, 5 related drugs."
+description: "Health news about coronary artery disease. 2 articles, 6 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # coronary artery disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about coronary artery disease?">
-<strong>coronary artery disease</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>coronary artery disease</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “coronary artery diseas
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/peppermint/' | relative_url }}">Peppermint</a></li>
 <li><a href="{{ '/drugs/pretomanid/' | relative_url }}">Pretomanid</a></li>
 <li><a href="{{ '/drugs/zileuton/' | relative_url }}">Zileuton</a></li>
 </ul>

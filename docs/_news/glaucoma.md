@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 44 articles, 5 related drugs."
+description: "Health news about glaucoma. 44 articles, 6 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>44 news articles</strong> and 5 related drugs.
+<strong>glaucoma</strong> currently has <strong>44 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">

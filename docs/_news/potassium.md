@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Potassium. 5 predicted indications."
 permalink: /news/potassium/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Potassium News
@@ -51,7 +51,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ
 
 ### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
 
-2026-12-07 <span class="news-drug-tag">Potassium</span> <span class="news-indication-tag">hypertension</span>
+2026-12-07 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">hypertension</span>
 
 <span class="news-basis">Link: “potassium” → the news mentions this drug</span>
 
@@ -61,7 +61,7 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3
 
 ### [Are some salts healthier than others? - The Economist](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmZ3VkJrck5YcXIwNmkwclNOcmNUNmlOVlYycXQ2SHhkWWNsMXk0bzJPZVJwZU12Rm5RZmJVRW1jSk1fUkc0T3ozNWVCQkVMQnUwMk9ZdUZ3Ri03NWl1cWtPM0tjV2taQ0VzcWNtQWdYWDFZZVNUTDFKTXZDTUdwQ1o5bFI4Ym9kUndrdVpqV2FlSUhaVEgzMjJxcG4?oc=5)
 
-2026-11-20 <span class="news-drug-tag">Potassium</span> <span class="news-indication-tag">heart disease</span>
+2026-11-20 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “potassium” → the news mentions this drug</span>
 

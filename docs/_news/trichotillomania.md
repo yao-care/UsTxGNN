@@ -3,9 +3,9 @@ layout: default
 title: "trichotillomania News"
 parent: Health News
 nav_exclude: true
-description: "Health news about trichotillomania. 1 articles, 31 related drugs."
+description: "Health news about trichotillomania. 1 articles, 35 related drugs."
 permalink: /news/trichotillomania/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # trichotillomania News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about trichotillomania?">
-<strong>trichotillomania</strong> currently has <strong>1 news articles</strong> and 31 related drugs.
+<strong>trichotillomania</strong> currently has <strong>1 news articles</strong> and 35 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,6 +42,7 @@ This page brings together the latest health news about “trichotillomania” an
 <li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
 <li><a href="{{ '/drugs/meperidine/' | relative_url }}">Meperidine</a></li>
 <li><a href="{{ '/drugs/methadone/' | relative_url }}">Methadone</a></li>
+<li><a href="{{ '/drugs/methamphetamine/' | relative_url }}">Methamphetamine</a></li>
 <li><a href="{{ '/drugs/methsuximide/' | relative_url }}">Methsuximide</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
 <li><a href="{{ '/drugs/pentobarbital/' | relative_url }}">Pentobarbital</a></li>

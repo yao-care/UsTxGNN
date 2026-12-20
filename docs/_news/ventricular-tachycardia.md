@@ -3,9 +3,9 @@ layout: default
 title: "ventricular tachycardia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ventricular tachycardia. 3 articles, 3 related drugs."
+description: "Health news about ventricular tachycardia. 3 articles, 4 related drugs."
 permalink: /news/ventricular-tachycardia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ventricular tachycardia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about ventricular tachycardia?">
-<strong>ventricular tachycardia</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>ventricular tachycardia</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “ventricular tachycardi
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/mercuric/' | relative_url }}">Mercuric</a></li>
 <li><a href="{{ '/drugs/methocarbamol/' | relative_url }}">Methocarbamol</a></li>
 </ul>
 </div>

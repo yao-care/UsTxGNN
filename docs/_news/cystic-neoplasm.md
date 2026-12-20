@@ -3,9 +3,9 @@ layout: default
 title: "cystic neoplasm News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cystic neoplasm. 1 articles, 6 related drugs."
+description: "Health news about cystic neoplasm. 1 articles, 8 related drugs."
 permalink: /news/cystic-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # cystic neoplasm News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about cystic neoplasm?">
-<strong>cystic neoplasm</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<strong>cystic neoplasm</strong> currently has <strong>1 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,8 @@ This page brings together the latest health news about “cystic neoplasm” and
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/bevacizumab/' | relative_url }}">Bevacizumab</a></li>
+<li><a href="{{ '/drugs/bevacizumab-maly/' | relative_url }}">Bevacizumab-Maly</a></li>
+<li><a href="{{ '/drugs/bevacizumab-tnjn/' | relative_url }}">Bevacizumab-Tnjn</a></li>
 <li><a href="{{ '/drugs/cetuximab/' | relative_url }}">Cetuximab</a></li>
 <li><a href="{{ '/drugs/imiquimod/' | relative_url }}">Imiquimod</a></li>
 <li><a href="{{ '/drugs/podofilox/' | relative_url }}">Podofilox</a></li>

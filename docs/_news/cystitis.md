@@ -3,9 +3,9 @@ layout: default
 title: "cystitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cystitis. 3 articles, 2 related drugs."
+description: "Health news about cystitis. 4 articles, 2 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-20
 ---
 
 # cystitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about cystitis?">
-<strong>cystitis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>cystitis</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cystitis” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Interstitial Cystitis Market Forecast to 2030: Analysis of Market Size, Growth Rate, Trends, and Projections - EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektpZ3oyQlZjMmJzLXg4RmUyTkIwZWtKSjFDZVcxeHhpOWYtODQ1dDBvU21mQzF4bEhpVDdhOF9yR1hhTWozc2ZnRXZCNUZSVlBvaXcxai1EREQ3R3oyeXhPWDYyUWdtN0FSWVVmTWJlSG5EQUdVNGZNTzZtc3RVc1RrRTluNlZVVE1xTnJRU1ZrWDJaMnI0M0lMeW4tWTIweVd0UlpRbWVrQXZLRDJrMktiNlJvaEgtY1ZlNVg1TzZiczJqMFNQU1VrNGduNXI3VEptR3NwWWI4U1lr?oc=5)
+
+2026-12-15
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektpZ3oyQlZjMmJzLXg4RmUyTkIwZWtKSjFDZVcxeHhpOWYtODQ1dDBvU21mQzF4bEhpVDdhOF9yR1hhTWozc2ZnRXZCNUZSVlBvaXcxai1EREQ3R3oyeXhPWDYyUWdtN0FSWVVmTWJlSG5EQUdVNGZNTzZtc3RVc1RrRTluNlZVVE1xTnJRU1ZrWDJaMnI0M0lMeW4tWTIweVd0UlpRbWVrQXZLRDJrMktiNlJvaEgtY1ZlNVg1TzZiczJqMFNQU1VrNGduNXI3VEptR3NwWWI4U1lr?oc=5)
+
+---
 
 ### [NHS Inpatient Cost-Savings After RADA 16 Application for Radiation Cystitis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
 

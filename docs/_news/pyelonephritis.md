@@ -3,9 +3,9 @@ layout: default
 title: "pyelonephritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pyelonephritis. 2 articles, 3 related drugs."
+description: "Health news about pyelonephritis. 2 articles, 4 related drugs."
 permalink: /news/pyelonephritis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # pyelonephritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about pyelonephritis?">
-<strong>pyelonephritis</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>pyelonephritis</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

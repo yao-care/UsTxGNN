@@ -3,9 +3,9 @@ layout: default
 title: "lumpy skin disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lumpy skin disease. 1 articles, 1 related drugs."
+description: "Health news about lumpy skin disease. 1 articles, 2 related drugs."
 permalink: /news/lumpy-skin-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # lumpy skin disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about lumpy skin disease?">
-<strong>lumpy skin disease</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>lumpy skin disease</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">

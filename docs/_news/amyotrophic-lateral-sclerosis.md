@@ -3,9 +3,9 @@ layout: default
 title: "amyotrophic lateral sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about amyotrophic lateral sclerosis. 1 articles, 9 related drugs."
+description: "Health news about amyotrophic lateral sclerosis. 1 articles, 10 related drugs."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # amyotrophic lateral sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about amyotrophic lateral sclerosis?">
-<strong>amyotrophic lateral sclerosis</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
+<strong>amyotrophic lateral sclerosis</strong> currently has <strong>1 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">

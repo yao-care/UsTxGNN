@@ -3,9 +3,9 @@ layout: default
 title: "ATRT (rhabdoid tumor) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ATRT (rhabdoid tumor). 1 articles, 3 related drugs."
+description: "Health news about ATRT (rhabdoid tumor). 1 articles, 4 related drugs."
 permalink: /news/rhabdoid-tumor/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # ATRT (rhabdoid tumor) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about ATRT (rhabdoid tumor)?">
-<strong>ATRT (rhabdoid tumor)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>ATRT (rhabdoid tumor)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “ATRT” and lists the 
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/fedratinib/' | relative_url }}">Fedratinib</a></li>
+<li><a href="{{ '/drugs/lutetium/' | relative_url }}">Lutetium</a></li>
 <li><a href="{{ '/drugs/metreleptin/' | relative_url }}">Metreleptin</a></li>
 <li><a href="{{ '/drugs/selumetinib/' | relative_url }}">Selumetinib</a></li>
 </ul>

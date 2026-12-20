@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 
 ## Related News (50)
 
+### [Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
+
+---
+
 ### [Why a popular ADHD medication is nicknamed the ‘divorce drug’](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFWTmxFbEpNRnYxYjVaa2QtV1FNM0lxZDZMN1BjcUE5c2NrSWNlbFhFRmpvT3d2UEVMRldPQzA3YnpyZlUzZHBqSmJkUlhIeG4yZ1Y1LWpRN19HTXNjZXBIMVQxWmtWa0hFM0pzdnQ2TWxQX0tFM1JvaVVZeGdOb29UQ3pKNGItdjdpOUlRUDd6SG0yNGp1UzJtcEg3SHRfenNMNE5Gclo5ZmJuaFlZSHFNWEc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">ADHD</span>
@@ -81,6 +91,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOa
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1g2X1lwc1JqVGRRdHoyQzJPTFVzbWV0UWwtanM2QjRHWi1XME1jUFV2cm1fUWlFRHpaYktYWlJtN1FCa0RJMVNSZkdGcGJCU0lvYWl3NEhETjR1QXE1RmtCazdlR01WMzA4OEZoNjRkYVBPeDgzU1FYNGlrc3N4SXhQcXRLY0MyR3JaNlBZT0I1WDl2UkZ6blZvTHdfVXc4S3RNWVdkaWhUOG8?oc=5)
+
+---
+
+### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
 ---
 
@@ -131,6 +151,16 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGR
 <span class="news-basis">Link: “nervousness” → original (approved) indication</span>
 
 Source: [Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
+
+---
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://n
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
 
 Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hYV2g3VHphQjRqQmZWRlJuaWNsbXdBeTl0U1YzaEl0elZsTXJSMVRNbTlRQXNmdHI3cjllTE1KTUdBVFppNTUtMk1qdk5NUVkwVGNOaUtqU2RHYTlaOTV4bldZbHV1TWJFZ3BjSEdrajZTa2QycTM2dHBVZ05NQ3BuYnRpdi1jN3VqX0hvUklhN0J3NEpwcFhTY1c1NEhjU181aTBiMGFtbWRxTlNYNzBReDVtTWYyTXFJ?oc=5)
-
----
-
-### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Lancs Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJqS1A2aGlPUzhmWEk1WDU4c3JnUGJEeEEtUlhHMmZVazFWdTNndGNJVGl1WU5xeFdMRTBxTjFzWlhaMmtJT1F1TkZkdDkzSVFpUDRsQ2tyREF1UVY2Zk9ZLTVOVGdDdEJ2eW9XOVcyRUR4MVZicFlieklXcVlFVWdzbHh6Qm9vMWc1RVFwZzFJd9IBlwFBVV95cUxPVDNjSzNjcmVWck1ZdGY2OGlkR2x0NjB6V2RsaFdBcXRpR08yTzdjMHpqZS1yRTd3YnFUam5xaFJtYnh1dWRmR1d4cUFGS0JaNjBRelZFaUJXVVFoWWQxSUh4ZG93OXlDc1BXc2pvMjVKNnN3bHlhR0pESWtSVFFlUHl0a2dzLWRvUUZKaWw2OF9mdTFyX3VF?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Lancs Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJqS1A2aGlPUzhmWEk1WDU4c3JnUGJEeEEtUlhHMmZVazFWdTNndGNJVGl1WU5xeFdMRTBxTjFzWlhaMmtJT1F1TkZkdDkzSVFpUDRsQ2tyREF1UVY2Zk9ZLTVOVGdDdEJ2eW9XOVcyRUR4MVZicFlieklXcVlFVWdzbHh6Qm9vMWc1RVFwZzFJd9IBlwFBVV95cUxPVDNjSzNjcmVWck1ZdGY2OGlkR2x0NjB6V2RsaFdBcXRpR08yTzdjMHpqZS1yRTd3YnFUam5xaFJtYnh1dWRmR1d4cUFGS0JaNjBRelZFaUJXVVFoWWQxSUh4ZG93OXlDc1BXc2pvMjVKNnN3bHlhR0pESWtSVFFlUHl0a2dzLWRvUUZKaWw2OF9mdTFyX3VF?oc=5)
-
----
-
-### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
-
----
-
-### [Juan D. Oms, MD, FAPA, on Diagnosing and Treating Adult ADHD in 2026 - Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5)
 
 ---
 

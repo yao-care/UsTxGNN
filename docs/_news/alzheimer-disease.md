@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cognitive decline (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cognitive decline (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-20
 ---
 
-# cognitive decline (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cognitive decline (alzheimer disease)?">
-<strong>cognitive decline (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cognitive decline” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ This page brings together the latest health news about “cognitive decline” a
 </div>
 
 ## Related News (50)
+
+### [One simple weekly habit could cut dementia risk by up to 67%, study finds - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
+
+2026-12-20
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
+
+---
+
+### [People with dementia may live longer if they also have an ‘unhealthy’ characteristic: study - New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5)
+
+2026-12-20
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5)
+
+---
 
 ### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
@@ -413,22 +429,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZm
 2026-12-02
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdERXZ1ZIZTZXMFVLaGxxRVRVZktpaE0xd3d5ZVQ2X2xCczV3dkRWc0RVY0VxdTcwYXpBb1JHeVlvVC1WaEtob3N2QnVhWHVZdTRpR0pEOTRPTlBIUDZIUXcweGMzRjRvNEgwa3dnc2VfRnBJXzNhUEtXbjJ5UGdfYkdpdy1kY1FUT3JMQjlBSktMWlNkM1hRaFnSAZwBQVVfeXFMUHlCYXREV2dWSGU2VzBVS2hscUVUVWZLaWhNMXd3eWVUNl9sQnM1d3ZEVnNEVWNFcXU3MGF6QW9SR3lZb1QtVmhLaG9zdkJ1YVh1WXU0aUdKRDk0T05QSFA2SFF3MHhjM0Y0bzRIMGt3Z3NlX0ZwSV8zYVBLV24yeVBnX2JHaXctZGNRVE9yTEI5QUpLTFpTZDNYUWhZ?oc=5)
-
----
-
-### [Thousands to join groundbreaking dementia blood test study involving London - London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
-
-2026-12-02
-
-Source: [London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
-
----
-
-### [What is childhood dementia? New treatments are giving families hope - USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
-
-2026-12-01
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
 
 ---
 

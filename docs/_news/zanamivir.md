@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 
 ## Related News (33)
 
+### [2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxORzU4bEFWdmhLTjQwbVJsaHl3Q0tydUxTeERkT2pqTkM5bFg4dHRGbFItMEM2SGY1UENKdmppUjd0cnpFcHNSSEdIeENRWjFNcko2ZFE1cjJhSzd1ZWdTLVU4SkpHQWJicHNISV9pel9PMUxSbmtiTF9JZmstMG5DOGthZXBmYU1KUGlUaklHeDNtRmlSbFI5WjVwanhObWFYQXV0UHEwVzB2MjV3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxORzU4bEFWdmhLTjQwbVJsaHl3Q0tydUxTeERkT2pqTkM5bFg4dHRGbFItMEM2SGY1UENKdmppUjd0cnpFcHNSSEdIeENRWjFNcko2ZFE1cjJhSzd1ZWdTLVU4SkpHQWJicHNISV9pel9PMUxSbmtiTF9JZmstMG5DOGthZXBmYU1KUGlUaklHeDNtRmlSbFI5WjVwanhObWFYQXV0UHEwVzB2MjV3?oc=5)
+
+---
+
 ### [Some patients ‘more likely to die’ if they take widely used flu treatment: study - New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWxCTU9waTVfbE9wQUVyZHJIUjZ2TjNUTDRsUU1VYUJjU1pMbmhnbjN1RDhycnNqOWxZTDQ1Qmx5X2VfRDhFMnZoUG8yYWdEcWM5aTJEWENFT0U3V2UxdFM2eUZLc0ZNQkYya001RV85MTNZY2FXVkxtMlR2c0NSZXNsTE5fNHZuM1E0Vy1PT3dtWDAzR3FKU3l0MHgwNXk0VVE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">influenza</span>
@@ -353,16 +363,6 @@ Source: [SFGATE](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaG1NYV9WNk
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [WMUR](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wSFloSFo2d054emphb3ZST0FZempEQVBDeWZaR250YmZEQ0taRmpDQlQxcjRfSTJmZ1FqZzBKZDUxT09HRDRmM2s5TzRxM3lNU2RmQ2xKRlVHbHpTQ01wYXJSWF9RYzVB?oc=5)
-
----
-
-### [‘Tragic loss’: Teen, adult die from flu in Ohio in separate cases - FOX 8 News](https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMlZSNGM0UkxfR2JORmlGaGJpTmtLSkR6NXZGa3ZJY1hIS3o3QTlMR2YweWRwbllUR0E2ZzNpX0FQeEJDX2ZhNG9YVjV3Q0p4dzk4YmxqdDU5ZjNGcUhjZ0JUWkoxSldyb2M1YmZKVER0b20y0gF6QVVfeXFMUFhBUFVWa0tiYWlETVItVWRXd2drc2docUU4TTZOQmt6Y09DNHlyZTlybHBTTFFtdFFZUG16bnBNQVM1V0VMUEloZE9vWkV4YmRlT2prWk9ESzVKam9uWmxuM0hfOTk5dXRNS0dCeDJFTGRtZmhPb01hWGc?oc=5)
-
-2026-11-20 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [FOX 8 News](https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMlZSNGM0UkxfR2JORmlGaGJpTmtLSkR6NXZGa3ZJY1hIS3o3QTlMR2YweWRwbllUR0E2ZzNpX0FQeEJDX2ZhNG9YVjV3Q0p4dzk4YmxqdDU5ZjNGcUhjZ0JUWkoxSldyb2M1YmZKVER0b20y0gF6QVVfeXFMUFhBUFVWa0tiYWlETVItVWRXd2drc2docUU4TTZOQmt6Y09DNHlyZTlybHBTTFFtdFFZUG16bnBNQVM1V0VMUEloZE9vWkV4YmRlT2prWk9ESzVKam9uWmxuM0hfOTk5dXRNS0dCeDJFTGRtZmhPb01hWGc?oc=5)
 
 ---
 

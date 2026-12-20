@@ -3,7 +3,7 @@ layout: default
 title: "typhoid (typhoid fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about typhoid (typhoid fever). 8 articles, 6 related drugs."
+description: "Health news about typhoid (typhoid fever). 10 articles, 6 related drugs."
 permalink: /news/typhoid-fever/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about typhoid (typhoid fever)?">
-<strong>typhoid (typhoid fever)</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
+<strong>typhoid (typhoid fever)</strong> currently has <strong>10 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “typhoid” and lists t
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [97pc children vaccinated against typhoid in Bangladesh: UNICEF - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHNpWUl1clpVTXNRRF9MbmRRVXl0dURwNU1odTB3RUEtLXU0LWs2UWpDdTJGYi1LMDRHZGwwMlJ0OFhJWGJnVDAwQ3dOaXNpMnFFcnpCSkxlSnNUazFyaWR2UklxWDN1aDNVV0tqTlFJTURBTW8zSVRiOTI1TmZWQkd1S2RIV0ZXZ0pmN013cUhNeWc?oc=5)
+
+2026-12-18
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHNpWUl1clpVTXNRRF9MbmRRVXl0dURwNU1odTB3RUEtLXU0LWs2UWpDdTJGYi1LMDRHZGwwMlJ0OFhJWGJnVDAwQ3dOaXNpMnFFcnpCSkxlSnNUazFyaWR2UklxWDN1aDNVV0tqTlFJTURBTW8zSVRiOTI1TmZWQkd1S2RIV0ZXZ0pmN013cUhNeWc?oc=5)
+
+---
 
 ### [Five crore children to get typhoid vaccine - New Age BD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWpVRWFTS0o4Qm4zc3BHWm00Wng5NDhTZ0FLQ1pTaFNpUlRmTU50d1p5anVaOUNTdExaZ0NRVjJaR3ZuTUZtQkl2Smpvamk2dGhDTGxDYkJtdmVpTUVyaUQ5cF9ZdC1jSU9Yd0hXRnltWTR0Y2JQOE85aTJFYk1BbVFSOGotNU5fdFNJNTJzVkZTUQ?oc=5)
 
@@ -64,6 +72,14 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrej
 2026-12-17
 
 Source: [New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+---
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
 
 ---
 

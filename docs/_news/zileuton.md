@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 <li>atopic eczema</li>
 <li>bronchial neoplasm (disease)</li>
 <li>Laubry-Pezzi syndrome</li>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 heart disease</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 heart condition</span></li>
 <li>interventricular septum aneurysm</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
 </ul></li>
@@ -128,6 +128,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNs
 <span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRW9leFdCNHFmMWZacUdkRk1Md2RrTlFjbFYxaVpLLXB5NldraTJ4MGZVZmo4Z2prV2p1ek82SWI0RHhONXEyQWdmdVoxM2g3cjh2WGgwLUFFR2dIRGQ1d3F3VkhVbXhjaTJBU0hnLWQtc3ZzZlZCN01Nb3AzdHFoZmxubWdQS2tkb25OcDFLX0JrdzNMSS05V3FoenFDaE8yblBjVkdremZPREpHYWFSeldDbGVoMDdDTXRPSVNHdVZRS3c5dXRfTV84Qk5HOGtm?oc=5)
+
+---
+
+### [New heart disease guidelines change how doctors calculate risk – and how you can lower it - Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Newser](https://news.google.com/rss/articles/CBMingFBVV95cUxNdHRjRHBUSm
 <span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
 
 Source: [FOX 13 Tampa Bay](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjBGQy1saUVwUWlQTnJsdTN1U3lVTGUxY0I5by1STDJGMTd1X3Z3dlZSV25MRS1UQ1ZVVmhMOWdCUkVXWGtDWFFkOWdKM01VcmFPMHpaclJlUjVLdzVMNTZ4LVFmc0Z0R19lWVBlNGtJekxvT2V5Um5pc0EtRWNYeGoyUFdRQWh0UDc0UjdCdkV3NTZITmEtZm1JT2RycUc5bnlGSUswaDRJa3g2MTFFTzZrNNIBuAFBVV95cUxQNXFkUU5pOG9BQVhYQm9obW0zU3IwZk9hX0N6Sk9zeU1xbFZrXzFGU29qS0VKWTUyQ2VrMF9uNzVqbXE0dUNSR0JXMENmOXNRdHZiMTRQcEcxbF9ud2lkQ3F2cEI2VXY2bEdSbGg0YVg2REw2ZERtMGVmN0NBRW0zcFZDTllvUTVIVnlaUUxBNmV6aFNDZ1Zqd25fRU42dl8tZU1FZzV0UnBGV0FiV3ZzYmtDZnhIVmQ2?oc=5)
-
----
-
-### [2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0lYQXV3WUkyZnBhemp6MGZiYzhiYVJMVm1GbWlTSkl0WExtaHl1cjlLSnZlZ2VMMnRmOW10TUUwb2dnaktSeTFDT3ZnX2R3NHFxcmxla084MGZZRmtzcHhBREdXSFNVOUIzc0ItUWpoTVBERGtXb0d2djBoSFA5T2VESklzRHpuX3JveVNobk9VSzdJOThwYU12Vm9NbklRNjYyRV8yREJHTXJQc2dyQkpZUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5); “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [professional.heart.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0lYQXV3WUkyZnBhemp6MGZiYzhiYVJMVm1GbWlTSkl0WExtaHl1cjlLSnZlZ2VMMnRmOW10TUUwb2dnaktSeTFDT3ZnX2R3NHFxcmxla084MGZZRmtzcHhBREdXSFNVOUIzc0ItUWpoTVBERGtXb0d2djBoSFA5T2VESklzRHpuX3JveVNobk9VSzdJOThwYU12Vm9NbklRNjYyRV8yREJHTXJQc2dyQkpZUQ?oc=5)
 
 ---
 

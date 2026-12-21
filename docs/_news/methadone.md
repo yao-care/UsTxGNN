@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methadone. 7 predicted indications."
 permalink: /news/methadone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Methadone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Methadone?">
-<strong>Methadone</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Methadone</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,43 @@ This page combines the AI-predicted indications for Methadone with the latest he
 <li>headache disorder</li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>trigeminal autonomic cephalalgia</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [RSV, When a Common Cold Becomes a Fight to Breathe - BusinessToday Malaysia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEltZXBLLUZUWmNCOXZla1V1WXNzT2p6eFRuMWpBNkttQnB1OVFrNmFJb1NZUHRpLXdOWndjaDJ3UUtkNFFjQjdpZFVZYncxV3g4c2JxSm1BVGZYY0JDYnNuMGMxZFFRbkZjcllxUHZMLU02V3JKR3BGYnZ0bXhHNVQxSVlOQ1pkZktCdUlFRFl2RU5hZ3RiblR3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [BusinessToday Malaysia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEltZXBLLUZUWmNCOXZla1V1WXNzT2p6eFRuMWpBNkttQnB1OVFrNmFJb1NZUHRpLXdOWndjaDJ3UUtkNFFjQjdpZFVZYncxV3g4c2JxSm1BVGZYY0JDYnNuMGMxZFFRbkZjcllxUHZMLU02V3JKR3BGYnZ0bXhHNVQxSVlOQ1pkZktCdUlFRFl2RU5hZ3RiblR3?oc=5)
+
+---
+
+### [Can getting caught in the rain give you a cold? | Common cold - The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+---
+
+### [‘Chemotherapy not administered for common cold’: Allahabad High Court says NSA should be invoked only in the rarest of rare cases - Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+---
 
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 

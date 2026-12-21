@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 25 articles, 3 related drugs."
+description: "Health news about melanoma. 24 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [4 signs a mole could be melanoma — and when to see a doctor - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
 
@@ -230,14 +230,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnA
 2026-11-27
 
 Source: [The Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUZvaGtzWVg5LUtZcFBOWjd6bE5XMDNoc2pLanI2blJ1MnlOVm93c21JR1F5SDRZZlk4ODZsaHpzc1IwTWFpdU9GbnhRMkd3ZjlqWWVwclo5M0ZHOThMRTQ3b1ZVa28wZURzWlVOQ1ZZd2lhN2FqdWFNR1ZTbHBZYVEtTHRKaDdrT2dWNlpzT2RqeEx5aUpoQ3Vjak9iQ0VEQ0E?oc=5)
-
----
-
-### [Cancer mRNA Vaccines Are on the Horizon - McGill University](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUk1a0ItLXJaczFETWY3WTAwM3B1RVVlT3hPR25kNnJvSXpPek9NNnZRV01HbzJFQmdMMnJVUGxGR2FoTDZBdHdOM3JXVVdzRGZ2X1dQTXV1bVI3U0swNDk0bGZvQV8zSTdIdGZUdGRkVy05X1k2NHREZ3VsYVA3d3hpQXhnNzVHdTFQQ3N3?oc=5)
-
-2026-11-20
-
-Source: [McGill University](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUk1a0ItLXJaczFETWY3WTAwM3B1RVVlT3hPR25kNnJvSXpPek9NNnZRV01HbzJFQmdMMnJVUGxGR2FoTDZBdHdOM3JXVVdzRGZ2X1dQTXV1bVI3U0swNDk0bGZvQV8zSTdIdGZUdGRkVy05X1k2NHREZ3VsYVA3d3hpQXhnNzVHdTFQQ3N3?oc=5)
 
 ---
 

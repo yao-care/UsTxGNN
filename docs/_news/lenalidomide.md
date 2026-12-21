@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Lenalidomide News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [Man Battles Cancer- Causing Mutation After Dad, 4 Brothers Die](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0Jpcm9tRTZGMHNnVzhNQ3FvU3ZxRjM3QXFacDl3Qk1sN0VpekhtN29iRTdPVXpScm1aVGtiWGFyUXhmU2ZvZmw2V2o4WnFxOVNEUUVvS25xSnk5QnFGVzFWV2gyN0RtNF9vUURKa0gtU29IYWEwTnNKYWtfWUFaZi1rRURqVEJXZWoyWVR0MFRNYmFxQnI0UnNDX0hMSzhFc3Rz?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Newser](https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0Jpcm9tRTZGMHNnVzhNQ3FvU3ZxRjM3QXFacDl3Qk1sN0VpekhtN29iRTdPVXpScm1aVGtiWGFyUXhmU2ZvZmw2V2o4WnFxOVNEUUVvS25xSnk5QnFGVzFWV2gyN0RtNF9vUURKa0gtU29IYWEwTnNKYWtfWUFaZi1rRURqVEJXZWoyWVR0MFRNYmFxQnI0UnNDX0hMSzhFc3Rz?oc=5)
+
+---
 
 ### [Rare Intratesticular Ectopic Spleen Mimicking a Testicular Tumor: A Case Report](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGI2VEl4SDhGRDZ4T1lyVFlocjlGY0lFR2xtUk5wSEtnUXJ3N2ROVXFFWG1aYTlBVFAyalZoUWx0UkZ2YWpNR2gtNTd5d0VLenllSXdnQUFZa0dqOWxvWUZxelRwZ19fUW9EbFlLMDJKdGZOVW5RaVdvN0l0NWN1QlhjZUNKQl9XcGtZaVo2THVjNE1ISXJuZ3hwT0NXdlRiREtUU1oya0s5bm9pT256UjlabXlmOEdo?oc=5)
 
@@ -228,6 +238,16 @@ Source: [Syracuse.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3hJ
 
 ---
 
+### [HIF-1α, CDK12 and Slug Linked to Kidney Cancer Progression](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0hwYnBTd081RlBoOEc1bzJDWERSNDREVjFKQU1qX1NHdjRtN3lpS3dNOGR6OTlXT0pnN3Y5THpXN04ydUo3dURJa0R5VWM1NGFFNV9WME9TMVV0YS1SUWE0ZzdVcnlhX0RjelVabjdNMzlMa3ppTGR6azVheGpILTQ3bFlxY3V5MXNzU3RXYWY?oc=5)
+
+---
+
 ### [Torin2 impairs PINK1-Parkin-mediated mitophagy to promote tumor pyroptosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
 
 2026-12-19 <span class="news-indication-tag">tumor</span>
@@ -305,6 +325,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acjRpc29QdGdJU
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [CODE Sports](https://news.google.com/rss/articles/CBMigAJBVV95cUxOeG1nX0U5aUFCS0dFZUxaSlNiQlYtODFfMU1oWEp5WmQ3dVNPNk9lcGRmVVl0SGJ3YloyeXIxcUpJaEhLRXljNThHQVR4YlIwU21QZUNoRHR3OTkwYzdWYmVvVmU1WktnczNRQWZfN0lpWGQydVo4aFV2Wk5LeEk2dm5mVlVSTnFPR2h4elpvenRpbFA1aWhrNmJMZm9wU1d5aGVVbzlzMG5NUHpMc1o4ak9xejhHQXZVdEN0WHRsVjZOM1dOZU9scUtZZW55bEVNUElXSmo0RjFySjE4dERHS1VDZXA0SWxWNzZZQ1pmamY3TFhZdG1VS2ZDbERzcVZO?oc=5)
+
+---
+
+### [The Lancet Oncology](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VdGhMOXZMMEVDSWVtS2w3Uk9kR2xZWFJYSDRhRzBiWW5yMU1yQThwdnAzQTJVYkpzN2dHRjByZWszLTQteENPT3VrNnc3WktWc20tczJpY1JnMExBbkhVa3NqMTAzSFE0YzZoRzBoTXZlYnN5M0g1NlMtbWk1UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [ScienceDirect.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5VdGhMOXZMMEVDSWVtS2w3Uk9kR2xZWFJYSDRhRzBiWW5yMU1yQThwdnAzQTJVYkpzN2dHRjByZWszLTQteENPT3VrNnc3WktWc20tczJpY1JnMExBbkhVa3NqMTAzSFE0YzZoRzBoTXZlYnN5M0g1NlMtbWk1UQ?oc=5)
 
 ---
 
@@ -418,6 +448,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhGV2ZR
 
 ---
 
+### [Ringing the Bell: Maria’s Unexpected Colon Cancer Diagnosis - Kettering Health](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1VHXzhnSF9sVXJSOF9adnR1Z2F5Uk1xMUZET3YxWEpLbFh5Tk1YcVRjXzZ5Q1ZmN0R0RHFRYTd0dkwyemNULXFOYm1RN2duaDg1eVR2ZnR5d0djVEtVUEUwY1BuS2xudm1aSUhUakxlZjdUVVY2YklpejljaW1uSTRoUGdsRFlOQ1NUOWEwMA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Kettering Health](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1VHXzhnSF9sVXJSOF9adnR1Z2F5Uk1xMUZET3YxWEpLbFh5Tk1YcVRjXzZ5Q1ZmN0R0RHFRYTd0dkwyemNULXFOYm1RN2duaDg1eVR2ZnR5d0djVEtVUEUwY1BuS2xudm1aSUhUakxlZjdUVVY2YklpejljaW1uSTRoUGdsRFlOQ1NUOWEwMA?oc=5)
+
+---
+
 ### [A man with a brain tumor was declared unfit, but the regional military medical commission sent him for a re-examination: court decision - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMFdqNWx2T2xCSTFvNmNZbVhDUy1iWjR4QzNSX0J3ZjcwcDB0VFNKUHFjU0tTWkNkZk1xd0RZS0xVUi1ENFhaV2pEaUVzUnFZMjNKc3pzT1RHV1RVV2ZWdHhjZko4aTl0OTRQMEtnSlp6eXVrS0QwdTB0dFZEbXYweWpsdGFQUUdqSlZod21UdHdSdTJHV1B4S0JpWjRJZmRfV1FTODhONGlhYndkRExMaDU3SVlYRmplRkxTbW5CUE9iWUt3T0xRLTJ0ZS0zdlhMQ0p0MS01VEQwWjNCQkFiRGRhVlJnclE3V1pFSXlELXJtR2JyTWc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">tumor</span>
@@ -488,53 +528,13 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGoxdlpI
 
 ---
 
-### [Khloé Kardashian's fashion brand loses $9 million cancer lawsuit - Geo News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFBVbU9RSDhqWENzeFJ6OFZuSVF6OUlid29NZy14NVVsVU1rR1Jiaktwd0ZjamstYjFDT3hYMG12eE43M3RqblRsZURSR092d3VDc2poOW1FZE5OSTkwNnVVN25WQmwtTjVrVUd4blZuN2VXdWtLZWt0R09BUU43NWQ3TGRSUlg1QVNfeFlrNTI0eGs3WUVOeDZB?oc=5)
+### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’ - Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxNengzSDJiRi1Qa1dyR1JqbGRyS08tcTU1aU5qOE9wV25QX0l0R2NoazJHa3JrS3l6Tk1OSlhYZ1ZiWE5EZ21yQ0dISjljSmhnVmxONlc1RFhnR0pOYXRId1E4U2tNakVvbGZtRWpMS2J1QzlOaXRYNzE3b1hELXY2TktweTBmUnNpMF9Mc0FDUXlCcDFS?oc=5)
 
-2026-12-18 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Geo News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFBVbU9RSDhqWENzeFJ6OFZuSVF6OUlid29NZy14NVVsVU1rR1Jiaktwd0ZjamstYjFDT3hYMG12eE43M3RqblRsZURSR092d3VDc2poOW1FZE5OSTkwNnVVN25WQmwtTjVrVUd4blZuN2VXdWtLZWt0R09BUU43NWQ3TGRSUlg1QVNfeFlrNTI0eGs3WUVOeDZB?oc=5)
-
----
-
-### [US WorldMeds and Tanner Pharma ink oncology deal to supply IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland - BioSpectrum Asia](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUzBTYUh0QW9Ea09WUUszejhtXzhnZ2dZUURZM0NHOUhWNWRqNEVHVU1kQ282ZnJ0T3hHSmZ4eDFKbTl6NTQ4cnVSN3lDbVhsSU1XN1NKOC0tSHJ3VTIwenhQWTNEOUZJZWkyeXdCa0t5Ui1nYmdHczBwdTZwa0ZNWGYxa1ZxWFlJVFdxRXNXYzcyeTMxUEE3REY2ZGVqejVfWWhiV0FkRF93WkdqQkZYVUptbExtcjdqakVZQm1mQ1BmY1pRZUNmSDljRjQ4QkxxY0VydnVXSG9HOWRRZmY1YkFmMm1EMWdhbzc3Yk1lRzEzZHMwTU9xSWZ4Qm5JQTY2?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Eflornithine</span> <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [BioSpectrum Asia](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUzBTYUh0QW9Ea09WUUszejhtXzhnZ2dZUURZM0NHOUhWNWRqNEVHVU1kQ282ZnJ0T3hHSmZ4eDFKbTl6NTQ4cnVSN3lDbVhsSU1XN1NKOC0tSHJ3VTIwenhQWTNEOUZJZWkyeXdCa0t5Ui1nYmdHczBwdTZwa0ZNWGYxa1ZxWFlJVFdxRXNXYzcyeTMxUEE3REY2ZGVqejVfWWhiV0FkRF93WkdqQkZYVUptbExtcjdqakVZQm1mQ1BmY1pRZUNmSDljRjQ4QkxxY0VydnVXSG9HOWRRZmY1YkFmMm1EMWdhbzc3Yk1lRzEzZHMwTU9xSWZ4Qm5JQTY2?oc=5)
-
----
-
-### [Mosunetuzumab-Lenalidomide Boosts Follicular Lymphoma PFS](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Lenalidomide</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
-
-<span class="news-basis">Link: “lenalidomide” → the news mentions this drug; “lymphoma” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1mclpjbXgyLTBKNXBOWTFVMHdUMkRrQ2lwbjZKbUlOSG9kRDhpN25MQnBqRXBqODRlOGlEcXFRaW9OVUNXOF9Ld2dZM3BCRm9fYUo1d1ZjRVp4dGRzd05XZ1lLQ2loUVM2Ykk2cjJLVE1rYk9ZWDd6dFZPX2hEdmJSYXNhYnBoeTNkVUMyakt1a3hIcHNrNVpMeHdhWmxOb1hvdl9n?oc=5)
-
----
-
-### [Former Bafana coach Parreira is back in ICU with Hodgkin’s lymphoma](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [thenational.co.za](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWIzMTg2U2dDdHV0OURxSzJRV01vM21TMTVndHhJSHUtQ0RvbktMOEphMHFwTHRUWHo0RlQxZkRlWE4tTWliYWR2N3Zya3lqLXVKOFVtZDJja2t1OFJXVWNtN0RXT3BjLW1yeXFaUTg1TlNMcXJGYlNzbEVnZUdiUTF2dVhDS3pESjNxbm5LYkJIOHNkWjFuaHJQWlVDcDRoNGdKTWdEVUVyTXRLWkhPWVROMFpuZw?oc=5)
-
----
-
-### [Khloé Kardashian's brand Good American forced to pay $9M after worker with cancer fired](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0dmMTlwb3VpVnJOUFZUNVJFMXU0YV9aR243NHRkMnVNMUNMR0ppMFVQdFNobFA4Ny1uTU1NSnVnak85Rkk1Y1ljSE1iSHdGODVSRHFtVU5LZGNkczFVa1NYYTFXWFBFNzR5RWtXenhPMjk2UTJucFh1QkZVTVJkSmJCS1lQQUFTYkp2cVB4eTBobEJxY2VuZEc1WERoZXByZnRYeENKLTZXcUd6V3NRaU94UQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cancer</span>
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
-Source: [Tyla](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0dmMTlwb3VpVnJOUFZUNVJFMXU0YV9aR243NHRkMnVNMUNMR0ppMFVQdFNobFA4Ny1uTU1NSnVnak85Rkk1Y1ljSE1iSHdGODVSRHFtVU5LZGNkczFVa1NYYTFXWFBFNzR5RWtXenhPMjk2UTJucFh1QkZVTVJkSmJCS1lQQUFTYkp2cVB4eTBobEJxY2VuZEc1WERoZXByZnRYeENKLTZXcUd6V3NRaU94UQ?oc=5)
+Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxNengzSDJiRi1Qa1dyR1JqbGRyS08tcTU1aU5qOE9wV25QX0l0R2NoazJHa3JrS3l6Tk1OSlhYZ1ZiWE5EZ21yQ0dISjljSmhnVmxONlc1RFhnR0pOYXRId1E4U2tNakVvbGZtRWpMS2J1QzlOaXRYNzE3b1hELXY2TktweTBmUnNpMF9Mc0FDUXlCcDFS?oc=5)
 
 ---
 

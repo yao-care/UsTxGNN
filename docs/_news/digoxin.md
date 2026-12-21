@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Digoxin. 5 predicted indications."
 permalink: /news/digoxin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Digoxin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Digoxin?">
-<strong>Digoxin</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Digoxin</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Digoxin with the latest heal
 <p><a href="{{ '/drugs/digoxin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
 
 ### [DIG-Mod HF: Low-Dose Digoxin Improves Myocardial Work in Patients With HFrEF - American College of Cardiology](https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3Q0M0preDdEX1liN296WHJaRkVsY3k1Y3FEZ2Jvb3M3Y0RsUTIyUmloUUtwcktzQzFGVzM5NXc5ZnBHTFpJTE93bkhDWVYwek43LXhHcVlJNm84aWliTldpSHJYUzAya3lDTHFZR0NtRHN1Y2ZkZWV2d1RlZ3BjWWRRMHJZamxCX3c?oc=5)
 

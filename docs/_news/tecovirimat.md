@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Technology should take on more work so you have to do less: Utsav Malhotra on NOMA and the IntelliFlow air purifier launch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
 
@@ -79,6 +79,16 @@ Source: [Bay to Bay News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa
 <span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
 
 Source: [Thunder Bay News - TBNewsWatch.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0o4bzNpeU5TZTNmSlFOOTA5Mzg2NUQ3YVh4SU92dUtYZ2QzR2dNNDRVYWU5QllTN3Jrel9TRnhuT19PVGRKYUV0NVZ5UHVyT202dzRJNUlJQ3FtNzZxYTVKaUY1dGpnTENueXlDaU9Ec244WFFfcjdMaTB1MGduUE5tMmlaemtnamZaX09hWHdPWlFhRE5NdlQtVnFRLXFTS2dMM2FOZFNVRnItYTZENg?oc=5)
+
+---
+
+### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span> <span class="news-indication-tag">coinfection</span>
+
+<span class="news-basis">Link: “coinfection” → predicted indication “coinfection” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 
 ---
 

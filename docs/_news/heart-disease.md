@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart condition (heart disease). 50 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # heart condition (heart disease) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart condition” and
 
 ## Related News (50)
 
+### [Breastfeeding may lower mothers’ long-term heart disease risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
+
+2026-12-20
+
+Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
+
+---
+
 ### [3 Everyday Foods That May Be Quietly Raising Your Heart Disease Risk, According to Dietitians](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUHZPcnZDUTBYUDc0UmtNSWZHYnpyM3J1elQxUWQtY3pEczRzQm93OERFVnRtRmtQN2QtR1YzRnpabU1qZFk3UTgtNEJMNmk4eTNnYUpiQTNXSG1ZdmpxRXRtS3VDOEpWbUdUX2lacG5hVmtZN0VKMmowZkVaQXpR?oc=5)
 
 2026-12-19
@@ -56,11 +64,11 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU1aeFNQ
 
 ---
 
-### [The ‘Christmas coronary’ is real. Here’s how to avoid heart trouble during the holidays - AP News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZll6bGZQS0x5dW12RndaNEVMRlh3dlF2QTdMc0o0ZzVxSlBEY2hGNEJBQzI3VzBvdGJUMWdEZGJhcGk2UnJmS19PT2x4YXVZYjZQUmh0VVNlNDFwcjBoNE9QcWJfamVpa242NUY3UExUMG1CR2dETndEamdER0Z4N21hRlFsT0NEUllFN0hnZzVVbWFZNTdiVVk5SVpxeVBtWnlZWjBTQ1hDVVk1QUdRektkTQ?oc=5)
+### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
 
 2026-12-19
 
-Source: [AP News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZll6bGZQS0x5dW12RndaNEVMRlh3dlF2QTdMc0o0ZzVxSlBEY2hGNEJBQzI3VzBvdGJUMWdEZGJhcGk2UnJmS19PT2x4YXVZYjZQUmh0VVNlNDFwcjBoNE9QcWJfamVpa242NUY3UExUMG1CR2dETndEamdER0Z4N21hRlFsT0NEUllFN0hnZzVVbWFZNTdiVVk5SVpxeVBtWnlZWjBTQ1hDVVk1QUdRektkTQ?oc=5)
+Source: [MassLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
 
 ---
 
@@ -80,14 +88,6 @@ Source: [Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT
 
 ---
 
-### [Erectile dysfunction linked to serious health risks, new study finds](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVFLWURJTnY2b1ZQeXdSei1vbWlDSHhDcFBUVVZkMmdmVDdrdmdGTFhCbDRFX3BhSkZMZFpuSzFlOFRKbklxUFpKVnRWVXBEVzEwTTRQUlBnLVp6LW5vblAwMnlaVHNVX3NDRV95UzhfblYzWVV5YUc4T0lic29oQ3llSHRVRm5OcnM5a18tUWxOMi1VOVBwZ3pTTmxhRl9xMnhwclNYTdIBuwFBVV95cUxQMmduZ01OeFF3RzZlUmRwVlQ4VFRIdTg1MUFmY3VqTF9Gd2RfQWs1aEVRM1d3R0hSZmJ4R0JyQTlOcnhEc1pLZEpyUlo5NXg1aF9HZy1OY1ViWUZjcWxrbnIxSE1LbENXTnhlYUpIQjhtUGJ1S2NyaVJZNThJZEZWTm5SNzV3LXp2V0NmMEl1dTB1ZmRVUElkTXlWUnVlRFhlLVl1bFlFWGQwakRHTjQ4VVc4Vl9IQVk0Z3pR?oc=5)
-
-2026-12-18
-
-Source: [AL.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVFLWURJTnY2b1ZQeXdSei1vbWlDSHhDcFBUVVZkMmdmVDdrdmdGTFhCbDRFX3BhSkZMZFpuSzFlOFRKbklxUFpKVnRWVXBEVzEwTTRQUlBnLVp6LW5vblAwMnlaVHNVX3NDRV95UzhfblYzWVV5YUc4T0lic29oQ3llSHRVRm5OcnM5a18tUWxOMi1VOVBwZ3pTTmxhRl9xMnhwclNYTdIBuwFBVV95cUxQMmduZ01OeFF3RzZlUmRwVlQ4VFRIdTg1MUFmY3VqTF9Gd2RfQWs1aEVRM1d3R0hSZmJ4R0JyQTlOcnhEc1pLZEpyUlo5NXg1aF9HZy1OY1ViWUZjcWxrbnIxSE1LbENXTnhlYUpIQjhtUGJ1S2NyaVJZNThJZEZWTm5SNzV3LXp2V0NmMEl1dTB1ZmRVUElkTXlWUnVlRFhlLVl1bFlFWGQwakRHTjQ4VVc4Vl9IQVk0Z3pR?oc=5)
-
----
-
 ### [Healthy Plant-Based Diets Tied to Better Long-Term Outcomes](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
 
 2026-12-18
@@ -96,11 +96,35 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNs
 
 ---
 
+### [GENinCode Shares Jump 14% as Heart Disease Risk Test Submitted to US FDA - Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
+
+2026-12-18
+
+Source: [Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
+
+---
+
+### [GENinCode jumps 14% as heart disease risk test goes to FDA - Proactive financial news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmJrNkREOXNPakV0b0pBSkN3dldiT29rWnRKN1FucjRpdldRU3FGT2NWcjB5bnRnTl9jejRmTE5ZbkF1VEhkUEUtcHNjWmk3UFQwUll0NkkxLXhjVlVsRnJsZUluTkxzUTVwX1JTcFNiMVktNmx2N2JRd2ZlS0Q5aEp3SHB3VEtEWHUxVjJvLTVXZ0hKakEtaHdzallZSFBId013WTctTVlPUW13d0VJSnhxZ2VJUlg2d0F1NnlVNWE2LUVqSUhN?oc=5)
+
+2026-12-18
+
+Source: [Proactive financial news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmJrNkREOXNPakV0b0pBSkN3dldiT29rWnRKN1FucjRpdldRU3FGT2NWcjB5bnRnTl9jejRmTE5ZbkF1VEhkUEUtcHNjWmk3UFQwUll0NkkxLXhjVlVsRnJsZUluTkxzUTVwX1JTcFNiMVktNmx2N2JRd2ZlS0Q5aEp3SHB3VEtEWHUxVjJvLTVXZ0hKakEtaHdzallZSFBId013WTctTVlPUW13d0VJSnhxZ2VJUlg2d0F1NnlVNWE2LUVqSUhN?oc=5)
+
+---
+
 ### [The heart condition that even healthy people are at risk of this Christmas - The Independent](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRW9leFdCNHFmMWZacUdkRk1Md2RrTlFjbFYxaVpLLXB5NldraTJ4MGZVZmo4Z2prV2p1ek82SWI0RHhONXEyQWdmdVoxM2g3cjh2WGgwLUFFR2dIRGQ1d3F3VkhVbXhjaTJBU0hnLWQtc3ZzZlZCN01Nb3AzdHFoZmxubWdQS2tkb25OcDFLX0JrdzNMSS05V3FoenFDaE8yblBjVkdremZPREpHYWFSeldDbGVoMDdDTXRPSVNHdVZRS3c5dXRfTV84Qk5HOGtm?oc=5)
 
 2026-12-18
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRW9leFdCNHFmMWZacUdkRk1Md2RrTlFjbFYxaVpLLXB5NldraTJ4MGZVZmo4Z2prV2p1ek82SWI0RHhONXEyQWdmdVoxM2g3cjh2WGgwLUFFR2dIRGQ1d3F3VkhVbXhjaTJBU0hnLWQtc3ZzZlZCN01Nb3AzdHFoZmxubWdQS2tkb25OcDFLX0JrdzNMSS05V3FoenFDaE8yblBjVkdremZPREpHYWFSeldDbGVoMDdDTXRPSVNHdVZRS3c5dXRfTV84Qk5HOGtm?oc=5)
+
+---
+
+### [Kaohsiung Medical University Team Develops AI Sublingual Vein Analysis Tool to Screen Coronary Heart Disease Risk in Seven to 20 Seconds｜Institute for Biotechnology and Medicine Industry│IBMI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
+
+2026-12-18
+
+Source: [全球醫療採購網](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
 
 ---
 
@@ -117,6 +141,14 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FT
 2026-12-17
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJyZ09DRElTa1dpNFhwLXl6SHIxMWVLR3VyNS1NVjR6TlYxOGVmY09namVLd0lhb3lZMGFuM1NOTkpEV0oyNzl2Z1BBamdYZlZPc1c0blhENDJfUkdqbW1ReWVadDZoVTJ1ZnVIXzZGaFc0QngyNHhwTS11MlhZcjJiSEltR2pCRlpRMjdJbnVNM212YW4xQkF2bHNTWXFzd015TXVNbWtXX0FGMG9BcWZzQWx6S0tfR0xzMHpKSQ?oc=5)
+
+---
+
+### [Common sexual health problem linked to future cardiovascular risk, research finds - Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNpeWRhbHp6MVFUcDlGMFQyWThPZXdwQnlMRVU2U05oOFYtc1dySVZGOHRFSi1GLXBucTdlOTFKa3pzODFZNy1PZ0hLSFpKNUM4Wk9iX052Q3cxZy1yNkI0NkF1NVI3aklVNDk4UFRhYTV0Z0RiZ21iZjR1NnRVS0NOcWpvTmJuaW5BZzVxUkxGN0tkYWdRbkp4NDU5WWQ0SVRlblp2Szly?oc=5)
+
+2026-12-17
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNpeWRhbHp6MVFUcDlGMFQyWThPZXdwQnlMRVU2U05oOFYtc1dySVZGOHRFSi1GLXBucTdlOTFKa3pzODFZNy1PZ0hLSFpKNUM4Wk9iX052Q3cxZy1yNkI0NkF1NVI3aklVNDk4UFRhYTV0Z0RiZ21iZjR1NnRVS0NOcWpvTmJuaW5BZzVxUkxGN0tkYWdRbkp4NDU5WWQ0SVRlblp2Szly?oc=5)
 
 ---
 
@@ -328,11 +360,11 @@ Source: [The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNU
 
 ---
 
-### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 2026-12-14
 
-Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Ynetnews](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlC
 2026-12-12
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGpQZ1dQRnkyS21BcU5SY3h1ZGNseG5vdjI1d04ySHh4MFVaRkpXWnIyWkt6VlVzWVB4SlVDQm5DSzFGRDFtSWI5UmlJT2FoejdNQUFFVlVrT1lZQVAweENVY0hBaWtkZ0ktXzlMQWdUQXl4ZTY3R3kwMU5qdjU2QlpBeU8tV2FFbGRMeFRicWNRQ1dRN2E4Vjd4aXliaEFVYkdTSjdscmNSTmlhOGxGeHVtREZBRVdwUzJj?oc=5)
-
----
-
-### [What Happens to Your Body When You Eat Avocado Toast Every Day, According to Dietitians - Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
-
-2026-12-11
-
-Source: [Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
-
----
-
-### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
-2026-12-11
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
----
-
-### [New Heart Guidelines Reject Booze Benefits, Flag Cannabis](https://news.google.com/rss/articles/CBMingFBVV95cUxNdHRjRHBUSmtxeVBxaFpVUUJfdDVGWUNpSXZaSWFTY3k4WkJHWVhSYTN0dWhBeTNIbFNuV1VpRnlFVk56Sm5fampaR0J4eElGYUNid0V1dzE5LVF5Q3lsUTc3Vm9VNE11S0NXbE5RVjFjTFo4YkhHTTkwSV9BNFdWVW1McVY3b1pDNkhEN0Q5dE1ZQ2x4X1VBZlVNX1hSdw?oc=5)
-
-2026-12-11
-
-Source: [Newser](https://news.google.com/rss/articles/CBMingFBVV95cUxNdHRjRHBUSmtxeVBxaFpVUUJfdDVGWUNpSXZaSWFTY3k4WkJHWVhSYTN0dWhBeTNIbFNuV1VpRnlFVk56Sm5fampaR0J4eElGYUNid0V1dzE5LVF5Q3lsUTc3Vm9VNE11S0NXbE5RVjFjTFo4YkhHTTkwSV9BNFdWVW1McVY3b1pDNkhEN0Q5dE1ZQ2x4X1VBZlVNX1hSdw?oc=5)
-
----
-
-### [Florida Second Chance Act: Mandatory EKG uncovers hidden heart condition in Tampa teen - FOX 13 Tampa Bay](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjBGQy1saUVwUWlQTnJsdTN1U3lVTGUxY0I5by1STDJGMTd1X3Z3dlZSV25MRS1UQ1ZVVmhMOWdCUkVXWGtDWFFkOWdKM01VcmFPMHpaclJlUjVLdzVMNTZ4LVFmc0Z0R19lWVBlNGtJekxvT2V5Um5pc0EtRWNYeGoyUFdRQWh0UDc0UjdCdkV3NTZITmEtZm1JT2RycUc5bnlGSUswaDRJa3g2MTFFTzZrNNIBuAFBVV95cUxQNXFkUU5pOG9BQVhYQm9obW0zU3IwZk9hX0N6Sk9zeU1xbFZrXzFGU29qS0VKWTUyQ2VrMF9uNzVqbXE0dUNSR0JXMENmOXNRdHZiMTRQcEcxbF9ud2lkQ3F2cEI2VXY2bEdSbGg0YVg2REw2ZERtMGVmN0NBRW0zcFZDTllvUTVIVnlaUUxBNmV6aFNDZ1Zqd25fRU42dl8tZU1FZzV0UnBGV0FiV3ZzYmtDZnhIVmQ2?oc=5)
-
-2026-12-11
-
-Source: [FOX 13 Tampa Bay](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjBGQy1saUVwUWlQTnJsdTN1U3lVTGUxY0I5by1STDJGMTd1X3Z3dlZSV25MRS1UQ1ZVVmhMOWdCUkVXWGtDWFFkOWdKM01VcmFPMHpaclJlUjVLdzVMNTZ4LVFmc0Z0R19lWVBlNGtJekxvT2V5Um5pc0EtRWNYeGoyUFdRQWh0UDc0UjdCdkV3NTZITmEtZm1JT2RycUc5bnlGSUswaDRJa3g2MTFFTzZrNNIBuAFBVV95cUxQNXFkUU5pOG9BQVhYQm9obW0zU3IwZk9hX0N6Sk9zeU1xbFZrXzFGU29qS0VKWTUyQ2VrMF9uNzVqbXE0dUNSR0JXMENmOXNRdHZiMTRQcEcxbF9ud2lkQ3F2cEI2VXY2bEdSbGg0YVg2REw2ZERtMGVmN0NBRW0zcFZDTllvUTVIVnlaUUxBNmV6aFNDZ1Zqd25fRU42dl8tZU1FZzV0UnBGV0FiV3ZzYmtDZnhIVmQ2?oc=5)
 
 ---
 

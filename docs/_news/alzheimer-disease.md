@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dementia (alzheimer disease) News"
+title: "Alzheimer's (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# dementia (alzheimer disease) News
+# Alzheimer's (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
+<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Alzheimer's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “dementia” and lists 
 </div>
 
 ## Related News (50)
+
+### [Jab raises hope for Alzheimer’s cure after early trial results - The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5)
+
+2026-12-20
+
+Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5)
+
+---
 
 ### [One simple weekly habit could cut dementia risk by up to 67%, study finds - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
 
@@ -421,14 +429,6 @@ Source: [Gizmodo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN
 2026-12-02
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
-
----
-
-### [‘I raised £500k for my daughter, 3, who has rare childhood dementia - but time is running out to find a cure’ - The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdERXZ1ZIZTZXMFVLaGxxRVRVZktpaE0xd3d5ZVQ2X2xCczV3dkRWc0RVY0VxdTcwYXpBb1JHeVlvVC1WaEtob3N2QnVhWHVZdTRpR0pEOTRPTlBIUDZIUXcweGMzRjRvNEgwa3dnc2VfRnBJXzNhUEtXbjJ5UGdfYkdpdy1kY1FUT3JMQjlBSktMWlNkM1hRaFnSAZwBQVVfeXFMUHlCYXREV2dWSGU2VzBVS2hscUVUVWZLaWhNMXd3eWVUNl9sQnM1d3ZEVnNEVWNFcXU3MGF6QW9SR3lZb1QtVmhLaG9zdkJ1YVh1WXU0aUdKRDk0T05QSFA2SFF3MHhjM0Y0bzRIMGt3Z3NlX0ZwSV8zYVBLV24yeVBnX2JHaXctZGNRVE9yTEI5QUpLTFpTZDNYUWhZ?oc=5)
-
-2026-12-02
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdERXZ1ZIZTZXMFVLaGxxRVRVZktpaE0xd3d5ZVQ2X2xCczV3dkRWc0RVY0VxdTcwYXpBb1JHeVlvVC1WaEtob3N2QnVhWHVZdTRpR0pEOTRPTlBIUDZIUXcweGMzRjRvNEgwa3dnc2VfRnBJXzNhUEtXbjJ5UGdfYkdpdy1kY1FUT3JMQjlBSktMWlNkM1hRaFnSAZwBQVVfeXFMUHlCYXREV2dWSGU2VzBVS2hscUVUVWZLaWhNMXd3eWVUNl9sQnM1d3ZEVnNEVWNFcXU3MGF6QW9SR3lZb1QtVmhLaG9zdkJ1YVh1WXU0aUdKRDk0T05QSFA2SFF3MHhjM0Y0bzRIMGt3Z3NlX0ZwSV8zYVBLV24yeVBnX2JHaXctZGNRVE9yTEI5QUpLTFpTZDNYUWhZ?oc=5)
 
 ---
 

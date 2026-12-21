@@ -3,9 +3,9 @@ layout: default
 title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colorectal cancer). 20 articles, 1 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 26 articles, 1 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # colon cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
-<strong>colon cancer (colorectal cancer)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “colon cancer” and li
 </ul>
 </div>
 
-## Related News (20)
+## Related News (26)
 
 ### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
 
@@ -56,11 +56,51 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFhGV2ZR
 
 ---
 
+### [Ringing the Bell: Maria’s Unexpected Colon Cancer Diagnosis - Kettering Health](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1VHXzhnSF9sVXJSOF9adnR1Z2F5Uk1xMUZET3YxWEpLbFh5Tk1YcVRjXzZ5Q1ZmN0R0RHFRYTd0dkwyemNULXFOYm1RN2duaDg1eVR2ZnR5d0djVEtVUEUwY1BuS2xudm1aSUhUakxlZjdUVVY2YklpejljaW1uSTRoUGdsRFlOQ1NUOWEwMA?oc=5)
+
+2026-12-18
+
+Source: [Kettering Health](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1VHXzhnSF9sVXJSOF9adnR1Z2F5Uk1xMUZET3YxWEpLbFh5Tk1YcVRjXzZ5Q1ZmN0R0RHFRYTd0dkwyemNULXFOYm1RN2duaDg1eVR2ZnR5d0djVEtVUEUwY1BuS2xudm1aSUhUakxlZjdUVVY2YklpejljaW1uSTRoUGdsRFlOQ1NUOWEwMA?oc=5)
+
+---
+
+### [‘Colon Cancer Is Rising in Young Adults. I Was Diagnosed at 31—These Are the Signs You Shouldn’t Ignore.’ - Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxNengzSDJiRi1Qa1dyR1JqbGRyS08tcTU1aU5qOE9wV25QX0l0R2NoazJHa3JrS3l6Tk1OSlhYZ1ZiWE5EZ21yQ0dISjljSmhnVmxONlc1RFhnR0pOYXRId1E4U2tNakVvbGZtRWpMS2J1QzlOaXRYNzE3b1hELXY2TktweTBmUnNpMF9Mc0FDUXlCcDFS?oc=5)
+
+2026-12-18
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMilAFBVV95cUxNengzSDJiRi1Qa1dyR1JqbGRyS08tcTU1aU5qOE9wV25QX0l0R2NoazJHa3JrS3l6Tk1OSlhYZ1ZiWE5EZ21yQ0dISjljSmhnVmxONlc1RFhnR0pOYXRId1E4U2tNakVvbGZtRWpMS2J1QzlOaXRYNzE3b1hELXY2TktweTBmUnNpMF9Mc0FDUXlCcDFS?oc=5)
+
+---
+
 ### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+---
+
+### [Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening - UT MD Anderson](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZmZwNm5IWFIxTDlpN2R0NXRwQzI0UlVDcE5BekF1dF9WWEN0V0c1cHoyRXFPRklaSlFhX2V1X2kyb3diOHM1TllPN2IwLUtIRUlXdklTdU9rTDQ5bmNqa2ZPZlJlNzlLLVBuQUU4OG14RkdxcndlbGM0b2k5Wk9MZnJHMTNLZkNnSXY3R2F4OWNMUlZZM2dVbFJGaHF5MVcwS1M5eXpPQkhoUnNXSkZSR2h4aFlrLWlzZTJzQXNkRDZ3emo3RkxjYmE5X0pSRHpHUFBrZEZYdU9FV2FkMnA2dk9fWGxWMGVwd3J6Rg?oc=5)
+
+2026-12-18
+
+Source: [UT MD Anderson](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZmZwNm5IWFIxTDlpN2R0NXRwQzI0UlVDcE5BekF1dF9WWEN0V0c1cHoyRXFPRklaSlFhX2V1X2kyb3diOHM1TllPN2IwLUtIRUlXdklTdU9rTDQ5bmNqa2ZPZlJlNzlLLVBuQUU4OG14RkdxcndlbGM0b2k5Wk9MZnJHMTNLZkNnSXY3R2F4OWNMUlZZM2dVbFJGaHF5MVcwS1M5eXpPQkhoUnNXSkZSR2h4aFlrLWlzZTJzQXNkRDZ3emo3RkxjYmE5X0pSRHpHUFBrZEZYdU9FV2FkMnA2dk9fWGxWMGVwd3J6Rg?oc=5)
+
+---
+
+### [Higher EASIX, Shorter Survival in RAS/BRAF Wild-Type MSS Metastatic Colon Cancer](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3RkRmpmWWhpbnpvNzNMb2dOOHkxSlZ4dnRoN0NLZ0cyV0FjWXBDRU5YVWlXNUxIenBDeDdQNTFSSmZTSjNsN056RS1Wck81MF9QVElKU3JGeE1ReTdSYXQxS3lkMDhwMkFTTnh2dmhYckQ0TkFvMWpjYnJwSFVpNUFKTFJUaER4NWRJN1JTeDRFTGxZbThRd2I5WWxzZE5USjVIUjBSMA?oc=5)
+
+---
+
+### [ABCC8 limits ACSL4 ubiquitination in colorectal cancer cell models](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcW4xMUQ3dUxhOHYxenB5M2YyR09TelMzdUhmQUt4RW5haDdVSHhiVTVHcjE3WElXMUtfOWd2dzRBX1duYjhqVTdGZDRnT0ZKckZmSXYwQmlZUU5ReEdiRGY3REo3ek9KVWV0V2FhdDhTUlhhaS1ER3F3WUFZV2xWcUVrQjQyZHNma2piUXNwWUpTQ1gzSEE?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcW4xMUQ3dUxhOHYxenB5M2YyR09TelMzdUhmQUt4RW5haDdVSHhiVTVHcjE3WElXMUtfOWd2dzRBX1duYjhqVTdGZDRnT0ZKckZmSXYwQmlZUU5ReEdiRGY3REo3ek9KVWV0V2FhdDhTUlhhaS1ER3F3WUFZV2xWcUVrQjQyZHNma2piUXNwWUpTQ1gzSEE?oc=5)
 
 ---
 
@@ -77,6 +117,14 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi5AFBVV95cU
 2026-12-15
 
 Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2lLVV9ETGMzM1plUHkzdWNJMEhGUW5SUVpJS1pBR0ZfbXpId1EwaWFIeXhsWmo2cFlkSlhYWmJ5d085UkVSSkNTcXEycV90ZG5UZlpaU1ZYc2FwZzVqaVlrVzZkWjJmeDZoX3lJQjZuQjJWN3FsQUt3bW1iWkZmetIBhgFBVV95cUxOVGNvSDZsbjVhZGhEbGtSU3lYU3BLYUh0M2dBRUZCV09meHZIeHhjNWk3NURhRFIzV1dXZUpUSzRJZ2x6bnhHTmF3OElmbGZBX1BjTVhfdHpMSDFYYkZSWFoxNm5aVV9PWlBoeENvRnE2NExPaENkMFhwa1IxcjcxRm4wc1J4UQ?oc=5)
+
+---
+
+### [Could healthy lifestyle changes mitigate genetic colorectal cancer risk? - Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYThpbDRKek1teEhGekpWN2YzZG1Ob2p3ajh4WnpFZllFeUJ1c2dPOFZOMmJXTFE3RE9EXzNYQ2x2Wk9aTWxMaWpEM1Y2U19jMDZmUGtoSzIyZmdjT1ZPZEtxZzQtZDk1aEFTd0N0dlN5Skhib1BXY2l4dXMtMkQtbGw1VmZsbEJ5VWJJTl9ZTVJ5TGlwSUp6US1INExZakNJYWMwNWFzeGFENU5NeHBwQTRfaw?oc=5)
+
+2026-12-15
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYThpbDRKek1teEhGekpWN2YzZG1Ob2p3ajh4WnpFZllFeUJ1c2dPOFZOMmJXTFE3RE9EXzNYQ2x2Wk9aTWxMaWpEM1Y2U19jMDZmUGtoSzIyZmdjT1ZPZEtxZzQtZDk1aEFTd0N0dlN5Skhib1BXY2l4dXMtMkQtbGw1VmZsbEJ5VWJJTl9ZTVJ5TGlwSUp6US1INExZakNJYWMwNWFzeGFENU5NeHBwQTRfaw?oc=5)
 
 ---
 

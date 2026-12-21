@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>bronchitis</li>
-<li>cold urticaria</li>
+<li class="indication-matched">cold urticaria<span class="indication-tag">📰 cold urticaria</span></li>
 <li>conjunctivitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Can you be allergic to winter? Cold urticaria can turn an ice cream into a health risk](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “cold urticaria” → predicted indication “cold urticaria” (L5)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlRHSFdMT19ocFRrWTR5OUVodUNiNjl4Y2NVOW91TjAydEtUX1k1UEVyLUJVZTg2X0lKQ2F0QjR1YmlvdWljNUZKZV9RSVpRcUJNZ2pRUnVSS3lJS3h0dFZ4OC0xQmZ6NGRrUDlFQkNfaU9fdTQ3NXJNVmhRckh2N3dfTnRtd3FDV1pFY25zT1ZNYlXSAZgBQVVfeXFMTkQya0FZWUVGVmh3ODR5YjM1M1c5ODItbTlXMmZBYzVtWXB4ZjVXRlVaWmRSMXVUNDNfTHZLcnR0bkFTQ2lsWG40aE5BMjdKUDZGUkZCUWtzanBtVGpSc29jeHFpbk44V1RxYXJVQ01xaHhEZTktQmJ2OE90Vk9RV0JobzNncTR6dFJnRnRTTTJoVFMzbnJoMDk?oc=5)
+
+---
 
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 

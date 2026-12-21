@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Atenolol News
@@ -166,6 +166,16 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcW
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
+
+---
+
+### [Harsh: “Nvidia Is a Heart Attack,” per Josh Brown. Is the Damage Priced In?](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRU5jY2lkQWVjcHFWS3liODB6U204TmdSaGxGZWhXMlNLVlJWNVZqMV9JaUk5TEZEeEtSMERVdU1ZRTZGcnZFcDk2RnNNU0lmOWllVFc5aHA2ZXd5cFRXUFRzZ2VEY2xNX2o1clpSRC0tZU1kRFRVUldxdzM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [TIKR.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRU5jY2lkQWVjcHFWS3liODB6U204TmdSaGxGZWhXMlNLVlJWNVZqMV9JaUk5TEZEeEtSMERVdU1ZRTZGcnZFcDk2RnNNU0lmOWllVFc5aHA2ZXd5cFRXUFRzZ2VEY2xNX2o1clpSRC0tZU1kRFRVUldxdzM?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQ
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
-
----
-
-### [Cereno Scientific Gets Argentina's Nod for Phase 2b Pulmonary Hypertension Trial](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
 
 ---
 

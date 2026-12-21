@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Megestrol. 7 predicted indications."
 permalink: /news/megestrol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Megestrol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Megestrol?">
-<strong>Megestrol</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Megestrol</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Megestrol with the latest he
 <p><a href="{{ '/drugs/megestrol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Simvastatin Trial Misses Feasibility Target in Recurrent Ovarian Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Simvastatin</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → predicted indication “ovarian cancer” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
+
+---
 
 ### [Deep Learning Model Analyzes Routine Biopsy Slides to Predict Ovarian Cancer Therapy Outcomes](https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0FmVDhGM2pqS3hpZEV3NWFjTlVaWUxLeFBEcW4yS2hySnpTV25aMlVuLThoVUhfR3VFUUhkV1hHN0g0U1JjRnpNSmxpVkNOdXl3eWFwWFVMY2pNakZMcUtSOWVmR05jT0dNQUZXVlQ1UlBqVFcxV1hJVTdWNUoyaEpqYVByMGJXY0ZhNjdHNU5oRTdXRmNXRDEzdVBrdDBNcGY4TUtGaXpIZzhBMDNnMjd5aFlZSFJWZUE?oc=5)
 

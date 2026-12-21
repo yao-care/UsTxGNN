@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Droperidol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Droperidol?">
-<strong>Droperidol</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Droperidol</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>headache disorder</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 <li>hypertrichosis (disease)</li>
 <li>specific developmental disorder</li>
 </ul></li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (44)
+
+### [RSV, When a Common Cold Becomes a Fight to Breathe - BusinessToday Malaysia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEltZXBLLUZUWmNCOXZla1V1WXNzT2p6eFRuMWpBNkttQnB1OVFrNmFJb1NZUHRpLXdOWndjaDJ3UUtkNFFjQjdpZFVZYncxV3g4c2JxSm1BVGZYY0JDYnNuMGMxZFFRbkZjcllxUHZMLU02V3JKR3BGYnZ0bXhHNVQxSVlOQ1pkZktCdUlFRFl2RU5hZ3RiblR3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [BusinessToday Malaysia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEltZXBLLUZUWmNCOXZla1V1WXNzT2p6eFRuMWpBNkttQnB1OVFrNmFJb1NZUHRpLXdOWndjaDJ3UUtkNFFjQjdpZFVZYncxV3g4c2JxSm1BVGZYY0JDYnNuMGMxZFFRbkZjcllxUHZMLU02V3JKR3BGYnZ0bXhHNVQxSVlOQ1pkZktCdUlFRFl2RU5hZ3RiblR3?oc=5)
+
+---
+
+### [Can getting caught in the rain give you a cold? | Common cold - The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VFpHbGdWSE9tTFZKSV9pTmR3TWVUNFlIalZlZm5UclZGeUdBUmlxQnN6M3VtYXB1UjlUdWlXOFFRNzRLRHZQYnhFWmkxTnJkUHhRYUdQU2ZpdHVOR1QxcmRoOVgyZHRlZzY0dGNRWHlZTXlwWjYtWXZINm8?oc=5)
+
+---
+
+### [‘Chemotherapy not administered for common cold’: Allahabad High Court says NSA should be invoked only in the rarest of rare cases - Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWFNWGZRN2VaLVVwMDFBUzc3VWkzVmJYV3VaOHNDOGhzWUo4ZVN2VWhRejZnSk1lYzhBVGVhWEtfTm12UFYyUW9BREtiOVNLeFZ2YlJ2c0Y2NjZXXzB5VEg4c25VZ0VZcmFBUHRKek1yUDFYYVo2aFpCVjVCQjhfYWFXcHJiTkI1eVNrTmdoUGNqR3FpMW5uaHQ0SEoweVpNbDJEalFBZ3NGdWlra2hUOE5UamFiWEFneTQ5YzhEaXdhNEpmQlhEMGp5dmpWZjV3REFrTTJCSTRxNEtKR0NIWWpFMjZlRnVVSW0ySHpXNklfUzVUZTZBMFUtUXZyU0N5SjNkVlphSzBNa1lXTGlqVQ?oc=5)
+
+---
 
 ### [Why a popular ADHD medication is nicknamed the ‘divorce drug’](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFWTmxFbEpNRnYxYjVaa2QtV1FNM0lxZDZMN1BjcUE5c2NrSWNlbFhFRmpvT3d2UEVMRldPQzA3YnpyZlUzZHBqSmJkUlhIeG4yZ1Y1LWpRN19HTXNjZXBIMVQxWmtWa0hFM0pzdnQ2TWxQX0tFM1JvaVVZeGdOb29UQ3pKNGItdjdpOUlRUDd6SG0yNGp1UzJtcEg3SHRfenNMNE5Gclo5ZmJuaFlZSHFNWEc?oc=5)
 

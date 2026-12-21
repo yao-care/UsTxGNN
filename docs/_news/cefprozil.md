@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 
@@ -61,6 +61,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUx
 <span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+---
+
+### [Admission Blood Markers Help Estimate Severe Pneumonia Risk in Children With Adenovirus](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBLVEtsd1E2dU9fcEZFTTIwajJCTU93blFYTVBLWWpwdnhIX2VTc0M5eVVRQUN0Q2JzWnNxQWlQZmwzV1ZFcm9hT3lKTVFtRWo5SXZpUHhwS0xZN0RvcTc4SG9PTDVuTXV1NzlzTzBYRWUweWtMOUpRZDRkaWl0aWpVZDNQelkxWFdyOGNYTmEzYnFKbDAtWUpFcHFMSTZvTmNFRmpWUEo3c3UzeUo4X2hn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBLVEtsd1E2dU9fcEZFTTIwajJCTU93blFYTVBLWWpwdnhIX2VTc0M5eVVRQUN0Q2JzWnNxQWlQZmwzV1ZFcm9hT3lKTVFtRWo5SXZpUHhwS0xZN0RvcTc4SG9PTDVuTXV1NzlzTzBYRWUweWtMOUpRZDRkaWl0aWpVZDNQelkxWFdyOGNYTmEzYnFKbDAtWUpFcHFMSTZvTmNFRmpWUEo3c3UzeUo4X2hn?oc=5)
 
 ---
 

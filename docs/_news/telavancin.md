@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telavancin. 9 predicted indications."
 permalink: /news/telavancin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Telavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Telavancin?">
-<strong>Telavancin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Telavancin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Telavancin with the latest h
 <p><a href="{{ '/drugs/telavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Admission Blood Markers Help Estimate Severe Pneumonia Risk in Children With Adenovirus](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBLVEtsd1E2dU9fcEZFTTIwajJCTU93blFYTVBLWWpwdnhIX2VTc0M5eVVRQUN0Q2JzWnNxQWlQZmwzV1ZFcm9hT3lKTVFtRWo5SXZpUHhwS0xZN0RvcTc4SG9PTDVuTXV1NzlzTzBYRWUweWtMOUpRZDRkaWl0aWpVZDNQelkxWFdyOGNYTmEzYnFKbDAtWUpFcHFMSTZvTmNFRmpWUEo3c3UzeUo4X2hn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBLVEtsd1E2dU9fcEZFTTIwajJCTU93blFYTVBLWWpwdnhIX2VTc0M5eVVRQUN0Q2JzWnNxQWlQZmwzV1ZFcm9hT3lKTVFtRWo5SXZpUHhwS0xZN0RvcTc4SG9PTDVuTXV1NzlzTzBYRWUweWtMOUpRZDRkaWl0aWpVZDNQelkxWFdyOGNYTmEzYnFKbDAtWUpFcHFMSTZvTmNFRmpWUEo3c3UzeUo4X2hn?oc=5)
+
+---
 
 ### [Ceftazidime–Avibactam Shows Favorable Response in Multidrug-Resistant Pneumonia: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVDdkZnQ4Y21WeDQxTTlnTHhQUW9uN2JfNDRYS2ZRTGtkTGpYTFg1Z3B0RXRfVFpjZm1nelZnRzcxd0g0UmZPVlVBNEdTSWxjaXVUYjl2bTI0WE45dDJVQUdoUE5Sc2oxVlQ4QVFYX09WbTdwM0ZiZV90dU1udHVTOTJ0VlVGT25WbVd1WGhzUHNxU19WNDVOZDlCYnNaMXBfX19NM1piZF9CNHJMbGU2VTJGd0xVTEgwdWdha2h6T1Vqc25WaU1EMlowamhMX012RXfSAdcBQVVfeXFMT0hzTzFDZHJXN2hyMEZIbE90eHp6RDlSVFRKSFA3eWEwZ1N5VjEzZUkxS1dLdHZqaHJTM2k0ZHBoZkFsY2piWDRLelgwcEh3LXF5SlhBOVdIQmFDd3Azakl5RlpqVWtUVFBxLUxGV0tkbU9Yd1lzbGJaaEZWdVNpTkJLLVFxQkFHUHdqM3Rta1d3a2JZTW13Y01ZM0JRZVJXNW1BamZ0Q0ptX2E1SzRSYmlhcTk2RWoxaGxsWXhnMjU1Qzk3Y3pmRXMxTmdIOHoyME5mdXRfSnc?oc=5)
 

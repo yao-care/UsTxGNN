@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-20T17:29:24.543402",
+  "last_check": "2026-12-21T05:01:13.076779",
   "seen_pmids": {
     "Abaloparatide": [
       "42836541",
@@ -20980,6 +20980,9 @@
     "Mycophenolate": [
       "43211424",
       "43194531"
+    ],
+    "Ribociclib Succinate": [
+      "43218051"
     ]
   }
 }

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Study of 30,000 People Reveals Which Antidepressants Work Best Long Term](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUNUTE51TGNmUEx5RmRQdENLNlRUZEN4R1hWbWl4aTBNaGZlQ1pHSWNPV2Y0ZkJnRmdOaGt5YUZWSXlQLU41ZjZ0b25OelhWWGI3d242Wk5Oc0VlYWw3cUdKQU5seFVtV0h6LS1lb3ZYajRrUklyZE1OWlFIRWxnQ0V2UmNtWmhHakM0blZXVllLWGRYYWk0eU1Ha1dfeG5ub1E?oc=5)
 
@@ -139,16 +139,6 @@ Source: [Las Vegas Review-Journal](https://news.google.com/rss/articles/CBMihwFB
 <span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [JNS](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
-
----
-
-### [A Major Review Reveals Three Antidepressants That May Outperform Prozac](https://news.google.com/rss/articles/CBMingFBVV95cUxOdTlwLW51dmxJa3VlX0dxQ1J4WUZKMXpRbC1tRTk3NlcyZzVnZURQa1NKeFJ4RW8tY1l5cnZNOWZVR0x4SzY1bmgzQ3Q1VjVyeGU3V1Bic1V0Mkd3SS1LaTZ4OGVwWkw4Q1cxY3M2UzV1c1VxVDFseXcxUnFXVUZubDl1V0lOOUxnakpuZVdTeTA1N0R0bGZUa0NNTU9vUQ?oc=5)
-
-2026-11-21 <span class="news-drug-tag">Duloxetine</span> <span class="news-drug-tag">Fluoxetine</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “fluoxetine” → the news mentions this drug</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMingFBVV95cUxOdTlwLW51dmxJa3VlX0dxQ1J4WUZKMXpRbC1tRTk3NlcyZzVnZURQa1NKeFJ4RW8tY1l5cnZNOWZVR0x4SzY1bmgzQ3Q1VjVyeGU3V1Bic1V0Mkd3SS1LaTZ4OGVwWkw4Q1cxY3M2UzV1c1VxVDFseXcxUnFXVUZubDl1V0lOOUxnakpuZVdTeTA1N0R0bGZUa0NNTU9vUQ?oc=5)
 
 ---
 

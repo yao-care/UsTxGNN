@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Morphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
 
@@ -281,16 +281,6 @@ Source: [People.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTE
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [LiveWire Calgary](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5)
-
----
-
-### [Retraction: Pharmacogenetics of morphine poisoning in a breastfed neonate of a codeine-prescribed mother - The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXFGeVBXcklSSDNlRjM2dFUtU0ZHTUw1TW5iRDRId1Viczhua094UTZsaFlXSWxsQlNxLV9ON2xacjJuaVBpVGU4MTd5WE9vTDZrNl9LcXJwc3AwSGNmMDBIRWFiendXdzcteGtEaFVFZDhLLXo0Y0U5SXFDOElkdHVLVWdfU0RVMWhN?oc=5)
-
-2026-11-21 <span class="news-drug-tag">Codeine</span> <span class="news-drug-tag">Morphine</span>
-
-<span class="news-basis">Link: “morphine” → the news mentions this drug</span>
-
-Source: [The Lancet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXFGeVBXcklSSDNlRjM2dFUtU0ZHTUw1TW5iRDRId1Viczhua094UTZsaFlXSWxsQlNxLV9ON2xacjJuaVBpVGU4MTd5WE9vTDZrNl9LcXJwc3AwSGNmMDBIRWFiendXdzcteGtEaFVFZDhLLXo0Y0U5SXFDOElkdHVLVWdfU0RVMWhN?oc=5)
 
 ---
 

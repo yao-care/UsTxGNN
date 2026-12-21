@@ -111,16 +111,6 @@ Source: [Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT
 
 ---
 
-### [Healthy Plant-Based Diets Tied to Better Long-Term Outcomes](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEFPbHNsWnIzLVY2YURhek9ZM2pyd2FNcDBkbDNmVEt3N051TWVJWUpfNFRUTG93VEliMHdzWC1qQ0VzekU0WDVwR1NEbWJ5RWlQUGlUcEI4YXpQWUpLRmh4WUs5dlU1XzBZSmwzekhlS05hS29EblFRbGVZZHNTTl83SWZtLXgyQzBOR2tMMmQxd0tqaUl1ajVBdEVYRWZ6Yll4WEc2ei1lejBSLVE?oc=5)
-
----
-
 ### [GENinCode Shares Jump 14% as Heart Disease Risk Test Submitted to US FDA - Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
 
 2026-12-18 <span class="news-indication-tag">heart disease</span>
@@ -161,16 +151,6 @@ Source: [全球醫療採購網](https://news.google.com/rss/articles/CBMirAFBVV9
 
 ---
 
-### [New heart disease guidelines change how doctors calculate risk – and how you can lower it - Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
-
----
-
 ### [New heart disease guidelines change how doctors calculate risk – and how you can lower it - The Conversation](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJyZ09DRElTa1dpNFhwLXl6SHIxMWVLR3VyNS1NVjR6TlYxOGVmY09namVLd0lhb3lZMGFuM1NOTkpEV0oyNzl2Z1BBamdYZlZPc1c0blhENDJfUkdqbW1ReWVadDZoVTJ1ZnVIXzZGaFc0QngyNHhwTS11MlhZcjJiSEltR2pCRlpRMjdJbnVNM212YW4xQkF2bHNTWXFzd015TXVNbWtXX0FGMG9BcWZzQWx6S0tfR0xzMHpKSQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">heart disease</span>
@@ -178,6 +158,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FT
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [The Conversation](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJyZ09DRElTa1dpNFhwLXl6SHIxMWVLR3VyNS1NVjR6TlYxOGVmY09namVLd0lhb3lZMGFuM1NOTkpEV0oyNzl2Z1BBamdYZlZPc1c0blhENDJfUkdqbW1ReWVadDZoVTJ1ZnVIXzZGaFc0QngyNHhwTS11MlhZcjJiSEltR2pCRlpRMjdJbnVNM212YW4xQkF2bHNTWXFzd015TXVNbWtXX0FGMG9BcWZzQWx6S0tfR0xzMHpKSQ?oc=5)
+
+---
+
+### [New heart disease guidelines change how doctors calculate risk – and how you can lower it - Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
 
 ---
 
@@ -363,9 +353,9 @@ Source: [American Medical Association | AMA](https://news.google.com/rss/article
 
 ### [Erectile dysfunction and low sperm may be signs of serious health concerns](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXB2QXpzY054TjRjU1pUb0hSOW5vY2RpM09DTFdnNFNkeEZSQ0xyRmFUN21PUGd0TWtlTWtaSnFlQW1CR2IxUGZTZGRsVkphNWlOeG10X2dWNE1xVVJuT3k3c2JER01JUm1JcXVoaVF3d0o1Y2tYNDVXY0E3SXhlUFZxcDB4WVkxWjdWRFJ0RzNfUGRocmc?oc=5)
 
-2026-12-16 <span class="news-indication-tag">cardiovascular disease</span>
+2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
 
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [CNN](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXB2QXpzY054TjRjU1pUb0hSOW5vY2RpM09DTFdnNFNkeEZSQ0xyRmFUN21PUGd0TWtlTWtaSnFlQW1CR2IxUGZTZGRsVkphNWlOeG10X2dWNE1xVVJuT3k3c2JER01JUm1JcXVoaVF3d0o1Y2tYNDVXY0E3SXhlUFZxcDB4WVkxWjdWRFJ0RzNfUGRocmc?oc=5)
 
@@ -538,6 +528,16 @@ Source: [Ynetnews](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlC
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5); “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGpQZ1dQRnkyS21BcU5SY3h1ZGNseG5vdjI1d04ySHh4MFVaRkpXWnIyWkt6VlVzWVB4SlVDQm5DSzFGRDFtSWI5UmlJT2FoejdNQUFFVlVrT1lZQVAweENVY0hBaWtkZ0ktXzlMQWdUQXl4ZTY3R3kwMU5qdjU2QlpBeU8tV2FFbGRMeFRicWNRQ1dRN2E4Vjd4aXliaEFVYkdTSjdscmNSTmlhOGxGeHVtREZBRVdwUzJj?oc=5)
+
+---
+
+### [What Happens to Your Body When You Eat Avocado Toast Every Day, According to Dietitians - Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
 
 ---
 

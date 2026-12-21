@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iohexol. 2 predicted indications."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Iohexol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Iohexol?">
-<strong>Iohexol</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Iohexol</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Iohexol with the latest heal
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Why Nervousness Around Advance Booking Of King Is Unfounded: A Shah Rukh Khan Box Office Tsunami Is Coming](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">nervousness</span>
+
+<span class="news-basis">Link: “nervousness” → predicted indication “anxiety” (L5)</span>
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
+
+---
 
 ### [Rescue dog spent 614 days waiting for someone to see past his nervousness. Then a couple showed up with bacon and changed his life - Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
 

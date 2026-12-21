@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
+
+---
 
 ### [Can Parkinson’s Be Stopped When It First Starts? - The Seattle Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcl9FVC1XalVzU29kRmxxUHNVZlRsMnlGbThFSlJCSTgya3VmM3dUbmRKTUhzWUJFUENfZWVTZXdOa01IM1hBRVlSekJXVUptTV84dWRMTEVWaklXdXJ3WkVyQkRadGJIUWJzYjZJU0Z5dXMyRjZUSGZIZEltRUlRZklMLU9xcU9kbTAwN2NPQml2OUE?oc=5)
 

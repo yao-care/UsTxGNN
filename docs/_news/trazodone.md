@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,11 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
 
-2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+2026-12-20 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
@@ -55,7 +55,7 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ
 
 ### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
 
-2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">Parkinson's</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
@@ -430,16 +430,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kWllBOW1TM3FIazFnVlhqWGFjZXFiOGp3dHMtYlNlV2dONTlENmZDaERYSzhFalRUdjFROE9DTlNzZmMxSGJJbDYyUVUzc0otRnNrTVR3dmpCTE1NdWhz?oc=5)
-
----
-
-### [A Major Review Reveals Three Antidepressants That May Outperform Prozac](https://news.google.com/rss/articles/CBMingFBVV95cUxOdTlwLW51dmxJa3VlX0dxQ1J4WUZKMXpRbC1tRTk3NlcyZzVnZURQa1NKeFJ4RW8tY1l5cnZNOWZVR0x4SzY1bmgzQ3Q1VjVyeGU3V1Bic1V0Mkd3SS1LaTZ4OGVwWkw4Q1cxY3M2UzV1c1VxVDFseXcxUnFXVUZubDl1V0lOOUxnakpuZVdTeTA1N0R0bGZUa0NNTU9vUQ?oc=5)
-
-2026-11-21 <span class="news-drug-tag">Duloxetine</span> <span class="news-drug-tag">Fluoxetine</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMingFBVV95cUxOdTlwLW51dmxJa3VlX0dxQ1J4WUZKMXpRbC1tRTk3NlcyZzVnZURQa1NKeFJ4RW8tY1l5cnZNOWZVR0x4SzY1bmgzQ3Q1VjVyeGU3V1Bic1V0Mkd3SS1LaTZ4OGVwWkw4Q1cxY3M2UzV1c1VxVDFseXcxUnFXVUZubDl1V0lOOUxnakpuZVdTeTA1N0R0bGZUa0NNTU9vUQ?oc=5)
 
 ---
 

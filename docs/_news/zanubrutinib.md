@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Zanubrutinib News
@@ -39,6 +39,46 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 </div>
 
 ## Related News (50)
+
+### [Neuroblastoma Gene Signature Tracks Risk in Single-Cell Analysis](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
+
+---
+
+### [Small Taiwanese Neuroblastoma Study Finds No Significant Survival Difference Across Eras](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRoV2xPeUVRRHRqSC1MSHZBdUp3bGgwVWhpMUlmcTg5WDJtNTc5MTlwMndEd2w3RFVaSGliSlUxaklLY1YwU3lhLWVxTF8yT01oWTJXdWxEX1l3VVZsUkVTNkNISEUybnppX2FCOW5WNFJWVmRaeng0X3owYVBHT1ZaaHFxWEtja0x0ZmkxZDNzUlJ3OUctUFBZTndKU1p1cWdzZnFfZ1huVUFxOHJKYTRDaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRoV2xPeUVRRHRqSC1MSHZBdUp3bGgwVWhpMUlmcTg5WDJtNTc5MTlwMndEd2w3RFVaSGliSlUxaklLY1YwU3lhLWVxTF8yT01oWTJXdWxEX1l3VVZsUkVTNkNISEUybnppX2FCOW5WNFJWVmRaeng0X3owYVBHT1ZaaHFxWEtja0x0ZmkxZDNzUlJ3OUctUFBZTndKU1p1cWdzZnFfZ1huVUFxOHJKYTRDaw?oc=5)
+
+---
+
+### [Parents Take Child To Faith Healers For 18 Months, Ignore Cancer Treatment; Stage II Neuroblastoma Advances To Critical Stage IV](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [NewsX](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
+
+---
+
+### [Arrotex takes over supply of the neuroblastoma therapy in Australia](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTdRWGc0TklfWkR2Y3MzQ2dfTzNobWVyR29PU3hyLVNTT2dYRnRTYnV5eXdDUXl1WmVISFc4QkRKVEtTQW9EVzFMVEx2VVEwTjhmM18tdWZLczNzbDZmbzFJeVl0OHJHZTE0S3VEaGRjbU9WOW5XdGFYc2xidUxLYjVSY29VeXA3Y2EtbnhqNVZwS3RkU0c5U09UOUxWbUsw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [PharmaDispatch](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTdRWGc0TklfWkR2Y3MzQ2dfTzNobWVyR29PU3hyLVNTT2dYRnRTYnV5eXdDUXl1WmVISFc4QkRKVEtTQW9EVzFMVEx2VVEwTjhmM18tdWZLczNzbDZmbzFJeVl0OHJHZTE0S3VEaGRjbU9WOW5XdGFYc2xidUxLYjVSY29VeXA3Y2EtbnhqNVZwS3RkU0c5U09UOUxWbUsw?oc=5)
+
+---
 
 ### [BeOne Medicines Highlights Chemo-Free Lymphoma Trial Win, Eyes 2027 FDA Filing](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnZoX1RMcmtEOGJIdDM4Tk1nUVNHcVdSTm95QjVaOGRnclo3RGtGZzh1RE1RdDNya19TaHZWYkRVcVU2V0VGRWRCOEFhbkMwVExnVjFVNF9RMVl5ZjVDVlZrZHZLdHlXVmJHcnc5YzhLLWRFQlUwbmMtLU9KTEVqdDI0X0hxZVRmMGxKSFN6cVlpR1dCRWJWTVB1emhaTVdMOE5EcG1TSl85RjBocjBDMWdPZjZ5MHBtZGY0d3BpeVg5bkxXSy1WdG9DWHBVNDJVNnlRRQ?oc=5)
 
@@ -497,46 +537,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeTh
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk1VUJORl83Qk05ZFRSeVE2cE1VVHpOYTI1S1VDbXV1V2R4NjM5dnNFVHlQMkhmd0czTWFfT3Q1VkxPUWFnYXM4UFZkY1Q3M0U5c2NBXzhZenNhVjB3TURGMGR0R1V0T3Jn?oc=5)
-
----
-
-### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
----
-
-### [Experimental mRNA vaccine shrinks neuroblastoma tumors by 70% in preclinical tests](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Periskopi](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
-
----
-
-### [Sharing Lily’s Story on International Neuroblastoma Awareness Day - Alex's Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GSmRwMzZUVlBESTN0Ym9zSEo2aU8zaWVWV0k4T1hmODdtREd4ME9ySXBHNmI0Vm1iNEJjQ0tpNlZxQ2RTdFRTdTdxZE41QW9KNVpTX041LWlqek4wczZSeW8xY0NNUDhzUWNvTVQ3ZTRETEZVV2Qtbw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GSmRwMzZUVlBESTN0Ym9zSEo2aU8zaWVWV0k4T1hmODdtREd4ME9ySXBHNmI0Vm1iNEJjQ0tpNlZxQ2RTdFRTdTdxZE41QW9KNVpTX041LWlqek4wczZSeW8xY0NNUDhzUWNvTVQ3ZTRETEZVV2Qtbw?oc=5)
-
----
-
-### [Community rallies for Allie (6) in neuroblastoma battle as GoFundMe nears €65k - Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVtY3F2TC1qUlg1dmdQcl9Ec21abDlKZDNYSVlLT3EzNEgwUXJPXzktc21EUW5SRTl0VkFfWEZsMlQtVUtPWE1UVC1hR3lrdFQ1RFA5TnR3TGltZ0VQUFdzcGJXSEh4ekdGTW1lUkR5dzV0Ni1ZWG14THUyVFlJUUdyX1FpRlFUeFp6UTNR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Irish Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVtY3F2TC1qUlg1dmdQcl9Ec21abDlKZDNYSVlLT3EzNEgwUXJPXzktc21EUW5SRTl0VkFfWEZsMlQtVUtPWE1UVC1hR3lrdFQ1RFA5TnR3TGltZ0VQUFdzcGJXSEh4ekdGTW1lUkR5dzV0Ni1ZWG14THUyVFlJUUdyX1FpRlFUeFp6UTNR?oc=5)
 
 ---
 

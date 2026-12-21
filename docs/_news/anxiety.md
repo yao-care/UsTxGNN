@@ -3,9 +3,9 @@ layout: default
 title: "nervousness (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nervousness (anxiety). 2 articles, 11 related drugs."
+description: "Health news about nervousness (anxiety). 3 articles, 11 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # nervousness (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about nervousness (anxiety)?">
-<strong>nervousness (anxiety)</strong> currently has <strong>2 news articles</strong> and 11 related drugs.
+<strong>nervousness (anxiety)</strong> currently has <strong>3 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “nervousness” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Why Nervousness Around Advance Booking Of King Is Unfounded: A Shah Rukh Khan Box Office Tsunami Is Coming](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
+
+2026-12-21
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
+
+---
 
 ### [Rescue dog spent 614 days waiting for someone to see past his nervousness. Then a couple showed up with bacon and changed his life - Scoop Upworthy](https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2hLLXhKVmVHYTBOTEIxMERjQnlTM2w4YkFhUXpVcDF5bndGd3FKX2lJbDdXM3lKalRZdDgyeUtLTWlNcTBNMlkzelhFS0dBU2ZIQWpqRFJkak51Vlg4Qm1IT0Nta2pfa1V4OTlCT2NfZFV3Zk9nZkg0V2RSc1VuT0FtYVZNc3pCZzBGZUg0Sk8?oc=5)
 

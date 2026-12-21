@@ -3,9 +3,9 @@ layout: default
 title: "hiv infection (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hiv infection (HIV infection). 40 articles, 8 related drugs."
+description: "Health news about hiv infection (HIV infection). 41 articles, 8 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # hiv infection (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
-<strong>hiv infection (HIV infection)</strong> currently has <strong>40 news articles</strong> and 8 related drugs.
+<strong>hiv infection (HIV infection)</strong> currently has <strong>41 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page brings together the latest health news about “hiv infection” and l
 </ul>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
 
@@ -92,6 +92,14 @@ Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUx
 2026-12-16
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
+
+---
+
+### [CATIE | Canadian study examines drivers of aging-related health issues in older people with HIV - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
+
+2026-12-16
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHhROENJbDExcGpEdHpxRVRzZUh5YURpX2hxZUpzbHZ6YVV6VHNneXhqenFFQTNwWUhWSXViaWdpcjhFTk9kT1p5YTlTVGJ4RkFUX2tFQVZxaTBqNjJkUzdLbmVOMDBGTTF1ZG9lWDFBRUgzdllDMXJjTTNjRGdVamNSclBmdWI2eDlKTkE3ay1RMS1qazJxR0RGRHFnZ3hhS1J4T0xLV0F5QjNUcVJmUkJDelpRU0ViSVRMNXVYaTNzZw?oc=5)
 
 ---
 

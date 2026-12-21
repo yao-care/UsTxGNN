@@ -242,6 +242,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNO
 
 ---
 
+### [Low-Carb, High-Fat Diet Linked to Slower Cognitive Decline - Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
+
+---
+
 ### [Higher risk of acute kidney injury both before and after dementia diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">dementia</span>
@@ -529,16 +539,6 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMipAFBVV95c
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMihgFBVV95cUxONndtTmp0WTk1blFtZFM3am1hd0hTNFNpOUF4TmI2OFMzbTgxVTFEUTBmWUR5SUdPX0NVVmY2TUN2d2pHZTNXRnZLNHFwa2c3YmRoSmM1eUYwSW5TMjF4LW1sMXE1bVRMdlNpQkg0M0hyN0dvUWFhSmFtM3NDazRBckhpMWF0UdIBiwFBVV95cUxNdC1oR0J1c2xXY2xyVFVOZ2k1UmZXUU1jcjk2QUZ2ZGtRUDFQam14SUxMcEtIQnRiemJnall3NVdjbFdDcWNvUzFMWkw3OTFnd0Fpdk90NmwzOF9QYnlhQzU2MXNIWDctUDhyU0ctTXlGa1JmY1dIdHhaVWl3RTJlak53ZXd2ekFuMm5Z?oc=5)
-
----
-
-### [A Gift Guide for Everyone, No One, and Karen, Who Has Dementia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNERqMXFMUm4zOGJZTUloQy1GcTFqMU5PTmk0OGJhSGhEbVE1NFFZWkZ1ZEZMZlI5X2ExVmo2NDBhallHM3ZtQmlrWC1COUFHcTBnRHhiS1MxdWRacjZSSl9oYzNQdUxhdDVBSHRyV3pCbE5pTDJvLWUwOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Longreads](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNERqMXFMUm4zOGJZTUloQy1GcTFqMU5PTmk0OGJhSGhEbVE1NFFZWkZ1ZEZMZlI5X2ExVmo2NDBhallHM3ZtQmlrWC1COUFHcTBnRHhiS1MxdWRacjZSSl9oYzNQdUxhdDVBSHRyV3pCbE5pTDJvLWUwOA?oc=5)
 
 ---
 

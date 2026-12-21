@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
+
+---
 
 ### [Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5)
 
@@ -189,6 +199,16 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
 
 Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
+
+### [Persistent post-herpetic neuralgia: Beware of complications that can cause insomnia.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
 
 ---
 

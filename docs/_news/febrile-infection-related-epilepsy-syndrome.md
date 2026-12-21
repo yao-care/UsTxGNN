@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 13 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 14 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
+
+2026-12-18
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
+
+---
 
 ### [Crews scramble to put out 2 separate NKY house fires - FOX19 | Cincinnati](https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3F0am5Ba0JhcjVFYzRJYnFGdWtScHlETGt4QUZrMDVpS0xrZUM1OEloSmNONTdySlliVFBHSDIzSXZkVDd6Q0tYaERWYjV3YlNuMlhCNXRyUkJRNzdCRDd6T1lTTDV2U3RVa0ozSDc1RWFvZDItVTMyWVVUV2I1Q1BrQjRkLTE2ZFEw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 5 articles, 8 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 6 articles, 8 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>5 news articles</strong> and 8 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Smoking weed to sleep? New study reveals a surprising risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jclhZaERLeEpMb1BSYkdwUWhxM3RHbG1JbUFZeGtGSkU5MGtjTDRhU2FrVGJRMl94NEtPU0xDWV9DenMwSFFrUURKcE83MGRpV0JsSmR4WmxneEhNZDI2VDRpQktqMzc2ZHZRVDhxam9WdmEtNkQ40gF8QVVfeXFMTWJQMVhPclBBRjIyay1CdjY1SXhfVGlnQ1lfWFJtWlByMzRTTy11SlVUdEM0bTdYNWdJT0NXX3ZpLVBWUnVXWUFhRWdld1ZTV0l2VHFRUnR4Z0dEb3dZWGVmZ0VjSXhwM2xCamhfZUlpUFF3Y014NnlIT1V6aA?oc=5)
 
 2026-12-17
 
 Source: [NewsNation](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jclhZaERLeEpMb1BSYkdwUWhxM3RHbG1JbUFZeGtGSkU5MGtjTDRhU2FrVGJRMl94NEtPU0xDWV9DenMwSFFrUURKcE83MGRpV0JsSmR4WmxneEhNZDI2VDRpQktqMzc2ZHZRVDhxam9WdmEtNkQ40gF8QVVfeXFMTWJQMVhPclBBRjIyay1CdjY1SXhfVGlnQ1lfWFJtWlByMzRTTy11SlVUdEM0bTdYNWdJT0NXX3ZpLVBWUnVXWUFhRWdld1ZTV0l2VHFRUnR4Z0dEb3dZWGVmZ0VjSXhwM2xCamhfZUlpUFF3Y014NnlIT1V6aA?oc=5)
+
+---
+
+### [Persistent post-herpetic neuralgia: Beware of complications that can cause insomnia.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
+
+2026-12-16
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
 
 ---
 

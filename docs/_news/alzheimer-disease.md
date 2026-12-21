@@ -176,6 +176,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNO
 
 ---
 
+### [Low-Carb, High-Fat Diet Linked to Slower Cognitive Decline - Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
+
+2026-12-14
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
+
+---
+
 ### [Higher risk of acute kidney injury both before and after dementia diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
 
 2026-12-14
@@ -421,14 +429,6 @@ Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5
 2026-12-02
 
 Source: [Gizmodo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN3pNMmNVcjhEeXl6TThfa3RGc2V4UkZEaDlqcUktTjlKYUNSbWZYWGhXa3h4eVdFZy0wdUJpYUNudWY3LTVPblhEVlhPT1BGckI5UWpiSFQ2ZlR5cUlEQXBiQ2g0Y1AtRkhPZ1cyd2VCSmNWT3poTlhXbUoxbDRkNXNyZUo5c0tYWW9CaVNhdkE?oc=5)
-
----
-
-### ['My little girl, 3, has dementia and time is running out to save her' - The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
-
-2026-12-02
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
 
 ---
 

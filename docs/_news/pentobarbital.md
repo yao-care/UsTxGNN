@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pentobarbital. 9 predicted indications."
 permalink: /news/pentobarbital/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Pentobarbital News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Pentobarbital?">
-<strong>Pentobarbital</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Pentobarbital</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,113 @@ This page combines the AI-predicted indications for Pentobarbital with the lates
 <li>major affective disorder</li>
 <li>frontorhiny</li>
 <li>monogenic obesity</li>
-<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
+<li>trichotillomania</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pentobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
+
+---
+
+### [Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal](https://news.google.com/rss/articles/CBMirwFBVV95cUxOemdtWkptSlZCZE9Pc2dOS0VrMklCWGZpUTVibHZ4LTVXVjZDcnRtb1FQYldUdWxPZnJhWk01ODgzQ3p3V3VITTBjSk9vTGxZNzhudzRxbGVSMy1JZFc0MW00VUU5d3BTMEtiamRjZDQxUWJrb2ZBdm0zd3BIc1ZPdmVSaWxCUllpaEdyZ3g2T0Z4WlNEN3BoUjE0M25MaUdFRU45dGxlR2pCWlAzLWJR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMirwFBVV95cUxOemdtWkptSlZCZE9Pc2dOS0VrMklCWGZpUTVibHZ4LTVXVjZDcnRtb1FQYldUdWxPZnJhWk01ODgzQ3p3V3VITTBjSk9vTGxZNzhudzRxbGVSMy1JZFc0MW00VUU5d3BTMEtiamRjZDQxUWJrb2ZBdm0zd3BIc1ZPdmVSaWxCUllpaEdyZ3g2T0Z4WlNEN3BoUjE0M25MaUdFRU45dGxlR2pCWlAzLWJR?oc=5)
+
+---
+
+### [FDA Approves First GLP-1, Amylin Combination for Obesity - Drug Topics](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5)
+
+---
+
+### [AbbVie expands its obesity pipeline with a $150M upfront deal in China - Endpoints News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHdfOXFFZk1jRjlZUnNESjNScTlod1hOQm9hY2htZC1lenJ1WDN5cllXb0hDMThVQV8tWm1RV2xvNElDSl95amMwbnc0cU1rcE8yZ2dRTXh3a0sxR0NsY214dmJqaGJMaXlwLXFxa3FpUkEwMGJuRHhINlB1NUJyUi1fTWxNQmE3LVFmdm00ck1QVTN6NWNEMg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHdfOXFFZk1jRjlZUnNESjNScTlod1hOQm9hY2htZC1lenJ1WDN5cllXb0hDMThVQV8tWm1RV2xvNElDSl95amMwbnc0cU1rcE8yZ2dRTXh3a0sxR0NsY214dmJqaGJMaXlwLXFxa3FpUkEwMGJuRHhINlB1NUJyUi1fTWxNQmE3LVFmdm00ck1QVTN6NWNEMg?oc=5)
+
+---
+
+### [AbbVie in Exclusive Licensing Pact With Raynovent for Potential Obesity Drug](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0hURmpRa2pBdVRRUVozWV9YOENFdGpNdzRreDVhTkNsYnZFZ3lYQWtCZy1tZFVFY2luUnFHNDdnT1U2N1FfVGRxMGktYVJobVdWZzk1blBNOHR4Y0xHYnRySDJRLThqZVN6YlNtUVpKcWFGR2RfVlBBWkZ1ZFNmOVZZdEI4NnJVZDF6US01NUlGWWRxOURJazFrbVFlWEZnQWhfeVA1a3l3V0Z6NXlienFia1hCM29xS2NF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0hURmpRa2pBdVRRUVozWV9YOENFdGpNdzRreDVhTkNsYnZFZ3lYQWtCZy1tZFVFY2luUnFHNDdnT1U2N1FfVGRxMGktYVJobVdWZzk1blBNOHR4Y0xHYnRySDJRLThqZVN6YlNtUVpKcWFGR2RfVlBBWkZ1ZFNmOVZZdEI4NnJVZDF6US01NUlGWWRxOURJazFrbVFlWEZnQWhfeVA1a3l3V0Z6NXlienFia1hCM29xS2NF?oc=5)
+
+---
+
+### [AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival - Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5)
+
+---
+
+### [AbbVie signs up to $2.2 billion deal with China's Raynovent for obesity drug - Fresno Bee](https://news.google.com/rss/articles/CBMibkFVX3lxTFBxcTMxRDBkTmJ6Zi1SNmQ4cWlTRXNxSXFfMGE4V3pDX1RWc3dRTDNzclctM3BWN0h2NHB4OVMxR3F2Z3hTSUxmU2Z4cVd0ME52NkQyWXpKNm1DYUREVE9nQ29xM1Zlck9fd2pqbjZR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Fresno Bee](https://news.google.com/rss/articles/CBMibkFVX3lxTFBxcTMxRDBkTmJ6Zi1SNmQ4cWlTRXNxSXFfMGE4V3pDX1RWc3dRTDNzclctM3BWN0h2NHB4OVMxR3F2Z3hTSUxmU2Z4cVd0ME52NkQyWXpKNm1DYUREVE9nQ29xM1Zlck9fd2pqbjZR?oc=5)
+
+---
+
+### [Human dental pulp stem cell derived exosomes inhibit adipogenesis and obesity by activating Wnt/β-catenin signaling](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQ1NKSmwtUXllb1JCQm52UlNqTEp3U2J6S2dxcXNIbGV4ZS1aV1RTM21IMFFjcjg0VFJnWnU3Q0JNSTl4VFZxd0NYV296Q2lyWFcxY1J2eW5MWUwtRDdV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQ1NKSmwtUXllb1JCQm52UlNqTEp3U2J6S2dxcXNIbGV4ZS1aV1RTM21IMFFjcjg0VFJnWnU3Q0JNSTl4VFZxd0NYV296Q2lyWFcxY1J2eW5MWUwtRDdV?oc=5)
+
+---
+
+### [3 Obesity Drug Stocks for 2027 as Oral Treatments Reshape the Market - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVW9lMnpYU0tBOHdPa0dGMXRHTmRHMVZrTjRSTWpUdnZFOXJxTVVJdW5paEM3bDNuckswNzIxWFRqWnJyTW5DdkdPcS10X3Q3RTBSajYwdXM3amZFMnNIRUEyNFE3Ml9yMk54R0dVTnVkeTNWX25FZmZZMFU1a1BxbnVyTmpzalFKTVVhSFU1V1Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVW9lMnpYU0tBOHdPa0dGMXRHTmRHMVZrTjRSTWpUdnZFOXJxTVVJdW5paEM3bDNuckswNzIxWFRqWnJyTW5DdkdPcS10X3Q3RTBSajYwdXM3amZFMnNIRUEyNFE3Ml9yMk54R0dVTnVkeTNWX25FZmZZMFU1a1BxbnVyTmpzalFKTVVhSFU1V1Q?oc=5)
+
+---
+
+### [Ascletis Starts Phase I Trial of Once-Weekly Oral Obesity Drug ASC36_37o - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzZRdnpVbGFxNGhUamxCdndxYlZDRHhBVTAxYTJHdkZIZXBtVktfVTFuYktpQThhREl0dUc1MlVsWm1zeVpwZW84M1dsbHBxa21NaXhMTHZwYTdMZ0tSYzdLTGhqb3RVVDlsU2pENjV3TVhtV0hFV3FfVWw5bk9CU1RxcXdUVkNITTVOaUtTZzJqb0JJZVVBUEZEYnE3OV9GeDgyRmFWZ00wczVkTG9Yakh2eHNFeDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzZRdnpVbGFxNGhUamxCdndxYlZDRHhBVTAxYTJHdkZIZXBtVktfVTFuYktpQThhREl0dUc1MlVsWm1zeVpwZW84M1dsbHBxa21NaXhMTHZwYTdMZ0tSYzdLTGhqb3RVVDlsU2pENjV3TVhtV0hFV3FfVWw5bk9CU1RxcXdUVkNITTVOaUtTZzJqb0JJZVVBUEZEYnE3OV9GeDgyRmFWZ00wczVkTG9Yakh2eHNFeDA?oc=5)
+
+---
 
 ### [The FDA Just Approved Glemway, a New GLP-1 for Obesity - Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
 
@@ -440,96 +540,6 @@ Source: [Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUx
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
-
----
-
-### [Viking Therapeutics Eyes 2027 Obesity Drug Results as It Prepares for Potential Launch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1ppNWFFM3EyR3E0LWRJdUlpdDdQNk15QS15UThYS2RsZG44bHpKQ2hHdkpfS2xWa3FoZ2hhWXhFLW50WXdqcmdlUFBsXzZvbHhzX1R6SEdaZjhHcUF5bXdOU01maFF4MDhvbEFvVDNKX2xXSVdGNlNVVkZJX0xBejZXTE9FSlFIVDZpZEo1UTc4U0FJUEtPR1gweEZ4dVZvRXJMbFdmSWxrWHpLVDk1bUl5OWlSdThIY29fS200ck1FU0N2ZWZuWkJGU2xrRk5QcjA4R1NNWUJXWVFfQmYtSw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1ppNWFFM3EyR3E0LWRJdUlpdDdQNk15QS15UThYS2RsZG44bHpKQ2hHdkpfS2xWa3FoZ2hhWXhFLW50WXdqcmdlUFBsXzZvbHhzX1R6SEdaZjhHcUF5bXdOU01maFF4MDhvbEFvVDNKX2xXSVdGNlNVVkZJX0xBejZXTE9FSlFIVDZpZEo1UTc4U0FJUEtPR1gweEZ4dVZvRXJMbFdmSWxrWHpLVDk1bUl5OWlSdThIY29fS200ck1FU0N2ZWZuWkJGU2xrRk5QcjA4R1NNWUJXWVFfQmYtSw?oc=5)
-
----
-
-### [Trichotillomania Linked to Higher Hospital Use](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">trichotillomania</span>
-
-<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
-
----
-
-### [Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity? - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMlY0SnRwcXk3TDBuMlc3S0l6cTVFaldfckIybDRPdTU1emdaNVVsOTBKYlloWWFCT05WT002dTJfQ3A1VzhoRkRvaVo1eGNpRTJPVDc4RWZ1QlNaUzNfQjlJRGl6U01Ec1lyRW95RnlsSGI0M2hrMTR3?oc=5)
-
----
-
-### [Scientists Discover a Natural Sugar That May Help to Burn Visceral Fat](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVRsbUlYWlJGaXhYb0JuMURrdy1Nck50cEplNlBjamZkUHl6RG9RUkVmZzhaWklYRExHeGdyeHZjdFB6SGZUcHE5S3B2d2o5UlVJZG9YTm5VUWw1Qk43UzQ1bGNuQVdoUElfVXFxTTlYajJ3RENXRXhmdk1JYWgyNmwtWm9idnVlWV9RR21VNkpXSkMxTWxkYlBTam1TeklX?oc=5)
-
-2026-11-25 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVRsbUlYWlJGaXhYb0JuMURrdy1Nck50cEplNlBjamZkUHl6RG9RUkVmZzhaWklYRExHeGdyeHZjdFB6SGZUcHE5S3B2d2o5UlVJZG9YTm5VUWw1Qk43UzQ1bGNuQVdoUElfVXFxTTlYajJ3RENXRXhmdk1JYWgyNmwtWm9idnVlWV9RR21VNkpXSkMxTWxkYlBTam1TeklX?oc=5)
-
----
-
-### [Scientists Identify Body Type Linked to Alzheimer’s-Related Brain Changes](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT09YNHd1UUdRclkxMkwtOHZtR1ZPdGxqNUFXQllXaWc4RzFaTk1xYkJWLWdmTVhNeXlHazB5QTR6UEZJdzMxdkdrVjNOUksyUFExb3d6Qk9lX1puYThfeHVCRmo0VkVNLWxSMk1FZWFGR3pRd0ZOaVBySi04b3JDVEtSNTNxVy13cmE1Njh5UWVfc3Q1a2Q3eXRZMFA5THJLT1E2RFBB?oc=5)
-
-2026-11-24 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Newsweek](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT09YNHd1UUdRclkxMkwtOHZtR1ZPdGxqNUFXQllXaWc4RzFaTk1xYkJWLWdmTVhNeXlHazB5QTR6UEZJdzMxdkdrVjNOUksyUFExb3d6Qk9lX1puYThfeHVCRmo0VkVNLWxSMk1FZWFGR3pRd0ZOaVBySi04b3JDVEtSNTNxVy13cmE1Njh5UWVfc3Q1a2Q3eXRZMFA5THJLT1E2RFBB?oc=5)
-
----
-
-### [GLP-1s could prevent millions of deaths: Study - FOX8 WGHP](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXVIY05yRTlRaDNETTlhMGdaVTE4TkNwUW5OYmo4UGVRbDBqMGE5X2FFdTBlOVEzN2hIVG92TmIyQ2REXzk2dEluMnFlUVNnTmlJN1J0QU1vNGNYVXJIU29Ob3gxMGtpTFR4NFhnMThtU2MwclFkblIwbTBYSzFjRDc1SdIBiAFBVV95cUxQUFYwVHRzOGhtWldIal9DdUtfU09KckE5Q0JzV2p4OW9nSVhKQkR2N1k1TXl6SXFLa2hzVy1jZW84X2lSWGhOYkhtRjdkTFNENmRJQW56TkVxbnFDWDV1ZVNZS3VXZ0I3aUNhN1diY2FCeWxBWHFJc05Ud0VVMzlic0ZBN1gzUG9i?oc=5)
-
-2026-11-24 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [FOX8 WGHP](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXVIY05yRTlRaDNETTlhMGdaVTE4TkNwUW5OYmo4UGVRbDBqMGE5X2FFdTBlOVEzN2hIVG92TmIyQ2REXzk2dEluMnFlUVNnTmlJN1J0QU1vNGNYVXJIU29Ob3gxMGtpTFR4NFhnMThtU2MwclFkblIwbTBYSzFjRDc1SdIBiAFBVV95cUxQUFYwVHRzOGhtWldIal9DdUtfU09KckE5Q0JzV2p4OW9nSVhKQkR2N1k1TXl6SXFLa2hzVy1jZW84X2lSWGhOYkhtRjdkTFNENmRJQW56TkVxbnFDWDV1ZVNZS3VXZ0I3aUNhN1diY2FCeWxBWHFJc05Ud0VVMzlic0ZBN1gzUG9i?oc=5)
-
----
-
-### [The red-flag waist size that puts you at risk of dementia - The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEF5N1JUeUVpZGdSRlpINGxBOGRudUpXVEVhd2tPYTRvR1BpZjFmVzVHQmR5MmhRZFh5V1Y3ZmR2Nlc2UjVrdEVtWHdMSjFSaFZ3WVNkTlBGWGFqeHpRRGF5Q2swU1Zkb0FaZlZicjFhMFJ1WjE0aU9yLVMxT1hhRUF3ZHFLcjM5S25sVmdnUWtKdw?oc=5)
-
-2026-11-23 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEF5N1JUeUVpZGdSRlpINGxBOGRudUpXVEVhd2tPYTRvR1BpZjFmVzVHQmR5MmhRZFh5V1Y3ZmR2Nlc2UjVrdEVtWHdMSjFSaFZ3WVNkTlBGWGFqeHpRRGF5Q2swU1Zkb0FaZlZicjFhMFJ1WjE0aU9yLVMxT1hhRUF3ZHFLcjM5S25sVmdnUWtKdw?oc=5)
-
----
-
-### [Eli Lilly's Next Obesity Drug Isn't Approved Yet, but Peptide Tracker Users Already Log It](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcTVVcy1DZ016OFo5NDFtSVZ3RmRTbXdydXoxaS1TYXJoSGxjN1BWcVZOci1XMmR5OUd2OU9wbllpNmVYZXJ2Vm1JLUNKOVdEZmFqcU9YYU5nT3U2dUh3bnQ4MHplZDZvWTZrU1FnaUdBWTJwU1c0YXVZQlZXOW9aUDBxd2hQdF9iMVdUcjQtXzV6V2l0UjJFUTlIVVNQaUh0SjkxTDMtenFhSVZ0Z1B2bEYtbS1ZQkgxTVZObXluWEEwQ3ZHNkZNYzlqQ0hyZw?oc=5)
-
-2026-11-22 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Barchart.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcTVVcy1DZ016OFo5NDFtSVZ3RmRTbXdydXoxaS1TYXJoSGxjN1BWcVZOci1XMmR5OUd2OU9wbllpNmVYZXJ2Vm1JLUNKOVdEZmFqcU9YYU5nT3U2dUh3bnQ4MHplZDZvWTZrU1FnaUdBWTJwU1c0YXVZQlZXOW9aUDBxd2hQdF9iMVdUcjQtXzV6V2l0UjJFUTlIVVNQaUh0SjkxTDMtenFhSVZ0Z1B2bEYtbS1ZQkgxTVZObXluWEEwQ3ZHNkZNYzlqQ0hyZw?oc=5)
-
----
-
-### [Despite soaring demand for GLP-1s, many eligible patients are unable to access these drugs for weight loss - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE95RmpGelUxandKS2xxN2lLcGNjT0d5QlZnSkRQOUFTanZTZGJldEk3N3VoNWdCTnpHbTNRZkVpTE55ZlhTb0ctZ2QxTFJHSGFwU0tmOFFCdXl3VU1qLWRKUWd2R3dIbVNpejVBVG43dmxBMGVXNGFUUlV1TkU2dUU?oc=5)
-
-2026-11-21 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE95RmpGelUxandKS2xxN2lLcGNjT0d5QlZnSkRQOUFTanZTZGJldEk3N3VoNWdCTnpHbTNRZkVpTE55ZlhTb0ctZ2QxTFJHSGFwU0tmOFFCdXl3VU1qLWRKUWd2R3dIbVNpejVBVG43dmxBMGVXNGFUUlV1TkU2dUU?oc=5)
 
 ---
 

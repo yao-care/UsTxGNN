@@ -3,9 +3,9 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 8 articles, 3 related drugs."
+description: "Health news about nerve pain (neuralgia). 10 articles, 3 related drugs."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # nerve pain (neuralgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “nerve pain” and list
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
+
+---
 
 ### [Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5)
 
@@ -79,6 +87,14 @@ Source: [Barchart.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZV
 2026-12-16
 
 Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
+
+### [Persistent post-herpetic neuralgia: Beware of complications that can cause insomnia.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
+
+2026-12-16
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
 
 ---
 

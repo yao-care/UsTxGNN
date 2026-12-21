@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
+
+2026-12-18 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
+
+---
 
 ### [Crews scramble to put out 2 separate NKY house fires - FOX19 | Cincinnati](https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3F0am5Ba0JhcjVFYzRJYnFGdWtScHlETGt4QUZrMDVpS0xrZUM1OEloSmNONTdySlliVFBHSDIzSXZkVDd6Q0tYaERWYjV3YlNuMlhCNXRyUkJRNzdCRDd6T1lTTDV2U3RVa0ozSDc1RWFvZDItVTMyWVVUV2I1Q1BrQjRkLTE2ZFEw?oc=5)
 

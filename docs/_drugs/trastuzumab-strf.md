@@ -34,13 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Trastuzumab-Strf: Malignant cutaneous granular cell skin tumor
-{: .text-alpha }
-
-Note: the page language is English, so per the rules the name should be written once without parentheses. Corrected title below.
-
 ## Trastuzumab-strf: Anti-HER2 monoclonal antibody → malignant cutaneous granular cell skin tumor
 {: .text-alpha }
+
+<!-- review:begin us-fix-20261222-trastuzumab-strf-1 -->
+
+> **Review correction (2026-12-22)**: Originally stated: "## Trastuzumab-Strf: Malignant cutaneous granular cell skin tumor {: .text-alpha } Note: the page language is English, so per the rules the name should be written once without parentheses. Corrected title below." 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Source: [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/trastuzumab-strf/).
+
+<!-- review:end us-fix-20261222-trastuzumab-strf-1 -->
 
 ## One-Sentence Summary
 
@@ -120,11 +121,12 @@ The prediction is supported only by a model score. There are no trials or public
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Herzuma (trastuzumab) prescribing information, Cephalon, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ae71c003-883a-4cd8-ad50-e8cc9a54e971) |
+| 2026-12-22 | 刪除重複的報告標題 | Corrected | [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/trastuzumab-strf/) |
 
 <!-- review:end log -->
 

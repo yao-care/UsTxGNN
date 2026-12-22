@@ -2395,8 +2395,8 @@
     "i": "alopecia mucinosa",
     "lt": 78,
     "lv": 40,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "張數改成不寫死",
     "x": null
    },
    {
@@ -3363,8 +3363,8 @@
     "i": "nasal cavity disease",
     "lt": 45,
     "lv": 22,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "張數改成不寫死",
     "x": null
    },
    {
@@ -5618,8 +5618,8 @@
     "i": "malignant cutaneous granular cell skin tumor",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "刪除重複的報告標題",
     "x": null
    },
    {
@@ -5805,8 +5805,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 10,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "刪除重複的報告標題",
     "x": null
    },
    {
@@ -7213,8 +7213,8 @@
     "i": "ectothrix infectious disease",
     "lt": 7,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "刪除重複的報告標題",
     "x": null
    },
    {
@@ -8456,8 +8456,8 @@
     "i": "amenorrhea (disease)",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug, so n\" replaced with a sourced…",
+    "r": 2,
+    "rs": "刪除重複的報告標題",
     "x": null
    },
    {
@@ -12636,8 +12636,8 @@
     "i": "migraine disorder",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "刪除重複的報告標題",
     "x": null
    },
    {

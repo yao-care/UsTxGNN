@@ -72,7 +72,13 @@ Currently no related clinical trials registered.
 
 ## US Market Information
 
-The drug is marketed in the United States. Of the 45 licence records, 17 single-ingredient licences and 5 combination-product licences are valid, and 23 are cancelled. The licence records carry no approved-indication text. Representative single-ingredient products:
+The drug is marketed in the United States. The licence records include valid single-ingredient and combination-product licences as well as cancelled ones; the current counts are shown in the Quick Overview and in the table under US Market Information. The licence records carry no approved-indication text. Representative single-ingredient products:
+
+<!-- review:begin us-lic-20261222-ipratropium_bromide-1 -->
+
+> **Review correction (2026-12-22)**: Originally stated: "Of the 45 licence records, 17 single-ingredient licences and 5 combination-product licences are valid, and 23 are cancelled." 更正：正文寫死的張數跟 FDA 資料不符（批次補收證據包後張數改變）。改成不寫死數字，指向概覽表與程式許可證表。. Source: [Drugs@FDA（openFDA，本站證據包）](https://open.fda.gov/apis/drug/drugsfda/).
+
+<!-- review:end us-lic-20261222-ipratropium_bromide-1 -->
 
 <!-- licenses:begin -->
 
@@ -109,11 +115,12 @@ The mechanism is plausible and intranasal use in rhinitis is established, but no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884) |
+| 2026-12-22 | 張數改成不寫死 | Corrected | [Drugs@FDA（openFDA，本站證據包）](https://open.fda.gov/apis/drug/drugsfda/) |
 
 <!-- review:end log -->
 

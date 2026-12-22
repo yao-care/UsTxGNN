@@ -21,12 +21,12 @@
   "items_current": 12416
  },
  "reviews": {
-  "records": 2811,
+  "records": 2818,
   "pages": 1210,
   "public_pages_with_records": 1109,
   "by_action": {
    "annotate": 1,
-   "correct": 1772,
+   "correct": 1779,
    "mechanism": 1038
   }
  },
@@ -286,6 +286,48 @@
  },
  "recent_reviews": [
   {
+   "t": "Ipratropium Bromide",
+   "u": "/drugs/ipratropium-bromide/",
+   "s": "張數改成不寫死",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Betamethasone Dipropionate",
+   "u": "/drugs/betamethasone-dipropionate/",
+   "s": "張數改成不寫死",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Trastuzumab-Strf",
+   "u": "/drugs/trastuzumab-strf/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Thyroid",
+   "u": "/drugs/thyroid/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Soybean",
+   "u": "/drugs/soybean/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Eletriptan Hydrobromide",
+   "u": "/drugs/eletriptan-hydrobromide/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Econazole Nitrate",
+   "u": "/drugs/econazole-nitrate/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
    "t": "Xylometazoline",
    "u": "/drugs/xylometazoline/",
    "s": "“licence cancelled” → premise removed",
@@ -386,51 +428,21 @@
    "u": "/drugs/terazosin/",
    "s": "“5 valid” → pointer",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Temozolomide",
-   "u": "/drugs/temozolomide/",
-   "s": "“at least 6 approvals; nearly all single-ingredient capsules” → most are capsules; IV powder",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Telotristat Ethyl",
-   "u": "/drugs/telotristat-ethyl/",
-   "s": "“was marketed as Xermelo” → US brand name Xermelo",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tasimelteon",
-   "u": "/drugs/tasimelteon/",
-   "s": "“all currently valid” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Talimogene Laherparepvec",
-   "u": "/drugs/talimogene-laherparepvec/",
-   "s": "“1 of 1 valid” → pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Streptozocin",
-   "u": "/drugs/streptozocin/",
-   "s": "“license cancelled” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sodium Ferric Gluconate Complex",
-   "u": "/drugs/sodium-ferric-gluconate-complex/",
-   "s": "“marketed, 2 of 2 valid” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sevoflurane",
-   "u": "/drugs/sevoflurane/",
-   "s": "“all 6 valid” → pointer",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Ipratropium Bromide",
+   "u": "/drugs/ipratropium-bromide/",
+   "s": "張數改成不寫死",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Betamethasone Dipropionate",
+   "u": "/drugs/betamethasone-dipropionate/",
+   "s": "張數改成不寫死",
+   "d": "2026-12-22"
+  },
   {
    "t": "Xylometazoline",
    "u": "/drugs/xylometazoline/",
@@ -465,18 +477,6 @@
    "t": "Uric Acid",
    "u": "/drugs/uric-acid/",
    "s": "“only authorization, cancelled” → entries include liquid products",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "“cancelled only” → removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trolamine Salicylate",
-   "u": "/drugs/trolamine-salicylate/",
-   "s": "“why the licenses were cancelled” → US regulatory status",
    "d": "2026-12-01"
   }
  ],

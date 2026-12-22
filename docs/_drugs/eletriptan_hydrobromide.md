@@ -34,13 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Eletriptan Hydrobromide: Atrophoderma vermiculata
-{: .text-alpha }
-
-Note: the page language is English, so the name should be written once without parentheses. Corrected title:
-
 ## Eletriptan Hydrobromide: 5-HT1B/1D receptor agonist (triptan) → atrophoderma vermiculata
 {: .text-alpha }
+
+<!-- review:begin us-fix-20261222-eletriptan_hydrobromide-1 -->
+
+> **Review correction (2026-12-22)**: Originally stated: "## Eletriptan Hydrobromide: Atrophoderma vermiculata {: .text-alpha } Note: the page language is English, so the name should be written once without parentheses. Corrected title:" 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Source: [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/eletriptan-hydrobromide/).
+
+<!-- review:end us-fix-20261222-eletriptan_hydrobromide-1 -->
 
 ## One-Sentence Summary
 
@@ -115,11 +116,12 @@ The prediction has no supporting clinical trials or publications, no established
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e) |
+| 2026-12-22 | 刪除重複的報告標題 | Corrected | [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/eletriptan-hydrobromide/) |
 
 <!-- review:end log -->
 

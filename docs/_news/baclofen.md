@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>42 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [MEF to Host Parent Webinar on Navigating ADHD](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWTdFTXpldVpBa0ZvbkhMQWtnSWVQSGw4MS01Nm5lMkRNc1VkTDl6S2Q4bXltZk5kZzk3TkpLWnBZWjd1UGw5TmI4ZWw0LXEzRC1LbUhhUDU1cGN0OHJkdEpfaGtZTXdwaTJtTGhPU1Z0Ympt?oc=5)
 
@@ -193,6 +193,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDVvWE
 <span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTBpWEpkQmJvTzFQcEpOaDczekhibzA4S3lrak5BeXNGYThzdHFtR1FtN2l1MUNJYnh1SlNtdzZsODVMWmprVGQ1RHZBSWp1ejM2dl9UM2ZLakxqeGdYV1hydURKcXBFOGRnUHd5OE1la3JXa0R6V09LdERtSkduaW9mUm9hNkYzalNtaVBCTmFQU19teTgyN052SWRkTTcwWlNaYU5UdzY1NHl5dGpidUpHdXY3OTdHdFpJdWhaQ3hncGRpb3NLLWtGVnBXMVgy?oc=5) · [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJ4UGMxN1dwV2p6QmExaE5BdGI3Nmd4YWltaG1RZW5kZDI1Q3VEV2w1VW9VcGZYWWRGVXBWMkRvTzh4WTN1YXJMT1pJWlpNbnBGcDRIajJfTXBleU56RjhsR09PQ1hVc1VuOHR5OEJONFh3dzZ6MVhuMFlVb0szdVpxTmVHZkNkNzF6NDNHWExGX0VHeEtxdklweHJKYzBZcVd1ZHFTOXJoQ2N3U09laGpCQVg1TkdHbnJmaWVGRnZJTzBkemhndUFB?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
 
 ---
 

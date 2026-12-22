@@ -3,9 +3,9 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 21 articles, 3 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 22 articles, 3 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Sanfilippo (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [FDA asked to OK first Sanfilippo type B treatment for use in US - Sanfilippo Syndrome News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQktUQ0pOeEw0dXFoNGk0U1JoejJGbFJObE9MUXVUcUxLczB3azJ5ZHpPeENtNGtkT1NYa0F2bUItU2ZaRG9YalItenp6TWJuYzJkUVpQeVVjNEtLSFZkY1RyMUpWNkNBTjZ0QnBidVFuY0ZIcGRYTUpDN3N4aXliOWIwdVpDZlJ4MG11T2VmTGVoU3pJX2dUNHU5SUl5eTljQU8yVTViQnZBZw?oc=5)
+
+2026-12-22
+
+Source: [Sanfilippo Syndrome News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQktUQ0pOeEw0dXFoNGk0U1JoejJGbFJObE9MUXVUcUxLczB3azJ5ZHpPeENtNGtkT1NYa0F2bUItU2ZaRG9YalItenp6TWJuYzJkUVpQeVVjNEtLSFZkY1RyMUpWNkNBTjZ0QnBidVFuY0ZIcGRYTUpDN3N4aXliOWIwdVpDZlJ4MG11T2VmTGVoU3pJX2dUNHU5SUl5eTljQU8yVTViQnZBZw?oc=5)
+
+---
 
 ### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 

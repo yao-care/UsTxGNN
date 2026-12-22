@@ -32,11 +32,27 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
+### [Opinion | People hurled ‘dementia’ at my father. Now other presidents face the word. - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFROS1l6WktfS1lKQnR6UjV0ckh4aGhTcW8wYS1TdFpHY0ZQUnpsTHVqYnBJTzRTdTQyNmo5MElESnJ5N3hBZjdNQnpJZGZQcnAzcGs1czdHM2JhUXJfS1pYazRsakZOa2k5Y2NlS2dOaEx6QVFaSl91cnF4ZkNyaENfZmxDYUtySlF1MW9GVmFzdTlCclh5b3hfVnREb3M?oc=5)
+
+2026-12-22
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFROS1l6WktfS1lKQnR6UjV0ckh4aGhTcW8wYS1TdFpHY0ZQUnpsTHVqYnBJTzRTdTQyNmo5MElESnJ5N3hBZjdNQnpJZGZQcnAzcGs1czdHM2JhUXJfS1pYazRsakZOa2k5Y2NlS2dOaEx6QVFaSl91cnF4ZkNyaENfZmxDYUtySlF1MW9GVmFzdTlCclh5b3hfVnREb3M?oc=5)
+
+---
+
 ### [Cooking linked to decreased dementia risk: Study - The Hill](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3ZnbFUtU3dleWdhQVdDVnFDZHZKWVpDVkYxWUtZTGtrcFBXWXB4MmhwYnJDdnRmM29SVFZfekgxUy1UUDRhRGNVQ1FZM2t3M0pQQkVJdVFidTMwcVFUb1k0bkNPLWxCampIVDNRRlphbUZGNk5yMUF6ZVRSYzRnRlZ6RjBudWFmNEpxdlVqeDRmZW_SAZgBQVVfeXFMUFBxVDZ6WDEyaGJLMTJDVEtucERIOG1zaGNnQXNYVUgwOUg1dzFuOVlORDhqb2d5Vkd4enJlN0NvdjZOZEtnckxvRlpPOU5yZzkzREpyV3lpZ1JLdnFEV09yeGxDR2JQa2hPTHBtc1pBVDREQTQyWXA2N1RDazRHRjRidXloTWNMUk9aak1nWlVQVzlJUWh1YVo?oc=5)
 
 2026-12-22
 
 Source: [The Hill](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3ZnbFUtU3dleWdhQVdDVnFDZHZKWVpDVkYxWUtZTGtrcFBXWXB4MmhwYnJDdnRmM29SVFZfekgxUy1UUDRhRGNVQ1FZM2t3M0pQQkVJdVFidTMwcVFUb1k0bkNPLWxCampIVDNRRlphbUZGNk5yMUF6ZVRSYzRnRlZ6RjBudWFmNEpxdlVqeDRmZW_SAZgBQVVfeXFMUFBxVDZ6WDEyaGJLMTJDVEtucERIOG1zaGNnQXNYVUgwOUg1dzFuOVlORDhqb2d5Vkd4enJlN0NvdjZOZEtnckxvRlpPOU5yZzkzREpyV3lpZ1JLdnFEV09yeGxDR2JQa2hPTHBtc1pBVDREQTQyWXA2N1RDazRHRjRidXloTWNMUk9aak1nWlVQVzlJUWh1YVo?oc=5)
+
+---
+
+### [The Age-Related Body Change Linked To A 42% Higher Dementia Risk - HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTZrSlBWajU4Q181UjFtYWlMbERnWF9nczlKRUVTekNORWRaMnVtbXBNRmJ1REFBRmNSTU1ZU2UwQldreGI4WWNBQmxCMHpJMGxWaVNUazhweE51QkxYSEpMc1ZxR1FlSl9qamhNR0puOERuS2U5STNJSnhEN0JEbmx5SkJJOXFGZEtUMElteFVpb1VCWFE?oc=5)
+
+2026-12-22
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTZrSlBWajU4Q181UjFtYWlMbERnWF9nczlKRUVTekNORWRaMnVtbXBNRmJ1REFBRmNSTU1ZU2UwQldreGI4WWNBQmxCMHpJMGxWaVNUazhweE51QkxYSEpMc1ZxR1FlSl9qamhNR0puOERuS2U5STNJSnhEN0JEbmx5SkJJOXFGZEtUMElteFVpb1VCWFE?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [EatingWell](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1ND
 2026-12-06
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNESU5xd0I1dG9QWURrVkdaQ0tFRXAxX0twdXJJS3BzanR4SzVLemdveU5uNFF2eUI2X2RaVndZaXBoUzFfNU5JQ29kd25nVF95dGJJYkhGNS1ENnRQZE5HVF9nSmE4aWQ0QlUwYlpFaVptTmZUZlBZR3VjcE9seE42dmdnS2dTUFZVWTNza9IBlAFBVV95cUxNNGx2dmExaE4tTl9pRlZjT05LYjZWZ1ZqcndxUlJ1MTFUVUtCOWhGOE5YT3NUYjhuMWRCN0hSVEZjWldzTkYtX1pBdnZEWjNoSlRYUEU0TnA0bFh1ZjBWMWRHaHFCQkg4VGxUV3Fqc0NhLU03QWtST1kwUkdlbDk4ckVCTVdWSW1rRE5BLWRFM0l1ekpY?oc=5)
-
----
-
-### [Aging brain: Whole foods may best support brain health - Medical News Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEJ2WlFkVVNmSFgxM0dMUlZfU2lhNmVwUkxwVTMtOVdUeEVVRjZiVG1mREl1Q2ZFMzR1ZnlkSlJCTWFzNDVzb0tfZEtQLTh1YlJ0dVdfa3FtR0tRWU5jRXJxeFZQT3dtdkMwSEREM3JwdG1ZLUtzWjE3YkpjOWF2SUlfb29SVlhlZm1lbmJMc2JVX0RYRFotOVlvQzNycm4x?oc=5)
-
-2026-12-06
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEJ2WlFkVVNmSFgxM0dMUlZfU2lhNmVwUkxwVTMtOVdUeEVVRjZiVG1mREl1Q2ZFMzR1ZnlkSlJCTWFzNDVzb0tfZEtQLTh1YlJ0dVdfa3FtR0tRWU5jRXJxeFZQT3dtdkMwSEREM3JwdG1ZLUtzWjE3YkpjOWF2SUlfb29SVlhlZm1lbmJMc2JVX0RYRFotOVlvQzNycm4x?oc=5)
-
----
-
-### [Lewy Body and Frontotemporal Dementia in Focus at Alzheimer's Symposium - HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
-
-2026-12-04
-
-Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
 
 ---
 

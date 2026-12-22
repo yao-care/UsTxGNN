@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Apomorphine?">
-<strong>Apomorphine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Apomorphine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Apomorphine with the latest 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
 
@@ -161,16 +161,6 @@ Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMirwFBVV
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Mid-Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
-
----
-
-### [Neandertal gene variant in modern human genomes tied to lower schizophrenia risk, study finds - Archaeology News Online Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXM1ekx0NHI5TGR5S0ZiaTdTSmhHMEFyM1VsMDRqQklsWS1nRFlBYmViRkdXYnN6VThWMG9ic25wQ3FGb2czVFpMeHFTVUJzLU5ualA1NXRCcjh1ME91YVhQSXctMW43VHFoV0drSjVsSGxNcDFXTmNFN2xEdk9wS3R2VmYzZHFIQmU3MQ?oc=5)
-
-2026-11-22 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Archaeology News Online Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXM1ekx0NHI5TGR5S0ZiaTdTSmhHMEFyM1VsMDRqQklsWS1nRFlBYmViRkdXYnN6VThWMG9ic25wQ3FGb2czVFpMeHFTVUJzLU5ualA1NXRCcjh1ME91YVhQSXctMW43VHFoV0drSjVsSGxNcDFXTmNFN2xEdk9wS3R2VmYzZHFIQmU3MQ?oc=5)
 
 ---
 

@@ -204,6 +204,16 @@ Source: [UroToday](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZDNwcTlN
 
 ---
 
+### [Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2JRUzhEbTVVdnNHNmlTZmR1UDFfU0hLZVEyZmlmY2FTcW5oVWVJYW41QWtUaW9xTlZhd1RHeDJJMHVDLUdSb0U5RzE3WUhIM3pXVjBRX1piMjU1YWxfRWo2aWgwdkxLRzZDR3NlZFJWS0RuMUJ0Z0RDNjVRUXNuSXppeG9ZbGRZQXJrRjlBNVE1OFhDaEJ6MXg0NEQ5NU9tMDZkT2ttel95OHQxQ3c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [WKZO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2JRUzhEbTVVdnNHNmlTZmR1UDFfU0hLZVEyZmlmY2FTcW5oVWVJYW41QWtUaW9xTlZhd1RHeDJJMHVDLUdSb0U5RzE3WUhIM3pXVjBRX1piMjU1YWxfRWo2aWgwdkxLRzZDR3NlZFJWS0RuMUJ0Z0RDNjVRUXNuSXppeG9ZbGRZQXJrRjlBNVE1OFhDaEJ6MXg0NEQ5NU9tMDZkT2ttel95OHQxQ3c?oc=5)
+
+---
+
 ### [Review Links Tumor DNA Signals With NMIBC Outcomes](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjY1d3dLbFVDNy1UMDFKUFdHMmRaNmx4RFI0REplVzJwTHZsTEIwVnBrMHVSTnFjd3M0N3ZnT1REY19uTkVwTS01ZEVoa1lWTnlrWDduNHNuUFMwa2ZPbU1uOXdWRnU0MlBCZThTSW9LcTR1NXJOSGlCMVZKNkhhWA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">NMIBC</span>
@@ -531,16 +541,6 @@ Source: [pharmaphorum](https://news.google.com/rss/articles/CBMihgFBVV95cUxNazNx
 <span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5); “muscle-invasive bladder cancer” → predicted indication “infiltrating bladder urothelial carcinoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRDhWNTRLSUI0VFZXTVdwVzNndktIeVJJZTBmYk1mMFREME9zSUFHT3N3VktKM2M0STVMMy1mbW5tbWZ6UXpGQVh4NW9DYTREeC03SlZoTEtZ?oc=5)
-
----
-
-### [Silencing Importin-9 Boosts Cisplatin Sensitivity in Bladder Cancer Cells and Mice](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX25tWWwyckJLTXVmM050Qm5ZS3A5UFBXZERqUzM1aE9TNzZFcGdRQnVnaWVJVG0xWk96MHFZaVVDTEJIQ09JalQ1ZUp3OTJlQkM0bWpiZWk1eHFRNm9wWUsxVnRsRDUwRFFRLVYzNFFoTWNDckV6Wi03Y05ORFBxQS1NRThHYzhGWE94V1pPNnJoeENMQWFPRTNyam1jaTJucndUSFl2RzRIVUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX25tWWwyckJLTXVmM050Qm5ZS3A5UFBXZERqUzM1aE9TNzZFcGdRQnVnaWVJVG0xWk96MHFZaVVDTEJIQ09JalQ1ZUp3OTJlQkM0bWpiZWk1eHFRNm9wWUsxVnRsRDUwRFFRLVYzNFFoTWNDckV6Wi03Y05ORFBxQS1NRThHYzhGWE94V1pPNnJoeENMQWFPRTNyam1jaTJucndUSFl2RzRIVUE?oc=5)
 
 ---
 

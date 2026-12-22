@@ -3,7 +3,7 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 28 articles, 25 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 29 articles, 23 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>28 news articles</strong> and 25 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>29 news articles</strong> and 23 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -51,7 +51,7 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [MEF to Host Parent Webinar on Navigating ADHD](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWTdFTXpldVpBa0ZvbkhMQWtnSWVQSGw4MS01Nm5lMkRNc1VkTDl6S2Q4bXltZk5kZzk3TkpLWnBZWjd1UGw5TmI4ZWw0LXEzRC1LbUhhUDU1cGN0OHJkdEpfaGtZTXdwaTJtTGhPU1Z0Ympt?oc=5)
 
@@ -122,6 +122,14 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUx
 2026-12-17
 
 Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
+
+### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
+
+2026-12-16
+
+Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
 
 ---
 

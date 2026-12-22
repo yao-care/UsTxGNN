@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (29)
+
+### [Frankie Valli’s cause of death revealed as ‘pneumonia due to respiratory failure’ - Steamboat Radio](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDN5US1pVmh5aS1iZHdiWjE3WUJMYXdpV1hNUHJIUUd0ZXZvbnhFdVdrTjRNVEg1Uk12RVFpR2NtU2I0eDhEbWtJb0NER01EVEJxX1VTeWhQUnJwa3B1MktENmJnTFV4VUhsUVZXQTdQZnREVDliQXhmOVhnWG5SNlgwX1p6QUtEeTFpbGdvYlNMaXhGWGZpMGdqS2VILUxoYjUwVkw4RGZoMnlCNHRNY05adm1EQXhkeDIydFZB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Steamboat Radio](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDN5US1pVmh5aS1iZHdiWjE3WUJMYXdpV1hNUHJIUUd0ZXZvbnhFdVdrTjRNVEg1Uk12RVFpR2NtU2I0eDhEbWtJb0NER01EVEJxX1VTeWhQUnJwa3B1MktENmJnTFV4VUhsUVZXQTdQZnREVDliQXhmOVhnWG5SNlgwX1p6QUtEeTFpbGdvYlNMaXhGWGZpMGdqS2VILUxoYjUwVkw4RGZoMnlCNHRNY05adm1EQXhkeDIydFZB?oc=5)
+
+---
+
+### [Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
+
+---
+
+### [Frankie Valli died of pneumonia due to respiratory failure: Report](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBza1duV0phYkpUVzl6QnJwVTR3RkZTMXExdkhLOEdBWFJvZEN1QjFPMUw2SmNldEp3dDc0endOZ2RwMkM2ZVMzWlZmNGszcDVidHMtYmJwdmdESUFJbTVMS3U0YURPSHVVOGhJbWxUWmZoalo5N2hrYXd3ZWR4UEFiTGh1TlRlVGRjSE9OTHpUbXVvVlRSY1NqSlBJYlRtbUZB0gGoAUFVX3lxTE1IZHIwb1VaRXJyMHZNMEc2TFRCYnQ1bU12M2ttV0ozN1pTZklJUDliaHRWbi1aeXFPX0YwMWZTN3ZDSFZpemdXdWV6Q0dIZE1kWERtQmNGc3ZZTE1qQVM3RlB2eG5UVElJZTAyZHNSbEF2c0hNbmxxRFZIaXl3aF9nWWFvLXpKeWhnNGpRR2QzQ3pUWkluNC1Ga09LY1BjMEJ0Wm4xc1RfTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBza1duV0phYkpUVzl6QnJwVTR3RkZTMXExdkhLOEdBWFJvZEN1QjFPMUw2SmNldEp3dDc0endOZ2RwMkM2ZVMzWlZmNGszcDVidHMtYmJwdmdESUFJbTVMS3U0YURPSHVVOGhJbWxUWmZoalo5N2hrYXd3ZWR4UEFiTGh1TlRlVGRjSE9OTHpUbXVvVlRSY1NqSlBJYlRtbUZB0gGoAUFVX3lxTE1IZHIwb1VaRXJyMHZNMEc2TFRCYnQ1bU12M2ttV0ozN1pTZklJUDliaHRWbi1aeXFPX0YwMWZTN3ZDSFZpemdXdWV6Q0dIZE1kWERtQmNGc3ZZTE1qQVM3RlB2eG5UVElJZTAyZHNSbEF2c0hNbmxxRFZIaXl3aF9nWWFvLXpKeWhnNGpRR2QzQ3pUWkluNC1Ga09LY1BjMEJ0Wm4xc1RfTg?oc=5)
+
+---
+
+### [Frankie Valli Died From Pneumonia After Respiratory Failure](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5) · [Limapagi](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PckdzejBHZlNSM2NYU1NoMDJmc1FIdC1Qc0lTWXM2a2VQalp4MmdtYzZDaDVvcFVYcGRKZG9aZW5hWktyZ3paRDZFM0MzU3B3Qlo0anloZlVQeUVjMXVmTzBB?oc=5) · [bsinews.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUVpRTDk0RHRsMkxQQTNDeW9zUUlPaHczSGJrcjdWZm44cnV5UDk2X01ib1ExWmtmR0IybU5Odkp1YkFxOTRiUFUzTW5WclBKV1pPcUd6VHdYN0NDT2xGNFpXMWJ0RmM?oc=5)
+
+---
+
+### [Young children face the risk of pneumonia from this highly contagious virus.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlJrQ1ZWdDlmalBEcUMwY3FZd1ZkOUFTNGQxakNKdnJKQVV5R1RpczJQVHRsLWVlenViQkpUenJRdWVQLW51ZHFYLWV2UExMTkZrRGd2SFBuV1JhQmhQam1BaW0zemxwZEROZjF4aUEzN0hsS3E5a1lFZ21BY0NfMlJJTC1GNzlLdVgwMQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlJrQ1ZWdDlmalBEcUMwY3FZd1ZkOUFTNGQxakNKdnJKQVV5R1RpczJQVHRsLWVlenViQkpUenJRdWVQLW51ZHFYLWV2UExMTkZrRGd2SFBuV1JhQmhQam1BaW0zemxwZEROZjF4aUEzN0hsS3E5a1lFZ21BY0NfMlJJTC1GNzlLdVgwMQ?oc=5)
+
+---
 
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 

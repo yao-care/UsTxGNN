@@ -3,9 +3,9 @@ layout: default
 title: "dermatitis (atopic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis (atopic dermatitis). 30 articles, 1 related drugs."
+description: "Health news about dermatitis (atopic dermatitis). 31 articles, 1 related drugs."
 permalink: /news/atopic-dermatitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # dermatitis (atopic dermatitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about dermatitis (atopic dermatitis)?">
-<strong>dermatitis (atopic dermatitis)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
+<strong>dermatitis (atopic dermatitis)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
 
 ### [Atopic Dermatitis in Children Under Three Years of Age and Its Association With Mode of Delivery: A Retrospective Study From the United Arab Emirates](https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFNSaGhSZEFVcTEyM2F4dmZnaTlrTHRsNUZ4YUI2bndnSy1OSERRdlUyWG9aYlR1X0ozTS12QjlQeFZnY3lEVDdVZkVTTXNFVHJ4N21WMlZPbXo5d29pcV8wampyQmZDNXB0VEtWa1N5ZkZzS3FsSFk2d3J1OW1TNnZBVGhnRDF3UzJwU0QwRWhZYXRicVMtbmhtN283Vy1yTnhRQll5MkpfbVRya291WjB5N1RjZkd0eVZUdUk1dFYyOUZTVnNISTdjLW56eTAtN3ItVzliMDZVbUJEWWhZQldsRXJQOTBZS1VZbDlGNEFnR19vc04tcjE2Nmx2NHFRZ2RYbkpfdExnTGdicUp3a1VKMzlldkluR2NVS2xFNGtSbEdxakNxMHZjRWI4WDQ?oc=5)
 

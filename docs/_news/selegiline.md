@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Selegiline. 4 predicted indications."
 permalink: /news/selegiline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Selegiline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Selegiline?">
-<strong>Selegiline</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Selegiline</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Selegiline with the latest h
 <p><a href="{{ '/drugs/selegiline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 
@@ -55,16 +55,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQU3pSVnNyOXp4RUlVSkhnS3ZrbzJmRnhqUFB6UXBEUWdTaFp2VWJsN1BpQzhNczFEWkNhTjVFc2VKZGp1TmxyaUJUNk1hUmlzMmhIZ3NadmF0MkYzMHoyT1pucU16aDNuNHUwa1loVW5xSElQc0NwbV9fcHRTcFZRaVVucjFFVVVnSk51WTVjVmRJYldWMlRz?oc=5)
-
----
-
-### [Neandertal gene variant in modern human genomes tied to lower schizophrenia risk, study finds - Archaeology News Online Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXM1ekx0NHI5TGR5S0ZiaTdTSmhHMEFyM1VsMDRqQklsWS1nRFlBYmViRkdXYnN6VThWMG9ic25wQ3FGb2czVFpMeHFTVUJzLU5ualA1NXRCcjh1ME91YVhQSXctMW43VHFoV0drSjVsSGxNcDFXTmNFN2xEdk9wS3R2VmYzZHFIQmU3MQ?oc=5)
-
-2026-11-22 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Archaeology News Online Magazine](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXM1ekx0NHI5TGR5S0ZiaTdTSmhHMEFyM1VsMDRqQklsWS1nRFlBYmViRkdXYnN6VThWMG9ic25wQ3FGb2czVFpMeHFTVUJzLU5ualA1NXRCcjh1ME91YVhQSXctMW43VHFoV0drSjVsSGxNcDFXTmNFN2xEdk9wS3R2VmYzZHFIQmU3MQ?oc=5)
 
 ---
 

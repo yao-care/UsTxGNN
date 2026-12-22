@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ponatinib. 2 predicted indications."
 permalink: /news/ponatinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Ponatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ponatinib?">
-<strong>Ponatinib</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
+<strong>Ponatinib</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,13 @@ This page combines the AI-predicted indications for Ponatinib with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
 <li>fibromatosis, gingival</li>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ponatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
 
@@ -63,6 +63,16 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlR
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWhxei1lN25aOXdVdl9DcnNEMUFQNHlxd1ZhZDJZd0xOZENHZ240b0k0UTM2NzlKcFJXdXJqX0RzQ3JuMUNMb1ZHeFFYQ1hCZXRYVFRrelEtNERZcXNoUkpJWVBLdlYtV0VsNEhXaERwT3FxQ2pwNnZ0WFh2ZVFvWUhpYUVOZmZGeUphdnMzV2w0dVFQdkFka0V4c1RxM2hUekFJWE1hbEpTcGRUZVI2TXlaOFR4UmcxMExzaXJnMTA?oc=5)
+
+---
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasterone. 10 predicted indications."
 permalink: /news/prasterone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Prasterone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Prasterone?">
-<strong>Prasterone</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Prasterone</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prasterone with the latest h
 <p><a href="{{ '/drugs/prasterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Cullinan Shares Slide 15% Despite Durable Lupus, Arthritis Remissions in Early CLN-978 Data - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3FnMnJ4anJIZWtieHIxU01Hbkg1YkdvRDFjOFpjSkVPVjlrRWdwUS1HdXFZbFRLZHdYYVVoYzR6R29KU3dwRGVCTHVLZWNBb3VubGxrTU94N3dTekRFTW03Y1VOZ2Q1SV9XWDBQdmZXZkhGNmc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3FnMnJ4anJIZWtieHIxU01Hbkg1YkdvRDFjOFpjSkVPVjlrRWdwUS1HdXFZbFRLZHdYYVVoYzR6R29KU3dwRGVCTHVLZWNBb3VubGxrTU94N3dTekRFTW03Y1VOZ2Q1SV9XWDBQdmZXZkhGNmc?oc=5)
+
+---
 
 ### [She noticed a red spot on her thigh. Then came agonizing pain. It took months to learn why. - CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)
 

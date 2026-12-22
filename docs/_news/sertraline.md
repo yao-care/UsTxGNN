@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sertraline. 7 predicted indications."
 permalink: /news/sertraline/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # Sertraline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Sertraline?">
-<strong>Sertraline</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Sertraline</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>paranoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
-<li>schizoid personality disorder</li>
+<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
 <li>schizotypal personality disorder</li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizoid</span>
+
+<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+---
 
 ### [Pharmacist 'immediate danger' warning to anyone using sertraline - Wales Online](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkRZeU13Q205SEVWMU5DeU1TMllOSzR4T18zalpvdFBjbnhNdmJLZXRPWjZRdFlqVjltdDZIaVRYb3dPU3NLY3ZIaDBhbkRnZU5RMXBhVFB4aGMzeHlWSHMwYU05cFlhUE94eU1GdTZ0N0J6WXlCVEIzSVdIbVdzbUVIM2VVVWwyZmhNal9xSV9ZMm0zQ0RyNtIBngFBVV95cUxPNy02YmdwOEJIQ0JjaUpLY3YxTTdfY3Q1SVpReUN6TFk4cm1ENEtuQ0cyaFFYTUVWVkl2clRuVllJTnNvaUpldkh5ZERaVHV0alFMakxsYWNOczJWY1lBTERFRXA3OTEtbndwU29pOUYyc1RCbmdYVWJUV21RbG1WTDFoNmZYN1NZbERfU29nbUJMeEhwVDRpdndSLUpCZw?oc=5)
 

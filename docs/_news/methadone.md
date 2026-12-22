@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methadone. 7 predicted indications."
 permalink: /news/methadone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Methadone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Methadone?">
-<strong>Methadone</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Methadone</strong> currently has <strong>23 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Methadone with the latest he
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [RSV cases are rising nationwide, later than usual - NBC News](https://news.google.com/rss/articles/CBMingFBVV95cUxNMXd2ZF9SYW50ZlR0bkxCT01OSmxOVEtaN0c5VGRFdUZubnotaWhUU0Fka01kWnZKZE9CZ1RTZ0dXUlNwUEt4TW13eU1Td3ZDNEhxMlM4VFdwQ21yTVQ3ZE95NVZRaGk2S3JFR0NUSmRNZWtfSlZWcDVfWG50OUpWU1QzUEp3Q0xRM2llZ2M3SndIZFhsTkR2Z0hrRUxOdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMingFBVV95cUxNMXd2ZF9SYW50ZlR0bkxCT01OSmxOVEtaN0c5VGRFdUZubnotaWhUU0Fka01kWnZKZE9CZ1RTZ0dXUlNwUEt4TW13eU1Td3ZDNEhxMlM4VFdwQ21yTVQ3ZE95NVZRaGk2S3JFR0NUSmRNZWtfSlZWcDVfWG50OUpWU1QzUEp3Q0xRM2llZ2M3SndIZFhsTkR2Z0hrRUxOdw?oc=5)
+
+---
 
 ### [RSV, When a Common Cold Becomes a Fight to Breathe - BusinessToday Malaysia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEltZXBLLUZUWmNCOXZla1V1WXNzT2p6eFRuMWpBNkttQnB1OVFrNmFJb1NZUHRpLXdOWndjaDJ3UUtkNFFjQjdpZFVZYncxV3g4c2JxSm1BVGZYY0JDYnNuMGMxZFFRbkZjcllxUHZMLU02V3JKR3BGYnZ0bXhHNVQxSVlOQ1pkZktCdUlFRFl2RU5hZ3RiblR3?oc=5)
 

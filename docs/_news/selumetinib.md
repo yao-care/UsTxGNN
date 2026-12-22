@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Selumetinib. 10 predicted indications."
 permalink: /news/selumetinib/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Selumetinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Selumetinib?">
-<strong>Selumetinib</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Selumetinib</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Selumetinib with the latest 
 <p><a href="{{ '/drugs/selumetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Stage, Age, Germline Status Predict Localized Rhabdoid Tumor Survival - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">rhabdoid tumor</span>
+
+<span class="news-basis">Link: “rhabdoid tumor” → predicted indication “rhabdoid tumor” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
+
+---
 
 ### [Hydrogel Study Separates Mechanical and Matrix Signals in Schwannoma Cells](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkp3c1J3aGhrRTVEUk1fWm5rWThrMUtHdXFvbmtJcUY0QVU4QWtDNnp1VFRHQjg5UGppS1BJUzJIcE5STDFDRUZic0l4RDYyeDhpWl9SdmhUaWF3Sk5vTko3OXlMNTNnZmZVVmRZN3lqazBXbVVYZWEzMENJR2x5eDdVMjk2Z1ZfcUpXaGVpZDZObGxJM1c2X2x5ZWxTRHRv?oc=5)
 

@@ -221,9 +221,19 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FT
 
 ---
 
+### [Common sexual health problem linked to future cardiovascular risk, research finds - Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNpeWRhbHp6MVFUcDlGMFQyWThPZXdwQnlMRVU2U05oOFYtc1dySVZGOHRFSi1GLXBucTdlOTFKa3pzODFZNy1PZ0hLSFpKNUM4Wk9iX052Q3cxZy1yNkI0NkF1NVI3aklVNDk4UFRhYTV0Z0RiZ21iZjR1NnRVS0NOcWpvTmJuaW5BZzVxUkxGN0tkYWdRbkp4NDU5WWQ0SVRlblp2Szly0gGyAUFVX3lxTE0zR2VzYTVyemNIakx5UjdBbG43NHZxc2NybkNpY3ZuaUNjcFZCeW5iZTZTb3huTVNtckFfV3FETWdNc0tnR3NNOW9PX1VWNFVoejJ6TElkNDdfZkhQOTVid0JEYXB1S3lmcTZ4S2llTDVRVzlWV1JhekptQ1ZOcXVzcllLNmZmSEluR3dqVzlSblozaUM4bkpEdm5PNmZDR192VUs5aWM0eHNIVEo2TUVXOUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNpeWRhbHp6MVFUcDlGMFQyWThPZXdwQnlMRVU2U05oOFYtc1dySVZGOHRFSi1GLXBucTdlOTFKa3pzODFZNy1PZ0hLSFpKNUM4Wk9iX052Q3cxZy1yNkI0NkF1NVI3aklVNDk4UFRhYTV0Z0RiZ21iZjR1NnRVS0NOcWpvTmJuaW5BZzVxUkxGN0tkYWdRbkp4NDU5WWQ0SVRlblp2Szly0gGyAUFVX3lxTE0zR2VzYTVyemNIakx5UjdBbG43NHZxc2NybkNpY3ZuaUNjcFZCeW5iZTZTb3huTVNtckFfV3FETWdNc0tnR3NNOW9PX1VWNFVoejJ6TElkNDdfZkhQOTVid0JEYXB1S3lmcTZ4S2llTDVRVzlWV1JhekptQ1ZOcXVzcllLNmZmSEluR3dqVzlSblozaUM4bkpEdm5PNmZDR192VUs5aWM0eHNIVEo2TUVXOUE?oc=5)
+
+---
+
 ### [Common sexual health problem linked to future cardiovascular risk, research finds - Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNpeWRhbHp6MVFUcDlGMFQyWThPZXdwQnlMRVU2U05oOFYtc1dySVZGOHRFSi1GLXBucTdlOTFKa3pzODFZNy1PZ0hLSFpKNUM4Wk9iX052Q3cxZy1yNkI0NkF1NVI3aklVNDk4UFRhYTV0Z0RiZ21iZjR1NnRVS0NOcWpvTmJuaW5BZzVxUkxGN0tkYWdRbkp4NDU5WWQ0SVRlblp2Szly?oc=5)
 
-2026-12-17 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cancer</span>
+2026-12-17 <span class="news-indication-tag">heart disease</span>
 
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
@@ -528,16 +538,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0
 <span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMingFBVV95cUxQVnlLOUdTajdDWlY4cWJ6SjZLQnFnNFVNS1RGcDRlTW91eHZtWlJIRXRKdENLbnNMRkN3YnpPQTBUVG8tSldPUzJhRXFiam5nM19iRnBLN3RyRS1iV1BiQ0tiLXVPZnBRaXEyX2RMY1VJRVlHQmtYSGpIYmxZWXdMNkNzTV93VnBPTC1DdEp6NmdkbWptR3lCa0hGWTFSZw?oc=5)
-
----
-
-### [Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death - Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
 
 ---
 

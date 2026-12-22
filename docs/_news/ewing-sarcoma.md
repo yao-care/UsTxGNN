@@ -3,7 +3,7 @@ layout: default
 title: "Ewing's sarcoma (ewing sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Ewing's sarcoma (ewing sarcoma). 9 articles, 11 related drugs."
+description: "Health news about Ewing's sarcoma (ewing sarcoma). 9 articles, 10 related drugs."
 permalink: /news/ewing-sarcoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ewing's sarcoma (ewing sarcoma)?">
-<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>9 news articles</strong> and 11 related drugs.
+<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>9 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">

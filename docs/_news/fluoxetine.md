@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>histrionic personality disorder (disease)</li>
 <li>schizotypal personality disorder</li>
-<li>schizoid personality disorder</li>
+<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
 <li>paranoid personality disorder</li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizoid</span>
+
+<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+---
 
 ### [Study of 30,000 People Reveals Which Antidepressants Work Best Long Term](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUNUTE51TGNmUEx5RmRQdENLNlRUZEN4R1hWbWl4aTBNaGZlQ1pHSWNPV2Y0ZkJnRmdOaGt5YUZWSXlQLU41ZjZ0b25OelhWWGI3d242Wk5Oc0VlYWw3cUdKQU5seFVtV0h6LS1lb3ZYajRrUklyZE1OWlFIRWxnQ0V2UmNtWmhHakM0blZXVllLWGRYYWk0eU1Ha1dfeG5ub1E?oc=5)
 

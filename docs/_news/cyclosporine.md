@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>granulomatous disease, chronic, autosomal recessive</li>
-<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 cerebral aneurysm</span></li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 brain aneurysm</span></li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li>congenital ichthyosiform erythroderma</li>
 <li>fetal erythroblastosis</li>
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 </div>
 
 ## Related News (50)
+
+### [Cullinan Shares Slide 15% Despite Durable Lupus, Arthritis Remissions in Early CLN-978 Data - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3FnMnJ4anJIZWtieHIxU01Hbkg1YkdvRDFjOFpjSkVPVjlrRWdwUS1HdXFZbFRLZHdYYVVoYzR6R29KU3dwRGVCTHVLZWNBb3VubGxrTU94N3dTekRFTW03Y1VOZ2Q1SV9XWDBQdmZXZkhGNmc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3FnMnJ4anJIZWtieHIxU01Hbkg1YkdvRDFjOFpjSkVPVjlrRWdwUS1HdXFZbFRLZHdYYVVoYzR6R29KU3dwRGVCTHVLZWNBb3VubGxrTU94N3dTekRFTW03Y1VOZ2Q1SV9XWDBQdmZXZkhGNmc?oc=5)
+
+---
+
+### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
 
 ### [Biologics improved arthritis responses in trials, but safety evidence remains limited](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkVmMzIxUkxWT1FVSjlwZFE1S3RxNzJHdkhEVTNsNkJ1eXEwUVJiWWJoTXVjSXNXQWo2OFo5VzM2dlktQzFIUzNKcGVTRE41VEdJVHF4M2RrNkZVNnRDakdLd0Q5UnNfSEdsVTlsRzg2RmtrWW1HVFBPUFVYTFdiUkQ2UUZXZk5EdlFvU0piVGNPajhickFRc3lja3U2SWo4VGpwTVRsMHlUOUpuQmc?oc=5)
 
@@ -108,6 +128,16 @@ Source: [Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
+
+---
+
+### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Cyclosporine</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “cyclosporine” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSN
 <span class="news-basis">Link: “dry eye” → original (approved) indication</span>
 
 Source: [PR Newswire UK](https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDVYNklMTktub01ickVhSHlET1VxVTFTNDhUNFd1TldLVU1UWEFMdTJKNFBYMVdBMDNhNjk1ZVJaLW1QVldyLU5hYUFhcnd4R3pucGlmV3RWRDhTMkFPVEljdU5Yam12dDRDV2pPczUyOHN0LTBldWk3ZzdJQmQyWldsYV9zSGxrbnp3bGs5VENrU19KMkJEQ3E0R29zWVNUODJjT2QtNlRBSF9iM3pBc3p2amhreWI3TFRGX2VlNFJKZ2gtczVORHBKUUhTM3B4aE9JMTltQkhMSmlIZGluWXF3ZzE4R0R1TkRXRTk5ZFc1eXJoZW9vZGVXUDBfRFh5ZjUzeTk3MzVydVRlanlvbXdPaXJGaEkwdXJKaGdESGZfdw?oc=5)
-
----
-
-### [Case report details infectious cerebral aneurysm found two days after normal MRI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cerebral aneurysm</span>
-
-<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
-
----
-
-### [A single injection could help stop osteoarthritis in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ob2lMQW1KX1R0ZzczQW11Z2s5Y0drMTBlOC1rQU9Xa2Z0X2FSY3BSU1d3TjZ3bmhBb3JMZnlNMXdFQ1RZV3ZvX3BTUlBwaGZNR0NjUURveEhISWRnbURub3ZxalNpdlF2Ul9aTU5YZw?oc=5)
-
----
-
-### [Breakthrough That Restores Aging Joints May Help Treat Osteoarthritis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkF1T2MxNy1zUDNrOVM4bTFTbDMxTWVCc0Z4TF96ZlhIQ2pNLXdaYkpvVWFGaGRpOVhwWEd3dGVIMXpodFQtUVNKOHlIMEU1d2hCZjJxbEw4WGZpMTdJcWUwN1hWVzF0TXhRbWtkRVcwbFFXYnA0cGlUc3dOZldlbFZwVEFYZURUanA5NmFjVF84OW9wemo5TU1UdEstMmc?oc=5)
-
-2026-11-28 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkF1T2MxNy1zUDNrOVM4bTFTbDMxTWVCc0Z4TF96ZlhIQ2pNLXdaYkpvVWFGaGRpOVhwWEd3dGVIMXpodFQtUVNKOHlIMEU1d2hCZjJxbEw4WGZpMTdJcWUwN1hWVzF0TXhRbWtkRVcwbFFXYnA0cGlUc3dOZldlbFZwVEFYZURUanA5NmFjVF84OW9wemo5TU1UdEstMmc?oc=5)
 
 ---
 

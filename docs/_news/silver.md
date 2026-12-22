@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Silver. 1 predicted indications."
 permalink: /news/silver/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Silver News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Silver?">
-<strong>Silver</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Silver</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Silver with the latest healt
 <p><a href="{{ '/drugs/silver/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Garda killer Stephen Silver fails in bid to have murder conviction overturned - Irish Mirror](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRncybGZ2MVNEWkxsNi1tN29GN1lCelNYSmRVc1N5eW0xNlhlaDdSZmJJMmJMSlJkaWFmeEtJNk8ySlcxSzBVSVZZUDNQYVg0US1MX3o2RXlPZE5ULWhNVi1nNzUyQ0hyN3NNcWNUSzE4ampuX29QRnhZVXVPX0JBeU55TVlJSDNaLXlMTVNiMFZENzk3U0HSAZsBQVVfeXFMTms1VFppQ0Zpb2gzcFN5WkJvTmpLT3NDc2F1cnNNN1lWT3Z6eThVUkt6UmYycDhvRzF4TmFTOFMzbVRvNlEzS0o3Zkh6ckdJWk12WDJVbXlOVzNTb3AzR1pLNjA0Z3dHVUpJdm9qZG1xaGJYRDJmdHZTVjhUcUlhY0drSWxxdUMwdDdRY3d3UnMySnhzc2ZyNkVUMlU?oc=5)
 
@@ -62,16 +62,6 @@ Source: [Shannonside](https://news.google.com/rss/articles/CBMirgFBVV95cUxPel9BU
 <span class="news-basis">Link: “silver” → the news mentions this drug</span>
 
 Source: [Al Jazeera](https://news.google.com/rss/articles/CBMipwFBVV95cUxPemF3NHAwN2xGWjlFWVd5Z0t0clNUaXh5b0lVU2hBRTJXdUZ4RnJCNTZKRS01eFlvZUNSU3pnT3c0SHlUeDNHS0duZEdiSVlkLV8xcEJQa3Y2Njc3U0VCdUVoLUNoWkRzZFp3T2IzcS1EWk5fSFI1REdLTkl5ajBVcVBmOE41SUtYUG5HamRGMWZkSVNjTGg2bnpWQ0dQcVpFZm8ySVZXb9IBrAFBVV95cUxPTzVWUmNFZUtPSHA2bFU4YWVsTnQ4ZzducjMwazdINENfc1VCVTlvY2JXejZwSzM4bm82eHhDYzFaUDAyNHlaRFA5WDZ0OFRSdVljOXlpd25DQlE2UVRTVlhkMlk5VmVMMm9uUEVZV3BiRUFOUi1DdmJDcEpkY2VUYzIzSmVPMFJQVzVYcmkzTHExT1Q1VXNfcHpodlpPcGdXd043Vi10QVFXYjJh?oc=5)
-
----
-
-### [Silver briefly forms a rare crystal structure seen in radioactive polonium](https://news.google.com/rss/articles/CBMif0FVX3lxTE53WlAxWUFtbFVHNHhfbVg1Z0xnWXpaeEFlLVNCcWN1UVhHLUw2dy16TnE3TkhqcVRfUkpTdmhYRS0yS0kwaHdzd3BqbW90ZnpQbmhYVm1RSUFnTWRtT3o5WjBOQ1NCT0xiUzN3X3hxS2k5T1kyZzVDSzJEdzRWbmc?oc=5)
-
-2026-11-22 <span class="news-drug-tag">Silver</span>
-
-<span class="news-basis">Link: “silver” → the news mentions this drug</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE53WlAxWUFtbFVHNHhfbVg1Z0xnWXpaeEFlLVNCcWN1UVhHLUw2dy16TnE3TkhqcVRfUkpTdmhYRS0yS0kwaHdzd3BqbW90ZnpQbmhYVm1RSUFnTWRtT3o5WjBOQ1NCT0xiUzN3X3hxS2k5T1kyZzVDSzJEdzRWbmc?oc=5)
 
 ---
 

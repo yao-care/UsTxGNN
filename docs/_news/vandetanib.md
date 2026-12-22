@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 
@@ -131,6 +131,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQe
 <span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlhBd2l5OWk5Y25WbjY4dEdMV3hPRVRIY3hOOUVzMWRMTm1lTllMM1dMdVVRX3dfTkI1c3VZRHV2Z2hsUFBreGJodW5XLXdPUDdDNENpZGtQamtGUWhKVThvMGhuM3BhdVpLc3ZpZlVoNkFkbVZEcFdveEl2bVRSaHNUdjFvcGdYLVJ6dllBdkFRZTJFWUNYRFZqNnZOOWRjLUg5d0dB?oc=5)
+
+---
+
+### [Kidney cancer screening: AI shows potential for earlier detection - Medical News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXVOYkxMdEhzRVNNaU9HUGxzRVhuMElBbVZxWG1nN09FcGJTUEEtVVlDN3lmVmJTRDFKLW9sVUFiam5SN0dHVVptVU5RWmtRQ0FfRlU4djR2Q3FSOTBkX0k3ZFYzeHExeEZwZzM4WlpaYzhhZHFvbFVLMkk4bTF5bncwSHdzRW5INll1bTM1SlptWnN0dDBrYjFXaUdEZVZ5TUJDR3RKTGVZdEJjM1Qw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXVOYkxMdEhzRVNNaU9HUGxzRVhuMElBbVZxWG1nN09FcGJTUEEtVVlDN3lmVmJTRDFKLW9sVUFiam5SN0dHVVptVU5RWmtRQ0FfRlU4djR2Q3FSOTBkX0k3ZFYzeHExeEZwZzM4WlpaYzhhZHFvbFVLMkk4bTF5bncwSHdzRW5INll1bTM1SlptWnN0dDBrYjFXaUdEZVZ5TUJDR3RKTGVZdEJjM1Qw?oc=5)
 
 ---
 

@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 
 ## Related News (50)
 
+### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled - Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
+
+---
+
 ### [Moderna's Cancer Vaccine Gets Priority FDA Review as Kidney Data Loom - AD HOC NEWS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeFFNRXVHbHBnODhuVkE2WVBjbWp1cjJIbWdMRGxxQVBaUzM3c2I0QWRGaGdIOGZ6RHBqQUd2LTFON3ktS1Z5RzFUcGpVc2VYQ2pmclJvdndIWkQ1RlNzMHNCaG5JQTlwT0RHTW9YaC1qS2l0YXNWSUg2VkNtcW96RWd0aFNxU2NCekRkbmJTZjdrLUo3ZWV4TE1DSUFpZEc0M3Z5Mm8wbmtwbTNpMWE0aThxT1k1cjJrU0NHUEdoNEdRd3FBVWU5VGtodFNWcGJMNGhTcGNxSVo?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span>
@@ -55,6 +65,26 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeFFNR
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMingFBVV95cUxOLS1LNzMtV1lGcm1ObzU3SEVJMHlDTmNJTkI0dEl2ZXZTNFFucFpqTUJaUzVUa0JQVFVUeU5oQnREUmRNNDRMd2tnVXhzVkJRY0JqRTZWTWZ5cXdwaEVoSGxKVDJNZU5sUlJOb2ltN19jeDVOejlUQVpPN0xHb3NnLVJRaVg5ZHczbTg4TzN1RnRkaFM4c2FwRG9iWDVOZ9IBowFBVV95cUxPT0NLTG83RkNqSnVZRDRobkdMLVdTNmdua3pvU0x5LVFHZzAzWHhselQ0NUM1N1RhNnhoSk5JSk1hTEZOeFFWQldhN0Jva1F3dmxNS0ZRN2pvVl9GOF9mN1BmWHFBcGJITkRhdFlGNE04WlFOb1pFNDBkMHNaOFoxMTBmZ3pMNFhNODg1RFphNzFaWXhuMGkzY202WGw5d18tQlcw?oc=5)
+
+---
+
+### [Precision medicine in genitourinary malignancies: integrating molecular profiling into clinical practice - Oncology Central](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTUM5b1o2RGdiNk4xV1QwQXNpbWdRdXItc3Z6QWo0cnZzSlE1TGFYeVBIM1BpbnBlcXRqMUhCWVBnSnozeWl3akNaSEJ1RG1uZ25vX3NkZ2dwVXh6UV94ZEZVcDViaW5hc1UtUHJ1TWtQNVVUNlVBZHcyRGE0ektjbHZjSmRLdDRNUzhueVQ4RUJpRmJrbllTMWZramF0NXpxVUhxUFVpbV9FMmdtVFY3YWVvT3dJWlBQRThjX2dkVlVYRE5SNlBXaXMxdWN2S3B1S1Jz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Oncology Central](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTUM5b1o2RGdiNk4xV1QwQXNpbWdRdXItc3Z6QWo0cnZzSlE1TGFYeVBIM1BpbnBlcXRqMUhCWVBnSnozeWl3akNaSEJ1RG1uZ25vX3NkZ2dwVXh6UV94ZEZVcDViaW5hc1UtUHJ1TWtQNVVUNlVBZHcyRGE0ektjbHZjSmRLdDRNUzhueVQ4RUJpRmJrbllTMWZramF0NXpxVUhxUFVpbV9FMmdtVFY3YWVvT3dJWlBQRThjX2dkVlVYRE5SNlBXaXMxdWN2S3B1S1Jz?oc=5)
+
+---
+
+### [Radiation Oncology Case Reports Document Responses in Difficult Cases](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDFsdjZ2Y0xMMzlVQW15UWk1aDdNWmZseWVOOW16UWtUcEJ6U2FfWXU2dEZDTTZzU0FFOEpNSEw5VU0yYWpoTlVtR3JNYTNuUWtkSWR3aHVfRWh6em50c1FoTmtBMGJiTEo0NUF3V3h6WC1ZNG1ScDdPX3Zxa0xEVWZPZHZ0ZHd4bXFvejdOOTNDUDJoU0tNMDFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDFsdjZ2Y0xMMzlVQW15UWk1aDdNWmZseWVOOW16UWtUcEJ6U2FfWXU2dEZDTTZzU0FFOEpNSEw5VU0yYWpoTlVtR3JNYTNuUWtkSWR3aHVfRWh6em50c1FoTmtBMGJiTEo0NUF3V3h6WC1ZNG1ScDdPX3Zxa0xEVWZPZHZ0ZHd4bXFvejdOOTNDUDJoU0tNMDFB?oc=5)
 
 ---
 
@@ -418,6 +448,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE53dUJpRl9
 
 ---
 
+### [Review Finds Tumor-Made Vascular Channels May Aid Cancer Adaptation](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1BsUW1hUW9HbnczN01KRWJuQk5jM1B3c29mTnpLRVVCY1p3QUVraHQwZldSaHFXelFaRHFwZkFvOEMyY0tmZVQzazJ1ZDZRcHBtNE9WcWowTFFFaGJZRGtBUkJlNDNZR3plWmswaVNBenMtd2Q0R3JXd24yZVNqS091Z21TR3dIYmgxY0Exd185eVNOU1lr?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1BsUW1hUW9HbnczN01KRWJuQk5jM1B3c29mTnpLRVVCY1p3QUVraHQwZldSaHFXelFaRHFwZkFvOEMyY0tmZVQzazJ1ZDZRcHBtNE9WcWowTFFFaGJZRGtBUkJlNDNZR3plWmswaVNBenMtd2Q0R3JXd24yZVNqS091Z21TR3dIYmgxY0Exd185eVNOU1lr?oc=5)
+
+---
+
 ### [Oncology sector set for bumper data- and dealmaking-fuelled 2027 - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUENnYTBGQmpFd21rMXFnRnBiZFRoeWIzczAxMUxVcS1MTUUxcHh5RUhiWXc5Zno5bnNJdTBDWEhWRGI0Tk5ZVDNxM3ZWMExzSGV3N0w2ak9YLU1WcGFUSTdoVFc0c2lWQVZtZUVnRm5vOGFDVDBweHgwemppNkd1WEtyaFJMY3RBWDViM1BsTEVyZWpZSVFqdUE2bDdZSXg0Rmlka2hkWHpkY251ZjVVc0tDNmVkQQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">oncology</span>
@@ -495,46 +535,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQY
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaWMwaFZuRGxVVFEzYXd0YnhURDh5UE5YQnJtMHFnc2ZXLVdwNTNvUVdKcFNOQXhxc3VWMEppWU1CNE5CajI3N3pLT2c2dWN6bDN4dXJHMkpVczd5MlNhazBtTDRtM2ZPR3F1V3ZoYzdnNTRYeGczelBRM0gwRVNMX2F2Q1FiMUQzVHc4d2ZJZVRSX3NmYUlJNDZRVHdNZEJFUC10dVdpMkd0Vk9hb1F6WnhfdUVHRGRyUk8tWGt6MVJEODNJSGlqWU1oWGVJSkRKZHBZNjlTRnJkUTVlSjR2MXVUN0pFeEhpdElFZXRrWlRmRjdKWExFUmdnTDd6TFhVZEY2TXNQc0laU1AwU24tTnlrYVNQSzVWVDhVTUxGNVA2M3RnbEJOelRlaw?oc=5)
-
----
-
-### [SLS Stock Jumps Overnight — China Partner Reportedly Advances Cancer Vaccine Toward Potential Regulatory Filing - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVdpTlVMUkoxU2R5eHlwS3FNbGFPajJQSDFYMkxGQkxRVnZKZmNOaHBsaVpCd0pHSUdxWXNhYUFwVFItZl9DeHVmZ3NBS3J2dlFETDBtWUtkdF9pM2ZEZDA5cVBTMThNX1A5UnVUMTdOZUlnSTN2OW1FUjRvM0l5eERGUWFqUWpoUm1CY3M2bFBlX3FZeDdR?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVdpTlVMUkoxU2R5eHlwS3FNbGFPajJQSDFYMkxGQkxRVnZKZmNOaHBsaVpCd0pHSUdxWXNhYUFwVFItZl9DeHVmZ3NBS3J2dlFETDBtWUtkdF9pM2ZEZDA5cVBTMThNX1A5UnVUMTdOZUlnSTN2OW1FUjRvM0l5eERGUWFqUWpoUm1CY3M2bFBlX3FZeDdR?oc=5)
-
----
-
-### [Breast Cancer Clinical Trials Assessment, MOA, Market Drivers &](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1F3LW1vU0trSU9hZEFveERZNkNWRkRETnVUSjVIblY1X25VSDdFbFpmemQ0MEtHal9MOWw5b3JjUzNhNVJmd3ZyTVdNRFdGWGhFcHFFQ1NzTjhrOUgtc3d5ZllFdzhSQjdaVm9VSTlJcGNVcHpmblFDWG03MF9LeU1iWUF1QlJHZ1IxQXdJeE9GdS1wTmF5alRUcw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1F3LW1vU0trSU9hZEFveERZNkNWRkRETnVUSjVIblY1X25VSDdFbFpmemQ0MEtHal9MOWw5b3JjUzNhNVJmd3ZyTVdNRFdGWGhFcHFFQ1NzTjhrOUgtc3d5ZllFdzhSQjdaVm9VSTlJcGNVcHpmblFDWG03MF9LeU1iWUF1QlJHZ1IxQXdJeE9GdS1wTmF5alRUcw?oc=5)
-
----
-
-### [Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [WSJ](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ?oc=5)
-
----
-
-### [Moderna Shares Surge as Personalized mRNA Cancer Therapy Clears Interim Bladder Cancer Goal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2ZjMm96UXpOUGJxLWZmTDFUMXYtZEJpXzA0ZzJuYi1kOFlHZm9laHNJTFgtYlBNYjZMRHB4M0d5UTJTSDRsLVI3WFNtVjN0Q1BOa3RaS05xdjJOWUhlOWtBX0kyeXZVVGdHQ2NZRC1acnBNaElqMEo3aGQyRGZrTWRtUUdpRTFNaFo3cVlMNEtCRHkyMkxqa1c3RjFKMDFSV3ZkMENmcEJkWG1iblM4b1p4SUpfNEUxSFZr?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [GeneOnline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2ZjMm96UXpOUGJxLWZmTDFUMXYtZEJpXzA0ZzJuYi1kOFlHZm9laHNJTFgtYlBNYjZMRHB4M0d5UTJTSDRsLVI3WFNtVjN0Q1BOa3RaS05xdjJOWUhlOWtBX0kyeXZVVGdHQ2NZRC1acnBNaElqMEo3aGQyRGZrTWRtUUdpRTFNaFo3cVlMNEtCRHkyMkxqa1c3RjFKMDFSV3ZkMENmcEJkWG1iblM4b1p4SUpfNEUxSFZr?oc=5)
 
 ---
 

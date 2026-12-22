@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [Opinion | People hurled ‘dementia’ at my father. Now other presidents face the word. - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFROS1l6WktfS1lKQnR6UjV0ckh4aGhTcW8wYS1TdFpHY0ZQUnpsTHVqYnBJTzRTdTQyNmo5MElESnJ5N3hBZjdNQnpJZGZQcnAzcGs1czdHM2JhUXJfS1pYazRsakZOa2k5Y2NlS2dOaEx6QVFaSl91cnF4ZkNyaENfZmxDYUtySlF1MW9GVmFzdTlCclh5b3hfVnREb3M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFROS1l6WktfS1lKQnR6UjV0ckh4aGhTcW8wYS1TdFpHY0ZQUnpsTHVqYnBJTzRTdTQyNmo5MElESnJ5N3hBZjdNQnpJZGZQcnAzcGs1czdHM2JhUXJfS1pYazRsakZOa2k5Y2NlS2dOaEx6QVFaSl91cnF4ZkNyaENfZmxDYUtySlF1MW9GVmFzdTlCclh5b3hfVnREb3M?oc=5)
+
+---
+
 ### [Cooking linked to decreased dementia risk: Study - The Hill](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3ZnbFUtU3dleWdhQVdDVnFDZHZKWVpDVkYxWUtZTGtrcFBXWXB4MmhwYnJDdnRmM29SVFZfekgxUy1UUDRhRGNVQ1FZM2t3M0pQQkVJdVFidTMwcVFUb1k0bkNPLWxCampIVDNRRlphbUZGNk5yMUF6ZVRSYzRnRlZ6RjBudWFmNEpxdlVqeDRmZW_SAZgBQVVfeXFMUFBxVDZ6WDEyaGJLMTJDVEtucERIOG1zaGNnQXNYVUgwOUg1dzFuOVlORDhqb2d5Vkd4enJlN0NvdjZOZEtnckxvRlpPOU5yZzkzREpyV3lpZ1JLdnFEV09yeGxDR2JQa2hPTHBtc1pBVDREQTQyWXA2N1RDazRHRjRidXloTWNMUk9aak1nWlVQVzlJUWh1YVo?oc=5)
 
 2026-12-22 <span class="news-indication-tag">dementia</span>
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Hill](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3ZnbFUtU3dleWdhQVdDVnFDZHZKWVpDVkYxWUtZTGtrcFBXWXB4MmhwYnJDdnRmM29SVFZfekgxUy1UUDRhRGNVQ1FZM2t3M0pQQkVJdVFidTMwcVFUb1k0bkNPLWxCampIVDNRRlphbUZGNk5yMUF6ZVRSYzRnRlZ6RjBudWFmNEpxdlVqeDRmZW_SAZgBQVVfeXFMUFBxVDZ6WDEyaGJLMTJDVEtucERIOG1zaGNnQXNYVUgwOUg1dzFuOVlORDhqb2d5Vkd4enJlN0NvdjZOZEtnckxvRlpPOU5yZzkzREpyV3lpZ1JLdnFEV09yeGxDR2JQa2hPTHBtc1pBVDREQTQyWXA2N1RDazRHRjRidXloTWNMUk9aak1nWlVQVzlJUWh1YVo?oc=5)
+
+---
+
+### [The Age-Related Body Change Linked To A 42% Higher Dementia Risk - HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTZrSlBWajU4Q181UjFtYWlMbERnWF9nczlKRUVTekNORWRaMnVtbXBNRmJ1REFBRmNSTU1ZU2UwQldreGI4WWNBQmxCMHpJMGxWaVNUazhweE51QkxYSEpMc1ZxR1FlSl9qamhNR0puOERuS2U5STNJSnhEN0JEbmx5SkJJOXFGZEtUMElteFVpb1VCWFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTZrSlBWajU4Q181UjFtYWlMbERnWF9nczlKRUVTekNORWRaMnVtbXBNRmJ1REFBRmNSTU1ZU2UwQldreGI4WWNBQmxCMHpJMGxWaVNUazhweE51QkxYSEpMc1ZxR1FlSl9qamhNR0puOERuS2U5STNJSnhEN0JEbmx5SkJJOXFGZEtUMElteFVpb1VCWFE?oc=5)
 
 ---
 
@@ -94,9 +114,9 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ
 
 ### [These 3 common sleep habits may be quietly aging your brain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
 
-2026-12-21 <span class="news-indication-tag">Alzheimer's</span>
+2026-12-21 <span class="news-indication-tag">dementia</span>
 
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
 
@@ -519,26 +539,6 @@ Source: [StudyFinds](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QcUZoeU
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngyV0ozWExtZ2UyMlZyVGNBNkRUTVFNd3VKNnBBOTR5Yi1ab3k4MWE3TXpvblpuaWh6SlE3NWNYdVk2UXMyTEpidGRnYnlLLU40eHMzbDlodXlKR19YbU8yblAzVHc0MVNNV3Rhdi1XLV84TUxUT1Vqdl9nX1RBZmN1STBTdDhDNVlBYkMyLXljeTdycUdxU3FR?oc=5)
-
----
-
-### [Label-free imaging uncovers biological steps linking HSV-1 to neurodegeneration](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWI3eDVqbkg5dTVFZlJVSENXaE1mMFd4QTNxU3BXRlNBNmg1X21Yamg4TUtNWF83Z1FLZlhaamJkODFUdDQ4V2ZkQjl0ZW56b1RzLUhKSHNNZlVNWFRCWkcyUTh4RjlBQmUyNTlmSlRFZnRsa0JYWDdzc0VUZ1FGSVZwMHBUTmxTNWRVRlMzTHhJQ3JkUmhKQjB6cXYxcjZTa3dPejZZcUZIS3BGNzhZVTVwZ2RTNWdYNDk4QjQ1NmRWX2FiYXc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWI3eDVqbkg5dTVFZlJVSENXaE1mMFd4QTNxU3BXRlNBNmg1X21Yamg4TUtNWF83Z1FLZlhaamJkODFUdDQ4V2ZkQjl0ZW56b1RzLUhKSHNNZlVNWFRCWkcyUTh4RjlBQmUyNTlmSlRFZnRsa0JYWDdzc0VUZ1FGSVZwMHBUTmxTNWRVRlMzTHhJQ3JkUmhKQjB6cXYxcjZTa3dPejZZcUZIS3BGNzhZVTVwZ2RTNWdYNDk4QjQ1NmRWX2FiYXc?oc=5)
-
----
-
-### [4 over-the-counter meds that could increase your dementia risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2ZYZXMxb0hiQndmVk91NjlpbGh1WXpPdFRRR0NkMFZidEpsS1VpdlRkZFRhNm11c3p2cWJVQzE3REg3Z0Q1UDRqalZCZHJfdi02WU9Oc3d1cXd5Tk5fSWhKSGZlMEd5LVVjR0d2WmtETnEzVGx5cEJjajNwTnhaY1hUUE9xMnJOb3FqcjBXYlo4RjZ4UjBfaUFwNA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2ZYZXMxb0hiQndmVk91NjlpbGh1WXpPdFRRR0NkMFZidEpsS1VpdlRkZFRhNm11c3p2cWJVQzE3REg3Z0Q1UDRqalZCZHJfdi02WU9Oc3d1cXd5Tk5fSWhKSGZlMEd5LVVjR0d2WmtETnEzVGx5cEJjajNwTnhaY1hUUE9xMnJOb3FqcjBXYlo4RjZ4UjBfaUFwNA?oc=5)
 
 ---
 

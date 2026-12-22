@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 3 articles, 6 related drugs."
+description: "Health news about common cold. 4 articles, 6 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
+<strong>common cold</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [RSV cases are rising nationwide, later than usual - NBC News](https://news.google.com/rss/articles/CBMingFBVV95cUxNMXd2ZF9SYW50ZlR0bkxCT01OSmxOVEtaN0c5VGRFdUZubnotaWhUU0Fka01kWnZKZE9CZ1RTZ0dXUlNwUEt4TW13eU1Td3ZDNEhxMlM4VFdwQ21yTVQ3ZE95NVZRaGk2S3JFR0NUSmRNZWtfSlZWcDVfWG50OUpWU1QzUEp3Q0xRM2llZ2M3SndIZFhsTkR2Z0hrRUxOdw?oc=5)
+
+2026-12-21
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMingFBVV95cUxNMXd2ZF9SYW50ZlR0bkxCT01OSmxOVEtaN0c5VGRFdUZubnotaWhUU0Fka01kWnZKZE9CZ1RTZ0dXUlNwUEt4TW13eU1Td3ZDNEhxMlM4VFdwQ21yTVQ3ZE95NVZRaGk2S3JFR0NUSmRNZWtfSlZWcDVfWG50OUpWU1QzUEp3Q0xRM2llZ2M3SndIZFhsTkR2Z0hrRUxOdw?oc=5)
+
+---
 
 ### [RSV, When a Common Cold Becomes a Fight to Breathe - BusinessToday Malaysia](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEltZXBLLUZUWmNCOXZla1V1WXNzT2p6eFRuMWpBNkttQnB1OVFrNmFJb1NZUHRpLXdOWndjaDJ3UUtkNFFjQjdpZFVZYncxV3g4c2JxSm1BVGZYY0JDYnNuMGMxZFFRbkZjcllxUHZMLU02V3JKR3BGYnZ0bXhHNVQxSVlOQ1pkZktCdUlFRFl2RU5hZ3RiblR3?oc=5)
 

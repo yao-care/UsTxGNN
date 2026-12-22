@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Personal Trainer Diagnosed With Stage 4 Lung Cancer Shares Confusing First Symptom: ‘Complete Surprise’](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmhTb3Vfd2RuWVRNc1JaTThPOHQwUUZGN1NYUENXcEtreDQ4RWxkSkNfM1hvQ2FvVnFRUnFuVTFNeGR1UldCUGlXUURBUE1HV2FhcVhPdFB5TWJDVW95R0FkY0x2dXlzdXVLZ0VxVy13Z1haU0pLZkY4bnNBWTVBNkw0bXNWV2hDT2wyYkJJdWRmUkpkREY0dnhRNlhjMU0tQ3N2VFlZWWY0RDUydkxodw?oc=5)
 
@@ -70,6 +70,16 @@ Source: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94U3Nz
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [NEJM](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjTW9jR1JpYzluZU9oaEdvZmlUTHI0OEwxUGpWUnp0aWJ4ckZLNVhnbEZsY25iWEdfZjNkYjVSVldMNzJNYXZkaFk4N1V2NmFrd1lHWUZGMUNheldXdk9FUQ?oc=5)
+
+---
+
+### [Zidesamtinib Is Added to NCCN Guidelines for Pretreated ROS1-Positive NSCLC - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNck9SUWNvZk1udW13bExuSFBDdl9sMlZUVnlLbk5wU0RCY2FSNExMZ1JIUmZVLUFQckc2WEw5VnVlSUE5dHRybEY0UjhsSU10M0VyTjBoQjI2c0RoSkRqOV9WbWM2NTd5ek5TTGRhOV9xNV9Qcmwyd2lfeElXSUFqaHpFS3l0cHFjY0dFWWtQNVdnTWs?oc=5)
+
+2026-12-16 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNck9SUWNvZk1udW13bExuSFBDdl9sMlZUVnlLbk5wU0RCY2FSNExMZ1JIUmZVLUFQckc2WEw5VnVlSUE5dHRybEY0UjhsSU10M0VyTjBoQjI2c0RoSkRqOV9WbWM2NTd5ek5TTGRhOV9xNV9Qcmwyd2lfeElXSUFqaHpFS3l0cHFjY0dFWWtQNVdnTWs?oc=5)
 
 ---
 

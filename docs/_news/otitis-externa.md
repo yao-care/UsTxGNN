@@ -3,9 +3,9 @@ layout: default
 title: "swimmer's ear (otitis externa) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about swimmer's ear (otitis externa). 5 articles, 19 related drugs."
+description: "Health news about swimmer's ear (otitis externa). 5 articles, 18 related drugs."
 permalink: /news/otitis-externa/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # swimmer's ear (otitis externa) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about swimmer's ear (otitis externa)?">
-<strong>swimmer's ear (otitis externa)</strong> currently has <strong>5 news articles</strong> and 19 related drugs.
+<strong>swimmer's ear (otitis externa)</strong> currently has <strong>5 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">

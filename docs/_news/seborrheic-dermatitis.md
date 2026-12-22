@@ -3,9 +3,9 @@ layout: default
 title: "seborrheic dermatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seborrheic dermatitis. 6 articles, 6 related drugs."
+description: "Health news about seborrheic dermatitis. 6 articles, 5 related drugs."
 permalink: /news/seborrheic-dermatitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # seborrheic dermatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about seborrheic dermatitis?">
-<strong>seborrheic dermatitis</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
+<strong>seborrheic dermatitis</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

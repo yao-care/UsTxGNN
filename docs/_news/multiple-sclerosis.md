@@ -3,7 +3,7 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 23 articles, 3 related drugs."
+description: "Health news about multiple sclerosis. 29 articles, 3 related drugs."
 permalink: /news/multiple-sclerosis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>29 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (29)
+
+### [Effects of 25-hydroxyvitamin D3 on the pro-inflammatory and immune-regulatory balance in patients with multiple sclerosis: a randomized, double-blind clinical trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQjJzUWg2UnBkWG9MUUhNZGk1Z2x6MFlLclB4WVRRQUxqQ01EdVZZWmFQZXZYUzVLX2NKUkxRZTU0aExPcjdaMGgtY2tXWFItTUN0bDB4MmxlSWxTM3dJ?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQjJzUWg2UnBkWG9MUUhNZGk1Z2x6MFlLclB4WVRRQUxqQ01EdVZZWmFQZXZYUzVLX2NKUkxRZTU0aExPcjdaMGgtY2tXWFItTUN0bDB4MmxlSWxTM3dJ?oc=5)
+
+---
 
 ### [Hidden in plain sight: can targeting a common virus help treat multiple sclerosis? - Innovation News Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWlMR3JQcVlDZUcwdGhSZWtkZ0I3eVdIY1NVZjh2OFVpLVMxX1NEbWdnYTF3ajItM3RSVHBHS29IenFwb1hfTGkzQ2JLMHhBclJaRE9CUHNDY1FFNDdjTTVVcDRrNFFPM1FuSFEwQk83OHVOakg5WjkxSHZkU0FXV2VmMXVjSThVV3ZQdl9xckdqdXdCVnRTaG1ZTnhMNXBEMWwwc2lTTzNDWERaMkpxUWFXMnVtMmtVZ3JTZXNNMEtFa28?oc=5)
 
@@ -61,6 +69,46 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWD
 2026-12-19
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFU0QlhHNjR1TDF2TDJyVmlmNThON25BckxWd0JRVlcxb1BYVldEeV8yNVB0eDZUc3Z3T0dXbGlsZVJnSnB0VUlhMmdreXdGeFE2M1ZWcDVhVjc4cWJDaWstak9pcGtKZWMyMk5fdzlValBlV2xoU2ZTRDRsMlZXVDQ1aUZfaHBYWTgyTnRLYnN1Zi1qR2FyMjFOOWFwZ0JCcXdiZmlfUQ?oc=5)
+
+---
+
+### [Experimental treatment selectively targets MS-driving immune cells - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmxMU3FmdzA5Y3lVdUs3ejVMMnBMQjV0c3RQeVU4Rjd4eHVIeWI3YWplWTN0djZaNG0weENLZTYxTEM1V2tJaDg0ZHNmNk84ODhiNk1yRDJRUlVvLXZwd0RoNTRoMFFna2ZWVGp0elN3Zko2VkNnUmpWMGxyTHRxV19iU1BnaUltcXFQalJiOXpXcUd1WmNVY1dyQ1NFU3BzMFJiNjkyT3h2Ty1kZm1FLTFmd3VVVWkwU3pjanFxeG80OHZuMnJr?oc=5)
+
+2026-12-18
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmxMU3FmdzA5Y3lVdUs3ejVMMnBMQjV0c3RQeVU4Rjd4eHVIeWI3YWplWTN0djZaNG0weENLZTYxTEM1V2tJaDg0ZHNmNk84ODhiNk1yRDJRUlVvLXZwd0RoNTRoMFFna2ZWVGp0elN3Zko2VkNnUmpWMGxyTHRxV19iU1BnaUltcXFQalJiOXpXcUd1WmNVY1dyQ1NFU3BzMFJiNjkyT3h2Ty1kZm1FLTFmd3VVVWkwU3pjanFxeG80OHZuMnJr?oc=5)
+
+---
+
+### [Beyond Relapses: The Next Frontier in Multiple Sclerosis Care](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkRTLWxtYlg3dUhEYlMwM0lMOTk4VkVvQVA1bG9sTGtWdUd4ZkI0UWI0UUJtbDVVZk9MdFlPTjNiNGFkZ2c4SXpFbC1panpLWWJMeXNOb2h3V0gzMFFJVzBNNkdzZk9JRUN3QlhaZjZIVmJQWjJkV1p2Qk1oc2tmaTJ2VUE3ZExjRXBvcVJ0RW84UQ?oc=5)
+
+2026-12-17
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkRTLWxtYlg3dUhEYlMwM0lMOTk4VkVvQVA1bG9sTGtWdUd4ZkI0UWI0UUJtbDVVZk9MdFlPTjNiNGFkZ2c4SXpFbC1panpLWWJMeXNOb2h3V0gzMFFJVzBNNkdzZk9JRUN3QlhaZjZIVmJQWjJkV1p2Qk1oc2tmaTJ2VUE3ZExjRXBvcVJ0RW84UQ?oc=5)
+
+---
+
+### [Learning to give myself grace as my symptoms follow changes in weather - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
+
+2026-12-16
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0V1czdqOEJMLTllUnJrejlxYWs0WUU3MjRHc1pSLTNQazhnQWNpS1NsQWJmWVFYNUdfdEFMeVZySTBCTGFXYjc1UW1uN3NZOThrWGpNSG5mWTlpcUN4ZmFaTVFKa2gxbXZzNWJ5bTdnTEdFNTFqQkRzZ052NnBINjRxWWc1RkxPdmRMYjgzRFV2dXY5VmxpUTgxWDNjUFB1SVI2cVpKSndjZVI3OXg3WkVVMm5JRzdX?oc=5)
+
+---
+
+### [Better brain scans are changing how doctors spot multiple sclerosis – and sometimes overturning old diagnoses - The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
+
+2026-12-16
+
+Source: [The Conversation](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRktLUTNmUTR3UUdRUlVtWjMxek9FeXRmdUdQdzVvRjBxQk1SU1ZMVWdORTlQYS0yVEhmOUEyOXNwM3NfSHRqS1VZVDdBSGFYQ1NvYjBFRjBCSkRlYWZvSGpBQU1rTGRveW5hNXQ1WHlTWE1QZFI3c295VTlvTDFjaVVxWk94cTZ4SklzdW1nSjZVdWt3MEktUDY2NEtrV09uN1d5RDM1X1NPVS1fYnl4MUYxNVFhMzZIMUVwNlRaYmVuaUgzelBVYmdjRWdfb1VURUVJdTdxaEZUUQ?oc=5)
+
+---
+
+### [Analysis suggests regular exercise may lower risk of relapse in MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
+
+2026-12-16
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG9ndl8wUy1oMUNVTmE5SC1GaFdHM2xYUUpJdlVkTDZlSUM5cFIyeGd2N05QaHozMUg2czV4UTR0dGh2SWR5dGc1WC1xWW01bDg2dHlWd3k2Z0hNWDYwTXZVZmJOYjFJQlp0eWQyUnpzZnV2OHJnbnExQUotczd4cmpvbldpeGdvYUt5RnFyQmNUQVZJWGdqeG5QdzRTZFlhajNrZkt1eDNha1AwQm5icWp3QUhEOGN3a0NNVXhCTTR1S2lmRWx0Y0pfdjQ?oc=5)
 
 ---
 

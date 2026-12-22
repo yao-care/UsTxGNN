@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 1 articles, 6 related drugs."
+description: "Health news about indigestion (dyspepsia). 1 articles, 5 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

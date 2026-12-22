@@ -3,7 +3,7 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 14 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 15 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 
@@ -101,6 +101,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQe
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlhBd2l5OWk5Y25WbjY4dEdMV3hPRVRIY3hOOUVzMWRMTm1lTllMM1dMdVVRX3dfTkI1c3VZRHV2Z2hsUFBreGJodW5XLXdPUDdDNENpZGtQamtGUWhKVThvMGhuM3BhdVpLc3ZpZlVoNkFkbVZEcFdveEl2bVRSaHNUdjFvcGdYLVJ6dllBdkFRZTJFWUNYRFZqNnZOOWRjLUg5d0dB?oc=5)
+
+---
+
+### [Kidney cancer screening: AI shows potential for earlier detection - Medical News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXVOYkxMdEhzRVNNaU9HUGxzRVhuMElBbVZxWG1nN09FcGJTUEEtVVlDN3lmVmJTRDFKLW9sVUFiam5SN0dHVVptVU5RWmtRQ0FfRlU4djR2Q3FSOTBkX0k3ZFYzeHExeEZwZzM4WlpaYzhhZHFvbFVLMkk4bTF5bncwSHdzRW5INll1bTM1SlptWnN0dDBrYjFXaUdEZVZ5TUJDR3RKTGVZdEJjM1Qw?oc=5)
+
+2026-12-17
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXVOYkxMdEhzRVNNaU9HUGxzRVhuMElBbVZxWG1nN09FcGJTUEEtVVlDN3lmVmJTRDFKLW9sVUFiam5SN0dHVVptVU5RWmtRQ0FfRlU4djR2Q3FSOTBkX0k3ZFYzeHExeEZwZzM4WlpaYzhhZHFvbFVLMkk4bTF5bncwSHdzRW5INll1bTM1SlptWnN0dDBrYjFXaUdEZVZ5TUJDR3RKTGVZdEJjM1Qw?oc=5)
 
 ---
 

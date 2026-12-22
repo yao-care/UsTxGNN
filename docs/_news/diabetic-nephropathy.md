@@ -3,9 +3,9 @@ layout: default
 title: "diabetic kidney disease (diabetic nephropathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic kidney disease (diabetic nephropathy). 9 articles, 6 related drugs."
+description: "Health news about diabetic kidney disease (diabetic nephropathy). 9 articles, 5 related drugs."
 permalink: /news/diabetic-nephropathy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # diabetic kidney disease (diabetic nephropathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic kidney disease (diabetic nephropathy)?">
-<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
+<strong>diabetic kidney disease (diabetic nephropathy)</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

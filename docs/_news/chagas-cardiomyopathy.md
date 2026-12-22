@@ -3,9 +3,9 @@ layout: default
 title: "Chagas disease (chagas cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Chagas disease (chagas cardiomyopathy). 3 articles, 18 related drugs."
+description: "Health news about Chagas disease (chagas cardiomyopathy). 3 articles, 17 related drugs."
 permalink: /news/chagas-cardiomyopathy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Chagas disease (chagas cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Chagas disease (chagas cardiomyopathy)?">
-<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>3 news articles</strong> and 18 related drugs.
+<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>3 news articles</strong> and 17 related drugs.
 </p>
 
 <div class="key-takeaway">

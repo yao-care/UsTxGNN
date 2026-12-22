@@ -39,7 +39,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 <!-- review:begin us-fix-20261222-soybean-1 -->
 
-> **Review correction (2026-12-22)**: Originally stated: "## Soybean: Amenorrhea (disease) {: .text-alpha } Note on H1 format: the page language is English, so the name is written once." 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Source: [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/soybean/).
+> **Review correction (2026-12-22)**: Originally stated: "## Soybean: Amenorrhea (disease) {: .text-alpha } Note on H1 format: the page language is English, so the name is written once." Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged. Source: [TxGNN pharmacist report generation (page on this site)](https://ustxgnn.yao.care/drugs/soybean/).
 
 <!-- review:end us-fix-20261222-soybean-1 -->
 
@@ -117,7 +117,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-20 | "Detailed mechanism of action data is not available for this drug, so n" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nutrilipid I.V. Fat Emulsion (soybean oil) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=193290b1-a0a1-4054-a22a-de5c9e7a8b73) |
-| 2026-12-22 | 刪除重複的報告標題 | Corrected | [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/soybean/) |
+| 2026-12-22 | Duplicate report title removed | Corrected | [TxGNN pharmacist report generation (page on this site)](https://ustxgnn.yao.care/drugs/soybean/) |
 
 <!-- review:end log -->
 

@@ -113538,17 +113538,17 @@
       "action": "correct",
       "claim": "## Econazole Nitrate: Ectothrix infectious disease\n{: .text-alpha }\n\nNote: the page language is English, so the name should be written once without parentheses per the rule. Corrected title below.",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
-          "url": "https://utxgnn.yao.care/drugs/econazole-nitrate/",
+          "title": "TxGNN pharmacist report generation (page on this site)",
+          "url": "https://ustxgnn.yao.care/drugs/econazole-nitrate/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## Econazole Nitrate: imidazole antifungal → ectothrix infectious disease"
     },
     {
@@ -113558,17 +113558,17 @@
       "action": "correct",
       "claim": "## Eletriptan Hydrobromide: Atrophoderma vermiculata\n{: .text-alpha }\n\nNote: the page language is English, so the name should be written once without parentheses. Corrected title:",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
-          "url": "https://utxgnn.yao.care/drugs/eletriptan-hydrobromide/",
+          "title": "TxGNN pharmacist report generation (page on this site)",
+          "url": "https://ustxgnn.yao.care/drugs/eletriptan-hydrobromide/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## Eletriptan Hydrobromide: 5-HT1B/1D receptor agonist (triptan) → atrophoderma vermiculata"
     },
     {
@@ -113578,17 +113578,17 @@
       "action": "correct",
       "claim": "## Soybean: Amenorrhea (disease)\n{: .text-alpha }\n\nNote on H1 format: the page language is English, so the name is written once.",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
-          "url": "https://utxgnn.yao.care/drugs/soybean/",
+          "title": "TxGNN pharmacist report generation (page on this site)",
+          "url": "https://ustxgnn.yao.care/drugs/soybean/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## Soybean: allergenic extract (biologic) → amenorrhea"
     },
     {
@@ -113598,17 +113598,17 @@
       "action": "correct",
       "claim": "## Thyroid: Migraine disorder\n{: .text-alpha }\n\nNote on the H1 rule: the page language is English, so the name is written once without parentheses.",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
-          "url": "https://utxgnn.yao.care/drugs/thyroid/",
+          "title": "TxGNN pharmacist report generation (page on this site)",
+          "url": "https://ustxgnn.yao.care/drugs/thyroid/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## THYROID: Thyroid hormone replacement → migraine disorder"
     },
     {
@@ -113618,17 +113618,17 @@
       "action": "correct",
       "claim": "## Trastuzumab-Strf: Malignant cutaneous granular cell skin tumor\n{: .text-alpha }\n\nNote: the page language is English, so per the rules the name should be written once without parentheses. Corrected title below.",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged.",
+      "finding": "Two report titles on one page (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
-          "url": "https://utxgnn.yao.care/drugs/trastuzumab-strf/",
+          "title": "TxGNN pharmacist report generation (page on this site)",
+          "url": "https://ustxgnn.yao.care/drugs/trastuzumab-strf/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Duplicate report title removed",
       "anchor": "## Trastuzumab-strf: Anti-HER2 monoclonal antibody → malignant cutaneous granular cell skin tumor"
     },
     {

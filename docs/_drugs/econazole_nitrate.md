@@ -39,7 +39,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 <!-- review:begin us-fix-20261222-econazole_nitrate-1 -->
 
-> **Review correction (2026-12-22)**: Originally stated: "## Econazole Nitrate: Ectothrix infectious disease {: .text-alpha } Note: the page language is English, so the name should be written once without parentheses per the rule. Corrected title below." 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Source: [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/econazole-nitrate/).
+> **Review correction (2026-12-22)**: Originally stated: "## Econazole Nitrate: Ectothrix infectious disease {: .text-alpha } Note: the page language is English, so the name should be written once without parentheses per the rule. Corrected title below." Removed: a duplicate report title and its note left by a self-correction during generation; the correct title remains below. Model predictions are unchanged. Source: [TxGNN pharmacist report generation (page on this site)](https://ustxgnn.yao.care/drugs/econazole-nitrate/).
 
 <!-- review:end us-fix-20261222-econazole_nitrate-1 -->
 
@@ -118,7 +118,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ecoza (econazole nitrate) prescribing information, Resilia Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0bb5fa27-32ed-ed13-e063-6394a90a1577) |
-| 2026-12-22 | 刪除重複的報告標題 | Corrected | [TxGNN 藥師報告產線（本站頁面）](https://utxgnn.yao.care/drugs/econazole-nitrate/) |
+| 2026-12-22 | Duplicate report title removed | Corrected | [TxGNN pharmacist report generation (page on this site)](https://ustxgnn.yao.care/drugs/econazole-nitrate/) |
 
 <!-- review:end log -->
 

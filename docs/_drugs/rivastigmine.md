@@ -3,6 +3,7 @@ layout: default
 title: Rivastigmine
 parent: Model Prediction Only (L5)
 nav_order: 1131
+drugbank_id: DB00989
 evidence_level: L5
 indication_count: 1
 monitor_inn: "RIVASTIGMINE"

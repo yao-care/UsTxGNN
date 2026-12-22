@@ -3,6 +3,7 @@ layout: default
 title: Sumatriptan
 parent: Known Uses Only (No New Predictions)
 nav_order: 1189
+drugbank_id: DB00669
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

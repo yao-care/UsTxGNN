@@ -3,6 +3,7 @@ layout: default
 title: Dextromethorphan
 parent: Model Prediction Only (L5)
 nav_order: 599
+drugbank_id: DB00514
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-20

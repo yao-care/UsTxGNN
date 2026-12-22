@@ -3,6 +3,7 @@ layout: default
 title: Potassium
 parent: High Evidence (L1-L2)
 nav_order: 1066
+drugbank_id: DB14500
 evidence_level: L1
 indication_count: 5
 monitor_inn: "POTASSIUM"

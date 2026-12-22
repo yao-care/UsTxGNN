@@ -3,6 +3,7 @@ layout: default
 title: Quinidine
 parent: Model Prediction Only (L5)
 nav_order: 1102
+drugbank_id: DB00908
 evidence_level: L5
 indication_count: 1
 monitor_inn: "QUINIDINE"

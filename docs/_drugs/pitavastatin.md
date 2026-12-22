@@ -3,6 +3,7 @@ layout: default
 title: Pitavastatin
 parent: Model Prediction Only (L5)
 nav_order: 1051
+drugbank_id: DB08860
 evidence_level: L5
 indication_count: 4
 monitor_inn: "PITAVASTATIN"

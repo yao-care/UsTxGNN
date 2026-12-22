@@ -3,6 +3,7 @@ layout: default
 title: Fluphenazine
 parent: Model Prediction Only (L5)
 nav_order: 725
+drugbank_id: DB00623
 evidence_level: L5
 indication_count: 10
 monitor_inn: "FLUPHENAZINE"

@@ -3,6 +3,7 @@ layout: default
 title: Prucalopride
 parent: Model Prediction Only (L5)
 nav_order: 1097
+drugbank_id: DB06480
 evidence_level: L5
 indication_count: 10
 monitor_inn: "PRUCALOPRIDE"

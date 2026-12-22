@@ -3,6 +3,7 @@ layout: default
 title: Sodium Acetate
 parent: Model Prediction Only (L5)
 nav_order: 1167
+drugbank_id: DB09395
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Sodium acetate"

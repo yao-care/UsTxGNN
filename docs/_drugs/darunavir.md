@@ -3,6 +3,7 @@ layout: default
 title: Darunavir
 parent: Model Prediction Only (L5)
 nav_order: 572
+drugbank_id: DB01264
 evidence_level: L5
 indication_count: 4
 monitor_inn: "DARUNAVIR"

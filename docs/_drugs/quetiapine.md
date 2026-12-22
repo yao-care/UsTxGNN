@@ -3,6 +3,7 @@ layout: default
 title: Quetiapine
 parent: Model Prediction Only (L5)
 nav_order: 1100
+drugbank_id: DB01224
 evidence_level: L5
 indication_count: 10
 monitor_inn: "QUETIAPINE"

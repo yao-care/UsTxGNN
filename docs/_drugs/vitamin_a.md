@@ -3,6 +3,7 @@ layout: default
 title: Vitamin A
 parent: Model Prediction Only (L5)
 nav_order: 1295
+drugbank_id: DB00162
 evidence_level: L5
 indication_count: 10
 monitor_inn: "VITAMIN A"

@@ -3,6 +3,7 @@ layout: default
 title: Docetaxel
 parent: High Evidence (L1-L2)
 nav_order: 617
+drugbank_id: DB01248
 evidence_level: L2
 indication_count: 7
 last_modified_at: 2026-11-24

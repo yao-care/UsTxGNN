@@ -3,6 +3,7 @@ layout: default
 title: Oxybutynin
 parent: Model Prediction Only (L5)
 nav_order: 1004
+drugbank_id: DB01062
 evidence_level: L5
 indication_count: 3
 monitor_inn: "OXYBUTYNIN"

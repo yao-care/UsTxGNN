@@ -3,6 +3,7 @@ layout: default
 title: Regadenoson
 parent: Model Prediction Only (L5)
 nav_order: 1114
+drugbank_id: DB06213
 evidence_level: L5
 indication_count: 4
 monitor_inn: "REGADENOSON"

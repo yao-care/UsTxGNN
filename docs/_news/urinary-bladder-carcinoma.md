@@ -3,9 +3,9 @@ layout: default
 title: "bladder cancer (urinary bladder carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder cancer (urinary bladder carcinoma). 35 articles, 3 related drugs."
+description: "Health news about bladder cancer (urinary bladder carcinoma). 42 articles, 3 related drugs."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # bladder cancer (urinary bladder carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about bladder cancer (urinary bladder carcinoma)?">
-<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>35 news articles</strong> and 3 related drugs.
+<strong>bladder cancer (urinary bladder carcinoma)</strong> currently has <strong>42 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,37 @@ This page brings together the latest health news about “bladder cancer” and 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (42)
+
+### [Adaptive Radioresistance in Muscle-Invasive Bladder Cancer and Tumor Microenvironment Co-Evolution - Ananya Choudhury](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd19xX01WVzNtRlJiV1NmOFNhSy1JLW1tOTNfSFVKV213czg5Vk9OelppYmNQYS1vanVTTS1zczEwV0dvTXQtVldHMVdibFA1emVhT2NnaFdQZDhYMnVFYmJwVEl4SGhkbHNHQmRqWno0eDFWQzlhaVEzT3JSMFpoSUlKOXdmSXFkMTMtZFZ3elZzR1Z2S1AyekZjUUxjS2V3OVN1aGRScGVWeEtkMzlHdGNHc1lkY2hsWDh1Q1E2Sks4QWVpNktsakdiNWNXajNJVFdGek5GZ3BycDZfQXpJQXkzcjJvWEw4dUNaWEd2aXZqVFhvUUhMMkwzU2RfVVJuWFRxY003NTFEOVAtY2s0RERlTmYtcUpaMDRjT293YmQ?oc=5)
+
+2026-12-22
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd19xX01WVzNtRlJiV1NmOFNhSy1JLW1tOTNfSFVKV213czg5Vk9OelppYmNQYS1vanVTTS1zczEwV0dvTXQtVldHMVdibFA1emVhT2NnaFdQZDhYMnVFYmJwVEl4SGhkbHNHQmRqWno0eDFWQzlhaVEzT3JSMFpoSUlKOXdmSXFkMTMtZFZ3elZzR1Z2S1AyekZjUUxjS2V3OVN1aGRScGVWeEtkMzlHdGNHc1lkY2hsWDh1Q1E2Sks4QWVpNktsakdiNWNXajNJVFdGek5GZ3BycDZfQXpJQXkzcjJvWEw4dUNaWEd2aXZqVFhvUUhMMkwzU2RfVVJuWFRxY003NTFEOVAtY2s0RERlTmYtcUpaMDRjT293YmQ?oc=5)
+
+---
 
 ### [BCG Review Links Bladder Cancer Response to Myeloid Cell Function](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWY1Sm54Y2RwVkpHeHFyaUFlcUxsTkJ6MjI0RUNUamRMOTN2Nm5ZMVVqS1RZSXVOR3Yzc05YV3NlaHNqY081UDdUMjdtN3B3ejkzLXozN3JCRWEyZ05ZbXZPTVZPRENxMDlraExHb2xkSThDRmFES0g0LWtOTFNrRkJBZ2xxZVpEZFFuVkU0WTU4WFBl?oc=5)
 
 2026-12-21
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWY1Sm54Y2RwVkpHeHFyaUFlcUxsTkJ6MjI0RUNUamRMOTN2Nm5ZMVVqS1RZSXVOR3Yzc05YV3NlaHNqY081UDdUMjdtN3B3ejkzLXozN3JCRWEyZ05ZbXZPTVZPRENxMDlraExHb2xkSThDRmFES0g0LWtOTFNrRkJBZ2xxZVpEZFFuVkU0WTU4WFBl?oc=5)
+
+---
+
+### [Japan Approves ctDNA-Guided Atezolizumab for Adjuvant Treatment of Muscle-Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
+
+2026-12-21
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
+
+---
+
+### [Why Is the Bladder Cancer Treatment Market Becoming a Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXBYVEZ3QXNSb2NhdXlzU1N6UWZmd0hpUS1Ka18wVDd3Z1ZSVS1VT19FRFBOYXc1WWRQRkRxTG9XQzJHbDRuTEE1Q1kxUU4wa1NJWTJSWUo1R2xTb2RJUWhqdzQ0SHhlNkxzVGhDZzFrZ1ZabmxsZEdxV3kzWTJjSXkwcUttUU9hQUtXMFRtcFRjdVNibHBvRg?oc=5)
+
+2026-12-21
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXBYVEZ3QXNSb2NhdXlzU1N6UWZmd0hpUS1Ka18wVDd3Z1ZSVS1VT19FRFBOYXc1WWRQRkRxTG9XQzJHbDRuTEE1Q1kxUU4wa1NJWTJSWUo1R2xTb2RJUWhqdzQ0SHhlNkxzVGhDZzFrZ1ZabmxsZEdxV3kzWTJjSXkwcUttUU9hQUtXMFRtcFRjdVNibHBvRg?oc=5)
 
 ---
 
@@ -65,11 +89,43 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQa
 
 ---
 
+### [Moderna Shares Surge as Personalized mRNA Cancer Therapy Clears Interim Bladder Cancer Goal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2ZjMm96UXpOUGJxLWZmTDFUMXYtZEJpXzA0ZzJuYi1kOFlHZm9laHNJTFgtYlBNYjZMRHB4M0d5UTJTSDRsLVI3WFNtVjN0Q1BOa3RaS05xdjJOWUhlOWtBX0kyeXZVVGdHQ2NZRC1acnBNaElqMEo3aGQyRGZrTWRtUUdpRTFNaFo3cVlMNEtCRHkyMkxqa1c3RjFKMDFSV3ZkMENmcEJkWG1iblM4b1p4SUpfNEUxSFZr?oc=5)
+
+2026-12-21
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2ZjMm96UXpOUGJxLWZmTDFUMXYtZEJpXzA0ZzJuYi1kOFlHZm9laHNJTFgtYlBNYjZMRHB4M0d5UTJTSDRsLVI3WFNtVjN0Q1BOa3RaS05xdjJOWUhlOWtBX0kyeXZVVGdHQ2NZRC1acnBNaElqMEo3aGQyRGZrTWRtUUdpRTFNaFo3cVlMNEtCRHkyMkxqa1c3RjFKMDFSV3ZkMENmcEJkWG1iblM4b1p4SUpfNEUxSFZr?oc=5)
+
+---
+
+### [10 Bladder Cancer Advances of 2026 Patients Should Know - Cure Today](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGdzVlhvZFN2ZXNZejZPSjdTVW9lSU5iSU0xMGxCN1UyMW9ST2hFMmxjeTJFUmxzQkJlVDRISFVuNzN4ZjgwdjdmMjRNd05wR3N6TTg5YUpPd1A1Smp2TGlUYzVsUkl3WTlVbUZKNmRUemhqYnZZWEEtRDBLaU1uazBBTDZtMEd3eElUZ2tvaw?oc=5)
+
+2026-12-21
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGdzVlhvZFN2ZXNZejZPSjdTVW9lSU5iSU0xMGxCN1UyMW9ST2hFMmxjeTJFUmxzQkJlVDRISFVuNzN4ZjgwdjdmMjRNd05wR3N6TTg5YUpPd1A1Smp2TGlUYzVsUkl3WTlVbUZKNmRUemhqYnZZWEEtRDBLaU1uazBBTDZtMEd3eElUZ2tvaw?oc=5)
+
+---
+
 ### [Bladder cancer vaccine being developed after melanoma vaccine results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
 
 2026-12-19
 
 Source: [Newstalk](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+---
+
+### [Padcev combo approved in Japan for bladder cancer - The Pharma Letter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFRTX0d6bmhXTjVUUFRXZ0twTW5LRzRxVzh3V3JyQ3A4SFhPbEoyZy03Tmw3UXhBeXhLSU5qNkFPVzRyTmpzZTFVLXZSMUVQUzFILTNwajZtVHJSNHcwU3dadjNFZHpLQlRzQzR1a0dELTZibEZOa2Vtb1g0d1RYNXdzSkcyQUZ4dzlCQWwxTnN1Rm80SVJidjdR?oc=5)
+
+2026-12-19
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFRTX0d6bmhXTjVUUFRXZ0twTW5LRzRxVzh3V3JyQ3A4SFhPbEoyZy03Tmw3UXhBeXhLSU5qNkFPVzRyTmpzZTFVLXZSMUVQUzFILTNwajZtVHJSNHcwU3dadjNFZHpLQlRzQzR1a0dELTZibEZOa2Vtb1g0d1RYNXdzSkcyQUZ4dzlCQWwxTnN1Rm80SVJidjdR?oc=5)
+
+---
+
+### [Chugai wins Japan approval for Tecentriq in ctDNA-guided bladder cancer treatment - Indian Pharma Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDJQMDVkeGtGbk85SEozcjk3TC1FQXlvZVZVYTFFTzFFV3FRT2ZaMjRBa01UVGgwc3NnU29iQzF0MzhEWXhtU1FUdWRudmpNWWNJTkRBeTU5Q3lXVGplQVRkWDY1TTZYNXFpZHdhUjJEbVZaSE9ReDhoOVRpVDRHMDVWZ2s2d0s1dUdIbmhjOHNGRzJ5bThGd0pMMmk1MVhvMWprMUczVTJyVjZRQWh3NXBkN2I1dmF2S0FPM0ZwVkxQSk3SAdIBQVVfeXFMT1NiNDFIQmhSUFQ0YWlsTGtCSW1vdzZjQ3l0dElEdktZYjVkNUg0bDI2b2REVzgyQkhROW1MTVJjLUp4Ynllb1l1bk8xWXRFZ2JHVTFjcU0zb2loV2VFUTAwUnNzYjFza1Z1T3dYQkVmTVJ4Q1JxN29kZ3NxTW5CTVZ3dnhuTHcybU1tNkRsZ3dzYUd0Nk9sNHk1dlNEc1FNN2VnZm1YcTRjVENiZEpMUndFa2wxRHJpZnNhSXVBM2o2QzVMb0h2a2hOd2ptZUtyVnln?oc=5)
+
+2026-12-19
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDJQMDVkeGtGbk85SEozcjk3TC1FQXlvZVZVYTFFTzFFV3FRT2ZaMjRBa01UVGgwc3NnU29iQzF0MzhEWXhtU1FUdWRudmpNWWNJTkRBeTU5Q3lXVGplQVRkWDY1TTZYNXFpZHdhUjJEbVZaSE9ReDhoOVRpVDRHMDVWZ2s2d0s1dUdIbmhjOHNGRzJ5bThGd0pMMmk1MVhvMWprMUczVTJyVjZRQWh3NXBkN2I1dmF2S0FPM0ZwVkxQSk3SAdIBQVVfeXFMT1NiNDFIQmhSUFQ0YWlsTGtCSW1vdzZjQ3l0dElEdktZYjVkNUg0bDI2b2REVzgyQkhROW1MTVJjLUp4Ynllb1l1bk8xWXRFZ2JHVTFjcU0zb2loV2VFUTAwUnNzYjFza1Z1T3dYQkVmTVJ4Q1JxN29kZ3NxTW5CTVZ3dnhuTHcybU1tNkRsZ3dzYUd0Nk9sNHk1dlNEc1FNN2VnZm1YcTRjVENiZEpMUndFa2wxRHJpZnNhSXVBM2o2QzVMb0h2a2hOd2ptZUtyVnln?oc=5)
 
 ---
 

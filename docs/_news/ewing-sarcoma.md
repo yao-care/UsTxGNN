@@ -3,7 +3,7 @@ layout: default
 title: "Ewing's sarcoma (ewing sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Ewing's sarcoma (ewing sarcoma). 10 articles, 11 related drugs."
+description: "Health news about Ewing's sarcoma (ewing sarcoma). 9 articles, 11 related drugs."
 permalink: /news/ewing-sarcoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ewing's sarcoma (ewing sarcoma)?">
-<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>10 news articles</strong> and 11 related drugs.
+<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>9 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,15 +37,7 @@ This page brings together the latest health news about “Ewing's sarcoma” and
 </ul>
 </div>
 
-## Related News (10)
-
-### [California confirms unusual rate of childhood cancer in Orange County community](https://news.google.com/rss/articles/CBMiigFBVV95cUxQU2VvOTRKd3RYV1RXbk9KWWdtZU5mY0tFYjFmX3ZiYlpOZklwQXFLS29CZ3luQnF1WjZKelhYS0t6YmZBVGYtV0dhaW90V0pKQ182X0l6enBHNGpFakdvZk4xOU9QY0U1cWVUaVozMTRxQURkdEVQNVpaOWU2M3hWX0pQdW9hZWpHaUE?oc=5)
-
-2026-12-21
-
-Source: [SFGATE](https://news.google.com/rss/articles/CBMiigFBVV95cUxQU2VvOTRKd3RYV1RXbk9KWWdtZU5mY0tFYjFmX3ZiYlpOZklwQXFLS29CZ3luQnF1WjZKelhYS0t6YmZBVGYtV0dhaW90V0pKQ182X0l6enBHNGpFakdvZk4xOU9QY0U1cWVUaVozMTRxQURkdEVQNVpaOWU2M3hWX0pQdW9hZWpHaUE?oc=5)
-
----
+## Related News (9)
 
 ### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
 

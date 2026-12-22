@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <li>conjunctivitis</li>
 <li>epiglottitis</li>
 <li>peritonitis</li>
-<li>laryngitis</li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>urinary tract infection (disease)</li>
 <li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
 <li class="indication-matched">cystitis<span class="indication-tag">📰 cystitis</span></li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [Woman with kidney infection has left flank pain, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHdndmdLX05CSHhPZ1JNUjBTWXZyRXRfS1VQTnJ0QnVZSElicTNGcUFJamZqV1d6VHYyZnN5Vmo1VlRzMVJVME9oNmltTnFNbGxGenk1R1lGVnpsZWd1Uk9KYjA3bTkydWlwbXNyMy1oVTV4MVVwMWZVX1VQZkJpaGlaU0hWWUY4VThwczhKVVcxWEc0ZGdtU0FCTC03bk52X2N3QWtLcTJlcWp3THo0RUNPRlVHRHNEVlJ3U0FCV0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHdndmdLX05CSHhPZ1JNUjBTWXZyRXRfS1VQTnJ0QnVZSElicTNGcUFJamZqV1d6VHYyZnN5Vmo1VlRzMVJVME9oNmltTnFNbGxGenk1R1lGVnpsZWd1Uk9KYjA3bTkydWlwbXNyMy1oVTV4MVVwMWZVX1VQZkJpaGlaU0hWWUY4VThwczhKVVcxWEc0ZGdtU0FCTC03bk52X2N3QWtLcTJlcWp3THo0RUNPRlVHRHNEVlJ3U0FCV0U?oc=5)
+
+---
+
+### [Case Report Details Renal Infarction During Care for Obstructed Kidney Infection](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
+
+---
+
+### [When a UTI could be a kidney infection - Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+---
+
+### [Patrice Roy Extends Medical Leave After Laryngitis Diagnosis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+---
 
 ### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
 

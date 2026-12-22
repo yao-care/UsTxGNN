@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Clonidine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+---
 
 ### [AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVA
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
-
----
-
-### [LG Household & Health Care: “OHUI Ampoule Improves Skin Elasticity by Up to 14% After Obesity Treatment”](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
 
 ---
 

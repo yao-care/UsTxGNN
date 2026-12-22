@@ -32,6 +32,22 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
+### [Cooking linked to decreased dementia risk: Study - The Hill](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3ZnbFUtU3dleWdhQVdDVnFDZHZKWVpDVkYxWUtZTGtrcFBXWXB4MmhwYnJDdnRmM29SVFZfekgxUy1UUDRhRGNVQ1FZM2t3M0pQQkVJdVFidTMwcVFUb1k0bkNPLWxCampIVDNRRlphbUZGNk5yMUF6ZVRSYzRnRlZ6RjBudWFmNEpxdlVqeDRmZW_SAZgBQVVfeXFMUFBxVDZ6WDEyaGJLMTJDVEtucERIOG1zaGNnQXNYVUgwOUg1dzFuOVlORDhqb2d5Vkd4enJlN0NvdjZOZEtnckxvRlpPOU5yZzkzREpyV3lpZ1JLdnFEV09yeGxDR2JQa2hPTHBtc1pBVDREQTQyWXA2N1RDazRHRjRidXloTWNMUk9aak1nWlVQVzlJUWh1YVo?oc=5)
+
+2026-12-22
+
+Source: [The Hill](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3ZnbFUtU3dleWdhQVdDVnFDZHZKWVpDVkYxWUtZTGtrcFBXWXB4MmhwYnJDdnRmM29SVFZfekgxUy1UUDRhRGNVQ1FZM2t3M0pQQkVJdVFidTMwcVFUb1k0bkNPLWxCampIVDNRRlphbUZGNk5yMUF6ZVRSYzRnRlZ6RjBudWFmNEpxdlVqeDRmZW_SAZgBQVVfeXFMUFBxVDZ6WDEyaGJLMTJDVEtucERIOG1zaGNnQXNYVUgwOUg1dzFuOVlORDhqb2d5Vkd4enJlN0NvdjZOZEtnckxvRlpPOU5yZzkzREpyV3lpZ1JLdnFEV09yeGxDR2JQa2hPTHBtc1pBVDREQTQyWXA2N1RDazRHRjRidXloTWNMUk9aak1nWlVQVzlJUWh1YVo?oc=5)
+
+---
+
+### [Scientists hail ‘major step forward’ with jab that could halt dementia - The Independent](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ09tdUJrT0gtZVNtWkw2T282aTQtMFdnU3cwLUo1RDBtaDBqVGxITHlOdzZhUWt6QmxjNERoSXJxWEhFQjl1Tm4xdU1SQThnNVd6MTVqeFFISWVkNUppbUJmamVyVlo1QmRKeGlGLTNhZ1ZCVTc1VWZqXzRjUVZPcGdBT2oweTBjeWFiZnpfLTRZb2lzNm13MU9KUWUtcko0aUtSZUVwSlg5Zw?oc=5)
+
+2026-12-22
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ09tdUJrT0gtZVNtWkw2T282aTQtMFdnU3cwLUo1RDBtaDBqVGxITHlOdzZhUWt6QmxjNERoSXJxWEhFQjl1Tm4xdU1SQThnNVd6MTVqeFFISWVkNUppbUJmamVyVlo1QmRKeGlGLTNhZ1ZCVTc1VWZqXzRjUVZPcGdBT2oweTBjeWFiZnpfLTRZb2lzNm13MU9KUWUtcko0aUtSZUVwSlg5Zw?oc=5)
+
+---
+
 ### [Common, treatable condition often linked to death in Parkinson’s and dementia patients - Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc25lMGJFVnoyY01KamRvb2RzbzEtMEdoQUtTUmx5TWduaXJJRVJoX085LUhIMTBuUGVtM09iOUVMNFpuV1ZUWk9XZ3UzaWRwM1ZqNzlVUU12bTZQVTBIdUJtNkRRVlRWZFZOWUFlVkNWaEFuR3FrLXBWbDNQTHZac1NGZks5SDB2cjBXS2RfNUZYRUJ6dVJhUTVuejdydDNHdmFIbnh6YVXSAa4BQVVfeXFMTnM0OGdyb2kyRl90c3dNMG5MR0VFLTViNHJtUHNyeFlELTBRM3M2SGNkZUwtODYySFhPMEZrQzhxbnRpcnJrUFlxOXBFczB1dmhyb0NyS0E0a213ZkZ1cXprZExtdzBTbzhxeHphLWRremJ3Y2dhVzRZMXZkNHptbThVY201WTR2Vm1JZVpBeXg4YW11Y2oyQmVKeDFlUEt3VlNZcVhHWDZDRGl3Q2lB?oc=5)
 
 2026-12-21
@@ -101,6 +117,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGp
 2026-12-20
 
 Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
+
+---
+
+### [Scientists Say the Amount of Exercise You Need to Lower Your Dementia Risk Is Less Than You Think](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYmFxM2JlX3huazByRzJEVzJoTDc5SWVSVmpUUkJyRW5TYXYwWFdLMGZURWVJOU5XaktKU1hSSFB6bzA1SjcwZFdQZnEwY1VWTVVMRGthUTZqNzhtOWt3VFloUWlRdm1EQmkxQWVKemtkZV9JNHdjdEpNRWxnRWJkUWEtemlLR1RBc3VsSFFDdVZITTlF?oc=5)
+
+2026-12-19
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYmFxM2JlX3huazByRzJEVzJoTDc5SWVSVmpUUkJyRW5TYXYwWFdLMGZURWVJOU5XaktKU1hSSFB6bzA1SjcwZFdQZnEwY1VWTVVMRGthUTZqNzhtOWt3VFloUWlRdm1EQmkxQWVKemtkZV9JNHdjdEpNRWxnRWJkUWEtemlLR1RBc3VsSFFDdVZITTlF?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMioAFBVV95cU
 2026-12-04
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNldQdXlMRVVfV216UG1mSFJuTmMxb3hxRkcxR240OUlwVGRDY0lnQjJveS1pems0NS1ra3o3SjJ4eWdtOEdHZFJVQmlvek0zOXhmUV9uMWt4UUpZTzRMdWdUQnF6SkNlb05PUHNZUUh5RlF0amM3M1dXSmhud3RzR0tERkdYZkRBM0ZrM09jbzBFS19YakZidmpkRzhyanJYalJpYXMwTHFrVnljMlJFTXBEQ3VTdw?oc=5)
-
----
-
-### [Common Virus Linked to 44% Higher Odds of Alzheimer’s Disease, New Research Finds](https://news.google.com/rss/articles/CBMifkFVX3lxTE1tUzhmY0VpcndTbnRsWHN0YnRyeHR3eGhWaDdhM29VYUNNY080Q0R4ZllSVFhZWl9rb2ZyRFdhT3lXTHJYdGJsYjZkSTdPQ19ZX05FQlI4ZU1EUTNMYTNBWDI1SVk0SFpiaGJWWTB0ZDNIb19iUDZ1Z2d6dzhSUQ?oc=5)
-
-2026-12-04
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1tUzhmY0VpcndTbnRsWHN0YnRyeHR3eGhWaDdhM29VYUNNY080Q0R4ZllSVFhZWl9rb2ZyRFdhT3lXTHJYdGJsYjZkSTdPQ19ZX05FQlI4ZU1EUTNMYTNBWDI1SVk0SFpiaGJWWTB0ZDNIb19iUDZ1Z2d6dzhSUQ?oc=5)
-
----
-
-### [A Common Form of Diabetes Is Linked to Significantly Higher Alzheimer's Risk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
-
-2026-12-04
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1MXFtT1FHSURDS1o2UkFEZkNydjJRT2U2YTdpSDlncTVfMGVkdnUxNzRWQ2QzRGhQdjhLMTJKREtsLUZNb21pRWFnYnFDQVBZazJfRklfb1FoUEdWX2NhU09oeWRuZWVLQWlLbFR5RjVhRlhCVWFTbTlJZ010aG50bmdqaDVZOXNlcEF3S2Jrbm9pYXJfYjNfYWZucEwx?oc=5)
-
----
-
-### [The key to picking a new hobby that will benefit your brain - The Washington Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzd5RVkyZ2dzcEhVQVQ2V2ZiajduRW5rRWN1dG5pc01PQVd0VW0xd2o5dVN3Yy0yeFBBOUs4WnpDNjhnSTdXRjVCUjlJREJRX2tOSEMwSHlZMEJjZmF5eV9nTXVaMW1BT3Vvb3p0b3E0ZHAtbDRDYS11bnJWaG1QM09PZ0Y5ejhNT2RnYWtVRWV3am1abUkzSUdVQ2dBb09GVW9VRQ?oc=5)
-
-2026-12-03
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzd5RVkyZ2dzcEhVQVQ2V2ZiajduRW5rRWN1dG5pc01PQVd0VW0xd2o5dVN3Yy0yeFBBOUs4WnpDNjhnSTdXRjVCUjlJREJRX2tOSEMwSHlZMEJjZmF5eV9nTXVaMW1BT3Vvb3p0b3E0ZHAtbDRDYS11bnJWaG1QM09PZ0Y5ejhNT2RnYWtVRWV3am1abUkzSUdVQ2dBb09GVW9VRQ?oc=5)
 
 ---
 

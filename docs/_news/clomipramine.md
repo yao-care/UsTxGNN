@@ -122,16 +122,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ
 
 ---
 
-### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
-
----
-
 ### [Why a popular ADHD medication is nicknamed the ‘divorce drug’](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFWTmxFbEpNRnYxYjVaa2QtV1FNM0lxZDZMN1BjcUE5c2NrSWNlbFhFRmpvT3d2UEVMRldPQzA3YnpyZlUzZHBqSmJkUlhIeG4yZ1Y1LWpRN19HTXNjZXBIMVQxWmtWa0hFM0pzdnQ2TWxQX0tFM1JvaVVZeGdOb29UQ3pKNGItdjdpOUlRUDd6SG0yNGp1UzJtcEg3SHRfenNMNE5Gclo5ZmJuaFlZSHFNWEc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">ADHD</span>
@@ -539,6 +529,16 @@ Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hYV
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Lancs Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJqS1A2aGlPUzhmWEk1WDU4c3JnUGJEeEEtUlhHMmZVazFWdTNndGNJVGl1WU5xeFdMRTBxTjFzWlhaMmtJT1F1TkZkdDkzSVFpUDRsQ2tyREF1UVY2Zk9ZLTVOVGdDdEJ2eW9XOVcyRUR4MVZicFlieklXcVlFVWdzbHh6Qm9vMWc1RVFwZzFJd9IBlwFBVV95cUxPVDNjSzNjcmVWck1ZdGY2OGlkR2x0NjB6V2RsaFdBcXRpR08yTzdjMHpqZS1yRTd3YnFUam5xaFJtYnh1dWRmR1d4cUFGS0JaNjBRelZFaUJXVVFoWWQxSUh4ZG93OXlDc1BXc2pvMjVKNnN3bHlhR0pESWtSVFFlUHl0a2dzLWRvUUZKaWw2OF9mdTFyX3VF?oc=5)
+
+---
+
+### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
 ---
 

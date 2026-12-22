@@ -3,9 +3,9 @@ layout: default
 title: "muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma). 5 articles, 2 related drugs."
+description: "Health news about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma). 7 articles, 2 related drugs."
 permalink: /news/infiltrating-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)?">
-<strong>muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “muscle-invasive bladde
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Adaptive Radioresistance in Muscle-Invasive Bladder Cancer and Tumor Microenvironment Co-Evolution - Ananya Choudhury](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd19xX01WVzNtRlJiV1NmOFNhSy1JLW1tOTNfSFVKV213czg5Vk9OelppYmNQYS1vanVTTS1zczEwV0dvTXQtVldHMVdibFA1emVhT2NnaFdQZDhYMnVFYmJwVEl4SGhkbHNHQmRqWno0eDFWQzlhaVEzT3JSMFpoSUlKOXdmSXFkMTMtZFZ3elZzR1Z2S1AyekZjUUxjS2V3OVN1aGRScGVWeEtkMzlHdGNHc1lkY2hsWDh1Q1E2Sks4QWVpNktsakdiNWNXajNJVFdGek5GZ3BycDZfQXpJQXkzcjJvWEw4dUNaWEd2aXZqVFhvUUhMMkwzU2RfVVJuWFRxY003NTFEOVAtY2s0RERlTmYtcUpaMDRjT293YmQ?oc=5)
+
+2026-12-22
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd19xX01WVzNtRlJiV1NmOFNhSy1JLW1tOTNfSFVKV213czg5Vk9OelppYmNQYS1vanVTTS1zczEwV0dvTXQtVldHMVdibFA1emVhT2NnaFdQZDhYMnVFYmJwVEl4SGhkbHNHQmRqWno0eDFWQzlhaVEzT3JSMFpoSUlKOXdmSXFkMTMtZFZ3elZzR1Z2S1AyekZjUUxjS2V3OVN1aGRScGVWeEtkMzlHdGNHc1lkY2hsWDh1Q1E2Sks4QWVpNktsakdiNWNXajNJVFdGek5GZ3BycDZfQXpJQXkzcjJvWEw4dUNaWEd2aXZqVFhvUUhMMkwzU2RfVVJuWFRxY003NTFEOVAtY2s0RERlTmYtcUpaMDRjT293YmQ?oc=5)
+
+---
+
+### [Japan Approves ctDNA-Guided Atezolizumab for Adjuvant Treatment of Muscle-Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
+
+2026-12-21
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
+
+---
 
 ### [Preoperative Gustave Roussy Immune Score and oncological outcomes in primary non-muscle-invasive bladder cancer treated with BCG immunotherapy: a retrospective single-center study](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaWMwaFZuRGxVVFEzYXd0YnhURDh5UE5YQnJtMHFnc2ZXLVdwNTNvUVdKcFNOQXhxc3VWMEppWU1CNE5CajI3N3pLT2c2dWN6bDN4dXJHMkpVczd5MlNhazBtTDRtM2ZPR3F1V3ZoYzdnNTRYeGczelBRM0gwRVNMX2F2Q1FiMUQzVHc4d2ZJZVRSX3NmYUlJNDZRVHdNZEJFUC10dVdpMkd0Vk9hb1F6WnhfdUVHRGRyUk8tWGt6MVJEODNJSGlqWU1oWGVJSkRKZHBZNjlTRnJkUTVlSjR2MXVUN0pFeEhpdElFZXRrWlRmRjdKWExFUmdnTDd6TFhVZEY2TXNQc0laU1AwU24tTnlrYVNQSzVWVDhVTUxGNVA2M3RnbEJOelRlaw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Formaldehyde. 10 predicted indications."
 permalink: /news/formaldehyde/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Formaldehyde News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Formaldehyde?">
-<strong>Formaldehyde</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Formaldehyde</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Formaldehyde with the latest
 <p><a href="{{ '/drugs/formaldehyde/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Woman with kidney infection has left flank pain, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHdndmdLX05CSHhPZ1JNUjBTWXZyRXRfS1VQTnJ0QnVZSElicTNGcUFJamZqV1d6VHYyZnN5Vmo1VlRzMVJVME9oNmltTnFNbGxGenk1R1lGVnpsZWd1Uk9KYjA3bTkydWlwbXNyMy1oVTV4MVVwMWZVX1VQZkJpaGlaU0hWWUY4VThwczhKVVcxWEc0ZGdtU0FCTC03bk52X2N3QWtLcTJlcWp3THo0RUNPRlVHRHNEVlJ3U0FCV0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHdndmdLX05CSHhPZ1JNUjBTWXZyRXRfS1VQTnJ0QnVZSElicTNGcUFJamZqV1d6VHYyZnN5Vmo1VlRzMVJVME9oNmltTnFNbGxGenk1R1lGVnpsZWd1Uk9KYjA3bTkydWlwbXNyMy1oVTV4MVVwMWZVX1VQZkJpaGlaU0hWWUY4VThwczhKVVcxWEc0ZGdtU0FCTC03bk52X2N3QWtLcTJlcWp3THo0RUNPRlVHRHNEVlJ3U0FCV0U?oc=5)
+
+---
+
+### [Case Report Details Renal Infarction During Care for Obstructed Kidney Infection](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
+
+---
+
+### [When a UTI could be a kidney infection - Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+---
 
 ### [One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5)
 

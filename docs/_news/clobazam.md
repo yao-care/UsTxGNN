@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Weekend fires destroy Breaux Bridge home, Duson grocery store](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWRiQU04Y0VZRUJsdUFaMDhGUldDZ2ZNMG9EVEZSYlRpd3lyNjFiUHN1MVluYlhaVzB2cWNYMXNtU3JIN1BGbC1OUVRobWNzNDFQVHhhR01NWlVRVmdQWVFzcC1Zck5hVDlTWE1zTFI0X1Z1N1ZRell2UVJmZXdOeHRBY0xZcXhNY2pMZXJqMGRFRFZhUnFZaVc5MTQ2dGZ3MmUxZzlGMlhId9IBvgFBVV95cUxPNldTUXdNRDFXenhSYmt0STJKdjlkX3VqSncwVllWTTNpMzVwdXJfVXFCdzZVUFdKVXhVWE50MksyaUstdUpjZzd6STUzLUgtSWJudldsYUFJQjd0RkdwR1VEa3FjM2hBb0d1cW10WVUwa2RTTGYxd1djVmt6RXJKM3FqcGVySV82cXdXZmRJSGE3bVBhbWhKRXNjYndITVNrTWJXdkt0c3JKMTd4NWNXZHBkZ3VQQUJSUkxRX2VB?oc=5)
 
@@ -131,16 +131,6 @@ Source: [KFVS12](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWRLVHdFOG
 <span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
 
 Source: [Politico](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThhMkZ6MGxHcS1XT1JPeTQzYzcyd0UyZ2dSd1RWMlRHcGpHS2FCZXNSc2VZaVgzNkVPRDRvQmxOc0NPb3E0WmtTSmY3NWtEZjM4MXVabkVYcjRPcVdTSkNUeWNzYmNKbDBLR0Q3X3VCZ2xzNG9lWnhFSnB4bEhTaUYzSGFOVTZkbjRtdGZacVpCN3hsQWJXZHN1XzMxMXRIY19LTzNHT2pNZC1u?oc=5)
-
----
-
-### [The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
-
-2026-12-18 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
 
 ---
 

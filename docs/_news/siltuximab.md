@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Hernia traps intestine in 92-year-old with weak heart, doctors perform emergency robotic surgery - The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxQTEN4amV5UDlVQm0xS0FfQWxuR3J2cDhTeVBNN1RkV09xMGF4TFVzRy1VcGZmRy00OHl1ODZFd1F1YTI3WkxuREx6ZzFVUTJmU2hDQ0t4R1VVeWg5RDRJUndPSWl3OXhSakFmUGlVbk1PeC1kVWZ0N0pXdENocFZoU2pzTGdoelBSMkFSZmtxOWt6WXBXdUhpRklnSVFQdHdXSmdfZ0UxTGp6aHIzN3RNNU16Ym1qYVRIZ1ZpQkRMRElYbHc3WlJHR1dQZmJNRlZvN3N0WV9tR05ta0tORUtpYzBydWNxRnRmeFVEYkpic3ZCd2JiYlB2LTNNMHFPVEZnSjUwVkdJZldQM0ZHN1I4U1RFcnh4aUxfdmFRR0pXM2dIWFR1NmpxanY4cjhCR3NERk4zci13Wld6dHJWUkRpWXdsY3VaYlVRVG5iVNIBggJBVV95cUxOZW1qcmV1djlQeEN4cmhZX2xBNVh0QXBqZUV1cnJxZDU3ckN1TWRPZ05PRUY5eGx2bnVfSDZFektLM29MeUhDSFprQlVFU1F2eFUwbS00ZzNPVUt3MV9XTE10VjdEOUpQS0dDZW9jcWJfcXAxWVJ1T2x0MFlRMTNYWmdTRFZ4d2RQWDg2RXdhX0t6c19oZGtRZjVfV2xyaDkzWDdUX1ZnMjAwaXItQWNaZzZYdlBMZHpzTjRqcEhxSEZseER4bFl3Q3NwOXZHeHN1ZlVBc0tFTEdCNHJxeDFUcWROZWhJNk4yWUd5ZVNKTjlXN1RmRjFyaU9BcVdtTDZQdHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxQTEN4amV5UDlVQm0xS0FfQWxuR3J2cDhTeVBNN1RkV09xMGF4TFVzRy1VcGZmRy00OHl1ODZFd1F1YTI3WkxuREx6ZzFVUTJmU2hDQ0t4R1VVeWg5RDRJUndPSWl3OXhSakFmUGlVbk1PeC1kVWZ0N0pXdENocFZoU2pzTGdoelBSMkFSZmtxOWt6WXBXdUhpRklnSVFQdHdXSmdfZ0UxTGp6aHIzN3RNNU16Ym1qYVRIZ1ZpQkRMRElYbHc3WlJHR1dQZmJNRlZvN3N0WV9tR05ta0tORUtpYzBydWNxRnRmeFVEYkpic3ZCd2JiYlB2LTNNMHFPVEZnSjUwVkdJZldQM0ZHN1I4U1RFcnh4aUxfdmFRR0pXM2dIWFR1NmpxanY4cjhCR3NERk4zci13Wld6dHJWUkRpWXdsY3VaYlVRVG5iVNIBggJBVV95cUxOZW1qcmV1djlQeEN4cmhZX2xBNVh0QXBqZUV1cnJxZDU3ckN1TWRPZ05PRUY5eGx2bnVfSDZFektLM29MeUhDSFprQlVFU1F2eFUwbS00ZzNPVUt3MV9XTE10VjdEOUpQS0dDZW9jcWJfcXAxWVJ1T2x0MFlRMTNYWmdTRFZ4d2RQWDg2RXdhX0t6c19oZGtRZjVfV2xyaDkzWDdUX1ZnMjAwaXItQWNaZzZYdlBMZHpzTjRqcEhxSEZseER4bFl3Q3NwOXZHeHN1ZlVBc0tFTEdCNHJxeDFUcWROZWhJNk4yWUd5ZVNKTjlXN1RmRjFyaU9BcVdtTDZQdHc?oc=5)
+
+---
 
 ### [Hidden Christmas traps Paragon Vets wants pet owners to spot - Cumbria Crack](https://news.google.com/rss/articles/CBMingFBVV95cUxQNi1TVDJNMHhTbXJDek9CQnBDdXM3aUhrSWl4cVhzdVloZU5hTUdlRkNBMUZfc3lFTVZPamVuOHJlNTFlckxSVm91VnZQT3hFRzhfbi1OdHVoZkNINUh2UDQ2MlpPSlZFNXBlZzAwdFRCVVZzLU4xeEJ1bmJHN2VIc1l3MXZXNkpaQ2RkTWN2REdFcWNtdi0tX2lqOVM3QQ?oc=5)
 

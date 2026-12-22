@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Garlic?">
-<strong>Garlic</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Garlic</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Garlic with the latest healt
 <p><a href="{{ '/drugs/garlic/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Identification of microbiota-host genes associated with prognosis of ischemic stroke patients with overweight](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTm1DMHdSOGxYcjN1WjA1NmY3U3NYb1B0QU0yVmNnUTlIWEVjZVlnMzUtNzhNdVU5cGtLSnhLM29pN0dpbkY3RTU1eVRwS0lnU2J0QV80MURvRFgzaU04ZHYxMmN5THotVXZYamd5YUwzc291a2VDMWpWTFBWYnhibkJEWElXUWhQSnRKaGIwUTNKVHFmQjFXRXc4T1VURHRKbmo3VjRpMHhPQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischemic stroke</span>
+
+<span class="news-basis">Link: “ischemic stroke” → predicted indication “cerebral infarction” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTm1DMHdSOGxYcjN1WjA1NmY3U3NYb1B0QU0yVmNnUTlIWEVjZVlnMzUtNzhNdVU5cGtLSnhLM29pN0dpbkY3RTU1eVRwS0lnU2J0QV80MURvRFgzaU04ZHYxMmN5THotVXZYamd5YUwzc291a2VDMWpWTFBWYnhibkJEWElXUWhQSnRKaGIwUTNKVHFmQjFXRXc4T1VURHRKbmo3VjRpMHhPQQ?oc=5)
+
+---
+
+### [Extracellular matrix responses to ischemic stroke in mice: A matrisome-wide screen of public transcriptomes](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVI5TkNndXZJOVo4RHhsVFZwOHFOME5KT0o3Tm5MVklsc1FBNzdZQS0zU2FLYnRseFVORDk2dFp1dmRkdW9WMEt5MHotQ2tjMi1WbU1Ba2VqbXp0SGc1ZWczMXFaZ3N5YnRXSEFfRDhoa2EwRTB6V3BLRk83dTJJdmVHMHdQU0ZQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischemic stroke</span>
+
+<span class="news-basis">Link: “ischemic stroke” → predicted indication “cerebral infarction” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVI5TkNndXZJOVo4RHhsVFZwOHFOME5KT0o3Tm5MVklsc1FBNzdZQS0zU2FLYnRseFVORDk2dFp1dmRkdW9WMEt5MHotQ2tjMi1WbU1Ba2VqbXp0SGc1ZWczMXFaZ3N5YnRXSEFfRDhoa2EwRTB6V3BLRk83dTJJdmVHMHdQU0ZQ?oc=5)
+
+---
+
+### [Uncertainty-aware ischemic stroke lesion segmentation using multimodal deep learning and explainable artificial intelligence](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb2hac002RGViOEZON29XLVgzSkR1SGVxR2VXTW45M2hsY21RVGlLZUFUZk8zdjdsN1g5NmUyZThUTnlTWVJGUnB1WlN6bUhkb1phWW5mLU9GcGZCNDVv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischemic stroke</span>
+
+<span class="news-basis">Link: “ischemic stroke” → predicted indication “cerebral infarction” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb2hac002RGViOEZON29XLVgzSkR1SGVxR2VXTW45M2hsY21RVGlLZUFUZk8zdjdsN1g5NmUyZThUTnlTWVJGUnB1WlN6bUhkb1phWW5mLU9GcGZCNDVv?oc=5)
+
+---
 
 ### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
 

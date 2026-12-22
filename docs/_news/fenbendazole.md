@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenbendazole. 10 predicted indications."
 permalink: /news/fenbendazole/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Fenbendazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Fenbendazole?">
-<strong>Fenbendazole</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Fenbendazole</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fenbendazole with the latest
 <p><a href="{{ '/drugs/fenbendazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Adaptive Radioresistance in Muscle-Invasive Bladder Cancer and Tumor Microenvironment Co-Evolution - Ananya Choudhury](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd19xX01WVzNtRlJiV1NmOFNhSy1JLW1tOTNfSFVKV213czg5Vk9OelppYmNQYS1vanVTTS1zczEwV0dvTXQtVldHMVdibFA1emVhT2NnaFdQZDhYMnVFYmJwVEl4SGhkbHNHQmRqWno0eDFWQzlhaVEzT3JSMFpoSUlKOXdmSXFkMTMtZFZ3elZzR1Z2S1AyekZjUUxjS2V3OVN1aGRScGVWeEtkMzlHdGNHc1lkY2hsWDh1Q1E2Sks4QWVpNktsakdiNWNXajNJVFdGek5GZ3BycDZfQXpJQXkzcjJvWEw4dUNaWEd2aXZqVFhvUUhMMkwzU2RfVVJuWFRxY003NTFEOVAtY2s0RERlTmYtcUpaMDRjT293YmQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span> <span class="news-indication-tag">muscle-invasive bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5); “muscle-invasive bladder cancer” → predicted indication “infiltrating bladder urothelial carcinoma” (L5)</span>
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd19xX01WVzNtRlJiV1NmOFNhSy1JLW1tOTNfSFVKV213czg5Vk9OelppYmNQYS1vanVTTS1zczEwV0dvTXQtVldHMVdibFA1emVhT2NnaFdQZDhYMnVFYmJwVEl4SGhkbHNHQmRqWno0eDFWQzlhaVEzT3JSMFpoSUlKOXdmSXFkMTMtZFZ3elZzR1Z2S1AyekZjUUxjS2V3OVN1aGRScGVWeEtkMzlHdGNHc1lkY2hsWDh1Q1E2Sks4QWVpNktsakdiNWNXajNJVFdGek5GZ3BycDZfQXpJQXkzcjJvWEw4dUNaWEd2aXZqVFhvUUhMMkwzU2RfVVJuWFRxY003NTFEOVAtY2s0RERlTmYtcUpaMDRjT293YmQ?oc=5)
+
+---
 
 ### [BCG Review Links Bladder Cancer Response to Myeloid Cell Function](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWY1Sm54Y2RwVkpHeHFyaUFlcUxsTkJ6MjI0RUNUamRMOTN2Nm5ZMVVqS1RZSXVOR3Yzc05YV3NlaHNqY081UDdUMjdtN3B3ejkzLXozN3JCRWEyZ05ZbXZPTVZPRENxMDlraExHb2xkSThDRmFES0g0LWtOTFNrRkJBZ2xxZVpEZFFuVkU0WTU4WFBl?oc=5)
 
@@ -51,6 +61,26 @@ This page combines the AI-predicted indications for Fenbendazole with the latest
 <span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWY1Sm54Y2RwVkpHeHFyaUFlcUxsTkJ6MjI0RUNUamRMOTN2Nm5ZMVVqS1RZSXVOR3Yzc05YV3NlaHNqY081UDdUMjdtN3B3ejkzLXozN3JCRWEyZ05ZbXZPTVZPRENxMDlraExHb2xkSThDRmFES0g0LWtOTFNrRkJBZ2xxZVpEZFFuVkU0WTU4WFBl?oc=5)
+
+---
+
+### [Japan Approves ctDNA-Guided Atezolizumab for Adjuvant Treatment of Muscle-Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Atezolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span> <span class="news-indication-tag">muscle-invasive bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5); “muscle-invasive bladder cancer” → predicted indication “infiltrating bladder urothelial carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
+
+---
+
+### [Why Is the Bladder Cancer Treatment Market Becoming a Key](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXBYVEZ3QXNSb2NhdXlzU1N6UWZmd0hpUS1Ka18wVDd3Z1ZSVS1VT19FRFBOYXc1WWRQRkRxTG9XQzJHbDRuTEE1Q1kxUU4wa1NJWTJSWUo1R2xTb2RJUWhqdzQ0SHhlNkxzVGhDZzFrZ1ZabmxsZEdxV3kzWTJjSXkwcUttUU9hQUtXMFRtcFRjdVNibHBvRg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXBYVEZ3QXNSb2NhdXlzU1N6UWZmd0hpUS1Ka18wVDd3Z1ZSVS1VT19FRFBOYXc1WWRQRkRxTG9XQzJHbDRuTEE1Q1kxUU4wa1NJWTJSWUo1R2xTb2RJUWhqdzQ0SHhlNkxzVGhDZzFrZ1ZabmxsZEdxV3kzWTJjSXkwcUttUU9hQUtXMFRtcFRjdVNibHBvRg?oc=5)
 
 ---
 
@@ -74,6 +104,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQa
 
 ---
 
+### [Moderna Shares Surge as Personalized mRNA Cancer Therapy Clears Interim Bladder Cancer Goal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2ZjMm96UXpOUGJxLWZmTDFUMXYtZEJpXzA0ZzJuYi1kOFlHZm9laHNJTFgtYlBNYjZMRHB4M0d5UTJTSDRsLVI3WFNtVjN0Q1BOa3RaS05xdjJOWUhlOWtBX0kyeXZVVGdHQ2NZRC1acnBNaElqMEo3aGQyRGZrTWRtUUdpRTFNaFo3cVlMNEtCRHkyMkxqa1c3RjFKMDFSV3ZkMENmcEJkWG1iblM4b1p4SUpfNEUxSFZr?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2ZjMm96UXpOUGJxLWZmTDFUMXYtZEJpXzA0ZzJuYi1kOFlHZm9laHNJTFgtYlBNYjZMRHB4M0d5UTJTSDRsLVI3WFNtVjN0Q1BOa3RaS05xdjJOWUhlOWtBX0kyeXZVVGdHQ2NZRC1acnBNaElqMEo3aGQyRGZrTWRtUUdpRTFNaFo3cVlMNEtCRHkyMkxqa1c3RjFKMDFSV3ZkMENmcEJkWG1iblM4b1p4SUpfNEUxSFZr?oc=5)
+
+---
+
+### [10 Bladder Cancer Advances of 2026 Patients Should Know - Cure Today](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGdzVlhvZFN2ZXNZejZPSjdTVW9lSU5iSU0xMGxCN1UyMW9ST2hFMmxjeTJFUmxzQkJlVDRISFVuNzN4ZjgwdjdmMjRNd05wR3N6TTg5YUpPd1A1Smp2TGlUYzVsUkl3WTlVbUZKNmRUemhqYnZZWEEtRDBLaU1uazBBTDZtMEd3eElUZ2tvaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGdzVlhvZFN2ZXNZejZPSjdTVW9lSU5iSU0xMGxCN1UyMW9ST2hFMmxjeTJFUmxzQkJlVDRISFVuNzN4ZjgwdjdmMjRNd05wR3N6TTg5YUpPd1A1Smp2TGlUYzVsUkl3WTlVbUZKNmRUemhqYnZZWEEtRDBLaU1uazBBTDZtMEd3eElUZ2tvaw?oc=5)
+
+---
+
 ### [Bladder cancer vaccine being developed after melanoma vaccine results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">bladder cancer</span>
@@ -81,6 +131,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQa
 <span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
 
 Source: [Newstalk](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+---
+
+### [Padcev combo approved in Japan for bladder cancer - The Pharma Letter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFRTX0d6bmhXTjVUUFRXZ0twTW5LRzRxVzh3V3JyQ3A4SFhPbEoyZy03Tmw3UXhBeXhLSU5qNkFPVzRyTmpzZTFVLXZSMUVQUzFILTNwajZtVHJSNHcwU3dadjNFZHpLQlRzQzR1a0dELTZibEZOa2Vtb1g0d1RYNXdzSkcyQUZ4dzlCQWwxTnN1Rm80SVJidjdR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFRTX0d6bmhXTjVUUFRXZ0twTW5LRzRxVzh3V3JyQ3A4SFhPbEoyZy03Tmw3UXhBeXhLSU5qNkFPVzRyTmpzZTFVLXZSMUVQUzFILTNwajZtVHJSNHcwU3dadjNFZHpLQlRzQzR1a0dELTZibEZOa2Vtb1g0d1RYNXdzSkcyQUZ4dzlCQWwxTnN1Rm80SVJidjdR?oc=5)
+
+---
+
+### [Chugai wins Japan approval for Tecentriq in ctDNA-guided bladder cancer treatment - Indian Pharma Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDJQMDVkeGtGbk85SEozcjk3TC1FQXlvZVZVYTFFTzFFV3FRT2ZaMjRBa01UVGgwc3NnU29iQzF0MzhEWXhtU1FUdWRudmpNWWNJTkRBeTU5Q3lXVGplQVRkWDY1TTZYNXFpZHdhUjJEbVZaSE9ReDhoOVRpVDRHMDVWZ2s2d0s1dUdIbmhjOHNGRzJ5bThGd0pMMmk1MVhvMWprMUczVTJyVjZRQWh3NXBkN2I1dmF2S0FPM0ZwVkxQSk3SAdIBQVVfeXFMT1NiNDFIQmhSUFQ0YWlsTGtCSW1vdzZjQ3l0dElEdktZYjVkNUg0bDI2b2REVzgyQkhROW1MTVJjLUp4Ynllb1l1bk8xWXRFZ2JHVTFjcU0zb2loV2VFUTAwUnNzYjFza1Z1T3dYQkVmTVJ4Q1JxN29kZ3NxTW5CTVZ3dnhuTHcybU1tNkRsZ3dzYUd0Nk9sNHk1dlNEc1FNN2VnZm1YcTRjVENiZEpMUndFa2wxRHJpZnNhSXVBM2o2QzVMb0h2a2hOd2ptZUtyVnln?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDJQMDVkeGtGbk85SEozcjk3TC1FQXlvZVZVYTFFTzFFV3FRT2ZaMjRBa01UVGgwc3NnU29iQzF0MzhEWXhtU1FUdWRudmpNWWNJTkRBeTU5Q3lXVGplQVRkWDY1TTZYNXFpZHdhUjJEbVZaSE9ReDhoOVRpVDRHMDVWZ2s2d0s1dUdIbmhjOHNGRzJ5bThGd0pMMmk1MVhvMWprMUczVTJyVjZRQWh3NXBkN2I1dmF2S0FPM0ZwVkxQSk3SAdIBQVVfeXFMT1NiNDFIQmhSUFQ0YWlsTGtCSW1vdzZjQ3l0dElEdktZYjVkNUg0bDI2b2REVzgyQkhROW1MTVJjLUp4Ynllb1l1bk8xWXRFZ2JHVTFjcU0zb2loV2VFUTAwUnNzYjFza1Z1T3dYQkVmTVJ4Q1JxN29kZ3NxTW5CTVZ3dnhuTHcybU1tNkRsZ3dzYUd0Nk9sNHk1dlNEc1FNN2VnZm1YcTRjVENiZEpMUndFa2wxRHJpZnNhSXVBM2o2QzVMb0h2a2hOd2ptZUtyVnln?oc=5)
 
 ---
 
@@ -471,66 +541,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRD
 <span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX25tWWwyckJLTXVmM050Qm5ZS3A5UFBXZERqUzM1aE9TNzZFcGdRQnVnaWVJVG0xWk96MHFZaVVDTEJIQ09JalQ1ZUp3OTJlQkM0bWpiZWk1eHFRNm9wWUsxVnRsRDUwRFFRLVYzNFFoTWNDckV6Wi03Y05ORFBxQS1NRThHYzhGWE94V1pPNnJoeENMQWFPRTNyam1jaTJucndUSFl2RzRIVUE?oc=5)
-
----
-
-### [Oncolytic Virus Reduces Recurrences in Intermediate-Risk Bladder Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RlZYcHg4NmRJSlg2UXpkSkhjd1EzMUgxQ1BnVGI3bHlNYXlyMC13NlNnZVlUZG9PQ01nYlNrZ1Y2WElmdTd5LU9jelhnMmtWNld4UUpyTlBtZWM5UUN5cHo3TEh4Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RlZYcHg4NmRJSlg2UXpkSkhjd1EzMUgxQ1BnVGI3bHlNYXlyMC13NlNnZVlUZG9PQ01nYlNrZ1Y2WElmdTd5LU9jelhnMmtWNld4UUpyTlBtZWM5UUN5cHo3TEh4Zw?oc=5)
-
----
-
-### [J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial - Fierce Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5)
-
----
-
-### [Gemcitabine Intravesical System Shows Durable Disease Control in Bladder Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3lkZXpMdEpqRXZMU0xoeDZCS0tuQ2xMZ2oyQ1AtbmZZUm96U3pLX1gxMkFnYnlGTXJlZjl6N245MndGdS1uZ2tieHhidTh2SzVFMDJtLTc1WFFWOWxuV3JpXzdxQQ?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Gemcitabine</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3lkZXpMdEpqRXZMU0xoeDZCS0tuQ2xMZ2oyQ1AtbmZZUm96U3pLX1gxMkFnYnlGTXJlZjl6N245MndGdS1uZ2tieHhidTh2SzVFMDJtLTc1WFFWOWxuV3JpXzdxQQ?oc=5)
-
----
-
-### [J&J’s treatment delays bladder cancer return in late-stage trial](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWN2bmxsbjNpemNqcjFGejY5ckRwU05tTzVsX3RHY3JTTUk4ZjBraG9oTVBGWHJBN1R4OTl5dUFaVThTdmpjdE5fWGVEMFF5RmIySlZLbTZza0xkdTBMZ0RhSDQzaWF4aW1jbzJBaEFNS1pERHBOSURtSlM0LUNMWEFTbXJVSV9fOHE1OEZoY3BqZWI2VVNSS3E3MXZkMEhoaG5OS3ktVGo0R2M?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [KELO-AM](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWN2bmxsbjNpemNqcjFGejY5ckRwU05tTzVsX3RHY3JTTUk4ZjBraG9oTVBGWHJBN1R4OTl5dUFaVThTdmpjdE5fWGVEMFF5RmIySlZLbTZza0xkdTBMZ0RhSDQzaWF4aW1jbzJBaEFNS1pERHBOSURtSlM0LUNMWEFTbXJVSV9fOHE1OEZoY3BqZWI2VVNSS3E3MXZkMEhoaG5OS3ktVGo0R2M?oc=5)
-
----
-
-### [Pascale Institute Honored for Excellence in Bladder Cancer Care - Il Mattino](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGF3YVZMcEt3SkVDd3hZNmJIXy1JZW9LWVZXTVp0OFl3eWxTYjl0OG5QV203SVRNSllSZ1dTUUpXTUVxLXpub0FmSVBXYjJ2VU5yLXppV29QRGFBUU5vUURHRW5ZRFAzcU9wSnlqazBoaTU2czVfa25XWE51d1IyVkFLTjItemVaMnFpX1d3LXNvUnlRc2VVZnc1MXBMb0JoSE9Fb194SdIBrAFBVV95cUxOdnNmMno2cThyaVhmMFZtSk41eDNWU01wMkZlelE0OTNTWEd3aFp0dVNnVnFvdkIwa3N5aGhFUkhaMUp2N1p4SmFDeEFDNjNuNGluRFJnUENqa0RtYkJvdmVnYlAwRlZrTEs2OF9XTUlnYkZHM1NvUnZpVDhyUTlpa2hXSnN2ekp3SHpnWWFVQWN0SXotR3FsQ2NZV18xTUtTLVJTQ2lWNVpZVmR5?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGF3YVZMcEt3SkVDd3hZNmJIXy1JZW9LWVZXTVp0OFl3eWxTYjl0OG5QV203SVRNSllSZ1dTUUpXTUVxLXpub0FmSVBXYjJ2VU5yLXppV29QRGFBUU5vUURHRW5ZRFAzcU9wSnlqazBoaTU2czVfa25XWE51d1IyVkFLTjItemVaMnFpX1d3LXNvUnlRc2VVZnc1MXBMb0JoSE9Fb194SdIBrAFBVV95cUxOdnNmMno2cThyaVhmMFZtSk41eDNWU01wMkZlelE0OTNTWEd3aFp0dVNnVnFvdkIwa3N5aGhFUkhaMUp2N1p4SmFDeEFDNjNuNGluRFJnUENqa0RtYkJvdmVnYlAwRlZrTEs2OF9XTUlnYkZHM1NvUnZpVDhyUTlpa2hXSnN2ekp3SHpnWWFVQWN0SXotR3FsQ2NZV18xTUtTLVJTQ2lWNVpZVmR5?oc=5)
-
----
-
-### [Cretostimogene Lowers Risk of Bladder Cancer Coming Back After Surgery - Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHd5MngzN0tydF9SekRDVFZ2dGlEb09RNF8tVGctT2pWRnYtczZwcXVvNUxGN3BGd0NJX0hXRGcxYTRYMnRYVURRLWpmdEMtejhtNG14NTdRUnU1Y1U3ZzB1ZVp6NlNUMEM5ekljMmF1dHJyWDBPRXpzVi1QbGFVUlVoSHpvbXMyNDNxWDQzZFpSTkNXRDNVQ1NQYTRlR3ZVVnYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHd5MngzN0tydF9SekRDVFZ2dGlEb09RNF8tVGctT2pWRnYtczZwcXVvNUxGN3BGd0NJX0hXRGcxYTRYMnRYVURRLWpmdEMtejhtNG14NTdRUnU1Y1U3ZzB1ZVp6NlNUMEM5ekljMmF1dHJyWDBPRXpzVi1QbGFVUlVoSHpvbXMyNDNxWDQzZFpSTkNXRDNVQ1NQYTRlR3ZVVnYw?oc=5)
 
 ---
 

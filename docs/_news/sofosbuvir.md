@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Kyasanur Forest Disease cases rise to 10 in Shimoga](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Dailyhunt](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjljYjdZLXp6Z25KMldhcmJBOUZIanAxYXlpeC1iUzk1NldyOVhSalhTSEREeE85cDdjUzdwbHBmRFhlcG1vcFN0YVpyQi1WUlR0WkNPX2g4TjYxUVVhVnhkeG5NdTE3d1dzd2RCT1JiRlZCTGg1bmpXT3dtaDdfTzMwQTcxU1ZlaV9iQTVCMFczWjJ6blltaWVTWl8teHdXcGVGUFlHcXRSQmJaUlJ4dWF3TTd4WjdRMlhvenNxYjVIbmpYcjJQNlVZWWUzbjE0VW5ZRktWZ1cxYkRHM3c?oc=5)
+
+---
+
+### [Monkey fever cases rise to 10 in Shivamogga - The Times of India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHlTN1pHWnBabVQzNTJGYkZ5emJvbVRoQWRMajRDcW9rbkZoRU1xd2lZb0FtVlREYTlwR3o2Tjd1d3N5TWpHMUJoVDZXakV6SWZpbjM3aDBDc1VLdXc4TkxKeHVLUnY4QU5CMVZqeUNnVDIweU5TRUh1VmRpMm5PazZqRHNLaXFDM3prMDF0bFA3NHNVMXBrSW85bloyZXU4aWUzcGktNE9QeXk1WU5venlmcExIcVBkQVpWY0FB0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHlTN1pHWnBabVQzNTJGYkZ5emJvbVRoQWRMajRDcW9rbkZoRU1xd2lZb0FtVlREYTlwR3o2Tjd1d3N5TWpHMUJoVDZXakV6SWZpbjM3aDBDc1VLdXc4TkxKeHVLUnY4QU5CMVZqeUNnVDIweU5TRUh1VmRpMm5PazZqRHNLaXFDM3prMDF0bFA3NHNVMXBrSW85bloyZXU4aWUzcGktNE9QeXk1WU5venlmcExIcVBkQVpWY0FB0gG-AUFVX3lxTFA0eVM3WkdacFptVDM1MkZiRnl6Ym9tVGhBZExqNENxb2tuRmhFTXF3aVlvQW1WVERhOXBHejZON3V3c3lNakcxQmhUNldqRXpJZmluMzdoMENzVUt1dzhOTEp4dUtSdjhBTkIxVmp5Q2dUMjB5TlNFSHVWZGkybk9rNmpEc0tpcUMzemswMXRsUDc0c1UxcGtJbzluWjJldThpZTNwaS00T1B5eTVZTm96eWZwTEhxUGRBWlZjQUE?oc=5)
+
+---
 
 ### [Two more monkey fever cases reported in Shivamogga, total rises to 10 - Vartha Bharati](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjM5OWM5b296ajRmTUxpSnNBNFU2OWlwbWRvakh2YWVfYlh5WE16Q0s4eXozU2FrX1FUYWR0dmxqOGxkREJYTDhDZS1ncHpDTXBDTUFMX05LX3NMbkxpYnVCMm5yNVR6cmZnSlNOYWxTRm9BVGtfTVhWRm9VS1RpcUs0NXAxQWZaUkNfYmtkd0h0UTR3WTdabE5jM3R3T2dVdEk1ZEdKYXNwZzZqLWRNcDVSVXpaeDN2M2840gHAAUFVX3lxTFBOOEs2ajFLbGkzWXZUMXRsYUxjR05SODlsdGpYRDZOalhUaS0wZHBqUkdLaUpJeFRSdWRzdHFNMlJXNlR3c1k0X3N0U0xQNzFpdnY0bU1XNnVmQld2V210WVhYVHNiRl9USTdhRDdSX3BkU1R6YVViRVBPRUgtZktQbkozdG8zZFV5bUpMSmRYQ3ZIRGt0MjRSUnEwY3hOVWlHT3Nod3ZTS3RLMDdSeHU4WHhmZDlOS3FxR2tnUmFCNA?oc=5)
 
@@ -79,6 +99,16 @@ Source: [DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V
 <span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
+
+### [Three cases of Kyasanur Forest Disease reported in Shivamogga, India - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXJIckhPeXRXdUx4QmFPaURmVzVtTU80dUVMYVg1NjR4ZzJQa1BGNU03OW1mQUtBaU5aRU5NNFltWjBPeTJ2WWF6QTFxZW9LaHp5Q0dLcDdwYnZRX0ZwQUNKOXpnMTJtNVZVY0J5U3pYX3VDZklOVkV0aFpORGlmSnF2aEhwRWlfUXZ5OGEwVE5ValJrcWZZUTBKM0Q1d2JB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXJIckhPeXRXdUx4QmFPaURmVzVtTU80dUVMYVg1NjR4ZzJQa1BGNU03OW1mQUtBaU5aRU5NNFltWjBPeTJ2WWF6QTFxZW9LaHp5Q0dLcDdwYnZRX0ZwQUNKOXpnMTJtNVZVY0J5U3pYX3VDZklOVkV0aFpORGlmSnF2aEhwRWlfUXZ5OGEwVE5ValJrcWZZUTBKM0Q1d2JB?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Mycophenolate?">
-<strong>Mycophenolate</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Mycophenolate</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Mycophenolate with the lates
 <p><a href="{{ '/drugs/mycophenolate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Hidden in plain sight: can targeting a common virus help treat multiple sclerosis? - Innovation News Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWlMR3JQcVlDZUcwdGhSZWtkZ0I3eVdIY1NVZjh2OFVpLVMxX1NEbWdnYTF3ajItM3RSVHBHS29IenFwb1hfTGkzQ2JLMHhBclJaRE9CUHNDY1FFNDdjTTVVcDRrNFFPM1FuSFEwQk83OHVOakg5WjkxSHZkU0FXV2VmMXVjSThVV3ZQdl9xckdqdXdCVnRTaG1ZTnhMNXBEMWwwc2lTTzNDWERaMkpxUWFXMnVtMmtVZ3JTZXNNMEtFa28?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
+
+Source: [Innovation News Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWlMR3JQcVlDZUcwdGhSZWtkZ0I3eVdIY1NVZjh2OFVpLVMxX1NEbWdnYTF3ajItM3RSVHBHS29IenFwb1hfTGkzQ2JLMHhBclJaRE9CUHNDY1FFNDdjTTVVcDRrNFFPM1FuSFEwQk83OHVOakg5WjkxSHZkU0FXV2VmMXVjSThVV3ZQdl9xckdqdXdCVnRTaG1ZTnhMNXBEMWwwc2lTTzNDWERaMkpxUWFXMnVtMmtVZ3JTZXNNMEtFa28?oc=5)
+
+---
+
+### [Immune signature discovery offers new clues to preventing multiple sclerosis - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDhzNUM0ZG4zbFRjTk1UV2lxVGotZ2x4NGtNOEhxRkR2c0I4YmZHY0xOc1oyRVB4NDcyeUxrekxHZ0JMb28yV2dTSVUwY1RiTEhDQlgyWXFDZGRTZ0EwUDlpajRBU2QxMU95dDdVbDFtNXQwazFuSElvQjdnWmhVYWMxMVl3MlByOVFXTDNR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDhzNUM0ZG4zbFRjTk1UV2lxVGotZ2x4NGtNOEhxRkR2c0I4YmZHY0xOc1oyRVB4NDcyeUxrekxHZ0JMb28yV2dTSVUwY1RiTEhDQlgyWXFDZGRTZ0EwUDlpajRBU2QxMU95dDdVbDFtNXQwazFuSElvQjdnWmhVYWMxMVl3MlByOVFXTDNR?oc=5)
+
+---
 
 ### [A Common Virus Helps Trigger Multiple Sclerosis – And We May Finally Know How](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFU0QlhHNjR1TDF2TDJyVmlmNThON25BckxWd0JRVlcxb1BYVldEeV8yNVB0eDZUc3Z3T0dXbGlsZVJnSnB0VUlhMmdreXdGeFE2M1ZWcDVhVjc4cWJDaWstak9pcGtKZWMyMk5fdzlValBlV2xoU2ZTRDRsMlZXVDQ1aUZfaHBYWTgyTnRLYnN1Zi1qR2FyMjFOOWFwZ0JCcXdiZmlfUQ?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 23 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 22 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Weekend fires destroy Breaux Bridge home, Duson grocery store](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWRiQU04Y0VZRUJsdUFaMDhGUldDZ2ZNMG9EVEZSYlRpd3lyNjFiUHN1MVluYlhaVzB2cWNYMXNtU3JIN1BGbC1OUVRobWNzNDFQVHhhR01NWlVRVmdQWVFzcC1Zck5hVDlTWE1zTFI0X1Z1N1ZRell2UVJmZXdOeHRBY0xZcXhNY2pMZXJqMGRFRFZhUnFZaVc5MTQ2dGZ3MmUxZzlGMlhId9IBvgFBVV95cUxPNldTUXdNRDFXenhSYmt0STJKdjlkX3VqSncwVllWTTNpMzVwdXJfVXFCdzZVUFdKVXhVWE50MksyaUstdUpjZzd6STUzLUgtSWJudldsYUFJQjd0RkdwR1VEa3FjM2hBb0d1cW10WVUwa2RTTGYxd1djVmt6RXJKM3FqcGVySV82cXdXZmRJSGE3bVBhbWhKRXNjYndITVNrTWJXdkt0c3JKMTd4NWNXZHBkZ3VQQUJSUkxRX2VB?oc=5)
 
@@ -101,14 +101,6 @@ Source: [KFVS12](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWRLVHdFOG
 2026-12-21
 
 Source: [Politico](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThhMkZ6MGxHcS1XT1JPeTQzYzcyd0UyZ2dSd1RWMlRHcGpHS2FCZXNSc2VZaVgzNkVPRDRvQmxOc0NPb3E0WmtTSmY3NWtEZjM4MXVabkVYcjRPcVdTSkNUeWNzYmNKbDBLR0Q3X3VCZ2xzNG9lWnhFSnB4bEhTaUYzSGFOVTZkbjRtdGZacVpCN3hsQWJXZHN1XzMxMXRIY19LTzNHT2pNZC1u?oc=5)
-
----
-
-### [The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
-
-2026-12-18
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
 
 ---
 

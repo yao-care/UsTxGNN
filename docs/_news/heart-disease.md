@@ -32,11 +32,35 @@ This page brings together the latest health news about “heart condition” and
 
 ## Related News (50)
 
+### [Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+---
+
 ### [Hard Cheeses May Not Hurt The Heart After All](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqOHR3aXQ5STdOd0R6SWFMSGVDeWFmbTRMV1lwR0tRMlJ6SkhEamg5WWxidURGdV8yc0ZDQnpFYU1YLW9tbjVjck1QTkJmR2djV3ZZcG9rTktZckR3RXBhaUJBeDlxZw?oc=5)
 
 2026-12-21
 
 Source: [StudyFinds](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqOHR3aXQ5STdOd0R6SWFMSGVDeWFmbTRMV1lwR0tRMlJ6SkhEamg5WWxidURGdV8yc0ZDQnpFYU1YLW9tbjVjck1QTkJmR2djV3ZZcG9rTktZckR3RXBhaUJBeDlxZw?oc=5)
+
+---
+
+### [Scientists Reveal Why Hard Cheese May Not Be As Unhealthy as We Thought](https://news.google.com/rss/articles/CBMingFBVV95cUxQUl96YV91MUYxRWM1bmVUOC1zRnJaQ1JZa2RJZ1Z2NlhqVDQ1QUp1SzFnOVZKUVczM2Y3UEQyYkhyV2pvbXB1ZUpGWnY4akQ1UG5yMUZMQjgzaHVXZFdBcU5BSTlaaFNRa0R6a01pQkxWenNCQWQ5RENBQ2FQMmNIbzViNFJoejdpSkY2Mnd5U3NQQ2ZuOGtRX28xMmNmUQ?oc=5)
+
+2026-12-21
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMingFBVV95cUxQUl96YV91MUYxRWM1bmVUOC1zRnJaQ1JZa2RJZ1Z2NlhqVDQ1QUp1SzFnOVZKUVczM2Y3UEQyYkhyV2pvbXB1ZUpGWnY4akQ1UG5yMUZMQjgzaHVXZFdBcU5BSTlaaFNRa0R6a01pQkxWenNCQWQ5RENBQ2FQMmNIbzViNFJoejdpSkY2Mnd5U3NQQ2ZuOGtRX28xMmNmUQ?oc=5)
+
+---
+
+### [Cholesterol guidelines get a welcome overhaul - The Japan Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQURlOWZOYUtJQ045SFdWaVBNRUNVcXFQNnAzazdrcVZFUldEMXhNOE5KUVBmUUxlbVdvTGNJVzhJaXZqVHZCTjVjLVZ6NDdhTXRUWl9ycnVsS2JFVGxGUmRaQy00Z3U2YXhrY2VTdzNDMnF1aFJCT25pM1ZDWDBUeGFnS1ZZbUZ5OVdBblBUQkktVVk?oc=5)
+
+2026-12-21
+
+Source: [The Japan Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQURlOWZOYUtJQ045SFdWaVBNRUNVcXFQNnAzazdrcVZFUldEMXhNOE5KUVBmUUxlbVdvTGNJVzhJaXZqVHZCTjVjLVZ6NDdhTXRUWl9ycnVsS2JFVGxGUmRaQy00Z3U2YXhrY2VTdzNDMnF1aFJCT25pM1ZDWDBUeGFnS1ZZbUZ5OVdBblBUQkktVVk?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMingFBVV9
 2026-12-14
 
 Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
-
----
-
-### [Harvard says risks from ultra-processed foods have been overcooked - The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
-
-2026-12-13
-
-Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
-
----
-
-### [Heart disease prevention should start in childhood, new guidelines say - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3lJWHJRcTlJeFh0ZUxqWG5vVDZoUTZPUTZOeTdyN21UeDZEZG9QbTZSZWxZb2d1MHl4bXZQOWcwQWtEWG41UUlHX2RMd3E2RzdZMHVHRm1faW52N1hOUjVhRWtvRUF1aWR6YTNza05ST1Y0bVlyd0wtZHRCcmRtREtwRmlQYzU1VG8taUFJMlZLdkRCa1NqUExEMm5JcHBkMDg2bFRWVlV6MVhKd1FfcdIBrAFBVV95cUxQbzMtS0FPYmpOczFOMVp1MlBEZmtTVEtWU1FaY3MySGJDN2ptZGlxcDd3UDQ2Tzd5MDM5WExLS2lXZU81bVBsS1hET0VKR0R2Z2NmWHQteTRxcGdEYmJTTXYtYjVZdTVYNjV6M2JqaDJjVlZjV3NXXzNhVFp2ZmF2SGE3SU5HdTlJQ1RiN2xYVGNYNUVVa3VqZU50bVhVemQ3dXhHWXFzTkZqLTJj?oc=5)
-
-2026-12-13
-
-Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3lJWHJRcTlJeFh0ZUxqWG5vVDZoUTZPUTZOeTdyN21UeDZEZG9QbTZSZWxZb2d1MHl4bXZQOWcwQWtEWG41UUlHX2RMd3E2RzdZMHVHRm1faW52N1hOUjVhRWtvRUF1aWR6YTNza05ST1Y0bVlyd0wtZHRCcmRtREtwRmlQYzU1VG8taUFJMlZLdkRCa1NqUExEMm5JcHBkMDg2bFRWVlV6MVhKd1FfcdIBrAFBVV95cUxQbzMtS0FPYmpOczFOMVp1MlBEZmtTVEtWU1FaY3MySGJDN2ptZGlxcDd3UDQ2Tzd5MDM5WExLS2lXZU81bVBsS1hET0VKR0R2Z2NmWHQteTRxcGdEYmJTTXYtYjVZdTVYNjV6M2JqaDJjVlZjV3NXXzNhVFp2ZmF2SGE3SU5HdTlJQ1RiN2xYVGNYNUVVa3VqZU50bVhVemQ3dXhHWXFzTkZqLTJj?oc=5)
-
----
-
-### [Skip the wine, lift weights: new heart disease prevention guidelines challenge old beliefs](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)
-
-2026-12-13
-
-Source: [Ynetnews](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)
 
 ---
 

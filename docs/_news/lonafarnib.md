@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lonafarnib. 1 predicted indications."
 permalink: /news/lonafarnib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Lonafarnib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Lonafarnib?">
-<strong>Lonafarnib</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Lonafarnib</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ This page combines the AI-predicted indications for Lonafarnib with the latest h
 <p><a href="{{ '/drugs/lonafarnib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+---
+
+### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+---
 
 ### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
 

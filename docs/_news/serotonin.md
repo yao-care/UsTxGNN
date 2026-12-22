@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Serotonin. 9 predicted indications."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Serotonin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Serotonin?">
-<strong>Serotonin</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
+<strong>Serotonin</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Serotonin with the latest he
 <p><a href="{{ '/drugs/serotonin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (46)
 
 ### [Why Nervousness Around Advance Booking Of King Is Unfounded: A Shah Rukh Khan Box Office Tsunami Is Coming](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
 
@@ -55,7 +55,7 @@ Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGR
 
 ### [Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
 
-2026-12-20 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">depression</span>
+2026-12-20 <span class="news-indication-tag">anxiety</span>
 
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
@@ -65,21 +65,11 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ
 
 ### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
 
-2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">Parkinson's</span>
+2026-12-20 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
 
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
-
----
-
-### [This Food Was Linked To Fewer Depression Symptoms, Study Reveals](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
-
-2026-12-19 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
 
 ---
 

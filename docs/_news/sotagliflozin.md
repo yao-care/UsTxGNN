@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Sotagliflozin News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 </div>
 
 ## Related News (50)
+
+### [Metformin No Longer First Choice For Diabetes: What New Guidelines Say](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlp1MUNvbV9vSVRJUEI2RktZTmVKZ1VSM1doQjVRS0ZTTUdWQ2lXTTE0RXhSQzFYQTBJamtIand0UmZtZ2lCUlJVcmRzWFRHSjJCTnFKTWkzTXhubW5fRFZrQnA1cXVFRWxzYmhHM0RIbUN3Q3JXTkhZQXFMdmVzLVRVdTBWNlMteFhWbFdaQ29IdDZ2VTYwY2N1RGQzanlGNS1jYmIzRnlzdw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlp1MUNvbV9vSVRJUEI2RktZTmVKZ1VSM1doQjVRS0ZTTUdWQ2lXTTE0RXhSQzFYQTBJamtIand0UmZtZ2lCUlJVcmRzWFRHSjJCTnFKTWkzTXhubW5fRFZrQnA1cXVFRWxzYmhHM0RIbUN3Q3JXTkhZQXFMdmVzLVRVdTBWNlMteFhWbFdaQ29IdDZ2VTYwY2N1RGQzanlGNS1jYmIzRnlzdw?oc=5)
+
+---
 
 ### [Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes - Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1lVzhYYlNiSTFwRTVrV2JVV0hWc3FzQ05NWUVFMmhIWVJxYVo4VTJEYmg0MGo4M0N3YlJPUW9EQ2N3d19FTkRCamY3RDZ6STFZVFZYTkF1alRaWTJMWVJxSlp5SDZYZmZPQUNadzZFR0tnUVZRLTdRUTMzV1EzRE1aRldhNE43eUdDWEUzWQ?oc=5)
 
@@ -135,7 +145,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM
 
 ### [Common sexual health problem linked to future cardiovascular risk, research finds - Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNpeWRhbHp6MVFUcDlGMFQyWThPZXdwQnlMRVU2U05oOFYtc1dySVZGOHRFSi1GLXBucTdlOTFKa3pzODFZNy1PZ0hLSFpKNUM4Wk9iX052Q3cxZy1yNkI0NkF1NVI3aklVNDk4UFRhYTV0Z0RiZ21iZjR1NnRVS0NOcWpvTmJuaW5BZzVxUkxGN0tkYWdRbkp4NDU5WWQ0SVRlblp2Szly?oc=5)
 
-2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">diabetes</span>
 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMizwFBVV95cUxOM
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNW1IOXZ3LXN5VUlBZmVad2lmZ0x1R0JLV29fa1hzcFRxaEsxRmNpdC0tdU5xY1dVNXE4R2l0aEJ3VEtkSVUwMWxJenhBUTJTX3FBZHdXamNIclhRZ1JpelVGRzNzbWVMN09SRTVLdmVXS3Jmc2NXeGN0QTJna2Jzb25zX19HM1VCWUw3S3JsQ2YxVmpCcVltZHhqbG1zdU0?oc=5)
-
----
-
-### [Editorial reviewing 28 diabetic kidney disease articles finds no treatment trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
 
 ---
 

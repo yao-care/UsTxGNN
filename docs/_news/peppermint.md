@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint. 10 predicted indications."
 permalink: /news/peppermint/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Peppermint News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Peppermint?">
-<strong>Peppermint</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Peppermint</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <p><a href="{{ '/drugs/peppermint/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
+
+Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+---
 
 ### [Kaohsiung Medical University Team Develops AI Sublingual Vein Analysis Tool to Screen Coronary Heart Disease Risk in Seven to 20 Seconds｜Institute for Biotechnology and Medicine Industry│IBMI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <span class="news-basis">Link: “coronary heart disease” → predicted indication “coronary artery disease” (L5)</span>
 
 Source: [全球醫療採購網](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
+
+---
+
+### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “Leprosy” (L5)</span>
+
+Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
 
 ---
 

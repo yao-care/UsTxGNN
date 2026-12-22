@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Vilazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Vilazodone?">
-<strong>Vilazodone</strong> currently has <strong>47 news articles</strong>, with 7 predicted indications.
+<strong>Vilazodone</strong> currently has <strong>46 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 <p><a href="{{ '/drugs/vilazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (46)
 
 ### [Reunited post-metal stars Neurosis are already “itching” to make new music: “I have maybe 20 or 30 different riff ideas”](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
 
@@ -48,16 +48,6 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Louder](https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1B4VVdidzJsOGJzYy1NRHpaSUUzSlVFZXJoT2wtUWJYdnF3bHZpXzFuSTlab0pBbmRqcDI4MnpWS1gzWFEwR2RldFB6M3VmRDNjVUZnbGR3MXlkM2NZRlBOdlJRQXJHdnJ0eWttcE9UMEluY1RMLUVBMDRTZzhwaDMtMUo4SWc?oc=5)
-
----
-
-### [Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
 
 ---
 
@@ -73,7 +63,7 @@ Source: [The Mosh Network](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1z
 
 ### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
 
-2026-12-20 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">Parkinson's</span>
+2026-12-20 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
@@ -93,7 +83,7 @@ Source: [Chaoszine](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdXYV9
 
 ### [This Food Was Linked To Fewer Depression Symptoms, Study Reveals](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
 
-2026-12-19 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+2026-12-19 <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fulvestrant. 10 predicted indications."
 permalink: /news/fulvestrant/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Fulvestrant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Fulvestrant?">
-<strong>Fulvestrant</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Fulvestrant</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fulvestrant with the latest 
 <p><a href="{{ '/drugs/fulvestrant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [29 people with HIV infection registered in Montenegro this year](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [mina.news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5)
+
+---
 
 ### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
 

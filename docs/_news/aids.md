@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 35 articles, 9 related drugs."
+description: "Health news about aids. 37 articles, 9 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>35 news articles</strong> and 9 related drugs.
+<strong>aids</strong> currently has <strong>37 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,23 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Ghana AIDS Commission warns of Christmas HIV risk, points to PEP within 72 hours](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+2026-12-20
+
+Source: [3News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+---
+
+### [Advances in HIV/AIDS Research - NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+2026-12-18
+
+Source: [NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+---
 
 ### [Spectral observations of Earth as a habitable exoplanet analogue](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdzNaT2pRVnV5ZlRKVWV1NDFveXZKb3FJQUdqNFZiZjF6UzA1ME1YT0p2Y1JMZzM2T21CSjZHNzNOSEw1Z0lvOXQtdVBacTNTeG1Gc2ZEa1ZZWEtURTVz?oc=5)
 

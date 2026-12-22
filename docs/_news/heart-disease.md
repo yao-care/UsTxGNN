@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart condition (heart disease). 50 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # heart condition (heart disease) News
@@ -32,11 +32,27 @@ This page brings together the latest health news about “heart condition” and
 
 ## Related News (50)
 
+### [Hard Cheeses May Not Hurt The Heart After All](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqOHR3aXQ5STdOd0R6SWFMSGVDeWFmbTRMV1lwR0tRMlJ6SkhEamg5WWxidURGdV8yc0ZDQnpFYU1YLW9tbjVjck1QTkJmR2djV3ZZcG9rTktZckR3RXBhaUJBeDlxZw?oc=5)
+
+2026-12-21
+
+Source: [StudyFinds](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqOHR3aXQ5STdOd0R6SWFMSGVDeWFmbTRMV1lwR0tRMlJ6SkhEamg5WWxidURGdV8yc0ZDQnpFYU1YLW9tbjVjck1QTkJmR2djV3ZZcG9rTktZckR3RXBhaUJBeDlxZw?oc=5)
+
+---
+
 ### [Breastfeeding may lower mothers’ long-term heart disease risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
 
 2026-12-20
 
 Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
+
+---
+
+### [S’pore, China teams test AI to detect signs of underdiagnosed heart condition in routine scans - The Straits Times](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMTA1V3VjbEVrU1VzOFFyWG5LZjhObFBvU21wSG5GeTFKUmVlcDkxSWFnYTRHTXpZTEZ6X3NRZlFNU3dLMGNjYVFxWGdhMUV2dXRtOXdlSEstZjNncVZLN3RzRFVPZkVDUDRxem1NVnREbDlWdjFndGNMa0ItRHFDTnpmUFIyci03b2J4MWZyWkFndUN2aEdES2thOWtFT2pwWFFxZnhBS0Zybkl4bC1DNDB4cmpwdUNlak4tNHFCeHNoNmdaWDctR25CNEx4UlhQQXpvWW1rUW1wUHY3TnhsMy1tTTRJWm84ZDlQenJyM2d3SVVVSW5weQ?oc=5)
+
+2026-12-20
+
+Source: [The Straits Times](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMTA1V3VjbEVrU1VzOFFyWG5LZjhObFBvU21wSG5GeTFKUmVlcDkxSWFnYTRHTXpZTEZ6X3NRZlFNU3dLMGNjYVFxWGdhMUV2dXRtOXdlSEstZjNncVZLN3RzRFVPZkVDUDRxem1NVnREbDlWdjFndGNMa0ItRHFDTnpmUFIyci03b2J4MWZyWkFndUN2aEdES2thOWtFT2pwWFFxZnhBS0Zybkl4bC1DNDB4cmpwdUNlak4tNHFCeHNoNmdaWDctR25CNEx4UlhQQXpvWW1rUW1wUHY3TnhsMy1tTTRJWm84ZDlQenJyM2d3SVVVSW5weQ?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV
 2026-12-13
 
 Source: [Ynetnews](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)
-
----
-
-### [Major New US Guidelines For Heart Health Are Official – And They Now Concern Every Age Group](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGpQZ1dQRnkyS21BcU5SY3h1ZGNseG5vdjI1d04ySHh4MFVaRkpXWnIyWkt6VlVzWVB4SlVDQm5DSzFGRDFtSWI5UmlJT2FoejdNQUFFVlVrT1lZQVAweENVY0hBaWtkZ0ktXzlMQWdUQXl4ZTY3R3kwMU5qdjU2QlpBeU8tV2FFbGRMeFRicWNRQ1dRN2E4Vjd4aXliaEFVYkdTSjdscmNSTmlhOGxGeHVtREZBRVdwUzJj?oc=5)
-
-2026-12-12
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGpQZ1dQRnkyS21BcU5SY3h1ZGNseG5vdjI1d04ySHh4MFVaRkpXWnIyWkt6VlVzWVB4SlVDQm5DSzFGRDFtSWI5UmlJT2FoejdNQUFFVlVrT1lZQVAweENVY0hBaWtkZ0ktXzlMQWdUQXl4ZTY3R3kwMU5qdjU2QlpBeU8tV2FFbGRMeFRicWNRQ1dRN2E4Vjd4aXliaEFVYkdTSjdscmNSTmlhOGxGeHVtREZBRVdwUzJj?oc=5)
-
----
-
-### [What Happens to Your Body When You Eat Avocado Toast Every Day, According to Dietitians - Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
-
-2026-12-11
-
-Source: [Real Simple](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm9YVDB6Qkp3MExicUFYWkRvcmg2NTAzbGVJRFJkX1JTeVhqZm9GdXhQYUNTS2k4N0Zvb2VkT0dQTUQ5UzgtNnpVdEltVmxtYmtJX29WLWZxWWpvRmJJa2oxc3hIaFcwVm5hWktHdjJqMWppZnlfTlpVaERWQngtajRpU093WDF6aGpMTnpR?oc=5)
 
 ---
 

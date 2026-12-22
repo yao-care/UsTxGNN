@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 14 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 23 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,79 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (14)
+## Related News (23)
+
+### [Weekend fires destroy Breaux Bridge home, Duson grocery store](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWRiQU04Y0VZRUJsdUFaMDhGUldDZ2ZNMG9EVEZSYlRpd3lyNjFiUHN1MVluYlhaVzB2cWNYMXNtU3JIN1BGbC1OUVRobWNzNDFQVHhhR01NWlVRVmdQWVFzcC1Zck5hVDlTWE1zTFI0X1Z1N1ZRell2UVJmZXdOeHRBY0xZcXhNY2pMZXJqMGRFRFZhUnFZaVc5MTQ2dGZ3MmUxZzlGMlhId9IBvgFBVV95cUxPNldTUXdNRDFXenhSYmt0STJKdjlkX3VqSncwVllWTTNpMzVwdXJfVXFCdzZVUFdKVXhVWE50MksyaUstdUpjZzd6STUzLUgtSWJudldsYUFJQjd0RkdwR1VEa3FjM2hBb0d1cW10WVUwa2RTTGYxd1djVmt6RXJKM3FqcGVySV82cXdXZmRJSGE3bVBhbWhKRXNjYndITVNrTWJXdkt0c3JKMTd4NWNXZHBkZ3VQQUJSUkxRX2VB?oc=5)
+
+2026-12-21
+
+Source: [KATC](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWRiQU04Y0VZRUJsdUFaMDhGUldDZ2ZNMG9EVEZSYlRpd3lyNjFiUHN1MVluYlhaVzB2cWNYMXNtU3JIN1BGbC1OUVRobWNzNDFQVHhhR01NWlVRVmdQWVFzcC1Zck5hVDlTWE1zTFI0X1Z1N1ZRell2UVJmZXdOeHRBY0xZcXhNY2pMZXJqMGRFRFZhUnFZaVc5MTQ2dGZ3MmUxZzlGMlhId9IBvgFBVV95cUxPNldTUXdNRDFXenhSYmt0STJKdjlkX3VqSncwVllWTTNpMzVwdXJfVXFCdzZVUFdKVXhVWE50MksyaUstdUpjZzd6STUzLUgtSWJudldsYUFJQjd0RkdwR1VEa3FjM2hBb0d1cW10WVUwa2RTTGYxd1djVmt6RXJKM3FqcGVySV82cXdXZmRJSGE3bVBhbWhKRXNjYndITVNrTWJXdkt0c3JKMTd4NWNXZHBkZ3VQQUJSUkxRX2VB?oc=5)
+
+---
+
+### [Investigators looking into suspicious fires in 2 abandoned buildings in Pasco - Tri-City Herald](https://news.google.com/rss/articles/CBMieEFVX3lxTE9lZVdyOUQ0TGlPM3lDNmxyNjJWRjdzYVhhcXRVNkxEdGNvT3MxZlRyd0ZtbEtWcVAxMmhNSHBMYmRKWGJwcmwtNzF6Nlh2YXdZdERITS1IaWYzaUw0UXFVMlY3UTRGSXRvRExHOTJuRTlfSl9MeFNtRdIBeEFVX3lxTFBnd25CbWdXU3V3MDJYVFh0RVd1cWtldEFQTXVTOTRNRjRJckpoeDdyc2RjbUhvMHpTck4ybFlQTzhaQnNEV2JYV2FzRWZhOVI3NVRHRW8xT2pYN3Zxb3FJcVZoYXNRR1A2TXYwMVFySnJkTXdkOThCNw?oc=5)
+
+2026-12-21
+
+Source: [Tri-City Herald](https://news.google.com/rss/articles/CBMieEFVX3lxTE9lZVdyOUQ0TGlPM3lDNmxyNjJWRjdzYVhhcXRVNkxEdGNvT3MxZlRyd0ZtbEtWcVAxMmhNSHBMYmRKWGJwcmwtNzF6Nlh2YXdZdERITS1IaWYzaUw0UXFVMlY3UTRGSXRvRExHOTJuRTlfSl9MeFNtRdIBeEFVX3lxTFBnd25CbWdXU3V3MDJYVFh0RVd1cWtldEFQTXVTOTRNRjRJckpoeDdyc2RjbUhvMHpTck4ybFlQTzhaQnNEV2JYV2FzRWZhOVI3NVRHRW8xT2pYN3Zxb3FJcVZoYXNRR1A2TXYwMVFySnJkTXdkOThCNw?oc=5)
+
+---
+
+### [Hospital fires doctor accused of prescribing risky drugs - FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxMmtDZWk1Ykx0Wm9vaENjTDdha2luVmY1a0F1TFJpcmFGdXhNSmc4V0x2NnlUUklRYU1FSDdpODFlanJFdjQ4Wk9FY0UwYTlJRkNTUEtxM1dSMC1yUUHSAWNBVV95cUxPU3JneTk5MFJxbDJZaUpLTGw2ajdOSGVoVkhuN2sxVzczektnXzFGeDhBSEdsM1pKbExJb3BwVFNhY0FZWWlYNm5uUEpKUU56QWZJb0xlZTk2THRKUXN3T2ZXY0E?oc=5)
+
+2026-12-21
+
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxMmtDZWk1Ykx0Wm9vaENjTDdha2luVmY1a0F1TFJpcmFGdXhNSmc4V0x2NnlUUklRYU1FSDdpODFlanJFdjQ4Wk9FY0UwYTlJRkNTUEtxM1dSMC1yUUHSAWNBVV95cUxPU3JneTk5MFJxbDJZaUpLTGw2ajdOSGVoVkhuN2sxVzczektnXzFGeDhBSEdsM1pKbExJb3BwVFNhY0FZWWlYNm5uUEpKUU56QWZJb0xlZTk2THRKUXN3T2ZXY0E?oc=5)
+
+---
+
+### [35% of Christmas tree fires occur in January, Red Cross says - FOX5 Vegas](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFRVMnVhMnB3MXNhT0tVVkNIbW5qS3ZJX0JreHAyaGl3VEhMRVgxaVptLTZBbXo0aVZCR3NKMGtBdVNRcjEtUHFMUFlLZS1JcnRjZ0tqNGlEeHVlSVVkcTBkaHFub05vekg3X3ZRcEFJbHZVYllKSVhERXBtbGN5SzA0a0JGX0ZPRHhqMC1jTk5kOEFa?oc=5)
+
+2026-12-21
+
+Source: [FOX5 Vegas](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFRVMnVhMnB3MXNhT0tVVkNIbW5qS3ZJX0JreHAyaGl3VEhMRVgxaVptLTZBbXo0aVZCR3NKMGtBdVNRcjEtUHFMUFlLZS1JcnRjZ0tqNGlEeHVlSVVkcTBkaHFub05vekg3X3ZRcEFJbHZVYllKSVhERXBtbGN5SzA0a0JGX0ZPRHhqMC1jTk5kOEFa?oc=5)
+
+---
+
+### [NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent - AP News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5)
+
+2026-12-21
+
+Source: [AP News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5) · [Los Angeles Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWZpNUkyQjZEeWdocE5xNnVuQWJFcVZQMnhmZmIzT1FsdUFIeENXVTIteDhCQkVHc2JzUmg1S0dOUnhSTC01RU84NERkc1YyUzd5dk82YktfX202M0s1MGRpdnRjQnJUUWFyZ1ZXdXhYdmY5Qm82VW5FdENwU2VwSGdXQm1TMjEwOGlzYUJuNXJMWktFdGdweEdVTGhqRDhldlZON0tqUXFsbllETWszeEJTc2lSeksyckhJYUViTHBDZWpDcEFEaFBTdk5KMVJ1NnZENWhzTEVuMmxXWXY4TnhVckRXZw?oc=5)
+
+---
+
+### [Queens hospital fires OB-GYN accused of prescribing risky meds to patients without consent - FOX 5 New York](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdGVnUDhGSGhhY0k1Wi1hN2d2cDRfRlpwRHNLRlJ0M2tDbGtCSlh6V3M1SjIxSVdWRk9VaTFNVm94OG4xTWpVNEVnclVPZ3U5d3dtamFBajluSHU2TVppTHdZWV9DVGRRYTlUNmtKZ2FjS093anVxQnZNSVdUbEVUX2JVV2xET3U1NW9mRXRYLXUxLVN3TlNub1NGWjdBSU9icU0tRXdJcmIwUdIBrwFBVV95cUxPUHotLW1qMnk1dGtuMUdJZGxYanBKN0V2WXFxQkphcHJ4RDA1amloOWhiS0ZvbjBjdlVXbUFDWms0Z2JUbFM4alItV0RYRVZlM2xwV3ZOcE1XMlcyQ1cyanJIVm1Ea1d1NEt4YVEwdWYwQ1NCQnZxZ3ozZUlVYktjbEpMYUJmUzBibkJubXM5Rkd5dkh4TWE2TTlxNm5ZQXdZVndmZEFrVUM4UUVIYWJN?oc=5)
+
+2026-12-21
+
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdGVnUDhGSGhhY0k1Wi1hN2d2cDRfRlpwRHNLRlJ0M2tDbGtCSlh6V3M1SjIxSVdWRk9VaTFNVm94OG4xTWpVNEVnclVPZ3U5d3dtamFBajluSHU2TVppTHdZWV9DVGRRYTlUNmtKZ2FjS093anVxQnZNSVdUbEVUX2JVV2xET3U1NW9mRXRYLXUxLVN3TlNub1NGWjdBSU9icU0tRXdJcmIwUdIBrwFBVV95cUxPUHotLW1qMnk1dGtuMUdJZGxYanBKN0V2WXFxQkphcHJ4RDA1amloOWhiS0ZvbjBjdlVXbUFDWms0Z2JUbFM4alItV0RYRVZlM2xwV3ZOcE1XMlcyQ1cyanJIVm1Ea1d1NEt4YVEwdWYwQ1NCQnZxZ3ozZUlVYktjbEpMYUJmUzBibkJubXM5Rkd5dkh4TWE2TTlxNm5ZQXdZVndmZEFrVUM4UUVIYWJN?oc=5)
+
+---
+
+### [NYC hospital fires doctor accused of giving pregnant patients risky meds without consent - FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YVN5Ym9QYVNVM1laNE9BbVJpd2o5WXRYcnZLVjFTdWp3SjJjcVh0SjBQUTV4MTU1XzRzc2pVdG1HLUhhbVd5Vzdod0QtOHlzTVlsdmpNdW5VMl81bXfSAWNBVV95cUxQNVNuRVVlSDZtcm1sZkRsUlVrRm02VEZMMGlqNDVDazAxeXlTR29ZWm9JX0FCdm5VMkdDQmliSzU4QnlCMEV4N05BR3NvdllSQXlhM0pZckRDMUU1N1VPcXdvdXc?oc=5)
+
+2026-12-21
+
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YVN5Ym9QYVNVM1laNE9BbVJpd2o5WXRYcnZLVjFTdWp3SjJjcVh0SjBQUTV4MTU1XzRzc2pVdG1HLUhhbVd5Vzdod0QtOHlzTVlsdmpNdW5VMl81bXfSAWNBVV95cUxQNVNuRVVlSDZtcm1sZkRsUlVrRm02VEZMMGlqNDVDazAxeXlTR29ZWm9JX0FCdm5VMkdDQmliSzU4QnlCMEV4N05BR3NvdllSQXlhM0pZckRDMUU1N1VPcXdvdXc?oc=5)
+
+---
+
+### [Firefighters delivering goodie bags put out 2 fires](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWRLVHdFOGhxR1U5TS1pQnBfNkVaTXgyenNVRWNPX2dTVU4tdkp2U1ZKZFZsRk5MWDhOaEFhSG9OVUxpT3A5REN4ZHFxT2pzX1hCYU9KaUNCQUNSZk5XNkFUc25rcmkxMXo0WVdoRlNBanpTTkhzODFuWjRya0VFbWl0Smltd1E4bmVxQ3FNRQ?oc=5)
+
+2026-12-21
+
+Source: [KFVS12](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWRLVHdFOGhxR1U5TS1pQnBfNkVaTXgyenNVRWNPX2dTVU4tdkp2U1ZKZFZsRk5MWDhOaEFhSG9OVUxpT3A5REN4ZHFxT2pzX1hCYU9KaUNCQUNSZk5XNkFUc25rcmkxMXo0WVdoRlNBanpTTkhzODFuWjRya0VFbWl0Smltd1E4bmVxQ3FNRQ?oc=5)
+
+---
+
+### [Czech government fires cyber chief following interior ministry hack](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThhMkZ6MGxHcS1XT1JPeTQzYzcyd0UyZ2dSd1RWMlRHcGpHS2FCZXNSc2VZaVgzNkVPRDRvQmxOc0NPb3E0WmtTSmY3NWtEZjM4MXVabkVYcjRPcVdTSkNUeWNzYmNKbDBLR0Q3X3VCZ2xzNG9lWnhFSnB4bEhTaUYzSGFOVTZkbjRtdGZacVpCN3hsQWJXZHN1XzMxMXRIY19LTzNHT2pNZC1u?oc=5)
+
+2026-12-21
+
+Source: [Politico](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThhMkZ6MGxHcS1XT1JPeTQzYzcyd0UyZ2dSd1RWMlRHcGpHS2FCZXNSc2VZaVgzNkVPRDRvQmxOc0NPb3E0WmtTSmY3NWtEZjM4MXVabkVYcjRPcVdTSkNUeWNzYmNKbDBLR0Q3X3VCZ2xzNG9lWnhFSnB4bEhTaUYzSGFOVTZkbjRtdGZacVpCN3hsQWJXZHN1XzMxMXRIY19LTzNHT2pNZC1u?oc=5)
+
+---
 
 ### [The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Fluvoxamine?">
-<strong>Fluvoxamine</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Fluvoxamine</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [Why Nervousness Around Advance Booking Of King Is Unfounded: A Shah Rukh Khan Box Office Tsunami Is Coming](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
 
@@ -60,16 +60,6 @@ Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGR
 <span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
-
----
-
-### [Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
 
 ---
 

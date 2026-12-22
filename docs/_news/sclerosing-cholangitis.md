@@ -3,7 +3,7 @@ layout: default
 title: "sclerosing cholangitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sclerosing cholangitis. 1 articles, 19 related drugs."
+description: "Health news about sclerosing cholangitis. 2 articles, 19 related drugs."
 permalink: /news/sclerosing-cholangitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about sclerosing cholangitis?">
-<strong>sclerosing cholangitis</strong> currently has <strong>1 news articles</strong> and 19 related drugs.
+<strong>sclerosing cholangitis</strong> currently has <strong>2 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “sclerosing cholangitis
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 

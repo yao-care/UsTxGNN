@@ -81,6 +81,14 @@ Source: [Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUx
 
 ---
 
+### [Eating tree nuts like hazelnuts every day linked to lower diabetes risk - Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVJNSjF2MV9wNHdFcWZsbEVTWGEzb0ZwVThval9tdWpmRHJXaUcwd2VKbnpYVlpQd3ZUWkZPc2xJTkVqS0N3Nl9Vb0xySmF4VkE1SHhyUVdOUWI2bTBPNl9QX2VhZmkxNlZPLWRhaWYtYURHUGdxVVRNWEp6ZVU4Z0FxcEFweFJVbHliZHVVelhmLUE2LU9yeGJjTWRUQ05sTWRpUkJpU1NoWEVIRHJtVUd4aw?oc=5)
+
+2026-12-20
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVJNSjF2MV9wNHdFcWZsbEVTWGEzb0ZwVThval9tdWpmRHJXaUcwd2VKbnpYVlpQd3ZUWkZPc2xJTkVqS0N3Nl9Vb0xySmF4VkE1SHhyUVdOUWI2bTBPNl9QX2VhZmkxNlZPLWRhaWYtYURHUGdxVVRNWEp6ZVU4Z0FxcEFweFJVbHliZHVVelhmLUE2LU9yeGJjTWRUQ05sTWRpUkJpU1NoWEVIRHJtVUd4aw?oc=5)
+
+---
+
 ### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
 2026-12-20
@@ -422,14 +430,6 @@ Source: [The Medical University of South Carolina](https://news.google.com/rss/a
 2026-12-07
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
-
----
-
-### [A man with diabetes and a stomach ulcer was mobilized the day after the medical commission – the court recognized the fitness conclusion as illegal - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
-
-2026-12-07
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX09vcFd4a0N4RC01V2NKSDFwc2I4Qjk0WDhNYkJtYXo3N3JMZ3hQQXdKX3lRaXRNdUpoRVY2emlwdEJzQjdScEpScEtZbldfRnBCSzJzQ1FOUFBWendtSV9XaDRVN3pNWXBsS2tfZkJ5SXlVU2RWUnZxUjVOWmdjNjkySkNuRHZONXV4MzFkeVBsV1JNZGpHYjNTRE5WWFRmSWpRN3Q4N2dkZzctZUc2SWlmNENiSWlBdWFBcHlYRzY5ZEdYaXA1RlZoeHByRDlIZW5GMmcwSHdGdHluZFRPeGNCVFdTcVpUd2pjTk1xWlQwaVhWQ1YxdFY3V1hCTXRJQk9QR1pJMlQ2ZU9TbUY0?oc=5)
 
 ---
 

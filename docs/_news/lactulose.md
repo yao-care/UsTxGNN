@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>17 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Tablo recalls near-fatal kidney stone attack in London](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUtPVjRDeU9sZ3BQcGhUTGlFV21BSXNuODlPNzdZVXBJVy04NXl3OHN5LU9Jek0wMmFEMEZ6RFJwVklsQTlfeTFMQTc0bGVRWnM0dlU0dFNkeTFubjFLZVpBcFlPZktOWGd1TGlCdXVMRG9NRXF6dHBGZVU3UWt0RHVxUWJk0gGcAUFVX3lxTE92aW9hX2l5T3pQaTE0ZmJ6Z00yajdJbHNvc3ZFc3RzSVlRTjRfRksxaE5zYTNxWmdaaUlPTzBTSW5Mc1hzbENNNGtTNGFBampEeUo3NkxkYlU5dDVGdVNILWNkd3lWUzB0by1jclkyWm1QeFdvVUxfTEhEakJXQlVjVXgtM3p1TGxJQlRrMVJTS3d1dEJQOThUV0xfXw?oc=5)
 
@@ -69,6 +69,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE
 <span class="news-basis">Link: “kidney stone” → predicted indication “nephrolithiasis” (L5)</span>
 
 Source: [FBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTVFaWWJIWXdJUmREU0tyX1htX3JrcWppSWp6WHZEQ2xwZDlEOFp6ejZVZS12T3h2d1Q3MlRnaTlPbS12clk3OW5NMmZTS25FRC05NktnNVMzNVF2SHVfcENvZWlSdVV4V3BSeVZnMTZ6MllrZWd1ZFhTd0VRSTA?oc=5)
+
+---
+
+### [Sequential External Beam Radiotherapy Boost for Neoadjuvant Therapy for Bismuth Type IV Perihilar Cholangiocarcinoma Prior to Liver Transplantation With Long-Term Disease-Free Survival: A Case Report](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRTRPekRHWVZhT3NfZjc1cUdNSGE3YzdHTEJpLTAxNDJQVVJxVzlOMlkxcUI1NWFoVDAtU2xyWG1LV1dFeXZJUHRnTktPN2dzYnF6YU5idmdCNWpLZ2prN1dXcVZ0a25KN05zR3RYeEdmV3NoOHNVaHN4UWNtSENQUVNBZkU1dEFGQVVKQ0xteWZ4aEhsdkVsNVdUMjRTX0I1cl9TQ2dZZ3prOTA0QXgtQmNrR0xSN0ZIX3dWZkkzNWJ5eFczQmUyaFVQcHlENkY1NXpoVkQ4NmJmUkl5ZnJfamQ4M2g0NThQSFZzQWNBcGRNUjNrekZqUkZqTHp3QklPa25wSFNVMzQ4OWlJUTR2Tk5WV2VYU0JDcjdNT1Fjd3lEQXVKMlNtZEVCbmlJM2dlSE5ZMnVqbm5yRXo5cl93MEtVc25WdmtDSTZNTjNzNXY2ZlAtTEtJZQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Bismuth</span> <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “cholangiocarcinoma” → predicted indication “bile duct neoplasm” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRTRPekRHWVZhT3NfZjc1cUdNSGE3YzdHTEJpLTAxNDJQVVJxVzlOMlkxcUI1NWFoVDAtU2xyWG1LV1dFeXZJUHRnTktPN2dzYnF6YU5idmdCNWpLZ2prN1dXcVZ0a25KN05zR3RYeEdmV3NoOHNVaHN4UWNtSENQUVNBZkU1dEFGQVVKQ0xteWZ4aEhsdkVsNVdUMjRTX0I1cl9TQ2dZZ3prOTA0QXgtQmNrR0xSN0ZIX3dWZkkzNWJ5eFczQmUyaFVQcHlENkY1NXpoVkQ4NmJmUkl5ZnJfamQ4M2g0NThQSFZzQWNBcGRNUjNrekZqUkZqTHp3QklPa25wSFNVMzQ4OWlJUTR2Tk5WV2VYU0JDcjdNT1Fjd3lEQXVKMlNtZEVCbmlJM2dlSE5ZMnVqbm5yRXo5cl93MEtVc25WdmtDSTZNTjNzNXY2ZlAtTEtJZQ?oc=5)
 
 ---
 

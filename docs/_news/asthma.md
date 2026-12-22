@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 5 articles, 2 related drugs."
+description: "Health news about asthma. 6 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 
 2026-12-18
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
+### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+2026-12-17
+
+Source: [The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
 
 ---
 

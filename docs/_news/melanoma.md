@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 24 articles, 3 related drugs."
+description: "Health news about melanoma. 25 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>24 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [FDA Grants Priority Review to mRNA-Based Melanoma Therapy - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+2026-12-22
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+---
 
 ### [4 signs a mole could be melanoma — and when to see a doctor - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
 

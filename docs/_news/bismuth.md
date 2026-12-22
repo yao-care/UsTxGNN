@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Bismuth?">
-<strong>Bismuth</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Bismuth</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bismuth with the latest heal
 <p><a href="{{ '/drugs/bismuth/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Case Report Links Salmonellosis to Intestinal Hyperammonemia in a Horse](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Bismuth with the latest heal
 <span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
+
+---
+
+### [Sequential External Beam Radiotherapy Boost for Neoadjuvant Therapy for Bismuth Type IV Perihilar Cholangiocarcinoma Prior to Liver Transplantation With Long-Term Disease-Free Survival: A Case Report](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRTRPekRHWVZhT3NfZjc1cUdNSGE3YzdHTEJpLTAxNDJQVVJxVzlOMlkxcUI1NWFoVDAtU2xyWG1LV1dFeXZJUHRnTktPN2dzYnF6YU5idmdCNWpLZ2prN1dXcVZ0a25KN05zR3RYeEdmV3NoOHNVaHN4UWNtSENQUVNBZkU1dEFGQVVKQ0xteWZ4aEhsdkVsNVdUMjRTX0I1cl9TQ2dZZ3prOTA0QXgtQmNrR0xSN0ZIX3dWZkkzNWJ5eFczQmUyaFVQcHlENkY1NXpoVkQ4NmJmUkl5ZnJfamQ4M2g0NThQSFZzQWNBcGRNUjNrekZqUkZqTHp3QklPa25wSFNVMzQ4OWlJUTR2Tk5WV2VYU0JDcjdNT1Fjd3lEQXVKMlNtZEVCbmlJM2dlSE5ZMnVqbm5yRXo5cl93MEtVc25WdmtDSTZNTjNzNXY2ZlAtTEtJZQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Bismuth</span> <span class="news-indication-tag">cholangiocarcinoma</span>
+
+<span class="news-basis">Link: “bismuth” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQRTRPekRHWVZhT3NfZjc1cUdNSGE3YzdHTEJpLTAxNDJQVVJxVzlOMlkxcUI1NWFoVDAtU2xyWG1LV1dFeXZJUHRnTktPN2dzYnF6YU5idmdCNWpLZ2prN1dXcVZ0a25KN05zR3RYeEdmV3NoOHNVaHN4UWNtSENQUVNBZkU1dEFGQVVKQ0xteWZ4aEhsdkVsNVdUMjRTX0I1cl9TQ2dZZ3prOTA0QXgtQmNrR0xSN0ZIX3dWZkkzNWJ5eFczQmUyaFVQcHlENkY1NXpoVkQ4NmJmUkl5ZnJfamQ4M2g0NThQSFZzQWNBcGRNUjNrekZqUkZqTHp3QklPa25wSFNVMzQ4OWlJUTR2Tk5WV2VYU0JDcjdNT1Fjd3lEQXVKMlNtZEVCbmlJM2dlSE5ZMnVqbm5yRXo5cl93MEtVc25WdmtDSTZNTjNzNXY2ZlAtTEtJZQ?oc=5)
 
 ---
 

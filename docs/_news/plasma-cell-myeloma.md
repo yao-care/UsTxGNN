@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 31 articles, 4 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 39 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,77 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (31)
+## Related News (39)
+
+### [Elranatamab Improves Progression-Free Survival in Multiple Myeloma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZOWVKQ1BwYmgtRUZGUUhKWWZ2NnAtekQ2dEI1MXUxdmwtSm0yOVoycGl0a0E4dzFUQnY0MWthTVFCdFhZSjEySHk4MVRKSHQyQmVvN3FwZFUwelB0N0MzQWg3TjlTSG5EMkJzbmRJTHNIcXF3MUtvYlVnOUd3OWNfNWhvZ3hSR1hWQkFvcElSRUhhSUpfODQ0ZHE0REIyTkVhREw?oc=5)
+
+2026-12-22
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZOWVKQ1BwYmgtRUZGUUhKWWZ2NnAtekQ2dEI1MXUxdmwtSm0yOVoycGl0a0E4dzFUQnY0MWthTVFCdFhZSjEySHk4MVRKSHQyQmVvN3FwZFUwelB0N0MzQWg3TjlTSG5EMkJzbmRJTHNIcXF3MUtvYlVnOUd3OWNfNWhvZ3hSR1hWQkFvcElSRUhhSUpfODQ0ZHE0REIyTkVhREw?oc=5)
+
+---
+
+### [ASH 2026 Multiple Myeloma Highlights: Bispecifics, CAR T, and Early Intervention](https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5)
+
+2026-12-21
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5) · [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlDdl9EeHdtWVZ1bVFmc044dEhGN3VHcm5oYWFqMFFIOXQteEdoVHJxMU9XZ0dqRHFDNk9JZkg2b2tYdmZsdTl1MmY0UDR6SV9WdnlSNkpUUkJPMXhiQ3FLdUc1M0ZPQkFCeXZxNEx1dHotOTFqeU1PYkRJVmYwcVpTZS16eWtRNzc1cXhSOUpXNVhBNFNlOUNORWx2Y2hPcWdWSW1VVXM?oc=5)
+
+---
+
+### [Breaking Down mRNA-2808 in Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRW9KYXpFZHR1OVU0LWM5T3V4TV9Xell6UmtVNUJJbDhHUnNvQzNZMktqQ0hRLWpHYWpOTG1uNUlXZGlmekp1M3N6bXg4WG1aaXJfSE1hYWNrQV9NSG1DVEVPVWFUYVRsYVZvUjU3T3lVR2c?oc=5)
+
+2026-12-18
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRW9KYXpFZHR1OVU0LWM5T3V4TV9Xell6UmtVNUJJbDhHUnNvQzNZMktqQ0hRLWpHYWpOTG1uNUlXZGlmekp1M3N6bXg4WG1aaXJfSE1hYWNrQV9NSG1DVEVPVWFUYVRsYVZvUjU3T3lVR2c?oc=5)
+
+---
+
+### [Multiple Myeloma: Improved Prognosis With the Latest Treatments - Memorial Sloan Kettering Cancer Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdG9MbGhQYlhFZ1Q1VGhtUE5Sc2YyaEtZREJ2YzdIWG4yS2pHcEN4M1kta1FUd2lPTUhCeUVueUZrM083YXNvQ0w3ZFN5bU1OQ3JOM19JbWlfMndEa0lhNERhNXhjTHk0LXB2WFJKSHpQUEV3MjJLM2xfWG5CMlNBTTBYUUlJNVE?oc=5)
+
+2026-12-18
+
+Source: [Memorial Sloan Kettering Cancer Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdG9MbGhQYlhFZ1Q1VGhtUE5Sc2YyaEtZREJ2YzdIWG4yS2pHcEN4M1kta1FUd2lPTUhCeUVueUZrM083YXNvQ0w3ZFN5bU1OQ3JOM19JbWlfMndEa0lhNERhNXhjTHk0LXB2WFJKSHpQUEV3MjJLM2xfWG5CMlNBTTBYUUlJNVE?oc=5)
+
+---
+
+### [Vincent Rajkumar: Major Takeaways and Practice Informing Updates in Myeloma From ASH 2026](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMGlIOTFoQ3Z6V0hFd2g1a1pGczY2eF9TN3hfY0g3NGlsXy1Eb1JBZ1A1dGMzTXhwNkhhZzh5WS1Wb2dfR0FjYTJQQll2MFFxSHA3a28zSFF2X25YOFVEQ0xn?oc=5)
+
+2026-12-17
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMGlIOTFoQ3Z6V0hFd2g1a1pGczY2eF9TN3hfY0g3NGlsXy1Eb1JBZ1A1dGMzTXhwNkhhZzh5WS1Wb2dfR0FjYTJQQll2MFFxSHA3a28zSFF2X25YOFVEQ0xn?oc=5)
+
+---
+
+### [Elranatamab Bests Once-Standard Therapy in Relapsed or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
+
+2026-12-17
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
+
+---
+
+### [Beyond Watch and Wait: Personalizing Treatment for Smoldering Myeloma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5)
+
+2026-12-16
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5)
+
+---
 
 ### [Low-Dose DOACs Improve VTE Prevention Vs Aspirin in Multiple Myeloma Group](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
 
 2026-12-16
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+---
+
+### [Precision medicine reshapes early treatment strategies for smoldering multiple myeloma](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
+
+2026-12-16
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
+
+### [The ‘old wives tales’ that are science-backed from indigestion to immunity - The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+2026-12-22 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+---
 
 ### [Skipping one everyday food could raise your disease risk, major study warns - Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORlMwU0ViYThOeGJ0UXlmZjZlbmZXbDRKRllyQUNfeEdJa0Y3U2xPOWswZmtrS1g3aVFzdkJEMmNOQTNUX3djR3Y4ZFVDSDZRcE9yN2ZzUnpUd1pjRWhLUmlSVEpTVWQwOFlBY0VZVnJ0ZkxVYlFGRTlIQ1dOeGx4WE5BNUpKMl9DYTVNUUpSbG16ZXNqckd2QlJ3?oc=5)
 

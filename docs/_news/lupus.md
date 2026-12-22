@@ -3,7 +3,7 @@ layout: default
 title: "autoimmune disease (lupus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune disease (lupus). 15 articles, 2 related drugs."
+description: "Health news about autoimmune disease (lupus). 21 articles, 2 related drugs."
 permalink: /news/lupus/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune disease (lupus)?">
-<strong>autoimmune disease (lupus)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>autoimmune disease (lupus)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,61 @@ This page brings together the latest health news about “autoimmune disease” 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (21)
+
+### [AstraZeneca lupus drug Saphnelo succeeds in late-stage skin trial - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMingFBVV95cUxOTVdFMXVMelNyNFBfYU0xZlVST1dzY29Qc2NJVVctWmNHRDNmYUZzUGdIYkhabUpwSFVMXzZibHNCd1lWQ2RnaXJBUS1YOTJ3Rk9xV0RnQ09SOG9XMEswRVVMd3M0UklWcFVZcEFRcktyMmU5cWhiTFhIZDlyc1pTNktfU2RiV0I5SFJMay0tWExER2xaZllPSlQ4RzB2UQ?oc=5)
+
+2026-12-22
+
+Source: [Daily Voice Of Asia](https://news.google.com/rss/articles/CBMingFBVV95cUxOTVdFMXVMelNyNFBfYU0xZlVST1dzY29Qc2NJVVctWmNHRDNmYUZzUGdIYkhabUpwSFVMXzZibHNCd1lWQ2RnaXJBUS1YOTJ3Rk9xV0RnQ09SOG9XMEswRVVMd3M0UklWcFVZcEFRcktyMmU5cWhiTFhIZDlyc1pTNktfU2RiV0I5SFJMay0tWExER2xaZllPSlQ4RzB2UQ?oc=5)
+
+---
+
+### [AstraZeneca’s Saphnelo succeeds in lupus skin disease trial; volrustomig dropped](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFpBVGsxbEEtdFpMTklsd3VtM1VsLVhyN2pab1N5blVzSVNwOHRTd3hUTGdNTXdEbTVmNWFIcDdNSXhkS2liZHlrQ09tWGdaODBaWEpnOC0wWWNsc3I0ZjFCX1hjNHplUVN1WUVwUEVLZzVCaFdXU01FWVJsY3JuRV94RkE1VDZ1UWc?oc=5)
+
+2026-12-22
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFpBVGsxbEEtdFpMTklsd3VtM1VsLVhyN2pab1N5blVzSVNwOHRTd3hUTGdNTXdEbTVmNWFIcDdNSXhkS2liZHlrQ09tWGdaODBaWEpnOC0wWWNsc3I0ZjFCX1hjNHplUVN1WUVwUEVLZzVCaFdXU01FWVJsY3JuRV94RkE1VDZ1UWc?oc=5)
+
+---
+
+### [AstraZeneca looks to bridge lupus label with phase 3 Saphnelo win in CLE - Fierce Pharma](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1hCTWZhZ0VaMUhaSnEwMEhQUks1U2p6dEhjY3pTeVgwR0RJamtJTVQ2SHExMm9MYzlvWEJUOV9kS2hTdWJGblozNThsdWR2Y1Q3OHRaR0lrcU52clJBM2lpM3c4OGVEb3U1VG11RjhnNGprRTBZZC1qbWV1VGNqUHo0TzFpbFNY?oc=5)
+
+2026-12-22
+
+Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1hCTWZhZ0VaMUhaSnEwMEhQUks1U2p6dEhjY3pTeVgwR0RJamtJTVQ2SHExMm9MYzlvWEJUOV9kS2hTdWJGblozNThsdWR2Y1Q3OHRaR0lrcU52clJBM2lpM3c4OGVEb3U1VG11RjhnNGprRTBZZC1qbWV1VGNqUHo0TzFpbFNY?oc=5)
+
+---
 
 ### [Cullinan Shares Slide 15% Despite Durable Lupus, Arthritis Remissions in Early CLN-978 Data - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3FnMnJ4anJIZWtieHIxU01Hbkg1YkdvRDFjOFpjSkVPVjlrRWdwUS1HdXFZbFRLZHdYYVVoYzR6R29KU3dwRGVCTHVLZWNBb3VubGxrTU94N3dTekRFTW03Y1VOZ2Q1SV9XWDBQdmZXZkhGNmc?oc=5)
 
 2026-12-22
 
 Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3FnMnJ4anJIZWtieHIxU01Hbkg1YkdvRDFjOFpjSkVPVjlrRWdwUS1HdXFZbFRLZHdYYVVoYzR6R29KU3dwRGVCTHVLZWNBb3VubGxrTU94N3dTekRFTW03Y1VOZ2Q1SV9XWDBQdmZXZkhGNmc?oc=5)
+
+---
+
+### [SAPHNELO® LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOcjJjNWFxSnB3RERTRDBHYTFKaEZteXNfZU9Vdk5ubm53dFRkd3ZVakVnWHBGYzF1Z0Q3a2NEcVpFMm53dVFzXzdWNzBwTW8xeEpLdHFFaWlad2s2Q25ndkNkbHp4UGZFSlZWWmtmU0hiMTZuVXhBNXRaVll1TTlhY2lwc3RXbTA4UGdVaHUtcUhPNnlYcjk1bDV5dW5sdi1OTUtONk9iZXl6ZW9fVkotODR6VUZaZUYyZjBfeHNVallCczJwZ1RkejloTUN0NF94V3lWajFQb1hWTnFSVWpUVWpTSmZXdXA5X1g2cFpUVmRweTF2X1hfbEZQUE9iQnNKeFhsYUZMUjlwcklCY1pjempSMlVzUTJXQVpkVkI2Mm9Rdl9uaElTMGVkX2NMZUMwQ1FMaDFmaFREY1pVR1p5UWRjU2NjOHhvLUpobmVYdGM?oc=5)
+
+2026-12-22
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOcjJjNWFxSnB3RERTRDBHYTFKaEZteXNfZU9Vdk5ubm53dFRkd3ZVakVnWHBGYzF1Z0Q3a2NEcVpFMm53dVFzXzdWNzBwTW8xeEpLdHFFaWlad2s2Q25ndkNkbHp4UGZFSlZWWmtmU0hiMTZuVXhBNXRaVll1TTlhY2lwc3RXbTA4UGdVaHUtcUhPNnlYcjk1bDV5dW5sdi1OTUtONk9iZXl6ZW9fVkotODR6VUZaZUYyZjBfeHNVallCczJwZ1RkejloTUN0NF94V3lWajFQb1hWTnFSVWpUVWpTSmZXdXA5X1g2cFpUVmRweTF2X1hfbEZQUE9iQnNKeFhsYUZMUjlwcklCY1pjempSMlVzUTJXQVpkVkI2Mm9Rdl9uaElTMGVkX2NMZUMwQ1FMaDFmaFREY1pVR1p5UWRjU2NjOHhvLUpobmVYdGM?oc=5)
+
+---
+
+### [AstraZeneca Reports Lupus Drug Success and Ends Cancer Trials](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fZXI3YUFNOThJREJ0R1A0NHd1NkpZZ2pwbzlIQmswRzFKTVBiQnUzLUxac2Y5Z0pSS3pUSUd1R0JEWmMteVRHOFZEVk1SekhpclFtY3NCUFBqODhaR0tfYzRZRTJ0WnppbGMyZ1Q0SE1UN3d0MTJSX0NPNA?oc=5)
+
+2026-12-22
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fZXI3YUFNOThJREJ0R1A0NHd1NkpZZ2pwbzlIQmswRzFKTVBiQnUzLUxac2Y5Z0pSS3pUSUd1R0JEWmMteVRHOFZEVk1SekhpclFtY3NCUFBqODhaR0tfYzRZRTJ0WnppbGMyZ1Q0SE1UN3d0MTJSX0NPNA?oc=5)
+
+---
+
+### [AstraZeneca Reports Positive Phase III Results for Saphnelo in Skin Lupus](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTTEpHNW5EMnMxTGVpTmZDOUhvclNncjhsY2ZCTHpfdUhoVURURzkyMGxUVFJWbTJYbzM5aXMxXzkzVVBVS2NURzhuakc3ejkxZHc3X1dxaFBjWGFUZmxMbTd1cEhlN2RO?oc=5)
+
+2026-12-22
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTTEpHNW5EMnMxTGVpTmZDOUhvclNncjhsY2ZCTHpfdUhoVURURzkyMGxUVFJWbTJYbzM5aXMxXzkzVVBVS2NURzhuakc3ejkxZHc3X1dxaFBjWGFUZmxMbTd1cEhlN2RO?oc=5) · [Demokratis.co.id](https://news.google.com/rss/articles/CBMid0FVX3lxTE9QeU8yTElOY09LV1JNS3VQRlJCc190T1pqa0FBek5LNVQ2MV9uLXZLRU5vZUFvN0JmTjY2NHZ6bE5lN1N4eHF2N3RBTmw0MjhuODc3V2ZEdnJwYzZ4Y2dLZURvbVJyTk9UYk42Y0U2aG1SWHB4bFRJ?oc=5)
 
 ---
 

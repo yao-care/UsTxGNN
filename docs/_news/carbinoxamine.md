@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbinoxamine. 5 predicted indications."
 permalink: /news/carbinoxamine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Carbinoxamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Carbinoxamine?">
-<strong>Carbinoxamine</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Carbinoxamine</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Carbinoxamine with the lates
 <p><a href="{{ '/drugs/carbinoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Flurbiprofen</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+---
+
+### [Does your kid have a sore throat? New dashboard tracks respiratory illnesses among Atlanta-area children - Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+---
 
 ### [Sore Throat Spray Market Forecast to 2035: Demand Accelerates on Seasonal Illness and Premiumization](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENnWHhDbXJvQkZpTk9vaTd0cDZRV0R3WGdFbEVGVWhrZHlWUGdHTmhPdlN5anVSM0FWQk9IMEdBcGpva0l5QkdNZEducHVZYTM3bUNPYXdFbDZFYllvN0c1OFEwcWtYeEFZdEpTNjJzNUtZYm5CMFg4dmJNenlYamtrSGVBdF9KWk42cVdrOUdHNENva0ZxR0EzeTV5ZE8zNEhmTzM1dlRxQ1BnSDk0VEtJTnVVM0x0Z1N1aWpKR2RVYkk1M0R2TQ?oc=5)
 

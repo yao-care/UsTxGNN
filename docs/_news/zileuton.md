@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 <li>atopic eczema</li>
 <li>bronchial neoplasm (disease)</li>
 <li>Laubry-Pezzi syndrome</li>
-<li class="indication-matched">heart disease<span class="indication-tag">📰 cardiovascular disease</span></li>
+<li class="indication-matched">heart disease<span class="indication-tag">📰 heart disease</span></li>
 <li>interventricular septum aneurysm</li>
 <li>genetic syndromic Pierre Robin syndrome</li>
 </ul></li>
@@ -138,6 +138,16 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU1aeFNQ
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [MassLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
+
+---
+
+### [Women’s Health Update 2027: Cardiovascular Disease, Menopause, and Reproductive Health - San Diego - Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeG5
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZpV0ticy1GUVZZWEVZMlBYT2I2OEM2NldhN2RKV2hlSGFNMVJ3M3R5elgxMzRYc2pPOXhuU2ROU1hpdHkxMlR2dEdVYjlvUmRuaFd4M0VlLVoxeFM5d2FjMzNPbWNhaW04Z1ppRUpxSGRNZUhxLUFVS2FTR29LVW1ZMWtiZHBLcnc?oc=5)
-
----
-
-### [Weak family ties linked to higher risk of cardiovascular disease - Clinical Trials Arena](https://news.google.com/rss/articles/CBMingFBVV95cUxQVnlLOUdTajdDWlY4cWJ6SjZLQnFnNFVNS1RGcDRlTW91eHZtWlJIRXRKdENLbnNMRkN3YnpPQTBUVG8tSldPUzJhRXFiam5nM19iRnBLN3RyRS1iV1BiQ0tiLXVPZnBRaXEyX2RMY1VJRVlHQmtYSGpIYmxZWXdMNkNzTV93VnBPTC1DdEp6NmdkbWptR3lCa0hGWTFSZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMingFBVV95cUxQVnlLOUdTajdDWlY4cWJ6SjZLQnFnNFVNS1RGcDRlTW91eHZtWlJIRXRKdENLbnNMRkN3YnpPQTBUVG8tSldPUzJhRXFiam5nM19iRnBLN3RyRS1iV1BiQ0tiLXVPZnBRaXEyX2RMY1VJRVlHQmtYSGpIYmxZWXdMNkNzTV93VnBPTC1DdEp6NmdkbWptR3lCa0hGWTFSZw?oc=5)
 
 ---
 

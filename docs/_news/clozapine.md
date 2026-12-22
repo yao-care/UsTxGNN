@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
 <li>Tourette syndrome</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
-<li>schizophreniform disorder</li>
+<li class="indication-matched">schizophreniform disorder<span class="indication-tag">📰 schizophreniform disorder</span></li>
 <li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar</span></li>
 <li>major affective disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
@@ -100,6 +100,16 @@ Source: [Firstpost](https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzZWTkF
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDNUN2g0dUJMLW5JUk5pM05tNm1wWmotOThqTlZUVU1ZWXpnZFctc0pFanNfZ0NMWE5sN1QwTmhpTDRfa1lXTjBPdl9EUEZRT1ZMTFo3N0hlc3BuSlNKdHMyZjNaWGR5cTdpWkVsSlQzRUVOU093NG1RSHJUVm11V3ZFV1QwTGpzbXdVR1pOUkJNQzB30gGaAUFVX3lxTE9pTHRfbFBGblhjUEJEaXNaeGpNQjczS01CQ3hrVVRhTThjdWJxdW15bTMxLTlPdUxTekNMdWFfYXA0ekNOR1pwTV9HTnpzdDZDc2lXVGF1SnRocVAxZUZFaEUyaXlMMk1yVnZITFpBWHhGN2ZtN3JseEprZW1HdUNMWlIydXk3ZjM3ajYzSFVtVlVFb08ybDQ2TXc?oc=5)
+
+---
+
+### [The Military Medical Commission Declared a Man with Schizophreniform Disorder Unfit, but a Year Later He Was Mobilized — The Court Applied the "Fruit of the Poisonous Tree" Doctrine - Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxNQWV6LXBvMjdkam9SdWVycHFwNEdDUy02Q2xuN09XUHhFVE1VZ0ZmRE16bnRfZ0J0MWFHSUhSSTF0WTlSNURXTGo4ODVUOXBnVjdGWlZiQVhtcG5TcWREZ2wzNnlFekwyV1Z4Y0Zua0tZckx6UFFLTWNnZDNESm5CdDN5N3plLTlFaUc5LVpQMEdfV1hiSjlNSW1XMUZMQnI5RG1GWTNfMjdpdjRzdUtFWVJrSGFmT3Qya1RtY3EzMl9mVTZhNnZNQ1dIWnFlM3dHVS1Ia2E0TElrci1HRk44S2dKUmVTRGtiZlZ5M2xPdU1hVndPa0thV3MyY3M5NVJva2JsM2lGWTNVREJ1Y3VsdDRjd3FlWVBJ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizophreniform disorder</span>
+
+<span class="news-basis">Link: “schizophreniform disorder” → predicted indication “schizophreniform disorder” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMimAJBVV95cUxNQWV6LXBvMjdkam9SdWVycHFwNEdDUy02Q2xuN09XUHhFVE1VZ0ZmRE16bnRfZ0J0MWFHSUhSSTF0WTlSNURXTGo4ODVUOXBnVjdGWlZiQVhtcG5TcWREZ2wzNnlFekwyV1Z4Y0Zua0tZckx6UFFLTWNnZDNESm5CdDN5N3plLTlFaUc5LVpQMEdfV1hiSjlNSW1XMUZMQnI5RG1GWTNfMjdpdjRzdUtFWVJrSGFmT3Qya1RtY3EzMl9mVTZhNnZNQ1dIWnFlM3dHVS1Ia2E0TElrci1HRk44S2dKUmVTRGtiZlZ5M2xPdU1hVndPa0thV3MyY3M5NVJva2JsM2lGWTNVREJ1Y3VsdDRjd3FlWVBJ?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
----
-
-### [A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
 
 ---
 

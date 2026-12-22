@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Carfilzomib News
@@ -38,6 +38,36 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 </div>
 
 ## Related News (50)
+
+### [FDA Grants Priority Review to mRNA-Based Melanoma Therapy - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNalA4OVZTYnFwR095dlNtbHpqRWdGRjBfY2VRLUxFVU9yVFdYMnFvQXh6cWx5V0hvRXd1UDY2aHBzQkNOZ2JwNXkzZVFJVlY5WWE1a19EdEF3S3l4VEtqREJvM1JJaXdYR0Z6V2RPUjBQNDVKX0piTkRiRlI4Mk42SFZ4SnpCY1plbkFUTXdnRG5BNkcyOEZseVJlSQ?oc=5)
+
+---
+
+### [Elranatamab Improves Progression-Free Survival in Multiple Myeloma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZOWVKQ1BwYmgtRUZGUUhKWWZ2NnAtekQ2dEI1MXUxdmwtSm0yOVoycGl0a0E4dzFUQnY0MWthTVFCdFhZSjEySHk4MVRKSHQyQmVvN3FwZFUwelB0N0MzQWg3TjlTSG5EMkJzbmRJTHNIcXF3MUtvYlVnOUd3OWNfNWhvZ3hSR1hWQkFvcElSRUhhSUpfODQ0ZHE0REIyTkVhREw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZOWVKQ1BwYmgtRUZGUUhKWWZ2NnAtekQ2dEI1MXUxdmwtSm0yOVoycGl0a0E4dzFUQnY0MWthTVFCdFhZSjEySHk4MVRKSHQyQmVvN3FwZFUwelB0N0MzQWg3TjlTSG5EMkJzbmRJTHNIcXF3MUtvYlVnOUd3OWNfNWhvZ3hSR1hWQkFvcElSRUhhSUpfODQ0ZHE0REIyTkVhREw?oc=5)
+
+---
+
+### [ASH 2026 Multiple Myeloma Highlights: Bispecifics, CAR T, and Early Intervention](https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5) · [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlDdl9EeHdtWVZ1bVFmc044dEhGN3VHcm5oYWFqMFFIOXQteEdoVHJxMU9XZ0dqRHFDNk9JZkg2b2tYdmZsdTl1MmY0UDR6SV9WdnlSNkpUUkJPMXhiQ3FLdUc1M0ZPQkFCeXZxNEx1dHotOTFqeU1PYkRJVmYwcVpTZS16eWtRNzc1cXhSOUpXNVhBNFNlOUNORWx2Y2hPcWdWSW1VVXM?oc=5)
+
+---
 
 ### [4 signs a mole could be melanoma — and when to see a doctor - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxObkxLU0JxWkhVLVR1a0QxNjlnenJtTUU0eHJFbGszQVpwaFJoNWpJN1dZNWs5dzViU3cxZkFubG5adTRxWkNoc0lMMWE1RTRTMFhxWnBhSzdlTUZNNTR5U3JZLVBoZVJUbUpfWU0taWNncXRSWWkxN2h5R3hOMDZOejExRGc1NndHRlJ1XzBJMkRmdzNTalBRS1J6LW0wajA?oc=5)
 
@@ -99,6 +129,36 @@ Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMingFBVV95cU
 
 ---
 
+### [Breaking Down mRNA-2808 in Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRW9KYXpFZHR1OVU0LWM5T3V4TV9Xell6UmtVNUJJbDhHUnNvQzNZMktqQ0hRLWpHYWpOTG1uNUlXZGlmekp1M3N6bXg4WG1aaXJfSE1hYWNrQV9NSG1DVEVPVWFUYVRsYVZvUjU3T3lVR2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRW9KYXpFZHR1OVU0LWM5T3V4TV9Xell6UmtVNUJJbDhHUnNvQzNZMktqQ0hRLWpHYWpOTG1uNUlXZGlmekp1M3N6bXg4WG1aaXJfSE1hYWNrQV9NSG1DVEVPVWFUYVRsYVZvUjU3T3lVR2c?oc=5)
+
+---
+
+### [Multiple Myeloma: Improved Prognosis With the Latest Treatments - Memorial Sloan Kettering Cancer Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdG9MbGhQYlhFZ1Q1VGhtUE5Sc2YyaEtZREJ2YzdIWG4yS2pHcEN4M1kta1FUd2lPTUhCeUVueUZrM083YXNvQ0w3ZFN5bU1OQ3JOM19JbWlfMndEa0lhNERhNXhjTHk0LXB2WFJKSHpQUEV3MjJLM2xfWG5CMlNBTTBYUUlJNVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Memorial Sloan Kettering Cancer Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdG9MbGhQYlhFZ1Q1VGhtUE5Sc2YyaEtZREJ2YzdIWG4yS2pHcEN4M1kta1FUd2lPTUhCeUVueUZrM083YXNvQ0w3ZFN5bU1OQ3JOM19JbWlfMndEa0lhNERhNXhjTHk0LXB2WFJKSHpQUEV3MjJLM2xfWG5CMlNBTTBYUUlJNVE?oc=5)
+
+---
+
+### [Vincent Rajkumar: Major Takeaways and Practice Informing Updates in Myeloma From ASH 2026](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMGlIOTFoQ3Z6V0hFd2g1a1pGczY2eF9TN3hfY0g3NGlsXy1Eb1JBZ1A1dGMzTXhwNkhhZzh5WS1Wb2dfR0FjYTJQQll2MFFxSHA3a28zSFF2X25YOFVEQ0xn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMGlIOTFoQ3Z6V0hFd2g1a1pGczY2eF9TN3hfY0g3NGlsXy1Eb1JBZ1A1dGMzTXhwNkhhZzh5WS1Wb2dfR0FjYTJQQll2MFFxSHA3a28zSFF2X25YOFVEQ0xn?oc=5)
+
+---
+
 ### [Predicting Recurrence Risk After Treatment in Stage III Melanoma: The NeoRisk Model - The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTFNbWp4X0l6VENLeXB3Y3RiWW9fQUdYY0F0dzZlbDRmQ2FWY3drbEg2U0s2R2tMWnhFbEZkdjBHQy0ySW9waWpkTXFxa28yeTVhNzFDX1RyU3ktRUdqTkpHWlJjSjFJMTM5dGE2b1pZSjFCMUxtdzVSUE5QZlUzRmdVMUNHMnduRzlnZndJMExVNjdhaHFDSmQ2SENkRFdCa3EtSktRNXJuODJHdGVBU04xdDdYWjU2SzlnaEtpOHFwdHloSUNUSnZB?oc=5)
 
 2026-12-17 <span class="news-indication-tag">melanoma</span>
@@ -109,6 +169,26 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTF
 
 ---
 
+### [Elranatamab Bests Once-Standard Therapy in Relapsed or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFNzUFh3eWxqeU0xX2RNelZlcGQ4SnItSGs5SmEwYXB2cU5IOTM2aWFUWVd3WVhFX1NYblFCTFV2dXVNS3VhT2RnU0ZzQzcyVU53ZXY1d0V4cnhRb0UzTU80ZHVrbWdhQjdMc3pRMVpPc1JLMjFfUmU1TS1WTHIxbHhyYW1jM3Q4b1hXQW1uNHdLRmpkNndRR25sOEZSeWhTU0hn?oc=5)
+
+---
+
+### [Beyond Watch and Wait: Personalizing Treatment for Smoldering Myeloma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5)
+
+2026-12-16 <span class="news-indication-tag">myeloma</span> <span class="news-indication-tag">smoldering myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5)
+
+---
+
 ### [Low-Dose DOACs Improve VTE Prevention Vs Aspirin in Multiple Myeloma Group](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
 
 2026-12-16 <span class="news-indication-tag">multiple myeloma</span>
@@ -116,6 +196,16 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTF
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
+
+---
+
+### [Precision medicine reshapes early treatment strategies for smoldering multiple myeloma](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">smoldering multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5)
 
 ---
 
@@ -446,96 +536,6 @@ Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTd
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vMzJBYVIwd08wbHJlRjNXT2pQQ0RlZ2FWLUE5YnBGRnlBc3NJcWZJQnhNTDNqS1dkS1ZRMk92cDVVU0lUNndqVVhfZWh1Qzhnck42c3FWNjU4VEpVS3NZ?oc=5)
-
----
-
-### [FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
-
-2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teVZkTVhiaHFCZEN6UGlkXzRDOGs2LW9sME9Zb1NnWjMyNkNMdFo4U185SEVSTVFPMk56SnNhbDc0LUlwTlBrZGx2NG9hZk5BQzhhZnBNc0p1eDh4azlR?oc=5)
-
----
-
-### [A man's routine eye exam revealed a rare disease. Doctors can't explain how he has perfect vision years later. - CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE55Q2xNc2tDbUlNVFZXTjc5OHVtWThPY3VJMDB2Q0djQW14aEQ5bDBUZGwycGYzaWZxX2prRnlvM0RpSmo1Tko1YXFQQmt2WG9kSkFfY1VwLU5PQ0lxOWVCTjB5M2Q4Mi10MW5fTUVJWTdnZmR4bXFTNjFKcw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE55Q2xNc2tDbUlNVFZXTjc5OHVtWThPY3VJMDB2Q0djQW14aEQ5bDBUZGwycGYzaWZxX2prRnlvM0RpSmo1Tko1YXFQQmt2WG9kSkFfY1VwLU5PQ0lxOWVCTjB5M2Q4Mi10MW5fTUVJWTdnZmR4bXFTNjFKcw?oc=5)
-
----
-
-### [Model Finds Two CAR-T Myeloma Therapies Not Cost-Effective in Colombia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQldFMllqR3o2QTQzUG1pM3FjOVJ6aFhOekxFVFVwN3JVN05iUk83M0tvVWI0OGpRZ2VTd0lsemJ2QlJUZy1JOTZSTFBic01fT0tyQlJhX0duc2g3NHp1dUswSUVRanFJU09sY1lfd3VUako2ZzNVbDkzb2pDRjFNN2VOaURtVEZDZXNPWDZwTDJoRHNCRlRaM3JIQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQldFMllqR3o2QTQzUG1pM3FjOVJ6aFhOekxFVFVwN3JVN05iUk83M0tvVWI0OGpRZ2VTd0lsemJ2QlJUZy1JOTZSTFBic01fT0tyQlJhX0duc2g3NHp1dUswSUVRanFJU09sY1lfd3VUako2ZzNVbDkzb2pDRjFNN2VOaURtVEZDZXNPWDZwTDJoRHNCRlRaM3JIQQ?oc=5)
-
----
-
-### [Dr Berdeja on Phase 3 SUCCESSOR-2 Data for Mezigdomide Plus Kd in R/R Myeloma](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVo0bnhkamlqM1h0SUtkb2pGWU4tYkRFb1RoM0ZFZlg5ajh4TmNXZHBFVXVUbHpweVAzSVNHZFI4NkJQVTJ6R1hPbXhoWGpSZnA4MEs3dGk0SWlCSXhBR2pDMUROZHJTSFFteF83RTQ0emE4Z0I4Y1I4cTlIU0xVZ2kxYThWekVZZ3RuM2JHQU1XYWtOcW55YnZQNVNZcWxGRVdPeElFZW0yUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVo0bnhkamlqM1h0SUtkb2pGWU4tYkRFb1RoM0ZFZlg5ajh4TmNXZHBFVXVUbHpweVAzSVNHZFI4NkJQVTJ6R1hPbXhoWGpSZnA4MEs3dGk0SWlCSXhBR2pDMUROZHJTSFFteF83RTQ0emE4Z0I4Y1I4cTlIU0xVZ2kxYThWekVZZ3RuM2JHQU1XYWtOcW55YnZQNVNZcWxGRVdPeElFZW0yUQ?oc=5)
-
----
-
-### [Sequencing BCMA-Directed CAR T-Cell Therapy and Bispecific Antibodies in Multiple Myeloma](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHdUb2pId2NwMTVxLWxad05aaHZ4bVVYaU15ZFpDMDdoMVpNRXpJbkxSN3RvZ1JJVEFyUVFYTXFHX3RucE5nV1NIdEppT1d6MWF4ZFMzNWhrVVMtU0dYRUVzbklVZ3JXbmtMYUhfaVZ3UDI2Y0trVmtldWQ5VjBmYTd4ZGRRMU1tcXFoU1h1NktyVGdXcmVWMm9fTWgyaGhWZTJZSGtpLU9tZlFWMnRDSVNKY01JRU15N2lpcw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHdUb2pId2NwMTVxLWxad05aaHZ4bVVYaU15ZFpDMDdoMVpNRXpJbkxSN3RvZ1JJVEFyUVFYTXFHX3RucE5nV1NIdEppT1d6MWF4ZFMzNWhrVVMtU0dYRUVzbklVZ3JXbmtMYUhfaVZ3UDI2Y0trVmtldWQ5VjBmYTd4ZGRRMU1tcXFoU1h1NktyVGdXcmVWMm9fTWgyaGhWZTJZSGtpLU9tZlFWMnRDSVNKY01JRU15N2lpcw?oc=5) · [OncLive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdHdyOUJCZ09iRjVaOGF6YVA5Tmh4OExETXU1NXJibEpHeDFySjRoYkxwaHhKYlBLREFFRW1VME1MNGlGWW10TGl0Qkk0VUQwa0dGR0R1YjZ3M0wzbTJ3TjFQTVJ6QW1udy00X0JyODNVSmV4OWwwQ296aHF0TzIzYnNmZnB4Q3dDTURUYWVIOVhXYnAzOHE3bmh3SEhOdGxDQ2xWNmx4MXE2dG9kTnhYQThWbE96R1JXMkNTdDRsVkQ?oc=5)
-
----
-
-### [Inflammatory Polyarthritis Evolving Into Secondary Haemophagocytic Lymphohistiocytosis in a Patient With Multiple Myeloma in Remission: A Case of Prolonged Diagnostic Uncertainty](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdEJ3S0d2QjdjMzdlR29uN0pTTjRWN0dZZUdOdHc4bmFiQTBFczlSY1J6MnlTWkxXVUVDT3FfUW5IVk9YdmJJNkFleDB2TTJ6czJTeDhBdHgyeUQtNmFGeFpNY2NVU1V4cDBQNXNJV01MbTBTeTB4c0c0M25HQzQzaGRiVk9oTkJlYVZwbXBIVzZnTnpFMndIRVc5THFwM3B4cWs1QmJPeTFldGZaV1NtdUEwNkVKUnN1a3ZMalRtYWwwSlozT01vTW1FVHI3bG9vRHB0WnNjTS1GSHd4NHh6NjZNUC1CV3E2UWJzdFJHUGRRRHhhZW9IUXZiT0FQTUdkT3FnRVoya1U5M09SN0JfLVJvd0ZDUWpNdEt5WUd0S1JycElsdEg2UWhBWDYtYVUtZDFydXZlZ2hZS0RyamhxYi1Md0hFY3hadzByY3hFUmlMTTBEQkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdEJ3S0d2QjdjMzdlR29uN0pTTjRWN0dZZUdOdHc4bmFiQTBFczlSY1J6MnlTWkxXVUVDT3FfUW5IVk9YdmJJNkFleDB2TTJ6czJTeDhBdHgyeUQtNmFGeFpNY2NVU1V4cDBQNXNJV01MbTBTeTB4c0c0M25HQzQzaGRiVk9oTkJlYVZwbXBIVzZnTnpFMndIRVc5THFwM3B4cWs1QmJPeTFldGZaV1NtdUEwNkVKUnN1a3ZMalRtYWwwSlozT01vTW1FVHI3bG9vRHB0WnNjTS1GSHd4NHh6NjZNUC1CV3E2UWJzdFJHUGRRRHhhZW9IUXZiT0FQTUdkT3FnRVoya1U5M09SN0JfLVJvd0ZDUWpNdEt5WUd0S1JycElsdEg2UWhBWDYtYVUtZDFydXZlZ2hZS0RyamhxYi1Md0hFY3hadzByY3hFUmlMTTBEQkE?oc=5)
-
----
-
-### [Vincent Rajkumar: AQUILA Trial Shows Overall Survival Advantage With Daratumumab in Smoldering Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE45bUpxeE16MVNKeVJrYzZyRzlyak9VTWIwcnoxcFJKUEtSbTRRWnluRklBb1V0ek9SMmRvZTRvQ0R5TlZ6LUdVVXY1aVhVdXVsMHdnWDM3S2F5bllkcmUxVjZQZlRoRVJMVjJmcC1UZDdwMDg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">myeloma</span> <span class="news-indication-tag">smoldering myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE45bUpxeE16MVNKeVJrYzZyRzlyak9VTWIwcnoxcFJKUEtSbTRRWnluRklBb1V0ek9SMmRvZTRvQ0R5TlZ6LUdVVXY1aVhVdXVsMHdnWDM3S2F5bllkcmUxVjZQZlRoRVJMVjJmcC1UZDdwMDg?oc=5)
-
----
-
-### [Weighing CELMoDs as an Alternative Holding Therapy Option Before CAR T in Myeloma](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5mSjBTVEw1dGptT1dfbG1ZSFVOMUVuTUMtWUp1YkZjOG1WQ2cwczhQa0NiNTFkclFGejVWQS1SQ1BOWVhTV2JobWIzMmxzSXYwVkpLclgzYWY2TklQNmFzQ1NZSHM5UmpHM3dKcjR4b0FIR2FqV0RQblNlbXBka2hacmw1djdORUdPdm40UlljaFhHTmF3Mm9FUGFIb2U2M0g0SnhBbkV4N00tWXplNm1ic2tSblU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5mSjBTVEw1dGptT1dfbG1ZSFVOMUVuTUMtWUp1YkZjOG1WQ2cwczhQa0NiNTFkclFGejVWQS1SQ1BOWVhTV2JobWIzMmxzSXYwVkpLclgzYWY2TklQNmFzQ1NZSHM5UmpHM3dKcjR4b0FIR2FqV0RQblNlbXBka2hacmw1djdORUdPdm40UlljaFhHTmF3Mm9FUGFIb2U2M0g0SnhBbkV4N00tWXplNm1ic2tSblU?oc=5)
-
----
-
-### [OncLive Weekly News Quiz (12/4/2026): Did You Miss Crucial CNS Lymphoma, Endometrial, Uveal Melanoma, and Lung Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
 
 ---
 

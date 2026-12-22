@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Flurbiprofen</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
+
+---
+
+### [Does your kid have a sore throat? New dashboard tracks respiratory illnesses among Atlanta-area children - Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOHMyY2JtQm1LMW02ZjBhTHIxQzRva2tEX2h1aTA4WEQ1Zks0V3ZpTmNHOW5vaGRGc2Uyd2VLUmlKSVBSVmhaalhOZkhuWlNaUkZPeHltNWdTOEdRNER5Q1dNemhUNUwwcG9ETFR1VTdNOHRfZUxfTzZpMlkzWVhUeVFKNlFsQ2hEd2lvaFlTeDZweldLWHo5ZzUwRnBxcUMzT3ZrRUlyWXJxNS1vSF96UVFpSTF3eWUzMnI5Y2pHdG9iU0lWbTBHNTc5YVpKMF9faFpqalVLcF84ZXJoR2ZV0gHzAUFVX3lxTE5PSFpvWTUtb2xLSTZkdmx5Yk9NZ3B3bXJta1l1b3h3anh0SkJxbjdwUFhHS1NZWnI1NDl3eEZtNXRzSHVPcTdzR0FZcHNsT1k4bUlfeE00YWJOWFk4SkVZOEhaRnBwSHd5ZENIeDdxbjlMM0JfNUt4Sm0ycWVnUlkxaTMzam9NdlZVbG83bUQ4TmYwZk1PQ3lEcnp4cldWT2x3Q1BCX0p4R2NWNUdyQlZhZU1nLXB2eG1aLVp3TnFUeUkwZFFQSjVOcklqRVpJdnhBSzlBY2xDOWEtaXVaV245WU1JX1EyTjhDa3dmSERpUjlCaw?oc=5)
+
+---
 
 ### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 
@@ -47,6 +67,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
+### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
 
 ---
 

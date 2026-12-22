@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Serotonin?">
-<strong>Serotonin</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Serotonin</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Serotonin with the latest he
 <p><a href="{{ '/drugs/serotonin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Why Nervousness Around Advance Booking Of King Is Unfounded: A Shah Rukh Khan Box Office Tsunami Is Coming](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
 
@@ -50,16 +50,6 @@ This page combines the AI-predicted indications for Serotonin with the latest he
 <span class="news-basis">Link: “nervousness” → predicted indication “anxiety disorder” (L5), predicted indication “anxiety” (L5)</span>
 
 Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BRkVHUGRNWEFQdF92Q0JoZFhXRVg1SmxXRjRoYUNEMDhIQUhrSU92bzBWR05ZUmpiZ1p3?oc=5)
-
----
-
-### [Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcjZ5bUo3b0JQREFPRFdfeGZ2akhaZFpNcjZlUXVBbzFOWEY3eG5uN0lvYXhYRC1qckVkUHd0b3JQUk9OR3BKWHdmbEFVcVEySUlTYTFNMklHSFJqTGhfdS1ZcHNwWGlUcEI3Z2R1MUFXSG5Mb0xYcjZOdFVQaHN4Wi1BcGplTjhBc3FRN2ZtWElXQQ?oc=5)
 
 ---
 

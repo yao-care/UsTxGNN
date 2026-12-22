@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 31 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 33 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (31)
+## Related News (33)
 
 ### [Holiday heart attack risks: What to watch for and when to call 911 - WTOP News](https://news.google.com/rss/articles/CBMingFBVV95cUxPYU8tOXdZaVhkdTVIQmw5M0E2dnlOd053NUt2eWV0eDZXMl9kOUpIWEFyT0l4SVc5cHVya01na0tHanRnY2NKOC1xX0lrZDYxMU9CX3puaU4tRndOYTVUbWo2dDZ4UnZIOENNZFlyeFMwQUVJUHV2OTBaSThGZzNEUHh2MDVKdDR4S3V0VG0tcklIdjdiQWMxUk0xdlM1UQ?oc=5)
 
 2026-12-22
 
 Source: [WTOP News](https://news.google.com/rss/articles/CBMingFBVV95cUxPYU8tOXdZaVhkdTVIQmw5M0E2dnlOd053NUt2eWV0eDZXMl9kOUpIWEFyT0l4SVc5cHVya01na0tHanRnY2NKOC1xX0lrZDYxMU9CX3puaU4tRndOYTVUbWo2dDZ4UnZIOENNZFlyeFMwQUVJUHV2OTBaSThGZzNEUHh2MDVKdDR4S3V0VG0tcklIdjdiQWMxUk0xdlM1UQ?oc=5)
+
+---
+
+### [Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+2026-12-19
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
 
 ---
 
@@ -61,6 +69,14 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGR
 2026-12-17
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
+
+---
+
+### [Intravascular Imaging in Acute Coronary Syndrome: An Evidence-Based Guiding Strategy - American Heart Association Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOFZXSUNIZk5uMjFmcVlPcmh2bHVCU0hxY2oyWWViTEZRWTAxNFVxRnlaRXh4TXBoRWxWbGV5X0dGeTA1ZmZYQlZYeklyQlZVbExPNUFwQzRiYUJoQ3BqREp2SXY5NVpTekJHOFRLZ1BYaXVIS0hB?oc=5)
+
+2026-12-16
+
+Source: [American Heart Association Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOFZXSUNIZk5uMjFmcVlPcmh2bHVCU0hxY2oyWWViTEZRWTAxNFVxRnlaRXh4TXBoRWxWbGV5X0dGeTA1ZmZYQlZYeklyQlZVbExPNUFwQzRiYUJoQ3BqREp2SXY5NVpTekJHOFRLZ1BYaXVIS0hB?oc=5)
 
 ---
 

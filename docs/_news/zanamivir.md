@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Seasonal flu: Ministry of Health urges vaccination and prevention - Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY0T3NWRGMzeUZNZ3M4bnI2dWhYRDZBcVZ3czA5NlVqaUhQUmNicUVSV3NVcWc0c2VUQlJOcHJKUGl4d1gzWWxLckxxX1JsSVl3VTh0MUJWcklCZ2dhRG5xVWduOEZ1Wnp0ams0Z1VGOUlwTnpXY05QRWRRa1Z4WFFKLTRES2lERHpka0NJZHZHYXZsdmRsTkRtMjlxY041ZTYyclIwMV9vVUHSAbMBQVVfeXFMTXhfUU1teDU5d1pZQ3VYX2cyeW5rN3laWDk4bmxHaXBqblVKYlFkXzU4dU9NTnJzWW0ybzBlUWdxNm9jMWc0Q0UzMU9xenZtYTlyMGw2clBFODBtZ0w5QmZuVlhZZm4yZ1ByTGxWRTRxMGM3bDF6UUZzT2dkcVZ1ZnVzQjRwNmtPdHc5NmFLdHJqVzJoalUtaGUtVDBQcjlJZzNGS2RPYlhOaUlEUU1uVVdjM1U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">seasonal flu</span>
+
+<span class="news-basis">Link: “seasonal flu” → original (approved) indication</span>
+
+Source: [Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY0T3NWRGMzeUZNZ3M4bnI2dWhYRDZBcVZ3czA5NlVqaUhQUmNicUVSV3NVcWc0c2VUQlJOcHJKUGl4d1gzWWxLckxxX1JsSVl3VTh0MUJWcklCZ2dhRG5xVWduOEZ1Wnp0ams0Z1VGOUlwTnpXY05QRWRRa1Z4WFFKLTRES2lERHpka0NJZHZHYXZsdmRsTkRtMjlxY041ZTYyclIwMV9vVUHSAbMBQVVfeXFMTXhfUU1teDU5d1pZQ3VYX2cyeW5rN3laWDk4bmxHaXBqblVKYlFkXzU4dU9NTnJzWW0ybzBlUWdxNm9jMWc0Q0UzMU9xenZtYTlyMGw2clBFODBtZ0w5QmZuVlhZZm4yZ1ByTGxWRTRxMGM3bDF6UUZzT2dkcVZ1ZnVzQjRwNmtPdHc5NmFLdHJqVzJoalUtaGUtVDBQcjlJZzNGS2RPYlhOaUlEUU1uVVdjM1U?oc=5)
+
+---
+
+### [Influenza on the Rise in Southwestern Nebraska - North Platte Post](https://news.google.com/rss/articles/CBMiekFVX3lxTE93a2I4SDVRYktpX192aVRHRm9oU29sLWY2ZjB3MThLbWlMRkw1UFc5eVVvWnpOTjA0emRMSTE0RWstcG9pd0tKc1Nuc1JPNklSa2gzV2RUZzdjbEhpZGFIRi1kTlpTVW8zQkx3N25pR2Y2V0VaTzVYbDF3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [North Platte Post](https://news.google.com/rss/articles/CBMiekFVX3lxTE93a2I4SDVRYktpX192aVRHRm9oU29sLWY2ZjB3MThLbWlMRkw1UFc5eVVvWnpOTjA0emRMSTE0RWstcG9pd0tKc1Nuc1JPNklSa2gzV2RUZzdjbEhpZGFIRi1kTlpTVW8zQkx3N25pR2Y2V0VaTzVYbDF3?oc=5)
+
+---
 
 ### [Tamiflu: Even worse than we thought?](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wWmJmQVUtdkRVX2lIVkQxaktqbnd3NVN3MmJJOWdUSDdYWXoydUluU2NjYUI1SEFETmloTEp4MzhPZWh6cTlkekpIYnNNR0w4MGYzYW5VRVNYVUJMRU1Oa2piTUNhQ0lR0gFuQVVfeXFMTVUzOHhsM3RZY1QtOUt2dFZzWGN6U1pSNjl5Rk5qUE9nSzR1cFJUNExsWjJpUW5ncVZialRLSGJTb2NZVE5qYnR2UTFXZVhRakcwWjY4dnRkaW1ycHhzaXlXbmtkTXo1a0l6MV9wNlE?oc=5)
 

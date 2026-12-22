@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Metreleptin?">
-<strong>Metreleptin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Metreleptin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Metreleptin with the latest 
 <p><a href="{{ '/drugs/metreleptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [UK Registry Finds Vestibular Schwannoma Incidence Peaked in 2016](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2dpU1JXd3U4T3VSU3dkd0h1cm82dEdwRi1EQ1pib0V5VlN3Y0NJenNyeFFwNEgteDdoWXlLX1VuX2ZOX3FMVVZ5a3dCeG4zeVpUNVFMcG9BeFdnRkpxZ2F6VTB3Tm83ZTdUdTJTeXpBT2lBZDdiekVESW11RjJHX3dQWXpYWUhSN0VsZmM1ZnVpWjQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “schwannoma” → predicted indication “peripheral nerve schwannoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2dpU1JXd3U4T3VSU3dkd0h1cm82dEdwRi1EQ1pib0V5VlN3Y0NJenNyeFFwNEgteDdoWXlLX1VuX2ZOX3FMVVZ5a3dCeG4zeVpUNVFMcG9BeFdnRkpxZ2F6VTB3Tm83ZTdUdTJTeXpBT2lBZDdiekVESW11RjJHX3dQWXpYWUhSN0VsZmM1ZnVpWjQ?oc=5)
+
+---
+
+### [Yale Researchers Develop AI Method to Track Vestibular Schwannoma Volume on MRI - Applied Radiology](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVBtZW9Ka05UQVk4ZTRfV1pPVEd5X2hWXzdSMkcyMjZ6U0JjZjFlWkJqUnJRRDVfT1g1bThxbkRyR0s0NXJjVFVqMjljSG1VcUlPNUZCdEVLOFpycVRyRGoteHA0Rjc2NVNKeGNscEd1bnlTbE11VU1YLUlLSUJHdk9YVkVQanRsNmRITkdER3pmdnVRTks4Q1ZxNEc2OXIzTlVTRlI4czBVY0YxQ3FSOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “schwannoma” → predicted indication “peripheral nerve schwannoma” (L5)</span>
+
+Source: [Applied Radiology](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVBtZW9Ka05UQVk4ZTRfV1pPVEd5X2hWXzdSMkcyMjZ6U0JjZjFlWkJqUnJRRDVfT1g1bThxbkRyR0s0NXJjVFVqMjljSG1VcUlPNUZCdEVLOFpycVRyRGoteHA0Rjc2NVNKeGNscEd1bnlTbE11VU1YLUlLSUJHdk9YVkVQanRsNmRITkdER3pmdnVRTks4Q1ZxNEc2OXIzTlVTRlI4czBVY0YxQ3FSOA?oc=5)
+
+---
+
+### [Case report details rare schwannoma mimicking an aggressive soft tissue tumor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3g1UGw2NWhub1BUNnhWTXVmMFRaRkxmb2JyVVBfcW5EV1lydy1UVlQxWlM3VmxGZGxFRDEwS2tCZUNuWDNnUS1WVWRDaHVZSlQzOEpOazluTXFxT05XMFowOXl3TjNPazFwTE02YU1WVEx2bGRNVVJNQ0NKMUN0TXBYQXZRdllyaDU5TU5idEVacDJuQk9HZk5TWnp0Ti1TeU5iWUFVRmV6cmh3cnZCTzJJR0x6bUFzUzVITldySzVlUWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “schwannoma” → predicted indication “peripheral nerve schwannoma” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb3g1UGw2NWhub1BUNnhWTXVmMFRaRkxmb2JyVVBfcW5EV1lydy1UVlQxWlM3VmxGZGxFRDEwS2tCZUNuWDNnUS1WVWRDaHVZSlQzOEpOazluTXFxT05XMFowOXl3TjNPazFwTE02YU1WVEx2bGRNVVJNQ0NKMUN0TXBYQXZRdllyaDU5TU5idEVacDJuQk9HZk5TWnp0Ti1TeU5iWUFVRmV6cmh3cnZCTzJJR0x6bUFzUzVITldySzVlUWM?oc=5)
+
+---
+
+### [Large deep intramuscular epithelioid schwannoma with peritheliomatous architecture: A rare encounter](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKZVhXdjFUbzg0UkZzX1JLX0YwTTdMQWVVb0tIcm11emxxWjI1ZzdvcGpmT3F2eWQ5X1dRQXhwU2ZQNE4zcXdia3JaZ0pwcm45NTJ5Q3phVFA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “schwannoma” → predicted indication “peripheral nerve schwannoma” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKZVhXdjFUbzg0UkZzX1JLX0YwTTdMQWVVb0tIcm11emxxWjI1ZzdvcGpmT3F2eWQ5X1dRQXhwU2ZQNE4zcXdia3JaZ0pwcm45NTJ5Q3phVFA?oc=5)
+
+---
 
 ### [Stage, Age, Germline Status Predict Localized Rhabdoid Tumor Survival - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
 

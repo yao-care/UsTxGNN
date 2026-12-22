@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oritavancin. 3 predicted indications."
 permalink: /news/oritavancin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Oritavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Oritavancin?">
-<strong>Oritavancin</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
+<strong>Oritavancin</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Oritavancin with the latest 
 <p><a href="{{ '/drugs/oritavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [AstraZeneca’s Saphnelo succeeds in lupus skin disease trial; volrustomig dropped](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFpBVGsxbEEtdFpMTklsd3VtM1VsLVhyN2pab1N5blVzSVNwOHRTd3hUTGdNTXdEbTVmNWFIcDdNSXhkS2liZHlrQ09tWGdaODBaWEpnOC0wWWNsc3I0ZjFCX1hjNHplUVN1WUVwUEVLZzVCaFdXU01FWVJsY3JuRV94RkE1VDZ1UWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lupus</span> <span class="news-indication-tag">skin disease</span>
+
+<span class="news-basis">Link: “skin disease” → original (approved) indication</span>
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFpBVGsxbEEtdFpMTklsd3VtM1VsLVhyN2pab1N5blVzSVNwOHRTd3hUTGdNTXdEbTVmNWFIcDdNSXhkS2liZHlrQ09tWGdaODBaWEpnOC0wWWNsc3I0ZjFCX1hjNHplUVN1WUVwUEVLZzVCaFdXU01FWVJsY3JuRV94RkE1VDZ1UWc?oc=5)
+
+---
 
 ### [Skin disease - Causes, Symptoms, Treatment](https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFdGbnpHRGRlTjhVaVBTSk9haWx3N0Q5T1Fodmd1d1JLajRXSzRoUUpsYVVLcVdDZHI4dHpsdWxNVlFwRjdPQ0Y2OU9PUVRQaUtRNzRBMl9IR24tSDZndzBwanRLR1gwVVJJQkhYUER4QUNfVl8ybm1NdEdlYUZNRUlaR1Nmdw?oc=5)
 

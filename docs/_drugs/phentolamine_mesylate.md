@@ -50,6 +50,7 @@ Phentolamine mesylate is a non-selective alpha-adrenergic antagonist that causes
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 4 of 5) |
+| Number of FDA Applications | 5 (active: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

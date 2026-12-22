@@ -50,6 +50,7 @@ Chloramphenicol sodium succinate is an injectable antibacterial. The TxGNN model
 | TxGNN Prediction Score | 0.9965 |
 | Evidence Level | L5 |
 | US Market Status | Not marketed (licenses canceled: 5 of 5) |
+| Number of FDA Applications | 5 (active: 0) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

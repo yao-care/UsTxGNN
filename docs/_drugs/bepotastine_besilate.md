@@ -42,6 +42,7 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 |------|------|
 | Original Indication | Not recorded in the local data |
 | US Market Status | Marketed (active FDA-approved applications: 4 of 5) |
+| Number of FDA Applications | 5 (active: 4) |
 
 ## US Market Information
 

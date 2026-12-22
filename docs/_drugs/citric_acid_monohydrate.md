@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant for **stomach disease**, but **no cl
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 5 of 8; OTC monograph / unapproved listings: 153) |
+| Number of FDA Applications | 8 (active: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

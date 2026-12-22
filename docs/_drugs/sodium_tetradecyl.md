@@ -52,6 +52,7 @@ and the data compiled for this report include **no registered clinical trials** 
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L1 |
 | US Market Status | Not marketed (no license on record) |
+| Number of FDA Applications | 0 |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

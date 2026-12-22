@@ -42,6 +42,7 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 |------|------|
 | Original Indication | Not recorded in the local data |
 | US Market Status | Not marketed (no license on record) |
+| Number of FDA Applications | 0 |
 
 ## Disclaimer
 

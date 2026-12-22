@@ -50,6 +50,7 @@ Rasagiline mesylate is an oral tablet marketed in the United States. The TxGNN m
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 11 of 13) |
+| Number of FDA Applications | 13 (active: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

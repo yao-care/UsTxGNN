@@ -51,6 +51,7 @@ The TxGNN model predicts it may be effective for **psychogenic movement disorder
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 11 of 22) |
+| Number of FDA Applications | 22 (active: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

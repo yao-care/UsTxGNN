@@ -52,6 +52,7 @@ Vecuronium bromide is a non-depolarizing neuromuscular blocking agent given by i
 | TxGNN Prediction Score | 0.9934 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 9 of 13) |
+| Number of FDA Applications | 13 (active: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

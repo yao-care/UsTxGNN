@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **malignant hypertensive renal di
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 20 of 31) |
+| Number of FDA Applications | 31 (active: 20) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

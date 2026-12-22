@@ -50,6 +50,7 @@ Salmeterol xinafoate is a long-acting β2-adrenergic agonist (inhaled bronchodil
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 9 of 10) |
+| Number of FDA Applications | 10 (active: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

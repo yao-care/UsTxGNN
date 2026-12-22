@@ -50,6 +50,7 @@ Valbenazine tosylate is an oral VMAT2 inhibitor that reduces presynaptic dopamin
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 3 of 4) |
+| Number of FDA Applications | 4 (active: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

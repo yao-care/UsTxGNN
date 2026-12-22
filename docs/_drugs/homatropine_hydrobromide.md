@@ -50,6 +50,7 @@ Homatropine hydrobromide is an antimuscarinic (anticholinergic) drug. The TxGNN 
 | TxGNN Prediction Score | 0.9989 |
 | Evidence Level | L5 |
 | US Market Status | Not marketed (no license on record) |
+| Number of FDA Applications | 0 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

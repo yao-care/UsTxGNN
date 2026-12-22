@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **proximal 16p11.2 microdeletion 
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 6 of 96) |
+| Number of FDA Applications | 96 (active: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

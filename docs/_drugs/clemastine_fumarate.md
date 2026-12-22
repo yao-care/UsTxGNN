@@ -50,6 +50,7 @@ Clemastine fumarate is a first-generation H1-antihistamine with anticholinergic 
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 3 of 15) |
+| Number of FDA Applications | 15 (active: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

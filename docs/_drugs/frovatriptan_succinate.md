@@ -52,6 +52,7 @@ but currently there are **0 clinical trials** and **0 publications** supporting 
 | TxGNN Prediction Score | 0.9973 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 4 of 6) |
+| Number of FDA Applications | 6 (active: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

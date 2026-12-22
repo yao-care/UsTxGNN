@@ -51,6 +51,7 @@ The TxGNN model predicts it may be effective for **migraine disorder**, but ther
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 22 of 24) |
+| Number of FDA Applications | 24 (active: 22) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

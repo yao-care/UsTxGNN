@@ -53,6 +53,7 @@ The TxGNN model predicts it may be relevant to **feline acquired immunodeficienc
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 2 of 3) |
+| Number of FDA Applications | 3 (active: 2) |
 | Recommended Decision | Hold |
 
 ---

@@ -52,6 +52,7 @@ with **3 clinical trials** and **6 publications** compiled for this direction, a
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L2 |
 | US Market Status | Marketed (active FDA-approved applications: 5 of 12) |
+| Number of FDA Applications | 12 (active: 5) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

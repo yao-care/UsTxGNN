@@ -50,6 +50,7 @@ Imatinib mesylate is a tyrosine kinase inhibitor that blocks ABL, KIT and PDGFR 
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 15 of 19) |
+| Number of FDA Applications | 19 (active: 15) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -52,6 +52,7 @@ Evidence is very thin: **no clinical trials** and **1 publication** (a 1964 case
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 40 of 78) |
+| Number of FDA Applications | 78 (active: 40) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -51,6 +51,7 @@ The TxGNN model predicts it may be useful for **nasal cavity disease**, but **no
 | TxGNN Prediction Score | 0.9936 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 8 of 16; OTC monograph / unapproved listings: 395) |
+| Number of FDA Applications | 16 (active: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

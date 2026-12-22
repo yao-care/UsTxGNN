@@ -54,6 +54,7 @@ This is a computational prediction with indirect, laboratory-level support only.
 | TxGNN Prediction Score | 0.9935 |
 | Evidence Level | L4 |
 | US Market Status | Marketed (active FDA-approved applications: 2 of 2) |
+| Number of FDA Applications | 2 (active: 2) |
 | Recommended Decision | Hold |
 
 ---

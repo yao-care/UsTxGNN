@@ -51,6 +51,7 @@ The TxGNN model predicts it may be effective for **alopecia**, but **no clinical
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 14 of 28) |
+| Number of FDA Applications | 28 (active: 14) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

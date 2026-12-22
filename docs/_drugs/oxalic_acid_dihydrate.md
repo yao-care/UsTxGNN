@@ -50,6 +50,7 @@ Oxalic acid dihydrate is a simple organic acid; the approved indication is not r
 | TxGNN Prediction Score | 0.9973 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (no FDA-approved application; OTC monograph / unapproved listings: 32) |
+| Number of FDA Applications | 0 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

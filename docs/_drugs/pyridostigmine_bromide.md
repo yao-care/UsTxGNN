@@ -52,6 +52,7 @@ The data compiled for this report contain **no registered clinical trials** and 
 | TxGNN Prediction Score | 0.9975 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 16 of 21) |
+| Number of FDA Applications | 21 (active: 16) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

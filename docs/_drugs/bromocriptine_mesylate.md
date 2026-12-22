@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **congenital disorder of glycosyl
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 6 of 8) |
+| Number of FDA Applications | 8 (active: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -53,6 +53,7 @@ The TxGNN model predicts it may be effective for **seborrheic keratosis**, but t
 | TxGNN Prediction Score | 0.9909 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 4 of 8) |
+| Number of FDA Applications | 8 (active: 4) |
 | Recommended Decision | Hold |
 
 ---

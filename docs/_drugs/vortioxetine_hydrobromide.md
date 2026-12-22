@@ -51,6 +51,7 @@ The TxGNN model predicts it may be effective for **neurotic disorder**, but the 
 | TxGNN Prediction Score | 0.9924 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 1 of 2) |
+| Number of FDA Applications | 2 (active: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

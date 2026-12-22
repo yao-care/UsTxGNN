@@ -51,6 +51,7 @@ The TxGNN model predicts it may be effective for **autosomal recessive familial 
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 12 of 12) |
+| Number of FDA Applications | 12 (active: 12) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

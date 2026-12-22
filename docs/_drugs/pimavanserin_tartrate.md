@@ -53,6 +53,7 @@ The TxGNN model predicts it may be effective for **Rasmussen subacute encephalit
 | TxGNN Prediction Score | 0.9984 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 2 of 5) |
+| Number of FDA Applications | 5 (active: 2) |
 | Recommended Decision | Hold |
 
 ---

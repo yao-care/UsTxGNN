@@ -50,6 +50,7 @@ Ipratropium bromide is an inhaled and intranasal anticholinergic that blocks mus
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 22 of 45) |
+| Number of FDA Applications | 45 (active: 22) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

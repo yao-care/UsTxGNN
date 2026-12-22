@@ -50,6 +50,7 @@ Bisoprolol fumarate is a beta-1 selective adrenergic blocker marketed in the Uni
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 21 of 30) |
+| Number of FDA Applications | 30 (active: 21) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

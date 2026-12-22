@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **peptic ulcer perforation**, but
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 4 of 4) |
+| Number of FDA Applications | 4 (active: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

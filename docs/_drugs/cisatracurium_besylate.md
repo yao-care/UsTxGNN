@@ -50,6 +50,7 @@ Cisatracurium besylate is a non-depolarizing neuromuscular blocking agent given 
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 19 of 28) |
+| Number of FDA Applications | 28 (active: 19) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

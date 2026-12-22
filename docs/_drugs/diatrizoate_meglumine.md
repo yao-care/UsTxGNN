@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **rheumatoid arthritis**, but the
 | TxGNN Prediction Score | 0.9902 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 5 of 22) |
+| Number of FDA Applications | 22 (active: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **bulbar polio**, but **no clinic
 | TxGNN Prediction Score | 0.9910 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 1 of 1) |
+| Number of FDA Applications | 1 (active: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

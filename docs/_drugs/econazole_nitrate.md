@@ -55,6 +55,7 @@ Econazole nitrate is a topical imidazole antifungal. The TxGNN model predicts it
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 5 of 7) |
+| Number of FDA Applications | 7 (active: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

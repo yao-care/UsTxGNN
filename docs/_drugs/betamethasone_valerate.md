@@ -51,6 +51,7 @@ The TxGNN model predicts it may be useful for **alopecia mucinosa**, but the sup
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L4 |
 | US Market Status | Marketed (active FDA-approved applications: 13 of 33) |
+| Number of FDA Applications | 33 (active: 13) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -3,9 +3,9 @@ layout: default
 title: "flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about flu (influenza). 32 articles, 1 related drugs."
+description: "Health news about flu (influenza). 28 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about flu (influenza)?">
-<strong>flu (influenza)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>flu (influenza)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “flu” and lists the d
 </ul>
 </div>
 
-## Related News (32)
+## Related News (28)
+
+### ['This Is Rare': How COVID-19 Lockdowns Accidentally Wiped Out A Flu Strain](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUpHNHdxWDBUaTIwTVJONDhTSklQeEUxRnJsN2I4R1hTMkZzc1gtODdzMHlhb0NEOW5RQTh2UVJETjVLOEt4RWEycFI5dDVpc18weDNvMDNzT2d6cktJOTh6ZFpMV0M0RDF3ZGtsaHhKWE14bEdsQVExZGFtSGVUU1NLZExPVDFoYW9vM2ZsUkNaQW02dnJDNndMdUs5QmdUbmQ5VEpialJWWDlHbEHSAbYBQVVfeXFMUEU5OWZUUXh6NXRBRzhnbzRBMTNSMy1aSmdsLU44REFMWGI0dVl5UUJoaVY0ZmJHZlM1SG52TDZqYTRMTFVORXV6R2YxeGhBSWlyUXBsLWRXT1pENUpDalRxRmFhRHhqR01OQXJTdzFOZVhmbGNUMFZWRXItX1FlMFVJeUxLZHdiSmJrQXJMUWp5TmNQTjJ4YTl1bURCVVA5anRhZ1pORGUtZ3NZOFJVS3dBS2Y3Znc?oc=5)
+
+2026-12-21
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUpHNHdxWDBUaTIwTVJONDhTSklQeEUxRnJsN2I4R1hTMkZzc1gtODdzMHlhb0NEOW5RQTh2UVJETjVLOEt4RWEycFI5dDVpc18weDNvMDNzT2d6cktJOTh6ZFpMV0M0RDF3ZGtsaHhKWE14bEdsQVExZGFtSGVUU1NLZExPVDFoYW9vM2ZsUkNaQW02dnJDNndMdUs5QmdUbmQ5VEpialJWWDlHbEHSAbYBQVVfeXFMUEU5OWZUUXh6NXRBRzhnbzRBMTNSMy1aSmdsLU44REFMWGI0dVl5UUJoaVY0ZmJHZlM1SG52TDZqYTRMTFVORXV6R2YxeGhBSWlyUXBsLWRXT1pENUpDalRxRmFhRHhqR01OQXJTdzFOZVhmbGNUMFZWRXItX1FlMFVJeUxLZHdiSmJrQXJMUWp5TmNQTjJ4YTl1bURCVVA5anRhZ1pORGUtZ3NZOFJVS3dBS2Y3Znc?oc=5)
+
+---
+
+### [2020 lockdowns didn’t eliminate COVID — but they made another virus go extinct - New York Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxORzU4bEFWdmhLTjQwbVJsaHl3Q0tydUxTeERkT2pqTkM5bFg4dHRGbFItMEM2SGY1UENKdmppUjd0cnpFcHNSSEdIeENRWjFNcko2ZFE1cjJhSzd1ZWdTLVU4SkpHQWJicHNISV9pel9PMUxSbmtiTF9JZmstMG5DOGthZXBmYU1KUGlUaklHeDNtRmlSbFI5WjVwanhObWFYQXV0UHEwVzB2MjV3?oc=5)
+
+2026-12-20
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxORzU4bEFWdmhLTjQwbVJsaHl3Q0tydUxTeERkT2pqTkM5bFg4dHRGbFItMEM2SGY1UENKdmppUjd0cnpFcHNSSEdIeENRWjFNcko2ZFE1cjJhSzd1ZWdTLVU4SkpHQWJicHNISV9pel9PMUxSbmtiTF9JZmstMG5DOGthZXBmYU1KUGlUaklHeDNtRmlSbFI5WjVwanhObWFYQXV0UHEwVzB2MjV3?oc=5)
+
+---
 
 ### [Some patients ‘more likely to die’ if they take widely used flu treatment: study - New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWxCTU9waTVfbE9wQUVyZHJIUjZ2TjNUTDRsUU1VYUJjU1pMbmhnbjN1RDhycnNqOWxZTDQ1Qmx5X2VfRDhFMnZoUG8yYWdEcWM5aTJEWENFT0U3V2UxdFM2eUZLc0ZNQkYya001RV85MTNZY2FXVkxtMlR2c0NSZXNsTE5fNHZuM1E0Vy1PT3dtWDAzR3FKU3l0MHgwNXk0VVE?oc=5)
 
@@ -237,54 +253,6 @@ Source: [WLTX](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLW9EOXc4YjdS
 2026-11-22
 
 Source: [WMUR](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSU82dl9JbnZJTUpMTHBuZUM2Sl9QczhiN2NYZmhpVXlhemVQZF8tWlhCVWZCVjZPS25XSU5EVHQ1akQ1RldEZzU3dDUyVTBIZmdwNl80blJKRWlwUUNxMVFWT180aHI0RUhubmlVeU5jbVBpd21lR0RrSXRVLTUwVm9UdWtHdk9ETThv?oc=5)
-
----
-
-### [What blue wave? Texas is bright red in CDC’s disease map - New York Post](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzRDUEd6VnNMdHJlb0NYNHY3WHJtajcxYzZWOHdic0FnamZxQ01qcDg1SzZBWXpSYjJVb1VxRl9NblN2STdGdThFcHEzb1RyenpOZHVsVjM2RTdOWjJ0cGJTcUxqamUyN0k5VUdjWkR1akZoWk9RMFRBTW9kVU9sYjFZemRaS2VwcDJ0cHRTZ2F4djR0RzFz?oc=5)
-
-2026-11-21
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzRDUEd6VnNMdHJlb0NYNHY3WHJtajcxYzZWOHdic0FnamZxQ01qcDg1SzZBWXpSYjJVb1VxRl9NblN2STdGdThFcHEzb1RyenpOZHVsVjM2RTdOWjJ0cGJTcUxqamUyN0k5VUdjWkR1akZoWk9RMFRBTW9kVU9sYjFZemRaS2VwcDJ0cHRTZ2F4djR0RzFz?oc=5)
-
----
-
-### [At least 7 children dead, 50,000 people treated in hospitals amid early flu season surge](https://news.google.com/rss/articles/CBMifkFVX3lxTE5pcVhjTTBDdDZVTWgycEhacVEteXFMNFIzUWZmamdqYVRkamxTZVpYU2g4eFYxSUkxSUd3S05ITjk1OEFSaHBUeXV3U1NhbjQzc0R5NDJTNlBaNFRyY1hsb3VFQXd1czJxa1N1T3NhTmdSNHpvX3U2NXZpVDV3UQ?oc=5)
-
-2026-11-21
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE5pcVhjTTBDdDZVTWgycEhacVEteXFMNFIzUWZmamdqYVRkamxTZVpYU2g4eFYxSUkxSUd3S05ITjk1OEFSaHBUeXV3U1NhbjQzc0R5NDJTNlBaNFRyY1hsb3VFQXd1czJxa1N1T3NhTmdSNHpvX3U2NXZpVDV3UQ?oc=5)
-
----
-
-### [Mutated flu strain pushes virus past last year's peak in SF](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaG1NYV9WNkhMUEhiR3VHSE5MenVIb3A1MHdkXzFvMlZoS2pPTEItMkNMbWpXd2xkRm55cGYzRllRdHB5a3RNcHNvRVVHc1hNRWZfRlFwOXFJdzZTYlNlYlN2RGk4clVoZ1hWT2llVW54X2tzMXpOVU1QM3RZZnVTXw?oc=5)
-
-2026-11-20
-
-Source: [SFGATE](https://news.google.com/rss/articles/CBMigAFBVV95cUxNaG1NYV9WNkhMUEhiR3VHSE5MenVIb3A1MHdkXzFvMlZoS2pPTEItMkNMbWpXd2xkRm55cGYzRllRdHB5a3RNcHNvRVVHc1hNRWZfRlFwOXFJdzZTYlNlYlN2RGk4clVoZ1hWT2llVW54X2tzMXpOVU1QM3RZZnVTXw?oc=5)
-
----
-
-### [4 flu-related deaths reported in NH this season, according to DHHS](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wSFloSFo2d054emphb3ZST0FZempEQVBDeWZaR250YmZEQ0taRmpDQlQxcjRfSTJmZ1FqZzBKZDUxT09HRDRmM2s5TzRxM3lNU2RmQ2xKRlVHbHpTQ01wYXJSWF9RYzVB?oc=5)
-
-2026-11-20
-
-Source: [WMUR](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wSFloSFo2d054emphb3ZST0FZempEQVBDeWZaR250YmZEQ0taRmpDQlQxcjRfSTJmZ1FqZzBKZDUxT09HRDRmM2s5TzRxM3lNU2RmQ2xKRlVHbHpTQ01wYXJSWF9RYzVB?oc=5)
-
----
-
-### [‘Tragic loss’: Teen, adult die from flu in Ohio in separate cases - FOX 8 News](https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMlZSNGM0UkxfR2JORmlGaGJpTmtLSkR6NXZGa3ZJY1hIS3o3QTlMR2YweWRwbllUR0E2ZzNpX0FQeEJDX2ZhNG9YVjV3Q0p4dzk4YmxqdDU5ZjNGcUhjZ0JUWkoxSldyb2M1YmZKVER0b20y0gF6QVVfeXFMUFhBUFVWa0tiYWlETVItVWRXd2drc2docUU4TTZOQmt6Y09DNHlyZTlybHBTTFFtdFFZUG16bnBNQVM1V0VMUEloZE9vWkV4YmRlT2prWk9ESzVKam9uWmxuM0hfOTk5dXRNS0dCeDJFTGRtZmhPb01hWGc?oc=5)
-
-2026-11-20
-
-Source: [FOX 8 News](https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMlZSNGM0UkxfR2JORmlGaGJpTmtLSkR6NXZGa3ZJY1hIS3o3QTlMR2YweWRwbllUR0E2ZzNpX0FQeEJDX2ZhNG9YVjV3Q0p4dzk4YmxqdDU5ZjNGcUhjZ0JUWkoxSldyb2M1YmZKVER0b20y0gF6QVVfeXFMUFhBUFVWa0tiYWlETVItVWRXd2drc2docUU4TTZOQmt6Y09DNHlyZTlybHBTTFFtdFFZUG16bnBNQVM1V0VMUEloZE9vWkV4YmRlT2prWk9ESzVKam9uWmxuM0hfOTk5dXRNS0dCeDJFTGRtZmhPb01hWGc?oc=5)
-
----
-
-### [Pneumonia is not just a winter cough: Doctor explains 8 things everyone should know about the lung infection, including early symptoms that resemble flu, people at higher risk, warning signs of falling oxygen levels, treatment options and vaccines that can hel - The Times of India](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQUFRHUVhsT29GTFBBb2ZSY0NWT2FhNldGZDVILUFCNlBkYjVfYjZfdDJXYndtSjBPMVN4a0MyaHFGRzVYWlA3VDY4VDFzYWd6R2RlZ0hnNXB5N2tUWGNzWTNrWjM5WnJOS0ltQjRFSFplazluazRKSFZpMDRqajR0VnczVGRVOXM5SWFTWWNkbDI0Y3lCWGtJV0xuT2VFeEh0dUFKOGVqM0lsNGJBVFdRdDFjemdaQWtyQVE5S0dzMkVIYW1ESm1ndkY1dE5lR3lQeTVRSTEwZmh5LXphZDQwUGM5UmVfbE5zTHhCeVNuams1aW4yeHFuY2xldWd0SlhEWHQtSFhFSmVoNjJOZjIxRFh4TDJ4UzdELTFnVDFUbEZfOFU0ODlTLUFqMEtrdk9HX00yQnB4cnB1LUpuRk1RM3loT2RFU0ZPa1FNRzdjVHdBMDB5ZnlVZGxPRFJHYlAyWkp3TXJIbTRJOG5TOUJ5QlFlcWF2aXg5b2YzSVZZcy1RbjVhdzZJTENkLWNhU2RlcXRqeWU0WFRpUXhZOU9TR29YbjE5OXBfTUFtUjZOaEpSaGdmUzlrSWpaRklfaDNMZ3JIVm5mc2pfa3haWHVqdU1TUThVSXkxUHlVbE13VzNKNDBZQ2pyMHVYUdIB8wNBVV95cUxOLVdFNlZIQi1pdlBtR2J0QlBEQnlsM0dyNnhEU0Vfb2FMa2JJUDBHdkhSSG9RdmQ1QUhaOUFjam1lR09zZjNOUUNkWi1MdjVSQjh4aEswNWpZTWZUVEtFbFZQOURFYWZKN2pvODdOR3pyRm91LU1pcTZIaFRaMC1Kc011WTliRUUxRUpOYzcwZlREU0EzQmVJZDhULXFEREpmN3ZWOWtWN2FCY1RFejAyeWJiOW9ZblJPb1VjMmdGQzk0djhrYjEzZ1dTZnZ0OWlmcDhfYTJ0ZjRqR2xIbTRZZUZrb1J2WFNoUHBJWGNEUVNkbjY5NnNGVDR4dmt5LWhWSXBxNE5sOXkyekFZbG81OUtCcU9UaTh3eE5ocE4xNDBCakZqem82ZE9uWVRucEhUTkZ0VGh1NUZJeVh4WnY0UzFLTmJuM1ZWTVhhdWJiaFp0WS1HamhOTmdQRXRCUGMydXRnSFh1V0UzYXhaY1FYWjZrMlpXZms4YTZFSGpiNUc5TnBYakpYQ1QxRERqdDczVXh5MFhTeFllQUFXbERLejVrRXdmemlQc0xENXFxazVCQTg4aW9Ea3hqeGxSancxUXhMU0VRYU42T2RNN3l5OG8zMDdtVGI2dE9Bd0JzYUVIVG9DWlBpU2dtdGxfUWVYTXFj?oc=5)
-
-2026-11-20
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQUFRHUVhsT29GTFBBb2ZSY0NWT2FhNldGZDVILUFCNlBkYjVfYjZfdDJXYndtSjBPMVN4a0MyaHFGRzVYWlA3VDY4VDFzYWd6R2RlZ0hnNXB5N2tUWGNzWTNrWjM5WnJOS0ltQjRFSFplazluazRKSFZpMDRqajR0VnczVGRVOXM5SWFTWWNkbDI0Y3lCWGtJV0xuT2VFeEh0dUFKOGVqM0lsNGJBVFdRdDFjemdaQWtyQVE5S0dzMkVIYW1ESm1ndkY1dE5lR3lQeTVRSTEwZmh5LXphZDQwUGM5UmVfbE5zTHhCeVNuams1aW4yeHFuY2xldWd0SlhEWHQtSFhFSmVoNjJOZjIxRFh4TDJ4UzdELTFnVDFUbEZfOFU0ODlTLUFqMEtrdk9HX00yQnB4cnB1LUpuRk1RM3loT2RFU0ZPa1FNRzdjVHdBMDB5ZnlVZGxPRFJHYlAyWkp3TXJIbTRJOG5TOUJ5QlFlcWF2aXg5b2YzSVZZcy1RbjVhdzZJTENkLWNhU2RlcXRqeWU0WFRpUXhZOU9TR29YbjE5OXBfTUFtUjZOaEpSaGdmUzlrSWpaRklfaDNMZ3JIVm5mc2pfa3haWHVqdU1TUThVSXkxUHlVbE13VzNKNDBZQ2pyMHVYUdIB8wNBVV95cUxOLVdFNlZIQi1pdlBtR2J0QlBEQnlsM0dyNnhEU0Vfb2FMa2JJUDBHdkhSSG9RdmQ1QUhaOUFjam1lR09zZjNOUUNkWi1MdjVSQjh4aEswNWpZTWZUVEtFbFZQOURFYWZKN2pvODdOR3pyRm91LU1pcTZIaFRaMC1Kc011WTliRUUxRUpOYzcwZlREU0EzQmVJZDhULXFEREpmN3ZWOWtWN2FCY1RFejAyeWJiOW9ZblJPb1VjMmdGQzk0djhrYjEzZ1dTZnZ0OWlmcDhfYTJ0ZjRqR2xIbTRZZUZrb1J2WFNoUHBJWGNEUVNkbjY5NnNGVDR4dmt5LWhWSXBxNE5sOXkyekFZbG81OUtCcU9UaTh3eE5ocE4xNDBCakZqem82ZE9uWVRucEhUTkZ0VGh1NUZJeVh4WnY0UzFLTmJuM1ZWTVhhdWJiaFp0WS1HamhOTmdQRXRCUGMydXRnSFh1V0UzYXhaY1FYWjZrMlpXZms4YTZFSGpiNUc5TnBYakpYQ1QxRERqdDczVXh5MFhTeFllQUFXbERLejVrRXdmemlQc0xENXFxazVCQTg4aW9Ea3hqeGxSancxUXhMU0VRYU42T2RNN3l5OG8zMDdtVGI2dE9Bd0JzYUVIVG9DWlBpU2dtdGxfUWVYTXFj?oc=5)
 
 ---
 

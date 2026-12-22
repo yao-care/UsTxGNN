@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levocarnitine. 10 predicted indications."
 permalink: /news/levocarnitine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Levocarnitine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li>congestive heart failure</li>
+<li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li>hypoalphalipoproteinemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (42)
 
 ### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdl
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+---
+
+### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
 
 ---
 
@@ -204,6 +214,16 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS
 
 ---
 
+### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
+
+---
+
 ### [Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
 
 2026-12-16 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
@@ -221,6 +241,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVF
 <span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 

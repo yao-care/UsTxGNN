@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sincalide. 10 predicted indications."
 permalink: /news/sincalide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Sincalide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Sincalide?">
-<strong>Sincalide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Sincalide</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sincalide with the latest he
 <p><a href="{{ '/drugs/sincalide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
 
 ### [Infant’s cholesterol normalized after transplant in single HoFH case](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZDZ2tySk9WdjYyZHNRZ1Y3b2lhXzNTb0g0aER4WkVnVWhaVkFTaWJseGtFc0JsUnczR0FDRnM4TWxZY3RxUmlieGpkaW1wWm11eS0wdWUyVE5vbm16bWVzZGVRYXNvaUt4QlhsSms5TGF5MFlXNU0yVjFNSERFcENfN1ZVQl8yRUZtNmU5b0t2NHdNVmE4?oc=5)
 

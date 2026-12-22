@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,97 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (31)
+
+### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
+
+---
+
+### [Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5)
+
+---
+
+### [Short-Term Pain Relief After Combined Arachnoid Dissection and Internal Neurolysis for Trigeminal Neuralgia Without Neurovascular Compression: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5)
+
+---
+
+### [Breakthrough in medicine: device created that relieves migraine pain without medication](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tTF80czFfRzhVQTBnWkFFVHFXRmh1UktSQVk5VVFwRjNxS3NOZm1lOVdLY2ZjQXlWYnpkdUpGakxiVjllXy04OG1YQ1A3WU91NEw4Q2VfUjllZnBHYWxIZUg4NXh5czhDM0FyUmtHZGhrcEhVVVBZRUVLb29FaXBpN2JqWjZZUDgxR18wSmtlVlVVclJUbldGXzQ0NHZ3SnNleXY4bGJwQ25vUg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Baku.ws](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUW4xVE5tTF80czFfRzhVQTBnWkFFVHFXRmh1UktSQVk5VVFwRjNxS3NOZm1lOVdLY2ZjQXlWYnpkdUpGakxiVjllXy04OG1YQ1A3WU91NEw4Q2VfUjllZnBHYWxIZUg4NXh5czhDM0FyUmtHZGhrcEhVVVBZRUVLb29FaXBpN2JqWjZZUDgxR18wSmtlVlVVclJUbldGXzQ0NHZ3SnNleXY4bGJwQ25vUg?oc=5)
+
+---
+
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">ischemic stroke</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
+
+### [If You Suffer From Menstrual Migraine, a New Treatment May Be on the Horizon - Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
+
+---
+
+### [Review Finds Limited Direct Evidence on Vestibular Migraine in Older Adults](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
+
+---
+
+### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+---
+
+### [Female experiencing migraine at residential address, Newburgh NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjRwUTBMMk9aLUV0U21CNXEwY1BpOEcyUHpnbldnMU8yWFFWZ2piUTdhUHBIYXdKTkQ4d3V1Z1poS1VZTjRDT0VPMFhOV0Z0bHRiZGJpc3VIZlZwUGg4MkRNZHZZM21mNmxsb2VZcTFfVmFwVWxLWUp0UmU3UjRQTXNoa3hGajZpQklHMkFubmQ1Y1h2VUIyRUo4cHIzWnp2QWhxVktxYjZ6Vm1xcWVxcG9ERlo5MnNTX2xGc2pILWowZ3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWjRwUTBMMk9aLUV0U21CNXEwY1BpOEcyUHpnbldnMU8yWFFWZ2piUTdhUHBIYXdKTkQ4d3V1Z1poS1VZTjRDT0VPMFhOV0Z0bHRiZGJpc3VIZlZwUGg4MkRNZHZZM21mNmxsb2VZcTFfVmFwVWxLWUp0UmU3UjRQTXNoa3hGajZpQklHMkFubmQ1Y1h2VUIyRUo4cHIzWnp2QWhxVktxYjZ6Vm1xcWVxcG9ERlo5MnNTX2xGc2pILWowZ3c?oc=5)
+
+---
 
 ### [Nerve Fresh Review 2027 Does It Really Relieve Nerve Pain.png - The Arab Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclNaa1Q4OVEwOXZ3WDVMX3lmSF9kLW9ScFVGdXBaMjU3bWdGTGVDclowSlJCWmVTeV9lTGw3R19GZ3hEMklhaENoR2NERC1MZzhLRUFwQ05PWFRkODVvSmlIVlNxSEYzSmdPaFFTQ2JXcVJRSE1xcHB0encyS0FVQnRBX1ZxNXJvbGVER0hNM2FwVFk0VW9ld0RjNVlkb2YyVDdVRF9yUVhLR2dMZHg3bEh6VWZyT2drZk91QTUwaTJ6OTRHbk9FcEM0eUptVzRzdFZFQk1ZUQ?oc=5)
 
@@ -59,6 +149,16 @@ Source: [The Arab Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQ
 <span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWdvNVUwVzRIZXl1Y2lZRl9hTU83eHJ5VGJyZGZzZzBfdThCeEZueXJIQ0d2dmVsN3pVR0lWZEJjR2NFZklkVlNVa01vajQ3a01BR005Z1AxWDBBSGxlMHN0VEtRRXFFdktDVC13TEpYSmk4WjJyVmlFSTFHLV9Yb1FzUnZLTXBmaEdNUU9pRFNLY1NpaGc?oc=5)
+
+---
+
+### [Migraine, Smoking Both Associated With Premature Stroke - Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
 
 ---
 
@@ -99,6 +199,16 @@ Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
 
 Source: [Cache Valley Daily](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVYwTEFLN2J3VHJJeGxKdjYzUlJadXktb1p2S1JGZ3JEY1pLeWVURnJwSXU1QlNkT21lUU1SVDdIVm1GZ2N0QTk1Y1YxXzYtaUlhRE1pWFdFamx3Tm9QZTVveVpJMmhnOGFRazNSZkxFMzZyVGJJa3BfZ0lyeDVxbWtCTUlZTkpqSFZPOUZvaVhiVEVnRC1HZ21uQ09QQWZPUzJlbmNkWDB0Q2ViODlkTGJrODlhWTU1bDNrdXpWNWlsOXZVaDdYWmktaFZQeVIzZ1l2d2EzNFplUk96NU0zVWJORDQ?oc=5)
+
+---
+
+### [Persistent post-herpetic neuralgia: Beware of complications that can cause insomnia.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXlnT3UtYUtyVExTaHVWbk9nSlNqQzlVVUdWT05sbVo2WmlsMzltWFdoa2N0azA4LVdfenRDUE5EX3VFdHAxbHFkM1g1RkFJR20tRi1qVG05NDVCSG1tRFlaLW9ZamZtaGtLaHFPXzVmX3o2Y29hV0tJWmNFcVkyNnV4YXNaWWpOY0NvMWUwYUxSN1lpYVlCMm1GTXlVTkRBVmdPeQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluocinonide. 7 predicted indications."
 permalink: /news/fluocinonide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Fluocinonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Fluocinonide?">
-<strong>Fluocinonide</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
+<strong>Fluocinonide</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Fluocinonide with the latest
 <p><a href="{{ '/drugs/fluocinonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
 
 ### [Atopic Dermatitis in Children Under Three Years of Age and Its Association With Mode of Delivery: A Retrospective Study From the United Arab Emirates](https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFNSaGhSZEFVcTEyM2F4dmZnaTlrTHRsNUZ4YUI2bndnSy1OSERRdlUyWG9aYlR1X0ozTS12QjlQeFZnY3lEVDdVZkVTTXNFVHJ4N21WMlZPbXo5d29pcV8wampyQmZDNXB0VEtWa1N5ZkZzS3FsSFk2d3J1OW1TNnZBVGhnRDF3UzJwU0QwRWhZYXRicVMtbmhtN283Vy1yTnhRQll5MkpfbVRya291WjB5N1RjZkd0eVZUdUk1dFYyOUZTVnNISTdjLW56eTAtN3ItVzliMDZVbUJEWWhZQldsRXJQOTBZS1VZbDlGNEFnR19vc04tcjE2Nmx2NHFRZ2RYbkpfdExnTGdicUp3a1VKMzlldkluR2NVS2xFNGtSbEdxakNxMHZjRWI4WDQ?oc=5)
 
@@ -128,6 +128,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXE4d1ZnaTZKdXdxTHhZS1JkM3RUVGhuWHMzdmZyN1VOU1ZPdVI0NmlGWlZNMjR3OUw4Z0E4cVVwbmgtVXcwa0VtQk5HX2VYcWZfSkMtMUxKZEpKanR2M1FRaVNIWDBCWFh4RHBlSDlELWMyZ2tWZGtjQU0xa09RWEZUbWFmak5sbzBDeVpCbDNqSVlDbnVfWA?oc=5)
+
+---
+
+### [Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">autoimmune disease</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5)
 
 ---
 

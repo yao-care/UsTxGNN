@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (47)
+
+### [Neuroblastoma Gene Signature Tracks Risk in Single-Cell Analysis](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
+
+---
+
+### [Small Taiwanese Neuroblastoma Study Finds No Significant Survival Difference Across Eras](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRoV2xPeUVRRHRqSC1MSHZBdUp3bGgwVWhpMUlmcTg5WDJtNTc5MTlwMndEd2w3RFVaSGliSlUxaklLY1YwU3lhLWVxTF8yT01oWTJXdWxEX1l3VVZsUkVTNkNISEUybnppX2FCOW5WNFJWVmRaeng0X3owYVBHT1ZaaHFxWEtja0x0ZmkxZDNzUlJ3OUctUFBZTndKU1p1cWdzZnFfZ1huVUFxOHJKYTRDaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRoV2xPeUVRRHRqSC1MSHZBdUp3bGgwVWhpMUlmcTg5WDJtNTc5MTlwMndEd2w3RFVaSGliSlUxaklLY1YwU3lhLWVxTF8yT01oWTJXdWxEX1l3VVZsUkVTNkNISEUybnppX2FCOW5WNFJWVmRaeng0X3owYVBHT1ZaaHFxWEtja0x0ZmkxZDNzUlJ3OUctUFBZTndKU1p1cWdzZnFfZ1huVUFxOHJKYTRDaw?oc=5)
+
+---
+
+### [Parents Take Child To Faith Healers For 18 Months, Ignore Cancer Treatment; Stage II Neuroblastoma Advances To Critical Stage IV](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [NewsX](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTzlfY0pldzl3VFJIYms2c0M3a2lKbTJkdTI1U3g4TkczVzN2OHVuamFwcldIWHIxWWpYQWVWOXNWLVNtV0hpZTFwcGJndThXYVA3Q3lIZTB2b1JwU3VLNWx0NHVyYlkwWkdqelQtaUNJc0RWNlFGZlNSYjMzYWJFQlF6RmlZQlpZcnJZWTNXZ0s4M3UzRThHNlhvMmRvM0phSWZLOEdKNi0wVy1KeS1pdkhuS3kxSnRIbEdKT1BUOHVtamt6U3BjdEIwUVpQZXROdWdTcjZyQnRFUmh2YzBDVWVhNF9NVGdzdzBDRHk2NWRnLWlhanlfRlZR0gH_AUFVX3lxTE43YWh0RDFMd1M2a1dzdTJJRURvdWxSWGJ0cmZZTG1MN2xFNC1Ba0J0bDhYenh0ek9Ed3pyRXNoQVRnVFFCZXdPSnJ2SG1FX0tKT2ZnZkYzcGo3WEE5Q2h1MHp1bHp0dkRfbEpxUkctYU1YMHMzdmtrejIxZURSMjM3Um4wY0lmLTlvYndfTW9OaW1lR3M4ZFZwTUdYZmtzMWtwWDZyYkY2QlpkWkZubXQ0SW1UNm5SX1FMbXJ4cTRoNTllVEtZSTZWalp5V21tRWVmVjZZMWJFRFhyR1ZKbFJOXy14YmhNV3RWTUtPVGlQbGh2ZFBSZnBua0JHNVpadw?oc=5)
+
+---
+
+### [Arrotex takes over supply of the neuroblastoma therapy in Australia](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTdRWGc0TklfWkR2Y3MzQ2dfTzNobWVyR29PU3hyLVNTT2dYRnRTYnV5eXdDUXl1WmVISFc4QkRKVEtTQW9EVzFMVEx2VVEwTjhmM18tdWZLczNzbDZmbzFJeVl0OHJHZTE0S3VEaGRjbU9WOW5XdGFYc2xidUxLYjVSY29VeXA3Y2EtbnhqNVZwS3RkU0c5U09UOUxWbUsw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [PharmaDispatch](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTdRWGc0TklfWkR2Y3MzQ2dfTzNobWVyR29PU3hyLVNTT2dYRnRTYnV5eXdDUXl1WmVISFc4QkRKVEtTQW9EVzFMVEx2VVEwTjhmM18tdWZLczNzbDZmbzFJeVl0OHJHZTE0S3VEaGRjbU9WOW5XdGFYc2xidUxLYjVSY29VeXA3Y2EtbnhqNVZwS3RkU0c5U09UOUxWbUsw?oc=5)
+
+---
 
 ### [An experimental mRNA vaccine cut neuroblastoma tumor size by about 70% in mice—but no child has received it - Medical Daily](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmE2X25EV3czMHZCTW5Jd3JGX3NseGhPUHlTWmpZcFNEc3VKSWNNRkdDQUZJQVZLNWFuQmR0WWxhWjR3VmV1Wm9sbUhOc2IxLVdsVHM4ZlJGT1RvRFVWM2ZqLWJDa2lhd3RwalZQalQtNDFvaFRjT0tUOV9lLU1zNXI4ZG0?oc=5)
 
@@ -71,6 +111,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlRfb3VIMDUxTmxheHdZSngycFFpMHFnVWxXMDE1M2dsYXdzRjhTbjZsc3lfYnVhWGhOMjNBWERxQ3pINjd2eGFrUWtObjFQdVhwcDNOQWlYdTBJVVduTWNfTUhTOEd0ejdlRnQyUl9zTzFPekZKWFNRX0tpSlRTNWNCLTFySFJjWXZNUVpoSVJDcldXaTBfeUxRQUo4V0NoaEsxWXRfRDRKNFBwSEZQdU10UFlaS0dSdTh5X2ZXYXRwSnFwcEQzYlh2bw?oc=5)
+
+---
+
+### [Reversible Dilated Cardiomyopathy Caused by Neuroblastoma: - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
 
 ---
 

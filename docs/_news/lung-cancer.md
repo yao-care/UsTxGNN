@@ -3,9 +3,9 @@ layout: default
 title: "lung cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung cancer. 14 articles, 4 related drugs."
+description: "Health news about lung cancer. 15 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # lung cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about lung cancer?">
-<strong>lung cancer</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
+<strong>lung cancer</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “lung cancer” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Personal Trainer Diagnosed With Stage 4 Lung Cancer Shares Confusing First Symptom: ‘Complete Surprise’](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmhTb3Vfd2RuWVRNc1JaTThPOHQwUUZGN1NYUENXcEtreDQ4RWxkSkNfM1hvQ2FvVnFRUnFuVTFNeGR1UldCUGlXUURBUE1HV2FhcVhPdFB5TWJDVW95R0FkY0x2dXlzdXVLZ0VxVy13Z1haU0pLZkY4bnNBWTVBNkw0bXNWV2hDT2wyYkJJdWRmUkpkREY0dnhRNlhjMU0tQ3N2VFlZWWY0RDUydkxodw?oc=5)
+
+2026-12-21
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmhTb3Vfd2RuWVRNc1JaTThPOHQwUUZGN1NYUENXcEtreDQ4RWxkSkNfM1hvQ2FvVnFRUnFuVTFNeGR1UldCUGlXUURBUE1HV2FhcVhPdFB5TWJDVW95R0FkY0x2dXlzdXVLZ0VxVy13Z1haU0pLZkY4bnNBWTVBNkw0bXNWV2hDT2wyYkJJdWRmUkpkREY0dnhRNlhjMU0tQ3N2VFlZWWY0RDUydkxodw?oc=5)
+
+---
+
+### [IMBdx Publishes Multicenter Study on Blood-Based Lung Cancer Differentiation in ‘CHEST’… Reclassifying 68% of Intermediate-Risk Patients](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94U3NzSWYzSnJrWVdJNWxYZkN3S295TEdack5qUTR6LTl3TkJYeW52M3o0N0Y1OS1PX21xUDR0LUh2LVkxNkRTbXJQdGVkOUVrN0hNeDgyRDNfSnJjWU1mQ0t5ZEFFUW8?oc=5)
+
+2026-12-17
+
+Source: [아이알팜](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94U3NzSWYzSnJrWVdJNWxYZkN3S295TEdack5qUTR6LTl3TkJYeW52M3o0N0Y1OS1PX21xUDR0LUh2LVkxNkRTbXJQdGVkOUVrN0hNeDgyRDNfSnJjWU1mQ0t5ZEFFUW8?oc=5)
+
+---
 
 ### [Sevabertinib and Acquired Resistance in HER2 -Mutant Non–Small-Cell Lung Cancer](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjTW9jR1JpYzluZU9oaEdvZmlUTHI0OEwxUGpWUnp0aWJ4ckZLNVhnbEZsY25iWEdfZjNkYjVSVldMNzJNYXZkaFk4N1V2NmFrd1lHWUZGMUNheldXdk9FUQ?oc=5)
 
@@ -136,14 +152,6 @@ Source: [TODAY.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWTh
 2026-11-27
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMijgFBVV95cUxQa05CZWg4aDU5ZUJ3ZXhMM002LWVweUxHazZpQWlReU9vRWc3SzZNdkk4ZFBLR2JzaGc1cHhQejlqX0lTY2NIVGtzeE5JRGFzVWs1cUs5dmwwZXREVDBvTk9NNW44R3VXblp6S0pvRHBzczdlTDlKRlc1YndpUlV3Z1p0eUREaGZnTWw2Y1hR?oc=5)
-
----
-
-### [Lung cancer is the world’s most commonly diagnosed cancer and the leading cause of cancer deaths: Oncologist explains 7 major risk factors, including smoking, second-hand smoke, air pollution and radon, and practical ways to reduce risk - The Times of India](https://news.google.com/rss/articles/CBMiqgNBVV95cUxONU5WSVVEam9OZWFsR0FOdENwZk9BMDN3MmVFOHpKM0xzQzdMQlpyTUxJcVlZMmx0ZmN5TWtCZUMzWEMtd3RvLU96Zjdkc2lUWThsb281Vmpra1RCcE5BMlFQRXRndVBiMGpXRVg5THRQX2g1YzJfWmFmT3AxYWpiZ3lSUmdrRE85bmFZM2lNR2hLTlkwZ3ZCeXo0SWs0ZDdVMFhUcVJ3ZzhreE94Ym5YWE95SENMcTBXTXA5MEQ0YVFTelBOT21ySV9JODZhYkFvaTVyWVhPYV8wUEprcDJxeTRnOW5ZaldzcXFOQTJaZmwyUzc4YjRVbXhZQVNCbnhCU01OS0t4ZGRBdng3dkV5dUVvaUVrWjJ4N0FJQTktR3paRm90WGR1RlBaWkw1RVFSNkRLRlZLMmZaYWo0WmpUcFNyRlRiUnhwMElNQ050YzNkOUNQWWo5OGc0S21Kcnpab1FFcGRaOThFYU9BWkVCLTBDVnl5b19NUGl2aDBvSV9kMzE1M0VfbnR3STJWTkNidmVfaXM0M25Va29VVFVFblJNX3JoQkRxaFHSAbIDQVVfeXFMTjJDRnRnb0RlV1MyUXVNLXY1THBVeVd0YXpYSXVaSGVuOUxldmkyZHR1b3RkUG5CWUdkR0M4OG1LWm80VVBBVy1rcUhqdXVXTWc4ZU1hNjdYWHBQT19UY2pSb1FwcDM5TjdDWVNITDh5aUIzN0I0ZXlFTkJ5UzBWazFicVdVMm94bDJ3X21GY0hpcWhCWFI1aURBVU1YVlhrM3BiUk5CX2dUTENaMVFLWUk1UzZ0MnlMVW5heEdJVHhTdUNMMGlYQzNzdkszaUd6YW01OFluUTJRX0wzQ1lKaWJfeW1qZXJhRTJVeW9VOUJTTS1pdkxFeU9pSXRhUHFBaEhwcVBSU0s4WkpqTkNiSU52Y2I5a3ZsU1JYWDJqakt4ejczeXZNWVkzRmlDZmdYUlJjZUppNVlMR3AtQWlTSVVFMHFYaHdYRkRnNHBIWTBtQmhDYjduOHNkZjFDUTJ4UjQ4bFFyT1pKYlltaDVYT1pLdDZfTkxaYWJ4WXNxWjloYnhnei1XSzZ1eEc0cEdTVzctMW1VbXRocDhNaGJKUjhjaVhCSUpaeWlfSnM3eHJjTXc?oc=5)
-
-2026-11-21
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMiqgNBVV95cUxONU5WSVVEam9OZWFsR0FOdENwZk9BMDN3MmVFOHpKM0xzQzdMQlpyTUxJcVlZMmx0ZmN5TWtCZUMzWEMtd3RvLU96Zjdkc2lUWThsb281Vmpra1RCcE5BMlFQRXRndVBiMGpXRVg5THRQX2g1YzJfWmFmT3AxYWpiZ3lSUmdrRE85bmFZM2lNR2hLTlkwZ3ZCeXo0SWs0ZDdVMFhUcVJ3ZzhreE94Ym5YWE95SENMcTBXTXA5MEQ0YVFTelBOT21ySV9JODZhYkFvaTVyWVhPYV8wUEprcDJxeTRnOW5ZaldzcXFOQTJaZmwyUzc4YjRVbXhZQVNCbnhCU01OS0t4ZGRBdng3dkV5dUVvaUVrWjJ4N0FJQTktR3paRm90WGR1RlBaWkw1RVFSNkRLRlZLMmZaYWo0WmpUcFNyRlRiUnhwMElNQ050YzNkOUNQWWo5OGc0S21Kcnpab1FFcGRaOThFYU9BWkVCLTBDVnl5b19NUGl2aDBvSV9kMzE1M0VfbnR3STJWTkNidmVfaXM0M25Va29VVFVFblJNX3JoQkRxaFHSAbIDQVVfeXFMTjJDRnRnb0RlV1MyUXVNLXY1THBVeVd0YXpYSXVaSGVuOUxldmkyZHR1b3RkUG5CWUdkR0M4OG1LWm80VVBBVy1rcUhqdXVXTWc4ZU1hNjdYWHBQT19UY2pSb1FwcDM5TjdDWVNITDh5aUIzN0I0ZXlFTkJ5UzBWazFicVdVMm94bDJ3X21GY0hpcWhCWFI1aURBVU1YVlhrM3BiUk5CX2dUTENaMVFLWUk1UzZ0MnlMVW5heEdJVHhTdUNMMGlYQzNzdkszaUd6YW01OFluUTJRX0wzQ1lKaWJfeW1qZXJhRTJVeW9VOUJTTS1pdkxFeU9pSXRhUHFBaEhwcVBSU0s4WkpqTkNiSU52Y2I5a3ZsU1JYWDJqakt4ejczeXZNWVkzRmlDZmdYUlJjZUppNVlMR3AtQWlTSVVFMHFYaHdYRkRnNHBIWTBtQmhDYjduOHNkZjFDUTJ4UjQ4bFFyT1pKYlltaDVYT1pLdDZfTkxaYWJ4WXNxWjloYnhnei1XSzZ1eEc0cEdTVzctMW1VbXRocDhNaGJKUjhjaVhCSUpaeWlfSnM3eHJjTXc?oc=5)
 
 ---
 

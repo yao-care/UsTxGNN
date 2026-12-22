@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>bronchitis</li>
-<li>paratyphoid fever</li>
+<li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>conjunctivitis</li>
 <li>epiglottitis</li>
 <li>peritonitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paratyphoid fever</span> <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “paratyphoid fever” → predicted indication “paratyphoid fever” (L5)</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+---
 
 ### [Interstitial Cystitis Market Forecast to 2030: Analysis of Market Size, Growth Rate, Trends, and Projections - EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektpZ3oyQlZjMmJzLXg4RmUyTkIwZWtKSjFDZVcxeHhpOWYtODQ1dDBvU21mQzF4bEhpVDdhOF9yR1hhTWozc2ZnRXZCNUZSVlBvaXcxai1EREQ3R3oyeXhPWDYyUWdtN0FSWVVmTWJlSG5EQUdVNGZNTzZtc3RVc1RrRTluNlZVVE1xTnJRU1ZrWDJaMnI0M0lMeW4tWTIweVd0UlpRbWVrQXZLRDJrMktiNlJvaEgtY1ZlNVg1TzZiczJqMFNQU1VrNGduNXI3VEptR3NwWWI4U1lr?oc=5)
 

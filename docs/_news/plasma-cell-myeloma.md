@@ -3,9 +3,9 @@ layout: default
 title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 30 articles, 4 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 31 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # multiple myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>30 news articles</strong> and 4 related drugs.
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Low-Dose DOACs Improve VTE Prevention Vs Aspirin in Multiple Myeloma Group](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5DX2VVWEZQZjdHVzdrSHJXSzF6TEVmQmtRNkZPSkcxYXZ1OUc4QTNxUDBoMTZKTlAwVVRGeHZkX2NPYWk2Tk9UcXJnVklZa01XSEpmTjJXYXl4M2NTQk5jM1g0RDdmU3o4VURLODZFRUdhY05fUTI1UC1rNUZqMkhSc1BIUXlZS2F1c2RPYlpKZDZ6T1dKRFkwaWtIRWJwcmUwMjBDeXN5OHBxVGc?oc=5)
 
@@ -55,6 +55,14 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdE5
 2026-12-15
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+---
+
+### [Rethinking Smoldering Myeloma: What We Know, What Comes Next - University of Miami](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5)
+
+2026-12-15
+
+Source: [University of Miami](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5)
 
 ---
 

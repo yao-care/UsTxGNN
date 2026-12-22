@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Buprenorphine. 6 predicted indications."
 permalink: /news/buprenorphine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Buprenorphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Buprenorphine?">
-<strong>Buprenorphine</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Buprenorphine</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <li>acute intermittent porphyria</li>
 <li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
 <li>chronic tic disorder</li>
-<li>continuous spikes and waves during sleep</li>
+<li class="indication-matched">continuous spikes and waves during sleep<span class="indication-tag">📰 CSWS</span></li>
 <li>extrapyramidal and movement disease</li>
 <li>benign shuddering attacks</li>
 </ul></li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Buprenorphine with the lates
 <p><a href="{{ '/drugs/buprenorphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Hoti says he will take half of the responsibilities from CSWs: Funds are being reallocated to other areas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5)
+
+2026-12-19 <span class="news-indication-tag">CSWS</span>
+
+<span class="news-basis">Link: “CSWS” → predicted indication “continuous spikes and waves during sleep” (L5)</span>
+
+Source: [KOHA.net](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSl9WTXNfVnB0NDJoTHBaRFpqRlU1WExjYW5Qa2hUWi00OWRwNmRVNHEzUUV1MldkbklndlZ1a2N1S2k5T2szWDV3VXJqY2wtelRPUmNUYkNwRlFfMjk3dl9PYlpFQ01fMFhHeG4yMUJaQ1lnU0MweXFPOXV1SnNXNEZFM2dCc2NiaWYwRkdzbUp4WjBsOUtXMVhKbUVaZ0xpcDJYRjJDaUZkaVdvSFJ5b3VzN21QdG1URmNHMHBncGVXNVBybnNLN0JrNzRSaFd1Nm84?oc=5)
+
+---
 
 ### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
 

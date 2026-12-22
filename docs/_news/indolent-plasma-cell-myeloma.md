@@ -3,9 +3,9 @@ layout: default
 title: "smoldering myeloma (indolent plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about smoldering myeloma (indolent plasma cell myeloma). 5 articles, 2 related drugs."
+description: "Health news about smoldering myeloma (indolent plasma cell myeloma). 6 articles, 2 related drugs."
 permalink: /news/indolent-plasma-cell-myeloma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # smoldering myeloma (indolent plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about smoldering myeloma (indolent plasma cell myeloma)?">
-<strong>smoldering myeloma (indolent plasma cell myeloma)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>smoldering myeloma (indolent plasma cell myeloma)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “smoldering myeloma” 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [EMBARGOED: Sylvester researchers chart new direction for smoldering myeloma treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
 
 2026-12-15
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5)
+
+---
+
+### [Rethinking Smoldering Myeloma: What We Know, What Comes Next - University of Miami](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5)
+
+2026-12-15
+
+Source: [University of Miami](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5)
 
 ---
 

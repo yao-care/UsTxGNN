@@ -3,9 +3,9 @@ layout: default
 title: "clear cell renal cell carcinoma (clear cell renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 1 articles, 2 related drugs."
+description: "Health news about clear cell renal cell carcinoma (clear cell renal carcinoma). 2 articles, 2 related drugs."
 permalink: /news/clear-cell-renal-carcinoma/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-21
 ---
 
 # clear cell renal cell carcinoma (clear cell renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about clear cell renal cell carcinoma (clear cell renal carcinoma)?">
-<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>clear cell renal cell carcinoma (clear cell renal carcinoma)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “clear cell renal cell 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Telix Resubmits BLA For Zircaix In Detection Of Clear Cell Renal Carcinoma; FDA Decision In '27](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
+
+2026-12-15
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1J0ZUFKOVFLQUhBWnN3QmQ5ekp4bjlMQ0xMWHU3WmczZHZia2dYYWxHb0ZQY2FCdWNFd1dNYy05dXBhNkhVajJrNTRxV2tBdFgycGttbnA3YTA5V194LS1vV3dNZFM1M1FNM1ZWeUVGSF9ITzhtcTdmVXU0OWstS1JNN3RWQ1dxN0FtN2p4T3ZhbTR6UHZwbnVMUm9rSkNnUG1VYUlEVk1XZFNJWTZPVGdB?oc=5)
+
+---
 
 ### [NT5M-mediated DDX5 stabilization maintains R-loop homeostasis to promote clear cell renal cell carcinoma progression](https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZEJOLXdSQm5ZYkdKbk1FRExFYXlQa19seXJNbjBPaEpRYlZqVWl6TFhLMk04enZ3TTE2VWFLR3o2NFQxc3JhelFOc041SlRod0tCOUxxd25pa1lMTXRN?oc=5)
 

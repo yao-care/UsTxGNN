@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Metformin No Longer First Choice For Diabetes: What New Guidelines Say](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlp1MUNvbV9vSVRJUEI2RktZTmVKZ1VSM1doQjVRS0ZTTUdWQ2lXTTE0RXhSQzFYQTBJamtIand0UmZtZ2lCUlJVcmRzWFRHSjJCTnFKTWkzTXhubW5fRFZrQnA1cXVFRWxzYmhHM0RIbUN3Q3JXTkhZQXFMdmVzLVRVdTBWNlMteFhWbFdaQ29IdDZ2VTYwY2N1RGQzanlGNS1jYmIzRnlzdw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “metformin” → the news mentions this drug</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlp1MUNvbV9vSVRJUEI2RktZTmVKZ1VSM1doQjVRS0ZTTUdWQ2lXTTE0RXhSQzFYQTBJamtIand0UmZtZ2lCUlJVcmRzWFRHSjJCTnFKTWkzTXhubW5fRFZrQnA1cXVFRWxzYmhHM0RIbUN3Q3JXTkhZQXFMdmVzLVRVdTBWNlMteFhWbFdaQ29IdDZ2VTYwY2N1RGQzanlGNS1jYmIzRnlzdw?oc=5)
+
+---
 
 ### [Review Finds Metformin Benefits Clearest for Pregnancy Glucose Control](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVh3ZGpRa1hjdE11RlRjT0lJbGRVTGRySXpKWjctN3lVbWRpYS1JT3l3S1VkT1pLN2ZDYkJ1b1BJdjFubXZpWHl5Y2J1TmdMZDhUa3BCR0lOaHZVODFIYnBRa29ISkFKa0J5MmtIcGpfNmJGdElfQjJ2RmZmdE5NNXM2S2Y4TE9wYWJ2Ymw3VXdQMDdOMi1BaVd4OA?oc=5)
 

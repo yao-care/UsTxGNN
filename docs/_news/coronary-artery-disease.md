@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "coronary artery disease News"
+title: "coronary heart disease (coronary artery disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about coronary artery disease. 2 articles, 6 related drugs."
+description: "Health news about coronary heart disease (coronary artery disease). 3 articles, 6 related drugs."
 permalink: /news/coronary-artery-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# coronary artery disease News
+# coronary heart disease (coronary artery disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about coronary artery disease?">
-<strong>coronary artery disease</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about coronary heart disease (coronary artery disease)?">
+<strong>coronary heart disease (coronary artery disease)</strong> currently has <strong>3 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “coronary artery disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “coronary heart disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “coronary artery diseas
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
-### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+### [Kaohsiung Medical University Team Develops AI Sublingual Vein Analysis Tool to Screen Coronary Heart Disease Risk in Seven to 20 Seconds｜Institute for Biotechnology and Medicine Industry│IBMI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
+
+2026-12-18
+
+Source: [全球醫療採購網](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
+
+---
+
+### [Primary cardiovascular disease prevention in a 55-year-old woman with a family history of coronary artery disease - CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 2026-12-14
 
-Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
+Source: [CMAJ | Journal](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ld1FPY1dmZktNZEJOOFhia3dGTE9IUkhHamZBeG9YbUhkOTdUd2dzTW5TSlppT2ZQRWRkc1J0WThrSlRmaERQZC0yNFhxSHo5V3c?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 28 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 29 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [How to deal with depression after a heart attack or stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
 
@@ -61,6 +61,14 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHJQN2dVM
 2026-12-15
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+---
+
+### [Harsh: “Nvidia Is a Heart Attack,” per Josh Brown. Is the Damage Priced In?](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRU5jY2lkQWVjcHFWS3liODB6U204TmdSaGxGZWhXMlNLVlJWNVZqMV9JaUk5TEZEeEtSMERVdU1ZRTZGcnZFcDk2RnNNU0lmOWllVFc5aHA2ZXd5cFRXUFRzZ2VEY2xNX2o1clpSRC0tZU1kRFRVUldxdzM?oc=5)
+
+2026-12-14
+
+Source: [TIKR.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRU5jY2lkQWVjcHFWS3liODB6U204TmdSaGxGZWhXMlNLVlJWNVZqMV9JaUk5TEZEeEtSMERVdU1ZRTZGcnZFcDk2RnNNU0lmOWllVFc5aHA2ZXd5cFRXUFRzZ2VEY2xNX2o1clpSRC0tZU1kRFRVUldxdzM?oc=5)
 
 ---
 

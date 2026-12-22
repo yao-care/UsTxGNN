@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Clonidine News
@@ -36,13 +36,113 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
-<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5)
+
+---
+
+### [Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal](https://news.google.com/rss/articles/CBMirwFBVV95cUxOemdtWkptSlZCZE9Pc2dOS0VrMklCWGZpUTVibHZ4LTVXVjZDcnRtb1FQYldUdWxPZnJhWk01ODgzQ3p3V3VITTBjSk9vTGxZNzhudzRxbGVSMy1JZFc0MW00VUU5d3BTMEtiamRjZDQxUWJrb2ZBdm0zd3BIc1ZPdmVSaWxCUllpaEdyZ3g2T0Z4WlNEN3BoUjE0M25MaUdFRU45dGxlR2pCWlAzLWJR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMirwFBVV95cUxOemdtWkptSlZCZE9Pc2dOS0VrMklCWGZpUTVibHZ4LTVXVjZDcnRtb1FQYldUdWxPZnJhWk01ODgzQ3p3V3VITTBjSk9vTGxZNzhudzRxbGVSMy1JZFc0MW00VUU5d3BTMEtiamRjZDQxUWJrb2ZBdm0zd3BIc1ZPdmVSaWxCUllpaEdyZ3g2T0Z4WlNEN3BoUjE0M25MaUdFRU45dGxlR2pCWlAzLWJR?oc=5)
+
+---
+
+### [FDA Approves First GLP-1, Amylin Combination for Obesity - Drug Topics](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2RieGVWMm1JR20xYWtWWWhxQ01oUEt5MVJITU03ZTNxVEJRSEhPZjVxZ0RsbFdKZnpwWlYwMDh3ZEFiTV8ySHN4eEw3VUdFSUtKRThQNWVnS2I0VDFoVGJiX0NOMnhDQ3UzMTZ4d3RIOU1FWjhsV25Qei1fYWx2aWk2d2xJRVBoVmQ3UVN3TXg?oc=5)
+
+---
+
+### [AbbVie expands its obesity pipeline with a $150M upfront deal in China - Endpoints News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHdfOXFFZk1jRjlZUnNESjNScTlod1hOQm9hY2htZC1lenJ1WDN5cllXb0hDMThVQV8tWm1RV2xvNElDSl95amMwbnc0cU1rcE8yZ2dRTXh3a0sxR0NsY214dmJqaGJMaXlwLXFxa3FpUkEwMGJuRHhINlB1NUJyUi1fTWxNQmE3LVFmdm00ck1QVTN6NWNEMg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHdfOXFFZk1jRjlZUnNESjNScTlod1hOQm9hY2htZC1lenJ1WDN5cllXb0hDMThVQV8tWm1RV2xvNElDSl95amMwbnc0cU1rcE8yZ2dRTXh3a0sxR0NsY214dmJqaGJMaXlwLXFxa3FpUkEwMGJuRHhINlB1NUJyUi1fTWxNQmE3LVFmdm00ck1QVTN6NWNEMg?oc=5)
+
+---
+
+### [AbbVie in Exclusive Licensing Pact With Raynovent for Potential Obesity Drug](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0hURmpRa2pBdVRRUVozWV9YOENFdGpNdzRreDVhTkNsYnZFZ3lYQWtCZy1tZFVFY2luUnFHNDdnT1U2N1FfVGRxMGktYVJobVdWZzk1blBNOHR4Y0xHYnRySDJRLThqZVN6YlNtUVpKcWFGR2RfVlBBWkZ1ZFNmOVZZdEI4NnJVZDF6US01NUlGWWRxOURJazFrbVFlWEZnQWhfeVA1a3l3V0Z6NXlienFia1hCM29xS2NF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0hURmpRa2pBdVRRUVozWV9YOENFdGpNdzRreDVhTkNsYnZFZ3lYQWtCZy1tZFVFY2luUnFHNDdnT1U2N1FfVGRxMGktYVJobVdWZzk1blBNOHR4Y0xHYnRySDJRLThqZVN6YlNtUVpKcWFGR2RfVlBBWkZ1ZFNmOVZZdEI4NnJVZDF6US01NUlGWWRxOURJazFrbVFlWEZnQWhfeVA1a3l3V0Z6NXlienFia1hCM29xS2NF?oc=5)
+
+---
+
+### [AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival - Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVo1WDVrVVpfdElQaWN5bVVCTGs2dVBrZkVrdXVEZnFkak90Um9FanpibjR0bE1UeVl3Ui1GUm9QdE52UUVSR2hmNEJxQy1ZZWJWcWl4UzQ1ZXlpRFJvQ3NMUVZVd09VUm5HZ2tMVE1Mc3BpaHh1UlVhQnMtQjlMNVdSUDhCY3RKeEZWQ0VZQS1YUzhER2lzUA?oc=5)
+
+---
+
+### [AbbVie signs up to $2.2 billion deal with China's Raynovent for obesity drug - Fresno Bee](https://news.google.com/rss/articles/CBMibkFVX3lxTFBxcTMxRDBkTmJ6Zi1SNmQ4cWlTRXNxSXFfMGE4V3pDX1RWc3dRTDNzclctM3BWN0h2NHB4OVMxR3F2Z3hTSUxmU2Z4cVd0ME52NkQyWXpKNm1DYUREVE9nQ29xM1Zlck9fd2pqbjZR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Fresno Bee](https://news.google.com/rss/articles/CBMibkFVX3lxTFBxcTMxRDBkTmJ6Zi1SNmQ4cWlTRXNxSXFfMGE4V3pDX1RWc3dRTDNzclctM3BWN0h2NHB4OVMxR3F2Z3hTSUxmU2Z4cVd0ME52NkQyWXpKNm1DYUREVE9nQ29xM1Zlck9fd2pqbjZR?oc=5)
+
+---
+
+### [Human dental pulp stem cell derived exosomes inhibit adipogenesis and obesity by activating Wnt/β-catenin signaling](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQ1NKSmwtUXllb1JCQm52UlNqTEp3U2J6S2dxcXNIbGV4ZS1aV1RTM21IMFFjcjg0VFJnWnU3Q0JNSTl4VFZxd0NYV296Q2lyWFcxY1J2eW5MWUwtRDdV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TQ1NKSmwtUXllb1JCQm52UlNqTEp3U2J6S2dxcXNIbGV4ZS1aV1RTM21IMFFjcjg0VFJnWnU3Q0JNSTl4VFZxd0NYV296Q2lyWFcxY1J2eW5MWUwtRDdV?oc=5)
+
+---
+
+### [3 Obesity Drug Stocks for 2027 as Oral Treatments Reshape the Market - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVW9lMnpYU0tBOHdPa0dGMXRHTmRHMVZrTjRSTWpUdnZFOXJxTVVJdW5paEM3bDNuckswNzIxWFRqWnJyTW5DdkdPcS10X3Q3RTBSajYwdXM3amZFMnNIRUEyNFE3Ml9yMk54R0dVTnVkeTNWX25FZmZZMFU1a1BxbnVyTmpzalFKTVVhSFU1V1Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVW9lMnpYU0tBOHdPa0dGMXRHTmRHMVZrTjRSTWpUdnZFOXJxTVVJdW5paEM3bDNuckswNzIxWFRqWnJyTW5DdkdPcS10X3Q3RTBSajYwdXM3amZFMnNIRUEyNFE3Ml9yMk54R0dVTnVkeTNWX25FZmZZMFU1a1BxbnVyTmpzalFKTVVhSFU1V1Q?oc=5)
+
+---
+
+### [Ascletis Starts Phase I Trial of Once-Weekly Oral Obesity Drug ASC36_37o - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzZRdnpVbGFxNGhUamxCdndxYlZDRHhBVTAxYTJHdkZIZXBtVktfVTFuYktpQThhREl0dUc1MlVsWm1zeVpwZW84M1dsbHBxa21NaXhMTHZwYTdMZ0tSYzdLTGhqb3RVVDlsU2pENjV3TVhtV0hFV3FfVWw5bk9CU1RxcXdUVkNITTVOaUtTZzJqb0JJZVVBUEZEYnE3OV9GeDgyRmFWZ00wczVkTG9Yakh2eHNFeDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzZRdnpVbGFxNGhUamxCdndxYlZDRHhBVTAxYTJHdkZIZXBtVktfVTFuYktpQThhREl0dUc1MlVsWm1zeVpwZW84M1dsbHBxa21NaXhMTHZwYTdMZ0tSYzdLTGhqb3RVVDlsU2pENjV3TVhtV0hFV3FfVWw5bk9CU1RxcXdUVkNITTVOaUtTZzJqb0JJZVVBUEZEYnE3OV9GeDgyRmFWZ00wczVkTG9Yakh2eHNFeDA?oc=5)
+
+---
 
 ### [The FDA Just Approved Glemway, a New GLP-1 for Obesity - Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUZHT2R4dXMwTW1FLVJyZFI3QjlpOERuQUNGa3lob0hJeTB4UHQzUWllLVdmVjZ4aDNiZXBmZjF4MWNBTm1oMk9YckYyRmlHWkRubnlSMWVicWtZZ0p4NWdKWVo5a0tBaHI5RkFpNE5QSEV2TV81TUFjNUhzTWstbm9aNzEzSU1UdUE?oc=5)
 
@@ -144,6 +244,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ---
 
+### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L2)</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
+
+---
+
 ### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure - PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
 
 2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
@@ -151,6 +261,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
+
+---
+
+### [I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
+
+2026-12-17 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
+
+Source: [JoBlo](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
 
 ---
 
@@ -261,6 +381,16 @@ Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAyS
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
+
+### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L3)</span>
+
+Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
 
 ---
 
@@ -411,136 +541,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZX
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZElQcHFaUHlNZzkyeWZWMjhEV1R5RjhudzI3Y0VDS2ZLUFE4cEFDV0RLbjBBSlVEMGR4dHFpWFFkbWZHZHpocHExa3o3RG1IV3V3T0diaUg?oc=5)
-
----
-
-### [Best Mattress for Migraines of 2026: 12 Top Picks From 40+ Tested Mattresses](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUtEdWVTR08zWlRwRE9Kc2dnbW4wNzYzekhpT0Q0Vmx6NDZwaGVnMFh1QXpwdzltNUE5NHVpdE1yRFBGaklfeWpFTy1mRkx3emFBNUduMVFHZHlvMFV5d3hXeTNRNV9oOUMwbVNzSXVH?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L3)</span>
-
-Source: [eachnight](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUtEdWVTR08zWlRwRE9Kc2dnbW4wNzYzekhpT0Q0Vmx6NDZwaGVnMFh1QXpwdzltNUE5NHVpdE1yRFBGaklfeWpFTy1mRkx3emFBNUduMVFHZHlvMFV5d3hXeTNRNV9oOUMwbVNzSXVH?oc=5)
-
----
-
-### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Lumateperone</span> <span class="news-indication-tag">bipolar mania</span> <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L3)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
-
----
-
-### [Early and late intermittent fasting go toe-to-toe in a 12-week weight-loss trial - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnNyZkhJMnFUQWZSdUFuMWUtWmxYNDhfOUNLOWZMZWtIc0kyNUZuTXVoRzFoMmNTaml3NXFOLU5jZTBDYUNxWHNxMFB5RVZoVC15QWd0TGRmc2NKNHg4SXpkZ2F0dFhVOXk4WFI0Q3QwRThwbjMyVmRhVWlTQ1AzY05mQ3B2QQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnNyZkhJMnFUQWZSdUFuMWUtWmxYNDhfOUNLOWZMZWtIc0kyNUZuTXVoRzFoMmNTaml3NXFOLU5jZTBDYUNxWHNxMFB5RVZoVC15QWd0TGRmc2NKNHg4SXpkZ2F0dFhVOXk4WFI0Q3QwRThwbjMyVmRhVWlTQ1AzY05mQ3B2QQ?oc=5)
-
----
-
-### [GLP-1s Ease Asthma Burdens in Individuals With Obesity](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlh2UEExT3RqT0FnNEo3YmFva1BpSEdMdktOQkRLTTZhR0FSNUJnVE14ZWVqdDlKenBLYzJrMUJMQ3c4cDEyUGhIcWtTdzc1dEJ5NHlTTFNlVFdWV2ZXVXRwTnlHdmd6NGtxb3J3ME9LcG93U3p5MkFTR0ZraGd4dGZLZDVMNFd5RDE4S2tPQW94dU1BWTByTG4yS3E?oc=5)
-
----
-
-### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [Millions with high blood pressure may have an undiagnosed, potentially curable condition - New York Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEVlTHQzNzBNeE1qamNtamxzb29HS1ptZXNtcWs1d2NNMF9TQ3pqRGZrUERXeENFS001OENUWDRzNUFoQjU0RHlpVUYtX3F2eDNFa3ZreTJRdW56LTBUeG1aSWJHWkZXVTFCVkVaUHJRUnNvQ3lCWkY1ZmxNcXQyaVJYaS1ZVWw3UmVlVzliNWRsa2NyQ2VES3ItcTVvcVNkLUcyR2lsSlR3LUZPajROZ3N3N1E5YlFYZVBoYWp3eTVpVnM?oc=5)
-
-2026-12-08 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEVlTHQzNzBNeE1qamNtamxzb29HS1ptZXNtcWs1d2NNMF9TQ3pqRGZrUERXeENFS001OENUWDRzNUFoQjU0RHlpVUYtX3F2eDNFa3ZreTJRdW56LTBUeG1aSWJHWkZXVTFCVkVaUHJRUnNvQ3lCWkY1ZmxNcXQyaVJYaS1ZVWw3UmVlVzliNWRsa2NyQ2VES3ItcTVvcVNkLUcyR2lsSlR3LUZPajROZ3N3N1E5YlFYZVBoYWp3eTVpVnM?oc=5)
-
----
-
-### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart condition</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
----
-
-### [Harbour BioMed Names Philip Just Larsen as Obesity, Metabolic Scientific Advisor - Contract Pharma](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2loZ0NNelQ5MzRVVnMza3ByWndBWHdnQ0pGb3JHcl9WdW5vdUVsb3ptR0tOaldmOWJYd1JwZ21oSDdIWXpWczZ5ZkQ1ZEhzcWxHdXdKSG0yYlpZRC00Ul9mOTVoWlMxT2w0d3hQSm5rQ1JJN1BnZXpPRUotUC1ZR1VPd0c1VXJRb0pFVmdNUkZyLWdia0JhTFhvc05GRTB3WlZKRVBweTBDcHhMY1Q3dnVSU2NQSTdJNEZjWGZuSGVhN28?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Contract Pharma](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2loZ0NNelQ5MzRVVnMza3ByWndBWHdnQ0pGb3JHcl9WdW5vdUVsb3ptR0tOaldmOWJYd1JwZ21oSDdIWXpWczZ5ZkQ1ZEhzcWxHdXdKSG0yYlpZRC00Ul9mOTVoWlMxT2w0d3hQSm5rQ1JJN1BnZXpPRUotUC1ZR1VPd0c1VXJRb0pFVmdNUkZyLWdia0JhTFhvc05GRTB3WlZKRVBweTBDcHhMY1Q3dnVSU2NQSTdJNEZjWGZuSGVhN28?oc=5)
-
----
-
-### [Eli Lilly Looks to Expand Obesity Market Positioning: Report](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWpDMExFSW5uMG1PbUdudG1la0NYdVNxaFc0aGttNHdjVXEwQnVGTnM3UUxmTV9PNG8wSXRVNWRhM2pkdW9HdHZ4cVNjc3g2Rjg0bWV1X1BtODAxNW9KTUdhMFVFY2pWWklkMU5IaUhHZTBSZGxlN1l6QldUd2d3am85Q19XZFA1?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [PharmExec.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWpDMExFSW5uMG1PbUdudG1la0NYdVNxaFc0aGttNHdjVXEwQnVGTnM3UUxmTV9PNG8wSXRVNWRhM2pkdW9HdHZ4cVNjc3g2Rjg0bWV1X1BtODAxNW9KTUdhMFVFY2pWWklkMU5IaUhHZTBSZGxlN1l6QldUd2d3am85Q19XZFA1?oc=5)
-
----
-
-### [Beyond the Scales: Sarcopenic Obesity in the GLP-1 Era](https://news.google.com/rss/articles/CBMilwFBVV95cUxQanloclowZHUzWGRWVW1QLW5rTEdtS3M1cy1RY0VsRDd1Y0duRjRUZ1NhOTRsNHlTV3l6LUQ1NlFrZ0tKMkhhQzBGYlQ4T0w1cTFrM0oxR2N1dkhuOUJIaXhBcHhHM1kwcUhpbS1lNE16RTRtWlFFNTViVnpIVTA1bUFqR01acXJnMmx3VUlmaXpnR1VfN01R?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilwFBVV95cUxQanloclowZHUzWGRWVW1QLW5rTEdtS3M1cy1RY0VsRDd1Y0duRjRUZ1NhOTRsNHlTV3l6LUQ1NlFrZ0tKMkhhQzBGYlQ4T0w1cTFrM0oxR2N1dkhuOUJIaXhBcHhHM1kwcUhpbS1lNE16RTRtWlFFNTViVnpIVTA1bUFqR01acXJnMmx3VUlmaXpnR1VfN01R?oc=5)
-
----
-
-### [Pharmalittle: We're reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3JiSmRlMnM5MURJa2U1TTNnRFlNQVFtbVpDWm0zUVJ6X3VWQzV3WE1UREVDNURVYjlDTEJmbzdqRkhIYlliWXJjT3ZsOHBkUF80Um1TcUFoZXhCQTh3VjV6eEpKM2pHVHJianBlMWdYSGx0YThmamJELTg0b21jeG9PamwxeGs4dHVKQno4Q0xwRzBfQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [STAT](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3JiSmRlMnM5MURJa2U1TTNnRFlNQVFtbVpDWm0zUVJ6X3VWQzV3WE1UREVDNURVYjlDTEJmbzdqRkhIYlliWXJjT3ZsOHBkUF80Um1TcUFoZXhCQTh3VjV6eEpKM2pHVHJianBlMWdYSGx0YThmamJELTg0b21jeG9PamwxeGs4dHVKQno4Q0xwRzBfQQ?oc=5)
-
----
-
-### [Lilly to take monthly obesity shot brenipatide into phase 3 next year](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlmVlRfdFpGbkdpNnRVUERBZ1pxaktwbmZlcE8xUndjblByN3FWb2w4eWpORndqU25ZMHo3Q2xpYnVWbktlWGg2cUJTRlRCTTVScWw4Um1leTFnRFl2VkN2endZb3FyamVNUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlmVlRfdFpGbkdpNnRVUERBZ1pxaktwbmZlcE8xUndjblByN3FWb2w4eWpORndqU25ZMHo3Q2xpYnVWbktlWGg2cUJTRlRCTTVScWw4Um1leTFnRFl2VkN2endZb3FyamVNUQ?oc=5)
-
----
-
-### [Palatin's MC4R Expertise Stands Out as KKR and Blackstone Back Rare Obesity (NASDAQ: PTN)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
 
 ---
 

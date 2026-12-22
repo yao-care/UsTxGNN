@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>20 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>21 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [A Common Virus Helps Trigger Multiple Sclerosis – And We May Finally Know How](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFU0QlhHNjR1TDF2TDJyVmlmNThON25BckxWd0JRVlcxb1BYVldEeV8yNVB0eDZUc3Z3T0dXbGlsZVJnSnB0VUlhMmdreXdGeFE2M1ZWcDVhVjc4cWJDaWstak9pcGtKZWMyMk5fdzlValBlV2xoU2ZTRDRsMlZXVDQ1aUZfaHBYWTgyTnRLYnN1Zi1qR2FyMjFOOWFwZ0JCcXdiZmlfUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFU0QlhHNjR1TDF2TDJyVmlmNThON25BckxWd0JRVlcxb1BYVldEeV8yNVB0eDZUc3Z3T0dXbGlsZVJnSnB0VUlhMmdreXdGeFE2M1ZWcDVhVjc4cWJDaWstak9pcGtKZWMyMk5fdzlValBlV2xoU2ZTRDRsMlZXVDQ1aUZfaHBYWTgyTnRLYnN1Zi1qR2FyMjFOOWFwZ0JCcXdiZmlfUQ?oc=5)
+
+---
 
 ### [Multiple sclerosis: New study points to cause and route to prevention - Medical Xpress](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rVGh1ZmhhTjBqYzVvMmY2NVRDc0ZHUnFja1Z4X2xKMXpOMHhSR3JlMVZybjB4am9KU3lNS3VTYnAyeXk5OUg1RDFIVktpaVpncm1tRmEtaVBjSnM3czUxVmtLc24teWRYdFc4N3d0X2tUWndUb01j?oc=5)
 

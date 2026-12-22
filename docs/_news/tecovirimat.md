@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Tecovirimat News
@@ -52,6 +52,16 @@ Source: [Digit](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl
 
 ---
 
+### [Queen Noma – Count Your Blessings Ft. Nay Maps & Dj Maphorisa | MP3 Download](https://news.google.com/rss/articles/CBMingFBVV95cUxOWC1pdHE2UWJkbm04OG1IMEY5OThBYk5PUVFuZFY4WDZyMkhwSlVsOE0wT3hiWUxlTkZ2MDNQZE9nTEFNWEVKNEpXelN6OTYwWmx1aXBpZC1EMU05c01vODh2eUlmWUZHbjFzclgxc0JkaEZYUmZCX01xaEgtTWRPaW5OOGtVc2dZNzg4WWdUS25FWm40dVlqYUVIXzdadw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">noma</span>
+
+<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+
+Source: [Voxtrendy](https://news.google.com/rss/articles/CBMingFBVV95cUxOWC1pdHE2UWJkbm04OG1IMEY5OThBYk5PUVFuZFY4WDZyMkhwSlVsOE0wT3hiWUxlTkZ2MDNQZE9nTEFNWEVKNEpXelN6OTYwWmx1aXBpZC1EMU05c01vODh2eUlmWUZHbjFzclgxc0JkaEZYUmZCX01xaEgtTWRPaW5OOGtVc2dZNzg4WWdUS25FWm40dVlqYUVIXzdadw?oc=5) · [TrendyHipHop](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3B6cUtxcGxHcGFhdjl4bjJlMVVNM1IwRHNWREZmWmd0ZzJabXUyekdwWEFobGZaa1BzMmRybXgyN1VKaXhHWFprZmMtM1RLbm5oTXYyUlJHdmZBa0hqdThlLUY3bFVwWXNPV2xvR3AzX2ViWEh5eEJ4ZTZkX3NWNGZfdUlxa3FNZG9WRU9OTEFsY2EyNWF3Yw?oc=5)
+
+---
+
 ### [Small Nigerian Survey Finds Mental Disorders Among Noma Caregivers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUENXSHJHaTBvNHFfSGpnMGJXdzVJWHhram5RelJ6SXlFVzRyZGpWbUlGeFo1REZIcWdKc2FSbGp6UGNTTFlvZEQ2bjBHajRLV2FSOVhtVGE3YVRxbmhPM3NES2lyclY5OFVtVGoweWZYZWdaMVRYTE9FU19BWlZkSTBxVnJBMzRjVWtjZ2Z0cUc2ZHBKLUE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">noma</span>
@@ -82,13 +92,13 @@ Source: [Thunder Bay News - TBNewsWatch.com](https://news.google.com/rss/article
 
 ---
 
-### [Queen Noma – Count Your Blessings Ft. Nay Maps & Dj Maphorisa](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3B6cUtxcGxHcGFhdjl4bjJlMVVNM1IwRHNWREZmWmd0ZzJabXUyekdwWEFobGZaa1BzMmRybXgyN1VKaXhHWFprZmMtM1RLbm5oTXYyUlJHdmZBa0hqdThlLUY3bFVwWXNPV2xvR3AzX2ViWEh5eEJ4ZTZkX3NWNGZfdUlxa3FNZG9WRU9OTEFsY2EyNWF3Yw?oc=5)
+### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 
-2026-12-18 <span class="news-indication-tag">noma</span>
+2026-12-18 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">liver fluke</span> <span class="news-indication-tag">coinfection</span>
 
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
+<span class="news-basis">Link: “coinfection” → predicted indication “coinfection” (L5)</span>
 
-Source: [TrendyHipHop](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ3B6cUtxcGxHcGFhdjl4bjJlMVVNM1IwRHNWREZmWmd0ZzJabXUyekdwWEFobGZaa1BzMmRybXgyN1VKaXhHWFprZmMtM1RLbm5oTXYyUlJHdmZBa0hqdThlLUY3bFVwWXNPV2xvR3AzX2ViWEh5eEJ4ZTZkX3NWNGZfdUlxa3FNZG9WRU9OTEFsY2EyNWF3Yw?oc=5)
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 
 ---
 
@@ -259,16 +269,6 @@ Source: [Architect and Interiors India](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
 
 Source: [SlikourOnLife](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkNxcnEyUGZ6anFWekRuekVKUXgxaUtIY0xLajVyRndnQjZfaW8zS0hjRXNrM253LWRUZ0xMOVFMZEJpeUM5TER5ejlkV09LcTBiNnBwWXJQQkwzV0RKSjBLbFVITVZEdGhndGRYMTJKT2hQdDhSQnpkRktRR0ljYTRGN1RHQWZ3LWl4NGEzSmR3a01Xc2lrTDY0UEpKRWE5eUloSkFn?oc=5)
-
----
-
-### [Queen Noma – Count Your Blessings Ft. Nay Maps & Dj Maphorisa | MP3 Download](https://news.google.com/rss/articles/CBMingFBVV95cUxOWC1pdHE2UWJkbm04OG1IMEY5OThBYk5PUVFuZFY4WDZyMkhwSlVsOE0wT3hiWUxlTkZ2MDNQZE9nTEFNWEVKNEpXelN6OTYwWmx1aXBpZC1EMU05c01vODh2eUlmWUZHbjFzclgxc0JkaEZYUmZCX01xaEgtTWRPaW5OOGtVc2dZNzg4WWdUS25FWm40dVlqYUVIXzdadw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [Voxtrendy](https://news.google.com/rss/articles/CBMingFBVV95cUxOWC1pdHE2UWJkbm04OG1IMEY5OThBYk5PUVFuZFY4WDZyMkhwSlVsOE0wT3hiWUxlTkZ2MDNQZE9nTEFNWEVKNEpXelN6OTYwWmx1aXBpZC1EMU05c01vODh2eUlmWUZHbjFzclgxc0JkaEZYUmZCX01xaEgtTWRPaW5OOGtVc2dZNzg4WWdUS25FWm40dVlqYUVIXzdadw?oc=5)
 
 ---
 

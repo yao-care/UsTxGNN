@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cognitive decline (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cognitive decline (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
-# cognitive decline (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cognitive decline (alzheimer disease)?">
-<strong>cognitive decline (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cognitive decline” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,70 @@ This page brings together the latest health news about “cognitive decline” a
 </div>
 
 ## Related News (50)
+
+### [Common, treatable condition often linked to death in Parkinson’s and dementia patients - Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc25lMGJFVnoyY01KamRvb2RzbzEtMEdoQUtTUmx5TWduaXJJRVJoX085LUhIMTBuUGVtM09iOUVMNFpuV1ZUWk9XZ3UzaWRwM1ZqNzlVUU12bTZQVTBIdUJtNkRRVlRWZFZOWUFlVkNWaEFuR3FrLXBWbDNQTHZac1NGZks5SDB2cjBXS2RfNUZYRUJ6dVJhUTVuejdydDNHdmFIbnh6YVXSAa4BQVVfeXFMTnM0OGdyb2kyRl90c3dNMG5MR0VFLTViNHJtUHNyeFlELTBRM3M2SGNkZUwtODYySFhPMEZrQzhxbnRpcnJrUFlxOXBFczB1dmhyb0NyS0E0a213ZkZ1cXprZExtdzBTbzhxeHphLWRremJ3Y2dhVzRZMXZkNHptbThVY201WTR2Vm1JZVpBeXg4YW11Y2oyQmVKeDFlUEt3VlNZcVhHWDZDRGl3Q2lB?oc=5)
+
+2026-12-21
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc25lMGJFVnoyY01KamRvb2RzbzEtMEdoQUtTUmx5TWduaXJJRVJoX085LUhIMTBuUGVtM09iOUVMNFpuV1ZUWk9XZ3UzaWRwM1ZqNzlVUU12bTZQVTBIdUJtNkRRVlRWZFZOWUFlVkNWaEFuR3FrLXBWbDNQTHZac1NGZks5SDB2cjBXS2RfNUZYRUJ6dVJhUTVuejdydDNHdmFIbnh6YVXSAa4BQVVfeXFMTnM0OGdyb2kyRl90c3dNMG5MR0VFLTViNHJtUHNyeFlELTBRM3M2SGNkZUwtODYySFhPMEZrQzhxbnRpcnJrUFlxOXBFczB1dmhyb0NyS0E0a213ZkZ1cXprZExtdzBTbzhxeHphLWRremJ3Y2dhVzRZMXZkNHptbThVY201WTR2Vm1JZVpBeXg4YW11Y2oyQmVKeDFlUEt3VlNZcVhHWDZDRGl3Q2lB?oc=5)
+
+---
+
+### [New clues to the origins of Alzheimer's disease: Study links Src protein to abnormal changes in tau - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd2hyRExCVEg0dEVDcll0V1hXUU9oZGd2UDZoU1dsSEl5OF8yazhBU3VGM1FKX0VFVWM1aV9ucnBYcF85OHFnZXpPOTZCeFd5YmlDVVZqNGJfbFBPWXVLZzY0d1ZFNVVUd2VleXR3VUpwQWRSNG02dkdoeW5ZdFdScmFYUQ?oc=5)
+
+2026-12-21
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd2hyRExCVEg0dEVDcll0V1hXUU9oZGd2UDZoU1dsSEl5OF8yazhBU3VGM1FKX0VFVWM1aV9ucnBYcF85OHFnZXpPOTZCeFd5YmlDVVZqNGJfbFBPWXVLZzY0d1ZFNVVUd2VleXR3VUpwQWRSNG02dkdoeW5ZdFdScmFYUQ?oc=5)
+
+---
+
+### [Scientists hail ‘major step forward’ with jab that could halt dementia - The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjNFOVFJWjNmdVV5SDN1RzlMZWN1LWhKNng3VGdyVVIzaHM4RzZ0dFVIUnhPckJORzNBVGxiMlE5bXRaOUtHdzlrVUxhNGt6N2tFNVRBcllzZmFHRFBkQjRhUzItdlpGZURZR2dMTk5yMHh2bzl6TDlmSWtBdjNoZzYxX1k0TWJCOGY0MUEzYmlLbjV5d2pfODdn?oc=5)
+
+2026-12-21
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjNFOVFJWjNmdVV5SDN1RzlMZWN1LWhKNng3VGdyVVIzaHM4RzZ0dFVIUnhPckJORzNBVGxiMlE5bXRaOUtHdzlrVUxhNGt6N2tFNVRBcllzZmFHRFBkQjRhUzItdlpGZURZR2dMTk5yMHh2bzl6TDlmSWtBdjNoZzYxX1k0TWJCOGY0MUEzYmlLbjV5d2pfODdn?oc=5)
+
+---
+
+### [These 3 common sleep habits may be quietly aging your brain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
+
+2026-12-21
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
+
+---
+
+### [Jab raises hope for Alzheimer’s cure after early trial results - The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5)
+
+2026-12-20
+
+Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5)
+
+---
+
+### [One simple weekly habit could cut dementia risk by up to 67%, study finds - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlbSAaIBQVVfeXFMT0tTRlNNUjZhY2djaS01a1FaX0RXbzdVU1VJcjJzalVTVU90cnZJcjZuOWFGSUViaWNwdGt2djdkcXl5enkyNG9fSTZZQUktWlNZUV9ZbHgteTBMdFdYRmtZV1dlWEUxSjBaNEJtNTFsemFmQ1gyTVBfREd3RjlSdjJSYndoVE0tU29NbS1laDRYd1lUbU5nRmVrdE44eFhuajJ3?oc=5)
+
+2026-12-20
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlbSAaIBQVVfeXFMT0tTRlNNUjZhY2djaS01a1FaX0RXbzdVU1VJcjJzalVTVU90cnZJcjZuOWFGSUViaWNwdGt2djdkcXl5enkyNG9fSTZZQUktWlNZUV9ZbHgteTBMdFdYRmtZV1dlWEUxSjBaNEJtNTFsemFmQ1gyTVBfREd3RjlSdjJSYndoVE0tU29NbS1laDRYd1lUbU5nRmVrdE44eFhuajJ3?oc=5)
+
+---
+
+### [One simple weekly habit could cut dementia risk by up to 67%, study finds - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
+
+2026-12-20
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
+
+---
+
+### [People with dementia may live longer if they also have an ‘unhealthy’ characteristic: study - New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5)
+
+2026-12-20
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5)
+
+---
 
 ### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
@@ -61,14 +125,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUx
 2026-12-18
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
-
----
-
-### [Your voice may reveal how fast your brain and body are aging - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
-
-2026-12-18
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUXRWUW04c2tNRnhVVjRVVlNaem92TWc3WlRBakFPY3RIVGNTQ1o4ZnNOYnhNQVRUbVoyckZIcDVQUUl4WlNQaHN1YVlDVm5nNG5hclZpY2hCemRUOEJBZkV4Tk5iSFp6SEZlZWNPUQ?oc=5)
 
 ---
 
@@ -157,6 +213,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+---
+
+### [Low-Carb, High-Fat Diet Linked to Slower Cognitive Decline - Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
+
+2026-12-14
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
 
 ---
 
@@ -365,70 +429,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjh1
 2026-12-03
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzd5RVkyZ2dzcEhVQVQ2V2ZiajduRW5rRWN1dG5pc01PQVd0VW0xd2o5dVN3Yy0yeFBBOUs4WnpDNjhnSTdXRjVCUjlJREJRX2tOSEMwSHlZMEJjZmF5eV9nTXVaMW1BT3Vvb3p0b3E0ZHAtbDRDYS11bnJWaG1QM09PZ0Y5ejhNT2RnYWtVRWV3am1abUkzSUdVQ2dBb09GVW9VRQ?oc=5)
-
----
-
-### [Drinking A Few Cups Of This May Dramatically Lower Your Dementia Risk](https://news.google.com/rss/articles/CBMihgFBVV95cUxONndtTmp0WTk1blFtZFM3am1hd0hTNFNpOUF4TmI2OFMzbTgxVTFEUTBmWUR5SUdPX0NVVmY2TUN2d2pHZTNXRnZLNHFwa2c3YmRoSmM1eUYwSW5TMjF4LW1sMXE1bVRMdlNpQkg0M0hyN0dvUWFhSmFtM3NDazRBckhpMWF0UdIBiwFBVV95cUxNdC1oR0J1c2xXY2xyVFVOZ2k1UmZXUU1jcjk2QUZ2ZGtRUDFQam14SUxMcEtIQnRiemJnall3NVdjbFdDcWNvUzFMWkw3OTFnd0Fpdk90NmwzOF9QYnlhQzU2MXNIWDctUDhyU0ctTXlGa1JmY1dIdHhaVWl3RTJlak53ZXd2ekFuMm5Z?oc=5)
-
-2026-12-03
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMihgFBVV95cUxONndtTmp0WTk1blFtZFM3am1hd0hTNFNpOUF4TmI2OFMzbTgxVTFEUTBmWUR5SUdPX0NVVmY2TUN2d2pHZTNXRnZLNHFwa2c3YmRoSmM1eUYwSW5TMjF4LW1sMXE1bVRMdlNpQkg0M0hyN0dvUWFhSmFtM3NDazRBckhpMWF0UdIBiwFBVV95cUxNdC1oR0J1c2xXY2xyVFVOZ2k1UmZXUU1jcjk2QUZ2ZGtRUDFQam14SUxMcEtIQnRiemJnall3NVdjbFdDcWNvUzFMWkw3OTFnd0Fpdk90NmwzOF9QYnlhQzU2MXNIWDctUDhyU0ctTXlGa1JmY1dIdHhaVWl3RTJlak53ZXd2ekFuMm5Z?oc=5)
-
----
-
-### [A Gift Guide for Everyone, No One, and Karen, Who Has Dementia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNERqMXFMUm4zOGJZTUloQy1GcTFqMU5PTmk0OGJhSGhEbVE1NFFZWkZ1ZEZMZlI5X2ExVmo2NDBhallHM3ZtQmlrWC1COUFHcTBnRHhiS1MxdWRacjZSSl9oYzNQdUxhdDVBSHRyV3pCbE5pTDJvLWUwOA?oc=5)
-
-2026-12-03
-
-Source: [Longreads](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNERqMXFMUm4zOGJZTUloQy1GcTFqMU5PTmk0OGJhSGhEbVE1NFFZWkZ1ZEZMZlI5X2ExVmo2NDBhallHM3ZtQmlrWC1COUFHcTBnRHhiS1MxdWRacjZSSl9oYzNQdUxhdDVBSHRyV3pCbE5pTDJvLWUwOA?oc=5)
-
----
-
-### [Sleep disorder linked to tenfold Parkinson’s, dementia risk, but coffee may help - South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
-
-2026-12-03
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
-
----
-
-### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
-2026-12-03
-
-Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
----
-
-### [Scientists Link Herpes Virus to 44% Higher Risk of Alzheimer’s](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN3pNMmNVcjhEeXl6TThfa3RGc2V4UkZEaDlqcUktTjlKYUNSbWZYWGhXa3h4eVdFZy0wdUJpYUNudWY3LTVPblhEVlhPT1BGckI5UWpiSFQ2ZlR5cUlEQXBiQ2g0Y1AtRkhPZ1cyd2VCSmNWT3poTlhXbUoxbDRkNXNyZUo5c0tYWW9CaVNhdkE?oc=5)
-
-2026-12-02
-
-Source: [Gizmodo](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN3pNMmNVcjhEeXl6TThfa3RGc2V4UkZEaDlqcUktTjlKYUNSbWZYWGhXa3h4eVdFZy0wdUJpYUNudWY3LTVPblhEVlhPT1BGckI5UWpiSFQ2ZlR5cUlEQXBiQ2g0Y1AtRkhPZ1cyd2VCSmNWT3poTlhXbUoxbDRkNXNyZUo5c0tYWW9CaVNhdkE?oc=5)
-
----
-
-### ['My little girl, 3, has dementia and time is running out to save her' - The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
-
-2026-12-02
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
-
----
-
-### [‘I raised £500k for my daughter, 3, who has rare childhood dementia - but time is running out to find a cure’ - The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdERXZ1ZIZTZXMFVLaGxxRVRVZktpaE0xd3d5ZVQ2X2xCczV3dkRWc0RVY0VxdTcwYXpBb1JHeVlvVC1WaEtob3N2QnVhWHVZdTRpR0pEOTRPTlBIUDZIUXcweGMzRjRvNEgwa3dnc2VfRnBJXzNhUEtXbjJ5UGdfYkdpdy1kY1FUT3JMQjlBSktMWlNkM1hRaFnSAZwBQVVfeXFMUHlCYXREV2dWSGU2VzBVS2hscUVUVWZLaWhNMXd3eWVUNl9sQnM1d3ZEVnNEVWNFcXU3MGF6QW9SR3lZb1QtVmhLaG9zdkJ1YVh1WXU0aUdKRDk0T05QSFA2SFF3MHhjM0Y0bzRIMGt3Z3NlX0ZwSV8zYVBLV24yeVBnX2JHaXctZGNRVE9yTEI5QUpLTFpTZDNYUWhZ?oc=5)
-
-2026-12-02
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUJhdERXZ1ZIZTZXMFVLaGxxRVRVZktpaE0xd3d5ZVQ2X2xCczV3dkRWc0RVY0VxdTcwYXpBb1JHeVlvVC1WaEtob3N2QnVhWHVZdTRpR0pEOTRPTlBIUDZIUXcweGMzRjRvNEgwa3dnc2VfRnBJXzNhUEtXbjJ5UGdfYkdpdy1kY1FUT3JMQjlBSktMWlNkM1hRaFnSAZwBQVVfeXFMUHlCYXREV2dWSGU2VzBVS2hscUVUVWZLaWhNMXd3eWVUNl9sQnM1d3ZEVnNEVWNFcXU3MGF6QW9SR3lZb1QtVmhLaG9zdkJ1YVh1WXU0aUdKRDk0T05QSFA2SFF3MHhjM0Y0bzRIMGt3Z3NlX0ZwSV8zYVBLV24yeVBnX2JHaXctZGNRVE9yTEI5QUpLTFpTZDNYUWhZ?oc=5)
-
----
-
-### [Thousands to join groundbreaking dementia blood test study involving London - London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
-
-2026-12-02
-
-Source: [London Now](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYllhTV85WXVhSnFxSWlmUEdPc3ZNd184VUs5QUNDVmRCMjdxamFoN3R2MnZSRnRhb3NxMmd3NXhZdTBFZ0V1VG1tcmRma25qMVpnZ2NoVC0zNk5UMmhLMW1fTE1MQ0Q3MjVjbFloeXBOeklMUmFCYUR1WHlvYWYwb3ItQ2dNTlZjTU80LTBVZVJZcm5SUzhscFZwMk5BSzJ0Q3c?oc=5)
 
 ---
 

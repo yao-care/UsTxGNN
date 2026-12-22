@@ -3,9 +3,9 @@ layout: default
 title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about enlarged heart (cardiomyopathy). 5 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 6 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # enlarged heart (cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
-<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “enlarged heart” and 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Reversible Dilated Cardiomyopathy Caused by Neuroblastoma: - JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
+
+2026-12-17
+
+Source: [JACC Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE93dWxvZzY2MTE0bTNLSm9IU3ZldHBLNmNxRjFWSTdWYXo3Rjd1bnhHOTJySUIwRUhXOHFrNEpNc3d0MTlGREg3MmxCemJOMnhhSlNQc3g3X3ZmdmxVQkVnWURJdkJDeTVpVlE?oc=5)
+
+---
 
 ### [RBM20 Review Weighs Granule Toxicity in Inherited Cardiomyopathy](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUlPWExtU3J3YmxwT2N4bVNSaHlIUGx5d0JKbzI4T0tGcXYyUDZRbkUwNHlJX29RSTVUVXcwU1UzRXRBUHZfZTIwalhrUEhEcVZKcGppTlFidWJTYmx6RE5uLV90X0NsOTZrX0FhR0o2aWc0UUh0eGFHenE3cTJ1ZmRCcGRaZ0xtczRDUUstaUdaY1U?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenbendazole. 10 predicted indications."
 permalink: /news/fenbendazole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Fenbendazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Fenbendazole?">
-<strong>Fenbendazole</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Fenbendazole</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Fenbendazole with the latest
 <p><a href="{{ '/drugs/fenbendazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (49)
+
+### [BCG Review Links Bladder Cancer Response to Myeloid Cell Function](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWY1Sm54Y2RwVkpHeHFyaUFlcUxsTkJ6MjI0RUNUamRMOTN2Nm5ZMVVqS1RZSXVOR3Yzc05YV3NlaHNqY081UDdUMjdtN3B3ejkzLXozN3JCRWEyZ05ZbXZPTVZPRENxMDlraExHb2xkSThDRmFES0g0LWtOTFNrRkJBZ2xxZVpEZFFuVkU0WTU4WFBl?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWY1Sm54Y2RwVkpHeHFyaUFlcUxsTkJ6MjI0RUNUamRMOTN2Nm5ZMVVqS1RZSXVOR3Yzc05YV3NlaHNqY081UDdUMjdtN3B3ejkzLXozN3JCRWEyZ05ZbXZPTVZPRENxMDlraExHb2xkSThDRmFES0g0LWtOTFNrRkJBZ2xxZVpEZFFuVkU0WTU4WFBl?oc=5)
+
+---
+
+### [Bacillus Calmette–Guérin (BCG): A Cornerstone of Bladder Cancer Immunotherapy – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects](https://news.google.com/rss/articles/CBMiYEFVX3lxTE53dUJpRl9PSlVvYTk3OHBac1Z6RU9iYVI0cnYzaE52dUNmSUpqeE9GUkVlSG9VVHQ1UVREdHpRNV9yQmJFWjctc082MzZEQk5DS3g0eUc2azNLR1JObTE3dA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE53dUJpRl9PSlVvYTk3OHBac1Z6RU9iYVI0cnYzaE52dUNmSUpqeE9GUkVlSG9VVHQ1UVREdHpRNV9yQmJFWjctc082MzZEQk5DS3g0eUc2azNLR1JObTE3dA?oc=5)
+
+---
+
+### [Preoperative Gustave Roussy Immune Score and oncological outcomes in primary non-muscle-invasive bladder cancer treated with BCG immunotherapy: a retrospective single-center study](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaWMwaFZuRGxVVFEzYXd0YnhURDh5UE5YQnJtMHFnc2ZXLVdwNTNvUVdKcFNOQXhxc3VWMEppWU1CNE5CajI3N3pLT2c2dWN6bDN4dXJHMkpVczd5MlNhazBtTDRtM2ZPR3F1V3ZoYzdnNTRYeGczelBRM0gwRVNMX2F2Q1FiMUQzVHc4d2ZJZVRSX3NmYUlJNDZRVHdNZEJFUC10dVdpMkd0Vk9hb1F6WnhfdUVHRGRyUk8tWGt6MVJEODNJSGlqWU1oWGVJSkRKZHBZNjlTRnJkUTVlSjR2MXVUN0pFeEhpdElFZXRrWlRmRjdKWExFUmdnTDd6TFhVZEY2TXNQc0laU1AwU24tTnlrYVNQSzVWVDhVTUxGNVA2M3RnbEJOelRlaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span> <span class="news-indication-tag">muscle-invasive bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5); “muscle-invasive bladder cancer” → predicted indication “infiltrating bladder urothelial carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwJBVV95cUxQaWMwaFZuRGxVVFEzYXd0YnhURDh5UE5YQnJtMHFnc2ZXLVdwNTNvUVdKcFNOQXhxc3VWMEppWU1CNE5CajI3N3pLT2c2dWN6bDN4dXJHMkpVczd5MlNhazBtTDRtM2ZPR3F1V3ZoYzdnNTRYeGczelBRM0gwRVNMX2F2Q1FiMUQzVHc4d2ZJZVRSX3NmYUlJNDZRVHdNZEJFUC10dVdpMkd0Vk9hb1F6WnhfdUVHRGRyUk8tWGt6MVJEODNJSGlqWU1oWGVJSkRKZHBZNjlTRnJkUTVlSjR2MXVUN0pFeEhpdElFZXRrWlRmRjdKWExFUmdnTDd6TFhVZEY2TXNQc0laU1AwU24tTnlrYVNQSzVWVDhVTUxGNVA2M3RnbEJOelRlaw?oc=5)
+
+---
+
+### [Bladder cancer vaccine being developed after melanoma vaccine results](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [Newstalk](https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUxOdnRyVVJVSTk4VlBjTEFXUjllSmVUbmxndzI4VmozZk1JZ0FVMlNIVWV5SHdKZVBiVkg4c0FCU2pudEFPdHk5QUZkQ0J5bks0Nl96bGVLVi1oUFFZalFsazdZOExIcHpVZg?oc=5)
+
+---
 
 ### [Katie S. Murray, DO, recaps bladder cancer highlights from SUO 2026 - Urology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPalBfdzZHWnhHSXRaTWtJc0t0UDVhU1h4SDVjYTV1MDF5NmlUTGtTU2h3LWE3aEdSa3lJT2FWbWt3VmpKUUNWcTI2Z2NreEhFU2o3SmxTamM1T0dYbmhVWUhsOWRQNkVMQzRqVTkyS1VuMDNkNXlQVENCeVlYWVkzcGdtTkdreUJTdkgxclllOTNqZXp2OVFuaUFnbjk?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ischemic stroke (cerebral infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ischemic stroke (cerebral infarction). 3 articles, 4 related drugs."
+description: "Health news about ischemic stroke (cerebral infarction). 4 articles, 4 related drugs."
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # ischemic stroke (cerebral infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about ischemic stroke (cerebral infarction)?">
-<strong>ischemic stroke (cerebral infarction)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>ischemic stroke (cerebral infarction)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “ischemic stroke” and
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Ninety-Day Acute Ischemic Stroke Readmission in People Hospitalized With Migraine With Aura - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+2026-12-20
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
+
+---
 
 ### [Immunological signatures of lactylation-related genes in ischemic stroke: a bulk and single-cell transcriptomic study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOY2xyVmZZaHI0YXowSXAzaUVicGlMZEhLOURPSUZoSWlpY3JxVnBkSTBYTUVYN2JTcU01ajhMbVNGdWp6VkxsY2R6S2tjbkhFRDZtYm03Qmh4YUlnT1Zz?oc=5)
 

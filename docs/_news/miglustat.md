@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <li>autosomal ichthyosis syndrome with fatal disease course</li>
 <li>cholesteryl ester storage disease</li>
 <li>Krabbe disease</li>
-<li>metachromatic leukodystrophy</li>
+<li class="indication-matched">metachromatic leukodystrophy<span class="indication-tag">📰 metachromatic leukodystrophy</span></li>
 <li>Wolman disease with hypolipoproteinemia and acanthocytosis</li>
 <li>encephalopathy due to prosaposin deficiency</li>
 <li>Tay-Sachs disease</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Tom Fahn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3VYdU55dXpTQ3lta2I5bXBUek9SWUVtckRrUkxhQkdYUEc5S2ZfTXFFZkd0Sy1xdWNSVTdZYXFNVFZieW16dWIwM0g4WFdmMlZ2Zms0MUdXdUp6bUU4RVJ6T09aUXZLdkNHcG95R1JsZEUtdkN1S3RxcTdWLU9pZzVJcGhIa19MaTNCOQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <span class="news-basis">Link: “FAHN” → predicted indication “fatty acid hydroxylase-associated neurodegeneration” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3VYdU55dXpTQ3lta2I5bXBUek9SWUVtckRrUkxhQkdYUEc5S2ZfTXFFZkd0Sy1xdWNSVTdZYXFNVFZieW16dWIwM0g4WFdmMlZ2Zms0MUdXdUp6bUU4RVJ6T09aUXZLdkNHcG95R1JsZEUtdkN1S3RxcTdWLU9pZzVJcGhIa19MaTNCOQ?oc=5)
+
+---
+
+### [Gallbladder Abnormalities in Children: An Early Clue for Metachromatic Leukodystrophy](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmFfZWVIcGZPelhpUGZWNFhXalFTWW5nNHRpZnFKUllmTmRGVGtpNEc4S3JaNEZYa1IzSmZZTGZ4T0RXWGxaaGQzUkJrRmtqUVdiOVVkMTI4WE53TnNJVVgwTG9rOXNnWEhyaDQ4WnN1X0hOaHhrRTBYb00xZnIwUk9ncEV2NFBnX3NjZFJTY3JxWmkzOGVFVUFoZGJ5RVdpcENVVnM2SDhHbTEzU1BGb3hlX3drcjRTVHNoa2RiTl8yUXhPU2pZ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">metachromatic leukodystrophy</span>
+
+<span class="news-basis">Link: “metachromatic leukodystrophy” → predicted indication “metachromatic leukodystrophy” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmFfZWVIcGZPelhpUGZWNFhXalFTWW5nNHRpZnFKUllmTmRGVGtpNEc4S3JaNEZYa1IzSmZZTGZ4T0RXWGxaaGQzUkJrRmtqUVdiOVVkMTI4WE53TnNJVVgwTG9rOXNnWEhyaDQ4WnN1X0hOaHhrRTBYb00xZnIwUk9ncEV2NFBnX3NjZFJTY3JxWmkzOGVFVUFoZGJ5RVdpcENVVnM2SDhHbTEzU1BGb3hlX3drcjRTVHNoa2RiTl8yUXhPU2pZ?oc=5)
 
 ---
 

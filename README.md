@@ -24,18 +24,18 @@ Drug repurposing predictions for United States FDA-approved drugs using the TxGN
 | **Unique Drugs** | 1,666 |
 | **Unique Indications** | 17,041 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 953 MK / 5,340 CUD |
+| **FHIR Resources** | 1,198 MK / 6,624 CUD |
 
 ### Evidence Level Distribution
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
-| **L1** | 14 | Multiple Phase 3 RCTs |
-| **L2** | 38 | Single RCT or multiple Phase 2 |
-| **L3** | 32 | Observational studies |
-| **L4** | 59 | Preclinical / mechanistic studies |
-| **L5** | 777 | Computational prediction only |
-| **N/A** | 33 | Known uses only (no new prediction) |
+| **L1** | 18 | Multiple Phase 3 RCTs |
+| **L2** | 49 | Single RCT or multiple Phase 2 |
+| **L3** | 35 | Observational studies |
+| **L4** | 68 | Preclinical / mechanistic studies |
+| **L5** | 985 | Computational prediction only |
+| **N/A** | 43 | Known uses only (no new prediction) |
 
 ### By Source
 

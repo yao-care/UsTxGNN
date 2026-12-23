@@ -85,7 +85,13 @@ None of the publications below tests anagrelide in reactive thrombocytosis. They
 
 ## US Market Information
 
-Ten US licences are on record: five valid and five cancelled. All are single-ingredient oral capsules. The licence records carry no approved-indication text.
+The US licences on record are all single-ingredient oral capsules, and the licence records carry no approved-indication text. The current number and status of the FDA applications are shown in the Quick Overview and in the table under US Market Information.
+
+<!-- review:begin us-lic-20261223-anagrelide_hydrochloride_anhydrous-1 -->
+
+> **Review correction (2026-12-23)**: Originally stated: "Ten US licences are on record: five valid and five cancelled. All are single-ingredient oral capsules. The licence records carry no approved-indication text." Removed the hard-coded counts ("five valid and five cancelled"): one application has since been discontinued in Drugs@FDA, so the sentence no longer matched the data and the weekly licence refresh could not update the page. Counts and status are maintained by the programme in the Quick Overview and the licence table. Source: [FDA – Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/).
+
+<!-- review:end us-lic-20261223-anagrelide_hydrochloride_anhydrous-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,11 +132,12 @@ No clinical trial or publication directly studies anagrelide in reactive thrombo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-20 | "Detailed mechanism of action data from a curated drug database was not available for this report, so the description here relies on the mechanistic summary compiled for the prediction" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+| 2026-12-23 | Ten US licences are on record: five valid and five cancelled. All are single-ingredient oral capsules. The licence records carry no approved-indication text. | Corrected | [FDA – Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/) |
 
 <!-- review:end log -->
 

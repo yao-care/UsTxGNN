@@ -113734,6 +113734,24 @@
           "url": "https://www.who.int/teams/health-product-and-policy-standards/inn"
         }
       ]
+    },
+    {
+      "id": "us-lic-20261223-anagrelide_hydrochloride_anhydrous-1",
+      "drug": "anagrelide_hydrochloride_anhydrous",
+      "file": "anagrelide_hydrochloride_anhydrous.md",
+      "action": "correct",
+      "claim": "Ten US licences are on record: five valid and five cancelled. All are single-ingredient oral capsules. The licence records carry no approved-indication text.",
+      "replacement": "The US licences on record are all single-ingredient oral capsules, and the licence records carry no approved-indication text. The current number and status of the FDA applications are shown in the Quick Overview and in the table under US Market Information.",
+      "note": "Removed the hard-coded counts (\"five valid and five cancelled\"): one application has since been discontinued in Drugs@FDA, so the sentence no longer matched the data and the weekly licence refresh could not update the page. Counts and status are maintained by the programme in the Quick Overview and the licence table.",
+      "finding": "2026-12-22／23 每週許可證排程 checker M3：正文寫死張數與事實層（10 張、有效 4）矛盾，頁面被還原、排程失敗",
+      "checked": "2026-12-23",
+      "status": "active",
+      "sources": [
+        {
+          "title": "FDA – Drugs@FDA",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+        }
+      ]
     }
   ]
 }

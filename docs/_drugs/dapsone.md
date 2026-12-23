@@ -7,8 +7,8 @@ evidence_level: L1
 indication_count: 1
 monitor_inn: "DAPSONE"
 predicted_indications: ["pneumocystosis"]
-last_modified_at: 2026-11-24
-description: "Dapsone: predicted new indication Pneumocystosis (evidence level L1). In the US: 29 FDA applications (23 active)"
+last_modified_at: 2026-12-23
+description: "Dapsone: predicted new indication Pneumocystosis (evidence level L1). In the US: 30 FDA applications (24 active)"
 ---
 
 # Dapsone
@@ -50,8 +50,8 @@ with **10 clinical trials** and **20 publications** currently supporting this di
 | Predicted New Indication | Pneumocystosis |
 | TxGNN Prediction Score | 0.9973 |
 | Evidence Level | L1 |
-| US Market Status | Marketed (active FDA-approved applications: 23 of 29) |
-| Number of FDA Applications | 29 (active: 23) |
+| US Market Status | Marketed (active FDA-approved applications: 24 of 30) |
+| Number of FDA Applications | 30 (active: 24) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?
@@ -112,7 +112,7 @@ The five below are representative.
 | ANDA204380 | DAPSONE | ACTAVIS LLC | Tablet; oral | Valid |
 | ANDA206505 | DAPSONE | NOVITIUM PHARMA | Tablet; oral | Valid |
 
-Showing 5 of 29 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 30 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

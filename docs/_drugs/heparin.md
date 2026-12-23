@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "HEPARIN"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets"]
-last_modified_at: 2026-11-24
-description: "Heparin: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In the US: 89 FDA applications (33 active)"
+last_modified_at: 2026-12-23
+description: "Heparin: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In the US: 90 FDA applications (34 active)"
 ---
 
 # Heparin
@@ -50,8 +50,8 @@ but **no clinical trials and no publications** currently support this prediction
 | Predicted New Indication | Thrombophilia due to protein C deficiency, autosomal recessive |
 | TxGNN Prediction Score | 0.9929 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 33 of 89) |
-| Number of FDA Applications | 89 (active: 33) |
+| US Market Status | Marketed (active FDA-approved applications: 34 of 90) |
+| Number of FDA Applications | 90 (active: 34) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -82,7 +82,7 @@ Currently no related literature available.
 | ANDA090808 | HEPARIN SODIUM | SAGENT PHARMS | Injectable; injection | Valid |
 | ANDA090809 | HEPARIN SODIUM | SAGENT PHARMS | Injectable; injection | Valid |
 
-Showing 5 of 89 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 90 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

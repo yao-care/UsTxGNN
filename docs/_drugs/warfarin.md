@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 1298
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "WARFARIN"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "rheumatoid arthritis", "breast fibrocystic disease", "benign mammary dysplasia"]
-description: "Warfarin: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In the US: 21 FDA applications (6 active)"
+description: "Warfarin: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In the US: 21 FDA applications (5 active)"
 ---
 
 # Warfarin
@@ -52,8 +52,8 @@ This is largely an extension of warfarin's existing anticoagulant use rather tha
 | Predicted New Indication | Heparin cofactor 2 deficiency |
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L5 (conditional; see below) |
-| US Market Status | Marketed (active FDA-approved applications: 6 of 21) |
-| Number of FDA Applications | 21 (active: 6) |
+| US Market Status | Marketed (active FDA-approved applications: 5 of 21) |
+| Number of FDA Applications | 21 (active: 5) |
 | Recommended Decision | Hold |
 
 **Note on evidence level:** The L1 grade for thrombophilia rests on a single Phase 3 trial of unknown status that tests a D-dimer-guided strategy, not warfarin alone. It does not meet the "≥2 completed Phase 3 RCTs" definition, so it should be read as conditional at best.
@@ -130,7 +130,7 @@ None of the literature evaluates warfarin as a treatment in a controlled setting
 | ANDA040416 | JANTOVEN | UPSHER SMITH LABS | Tablet; oral | Valid |
 | ANDA040616 | WARFARIN SODIUM | PLIVA | Tablet; oral | Valid |
 | ANDA040663 | WARFARIN SODIUM | ZYDUS PHARMS USA | Tablet; oral | Valid |
-| ANDA090935 | WARFARIN SODIUM | INVAGEN PHARMS | Tablet; oral | Valid |
+| ANDA090935 | WARFARIN SODIUM | INVAGEN PHARMS | Tablet; oral | Discontinued in Drugs@FDA |
 
 Showing 5 of 21 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 

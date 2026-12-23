@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "BENAZEPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
-last_modified_at: 2026-11-24
-description: "Benazepril: predicted new indication malignant hypertensive renal disease (evidence level L5). In the US: 34 FDA applications (22 active)"
+last_modified_at: 2026-12-23
+description: "Benazepril: predicted new indication malignant hypertensive renal disease (evidence level L5). In the US: 34 FDA applications (23 active)"
 ---
 
 # Benazepril
@@ -56,8 +56,8 @@ So far, **no clinical trials and no publications** directly studying this diseas
 | Predicted New Indication | malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9965 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 22 of 34) |
-| Number of FDA Applications | 34 (active: 22) |
+| US Market Status | Marketed (active FDA-approved applications: 23 of 34) |
+| Number of FDA Applications | 34 (active: 23) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

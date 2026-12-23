@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB09299
 monitor_inn: "Tenofovir alafenamide"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 description: "Tenofovir Alafenamide Fumarate: predicted new indication Simian immunodeficiency virus infection (evidence level L5). In the US: 14 FDA applications (10 active)"
 ---
 
@@ -51,8 +51,8 @@ but the data compiled for this report contain **no clinical trials** and **8 pub
 | Predicted New Indication | Simian immunodeficiency virus infection |
 | TxGNN Prediction Score | 0.9989 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 10 of 14) |
-| Number of FDA Applications | 14 (active: 10) |
+| US Market Status | Marketed (active FDA-approved applications: 9 of 14) |
+| Number of FDA Applications | 14 (active: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -93,7 +93,7 @@ The following lists single-ingredient products only.
 | ANDA214226 | TENOFOVIR ALAFENAMIDE | LUPIN | Tablet; oral | Valid |
 | NDA208464 | VEMLIDY | GILEAD SCIENCES INC | Tablet; oral | Valid |
 | ANDA214059 | EMTRICITABINE AND TENOFOVIR ALAFENAMIDE FUMARATE | CIPLA LTD | Tablet; oral | Valid |
-| ANDA214173 | EMTRICITABINE AND TENOFOVIR ALAFENAMIDE FUMARATE | NATCO | Tablet; oral | Valid |
+| ANDA214173 | EMTRICITABINE AND TENOFOVIR ALAFENAMIDE FUMARATE | NATCO | Tablet; oral | Discontinued in Drugs@FDA |
 | ANDA214216 | EMTRICITABINE AND TENOFOVIR ALAFENAMIDE FUMARATE | MACLEODS PHARMS | Tablet; oral | Valid |
 
 Showing 5 of 14 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "EDARAVONE"
 predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis"]
-last_modified_at: 2026-11-20
-description: "Edaravone: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In the US: 9 FDA applications (5 active)"
+last_modified_at: 2026-12-23
+description: "Edaravone: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In the US: 10 FDA applications (6 active)"
 ---
 
 # Edaravone
@@ -50,8 +50,8 @@ but there are currently **0 clinical trials** and **0 publications** supporting 
 | Predicted New Indication | Heparin cofactor 2 deficiency |
 | TxGNN Prediction Score | 0.9947 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 5 of 9) |
-| Number of FDA Applications | 9 (active: 5) |
+| US Market Status | Marketed (active FDA-approved applications: 6 of 10) |
+| Number of FDA Applications | 10 (active: 6) |
 | Recommended Decision | Hold |
 
 A second prediction, **factor 5 excess with spontaneous thrombosis** (score 0.9906), was also generated. It likewise has no supporting trials or literature and is discussed briefly below.
@@ -90,7 +90,7 @@ Currently no related literature available.
 | ANDA218349 | EDARAVONE | ZYDUS PHARMS | Solution; intravenous | Valid |
 | NDA215446 | RADICAVA ORS | SHIONOGI | Suspension; oral | Valid |
 
-Showing 5 of 9 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 10 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

@@ -8,8 +8,8 @@ indication_count: 5
 drugbank_id: DB08875
 monitor_inn: "Cabozantinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "angiolipoma"]
-last_modified_at: 2026-12-20
-description: "Cabozantinib S-Malate: predicted new indication Liposarcoma (evidence level L5). In the US: 4 FDA applications (4 active)"
+last_modified_at: 2026-12-23
+description: "Cabozantinib S-Malate: predicted new indication Liposarcoma (evidence level L5). In the US: 4 FDA applications (3 active)"
 ---
 
 # Cabozantinib S-Malate
@@ -51,8 +51,8 @@ No cited study isolates liposarcoma itself, so the evidence remains at the model
 | Predicted New Indication | Liposarcoma |
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 4 of 4) |
-| Authorization Number | 4 (active: 4) |
+| US Market Status | Marketed (active FDA-approved applications: 3 of 4) |
+| Authorization Number | 4 (active: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -82,7 +82,7 @@ The very high TxGNN score (0.9983) is consistent with this rationale, but it is 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
 | ANDA213878 | CABOZANTINIB S-MALATE | MSN | Tablet; oral | Valid |
-| ANDA217870 | CABOZANTINIB S-MALATE | CIPLA | Tablet; oral | Valid |
+| ANDA217870 | CABOZANTINIB S-MALATE | CIPLA | Tablet; oral | Discontinued in Drugs@FDA |
 | NDA203756 | COMETRIQ | EXELIXIS | Capsule; oral | Valid |
 | NDA208692 | CABOMETYX | EXELIXIS INC | Tablet; oral | Valid |
 

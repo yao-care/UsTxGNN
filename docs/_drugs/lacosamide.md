@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "LACOSAMIDE"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "insomnia (disease)", "migraine with brainstem aura", "myofascial pain syndrome", "obsessive-compulsive disorder", "papillary conjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Lacosamide: predicted new indication Manic bipolar affective disorder (evidence level L5). In the US: 48 FDA applications (40 active)"
+last_modified_at: 2026-12-23
+description: "Lacosamide: predicted new indication Manic bipolar affective disorder (evidence level L5). In the US: 48 FDA applications (39 active)"
 ---
 
 # Lacosamide
@@ -52,8 +52,8 @@ Evidence is strongest for active-comparator trials against propranolol and topir
 | Predicted New Indication | Manic bipolar affective disorder |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 40 of 48) |
-| Number of FDA Applications | 48 (active: 40) |
+| US Market Status | Marketed (active FDA-approved applications: 39 of 48) |
+| Number of FDA Applications | 48 (active: 39) |
 | Recommended Decision | Proceed with Guardrails |
 
 Note: The top-ranked TxGNN prediction is manic bipolar affective disorder (0.9996, evidence level L3, "Research Question"). Migraine disorder is reported here because it has the strongest clinical evidence among the ten predictions.

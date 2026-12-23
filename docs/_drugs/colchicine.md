@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "COLCHICINE"
 predicted_indications: ["Plasmodium falciparum malaria", "dermatofibrosarcoma protuberans"]
-last_modified_at: 2026-11-24
-description: "Colchicine: predicted new indication Plasmodium falciparum malaria (evidence level L5). In the US: 34 FDA applications (25 active)"
+last_modified_at: 2026-12-23
+description: "Colchicine: predicted new indication Plasmodium falciparum malaria (evidence level L5). In the US: 34 FDA applications (23 active)"
 ---
 
 # Colchicine
@@ -54,8 +54,8 @@ Colchicine is a microtubule-disrupting agent that has been marketed in the Unite
 | Predicted New Indication | Plasmodium falciparum malaria |
 | TxGNN Prediction Score | 0.9960 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 25 of 34) |
-| Number of FDA Applications | 34 (active: 25) |
+| US Market Status | Marketed (active FDA-approved applications: 23 of 34) |
+| Number of FDA Applications | 34 (active: 23) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

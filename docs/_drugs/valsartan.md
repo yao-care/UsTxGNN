@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 1282
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "VALSARTAN"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "chronic pulmonary heart disease", "Prinzmetal angina"]
-description: "Valsartan: predicted new indication Malignant hypertensive renal disease (evidence level L4). In the US: 79 FDA applications (60 active)"
+description: "Valsartan: predicted new indication Malignant hypertensive renal disease (evidence level L4). In the US: 79 FDA applications (61 active)"
 ---
 
 # Valsartan
@@ -49,8 +49,8 @@ but there are **0 clinical trials** and only **1 publication** (a preclinical an
 | Predicted New Indication | Malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 60 of 79) |
-| Number of FDA Applications | 79 (active: 60) |
+| US Market Status | Marketed (active FDA-approved applications: 61 of 79) |
+| Number of FDA Applications | 79 (active: 61) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

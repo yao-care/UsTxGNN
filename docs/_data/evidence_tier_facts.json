@@ -82,8 +82,8 @@
     "u": "/drugs/dapsone/",
     "l": "L1",
     "i": "pneumocystosis",
-    "lt": 29,
-    "lv": 23,
+    "lt": 30,
+    "lv": 24,
     "r": 3,
     "rs": "Removed: \"and the cancellation of all US authorizations\"",
     "x": 0
@@ -435,7 +435,7 @@
     "l": "L2",
     "i": "myeloid leukemia",
     "lt": 21,
-    "lv": 20,
+    "lv": 19,
     "r": 3,
     "rs": "Removed: \"with 12 valid licenses\"",
     "x": 0
@@ -457,7 +457,7 @@
     "l": "L2",
     "i": "bronchitis",
     "lt": 52,
-    "lv": 34,
+    "lv": 33,
     "r": 4,
     "rs": "Removed: \"with 14 valid authorizations\"",
     "x": 0
@@ -622,7 +622,7 @@
     "l": "L2",
     "i": "liposarcoma",
     "lt": 10,
-    "lv": 10,
+    "lv": 9,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
@@ -1095,7 +1095,7 @@
     "l": "L4",
     "i": "reactive thrombocytosis",
     "lt": 10,
-    "lv": 5,
+    "lv": 4,
     "r": 3,
     "rs": "Removed: \"nd the cancellation of all US licenses, a\"",
     "x": 0
@@ -1326,7 +1326,7 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 42,
-    "lv": 34,
+    "lv": 33,
     "r": 4,
     "rs": "Removed: \"with 14 valid authorizations\"",
     "x": 0
@@ -1414,7 +1414,7 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 65,
-    "lv": 34,
+    "lv": 32,
     "r": 4,
     "rs": "Removed: \"with 13 valid licenses in the compiled data\"",
     "x": 0
@@ -1623,7 +1623,7 @@
     "l": "L4",
     "i": "HIV infectious disease",
     "lt": 20,
-    "lv": 13,
+    "lv": 12,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
@@ -1655,8 +1655,8 @@
     "u": "/drugs/progesterone/",
     "l": "L4",
     "i": "breast fibrocystic disease",
-    "lt": 27,
-    "lv": 20,
+    "lt": 28,
+    "lv": 21,
     "r": 3,
     "rs": "“Progesterone is a natural female sex hormone (a progestogen) that is m…” → pointer to the Quick Overview /…",
     "x": 0
@@ -1755,7 +1755,7 @@
     "l": "L4",
     "i": "malignant hypertensive renal disease",
     "lt": 79,
-    "lv": 60,
+    "lv": 61,
     "r": 1,
     "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
@@ -1788,7 +1788,7 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 36,
-    "lv": 14,
+    "lv": 12,
     "r": 3,
     "rs": "Removed: \"with 13 of 13 licences valid\"",
     "x": 0
@@ -1910,7 +1910,7 @@
     "l": "L5",
     "i": "brain stem infarction",
     "lt": 116,
-    "lv": 68,
+    "lv": 67,
     "r": 3,
     "rs": "Removed: \"with 11 valid authorizations\"",
     "x": 0
@@ -1943,20 +1943,9 @@
     "l": "L5",
     "i": "hypotrichosis simplex of the scalp",
     "lt": 98,
-    "lv": 65,
+    "lv": 64,
     "r": 3,
     "rs": "Removed: \"with 16 valid licenses\"",
-    "x": 0
-   },
-   {
-    "t": "Amoxicillin",
-    "u": "/drugs/amoxicillin/",
-    "l": "L5",
-    "i": "polyclonal hyperviscosity syndrome",
-    "lt": 126,
-    "lv": 62,
-    "r": 3,
-    "rs": "Removed: \"In addition, all US authorizations for amoxicillin are currently cancelled\"",
     "x": 0
    },
    {
@@ -1971,14 +1960,14 @@
     "x": null
    },
    {
-    "t": "Methylphenidate",
-    "u": "/drugs/methylphenidate/",
+    "t": "Amoxicillin",
+    "u": "/drugs/amoxicillin/",
     "l": "L5",
-    "i": "faciodigitogenital syndrome",
-    "lt": 89,
-    "lv": 58,
+    "i": "polyclonal hyperviscosity syndrome",
+    "lt": 126,
+    "lv": 61,
     "r": 3,
-    "rs": "Removed: \"All 18 authorizations are marked as valid, and t\"",
+    "rs": "Removed: \"In addition, all US authorizations for amoxicillin are currently cancelled\"",
     "x": 0
    },
    {
@@ -1987,9 +1976,20 @@
     "l": "L5",
     "i": "vulvar inverted follicular keratosis",
     "lt": 100,
-    "lv": 57,
+    "lv": 58,
     "r": 3,
     "rs": "“Because the licence records carry conflicting status information, the …” → pointer to the Quick Overview /…",
+    "x": 0
+   },
+   {
+    "t": "Methylphenidate",
+    "u": "/drugs/methylphenidate/",
+    "l": "L5",
+    "i": "faciodigitogenital syndrome",
+    "lt": 89,
+    "lv": 58,
+    "r": 3,
+    "rs": "Removed: \"All 18 authorizations are marked as valid, and t\"",
     "x": 0
    },
    {
@@ -2048,6 +2048,17 @@
     "x": 0
    },
    {
+    "t": "Esomeprazole",
+    "u": "/drugs/esomeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 74,
+    "lv": 53,
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "x": 0
+   },
+   {
     "t": "Metronidazole",
     "u": "/drugs/metronidazole/",
     "l": "L5",
@@ -2056,17 +2067,6 @@
     "lv": 53,
     "r": 4,
     "rs": "Removed: \"with 15 valid licenses\"",
-    "x": 0
-   },
-   {
-    "t": "Esomeprazole",
-    "u": "/drugs/esomeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 73,
-    "lv": 52,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -2103,23 +2103,12 @@
     "x": 0
    },
    {
-    "t": "Amphetamine",
-    "u": "/drugs/amphetamine/",
-    "l": "L5",
-    "i": "faciodigitogenital syndrome",
-    "lt": 70,
-    "lv": 48,
-    "r": 2,
-    "rs": "Removed: \"Ten US records for single-ingredient amphetamine products are in the local data; the list may be…",
-    "x": 5
-   },
-   {
     "t": "Esomeprazole Magnesium",
     "u": "/drugs/esomeprazole-magnesium/",
     "l": "L5",
     "i": "duodenal obstruction",
-    "lt": 64,
-    "lv": 48,
+    "lt": 65,
+    "lv": 49,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
@@ -2130,10 +2119,21 @@
     "l": "L5",
     "i": "faciodigitogenital syndrome",
     "lt": 87,
-    "lv": 47,
+    "lv": 48,
     "r": 2,
     "rs": "Removed: \"with 12 valid licenses\"",
     "x": 0
+   },
+   {
+    "t": "Amphetamine",
+    "u": "/drugs/amphetamine/",
+    "l": "L5",
+    "i": "faciodigitogenital syndrome",
+    "lt": 70,
+    "lv": 47,
+    "r": 2,
+    "rs": "Removed: \"Ten US records for single-ingredient amphetamine products are in the local data; the list may be…",
+    "x": 5
    },
    {
     "t": "Caffeine",
@@ -2257,17 +2257,6 @@
     "x": null
    },
    {
-    "t": "Lacosamide",
-    "u": "/drugs/lacosamide/",
-    "l": "L5",
-    "i": "manic bipolar affective disorder",
-    "lt": 48,
-    "lv": 40,
-    "r": 2,
-    "rs": "Corrected: \"Available dosage forms across all licenses: oral tablets (plain and film-coated), oral solution…",
-    "x": 0
-   },
-   {
     "t": "Tenofovir Disoproxil Fumarate",
     "u": "/drugs/tenofovir-disoproxil-fumarate/",
     "l": "L5",
@@ -2310,6 +2299,17 @@
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
+   },
+   {
+    "t": "Lacosamide",
+    "u": "/drugs/lacosamide/",
+    "l": "L5",
+    "i": "manic bipolar affective disorder",
+    "lt": 48,
+    "lv": 39,
+    "r": 2,
+    "rs": "Corrected: \"Available dosage forms across all licenses: oral tablets (plain and film-coated), oral solution…",
+    "x": 0
    },
    {
     "t": "Fluoxetine",
@@ -2411,6 +2411,17 @@
     "x": 0
    },
    {
+    "t": "Heparin",
+    "u": "/drugs/heparin/",
+    "l": "L5",
+    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
+    "lt": 90,
+    "lv": 34,
+    "r": 3,
+    "rs": "Removed: \"13 valid licenses\"",
+    "x": 0
+   },
+   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -2452,17 +2463,6 @@
     "lv": 33,
     "r": 3,
     "rs": "Removed: \"of the cancelled regulatory status and\"",
-    "x": 0
-   },
-   {
-    "t": "Heparin",
-    "u": "/drugs/heparin/",
-    "l": "L5",
-    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
-    "lt": 89,
-    "lv": 33,
-    "r": 3,
-    "rs": "Removed: \"13 valid licenses\"",
     "x": 0
    },
    {
@@ -2554,17 +2554,6 @@
     "x": 0
    },
    {
-    "t": "Donepezil",
-    "u": "/drugs/donepezil/",
-    "l": "L5",
-    "i": "psychogenic movement disorders",
-    "lt": 58,
-    "lv": 30,
-    "r": 3,
-    "rs": "Removed: \"with 13 valid licenses\"",
-    "x": 0
-   },
-   {
     "t": "Fluocinonide",
     "u": "/drugs/fluocinonide/",
     "l": "L5",
@@ -2576,17 +2565,6 @@
     "x": 0
    },
    {
-    "t": "Verapamil",
-    "u": "/drugs/verapamil/",
-    "l": "L5",
-    "i": "obsolete bundle branch block",
-    "lt": 80,
-    "lv": 30,
-    "r": 3,
-    "rs": "Removed: \"with 12 valid licences\"",
-    "x": 0
-   },
-   {
     "t": "Ampicillin",
     "u": "/drugs/ampicillin/",
     "l": "L5",
@@ -2595,6 +2573,17 @@
     "lv": 29,
     "r": 2,
     "rs": "Corrected: \"The data compiled for this report lists 10 US authorizations for single-ingredient ampicillin…",
+    "x": 0
+   },
+   {
+    "t": "Donepezil",
+    "u": "/drugs/donepezil/",
+    "l": "L5",
+    "i": "psychogenic movement disorders",
+    "lt": 58,
+    "lv": 29,
+    "r": 3,
+    "rs": "Removed: \"with 13 valid licenses\"",
     "x": 0
    },
    {
@@ -2631,6 +2620,17 @@
     "x": 0
    },
    {
+    "t": "Verapamil",
+    "u": "/drugs/verapamil/",
+    "l": "L5",
+    "i": "obsolete bundle branch block",
+    "lt": 80,
+    "lv": 29,
+    "r": 3,
+    "rs": "Removed: \"with 12 valid licences\"",
+    "x": 0
+   },
+   {
     "t": "Chlorpromazine",
     "u": "/drugs/chlorpromazine/",
     "l": "L5",
@@ -2650,6 +2650,17 @@
     "lv": 28,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data are not otherwise available\" replaced with a sourced mechanism-of-action…",
+    "x": 0
+   },
+   {
+    "t": "Loperamide",
+    "u": "/drugs/loperamide/",
+    "l": "L5",
+    "i": "acute contagious conjunctivitis",
+    "lt": 49,
+    "lv": 28,
+    "r": 3,
+    "rs": "Removed: \"with 10 valid licenses\"",
     "x": 0
    },
    {
@@ -2730,17 +2741,6 @@
     "x": 0
    },
    {
-    "t": "Loperamide",
-    "u": "/drugs/loperamide/",
-    "l": "L5",
-    "i": "acute contagious conjunctivitis",
-    "lt": 49,
-    "lv": 27,
-    "r": 3,
-    "rs": "Removed: \"with 10 valid licenses\"",
-    "x": 0
-   },
-   {
     "t": "Olopatadine",
     "u": "/drugs/olopatadine/",
     "l": "L5",
@@ -2785,17 +2785,6 @@
     "x": 0
    },
    {
-    "t": "Lisinopril",
-    "u": "/drugs/lisinopril/",
-    "l": "L5",
-    "i": "pulmonary hypertension with unclear multifactorial mechanism",
-    "lt": 39,
-    "lv": 26,
-    "r": 2,
-    "rs": "Removed: \"Two further ANDAs (ANDA076102, Bryant Ranch Prepack; ANDA203508, Exelan) are also cancelled. All…",
-    "x": 0
-   },
-   {
     "t": "Nitrofurantoin",
     "u": "/drugs/nitrofurantoin/",
     "l": "L5",
@@ -2818,17 +2807,6 @@
     "x": 0
    },
    {
-    "t": "Colchicine",
-    "u": "/drugs/colchicine/",
-    "l": "L5",
-    "i": "Plasmodium falciparum malaria",
-    "lt": 34,
-    "lv": 25,
-    "r": 4,
-    "rs": "“Colchicine is marketed in the United States as single-ingredient oral …” → pointer to the Quick Overview /…",
-    "x": 0
-   },
-   {
     "t": "Irbesartan",
     "u": "/drugs/irbesartan/",
     "l": "L5",
@@ -2837,17 +2815,6 @@
     "lv": 25,
     "r": 2,
     "rs": "Removed: \"Nine licenses are on record in total (1 NDA, 8 ANDAs), and all are cancelled\"",
-    "x": 0
-   },
-   {
-    "t": "Lansoprazole",
-    "u": "/drugs/lansoprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 41,
-    "lv": 25,
-    "r": 3,
-    "rs": "Removed: \"Five more authorizations (all cancelled, 10 in total) are on record and not listed here\"",
     "x": 0
    },
    {
@@ -2860,6 +2827,17 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
+   },
+   {
+    "t": "Lisinopril",
+    "u": "/drugs/lisinopril/",
+    "l": "L5",
+    "i": "pulmonary hypertension with unclear multifactorial mechanism",
+    "lt": 39,
+    "lv": 25,
+    "r": 2,
+    "rs": "Removed: \"Two further ANDAs (ANDA076102, Bryant Ranch Prepack; ANDA203508, Exelan) are also cancelled. All…",
+    "x": 0
    },
    {
     "t": "Oxybutynin",
@@ -2917,6 +2895,17 @@
     "x": 0
    },
    {
+    "t": "Lansoprazole",
+    "u": "/drugs/lansoprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 41,
+    "lv": 24,
+    "r": 3,
+    "rs": "Removed: \"Five more authorizations (all cancelled, 10 in total) are on record and not listed here\"",
+    "x": 0
+   },
+   {
     "t": "Phentermine",
     "u": "/drugs/phentermine/",
     "l": "L5",
@@ -2939,6 +2928,17 @@
     "x": 0
    },
    {
+    "t": "Benazepril",
+    "u": "/drugs/benazepril/",
+    "l": "L5",
+    "i": "malignant hypertensive renal disease",
+    "lt": 34,
+    "lv": 23,
+    "r": 3,
+    "rs": "“Benazepril is marketed in the United States.” → pointer to the Quick Overview / table",
+    "x": 0
+   },
+   {
     "t": "Chlordiazepoxide",
     "u": "/drugs/chlordiazepoxide/",
     "l": "L5",
@@ -2947,6 +2947,17 @@
     "lv": 23,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data for chlordiazepoxide is not available in the data compiled for this…",
+    "x": 0
+   },
+   {
+    "t": "Colchicine",
+    "u": "/drugs/colchicine/",
+    "l": "L5",
+    "i": "Plasmodium falciparum malaria",
+    "lt": 34,
+    "lv": 23,
+    "r": 4,
+    "rs": "“Colchicine is marketed in the United States as single-ingredient oral …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -3082,17 +3093,6 @@
     "x": 0
    },
    {
-    "t": "Benazepril",
-    "u": "/drugs/benazepril/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 34,
-    "lv": 22,
-    "r": 3,
-    "rs": "“Benazepril is marketed in the United States.” → pointer to the Quick Overview / table",
-    "x": 0
-   },
-   {
     "t": "Brivaracetam",
     "u": "/drugs/brivaracetam/",
     "l": "L5",
@@ -3112,28 +3112,6 @@
     "lv": 22,
     "r": 3,
     "rs": "“Bumetanide is a loop diuretic that is marketed in the United States as…” → pointer to the Quick Overview /…",
-    "x": 0
-   },
-   {
-    "t": "Celecoxib",
-    "u": "/drugs/celecoxib/",
-    "l": "L5",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type",
-    "lt": 32,
-    "lv": 22,
-    "r": 4,
-    "rs": "Removed: \"Twelve US licence records were compiled, and the list may be partial.\"",
-    "x": 0
-   },
-   {
-    "t": "Indomethacin",
-    "u": "/drugs/indomethacin/",
-    "l": "L5",
-    "i": "brachydactyly-syndactyly syndrome",
-    "lt": 75,
-    "lv": 22,
-    "r": 4,
-    "rs": "Removed: \"All US licenses in the compiled data are also cancelled\"",
     "x": 0
    },
    {
@@ -3192,6 +3170,17 @@
     "x": null
    },
    {
+    "t": "Ofloxacin",
+    "u": "/drugs/ofloxacin/",
+    "l": "L5",
+    "i": "hyperamylasemia",
+    "lt": 35,
+    "lv": 22,
+    "r": 4,
+    "rs": "Removed: \"with 12 valid licenses\"",
+    "x": 0
+   },
+   {
     "t": "Pemetrexed",
     "u": "/drugs/pemetrexed/",
     "l": "L5",
@@ -3236,6 +3225,28 @@
     "x": null
    },
    {
+    "t": "Celecoxib",
+    "u": "/drugs/celecoxib/",
+    "l": "L5",
+    "i": "acromesomelic dysplasia, Hunter-Thompson type",
+    "lt": 32,
+    "lv": 21,
+    "r": 4,
+    "rs": "Removed: \"Twelve US licence records were compiled, and the list may be partial.\"",
+    "x": 0
+   },
+   {
+    "t": "Clobazam",
+    "u": "/drugs/clobazam/",
+    "l": "L5",
+    "i": "febrile infection-related epilepsy syndrome",
+    "lt": 35,
+    "lv": 21,
+    "r": 2,
+    "rs": "Removed: \"Of 15 recorded licences, 14 are valid and 1 is cancelled\"",
+    "x": 0
+   },
+   {
     "t": "Duloxetine",
     "u": "/drugs/duloxetine/",
     "l": "L5",
@@ -3266,6 +3277,17 @@
     "lv": 21,
     "r": 3,
     "rs": "Removed: \"with 11 valid authorizations\"",
+    "x": 0
+   },
+   {
+    "t": "Indomethacin",
+    "u": "/drugs/indomethacin/",
+    "l": "L5",
+    "i": "brachydactyly-syndactyly syndrome",
+    "lt": 75,
+    "lv": 21,
+    "r": 4,
+    "rs": "Removed: \"All US licenses in the compiled data are also cancelled\"",
     "x": 0
    },
    {
@@ -3324,17 +3346,6 @@
     "x": 0
    },
    {
-    "t": "Ofloxacin",
-    "u": "/drugs/ofloxacin/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 34,
-    "lv": 21,
-    "r": 4,
-    "rs": "Removed: \"with 12 valid licenses\"",
-    "x": 0
-   },
-   {
     "t": "Pirfenidone",
     "u": "/drugs/pirfenidone/",
     "l": "L5",
@@ -3387,17 +3398,6 @@
     "lv": 20,
     "r": 3,
     "rs": "Removed: \"with 13 valid licenses\"",
-    "x": 0
-   },
-   {
-    "t": "Clobazam",
-    "u": "/drugs/clobazam/",
-    "l": "L5",
-    "i": "febrile infection-related epilepsy syndrome",
-    "lt": 34,
-    "lv": 20,
-    "r": 2,
-    "rs": "Removed: \"Of 15 recorded licences, 14 are valid and 1 is cancelled\"",
     "x": 0
    },
    {
@@ -3464,6 +3464,17 @@
     "lv": 20,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
+    "t": "Octreotide",
+    "u": "/drugs/octreotide/",
+    "l": "L5",
+    "i": "vulvar inverted follicular keratosis",
+    "lt": 28,
+    "lv": 20,
+    "r": 3,
+    "rs": "Removed: \"All 14 US authorizations are listed as valid\"",
     "x": 0
    },
    {
@@ -3596,17 +3607,6 @@
     "lv": 19,
     "r": 4,
     "rs": "Removed: \"the cancelled US market status and\"",
-    "x": 0
-   },
-   {
-    "t": "Octreotide",
-    "u": "/drugs/octreotide/",
-    "l": "L5",
-    "i": "vulvar inverted follicular keratosis",
-    "lt": 27,
-    "lv": 19,
-    "r": 3,
-    "rs": "Removed: \"All 14 US authorizations are listed as valid\"",
     "x": 0
    },
    {
@@ -3775,17 +3775,6 @@
     "x": 0
    },
    {
-    "t": "Ezetimibe",
-    "u": "/drugs/ezetimibe/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 31,
-    "lv": 17,
-    "r": 2,
-    "rs": "Removed: \"and the current US market status (\"Cancelled only\") needs verification\"",
-    "x": 0
-   },
-   {
     "t": "Finasteride",
     "u": "/drugs/finasteride/",
     "l": "L5",
@@ -3838,6 +3827,17 @@
     "lv": 17,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
+    "t": "Paclitaxel",
+    "u": "/drugs/paclitaxel/",
+    "l": "L5",
+    "i": "parameningeal embryonal rhabdomyosarcoma",
+    "lt": 25,
+    "lv": 17,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available from the source database\" replaced with a sourced…",
     "x": 0
    },
    {
@@ -3896,6 +3896,17 @@
     "x": 0
    },
    {
+    "t": "Ezetimibe",
+    "u": "/drugs/ezetimibe/",
+    "l": "L5",
+    "i": "cholesterol-ester transfer protein deficiency",
+    "lt": 31,
+    "lv": 16,
+    "r": 2,
+    "rs": "Removed: \"and the current US market status (\"Cancelled only\") needs verification\"",
+    "x": 0
+   },
+   {
     "t": "Neostigmine Methylsulfate",
     "u": "/drugs/neostigmine-methylsulfate/",
     "l": "L5",
@@ -3915,17 +3926,6 @@
     "lv": 16,
     "r": 2,
     "rs": "Removed: \"with 9 valid US authorizations\"",
-    "x": 0
-   },
-   {
-    "t": "Paclitaxel",
-    "u": "/drugs/paclitaxel/",
-    "l": "L5",
-    "i": "parameningeal embryonal rhabdomyosarcoma",
-    "lt": 24,
-    "lv": 16,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available from the source database\" replaced with a sourced…",
     "x": 0
    },
    {
@@ -3949,28 +3949,6 @@
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
     "x": null
-   },
-   {
-    "t": "Ritonavir",
-    "u": "/drugs/ritonavir/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 26,
-    "lv": 16,
-    "r": 3,
-    "rs": "Removed: \"with 11 valid licenses out of 11\"",
-    "x": 0
-   },
-   {
-    "t": "Simvastatin",
-    "u": "/drugs/simvastatin/",
-    "l": "L5",
-    "i": "brain stem infarction",
-    "lt": 30,
-    "lv": 16,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, but t\" replaced…",
-    "x": 0
    },
    {
     "t": "Abacavir",
@@ -4105,6 +4083,17 @@
     "x": 0
    },
    {
+    "t": "Lactulose",
+    "u": "/drugs/lactulose/",
+    "l": "L5",
+    "i": "acute urate nephropathy",
+    "lt": 39,
+    "lv": 15,
+    "r": 4,
+    "rs": "Removed: \"with 8 valid licenses\"",
+    "x": 0
+   },
+   {
     "t": "Metoclopramide",
     "u": "/drugs/metoclopramide/",
     "l": "L5",
@@ -4136,6 +4125,17 @@
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
     "x": null
+   },
+   {
+    "t": "Simvastatin",
+    "u": "/drugs/simvastatin/",
+    "l": "L5",
+    "i": "brain stem infarction",
+    "lt": 30,
+    "lv": 15,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, but t\" replaced…",
+    "x": 0
    },
    {
     "t": "Sirolimus",
@@ -4270,17 +4270,6 @@
     "x": null
    },
    {
-    "t": "Lactulose",
-    "u": "/drugs/lactulose/",
-    "l": "L5",
-    "i": "acute urate nephropathy",
-    "lt": 38,
-    "lv": 14,
-    "r": 4,
-    "rs": "Removed: \"with 8 valid licenses\"",
-    "x": 0
-   },
-   {
     "t": "Melphalan",
     "u": "/drugs/melphalan/",
     "l": "L5",
@@ -4322,6 +4311,17 @@
     "lv": 14,
     "r": 4,
     "rs": "Removed: \"with 8 valid licenses\"",
+    "x": 0
+   },
+   {
+    "t": "Ritonavir",
+    "u": "/drugs/ritonavir/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 26,
+    "lv": 14,
+    "r": 3,
+    "rs": "Removed: \"with 11 valid licenses out of 11\"",
     "x": 0
    },
    {
@@ -4886,17 +4886,6 @@
     "x": null
    },
    {
-    "t": "Anastrozole",
-    "u": "/drugs/anastrozole/",
-    "l": "L5",
-    "i": "neuroblastoma",
-    "lt": 21,
-    "lv": 10,
-    "r": 3,
-    "rs": "“Anastrozole is an aromatase inhibitor, a hormone-lowering drug with a …” → pointer to the Quick Overview /…",
-    "x": 0
-   },
-   {
     "t": "Cevimeline",
     "u": "/drugs/cevimeline/",
     "l": "L5",
@@ -4996,6 +4985,17 @@
     "x": null
    },
    {
+    "t": "Pegfilgrastim",
+    "u": "/drugs/pegfilgrastim/",
+    "l": "L5",
+    "i": "severe nonproliferative diabetic retinopathy",
+    "lt": 10,
+    "lv": 10,
+    "r": 4,
+    "rs": "Corrected: \"All seven US biologics licenses for pegfilgrastim are valid,\"",
+    "x": 0
+   },
+   {
     "t": "Pitavastatin",
     "u": "/drugs/pitavastatin/",
     "l": "L5",
@@ -5040,17 +5040,6 @@
     "x": 0
    },
    {
-    "t": "Tenofovir Alafenamide Fumarate",
-    "u": "/drugs/tenofovir-alafenamide-fumarate/",
-    "l": "L5",
-    "i": "simian immunodeficiency virus infection",
-    "lt": 14,
-    "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Treprostinil",
     "u": "/drugs/treprostinil/",
     "l": "L5",
@@ -5071,6 +5060,17 @@
     "r": 3,
     "rs": "Removed: \"ation and the reason for the cancelled authoriz , since the only known product is an injection and…",
     "x": 5
+   },
+   {
+    "t": "Anastrozole",
+    "u": "/drugs/anastrozole/",
+    "l": "L5",
+    "i": "neuroblastoma",
+    "lt": 21,
+    "lv": 9,
+    "r": 3,
+    "rs": "“Anastrozole is an aromatase inhibitor, a hormone-lowering drug with a …” → pointer to the Quick Overview /…",
+    "x": 0
    },
    {
     "t": "Bexarotene",
@@ -5205,17 +5205,6 @@
     "x": 0
    },
    {
-    "t": "Pegfilgrastim",
-    "u": "/drugs/pegfilgrastim/",
-    "l": "L5",
-    "i": "severe nonproliferative diabetic retinopathy",
-    "lt": 9,
-    "lv": 9,
-    "r": 4,
-    "rs": "Corrected: \"All seven US biologics licenses for pegfilgrastim are valid,\"",
-    "x": 0
-   },
-   {
     "t": "Prilocaine",
     "u": "/drugs/prilocaine/",
     "l": "L5",
@@ -5246,6 +5235,17 @@
     "lv": 9,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
+    "t": "Tenofovir Alafenamide Fumarate",
+    "u": "/drugs/tenofovir-alafenamide-fumarate/",
+    "l": "L5",
+    "i": "simian immunodeficiency virus infection",
+    "lt": 14,
+    "lv": 9,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
    },
    {
@@ -5590,6 +5590,17 @@
     "x": 0
    },
    {
+    "t": "Glucagon",
+    "u": "/drugs/glucagon/",
+    "l": "L5",
+    "i": "irritable bowel syndrome",
+    "lt": 13,
+    "lv": 8,
+    "r": 2,
+    "rs": "Removed: \"Of the 5 licence records, 4 are valid and 1 is cancelled\"",
+    "x": 0
+   },
+   {
     "t": "Hydroxyurea",
     "u": "/drugs/hydroxyurea/",
     "l": "L5",
@@ -5766,6 +5777,17 @@
     "x": 0
    },
    {
+    "t": "Teriparatide",
+    "u": "/drugs/teriparatide/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": 9,
+    "lv": 8,
+    "r": 3,
+    "rs": "Removed: \"The drug is marketed in the US, with all six authorizations valid\"",
+    "x": 0
+   },
+   {
     "t": "Aprepitant",
     "u": "/drugs/aprepitant/",
     "l": "L5",
@@ -5895,17 +5917,6 @@
     "lv": 7,
     "r": 2,
     "rs": "Removed: \"Two further cancelled ANDAs (ANDA216075, Lupin; ANDA218855, Qilu) are also on record\"",
-    "x": 0
-   },
-   {
-    "t": "Glucagon",
-    "u": "/drugs/glucagon/",
-    "l": "L5",
-    "i": "irritable bowel syndrome",
-    "lt": 12,
-    "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"Of the 5 licence records, 4 are valid and 1 is cancelled\"",
     "x": 0
    },
    {
@@ -6085,17 +6096,6 @@
     "x": 0
    },
    {
-    "t": "Teriparatide",
-    "u": "/drugs/teriparatide/",
-    "l": "L5",
-    "i": "duodenal ulcer (disease)",
-    "lt": 8,
-    "lv": 7,
-    "r": 3,
-    "rs": "Removed: \"The drug is marketed in the US, with all six authorizations valid\"",
-    "x": 0
-   },
-   {
     "t": "Tiopronin",
     "u": "/drugs/tiopronin/",
     "l": "L5",
@@ -6270,6 +6270,17 @@
     "r": 2,
     "rs": "Removed: \"All five authorizations are valid\"",
     "x": 1
+   },
+   {
+    "t": "Edaravone",
+    "u": "/drugs/edaravone/",
+    "l": "L5",
+    "i": "heparin cofactor 2 deficiency",
+    "lt": 10,
+    "lv": 6,
+    "r": 3,
+    "rs": "Removed: \"with all 4 of 4 authorizations valid\"",
+    "x": 0
    },
    {
     "t": "Empagliflozin",
@@ -6591,17 +6602,6 @@
     "x": 0
    },
    {
-    "t": "Trihexyphenidyl",
-    "u": "/drugs/trihexyphenidyl/",
-    "l": "L5",
-    "i": "attention deficit-hyperactivity disorder",
-    "lt": 16,
-    "lv": 6,
-    "r": 3,
-    "rs": "Removed: \"In addition, the drug is marketed in the US, with all six licenses valid\"",
-    "x": 0
-   },
-   {
     "t": "Vilazodone",
     "u": "/drugs/vilazodone/",
     "l": "L5",
@@ -6613,15 +6613,15 @@
     "x": 1
    },
    {
-    "t": "Warfarin",
-    "u": "/drugs/warfarin/",
+    "t": "Vortioxetine Hydrobromide",
+    "u": "/drugs/vortioxetine-hydrobromide/",
     "l": "L5",
-    "i": "heparin cofactor 2 deficiency",
-    "lt": 21,
+    "i": "neurotic disorder",
+    "lt": 7,
     "lv": 6,
-    "r": 3,
-    "rs": "Removed: \"and the data compiled for this report show four valid licenses\"",
-    "x": 0
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report, so t\" replaced…",
+    "x": null
    },
    {
     "t": "Acarbose",
@@ -6676,17 +6676,6 @@
     "lv": 5,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
-    "t": "Anagrelide Hydrochloride Anhydrous",
-    "u": "/drugs/anagrelide-hydrochloride-anhydrous/",
-    "l": "L5",
-    "i": "reactive thrombocytosis",
-    "lt": 10,
-    "lv": 5,
-    "r": 2,
-    "rs": "\"Detailed mechanism of action data from a curated drug database was not available for this report, so the…",
     "x": null
    },
    {
@@ -6820,17 +6809,6 @@
     "r": 2,
     "rs": "Duplicate report title removed",
     "x": null
-   },
-   {
-    "t": "Edaravone",
-    "u": "/drugs/edaravone/",
-    "l": "L5",
-    "i": "heparin cofactor 2 deficiency",
-    "lt": 9,
-    "lv": 5,
-    "r": 3,
-    "rs": "Removed: \"with all 4 of 4 authorizations valid\"",
-    "x": 0
    },
    {
     "t": "Epirubicin",
@@ -7075,6 +7053,28 @@
     "x": 0
    },
    {
+    "t": "Trihexyphenidyl",
+    "u": "/drugs/trihexyphenidyl/",
+    "l": "L5",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 16,
+    "lv": 5,
+    "r": 3,
+    "rs": "Removed: \"In addition, the drug is marketed in the US, with all six licenses valid\"",
+    "x": 0
+   },
+   {
+    "t": "Warfarin",
+    "u": "/drugs/warfarin/",
+    "l": "L5",
+    "i": "heparin cofactor 2 deficiency",
+    "lt": 21,
+    "lv": 5,
+    "r": 3,
+    "rs": "Removed: \"and the data compiled for this report show four valid licenses\"",
+    "x": 0
+   },
+   {
     "t": "Zafirlukast",
     "u": "/drugs/zafirlukast/",
     "l": "L5",
@@ -7108,6 +7108,17 @@
     "x": 0
    },
    {
+    "t": "Anagrelide Hydrochloride Anhydrous",
+    "u": "/drugs/anagrelide-hydrochloride-anhydrous/",
+    "l": "L5",
+    "i": "reactive thrombocytosis",
+    "lt": 10,
+    "lv": 4,
+    "r": 2,
+    "rs": "\"Detailed mechanism of action data from a curated drug database was not available for this report, so the…",
+    "x": null
+   },
+   {
     "t": "Bacitracin Zinc",
     "u": "/drugs/bacitracin-zinc/",
     "l": "L5",
@@ -7139,17 +7150,6 @@
     "r": 2,
     "rs": "“Bleomycin is a cytotoxic antibiotic that damages tumour-cell DNA and i…” → pointer to the Quick Overview /…",
     "x": 0
-   },
-   {
-    "t": "Cabozantinib S-Malate",
-    "u": "/drugs/cabozantinib-s-malate/",
-    "l": "L5",
-    "i": "liposarcoma",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Carfilzomib",
@@ -7614,6 +7614,17 @@
     "x": 0
    },
    {
+    "t": "Cabozantinib S-Malate",
+    "u": "/drugs/cabozantinib-s-malate/",
+    "l": "L5",
+    "i": "liposarcoma",
+    "lt": 4,
+    "lv": 3,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "x": null
+   },
+   {
     "t": "Chloroprocaine",
     "u": "/drugs/chloroprocaine/",
     "l": "L5",
@@ -7732,6 +7743,17 @@
     "lv": 3,
     "r": 2,
     "rs": "Removed: \"In addition, the only US authorization is cancelled\"",
+    "x": 0
+   },
+   {
+    "t": "Dronabinol",
+    "u": "/drugs/dronabinol/",
+    "l": "L5",
+    "i": "migraine disorder",
+    "lt": 7,
+    "lv": 3,
+    "r": 2,
+    "rs": "Removed: \"This list may be partial. Of the records listed, 2 are valid and 2 are cancelled\"",
     "x": 0
    },
    {
@@ -8043,6 +8065,17 @@
     "x": 10
    },
    {
+    "t": "Tolmetin",
+    "u": "/drugs/tolmetin/",
+    "l": "L5",
+    "i": "acromesomelic dysplasia, Hunter-Thompson type",
+    "lt": 16,
+    "lv": 3,
+    "r": 3,
+    "rs": "Removed: \"with 2 valid licenses of 2\"",
+    "x": 0
+   },
+   {
     "t": "Trabectedin",
     "u": "/drugs/trabectedin/",
     "l": "L5",
@@ -8095,17 +8128,6 @@
     "lv": 2,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": 0
-   },
-   {
-    "t": "Adefovir Dipivoxil",
-    "u": "/drugs/adefovir-dipivoxil/",
-    "l": "L5",
-    "i": "chronic hepatitis C virus infection",
-    "lt": 3,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -8285,17 +8307,6 @@
     "x": null
    },
    {
-    "t": "Diroximel Fumarate",
-    "u": "/drugs/diroximel-fumarate/",
-    "l": "L5",
-    "i": "diabetic cataract",
-    "lt": 2,
-    "lv": 2,
-    "r": 3,
-    "rs": "“Diroximel fumarate is an oral capsule marketed in the US as Vumerity, …” → pointer to the Quick Overview /…",
-    "x": 0
-   },
-   {
     "t": "Doxapram",
     "u": "/drugs/doxapram/",
     "l": "L5",
@@ -8304,17 +8315,6 @@
     "lv": 2,
     "r": 3,
     "rs": "Removed: \"Clarification of the regulatory and route situation, given that the only US license is cancelled\"",
-    "x": 0
-   },
-   {
-    "t": "Dronabinol",
-    "u": "/drugs/dronabinol/",
-    "l": "L5",
-    "i": "migraine disorder",
-    "lt": 7,
-    "lv": 2,
-    "r": 2,
-    "rs": "Removed: \"This list may be partial. Of the records listed, 2 are valid and 2 are cancelled\"",
     "x": 0
    },
    {
@@ -8857,17 +8857,6 @@
     "x": 0
    },
    {
-    "t": "Siponimod",
-    "u": "/drugs/siponimod/",
-    "l": "L5",
-    "i": "pulmonary hypertension",
-    "lt": 4,
-    "lv": 2,
-    "r": 2,
-    "rs": "Removed: \"The US license is cancelled, and w\"",
-    "x": 0
-   },
-   {
     "t": "Sodium Ferric Gluconate Complex",
     "u": "/drugs/sodium-ferric-gluconate-complex/",
     "l": "L5",
@@ -8945,17 +8934,6 @@
     "x": 0
    },
    {
-    "t": "Tolmetin",
-    "u": "/drugs/tolmetin/",
-    "l": "L5",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type",
-    "lt": 16,
-    "lv": 2,
-    "r": 3,
-    "rs": "Removed: \"with 2 valid licenses of 2\"",
-    "x": 0
-   },
-   {
     "t": "Toremifene",
     "u": "/drugs/toremifene/",
     "l": "L5",
@@ -9019,6 +8997,17 @@
     "lv": 1,
     "r": 4,
     "rs": "“marketed, the one license is valid” → holder kept; status in Quick Overview and table",
+    "x": 0
+   },
+   {
+    "t": "Adefovir Dipivoxil",
+    "u": "/drugs/adefovir-dipivoxil/",
+    "l": "L5",
+    "i": "chronic hepatitis C virus infection",
+    "lt": 3,
+    "lv": 1,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -9503,6 +9492,17 @@
     "lv": 1,
     "r": 2,
     "rs": "Removed: \"the only US license for dinutuximab is listed as cancelled, and\"",
+    "x": 0
+   },
+   {
+    "t": "Diroximel Fumarate",
+    "u": "/drugs/diroximel-fumarate/",
+    "l": "L5",
+    "i": "diabetic cataract",
+    "lt": 2,
+    "lv": 1,
+    "r": 3,
+    "rs": "“Diroximel fumarate is an oral capsule marketed in the US as Vumerity, …” → pointer to the Quick Overview /…",
     "x": 0
    },
    {
@@ -10760,6 +10760,17 @@
     "x": 0
    },
    {
+    "t": "Siponimod",
+    "u": "/drugs/siponimod/",
+    "l": "L5",
+    "i": "pulmonary hypertension",
+    "lt": 4,
+    "lv": 1,
+    "r": 2,
+    "rs": "Removed: \"The US license is cancelled, and w\"",
+    "x": 0
+   },
+   {
     "t": "Sonidegib",
     "u": "/drugs/sonidegib/",
     "l": "L5",
@@ -11033,17 +11044,6 @@
     "r": 2,
     "rs": "“currently marketed in the United States” → US brand name Zolinza",
     "x": 0
-   },
-   {
-    "t": "Vortioxetine Hydrobromide",
-    "u": "/drugs/vortioxetine-hydrobromide/",
-    "l": "L5",
-    "i": "neurotic disorder",
-    "lt": 2,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report, so t\" replaced…",
-    "x": null
    },
    {
     "t": "Zanamivir",

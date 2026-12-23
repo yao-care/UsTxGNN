@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 598
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "DEXTROAMPHETAMINE"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "multiple system atrophy", "variably protease-sensitive prionopathy", "postural orthostatic tachycardia syndrome", "trichotillomania"]
-description: "Dextroamphetamine: predicted new indication Faciodigitogenital syndrome (evidence level L5). In the US: 87 FDA applications (47 active)"
+description: "Dextroamphetamine: predicted new indication Faciodigitogenital syndrome (evidence level L5). In the US: 87 FDA applications (48 active)"
 ---
 
 # Dextroamphetamine
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **Faciodigitogenital Syndrome**
 | Predicted New Indication | Faciodigitogenital syndrome |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 47 of 87) |
-| Number of FDA Applications | 87 (active: 47) |
+| US Market Status | Marketed (active FDA-approved applications: 48 of 87) |
+| Number of FDA Applications | 87 (active: 48) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

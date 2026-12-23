@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ADEFOVIR DIPIVOXIL"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "hepatitis C virus infection", "hepatitis E virus infection", "hepatitis, viral, animal", "hepatitis A virus infection"]
-last_modified_at: 2026-11-24
-description: "Adefovir Dipivoxil: predicted new indication chronic hepatitis C virus infection (evidence level L5). In the US: 3 FDA applications (2 active)"
+last_modified_at: 2026-12-23
+description: "Adefovir Dipivoxil: predicted new indication chronic hepatitis C virus infection (evidence level L5). In the US: 3 FDA applications (1 active)"
 ---
 
 # Adefovir Dipivoxil
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **chronic hepatitis C virus inf
 | Predicted New Indication | chronic hepatitis C virus infection |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 2 of 3) |
-| Number of FDA Applications | 3 (active: 2) |
+| US Market Status | Marketed (active FDA-approved applications: 1 of 3) |
+| Number of FDA Applications | 3 (active: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -86,7 +86,7 @@ None of the publications below directly studies adefovir in chronic hepatitis C.
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
 | ANDA202051 | ADEFOVIR DIPIVOXIL | SIGMAPHARM LABS LLC | Tablet; oral | Valid |
-| ANDA205459 | ADEFOVIR DIPIVOXIL | APOTEX | Tablet; oral | Valid |
+| ANDA205459 | ADEFOVIR DIPIVOXIL | APOTEX | Tablet; oral | Discontinued in Drugs@FDA |
 | NDA021449 | HEPSERA | GILEAD | Tablet; oral | Discontinued in Drugs@FDA |
 
 <!-- licenses:end -->

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "TRIHEXYPHENIDYL"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "attention deficit hyperactivity disorder, inattentive type", "Rasmussen subacute encephalitis", "PLA2G6-associated neurodegeneration", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "retinal dystrophy with or without extraocular anomalies", "myelitis", "Charcot-Marie-Tooth disease, demyelinating, type 1G"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Trihexyphenidyl: predicted new indication Attention deficit-hyperactivity disorder (evidence level L5). Approved use: Parkinson disease and related movement disorders (parkinsonism…"
 ---
 
@@ -50,8 +50,8 @@ but there are currently **0 clinical trials** and only **1 indirect publication*
 | Predicted New Indication | Attention deficit-hyperactivity disorder |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 6 of 16) |
-| Number of FDA Applications | 16 (active: 6) |
+| US Market Status | Marketed (active FDA-approved applications: 5 of 16) |
+| Number of FDA Applications | 16 (active: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "OCTREOTIDE"
 predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic keratosis"]
-last_modified_at: 2026-11-24
-description: "Octreotide: predicted new indication Vulvar inverted follicular keratosis (evidence level L5). In the US: 27 FDA applications (19 active)"
+last_modified_at: 2026-12-23
+description: "Octreotide: predicted new indication Vulvar inverted follicular keratosis (evidence level L5). In the US: 28 FDA applications (20 active)"
 ---
 
 # Octreotide
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **Vulvar Inverted Follicular Ke
 | Predicted New Indication | Vulvar inverted follicular keratosis |
 | TxGNN Prediction Score | 0.9958 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 19 of 27) |
-| Number of FDA Applications | 27 (active: 19) |
+| US Market Status | Marketed (active FDA-approved applications: 20 of 28) |
+| Number of FDA Applications | 28 (active: 20) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -89,7 +89,7 @@ The main ones are below; approved indication text was not available for them.
 | ANDA076330 | OCTREOTIDE ACETATE | WEST-WARD PHARMS INT | Injectable; injection | Valid |
 | ANDA077450 | OCTREOTIDE ACETATE | FRESENIUS KABI USA | Injectable; injection | Valid |
 
-Showing 5 of 27 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 28 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

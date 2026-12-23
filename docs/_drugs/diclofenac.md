@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 602
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "DICLOFENAC"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
-description: "Diclofenac: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). In the US: 98 FDA applications (65 active), plus 10 OTC monograph/unapproved NDC listings"
+description: "Diclofenac: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). In the US: 98 FDA applications (64 active), plus 10 OTC monograph/unapproved NDC listings"
 ---
 
 # Diclofenac
@@ -52,8 +52,8 @@ There are currently **0 clinical trials** and **14 publications** on this direct
 | Predicted New Indication | Hypotrichosis simplex of the scalp |
 | TxGNN Prediction Score | 0.9969 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 65 of 98; OTC monograph / unapproved listings: 10) |
-| Number of FDA Applications | 98 (active: 65) |
+| US Market Status | Marketed (active FDA-approved applications: 64 of 98; OTC monograph / unapproved listings: 10) |
+| Number of FDA Applications | 98 (active: 64) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---

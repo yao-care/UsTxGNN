@@ -8,8 +8,8 @@ indication_count: 5
 drugbank_id: DB01268
 monitor_inn: "Sunitinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "angiolipoma", "heart fibrosarcoma"]
-last_modified_at: 2026-12-20
-description: "Sunitinib Malate: predicted new indication Liposarcoma (evidence level L2). In the US: 10 FDA applications (10 active)"
+last_modified_at: 2026-12-23
+description: "Sunitinib Malate: predicted new indication Liposarcoma (evidence level L2). In the US: 10 FDA applications (9 active)"
 ---
 
 # Sunitinib Malate
@@ -51,8 +51,8 @@ with **2 Phase 2 clinical trials** and **9 publications** compiled for this dire
 | Predicted New Indication | Liposarcoma |
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L2 |
-| US Market Status | Marketed (active FDA-approved applications: 10 of 10) |
-| Authorization Number | 10 (active: 10) |
+| US Market Status | Marketed (active FDA-approved applications: 9 of 10) |
+| Authorization Number | 10 (active: 9) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

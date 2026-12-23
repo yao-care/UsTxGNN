@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "RITONAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Ritonavir: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: HIV infectious disease / AIDS"
 ---
 
@@ -50,8 +50,8 @@ Currently **0 clinical trials** and **0 publications** support this specific pre
 | Predicted New Indication | Feline acquired immunodeficiency syndrome |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 16 of 26) |
-| Number of FDA Applications | 26 (active: 16) |
+| US Market Status | Marketed (active FDA-approved applications: 14 of 26) |
+| Number of FDA Applications | 26 (active: 14) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -100,8 +100,8 @@ The approved indication text is not available in the records. The main authoriza
 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
-| ANDA202573 | RITONAVIR | CIPLA | Tablet; oral | Valid |
-| ANDA203759 | RITONAVIR | CIPLA | Tablet; oral | Valid |
+| ANDA202573 | RITONAVIR | CIPLA | Tablet; oral | Discontinued in Drugs@FDA |
+| ANDA203759 | RITONAVIR | CIPLA | Tablet; oral | Discontinued in Drugs@FDA |
 | ANDA204587 | RITONAVIR | HETERO LABS LTD III | Tablet; oral | Valid |
 | ANDA205024 | RITONAVIR | QUAGEN | Capsule; oral | Valid |
 | ANDA206614 | RITONAVIR | AUROBINDO PHARMA LTD | Tablet; oral | Valid |

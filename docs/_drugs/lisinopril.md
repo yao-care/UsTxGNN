@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 864
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "LISINOPRIL"
 predicted_indications: ["pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "Braddock syndrome", "chronic pulmonary heart disease", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome"]
-description: "Lisinopril: predicted new indication Pulmonary hypertension with unclear multifactorial mechanism (evidence level L5). In the US: 39 FDA applications (26 active)"
+description: "Lisinopril: predicted new indication Pulmonary hypertension with unclear multifactorial mechanism (evidence level L5). In the US: 39 FDA applications (25 active)"
 ---
 
 # Lisinopril
@@ -49,8 +49,8 @@ but **no clinical trials** and **no publications** specific to this indication w
 | Predicted New Indication | Pulmonary hypertension with unclear multifactorial mechanism |
 | TxGNN Prediction Score | 0.9989 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 26 of 39) |
-| Number of FDA Applications | 39 (active: 26) |
+| US Market Status | Marketed (active FDA-approved applications: 25 of 39) |
+| Number of FDA Applications | 39 (active: 25) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

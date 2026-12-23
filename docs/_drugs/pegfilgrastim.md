@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "PEGFILGRASTIM"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Pegfilgrastim: predicted new indication Severe nonproliferative diabetic retinopathy (evidence level L5). Approved use: Not stated in the compiled data (pegfilgrastim is generally known as…"
 ---
 
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **severe nonproliferative diabe
 | Predicted New Indication | Severe nonproliferative diabetic retinopathy |
 | TxGNN Prediction Score | 0.9989 |
 | Evidence Level | L5 (model prediction only) |
-| US Market Status | Marketed (active FDA-approved applications: 9 of 9) |
-| Number of FDA Applications | 9 (active: 9) |
+| US Market Status | Marketed (active FDA-approved applications: 10 of 10) |
+| Number of FDA Applications | 10 (active: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -95,7 +95,7 @@ The current status of the US biologics licenses for pegfilgrastim is shown in th
 | BLA761075 | FULPHILA | MYLAN GMBH | Injectable; injection | Valid |
 | BLA761084 | FYLNETRA | KASHIV BIOSCIENCES LLC | Injectable; injection | Valid |
 
-Showing 5 of 9 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 10 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

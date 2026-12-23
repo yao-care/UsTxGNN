@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 690
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "EZETIMIBE"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-description: "Ezetimibe: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). In the US: 31 FDA applications (17 active)"
+description: "Ezetimibe: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). In the US: 31 FDA applications (16 active)"
 ---
 
 # Ezetimibe
@@ -49,8 +49,8 @@ The data compiled for this report include **41 clinical trials** and **18 public
 | Predicted New Indication | Cholesterol-ester transfer protein deficiency |
 | TxGNN Prediction Score | 0.9909 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 17 of 31) |
-| Number of FDA Applications | 31 (active: 17) |
+| US Market Status | Marketed (active FDA-approved applications: 16 of 31) |
+| Number of FDA Applications | 31 (active: 16) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -101,7 +101,7 @@ The table lists the most relevant trials for the top prediction (up to 10).
 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
-| ANDA078560 | EZETIMIBE | GLENMARK PHARMS LTD | Tablet; oral | Valid |
+| ANDA078560 | EZETIMIBE | GLENMARK PHARMS LTD | Tablet; oral | Discontinued in Drugs@FDA |
 | ANDA203931 | EZETIMIBE | SANDOZ | Tablet; oral | Valid |
 | ANDA204331 | EZETIMIBE | ZYDUS PHARMS | Tablet; oral | Valid |
 | ANDA207311 | EZETIMIBE | OHM LABS INC | Tablet; oral | Valid |

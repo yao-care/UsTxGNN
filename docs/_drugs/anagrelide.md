@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 2
 monitor_inn: "ANAGRELIDE"
 predicted_indications: ["reactive thrombocytosis", "inverse Klippel-Trenaunay syndrome"]
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-23
 description: "Anagrelide: predicted new indication Reactive thrombocytosis (evidence level L4). Approved use: Thrombocythemia"
 ---
 
@@ -50,8 +50,8 @@ but there are currently **0 registered clinical trials** and only **10 publicati
 | Predicted New Indication | Reactive thrombocytosis |
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 5 of 10) |
-| Number of FDA Applications | 10 (active: 5) |
+| US Market Status | Marketed (active FDA-approved applications: 4 of 10) |
+| Number of FDA Applications | 10 (active: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -99,7 +99,7 @@ The data compiled for this report does not include approved indication text. The
 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
-| ANDA076468 | ANAGRELIDE HYDROCHLORIDE | CIPLA | Capsule; oral | Valid |
+| ANDA076468 | ANAGRELIDE HYDROCHLORIDE | CIPLA | Capsule; oral | Discontinued in Drugs@FDA |
 | ANDA076811 | ANAGRELIDE HYDROCHLORIDE | NOVITIUM PHARMA | Capsule; oral | Valid |
 | ANDA076910 | ANAGRELIDE HYDROCHLORIDE | IMPAX LABS | Capsule; oral | Valid |
 | ANDA209151 | ANAGRELIDE HYDROCHLORIDE | TORRENT | Capsule; oral | Valid |

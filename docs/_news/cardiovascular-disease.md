@@ -3,9 +3,9 @@ layout: default
 title: "cardiovascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiovascular disease. 8 articles, 5 related drugs."
+description: "Health news about cardiovascular disease. 7 articles, 5 related drugs."
 permalink: /news/cardiovascular-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # cardiovascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about cardiovascular disease?">
-<strong>cardiovascular disease</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
+<strong>cardiovascular disease</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “cardiovascular disease
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Major New US Guidelines For Heart Health Are Official – And They Now Concern Every Age Group](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGpQZ1dQRnkyS21BcU5SY3h1ZGNseG5vdjI1d04ySHh4MFVaRkpXWnIyWkt6VlVzWVB4SlVDQm5DSzFGRDFtSWI5UmlJT2FoejdNQUFFVlVrT1lZQVAweENVY0hBaWtkZ0ktXzlMQWdUQXl4ZTY3R3kwMU5qdjU2QlpBeU8tV2FFbGRMeFRicWNRQ1dRN2E4Vjd4aXliaEFVYkdTSjdscmNSTmlhOGxGeHVtREZBRVdwUzJj?oc=5)
 
@@ -86,14 +86,6 @@ Source: [CNN](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2RIczI4UWNXM
 2026-12-07
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
-
----
-
-### [​6 hidden signs of heart trouble you should never ignore, US-based cardiologist warns: One of them starts in your legs​ - The Times of India](https://news.google.com/rss/articles/CBMinAJBVV95cUxNUkRBZl9rcGU3OW9GTWZqY19JRFhWd1l3cndZLXBEYTZVU1NpeXdfQm04M2pzQm1ydUVzc1pTOWEtWnkyY0dBd0FPMHhPcTRVbEVuVVpId3EyQjFDYzFiOG9wUk80bkJuUktEMy1CcjU4c1B1aG9SQWdmdTRtTC05T2ZHYXhTVlNmZzVIMkNVOTAzcVQtdDFrZUxNNWdlaE5NZTl6eE82QS1lQXp2UUs4NXJQWjN5eWw3SjhEMDJpdUlGc1pfZTFaYzNpZzRTR3pkd0d6VVd0MTdPVGtfd2lDZFhwcE1Zekl1aEVZcGxKV3hYRDA3NTNDMXJrSzc3QkJYMWE5QUNtaF9ja0ZPYjZyWnEyT0IwSHQ0Y1R0VdIBpAJBVV95cUxOZGhGT1hMa05IVW9OTlRoeEhiTkFCNVlMbHVSWTRFT1ltQ0JGTnN3ZEJVSERaa0RWSThJbTh0YzRsY3dHZlJMd2ZCRUViX1lPRGQ5N05KUWppY25iR0lCZ0FDVHFRcXNoYUJJTnBXTHlJMWItbDFoRGZvd3FKMlRSSVp4UUNISUVfYzFVbWlzSW5HQm1BVkJ2MVJnU21uRWZhbnVhSXozS1ppYlp4TnZIZXU2UmdmTUliX0lFNkxlM21rRGVzTkZTX3pfOVotYVh0QS1NZEoyOUxPMU1NRXd2WlpIeFRyTnFaWlF5MUNVT2pWV0E1dVdEUzM4dmR3dXNnN0dTQUJhaTdrZ0l0UG40VmczQnZTSkF2TEJpaFYzT2dHU1Yx?oc=5)
-
-2026-11-23
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMinAJBVV95cUxNUkRBZl9rcGU3OW9GTWZqY19JRFhWd1l3cndZLXBEYTZVU1NpeXdfQm04M2pzQm1ydUVzc1pTOWEtWnkyY0dBd0FPMHhPcTRVbEVuVVpId3EyQjFDYzFiOG9wUk80bkJuUktEMy1CcjU4c1B1aG9SQWdmdTRtTC05T2ZHYXhTVlNmZzVIMkNVOTAzcVQtdDFrZUxNNWdlaE5NZTl6eE82QS1lQXp2UUs4NXJQWjN5eWw3SjhEMDJpdUlGc1pfZTFaYzNpZzRTR3pkd0d6VVd0MTdPVGtfd2lDZFhwcE1Zekl1aEVZcGxKV3hYRDA3NTNDMXJrSzc3QkJYMWE5QUNtaF9ja0ZPYjZyWnEyT0IwSHQ0Y1R0VdIBpAJBVV95cUxOZGhGT1hMa05IVW9OTlRoeEhiTkFCNVlMbHVSWTRFT1ltQ0JGTnN3ZEJVSERaa0RWSThJbTh0YzRsY3dHZlJMd2ZCRUViX1lPRGQ5N05KUWppY25iR0lCZ0FDVHFRcXNoYUJJTnBXTHlJMWItbDFoRGZvd3FKMlRSSVp4UUNISUVfYzFVbWlzSW5HQm1BVkJ2MVJnU21uRWZhbnVhSXozS1ppYlp4TnZIZXU2UmdmTUliX0lFNkxlM21rRGVzTkZTX3pfOVotYVh0QS1NZEoyOUxPMU1NRXd2WlpIeFRyTnFaWlF5MUNVT2pWV0E1dVdEUzM4dmR3dXNnN0dTQUJhaTdrZ0l0UG40VmczQnZTSkF2TEJpaFYzT2dHU1Yx?oc=5)
 
 ---
 

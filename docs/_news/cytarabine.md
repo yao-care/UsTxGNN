@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Cytarabine News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
+
+---
+
+### [Man with breast cancer shares ‘weird’ warning sign](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWFkQTI2VTN2bVBRYlJBNVdKdWdZa0NzaFBCNFBKZk81SlltTk1rbmxZMW9nRnJESUItVXZiVHdjZ3ZyZUNGbjdjQVVQR0gxQmotY245TUd6VGtRZGw1NnIwVDYtYlgta2hvX0NWQTBXNGNsU3ZIZzNvTnVRZENFQ1lsbk5sRzNTd294Y3pn0gGiAUFVX3lxTE5KbjhxY3FCQ2FmaDIxdHJoVzVXaDFVTVF0bkVBMEhVM3RkZGUzVTB1dU5OVnlQQU4wTU04UnVKSVNRbUwyNW1jY1RMRHl1RDgzWGVWajlyZFZEMm9EMm4zVndLNGVoc3AteXhURmZPdjVTN055R0dDamttdXhFTUFlc1JwU2NrMHBKWkp5OFVjUjdXdVBWQl9vc0FYWUtObkJIZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [AL.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWFkQTI2VTN2bVBRYlJBNVdKdWdZa0NzaFBCNFBKZk81SlltTk1rbmxZMW9nRnJESUItVXZiVHdjZ3ZyZUNGbjdjQVVQR0gxQmotY245TUd6VGtRZGw1NnIwVDYtYlgta2hvX0NWQTBXNGNsU3ZIZzNvTnVRZENFQ1lsbk5sRzNTd294Y3pn0gGiAUFVX3lxTE5KbjhxY3FCQ2FmaDIxdHJoVzVXaDFVTVF0bkVBMEhVM3RkZGUzVTB1dU5OVnlQQU4wTU04UnVKSVNRbUwyNW1jY1RMRHl1RDgzWGVWajlyZFZEMm9EMm4zVndLNGVoc3AteXhURmZPdjVTN055R0dDamttdXhFTUFlc1JwU2NrMHBKWkp5OFVjUjdXdVBWQl9vc0FYWUtObkJIZw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQLT
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
-
----
-
-### [Shoulder Pain After Radiation Therapy for Breast Cancer: Why It Happens and Tips for Relief - Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
-
-Source: [Everyday Health](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakF2NWR3NXQ0RXA1VVI5cWlzRC01T21LRFNEOFN0RExjSUF0elRhb2tmeGRQOFhYZzh5YmtoVlVDX2VLV3VpSlhUNGNkM1VtdmZ2cERkMDZlckFYcHdaR0JfeE96cXlTQTFVTVBiZ1FBSFItOUh3c2x5R214MWFrMi1JTnJiOGN1aEI0?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Fludarabine News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
+
+---
+
+### [Man with breast cancer shares ‘weird’ warning sign](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWFkQTI2VTN2bVBRYlJBNVdKdWdZa0NzaFBCNFBKZk81SlltTk1rbmxZMW9nRnJESUItVXZiVHdjZ3ZyZUNGbjdjQVVQR0gxQmotY245TUd6VGtRZGw1NnIwVDYtYlgta2hvX0NWQTBXNGNsU3ZIZzNvTnVRZENFQ1lsbk5sRzNTd294Y3pn0gGiAUFVX3lxTE5KbjhxY3FCQ2FmaDIxdHJoVzVXaDFVTVF0bkVBMEhVM3RkZGUzVTB1dU5OVnlQQU4wTU04UnVKSVNRbUwyNW1jY1RMRHl1RDgzWGVWajlyZFZEMm9EMm4zVndLNGVoc3AteXhURmZPdjVTN055R0dDamttdXhFTUFlc1JwU2NrMHBKWkp5OFVjUjdXdVBWQl9vc0FYWUtObkJIZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [AL.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWFkQTI2VTN2bVBRYlJBNVdKdWdZa0NzaFBCNFBKZk81SlltTk1rbmxZMW9nRnJESUItVXZiVHdjZ3ZyZUNGbjdjQVVQR0gxQmotY245TUd6VGtRZGw1NnIwVDYtYlgta2hvX0NWQTBXNGNsU3ZIZzNvTnVRZENFQ1lsbk5sRzNTd294Y3pn0gGiAUFVX3lxTE5KbjhxY3FCQ2FmaDIxdHJoVzVXaDFVTVF0bkVBMEhVM3RkZGUzVTB1dU5OVnlQQU4wTU04UnVKSVNRbUwyNW1jY1RMRHl1RDgzWGVWajlyZFZEMm9EMm4zVndLNGVoc3AteXhURmZPdjVTN055R0dDamttdXhFTUFlc1JwU2NrMHBKWkp5OFVjUjdXdVBWQl9vc0FYWUtObkJIZw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [GreaterGood](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWRFN
 <span class="news-basis">Link: “oncology” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [GenomeWeb](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWUY1S01KTEN0S0xRQ2F3eFlsWlFaR0xHYmVrZHhVT2c3X1JXSGlLV2hEd0xpdTNoZHRBY0lra1Z4ZklIZW5Bc0tMOE5XRlV1ZjhWSjJnVW5RS2xmS2JxVmlGNlFuckRGa05TWWhnTUxqQ2xsN0dYcl9aZkhuSnl5NXkwVTE2Ylh3dFE4N0hLMWF3VWF5LTAzWWRXeFlzOHA5N0dmeWljRHFsR0FVaWZwUENQY0Q2Qk1BV0NRZHBJaw?oc=5)
-
----
-
-### [Gilead pays $80M for one of protein biotech Tentarix’s immuno-oncology tentacles - Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTRaN2hFeThoZk5CV3lXQmtabksxaTRWTUxFbFNKbXBfbjhCWTJTYkdDWWV3ckhCQzhDWDFVOEswRkc5OXJpdWhHeVdlOTVqUlNDdFJMWTVGRmFoTjBMUVp6QVJKbjdNWG1CQXJNeWg3NW1UbWYzamdNa3FVREE4a2NxX2ZDUHFjQzZ1MFJFY2hzMlE3VjZnSg?oc=5)
-
-2026-12-21 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “plasma cell myeloma” (L2)</span>
-
-Source: [Fierce Biotech](https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTRaN2hFeThoZk5CV3lXQmtabksxaTRWTUxFbFNKbXBfbjhCWTJTYkdDWWV3ckhCQzhDWDFVOEswRkc5OXJpdWhHeVdlOTVqUlNDdFJMWTVGRmFoTjBMUVp6QVJKbjdNWG1CQXJNeWg3NW1UbWYzamdNa3FVREE4a2NxX2ZDUHFjQzZ1MFJFY2hzMlE3VjZnSg?oc=5)
 
 ---
 

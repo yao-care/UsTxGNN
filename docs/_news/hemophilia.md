@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about hemophilia. 20 articles, 2 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # hemophilia News
@@ -32,19 +32,19 @@ This page brings together the latest health news about “hemophilia” and list
 
 ## Related News (20)
 
+### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+2026-12-22
+
+Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+---
+
 ### [Two Hemophilia Cases Yield Different F8 and F9 Variant Classifications](https://news.google.com/rss/articles/CBMimwFBVV95cUxQME5OdDF0dHdVZU15c3ZjZGd0TVF2ZWVrYllxU0Z0eVBaeTNISzFOZW9pdEduZjctYjB0Q0JRX1JEeEF2aXdPN1dRS3lsLW1FeXNFcklZeWJORlBIQldDNGNublY2bzBpOE9JRWxrWUlYcGV0V24xdllhUEVBNVM2cnZZd2ZOLVdqUWplaVNSdk00QTQ2aVJwdVpnZw?oc=5)
 
 2026-12-19
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQME5OdDF0dHdVZU15c3ZjZGd0TVF2ZWVrYllxU0Z0eVBaeTNISzFOZW9pdEduZjctYjB0Q0JRX1JEeEF2aXdPN1dRS3lsLW1FeXNFcklZeWJORlBIQldDNGNublY2bzBpOE9JRWxrWUlYcGV0V24xdllhUEVBNVM2cnZZd2ZOLVdqUWplaVNSdk00QTQ2aVJwdVpnZw?oc=5)
-
----
-
-### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
-
-2026-12-18
-
-Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
 
 ---
 

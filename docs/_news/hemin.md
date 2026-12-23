@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hemin. 10 predicted indications."
 permalink: /news/hemin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Hemin News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Hemin with the latest health
 
 ## Related News (21)
 
+### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+---
+
 ### [Two Hemophilia Cases Yield Different F8 and F9 Variant Classifications](https://news.google.com/rss/articles/CBMimwFBVV95cUxQME5OdDF0dHdVZU15c3ZjZGd0TVF2ZWVrYllxU0Z0eVBaeTNISzFOZW9pdEduZjctYjB0Q0JRX1JEeEF2aXdPN1dRS3lsLW1FeXNFcklZeWJORlBIQldDNGNublY2bzBpOE9JRWxrWUlYcGV0V24xdllhUEVBNVM2cnZZd2ZOLVdqUWplaVNSdk00QTQ2aVJwdVpnZw?oc=5)
 
 2026-12-19 <span class="news-indication-tag">hemophilia</span>
@@ -51,16 +61,6 @@ This page combines the AI-predicted indications for Hemin with the latest health
 <span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQME5OdDF0dHdVZU15c3ZjZGd0TVF2ZWVrYllxU0Z0eVBaeTNISzFOZW9pdEduZjctYjB0Q0JRX1JEeEF2aXdPN1dRS3lsLW1FeXNFcklZeWJORlBIQldDNGNublY2bzBpOE9JRWxrWUlYcGV0V24xdllhUEVBNVM2cnZZd2ZOLVdqUWplaVNSdk00QTQ2aVJwdVpnZw?oc=5)
-
----
-
-### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hemophilia</span>
-
-<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
-
-Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
 
 ---
 

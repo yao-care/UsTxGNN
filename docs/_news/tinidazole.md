@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (45)
+
+### [Catholic Organization Aids Christians Facing Hardship in the Middle East | EWTN News Nightly - EWTN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE10YjVoTFpHZnNZQmZtWHEtZFhkYkt0Y1p4X1h4U1dKTDNCOHhVSEdOc2l3X1I3NDJBVGd3Z1p0MkxXbDZvV19ROUpsc25MWEo0dFNsVWZGQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [EWTN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE10YjVoTFpHZnNZQmZtWHEtZFhkYkt0Y1p4X1h4U1dKTDNCOHhVSEdOc2l3X1I3NDJBVGd3Z1p0MkxXbDZvV19ROUpsc25MWEo0dFNsVWZGQQ?oc=5)
+
+---
+
+### [Better Healthcare Starts with Listening to Communities - AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVBNaUd2U1ZDZmkwTTNTNEVyVTQ5TkY2NzIyWEZJT253NUI0SXIyTUQ3YXJkTkZCcFdlSVFTYkZnWDA0a3BEMWJaLU9CMVpVc3QzWnRsUWZXTHpMajUzdGRhZFRhMDFIeGRSNjZlWmhxNGJFRC1TM1BpMnAyTEdvTzd1MEFFWm5LZkQxdFk4dmNzSDZf?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVBNaUd2U1ZDZmkwTTNTNEVyVTQ5TkY2NzIyWEZJT253NUI0SXIyTUQ3YXJkTkZCcFdlSVFTYkZnWDA0a3BEMWJaLU9CMVpVc3QzWnRsUWZXTHpMajUzdGRhZFRhMDFIeGRSNjZlWmhxNGJFRC1TM1BpMnAyTEdvTzd1MEFFWm5LZkQxdFk4dmNzSDZf?oc=5)
+
+---
+
+### [The Data Maven: Polypharmacy Complexities and Aging with HIV - AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXRzQkJycVhObFJWT1FOREFvS3M3N3p5SkFZZGpuM0pjVm5NYUxLQ3NXaTFhbkVLNktQemU1MFJQRFBmaUV5UXhFM2VXVDd6Q2FHaEpSTjF0VktqWE9KbHVXUXl3T2l3RGRVUkV6Uy1sYVMweGtNMGxjX3gwaDZ6RFMzMXN4M0I0aDhaZW0tbnhEbU9XQktJSWx4dw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXRzQkJycVhObFJWT1FOREFvS3M3N3p5SkFZZGpuM0pjVm5NYUxLQ3NXaTFhbkVLNktQemU1MFJQRFBmaUV5UXhFM2VXVDd6Q2FHaEpSTjF0VktqWE9KbHVXUXl3T2l3RGRVUkV6Uy1sYVMweGtNMGxjX3gwaDZ6RFMzMXN4M0I0aDhaZW0tbnhEbU9XQktJSWx4dw?oc=5)
+
+---
+
+### [Does Socio-Economic Status Impact New Sexually Transmitted Infection Diagnoses? - AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMitAFBVV95cUxONGJ4N1VTV3lrYm5KaHZ0dmVWRTBLTjJiT0swaFpuZ3FLUTBJQkNpLTNMT0F5eDZRQ2tzRVRpNnpYb2FPQnBoN0prZmQwVkZCOUZGWmQ3THRYczMxYmJSNTBpeXlmc1lOUTBtOUR2TlRBRy1TZVhxdUpfQnE3Y2lsbnlLN3EtaTMzT0owaFJTOFFQUHlYMERsVkZ3OFI1TmU5Q25Sbm1zSTJ5cGgyZnZ6d29nNk0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [AIDS Healthcare Foundation](https://news.google.com/rss/articles/CBMitAFBVV95cUxONGJ4N1VTV3lrYm5KaHZ0dmVWRTBLTjJiT0swaFpuZ3FLUTBJQkNpLTNMT0F5eDZRQ2tzRVRpNnpYb2FPQnBoN0prZmQwVkZCOUZGWmQ3THRYczMxYmJSNTBpeXlmc1lOUTBtOUR2TlRBRy1TZVhxdUpfQnE3Y2lsbnlLN3EtaTMzT0owaFJTOFFQUHlYMERsVkZ3OFI1TmU5Q25Sbm1zSTJ5cGgyZnZ6d29nNk0?oc=5)
+
+---
+
+### [Oregon Zoo aids in conservation efforts with extinct-in-the-wild bird](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeUR2Nmx4VzJzRlJLYnBWSjh5VThjbWpiT0FvYWZNc292bkZkQTdaano0ZllhVFBsZlZFcU85NmVCM0c0QWJDY3VDRmd6WXkwem85UUJSY1E5dHBZSTMxQWNhY3Uzdi12N2pORnBMdmhRN3ZvSmVTMUdnTlZzMk9NTDd1ZW9HUnk3MHRBUTNrWXZ0cDR2Z2toN2FWZFA3RGQ4TUM4bjBxZkdIbTRsQmduSG1abXNjbmRQZF9qVkl1b1RZME55Ulc4eXh4SjBfQnVBdGZJVzZtc1hWWkRGOENyWDRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [KATU](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeUR2Nmx4VzJzRlJLYnBWSjh5VThjbWpiT0FvYWZNc292bkZkQTdaano0ZllhVFBsZlZFcU85NmVCM0c0QWJDY3VDRmd6WXkwem85UUJSY1E5dHBZSTMxQWNhY3Uzdi12N2pORnBMdmhRN3ZvSmVTMUdnTlZzMk9NTDd1ZW9HUnk3MHRBUTNrWXZ0cDR2Z2toN2FWZFA3RGQ4TUM4bjBxZkdIbTRsQmduSG1abXNjbmRQZF9qVkl1b1RZME55Ulc4eXh4SjBfQnVBdGZJVzZtc1hWWkRGOENyWDRB?oc=5) · [KATU](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTJWYmRXNUg4a0JTbXBqV0cybElMR2otbDZfV2RiaXJ3ZHJzNVp1MnAwbFRfWlhFc1RvZ0NXenNYWjYyWDc5QmIxbG1uLUcxMjJ6Z1V2aXhoVGctUHFqNGUyNE05bkl5ZXFXVlFkLW84aGFPbVRuc29KdzVRUVFsOGV6Rkt0bGdIVHdiTjIyX3l4M3lLYUFqRk9XZjhBUzlndWMtcHB0NXZoVmFOTWhta3J5Q3pHWlBmSVJLNkZ1QnB2cU9wTGxMeFdzR3lEamtxa0Y3SGhzYw?oc=5)
+
+---
+
+### [Employee's Suit Claiming AIDS Healthcare Foundation Fired Her for Her Public Protest Can Go Forward - Reason Magazine](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNENJR1R5YXNMZEh6c0tHVWhoYmcxdGQ1RGtyVklEaFFGMEpoTEtXbGlGcXphWlhfSlA2TUlUalZsSEVaUXk4Zl9hal9XVWhTNWpIbHFSbzluSjBENXRWMG8xVC00dnNSVXVWRVVFbTJhYXpuRGxMOVRSZ2lJNGt0TXVmNnYyMndldU5zLXJhZWVJeW9nQzl3ZHBUMnVyV1JkV0RVOWVURmJybVpERGFkbnVteGMxY3dJQ25wbEs3Y2hvcFZCMk9jZDZGUUNQS2tzZlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Reason Magazine](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNENJR1R5YXNMZEh6c0tHVWhoYmcxdGQ1RGtyVklEaFFGMEpoTEtXbGlGcXphWlhfSlA2TUlUalZsSEVaUXk4Zl9hal9XVWhTNWpIbHFSbzluSjBENXRWMG8xVC00dnNSVXVWRVVFbTJhYXpuRGxMOVRSZ2lJNGt0TXVmNnYyMndldU5zLXJhZWVJeW9nQzl3ZHBUMnVyV1JkV0RVOWVURmJybVpERGFkbnVteGMxY3dJQ25wbEs3Y2hvcFZCMk9jZDZGUUNQS2tzZlE?oc=5)
+
+---
+
+### [Misconceptions About HIV/AIDS Are Still Widespread Among Young People - Üsküdar Üniversitesi](https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0VkbzRKTmxkMFF5aVRPRFVFT1UxcURDSG1VLUNBaDVHb0VYYjMxNEdBcEpJSF9zTGFQUHQ3MTVRdHJfdlMtUHlGdWpib2dtWHZLZk9ueVFYeFhhOVNhYmNZejFIVVpNRG5hMzhKYTFwRmJWTGxDSGstNS1IOEQxaXo2Q3dDa3dROVJRREd1a3pwelVrSnN2QkxDaVdITUh0clhRTDRCcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
+
+Source: [Üsküdar Üniversitesi](https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0VkbzRKTmxkMFF5aVRPRFVFT1UxcURDSG1VLUNBaDVHb0VYYjMxNEdBcEpJSF9zTGFQUHQ3MTVRdHJfdlMtUHlGdWpib2dtWHZLZk9ueVFYeFhhOVNhYmNZejFIVVpNRG5hMzhKYTFwRmJWTGxDSGstNS1IOEQxaXo2Q3dDa3dROVJRREd1a3pwelVrSnN2QkxDaVdITUh0clhRTDRCcw?oc=5)
+
+---
 
 ### [Ghana AIDS Commission warns of Christmas HIV risk, points to PEP within 72 hours](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
 

@@ -1836,7 +1836,7 @@
   "with_current": 839,
   "none_current": 22,
   "without_data": 83,
-  "with_reviews": 906,
+  "with_reviews": 907,
   "rows": [
    {
     "t": "Ibuprofen",
@@ -7917,7 +7917,7 @@
     "i": "Malan overgrowth syndrome",
     "lt": 5,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "\"Detailed mechanism of action data for lithium is not available in the data compiled for this report, so t\"…",
     "x": null
    },
@@ -11096,7 +11096,7 @@
     "i": "acne keloid",
     "lt": 3,
     "lv": 0,
-    "r": 0,
+    "r": 1,
     "rs": "",
     "x": null
    },
@@ -11976,7 +11976,7 @@
     "i": "bone Paget disease",
     "lt": 0,
     "lv": 0,
-    "r": 3,
+    "r": 4,
     "rs": "Removed: \"and 1 valid license is currently on record for this drug in this country\"",
     "x": 0
    },

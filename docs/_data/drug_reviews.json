@@ -113668,6 +113668,72 @@
       ],
       "checked": "2026-12-22",
       "summary": "張數改成不寫死"
+    },
+    {
+      "id": "us-moiety-20261223-silver-1",
+      "drug": "silver",
+      "file": "silver.md",
+      "action": "annotate",
+      "claim": "## US Market Information",
+      "anchor": "## US Market Information",
+      "note": "This page covers the active moiety (silver itself). The registration table below also lists products of its salts (silver nitrate and silver iodide), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product.",
+      "finding": "2026-12-23 drug_mapping 無機鹽誤對照稽核（.claude/audit_ion_mapping.py）：主體頁的許可證表列出各種鹽類製劑，頁面沒有說明",
+      "checked": "2026-12-23",
+      "status": "active",
+      "sources": [
+        {
+          "title": "FDA – Definitions, 21 CFR 314.3 (active moiety)",
+          "url": "https://www.ecfr.gov/current/title-21/section-314.3"
+        },
+        {
+          "title": "WHO – International Nonproprietary Names (INN) for pharmaceutical substances",
+          "url": "https://www.who.int/teams/health-product-and-policy-standards/inn"
+        }
+      ]
+    },
+    {
+      "id": "us-moiety-20261223-lithium-1",
+      "drug": "lithium",
+      "file": "lithium.md",
+      "action": "annotate",
+      "claim": "## US Market Information",
+      "anchor": "## US Market Information",
+      "note": "This page covers the active moiety (lithium itself). The registration table below also lists products of its salts (lithium citrate, lithium chloride and lithium bromide), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product.",
+      "finding": "2026-12-23 drug_mapping 無機鹽誤對照稽核（.claude/audit_ion_mapping.py）：主體頁的許可證表列出各種鹽類製劑，頁面沒有說明",
+      "checked": "2026-12-23",
+      "status": "active",
+      "sources": [
+        {
+          "title": "FDA – Definitions, 21 CFR 314.3 (active moiety)",
+          "url": "https://www.ecfr.gov/current/title-21/section-314.3"
+        },
+        {
+          "title": "WHO – International Nonproprietary Names (INN) for pharmaceutical substances",
+          "url": "https://www.who.int/teams/health-product-and-policy-standards/inn"
+        }
+      ]
+    },
+    {
+      "id": "us-moiety-20261223-aluminum-1",
+      "drug": "aluminum",
+      "file": "aluminum.md",
+      "action": "annotate",
+      "claim": "## US Market Information",
+      "anchor": "## US Market Information",
+      "note": "This page covers the active moiety (aluminum itself). The registration table below also lists products of its salts (aluminum acetate and aluminum chloride), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product.",
+      "finding": "2026-12-23 drug_mapping 無機鹽誤對照稽核（.claude/audit_ion_mapping.py）：主體頁的許可證表列出各種鹽類製劑，頁面沒有說明",
+      "checked": "2026-12-23",
+      "status": "active",
+      "sources": [
+        {
+          "title": "FDA – Definitions, 21 CFR 314.3 (active moiety)",
+          "url": "https://www.ecfr.gov/current/title-21/section-314.3"
+        },
+        {
+          "title": "WHO – International Nonproprietary Names (INN) for pharmaceutical substances",
+          "url": "https://www.who.int/teams/health-product-and-policy-standards/inn"
+        }
+      ]
     }
   ]
 }

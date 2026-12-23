@@ -86,6 +86,12 @@ None of these papers evaluates silver as a therapy for Paget disease of bone.
 
 ## US Market Information
 
+<!-- review:begin us-moiety-20261223-silver-1 -->
+
+> **Review note (2026-12-23)**: This page covers the active moiety (silver itself). The registration table below also lists products of its salts (silver nitrate and silver iodide), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product. Source: [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn).
+
+<!-- review:end us-moiety-20261223-silver-1 -->
+
 <!-- licenses:begin -->
 
 | Application / NDC | Product | Holder | Dosage form | Status |
@@ -143,6 +149,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-10-31 | Removed: "Silver (colloidal silver) has no original approved indication on record in the data compiled for this report, and its only US license is can" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-10-31 | Removed: "The only US license is cancelled, and no safety information could be retrieved" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-06 | Removed: "and 1 valid license is currently on record for this drug in this country" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2026-12-23 | ## US Market Information | Annotated | [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn) |
 
 <!-- review:end log -->
 

@@ -72,6 +72,12 @@ Currently no related literature available.
 
 ## US Market Information
 
+<!-- review:begin us-moiety-20261223-lithium-1 -->
+
+> **Review note (2026-12-23)**: This page covers the active moiety (lithium itself). The registration table below also lists products of its salts (lithium citrate, lithium chloride and lithium bromide), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product. Source: [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn).
+
+<!-- review:end us-moiety-20261223-lithium-1 -->
+
 <!-- licenses:begin -->
 
 | Application / NDC | Product | Holder | Dosage form | Status |
@@ -109,11 +115,12 @@ The prediction rests only on a model score. No clinical trials or publications a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-19 | "Detailed mechanism of action data for lithium is not available in the data compiled for this report, so t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: lithium prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5) |
+| 2026-12-23 | ## US Market Information | Annotated | [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn) |
 
 <!-- review:end log -->
 

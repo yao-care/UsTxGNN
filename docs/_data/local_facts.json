@@ -21,11 +21,11 @@
   "items_current": 11618
  },
  "reviews": {
-  "records": 2818,
-  "pages": 1210,
-  "public_pages_with_records": 1063,
+  "records": 2821,
+  "pages": 1211,
+  "public_pages_with_records": 1064,
   "by_action": {
-   "annotate": 1,
+   "annotate": 4,
    "correct": 1779,
    "mechanism": 1038
   }
@@ -115,7 +115,7 @@
    "l": "L5",
    "lt": 3,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "acne keloid"
   },
   {

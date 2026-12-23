@@ -69,6 +69,12 @@ Currently no related literature available.
 
 ## US Market Information
 
+<!-- review:begin us-moiety-20261223-aluminum-1 -->
+
+> **Review note (2026-12-23)**: This page covers the active moiety (aluminum itself). The registration table below also lists products of its salts (aluminum acetate and aluminum chloride), because the regulator records the salt while the drug identifier used to build this page is the moiety — the convention used by the FDA active moiety definition (21 CFR 314.3), WHO INN and the RxNorm ingredient (IN) level. Dosage form, approved use and elemental dose differ between salts, so read each product entry rather than treating the list as one product. Source: [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn).
+
+<!-- review:end us-moiety-20261223-aluminum-1 -->
+
 <!-- licenses:begin -->
 
 | Application / NDC | Product | Holder | Dosage form | Status |
@@ -103,6 +109,19 @@ The prediction is supported only by a model score. There are no clinical trials 
 - FDA package insert warnings and contraindications
 - Any preclinical or clinical studies that directly address acne keloid
 - A defined route of administration and formulation suited to the condition
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-23 | ## US Market Information | Annotated | [FDA – Definitions, 21 CFR 314.3 (active moiety)](https://www.ecfr.gov/current/title-21/section-314.3); [WHO – International Nonproprietary Names (INN) for pharmaceutical substances](https://www.who.int/teams/health-product-and-policy-standards/inn) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

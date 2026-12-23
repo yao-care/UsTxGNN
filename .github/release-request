@@ -1,1 +1,1 @@
-2026-12-23 重跑：12-22 排程 checker 非 0（P1/P2/P3 大量），原因是 12-19 批次補收的證據包當時還沒推回 Release；12-22 下午已用 data-overlay 推進 Release，當晚 full_check 全站 checker 0。此次重跑驗證。
+2026-12-23 第二次重跑：anagrelide 正文已改成不寫死張數（us-lic-20261223-…），9 個證據包的 DL 預測已補並推進 Release（overlay dl1223）。

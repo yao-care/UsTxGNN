@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 
 ## Related News (50)
 
+### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+---
+
+### [Researchers Find Cause of Pulmonary Hypertension, Possible Treatment - Mirage News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jLXRjbEJONURWckVXU0RoMS04cGh0ZGhmUmNwQXdOZWZlSGRHbE5EbU9INEZFOXBhd3ozVkNkUFQwa21ld2ZBRzhPQ3dYMndkcS1kTU4wTi1pbEZhb0R1NW4xaGpIWnRXSWdOb1MyWjltSGNNbU5SNFRjMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jLXRjbEJONURWckVXU0RoMS04cGh0ZGhmUmNwQXdOZWZlSGRHbE5EbU9INEZFOXBhd3ozVkNkUFQwa21ld2ZBRzhPQ3dYMndkcS1kTU4wTi1pbEZhb0R1NW4xaGpIWnRXSWdOb1MyWjltSGNNbU5SNFRjMA?oc=5)
+
+---
+
+### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
+### [Study reveals how estrogen supports blood vessel growth in pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
+
+---
+
 ### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">obesity</span>
@@ -51,6 +91,46 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
+
+### [Transcriptomic study flags three genes linked to pulmonary arterial hypertension](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5)
+
+---
+
+### [CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
+
+---
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+---
+
+### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
 
 ---
 
@@ -101,6 +181,16 @@ Source: [Drug Topics](https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2Rie
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Endpoints News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHdfOXFFZk1jRjlZUnNESjNScTlod1hOQm9hY2htZC1lenJ1WDN5cllXb0hDMThVQV8tWm1RV2xvNElDSl95amMwbnc0cU1rcE8yZ2dRTXh3a0sxR0NsY214dmJqaGJMaXlwLXFxa3FpUkEwMGJuRHhINlB1NUJyUi1fTWxNQmE3LVFmdm00ck1QVTN6NWNEMg?oc=5)
+
+---
+
+### [Blood test may help predict pulmonary hypertension risk - Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN29tekJfdXVmbjA0cTl3eUxPeU53dUxJaFRLeHNmbFhWQ2lPb3hSQm4yMEtDSEJOTUtqQ0FDUk5lN0tVQzh1bVctMmhQRXh1SEFrRzhQUHBaY1JpNEhRLXQtdkZMR2xNSmdiWUR4Ym9obTlUWGhDTkczTmROa2ZUY05xbTZ5bC1LTzd6YU5jT28?oc=5)
 
 ---
 
@@ -451,96 +541,6 @@ Source: [The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
-
----
-
-### [Children's motor skills may be affected by high blood pressure in pregnancy: study](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
-
-2026-12-13 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
-
----
-
-### [Front of the Class 2008 ‧ Drama⧸Comedy ‧ 1h 35m 📜 Storyline Diagnosed with Tourette syndrome at a young age, Brad Cohen faces a childhood filled wit [Dfb3SYPFBCv] - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYkljNmtFQVZDMFhVNE9RM19ubEFMZnBBQXBiNXVFa3h1eEhrc0FLdmp5aDZQWjBIVXdFRFpVYTJRb1RYTDhCbHpjcU5jektldlFBQ0pIMldHVXVkZlhvWnQ4cktIX0t3OUQ0MTM5Z3hXLXBCM1ZfelNXTHBmUFFqVDlhckxqWHVmd3c2WHUyMDl6WTNpemc5clhBZ3k0U2U4SGtyR0xwS0FCLWdRYXpmS2kzOGI2V0lWenB5SnNBa2FtNXNNeDhhdGkyd3ZkQ19yLUxHdUc4ZFMtSzlmYTFGOGJkX0VlT3ZnNXYtV1JsMGttUzlCY3htV2U5LXBlX1VReHVqMEFTM2pBcmpfa3hSN2NQVEtfS1pOclY2dmhkeUZjWlV1NVhuVG1YY2xMdGNYNUN2N2dmamEtZms?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYkljNmtFQVZDMFhVNE9RM19ubEFMZnBBQXBiNXVFa3h1eEhrc0FLdmp5aDZQWjBIVXdFRFpVYTJRb1RYTDhCbHpjcU5jektldlFBQ0pIMldHVXVkZlhvWnQ4cktIX0t3OUQ0MTM5Z3hXLXBCM1ZfelNXTHBmUFFqVDlhckxqWHVmd3c2WHUyMDl6WTNpemc5clhBZ3k0U2U4SGtyR0xwS0FCLWdRYXpmS2kzOGI2V0lWenB5SnNBa2FtNXNNeDhhdGkyd3ZkQ19yLUxHdUc4ZFMtSzlmYTFGOGJkX0VlT3ZnNXYtV1JsMGttUzlCY3htV2U5LXBlX1VReHVqMEFTM2pBcmpfa3hSN2NQVEtfS1pOclY2dmhkeUZjWlV1NVhuVG1YY2xMdGNYNUN2N2dmamEtZms?oc=5)
-
----
-
-### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L3)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
----
-
-### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L3)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
-
----
-
-### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L2)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [A 31-Year-Old Illinois Man With Severe Tourette Syndrome Says Humana Denied Deep Brain Stimulation as Experimental, and a Judge Upheld the Denial After 30 Medications Failed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
-
----
-
-### [History of Migraines, Smoking Tied to Increased Early Stroke Risk in Women - Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L3)</span>
-
-Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
-
----
-
-### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
 
 ---
 

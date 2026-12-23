@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
 
@@ -177,16 +177,6 @@ Source: [Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95c
 <span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
 
 Source: [ABC27](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
-
----
-
-### [Sniffles? Sore throat? Here’s exactly what you should do at the first signs you’re getting sick - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
-
-2026-11-23 <span class="news-indication-tag">sore throat</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
 
 ---
 

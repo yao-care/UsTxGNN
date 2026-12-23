@@ -3,7 +3,7 @@ layout: default
 title: "anaphylactic shock (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic shock (anaphylaxis). 3 articles, 7 related drugs."
+description: "Health news about anaphylactic shock (anaphylaxis). 4 articles, 7 related drugs."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
-<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
+<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “anaphylactic shock” 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
+
+2026-12-23
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
+
+---
 
 ### [AEPNAA seeks for more communities to approve school measures against anaphylaxis in 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaV91OXhYU2t5aWxrZnJmSXVxY0taclRydVVtSk0waHdwdEJid21OWlJ4T011MVVub3lBc3FVU0dKZjNPd0dqcDI3cmtHX2k5OTdKRUtGU0QtOUpNREhFLXdjNDlyVFFwYUdWVXMzUFhTVWhRbExiRWJMLUJ5QTM5Ml9ka2Y1MDNhNUpaaldoNlo3eUcyd2h5X2dGTDJBM1E1TTE4ZUVwdnlDVW9PTlRKUHUxMjUyczBmaTVWdW5vSTg4Z9IBxwFBVV95cUxQbjI1Vk1vWlBPSzdQOUV0elJWdTZ6T05uWVhyMVdCb0llRHEwRGgyRWhJTlF3b2JHV3dwdVhJaEt6LUpCX1k3ejE0MTViUERaMjFNaDlVbDZ3cjlfdkZGNzlLRDZmOWp6V1ZYNFprY0pBbWFURC15VWJodW92cjFCYjdabElUMF9YYTM3ampaLVREWTU3UTZsUmRGNDRQaVkxemdkcVdTbVRNcjVKLWtBdC01cVZMSGVOSi1hMUhCYUFwTi1RbTV3?oc=5)
 

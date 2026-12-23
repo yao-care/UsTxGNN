@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 32 articles, 4 related drugs."
+description: "Health news about skin condition (psoriasis). 39 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>32 news articles</strong> and 4 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (39)
+
+### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+2026-12-23
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+---
+
+### [Biologics in Pregnancy: Safety Considerations for Psoriasis and Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+2026-12-23
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+---
+
+### [Can You Stop Psoriasis Treatment Once Skin Clears? [Video]](https://news.google.com/rss/articles/CBMieEFVX3lxTFBuTDZncVplRnNxaTcxQ3pUV0FZcWNKb1ZqeWtzS21LX2JPRHFSV2JiVkZ2bWJwZk5pNFNnWU9fQWdvOTFpd2hHNkRJWmU3OTI2cVlmZE81M1JsdUV3aFlHcW1iX1NlaXJCVUZXbkJJUk1HXzFBSjZGaw?oc=5)
+
+2026-12-23
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMieEFVX3lxTFBuTDZncVplRnNxaTcxQ3pUV0FZcWNKb1ZqeWtzS21LX2JPRHFSV2JiVkZ2bWJwZk5pNFNnWU9fQWdvOTFpd2hHNkRJWmU3OTI2cVlmZE81M1JsdUV3aFlHcW1iX1NlaXJCVUZXbkJJUk1HXzFBSjZGaw?oc=5)
+
+---
+
+### [Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+2026-12-23
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+---
+
+### [Takeda’s Zasocitinib Has Potential Beyond Psoriasis (NYSE:TAK) - Seeking Alpha](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0lDTHo4LVRQU1ZVZ1RlMWlpSEtuSzNOaGhtcFRNSzZrRjllcXNHTFhhenptaTNoWGFfYUMyQy13TnpwZlRVY0VleVd5dWRYRnNkSEFqY1VpT3ZtV0hIa2ptRElXWUF6a21OZ0Y4Ri1SRndubXNlUEV1dnB1RE5xWkxjSkxLdGJJaWJRODdmd1dOVVFp?oc=5)
+
+2026-12-23
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0lDTHo4LVRQU1ZVZ1RlMWlpSEtuSzNOaGhtcFRNSzZrRjllcXNHTFhhenptaTNoWGFfYUMyQy13TnpwZlRVY0VleVd5dWRYRnNkSEFqY1VpT3ZtV0hIa2ptRElXWUF6a21OZ0Y4Ri1SRndubXNlUEV1dnB1RE5xWkxjSkxLdGJJaWJRODdmd1dOVVFp?oc=5)
+
+---
 
 ### [Incyte’s skin condition treatment shows mixed results in late-stage studies - 101 WIXX](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHJNc1lMNTBfLTNDeWJfWkVnZFgxWC12enBGVGxYZlFYZktOQ0Zidy1VOGFhM0dlN1BDVjJfUTl2MTJJRURtaFV4Z0JMTkQ4SXA4Zkw0eFZqWVRoaXBDeEpQOU9JX3RaUjVFNDBDMTY1MHh6VFZrZkJMY2lDcy1pLXBlaFlWRkpzM2lxLWQ5anZ1OFlUQjhLeHZwOE1faDVnN0lrVDhn?oc=5)
 
@@ -54,6 +94,22 @@ Source: [101 WIXX](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHJNc1lM
 2026-12-21
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
+
+---
+
+### [New TB Label Language for IL-23 Pathway Blockers in Psoriatic Disease - Dermatology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0ZQVlZKNzViY0FJVkQ2NmxrZkNUVFkxTjF6UVEyTFRWMExZaU43dEZ6RHhxSi1pTi1kWHdnT2liWXhMNFlnUXpwNEF3Xy14S1I4MkpSUjBfWnRBMWNpcW5TZHhrZ3RxTzg1eXowVE5pakU2bHUxMDB4Z0FVSkhpWWtlVTVWZ3F1NVV5M0Y0dzRYTXEzM3FLRGhDNTlnUnp1RVJobzdlcTFrdkk?oc=5)
+
+2026-12-21
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0ZQVlZKNzViY0FJVkQ2NmxrZkNUVFkxTjF6UVEyTFRWMExZaU43dEZ6RHhxSi1pTi1kWHdnT2liWXhMNFlnUXpwNEF3Xy14S1I4MkpSUjBfWnRBMWNpcW5TZHhrZ3RxTzg1eXowVE5pakU2bHUxMDB4Z0FVSkhpWWtlVTVWZ3F1NVV5M0Y0dzRYTXEzM3FLRGhDNTlnUnp1RVJobzdlcTFrdkk?oc=5)
+
+---
+
+### [Psoriatic Disease in Older Adults: Spotting Joint Involvement Early - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxQemtmTDBxbDVwRmhpaGZRM0tHeTRGU01tQWpzSDc2LWdQS3ZnUGpsMXhFZWhtWXo2Mk02VjYxVHctWGUyVnBVWmFYNXVIcjVOWjA3aWdua1ZwZmUxREVyNWExTjNvazZZaWpSZUVGZmgyOFAwZlpJaTZyZVRHUWRFUUZYbUNJTThzNjJDbm9EYW83QlFqUklnSHBnbkw0LVpyaldIdFNqWQ?oc=5)
+
+2026-12-18
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxQemtmTDBxbDVwRmhpaGZRM0tHeTRGU01tQWpzSDc2LWdQS3ZnUGpsMXhFZWhtWXo2Mk02VjYxVHctWGUyVnBVWmFYNXVIcjVOWjA3aWdua1ZwZmUxREVyNWExTjNvazZZaWpSZUVGZmgyOFAwZlpJaTZyZVRHUWRFUUZYbUNJTThzNjJDbm9EYW83QlFqUklnSHBnbkw0LVpyaldIdFNqWQ?oc=5)
 
 ---
 

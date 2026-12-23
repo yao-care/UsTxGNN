@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Serotonin with the latest he
 
 ## Related News (50)
 
+### [We Asked a Pharmacist How Long Magnesium Takes To Work for Sleep](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
+
+---
+
 ### [Opinion: 'range anxiety' has made Formula One more relatable - Top Gear](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjhhN3NBRU1RZkVPT09xZ2UxcFlia1JCUHYwSkx6cTBKNXBoRFVwSnF4WVM4ZVozWk1PTkFkQmFzSENDX2NaWnlZdHZsSExreVVRQWR6dm5Rd3U1ZG5jNmExRWtUdmFZY29TZXZwUUFSNHg3bk9tYkw5WEREWXRCV3czS1VSMElzRlVBVzllVEcxSUdrSWstN2x0UEgtMFE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">anxiety</span>
@@ -530,16 +540,6 @@ Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc
 <span class="news-basis">Link: “nervousness” → predicted indication “anxiety disorder” (L5), predicted indication “anxiety” (L5)</span>
 
 Source: [vreme.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBMUM4cHRuN3FRMDY2RGwyVlNGODd1OW9ZZThtODRWMlVQYmRsbXJPVXk5dGFOV2FtSTg2RnpCMFhEWm5HV1FUOUExUE51SjVQQ3hRQVFDUEJ1VlROZ2tTNUlXdDB0UUtlWG8yVjI5ZDU?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
 ---
 

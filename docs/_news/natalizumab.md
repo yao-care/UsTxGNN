@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>37 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>44 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,57 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (44)
+
+### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
+
+---
+
+### [Biologics in Pregnancy: Safety Considerations for Psoriasis and Atopic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+---
+
+### [Can You Stop Psoriasis Treatment Once Skin Clears? [Video]](https://news.google.com/rss/articles/CBMieEFVX3lxTFBuTDZncVplRnNxaTcxQ3pUV0FZcWNKb1ZqeWtzS21LX2JPRHFSV2JiVkZ2bWJwZk5pNFNnWU9fQWdvOTFpd2hHNkRJWmU3OTI2cVlmZE81M1JsdUV3aFlHcW1iX1NlaXJCVUZXbkJJUk1HXzFBSjZGaw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMieEFVX3lxTFBuTDZncVplRnNxaTcxQ3pUV0FZcWNKb1ZqeWtzS21LX2JPRHFSV2JiVkZ2bWJwZk5pNFNnWU9fQWdvOTFpd2hHNkRJWmU3OTI2cVlmZE81M1JsdUV3aFlHcW1iX1NlaXJCVUZXbkJJUk1HXzFBSjZGaw?oc=5)
+
+---
+
+### [Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+---
+
+### [Takeda’s Zasocitinib Has Potential Beyond Psoriasis (NYSE:TAK) - Seeking Alpha](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0lDTHo4LVRQU1ZVZ1RlMWlpSEtuSzNOaGhtcFRNSzZrRjllcXNHTFhhenptaTNoWGFfYUMyQy13TnpwZlRVY0VleVd5dWRYRnNkSEFqY1VpT3ZtV0hIa2ptRElXWUF6a21OZ0Y4Ri1SRndubXNlUEV1dnB1RE5xWkxjSkxLdGJJaWJRODdmd1dOVVFp?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0lDTHo4LVRQU1ZVZ1RlMWlpSEtuSzNOaGhtcFRNSzZrRjllcXNHTFhhenptaTNoWGFfYUMyQy13TnpwZlRVY0VleVd5dWRYRnNkSEFqY1VpT3ZtV0hIa2ptRElXWUF6a21OZ0Y4Ri1SRndubXNlUEV1dnB1RE5xWkxjSkxLdGJJaWJRODdmd1dOVVFp?oc=5)
+
+---
 
 ### [Incyte’s skin condition treatment shows mixed results in late-stage studies - 101 WIXX](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHJNc1lMNTBfLTNDeWJfWkVnZFgxWC12enBGVGxYZlFYZktOQ0Zidy1VOGFhM0dlN1BDVjJfUTl2MTJJRURtaFV4Z0JMTkQ4SXA4Zkw0eFZqWVRoaXBDeEpQOU9JX3RaUjVFNDBDMTY1MHh6VFZrZkJMY2lDcy1pLXBlaFlWRkpzM2lxLWQ5anZ1OFlUQjhLeHZwOE1faDVnN0lrVDhn?oc=5)
 
@@ -59,6 +109,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxN
 
 ---
 
+### [New TB Label Language for IL-23 Pathway Blockers in Psoriatic Disease - Dermatology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0ZQVlZKNzViY0FJVkQ2NmxrZkNUVFkxTjF6UVEyTFRWMExZaU43dEZ6RHhxSi1pTi1kWHdnT2liWXhMNFlnUXpwNEF3Xy14S1I4MkpSUjBfWnRBMWNpcW5TZHhrZ3RxTzg1eXowVE5pakU2bHUxMDB4Z0FVSkhpWWtlVTVWZ3F1NVV5M0Y0dzRYTXEzM3FLRGhDNTlnUnp1RVJobzdlcTFrdkk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriatic disease</span>
+
+<span class="news-basis">Link: “psoriatic disease” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0ZQVlZKNzViY0FJVkQ2NmxrZkNUVFkxTjF6UVEyTFRWMExZaU43dEZ6RHhxSi1pTi1kWHdnT2liWXhMNFlnUXpwNEF3Xy14S1I4MkpSUjBfWnRBMWNpcW5TZHhrZ3RxTzg1eXowVE5pakU2bHUxMDB4Z0FVSkhpWWtlVTVWZ3F1NVV5M0Y0dzRYTXEzM3FLRGhDNTlnUnp1RVJobzdlcTFrdkk?oc=5)
+
+---
+
 ### [Idiopathic myointimal hyperplasia of mesenteric veins mimicking steroid-refractory ulcerative colitis: A case report - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBObXAzNUZLbFdDTEpVLXczRlpYXzdzODdwc1pJX2lsNklUVE1sYTJlWndUZ3hDZUdzUzRXM0FaZ3pXY1R5cTMybXZ1bHZYaFFRTkVDMElhNVdvSUtWXzZoalhEWVhHanRHWjkw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ulcerative colitis</span>
@@ -66,6 +126,16 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxN
 <span class="news-basis">Link: “ulcerative colitis” → original (approved) indication</span>
 
 Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBObXAzNUZLbFdDTEpVLXczRlpYXzdzODdwc1pJX2lsNklUVE1sYTJlWndUZ3hDZUdzUzRXM0FaZ3pXY1R5cTMybXZ1bHZYaFFRTkVDMElhNVdvSUtWXzZoalhEWVhHanRHWjkw?oc=5)
+
+---
+
+### [Psoriatic Disease in Older Adults: Spotting Joint Involvement Early - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxQemtmTDBxbDVwRmhpaGZRM0tHeTRGU01tQWpzSDc2LWdQS3ZnUGpsMXhFZWhtWXo2Mk02VjYxVHctWGUyVnBVWmFYNXVIcjVOWjA3aWdua1ZwZmUxREVyNWExTjNvazZZaWpSZUVGZmgyOFAwZlpJaTZyZVRHUWRFUUZYbUNJTThzNjJDbm9EYW83QlFqUklnSHBnbkw0LVpyaldIdFNqWQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">psoriatic disease</span>
+
+<span class="news-basis">Link: “psoriatic disease” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxQemtmTDBxbDVwRmhpaGZRM0tHeTRGU01tQWpzSDc2LWdQS3ZnUGpsMXhFZWhtWXo2Mk02VjYxVHctWGUyVnBVWmFYNXVIcjVOWjA3aWdua1ZwZmUxREVyNWExTjNvazZZaWpSZUVGZmgyOFAwZlpJaTZyZVRHUWRFUUZYbUNJTThzNjJDbm9EYW83QlFqUklnSHBnbkw0LVpyaldIdFNqWQ?oc=5)
 
 ---
 

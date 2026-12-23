@@ -3,9 +3,9 @@ layout: default
 title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colon cancer (colorectal cancer). 25 articles, 1 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 24 articles, 1 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # colon cancer (colorectal cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
-<strong>colon cancer (colorectal cancer)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “colon cancer” and li
 </ul>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [The cancer-fighting nutrient most Americans aren't getting enough of: Cleveland Clinic dietitian shares expert advice](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNanJjcURtYlVvZGx6R3plVEx1dFpDQ1dDNUhqbzhMbjBCY0tUT0tTTENfUXFBbnR5XzVwUjhqZ2liM3BQbkFCR2dqVE5YMDZfQzBTd3pHWkNRMTBoMTEyU0ctZnJPbjNZY0dIckZYa0U3WnE2ZDhxOTJrTkktUm9fQXJCY2pkVXpuSkRWeEtFWk9ncjhaS2xobkJ0NUxvZW5lcjFuRHZtSW1EbTlPb3ZobE5Dc2dXeUpMNlZ4WTdUWlAzZzhWTmUxcWh2bHRnNHJ2MXdabi1xRlFGNXp2SWxLSnltTm9KZ21YNUx6Mg?oc=5)
 
@@ -221,14 +221,6 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFhiTmVU
 2026-11-25
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MSlZhWnB4SDdQQXhKN0JIT0hPSVpEVGdnVk1GWFB6dmROWk90QVNfSXVqT2pvRzMtcndSWmJfWGVfTURpX0RPM1dZX1BpQU00OG1YTVhEYVpfUG9TdS1Z?oc=5)
-
----
-
-### [Scientists Have Found a Link Between Polystyrene Microplastics And Colon Cancer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTFpV1RGV3JwTUF0azl5eUYzOXJrV24zb0dKMHdTdXRsOUp5UnNja0Fjbi03cDRYSzlkWWFfazM0VzNuVWhjZF9nUzhVcklfNDlrV3oySzBNaEEyeVA3VmdjaDlYdGVKLXpRbFRDc3hqV1JGdm1hemtzNGgydjdWdkJwNi1WOXpGRDB5c01YV0I5TVBCbDJvT09iZTlnR1BuZWQ4QXRYcW5hQQ?oc=5)
-
-2026-11-23
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTFpV1RGV3JwTUF0azl5eUYzOXJrV24zb0dKMHdTdXRsOUp5UnNja0Fjbi03cDRYSzlkWWFfazM0VzNuVWhjZF9nUzhVcklfNDlrV3oySzBNaEEyeVA3VmdjaDlYdGVKLXpRbFRDc3hqV1JGdm1hemtzNGgydjdWdkJwNi1WOXpGRDB5c01YV0I5TVBCbDJvT09iZTlnR1BuZWQ4QXRYcW5hQQ?oc=5)
 
 ---
 

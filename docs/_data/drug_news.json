@@ -266,7 +266,7 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 43
+      "count": 48
     },
     {
       "url": "/news/arthritis/",
@@ -276,7 +276,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -499,7 +499,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 33
+      "count": 32
     }
   ],
   "/drugs/atezolizumab/": [
@@ -639,12 +639,12 @@
     {
       "url": "/news/aztreonam/",
       "title": "Aztreonam News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -982,7 +982,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -1179,12 +1179,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/migraine/",
       "title": "migraine News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/neuralgia/",
@@ -1373,7 +1373,7 @@
     {
       "url": "/news/cefprozil/",
       "title": "Cefprozil News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/pneumonia/",
@@ -1383,7 +1383,7 @@
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/laryngitis/",
@@ -1398,19 +1398,19 @@
   ],
   "/drugs/ceftazidime/": [
     {
-      "url": "/news/infectious-otitis-media/",
-      "title": "ear infection (infectious otitis media) News",
-      "count": 6
-    },
-    {
       "url": "/news/ceftazidime/",
       "title": "Ceftazidime News",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
+      "count": 6
+    },
+    {
+      "url": "/news/infectious-otitis-media/",
+      "title": "ear infection (infectious otitis media) News",
+      "count": 6
     }
   ],
   "/drugs/ceftriaxone/": [
@@ -1460,12 +1460,12 @@
     {
       "url": "/news/cetuximab/",
       "title": "Cetuximab News",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/colorectal-cancer/",
       "title": "colon cancer (colorectal cancer) News",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/squamous-cell-carcinoma/",
@@ -2038,7 +2038,7 @@
     {
       "url": "/news/daptomycin/",
       "title": "Daptomycin News",
-      "count": 42
+      "count": 47
     },
     {
       "url": "/news/arthritis/",
@@ -2048,7 +2048,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2763,7 +2763,7 @@
     {
       "url": "/news/common-cold/",
       "title": "common cold News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2961,7 +2961,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "heart failure News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/hypertension/",
@@ -3850,12 +3850,12 @@
     {
       "url": "/news/galcanezumab/",
       "title": "Galcanezumab News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/migraine/",
       "title": "migraine News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4078,12 +4078,12 @@
     {
       "url": "/news/hemin/",
       "title": "Hemin News",
-      "count": 21
+      "count": 25
     },
     {
       "url": "/news/hemophilia/",
       "title": "hemophilia News",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/thrombocytopenic-purpura/",
@@ -4410,7 +4410,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -4709,7 +4709,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -5065,17 +5065,17 @@
     {
       "url": "/news/meclizine/",
       "title": "Meclizine News",
-      "count": 11
-    },
-    {
-      "url": "/news/common-cold/",
-      "title": "common cold News",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 5
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "common cold News",
+      "count": 4
     },
     {
       "url": "/news/cold-urticaria/",
@@ -5191,12 +5191,12 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/laryngitis/",
@@ -5247,7 +5247,7 @@
     {
       "url": "/news/methadone/",
       "title": "Methadone News",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -5257,7 +5257,7 @@
     {
       "url": "/news/common-cold/",
       "title": "common cold News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -5831,7 +5831,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -6290,12 +6290,12 @@
     {
       "url": "/news/pegloticase/",
       "title": "Pegloticase News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 13
+      "count": 18
     }
   ],
   "/drugs/pegvaliase/": [
@@ -6612,12 +6612,12 @@
     {
       "url": "/news/plazomicin/",
       "title": "Plazomicin News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/plecanatide/": [
@@ -7474,7 +7474,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 4
+      "count": 10
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -7486,7 +7486,7 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/arthritis/",
@@ -7496,7 +7496,7 @@
     {
       "url": "/news/gout/",
       "title": "gout News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -7906,12 +7906,12 @@
     {
       "url": "/news/sodium/",
       "title": "Sodium News",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/gonococcal-urethritis/",
       "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -7928,12 +7928,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
-      "count": 12
+      "count": 18
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 4
+      "count": 10
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -8025,7 +8025,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "heart failure News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/hypertension/",
@@ -8989,7 +8989,7 @@
     {
       "url": "/news/valsartan/",
       "title": "Valsartan News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -9142,29 +9142,29 @@
     {
       "url": "/news/xylometazoline/",
       "title": "Xylometazoline News",
-      "count": 10
-    },
-    {
-      "url": "/news/common-cold/",
-      "title": "common cold News",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 5
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "common cold News",
+      "count": 4
     }
   ],
   "/drugs/zanamivir/": [
     {
       "url": "/news/zanamivir/",
       "title": "Zanamivir News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/influenza/",
       "title": "seasonal flu (influenza) News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pyelonephritis/",

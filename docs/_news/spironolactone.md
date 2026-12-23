@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Spironolactone. 2 predicted indications."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Spironolactone News
@@ -35,6 +35,86 @@ This page combines the AI-predicted indications for Spironolactone with the late
 </div>
 
 ## Related News (50)
+
+### [Pomegranate Compound May Help Treat Heart Failure](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUNEMld2QkMxRzRxMnBDT3M3WUd4b3ZBQVdhc1ZKTHYwMnMyVXJBS25HMGI1VFB6ZUdaRzduZHRCMHp4c0I3ckFJcmtJWFhnczdTWTBOQTJrc2RpZVhnZC1vYzZqOU9vaC1MbDhNN0t6WnowMGF5UUhmOElsWkswSWlHbWdneEliMjMxNHJRQ3Y1WFF0UDVGenV3MHdXRmYxRWZKN1lB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Newsmax](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUNEMld2QkMxRzRxMnBDT3M3WUd4b3ZBQVdhc1ZKTHYwMnMyVXJBS25HMGI1VFB6ZUdaRzduZHRCMHp4c0I3ckFJcmtJWFhnczdTWTBOQTJrc2RpZVhnZC1vYzZqOU9vaC1MbDhNN0t6WnowMGF5UUhmOElsWkswSWlHbWdneEliMjMxNHJRQ3Y1WFF0UDVGenV3MHdXRmYxRWZKN1lB?oc=5)
+
+---
+
+### [Retrospective Heart Failure Study Links Sacubitril/Valsartan to Lower NT-proBNP](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTFBd1FrZ0F1Z1RLWUFNdjdjVXJXYmROMTFFN3loQXVSN2Z5eVJ4Y2tINVdlekJ2U0YyTGhZQm9tVGhqUnFxRDdLd1FmOVJZbmxWdVkwdmdDXzZZUTJFWGttUHlsTHhybGlVOVgyRUs0SFVGdjB4dG4zbkZFWWlfTVdJNTVwMFlFQUZSeW9hLTV3dVRwaEtfQTBMODNfVWx2ZERCemt5cw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Valsartan</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTFBd1FrZ0F1Z1RLWUFNdjdjVXJXYmROMTFFN3loQXVSN2Z5eVJ4Y2tINVdlekJ2U0YyTGhZQm9tVGhqUnFxRDdLd1FmOVJZbmxWdVkwdmdDXzZZUTJFWGttUHlsTHhybGlVOVgyRUs0SFVGdjB4dG4zbkZFWWlfTVdJNTVwMFlFQUZSeW9hLTV3dVRwaEtfQTBMODNfVWx2ZERCemt5cw?oc=5)
+
+---
+
+### [Pleural Ceruloplasmin Shows Moderate Accuracy for Heart Failure Diagnosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVMyUmlndDNTRWhvSHZRc0dtd1JRMEtYS3dkN2paampRMk02NFJqLTU4Ni01YXI2RFFTdFBoelFrR0JndV82cUsybVdZWEN1NUFYRlFGRzlhWlVidF9LOGdCUmdkT0VqVDZCZWJ6MWV2andIN3I1Y2hoR2NyM0RPS2Q1M01oUW14U1BBc3N3Q3JkVzBSdkQxUkFPY3dtQWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVMyUmlndDNTRWhvSHZRc0dtd1JRMEtYS3dkN2paampRMk02NFJqLTU4Ni01YXI2RFFTdFBoelFrR0JndV82cUsybVdZWEN1NUFYRlFGRzlhWlVidF9LOGdCUmdkT0VqVDZCZWJ6MWV2andIN3I1Y2hoR2NyM0RPS2Q1M01oUW14U1BBc3N3Q3JkVzBSdkQxUkFPY3dtQWc?oc=5)
+
+---
+
+### [Blood Methylation Scores Track Heart Failure Outcomes and Inflammatory Pathways](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdMR2RrTW9kQVJTMFBiQzF0c3BZQ0xtX1h0VllVWDdaRnp1YldFTi1pa1phQWZ6VGxKZ2ZlSkU1eGV5bE14dE5HMTdHWXhtN21FbnM5S0VSLW4zWlh6VjZvNXJFc1d5djNZM01KLWpFVmFHOHhIMUt6bjJWbXVmVzNSTkdSVjVPV3hNUzRBOTRCZTJidjhaRlVGUEF2WTFZRk5lcnAtaw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdMR2RrTW9kQVJTMFBiQzF0c3BZQ0xtX1h0VllVWDdaRnp1YldFTi1pa1phQWZ6VGxKZ2ZlSkU1eGV5bE14dE5HMTdHWXhtN21FbnM5S0VSLW4zWlh6VjZvNXJFc1d5djNZM01KLWpFVmFHOHhIMUt6bjJWbXVmVzNSTkdSVjVPV3hNUzRBOTRCZTJidjhaRlVGUEF2WTFZRk5lcnAtaw?oc=5)
+
+---
+
+### [Does Access to Exercise Spaces Influence Chances of Heart Failure?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2U3LVZobUJacU9JWmRiQnRHbVRsa2NRUEZGYUZQTzVGaHhWcE53WXExV1YzR1A4SDRYVzZOaFJZdzMyd1hpX3dpSnR2QVhKWi1IY0FiYTBiY18yT3VtVWNyTlMtLWNjOHgzTTl4MkdscDhHR3BPa3JSU1lDdzJJMVItNmQyUDhqbkpNRDZpTDhXSW4yVjRNWHlFaVhWRWJ4Z0dQVE5scHd5U28tS3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2U3LVZobUJacU9JWmRiQnRHbVRsa2NRUEZGYUZQTzVGaHhWcE53WXExV1YzR1A4SDRYVzZOaFJZdzMyd1hpX3dpSnR2QVhKWi1IY0FiYTBiY18yT3VtVWNyTlMtLWNjOHgzTTl4MkdscDhHR3BPa3JSU1lDdzJJMVItNmQyUDhqbkpNRDZpTDhXSW4yVjRNWHlFaVhWRWJ4Z0dQVE5scHd5U28tS3c?oc=5)
+
+---
+
+### [Efficacy and safety of sacubitril/valsartan in pediatric heart failure: a systematic review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUpSYThhOF9ZbGpPTGtiM0FWdGV0VnBsTmViaXAzY0gwSV9QZlVUbW1tallmZDdzSXl5REV0TWlMWmN6QnFSZDM2UXFlamU0VmZGTFEtWnhHczRPUEY4Tm1neGdEN0p2dm9faEx1aFEyRWZIbENWZEJuRURteXMtdzBLUmZsNW8wdWRyaDRGbWtkbV9Ma2JUQ0wxeHBpOEpIT2lQcVltSWdHUQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Valsartan</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUpSYThhOF9ZbGpPTGtiM0FWdGV0VnBsTmViaXAzY0gwSV9QZlVUbW1tallmZDdzSXl5REV0TWlMWmN6QnFSZDM2UXFlamU0VmZGTFEtWnhHczRPUEY4Tm1neGdEN0p2dm9faEx1aFEyRWZIbENWZEJuRURteXMtdzBLUmZsNW8wdWRyaDRGbWtkbV9Ma2JUQ0wxeHBpOEpIT2lQcVltSWdHUQ?oc=5)
+
+---
+
+### [Logistic Model Leads 90-Day Mortality Prediction in End-Stage Heart Failure](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkVVV2VfLTBnOTJGZU1NM3lqeGNCZVdJMW10c1BnQkh6d1NTcnpoMEdOeFIwWFZpNmNEZFpPb1oyM01zLWFuSVN3RktkWERLeVVZUW9xSFpRSmN0Ul9xNjMtaUJUdzJtaE12YjRMYzBMNjV4eEFrMDNRN3pJVHJMakdNbjk5amVfdUx6TFdmcmpUNFVXY0pWSkhWYmR6cmpJaEE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkVVV2VfLTBnOTJGZU1NM3lqeGNCZVdJMW10c1BnQkh6d1NTcnpoMEdOeFIwWFZpNmNEZFpPb1oyM01zLWFuSVN3RktkWERLeVVZUW9xSFpRSmN0Ul9xNjMtaUJUdzJtaE12YjRMYzBMNjV4eEFrMDNRN3pJVHJMakdNbjk5amVfdUx6TFdmcmpUNFVXY0pWSkhWYmR6cmpJaEE?oc=5)
+
+---
+
+### [Heart Failure Self-Management Depends on Patients, Families and Care Systems](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0hqaEZQQ1RvVUYzcGRFMnZBZEVESi00c05RVGs4MVdjZ1BqV3RCODhidDNsaGlVZjVzV1pJYzY0eUF2YmZVRzFQaXZsQzlPWnhlcFlROUVRZ3FvcnpZR25ldzBGRlVjcFQtQVRFejdUZmszRjE2Z29wQTAwZ2ZKdGNXYWtiX21fY3RyUlViTGZEYlk2NTdFRFJsMFg4UnZpUUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0hqaEZQQ1RvVUYzcGRFMnZBZEVESi00c05RVGs4MVdjZ1BqV3RCODhidDNsaGlVZjVzV1pJYzY0eUF2YmZVRzFQaXZsQzlPWnhlcFlROUVRZ3FvcnpZR25ldzBGRlVjcFQtQVRFejdUZmszRjE2Z29wQTAwZ2ZKdGNXYWtiX21fY3RyUlViTGZEYlk2NTdFRFJsMFg4UnZpUUE?oc=5)
+
+---
 
 ### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
 
@@ -453,86 +533,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUZn
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [MAHA-beloved food additives associated with higher heart disease and blood pressure risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVAwRXNuWXZ0ZGdGTTMzSnQ0bzFhODlMRzhHeGJkZlMwUlN0YkVGbXM5UHZlVmpwSTBYZFRGQjNVdW9sYXBueFhmejU5dXM2RENWTk4zMFhPZXRTcVB2ZDRmSGxKZ0xrNVFCc2Z0TmZ1ejk3UXJLaXpNWGpRMm1vSTd5dzVEWW1OUFQyMDZ0YlZXUzRsYTlFOW5Fbw?oc=5)
-
----
-
-### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
----
-
-### [Millions with high blood pressure may have an undiagnosed, potentially curable condition - New York Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEVlTHQzNzBNeE1qamNtamxzb29HS1ptZXNtcWs1d2NNMF9TQ3pqRGZrUERXeENFS001OENUWDRzNUFoQjU0RHlpVUYtX3F2eDNFa3ZreTJRdW56LTBUeG1aSWJHWkZXVTFCVkVaUHJRUnNvQ3lCWkY1ZmxNcXQyaVJYaS1ZVWw3UmVlVzliNWRsa2NyQ2VES3ItcTVvcVNkLUcyR2lsSlR3LUZPajROZ3N3N1E5YlFYZVBoYWp3eTVpVnM?oc=5)
-
-2026-12-08 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEVlTHQzNzBNeE1qamNtamxzb29HS1ptZXNtcWs1d2NNMF9TQ3pqRGZrUERXeENFS001OENUWDRzNUFoQjU0RHlpVUYtX3F2eDNFa3ZreTJRdW56LTBUeG1aSWJHWkZXVTFCVkVaUHJRUnNvQ3lCWkY1ZmxNcXQyaVJYaS1ZVWw3UmVlVzliNWRsa2NyQ2VES3ItcTVvcVNkLUcyR2lsSlR3LUZPajROZ3N3N1E5YlFYZVBoYWp3eTVpVnM?oc=5)
-
----
-
-### [Eye Treatments Tied to Hypertension; IABP Recall; Beach Boy's Heart Condition - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart condition</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTE56Q3NTaVFfQU1DQVZ0TjROMndMMmFPbVd3RlFjMktabkNIU3hPcnVRcTRseGM2RTZuQmdndnJGc2c2Tl9IUURaejJjRGRZUDAycnFBeUZNYkFQUW9WMVlBTHRKX2JsXzUwOVdHWTlmVDZUUQ?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischemic stroke</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
----
-
-### [Millions with high blood pressure may have an overlooked, curable health condition - Fox News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkxWSk5MVy1RM2JHNHl4WGgtb1ZDOWZqcGV3LXR6MzNKa0ZxVEhwOWNOSk1Kazg0Skp4TS1Yck9pMFdxYWlhR2FOcTVwVDNkenE3MmhGSl9BLVNuSmZGX1NaMzZod0tVd0tqMGgtY3JwdS1Kb2ZYdVZ4OXloZy1Ua2d0RTRjVXZJUDBVRWQ3WlZ5REdiUVFnaC1IMNIBoAFBVV95cUxOWS1RRDczMVhQM3pSNEs4OXhnSmlTRTJqU05BVGtERFluVnRoSWVRN2Jpdkw4QW9KNHllZEFhWTlLM2RRQldpLS15bGtZUTJCdnhyUUROY3dIRXo0blBTQzIxMkFMMHVLeWQ5dkMtcmpYcXdLU3k5aTdBd21CSm1idllrUnlDZTc3ZTZaLWg4UGlBb2pzdElmUDZfd0M5SERt?oc=5)
-
-2026-12-08 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkxWSk5MVy1RM2JHNHl4WGgtb1ZDOWZqcGV3LXR6MzNKa0ZxVEhwOWNOSk1Kazg0Skp4TS1Yck9pMFdxYWlhR2FOcTVwVDNkenE3MmhGSl9BLVNuSmZGX1NaMzZod0tVd0tqMGgtY3JwdS1Kb2ZYdVZ4OXloZy1Ua2d0RTRjVXZJUDBVRWQ3WlZ5REdiUVFnaC1IMNIBoAFBVV95cUxOWS1RRDczMVhQM3pSNEs4OXhnSmlTRTJqU05BVGtERFluVnRoSWVRN2Jpdkw4QW9KNHllZEFhWTlLM2RRQldpLS15bGtZUTJCdnhyUUROY3dIRXo0blBTQzIxMkFMMHVLeWQ5dkMtcmpYcXdLU3k5aTdBd21CSm1idllrUnlDZTc3ZTZaLWg4UGlBb2pzdElmUDZfd0M5SERt?oc=5)
-
----
-
-### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
----
-
-### [Chemicals in everyday foods linked to cardiovascular disease](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
 
 ---
 

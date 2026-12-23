@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ziconotide News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 </div>
 
 ## Related News (50)
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
 
 ### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1
 <span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
-
----
-
-### [Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data - Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
 
 ---
 

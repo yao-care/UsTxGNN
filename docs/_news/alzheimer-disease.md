@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # dementia (alzheimer disease) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “dementia” and lists 
 </div>
 
 ## Related News (50)
+
+### [New Research Says These Three Factors Are Linked to Significantly Higher Risk of Dementia](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswaGtCY1JWTDJVUE1DaWRxY0hjRnU0aEJtMG9fc0hqWmM1V1ZvSGdCeFUxODhKRzJNWEdjbVlqQmJIVHN4MWdPcWRsUWRnUVNfQjBsZ1BjdWtzWVRSeHcwV1hOY1F2ODRQWU5iR0xDa2JPZ2JBYktPTDVNeERZM2o?oc=5)
+
+2026-12-23
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswaGtCY1JWTDJVUE1DaWRxY0hjRnU0aEJtMG9fc0hqWmM1V1ZvSGdCeFUxODhKRzJNWEdjbVlqQmJIVHN4MWdPcWRsUWRnUVNfQjBsZ1BjdWtzWVRSeHcwV1hOY1F2ODRQWU5iR0xDa2JPZ2JBYktPTDVNeERZM2o?oc=5)
+
+---
 
 ### [Opinion | People hurled ‘dementia’ at my father. Now other presidents face the word. - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFROS1l6WktfS1lKQnR6UjV0ckh4aGhTcW8wYS1TdFpHY0ZQUnpsTHVqYnBJTzRTdTQyNmo5MElESnJ5N3hBZjdNQnpJZGZQcnAzcGs1czdHM2JhUXJfS1pYazRsakZOa2k5Y2NlS2dOaEx6QVFaSl91cnF4ZkNyaENfZmxDYUtySlF1MW9GVmFzdTlCclh5b3hfVnREb3M?oc=5)
 
@@ -85,14 +93,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd2
 2026-12-21
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjNFOVFJWjNmdVV5SDN1RzlMZWN1LWhKNng3VGdyVVIzaHM4RzZ0dFVIUnhPckJORzNBVGxiMlE5bXRaOUtHdzlrVUxhNGt6N2tFNVRBcllzZmFHRFBkQjRhUzItdlpGZURZR2dMTk5yMHh2bzl6TDlmSWtBdjNoZzYxX1k0TWJCOGY0MUEzYmlLbjV5d2pfODdn?oc=5)
-
----
-
-### [These 3 common sleep habits may be quietly aging your brain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
-
-2026-12-21
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
 
 ---
 

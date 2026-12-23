@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>36 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
 
 ### [Seasonal flu: Ministry of Health urges vaccination and prevention - Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY0T3NWRGMzeUZNZ3M4bnI2dWhYRDZBcVZ3czA5NlVqaUhQUmNicUVSV3NVcWc0c2VUQlJOcHJKUGl4d1gzWWxLckxxX1JsSVl3VTh0MUJWcklCZ2dhRG5xVWduOEZ1Wnp0ams0Z1VGOUlwTnpXY05QRWRRa1Z4WFFKLTRES2lERHpka0NJZHZHYXZsdmRsTkRtMjlxY041ZTYyclIwMV9vVUHSAbMBQVVfeXFMTXhfUU1teDU5d1pZQ3VYX2cyeW5rN3laWDk4bmxHaXBqblVKYlFkXzU4dU9NTnJzWW0ybzBlUWdxNm9jMWc0Q0UzMU9xenZtYTlyMGw2clBFODBtZ0w5QmZuVlhZZm4yZ1ByTGxWRTRxMGM3bDF6UUZzT2dkcVZ1ZnVzQjRwNmtPdHc5NmFLdHJqVzJoalUtaGUtVDBQcjlJZzNGS2RPYlhOaUlEUU1uVVdjM1U?oc=5)
 
@@ -53,6 +53,16 @@ Source: [Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY
 <span class="news-basis">Link: “alkaptonuria” → predicted indication “disorder of tyrosine metabolism” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeElac2tkTWVFSjJocTBOQTM5UzdLdzI0dEtfYXFhbm1xeU8wa3NldVBwMVdXNktQRHdiTnFxWUdmN0ZLYUJ3YUtzdE9Xb0owVVNIR0s2a2s0RXhaUkloTUNkcmNaZVNqUjNNdEtNeG5uRF9uSnZ4a0h1NS15NXI5RktoaVh3V1VwY2c?oc=5)
+
+---
+
+### [Respiratory illnesses rise in Mobile County during holidays](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNndiTS1CaEtyckRYWmRua21lRnkxNTBBTFF2V2FOXzNaM3ZQUzhGdlkzdTh6ME9KdXhyRTRmbS1IVWwxdTlwdWRDRFFuSmxHSkRITnNrT0l4SHFXSWRhejZmZ0tHWGdxM21oVmlfV1dZcDl6ZGttWHFucXZScmI0aTBpajFmSmJiM0xGcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNndiTS1CaEtyckRYWmRua21lRnkxNTBBTFF2V2FOXzNaM3ZQUzhGdlkzdTh6ME9KdXhyRTRmbS1IVWwxdTlwdWRDRFFuSmxHSkRITnNrT0l4SHFXSWRhejZmZ0tHWGdxM21oVmlfV1dZcDl6ZGttWHFucXZScmI0aTBpajFmSmJiM0xGcw?oc=5)
 
 ---
 

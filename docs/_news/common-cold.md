@@ -3,7 +3,7 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 5 articles, 6 related drugs."
+description: "Health news about common cold. 4 articles, 6 related drugs."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>5 news articles</strong> and 6 related drugs.
+<strong>common cold</strong> currently has <strong>4 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,15 +40,7 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (5)
-
-### [RSV cases are rising nationwide, later than usual - NBC News](https://news.google.com/rss/articles/CBMingFBVV95cUxNMXd2ZF9SYW50ZlR0bkxCT01OSmxOVEtaN0c5VGRFdUZubnotaWhUU0Fka01kWnZKZE9CZ1RTZ0dXUlNwUEt4TW13eU1Td3ZDNEhxMlM4VFdwQ21yTVQ3ZE95NVZRaGk2S3JFR0NUSmRNZWtfSlZWcDVfWG50OUpWU1QzUEp3Q0xRM2llZ2M3SndIZFhsTkR2Z0hrRUxOdw?oc=5)
-
-2026-12-21
-
-Source: [NBC News](https://news.google.com/rss/articles/CBMingFBVV95cUxNMXd2ZF9SYW50ZlR0bkxCT01OSmxOVEtaN0c5VGRFdUZubnotaWhUU0Fka01kWnZKZE9CZ1RTZ0dXUlNwUEt4TW13eU1Td3ZDNEhxMlM4VFdwQ21yTVQ3ZE95NVZRaGk2S3JFR0NUSmRNZWtfSlZWcDVfWG50OUpWU1QzUEp3Q0xRM2llZ2M3SndIZFhsTkR2Z0hrRUxOdw?oc=5)
-
----
+## Related News (4)
 
 ### [For depression — to the family doctor, just like with a common cold: the Rada wants to simplify access to antidepressants - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
 

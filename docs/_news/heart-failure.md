@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 35 articles, 2 related drugs."
+description: "Health news about heart failure. 43 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,71 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (35)
+## Related News (43)
+
+### [Pomegranate Compound May Help Treat Heart Failure](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUNEMld2QkMxRzRxMnBDT3M3WUd4b3ZBQVdhc1ZKTHYwMnMyVXJBS25HMGI1VFB6ZUdaRzduZHRCMHp4c0I3ckFJcmtJWFhnczdTWTBOQTJrc2RpZVhnZC1vYzZqOU9vaC1MbDhNN0t6WnowMGF5UUhmOElsWkswSWlHbWdneEliMjMxNHJRQ3Y1WFF0UDVGenV3MHdXRmYxRWZKN1lB?oc=5)
+
+2026-12-23
+
+Source: [Newsmax](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUNEMld2QkMxRzRxMnBDT3M3WUd4b3ZBQVdhc1ZKTHYwMnMyVXJBS25HMGI1VFB6ZUdaRzduZHRCMHp4c0I3ckFJcmtJWFhnczdTWTBOQTJrc2RpZVhnZC1vYzZqOU9vaC1MbDhNN0t6WnowMGF5UUhmOElsWkswSWlHbWdneEliMjMxNHJRQ3Y1WFF0UDVGenV3MHdXRmYxRWZKN1lB?oc=5)
+
+---
+
+### [Retrospective Heart Failure Study Links Sacubitril/Valsartan to Lower NT-proBNP](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTFBd1FrZ0F1Z1RLWUFNdjdjVXJXYmROMTFFN3loQXVSN2Z5eVJ4Y2tINVdlekJ2U0YyTGhZQm9tVGhqUnFxRDdLd1FmOVJZbmxWdVkwdmdDXzZZUTJFWGttUHlsTHhybGlVOVgyRUs0SFVGdjB4dG4zbkZFWWlfTVdJNTVwMFlFQUZSeW9hLTV3dVRwaEtfQTBMODNfVWx2ZERCemt5cw?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTFBd1FrZ0F1Z1RLWUFNdjdjVXJXYmROMTFFN3loQXVSN2Z5eVJ4Y2tINVdlekJ2U0YyTGhZQm9tVGhqUnFxRDdLd1FmOVJZbmxWdVkwdmdDXzZZUTJFWGttUHlsTHhybGlVOVgyRUs0SFVGdjB4dG4zbkZFWWlfTVdJNTVwMFlFQUZSeW9hLTV3dVRwaEtfQTBMODNfVWx2ZERCemt5cw?oc=5)
+
+---
+
+### [Pleural Ceruloplasmin Shows Moderate Accuracy for Heart Failure Diagnosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVMyUmlndDNTRWhvSHZRc0dtd1JRMEtYS3dkN2paampRMk02NFJqLTU4Ni01YXI2RFFTdFBoelFrR0JndV82cUsybVdZWEN1NUFYRlFGRzlhWlVidF9LOGdCUmdkT0VqVDZCZWJ6MWV2andIN3I1Y2hoR2NyM0RPS2Q1M01oUW14U1BBc3N3Q3JkVzBSdkQxUkFPY3dtQWc?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVMyUmlndDNTRWhvSHZRc0dtd1JRMEtYS3dkN2paampRMk02NFJqLTU4Ni01YXI2RFFTdFBoelFrR0JndV82cUsybVdZWEN1NUFYRlFGRzlhWlVidF9LOGdCUmdkT0VqVDZCZWJ6MWV2andIN3I1Y2hoR2NyM0RPS2Q1M01oUW14U1BBc3N3Q3JkVzBSdkQxUkFPY3dtQWc?oc=5)
+
+---
+
+### [Blood Methylation Scores Track Heart Failure Outcomes and Inflammatory Pathways](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdMR2RrTW9kQVJTMFBiQzF0c3BZQ0xtX1h0VllVWDdaRnp1YldFTi1pa1phQWZ6VGxKZ2ZlSkU1eGV5bE14dE5HMTdHWXhtN21FbnM5S0VSLW4zWlh6VjZvNXJFc1d5djNZM01KLWpFVmFHOHhIMUt6bjJWbXVmVzNSTkdSVjVPV3hNUzRBOTRCZTJidjhaRlVGUEF2WTFZRk5lcnAtaw?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdMR2RrTW9kQVJTMFBiQzF0c3BZQ0xtX1h0VllVWDdaRnp1YldFTi1pa1phQWZ6VGxKZ2ZlSkU1eGV5bE14dE5HMTdHWXhtN21FbnM5S0VSLW4zWlh6VjZvNXJFc1d5djNZM01KLWpFVmFHOHhIMUt6bjJWbXVmVzNSTkdSVjVPV3hNUzRBOTRCZTJidjhaRlVGUEF2WTFZRk5lcnAtaw?oc=5)
+
+---
+
+### [Does Access to Exercise Spaces Influence Chances of Heart Failure?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2U3LVZobUJacU9JWmRiQnRHbVRsa2NRUEZGYUZQTzVGaHhWcE53WXExV1YzR1A4SDRYVzZOaFJZdzMyd1hpX3dpSnR2QVhKWi1IY0FiYTBiY18yT3VtVWNyTlMtLWNjOHgzTTl4MkdscDhHR3BPa3JSU1lDdzJJMVItNmQyUDhqbkpNRDZpTDhXSW4yVjRNWHlFaVhWRWJ4Z0dQVE5scHd5U28tS3c?oc=5)
+
+2026-12-23
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2U3LVZobUJacU9JWmRiQnRHbVRsa2NRUEZGYUZQTzVGaHhWcE53WXExV1YzR1A4SDRYVzZOaFJZdzMyd1hpX3dpSnR2QVhKWi1IY0FiYTBiY18yT3VtVWNyTlMtLWNjOHgzTTl4MkdscDhHR3BPa3JSU1lDdzJJMVItNmQyUDhqbkpNRDZpTDhXSW4yVjRNWHlFaVhWRWJ4Z0dQVE5scHd5U28tS3c?oc=5)
+
+---
+
+### [Efficacy and safety of sacubitril/valsartan in pediatric heart failure: a systematic review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUpSYThhOF9ZbGpPTGtiM0FWdGV0VnBsTmViaXAzY0gwSV9QZlVUbW1tallmZDdzSXl5REV0TWlMWmN6QnFSZDM2UXFlamU0VmZGTFEtWnhHczRPUEY4Tm1neGdEN0p2dm9faEx1aFEyRWZIbENWZEJuRURteXMtdzBLUmZsNW8wdWRyaDRGbWtkbV9Ma2JUQ0wxeHBpOEpIT2lQcVltSWdHUQ?oc=5)
+
+2026-12-23
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUpSYThhOF9ZbGpPTGtiM0FWdGV0VnBsTmViaXAzY0gwSV9QZlVUbW1tallmZDdzSXl5REV0TWlMWmN6QnFSZDM2UXFlamU0VmZGTFEtWnhHczRPUEY4Tm1neGdEN0p2dm9faEx1aFEyRWZIbENWZEJuRURteXMtdzBLUmZsNW8wdWRyaDRGbWtkbV9Ma2JUQ0wxeHBpOEpIT2lQcVltSWdHUQ?oc=5)
+
+---
+
+### [Logistic Model Leads 90-Day Mortality Prediction in End-Stage Heart Failure](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkVVV2VfLTBnOTJGZU1NM3lqeGNCZVdJMW10c1BnQkh6d1NTcnpoMEdOeFIwWFZpNmNEZFpPb1oyM01zLWFuSVN3RktkWERLeVVZUW9xSFpRSmN0Ul9xNjMtaUJUdzJtaE12YjRMYzBMNjV4eEFrMDNRN3pJVHJMakdNbjk5amVfdUx6TFdmcmpUNFVXY0pWSkhWYmR6cmpJaEE?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkVVV2VfLTBnOTJGZU1NM3lqeGNCZVdJMW10c1BnQkh6d1NTcnpoMEdOeFIwWFZpNmNEZFpPb1oyM01zLWFuSVN3RktkWERLeVVZUW9xSFpRSmN0Ul9xNjMtaUJUdzJtaE12YjRMYzBMNjV4eEFrMDNRN3pJVHJMakdNbjk5amVfdUx6TFdmcmpUNFVXY0pWSkhWYmR6cmpJaEE?oc=5)
+
+---
+
+### [Heart Failure Self-Management Depends on Patients, Families and Care Systems](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0hqaEZQQ1RvVUYzcGRFMnZBZEVESi00c05RVGs4MVdjZ1BqV3RCODhidDNsaGlVZjVzV1pJYzY0eUF2YmZVRzFQaXZsQzlPWnhlcFlROUVRZ3FvcnpZR25ldzBGRlVjcFQtQVRFejdUZmszRjE2Z29wQTAwZ2ZKdGNXYWtiX21fY3RyUlViTGZEYlk2NTdFRFJsMFg4UnZpUUE?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0hqaEZQQ1RvVUYzcGRFMnZBZEVESi00c05RVGs4MVdjZ1BqV3RCODhidDNsaGlVZjVzV1pJYzY0eUF2YmZVRzFQaXZsQzlPWnhlcFlROUVRZ3FvcnpZR25ldzBGRlVjcFQtQVRFejdUZmszRjE2Z29wQTAwZ2ZKdGNXYWtiX21fY3RyUlViTGZEYlk2NTdFRFJsMFg4UnZpUUE?oc=5)
+
+---
 
 ### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
 

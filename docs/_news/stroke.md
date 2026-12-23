@@ -88,6 +88,14 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVI5TkNndXZJ
 
 ---
 
+### [From Golden Globes Week to New Delhi: Singaporean Stroke Survivor Terence Ang’s Global Showcases and Aphasia Exhibition - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5)
+
+2026-12-21
+
+Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5) · [PRLog](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVlGZ0diOGRBX1dNZ1NyejV2R29VSHRoUDRIZzFnZ18xZkdYNGpDMHV0Rks4OWNQUUJmc1laMlRIYmRTWlZYemUwUXZCZW9ESTJkXzEwMTJNTkJYTVotRm50Y3V5QS1MRVc4WFpzODVqQ2JOa1o2VjM0R2tIRGJadlZySG5TZG9HeFhJV1pROHhoZ3RGWnhCWjhPaHJCQTRkZ1hmb1VWWWdUNGd3YWZ0WFFOelVha3FPWTZsTXBHcmFZc0cxTkx6a0dOSEkwRm9QVnhJZHBJV0xzUlpmTDJJd3FwMWNaOGRXYU4xUWFRdGxPdkFnMUdJQVlB?oc=5)
+
+---
+
 ### [Gut Microbes and Three Genes Linked to Stroke Prognosis in Overweight Patients](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVkRaek5vZUZUN1dULXlNd21VZktZUk9BMk1ydURFa0VfRi1nVVZEd1dMNDkzTkptUlg0c0JXeE1IVmR2YXJGSWdlcDRfYkQ4X2VLcXBoQ3cyMjFoa0ZuRHEtd2pkUWRLTEx4ejQ5UDJicXhMZ1dRNjRiVjFjMUtCNEhOMWdkRmpOcjRzVmlnbnFBbGlmSTF1a2tZTEQxNWs4WEtKRUR3?oc=5)
 
 2026-12-21
@@ -421,14 +429,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVV5Ym
 2026-12-14
 
 Source: [The Japan Times](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNlhfd0pYRFN2ajFPRnV6NmRpNHU3WE10ZllBNnB4THpKNUdtdFp2SC1RdHZOMlRiNXFFVGZ2NUd3aG1IYWxQNHVNa3hOWTNqUHpDVEdqVXd2cDctMHJyRmotNDRidExNMjZVZjBENkNrX0JzTWxPTVEwamlfZTNjZE1BZjd4YW1peUkxZzNxbw?oc=5)
-
----
-
-### [Japan’s Prince Hitachi Hospitalized with Cerebral Infarction - jiji press](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBndUhpd2l3dm5ZSmxNMTZ5bEt3V3Mta1JMWmdXZlo1U1hEaEIwTFdYZE1ycGNWLXc1T1FBakRCTU5wTFY5YmZac0Z6OTVHZXJQZ3poY3o3MXF1dlBUV1E?oc=5)
-
-2026-12-14
-
-Source: [jiji press](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBndUhpd2l3dm5ZSmxNMTZ5bEt3V3Mta1JMWmdXZlo1U1hEaEIwTFdYZE1ycGNWLXc1T1FBakRCTU5wTFY5YmZac0Z6OTVHZXJQZ3poY3o3MXF1dlBUV1E?oc=5)
 
 ---
 

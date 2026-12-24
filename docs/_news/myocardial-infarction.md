@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 29 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 30 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Holiday heart attack risks: What to watch for and when to call 911 - WTOP News](https://news.google.com/rss/articles/CBMingFBVV95cUxPYU8tOXdZaVhkdTVIQmw5M0E2dnlOd053NUt2eWV0eDZXMl9kOUpIWEFyT0l4SVc5cHVya01na0tHanRnY2NKOC1xX0lrZDYxMU9CX3puaU4tRndOYTVUbWo2dDZ4UnZIOENNZFlyeFMwQUVJUHV2OTBaSThGZzNEUHh2MDVKdDR4S3V0VG0tcklIdjdiQWMxUk0xdlM1UQ?oc=5)
 
 2026-12-22
 
 Source: [WTOP News](https://news.google.com/rss/articles/CBMingFBVV95cUxPYU8tOXdZaVhkdTVIQmw5M0E2dnlOd053NUt2eWV0eDZXMl9kOUpIWEFyT0l4SVc5cHVya01na0tHanRnY2NKOC1xX0lrZDYxMU9CX3puaU4tRndOYTVUbWo2dDZ4UnZIOENNZFlyeFMwQUVJUHV2OTBaSThGZzNEUHh2MDVKdDR4S3V0VG0tcklIdjdiQWMxUk0xdlM1UQ?oc=5)
+
+---
+
+### [Heart surgeon names early leg symptom that your heart is already in trouble - Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
+
+2026-12-20
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
 
 ---
 

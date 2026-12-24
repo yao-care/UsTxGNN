@@ -80,6 +80,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxORzU
 
 ---
 
+### [The sickest flu patients have long been given Tamiflu. Now a randomized trial shows no benefit.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTBzSlNoa1UwYW0teXN4SVp4ekluSTEtMWVLcHM3VVdmMzFyb1JrRFMwWG96X0l5NUE2M3hIUTh5UU9sYjdNRjMzUm8yX0VFX1JBVERoc0JqOVZHOE84aXk2cmV4TTRxaS03SWx2M18xT05HUDRQWmVHb0tDOWJDeUJSQnllV2p0ZDVFYUYxblNyZzIyWVRWMkd1MU1MT1RZaGxGSDYtNVFWMDFQR0lQSDQyOWJ0SFJ2ZENuM05xLXFsUQ?oc=5)
+
+2026-12-18
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTBzSlNoa1UwYW0teXN4SVp4ekluSTEtMWVLcHM3VVdmMzFyb1JrRFMwWG96X0l5NUE2M3hIUTh5UU9sYjdNRjMzUm8yX0VFX1JBVERoc0JqOVZHOE84aXk2cmV4TTRxaS03SWx2M18xT05HUDRQWmVHb0tDOWJDeUJSQnllV2p0ZDVFYUYxblNyZzIyWVRWMkd1MU1MT1RZaGxGSDYtNVFWMDFQR0lQSDQyOWJ0SFJ2ZENuM05xLXFsUQ?oc=5)
+
+---
+
 ### [Some patients ‘more likely to die’ if they take widely used flu treatment: study - New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWxCTU9waTVfbE9wQUVyZHJIUjZ2TjNUTDRsUU1VYUJjU1pMbmhnbjN1RDhycnNqOWxZTDQ1Qmx5X2VfRDhFMnZoUG8yYWdEcWM5aTJEWENFT0U3V2UxdFM2eUZLc0ZNQkYya001RV85MTNZY2FXVkxtMlR2c0NSZXNsTE5fNHZuM1E0Vy1PT3dtWDAzR3FKU3l0MHgwNXk0VVE?oc=5)
 
 2026-12-17
@@ -237,14 +245,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2NRMDdXN
 2026-11-25
 
 Source: [The Boston Globe](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmx5SHlGWklRbDBFd3VtVkZrTzdveDRmOFdYRnF3RldhMUtXWlJoYXctUl9oMHVwOWxVRFhOMTZKRm9KYm5MUjJ6dlBYdVNVV0hVOFZRdUdVV24weUR6WnU3U1hmNE5MR0ZxRDM2UHJWOTVYMkI0VlBZajNmR002ckdtRW5md0VmQkFJZmdn?oc=5)
-
----
-
-### [The CDC stays quiet on flu as an early season catches many Americans off-guard](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSDVQX2tUa2Z5ZHcwRV8ycmZ1dWMxSWoyZ19fbW9iVnNPNG1XWTdqS0Z4OVZ3Mm9VS01yTW9uZTJMb2h4blBUbGl5aFg0eG9WalV2bGQ5cWNyMGw2UUhpWW4tcFZXRkxaVWRsQUJ3?oc=5)
-
-2026-11-24
-
-Source: [CNN](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSDVQX2tUa2Z5ZHcwRV8ycmZ1dWMxSWoyZ19fbW9iVnNPNG1XWTdqS0Z4OVZ3Mm9VS01yTW9uZTJMb2h4blBUbGl5aFg0eG9WalV2bGQ5cWNyMGw2UUhpWW4tcFZXRkxaVWRsQUJ3?oc=5)
 
 ---
 

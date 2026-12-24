@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Nanopore Flongle amplicon sequencing for allelic phasing of GAA variants associated with Pompe disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqAFBVV95cUx
 <span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ1h2SFpaYmFwS2RLSGc4a0kxWTF5bGJJSUhnZXVNT1gybC0zU2VjLWN0WkRaNHM5VnExbkNjYW41YWpjcnFkMmdiNjZaNGZYVHp3dHpmRk4ySldrLVpHdkRWZUVsRFA4QVBtRTV1YjJCM2Fua1Z5VkRneEt1ZmU1NVdKSGp4clFxM25MMnNrM2F5dWM5Q2VQaFJDbENMeWlqRFhSdGZaeTN2UjlwSEJyRVJORTVqa2RwS05QdVkzTmlVVFJQNHZtNE5qWVZrZ1NoQ01SX3hCUQ?oc=5)
+
+---
+
+### [Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">enlarged heart</span>
+
+<span class="news-basis">Link: “enlarged heart” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
 
 ---
 

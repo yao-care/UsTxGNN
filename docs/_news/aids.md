@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 44 articles, 9 related drugs."
+description: "Health news about aids. 43 articles, 9 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>44 news articles</strong> and 9 related drugs.
+<strong>aids</strong> currently has <strong>43 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Catholic Organization Aids Christians Facing Hardship in the Middle East | EWTN News Nightly - EWTN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE10YjVoTFpHZnNZQmZtWHEtZFhkYkt0Y1p4X1h4U1dKTDNCOHhVSEdOc2l3X1I3NDJBVGd3Z1p0MkxXbDZvV19ROUpsc25MWEo0dFNsVWZGQQ?oc=5)
 
@@ -388,14 +388,6 @@ Source: [Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95
 2026-11-30
 
 Source: [The Kashmir Monitor](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdl9Vc25vZFNremVLeFNnWklGMEREaVNTZUZyelN3b25OVUdFc0tSN1pFakViSmlMdkdrRy0yTE5rTjJqVm1TOHcxa1pnU21CVE1DTW44VXZHQTY3dXVxWUNKc2w4WFdTMFFJaG9SOEVGdzE1WDRCcEo0S3lFVkRwSjBsRDBGNXByZWhhVzU1Umc5enhGTWE4cEszRzVrQVVlWVlwNWJJSTQ5c3lxYlFlek9zUE1lbWJsU3o0?oc=5)
-
----
-
-### [HIV infections could rise from historic lows starting next year, UN says](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc1phV2NkV1NfbGtaWTM5Rko4T3VqdEd5REdnQ0IteU5nMFlFTjhWV1ZUdThndjl5dFY1N0lIX1h2V1JicVN5RHlNb3VRLWY1bmxQcGhJengtZUxVbmwzYkFnWUEzbEM1dF9sd29hclkySXU5cUtRODlndU05REs0eEhFMGdMM091eXljeFFwVURCVWtUd2tTempZLUxQejA3c2hFUDY1NjhWd1ppc0YtRTRfa2doWmFGQV9TMTVwbDd0MU8xVlhFZXdqRU9OX2J0TTJMOA?oc=5)
-
-2026-11-24
-
-Source: [Reuters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc1phV2NkV1NfbGtaWTM5Rko4T3VqdEd5REdnQ0IteU5nMFlFTjhWV1ZUdThndjl5dFY1N0lIX1h2V1JicVN5RHlNb3VRLWY1bmxQcGhJengtZUxVbmwzYkFnWUEzbEM1dF9sd29hclkySXU5cUtRODlndU05REs0eEhFMGdMM091eXljeFFwVURCVWtUd2tTempZLUxQejA3c2hFUDY1NjhWd1ppc0YtRTRfa2doWmFGQV9TMTVwbDd0MU8xVlhFZXdqRU9OX2J0TTJMOA?oc=5)
 
 ---
 

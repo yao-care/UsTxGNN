@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Xylometazoline. 1 predicted indications."
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Xylometazoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Xylometazoline?">
-<strong>Xylometazoline</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Xylometazoline</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Xylometazoline with the late
 <p><a href="{{ '/drugs/xylometazoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Claims of a ‘mystery illness' flood social media. What doctors say is happening - NBC 5 Chicago](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZTFjd2hhSzFLdHhwRGZtSVhQQ21JY0F3NFNUYlZXdFZ4LVh4ZmVMalBOdHFGcUtWTXdyb21TTktwNlVFcm4zWFZrVWhYWi1MZEZ5M0VDdW0zQWRnaUdsOVNvRllSSWFYb1BLbTdGOXNKRGxaOUZjaWNENDFfRUxLZU96Nk4wN1o5Y3B6V2luZ29zU3JjaTlacy1nT2VERjNIVS1kampJa1BTWDl5dmFwTTFrdk0wOUhqalozOGhNRWVBSzVncE1CeGEya0ZDNF9HTUxBUFhjek9Fc3NzdGI1MzNlZ0o3LTB00gHwAUFVX3lxTE9mclhSMXljNTJyNm5rZUJpbGh1Y0FUd0R0QUhfank5SVhvWHVyYndPdlZiQ0VpenFJWEpSWXVXNmhiSjA1RTVEZC12ckhWcFdVNUNwUk8ydHMtbVE3LTMzeWl3OGRpN3AxWjN0VlhIQjRUT3ZacHNSaU9sOVpQM1k4a0RXOVpFWU55YVdUalNuc2QwZ2xxMml2REw2b3hRVzFRTlJUd1Q3STcwMGlDaVNkV01BR1hyV2VRa2VSSnlKTUVqZzg2ZzZsaXZNcWo4SjVVWDFnZUd6dk9QUzFUYjhURENSWUVmekJ5TjZqMXdVaQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → original (approved) indication</span>
+
+Source: [NBC 5 Chicago](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZTFjd2hhSzFLdHhwRGZtSVhQQ21JY0F3NFNUYlZXdFZ4LVh4ZmVMalBOdHFGcUtWTXdyb21TTktwNlVFcm4zWFZrVWhYWi1MZEZ5M0VDdW0zQWRnaUdsOVNvRllSSWFYb1BLbTdGOXNKRGxaOUZjaWNENDFfRUxLZU96Nk4wN1o5Y3B6V2luZ29zU3JjaTlacy1nT2VERjNIVS1kampJa1BTWDl5dmFwTTFrdk0wOUhqalozOGhNRWVBSzVncE1CeGEya0ZDNF9HTUxBUFhjek9Fc3NzdGI1MzNlZ0o3LTB00gHwAUFVX3lxTE9mclhSMXljNTJyNm5rZUJpbGh1Y0FUd0R0QUhfank5SVhvWHVyYndPdlZiQ0VpenFJWEpSWXVXNmhiSjA1RTVEZC12ckhWcFdVNUNwUk8ydHMtbVE3LTMzeWl3OGRpN3AxWjN0VlhIQjRUT3ZacHNSaU9sOVpQM1k4a0RXOVpFWU55YVdUalNuc2QwZ2xxMml2REw2b3hRVzFRTlJUd1Q3STcwMGlDaVNkV01BR1hyV2VRa2VSSnlKTUVqZzg2ZzZsaXZNcWo4SjVVWDFnZUd6dk9QUzFUYjhURENSWUVmekJ5TjZqMXdVaQ?oc=5)
+
+---
 
 ### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
 

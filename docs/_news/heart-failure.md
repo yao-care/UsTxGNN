@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 43 articles, 2 related drugs."
+description: "Health news about heart failure. 44 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>44 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
+
+2026-12-24
+
+Source: [Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
+
+---
 
 ### [Pomegranate Compound May Help Treat Heart Failure](https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUNEMld2QkMxRzRxMnBDT3M3WUd4b3ZBQVdhc1ZKTHYwMnMyVXJBS25HMGI1VFB6ZUdaRzduZHRCMHp4c0I3ckFJcmtJWFhnczdTWTBOQTJrc2RpZVhnZC1vYzZqOU9vaC1MbDhNN0t6WnowMGF5UUhmOElsWkswSWlHbWdneEliMjMxNHJRQ3Y1WFF0UDVGenV3MHdXRmYxRWZKN1lB?oc=5)
 

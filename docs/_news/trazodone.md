@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>42 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [Childhood Appraisals and Social Support Associate With Anxiety in Untreated Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
 
@@ -90,6 +90,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+---
+
+### [On the Depression Epidemic](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Quadrant](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
 
 ---
 

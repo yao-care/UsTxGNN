@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (14)
 
 ### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
 
@@ -60,6 +60,26 @@ Source: [Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 
 ---
 
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+---
+
+### [Season-specific associations of air pollution temperature and pollen with asthma emergency department visits in New York City](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aNlBON0FGcjcxZmVYSFoxNkJJdFpTekNjSkJwTGpORTdhbkN1bmZCTjRNcVRvaDlNU0QxOTd0N1ZKMExGeHdQM1FuOWRrTGpSWGd3Unc3aHdOWG5UdzVR?oc=5)
+
+---
+
 ### [A man with asthma, ulcer, and hernia was mobilized without proper medical examination: the court canceled the MMC conclusion but not the conscription - Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
 
 2026-12-18 <span class="news-indication-tag">asthma</span>
@@ -67,6 +87,16 @@ Source: [Atlanta News First](https://news.google.com/rss/articles/CBMi3wFBVV95cU
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEtkVWI4Q2h6YkUyOVJYdUljcThfZmZKUV9XR1dTbm4wZHJUdDZpSm5vRHd4NlpYa3QySnlWaFJIblNfS0xtanIyN1Z3ZWx4cnY0V09MTklRLUtoSjRFa2l4dUxGeHJEcjhYSGtRcEtfazRFWHVZQV9lTnQ0OVo3cEQyeVEzUnhnci1DVVRITlNFdU5qc0x5OE1md3ZwY3RTMllsODNtZGRJTG95UU9CbmVmTW9ub0x1VjhXWFFtbGRWM1FyaDNTUHdpOHg2YUhnM3JWOUlGRHJpNFk5bHpoc0EyamFkS2ppTzhoY2hHcGF5LUF0Tld3QzZB?oc=5)
+
+---
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
 
 ---
 
@@ -147,16 +177,6 @@ Source: [Tribal News Network](https://news.google.com/rss/articles/CBMiqwFBVV95c
 <span class="news-basis">Link: “croup” → predicted indication “laryngotracheitis” (L5)</span>
 
 Source: [ABC27](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pODJQRXRIc0R1S194WXplSDFwN2NaZ3d4ejlqdmlVT0NPQTVaeTllalZuNm9MbTFBNDFFT3E0anhselBKVVVKN3pJVVIxY2s5cnFRRllHOGNJT1JZazgxOGRDQjZqaC1xMlFLTThFZmtqX2RfRHZwNzcxbjA2YjTSAYQBQVVfeXFMUGZhakkzN0JsS0NCZVRQa0k3V3FDV1E0NDlHbFhuMUlxaU4yVDMyYkx3UGVUS0VKZ1BJMV81RGhRS2UxLUlzb1dhSnZjMVJORXE0VERhc0FNYVh2dG9kQzJFQWhVMU5qT0ktb2ZTM0NEb0VTZ3ZNYnlhb2lpWEQ4Q0dIUkNv?oc=5)
-
----
-
-### [Sniffles? Sore throat? Here’s exactly what you should do at the first signs you’re getting sick - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
-
-2026-11-23 <span class="news-indication-tag">sore throat</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
 
 ---
 

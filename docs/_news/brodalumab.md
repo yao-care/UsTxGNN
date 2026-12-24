@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>strongyloidiasis</li>
+<li class="indication-matched">strongyloidiasis<span class="indication-tag">📰 Strongyloides</span></li>
 <li class="indication-matched">eye disease<span class="indication-tag">📰 eye disease</span></li>
 <li class="indication-matched">vitamin deficiency disorder<span class="indication-tag">📰 vitamin deficiency</span></li>
 <li>von Hippel anomaly</li>
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (27)
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">diabetic eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [Dompé wins breakthrough status for rare eye disease therapy](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
+
+---
+
+### [AI in Ophthalmology: Transforming Eye Disease Detection and Clinical Decision-Making - eHealth Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWhISTZvMnJmU29YdWc5R0NYR3ZWSUZlN3JzWEIxN0hYODhyQjBFMWdVblhfMFZCc1JjRFQzTVFHYVhWeWZpdkdxb3FVYzFKWGlrcjYtbmduSUwyMHhXc1kxV1VJMUN6TWlacUY1dmN4UFF1UXpjUlpDWlU2WDZ3UEt5d0RxSFdONUdXLV9xNFpyaTVMd0FLWTZMRm5GOVZ5c0h6MmV1dTNJbGg1TlRRM1FnM0lyNWUxTjNIaHZfMDRTdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [eHealth Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWhISTZvMnJmU29YdWc5R0NYR3ZWSUZlN3JzWEIxN0hYODhyQjBFMWdVblhfMFZCc1JjRFQzTVFHYVhWeWZpdkdxb3FVYzFKWGlrcjYtbmduSUwyMHhXc1kxV1VJMUN6TWlacUY1dmN4UFF1UXpjUlpDWlU2WDZ3UEt5d0RxSFdONUdXLV9xNFpyaTVMd0FLWTZMRm5GOVZ5c0h6MmV1dTNJbGg1TlRRM1FnM0lyNWUxTjNIaHZfMDRTdw?oc=5)
+
+---
+
+### [Study finds inherited eye disease variants across unexpected dog breeds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
+
+2026-12-22 <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3dvTlk4ZHRwSFlUMWNKLXpWOUZpZ2JFWkNpcXBTeTlPZGh3Z3Btc0NUbmJzV3dsbFBCVXlGeGpQbHFLZ2dwaHNCRHB4MkJEQnRFRmkyNGVxTTBCbmIxQUpRd0M5M1N3cjRqbUpvYnlfblNoWDY4eDJWc2laaXlMTE1ES25aZUN5Sko3Q1RIN05GcEFfLVJXNlllT2I3c3NqUXRIQ0lXOVBBX095N3FDdFVqRHpCSUNBYUVr?oc=5)
+
+---
+
+### [Warning: There is a risk of lifelong infection with Strongyloides worms.](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Strongyloides</span>
+
+<span class="news-basis">Link: “Strongyloides” → predicted indication “strongyloidiasis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
+
+---
+
+### [Persistent fever, respiratory failure due to Strongyloides septicemia, and multiple organ failure.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Strongyloides</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “Strongyloides” → predicted indication “strongyloidiasis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
+
+---
 
 ### [Atsena Will Test Gene Therapy for Rare Eye Disease in Phase III Trial](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVV4T1hsTFNOSUJmVmZYSmlMbVJhQk95dkN3WGZpeGgzMkphcDl2eEJvR0ZhUzAwaWVBSmtxRzU5QTNYN0h2VWJqWVNRdzBaSDI4STlBSllBZXIyT2hVcWlvaXVLd0s0MldSZ1pEdXdtZ1NtQWRaZXlNNEw5YUFWUDNCZk1IZGE2Y3ZPS2VNczVVZHplS3Z3U0xiaTFjaGNRaEhfWUVWbWpGS2FBUS0ydFJKdw?oc=5)
 

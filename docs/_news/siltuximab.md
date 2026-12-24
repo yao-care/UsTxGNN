@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (46)
+
+### [6 major cold weather traps that harm blood vessels - The Standard (HK)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUktODNXZ3k3RTg5aWt5c0ZTYmZsRl85VnVwRjZnSW81NkhFV2pZVnR2Q0h0WF9pTmR1U3B2S3BIckQ1anJ0VXRpanpXZ1hGaVdMWDZ1NWlOM2ZoOGRGZE0zbnQ3OGIxWDM2QjhicGV1NVFYNUdlOGV0aGZTbXZPTl8yUlpwRFc1N29rb1hyTUdfSnJRc2cwalhUR2pLTl9VdVhpRldyeXk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUktODNXZ3k3RTg5aWt5c0ZTYmZsRl85VnVwRjZnSW81NkhFV2pZVnR2Q0h0WF9pTmR1U3B2S3BIckQ1anJ0VXRpanpXZ1hGaVdMWDZ1NWlOM2ZoOGRGZE0zbnQ3OGIxWDM2QjhicGV1NVFYNUdlOGV0aGZTbXZPTl8yUlpwRFc1N29rb1hyTUdfSnJRc2cwalhUR2pLTl9VdVhpRldyeXk?oc=5)
+
+---
+
+### [Massachusetts Beaver Season Runs November 1 to April 15, but Body-Gripping Traps Still Need an Emergency Permit - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTzRRQnVNZTlzQ001WWhEeW05QVNPQ21CdHZ2THlOYnRSR0tWLVlXcm5zblNHSjBQZC1yNzRSXzRJZjliSVBoVWtuTjV3UWVQRi1fU3FxYk5oeld5MUVrNVNKTkRrVVl1V01URk5XNEFxR1BHRTMwQ2FzMnplNDNHRHRvY0pBazJOS2JfRXVQMFVWVVMzVzJFYzFoaTNDOWZ3TFVwMXBGbmJCTjVGUFFpS1dvTVFLQUxaSTFiVEpILUk1bk00TWh2MEhhbFpHMVBheXY2czhXMUVZbk1OTzZZOUVwVTRWMHFnUjNnaXRVeE9ibUI5dUxwN1FvWEk1ZVlQWUwtdFdobUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTzRRQnVNZTlzQ001WWhEeW05QVNPQ21CdHZ2THlOYnRSR0tWLVlXcm5zblNHSjBQZC1yNzRSXzRJZjliSVBoVWtuTjV3UWVQRi1fU3FxYk5oeld5MUVrNVNKTkRrVVl1V01URk5XNEFxR1BHRTMwQ2FzMnplNDNHRHRvY0pBazJOS2JfRXVQMFVWVVMzVzJFYzFoaTNDOWZ3TFVwMXBGbmJCTjVGUFFpS1dvTVFLQUxaSTFiVEpILUk1bk00TWh2MEhhbFpHMVBheXY2czhXMUVZbk1OTzZZOUVwVTRWMHFnUjNnaXRVeE9ibUI5dUxwN1FvWEk1ZVlQWUwtdFdobUQ?oc=5)
+
+---
+
+### [Path of Exile 2's 1.0.1 Patch Notes buff Traps, Swords, Daggers](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFlxd2VUTXJ3U2FjZGZVNklfUnR3QnM5b1FkTWpaalRDMmJWU0VQUkpwNlhoZzhHeFpYZGdzRHBtNUxCVzNQOWhKaHdDWlExNjNmUm9nMFZqRGg0aUxsVlFUQUxUV1VSTWZTSGF3cEpEOWNaSmI4MmhkZ3VCSnROUHFGYVQ0b1JHcS1mMWx2NnZ4VjQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Maxroll](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFlxd2VUTXJ3U2FjZGZVNklfUnR3QnM5b1FkTWpaalRDMmJWU0VQUkpwNlhoZzhHeFpYZGdzRHBtNUxCVzNQOWhKaHdDWlExNjNmUm9nMFZqRGg0aUxsVlFUQUxUV1VSTWZTSGF3cEpEOWNaSmI4MmhkZ3VCSnROUHFGYVQ0b1JHcS1mMWx2NnZ4VjQ?oc=5)
+
+---
+
+### [Neal Milner: How To Avoid Honey Traps – And Jensen Huang Missteps - Honolulu Civil Beat](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0NXUzlnTVVoZG1sNVNRRFl2VGxueVVnTWZza09EMDVTUU5LZ3ZYcllEdElSSkstVWNyMkt1SlFTNFRJU1ZnX19pQkFFU3lPWGlzOVVxTUlmeUV0RGRRTk5CbjZDbFFIUnM1bzB6V0YzS3BWUmp2MmVUanN2Q0pMNVhRY0pXaUx4TExhOVhmM2VPZHBQcTVGQ2lCTDZ3QQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Honolulu Civil Beat](https://news.google.com/rss/articles/CBMingFBVV95cUxNN0NXUzlnTVVoZG1sNVNRRFl2VGxueVVnTWZza09EMDVTUU5LZ3ZYcllEdElSSkstVWNyMkt1SlFTNFRJU1ZnX19pQkFFU3lPWGlzOVVxTUlmeUV0RGRRTk5CbjZDbFFIUnM1bzB6V0YzS3BWUmp2MmVUanN2Q0pMNVhRY0pXaUx4TExhOVhmM2VPZHBQcTVGQ2lCTDZ3QQ?oc=5)
+
+---
+
+### [Snow traps cars, semitrucks along Iowa highway - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtMTRzc3NJWTQ0bGRBdnFYVDU5VDBVem0wbFU3ano3VnJXaGdzbzdTeWtINTlKZjdYb0pLYXU2Rm5vazhsQW9lM0FPN211ZUwwRUhvSW5kLTNCVU52VTlJ0gFcQVVfeXFMTkdCWEpUYWg1eWtPTGQxdUpGa2FOQjRZMjQyYlpmaHZKajVKNUJIc0p0Uzk4dS04RmFEMjZFT25SU0haVHRiamxlYkZ3OGl3ZXYzbHZxSUJhVWpnY0w?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtMTRzc3NJWTQ0bGRBdnFYVDU5VDBVem0wbFU3ano3VnJXaGdzbzdTeWtINTlKZjdYb0pLYXU2Rm5vazhsQW9lM0FPN211ZUwwRUhvSW5kLTNCVU52VTlJ0gFcQVVfeXFMTkdCWEpUYWg1eWtPTGQxdUpGa2FOQjRZMjQyYlpmaHZKajVKNUJIc0p0Uzk4dS04RmFEMjZFT25SU0haVHRiamxlYkZ3OGl3ZXYzbHZxSUJhVWpnY0w?oc=5) · [CNN](https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1hjclA2X2dac3YzS3FjU002YnlDZl9tSTU2d1Y5cnI0NGhaaTBGN3RSRU9BMUU5em9ZWE0yamNSYkczamE3XzU1REhqSzdSSm9RX1Q2TDJ5V3pEcEZKRWJqY0dkNU5ZWnJoMFJWcHZmcXdRWGZ5SngwWGxuSjVuNVotOWZjN0poSThlX1VzN2xVXzlOQnp0blZSMA?oc=5)
+
+---
+
+### [When the old traps failed, forest guards thought outside the cage - Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWIwNTEzSnozOUhPVDY4TFotR0wzMTE4WVJsZ0YzSWdycG1UTEtPTnVwZmVuWS12ejcyVWJMUGNkUWVlc0ZqOWlFQXdOaU15b2hORlB4M1dwVmlhU3BscGhQUEdtS1NSZ2RVZXZqcG54SkdEdC05ODFmWVVzVUQ0VS00ZWM5emJTUHdfRmZkUkNCN09rQkdha1gzUFpibldXN0JtU19CLXdNQVJOSGVDM3VBWlBkZWs5?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Deccan Herald](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWIwNTEzSnozOUhPVDY4TFotR0wzMTE4WVJsZ0YzSWdycG1UTEtPTnVwZmVuWS12ejcyVWJMUGNkUWVlc0ZqOWlFQXdOaU15b2hORlB4M1dwVmlhU3BscGhQUEdtS1NSZ2RVZXZqcG54SkdEdC05ODFmWVVzVUQ0VS00ZWM5emJTUHdfRmZkUkNCN09rQkdha1gzUFpibldXN0JtU19CLXdNQVJOSGVDM3VBWlBkZWs5?oc=5)
+
+---
+
+### [Flooding traps Bolivian miners and Paraguay declares disaster amid powerful El Niño - The Irish Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmZnSkxEaW9JLXVzeUdUVzl6aHJNQlBONDBSVWN4RmxDUm16VDNUZmJRSURFVHNVWWwyUzNMdGh0Ti1tRlpRd0pfS0U5dVF4SmR5Q05jd1RvMXRMbWRPNTVvNkw1aHRuSElRUEVVUHd1ZnJJREpkd3dMR2tMeGhjN2NaYXc2LXlfNjA4YUNpY3A0V2lxT1NwMzRUbFJ3UW14WUtnVXhyS0t0Vl9UX2VLT0Nnem85MTh1QW5DV1p3dlJhcUp4WldBbUNDaXdzM1IzdGNF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [The Irish Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmZnSkxEaW9JLXVzeUdUVzl6aHJNQlBONDBSVWN4RmxDUm16VDNUZmJRSURFVHNVWWwyUzNMdGh0Ti1tRlpRd0pfS0U5dVF4SmR5Q05jd1RvMXRMbWRPNTVvNkw1aHRuSElRUEVVUHd1ZnJJREpkd3dMR2tMeGhjN2NaYXc2LXlfNjA4YUNpY3A0V2lxT1NwMzRUbFJ3UW14WUtnVXhyS0t0Vl9UX2VLT0Nnem85MTh1QW5DV1p3dlJhcUp4WldBbUNDaXdzM1IzdGNF?oc=5)
+
+---
+
+### [Lawmakers Look to Lay TRAPS for Payment Scammers](https://news.google.com/rss/articles/CBMirAFBVV95cUxQek1HR1VCSENDbkZ2UG9kQ093UDlZeUxUSEV2aTk0OVFWQVhYT1gxbEN5U0pNZ1ZoeWNmZk1GdEJPc3k4SzZoWnM1XzNUcWtPd1M5U1VISFlnTlFDa0lCODJzOE1fUVR6UGV3UFdMdEhzeEFiZ0oyaUlOaUM1ZUFuZXNvaWNRZ3NNTGkxRFd5THMtdkFubi1Db3ptLUR2T0lMR0xXckZMOENFQ3hr?oc=5)
+
+2026-12-23 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [PYMNTS.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQek1HR1VCSENDbkZ2UG9kQ093UDlZeUxUSEV2aTk0OVFWQVhYT1gxbEN5U0pNZ1ZoeWNmZk1GdEJPc3k4SzZoWnM1XzNUcWtPd1M5U1VISFlnTlFDa0lCODJzOE1fUVR6UGV3UFdMdEhzeEFiZ0oyaUlOaUM1ZUFuZXNvaWNRZ3NNTGkxRFd5THMtdkFubi1Db3ptLUR2T0lMR0xXckZMOENFQ3hr?oc=5)
+
+---
 
 ### [Hernia traps intestine in 92-year-old with weak heart, doctors perform emergency robotic surgery - The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxQTEN4amV5UDlVQm0xS0FfQWxuR3J2cDhTeVBNN1RkV09xMGF4TFVzRy1VcGZmRy00OHl1ODZFd1F1YTI3WkxuREx6ZzFVUTJmU2hDQ0t4R1VVeWg5RDRJUndPSWl3OXhSakFmUGlVbk1PeC1kVWZ0N0pXdENocFZoU2pzTGdoelBSMkFSZmtxOWt6WXBXdUhpRklnSVFQdHdXSmdfZ0UxTGp6aHIzN3RNNU16Ym1qYVRIZ1ZpQkRMRElYbHc3WlJHR1dQZmJNRlZvN3N0WV9tR05ta0tORUtpYzBydWNxRnRmeFVEYkpic3ZCd2JiYlB2LTNNMHFPVEZnSjUwVkdJZldQM0ZHN1I4U1RFcnh4aUxfdmFRR0pXM2dIWFR1NmpxanY4cjhCR3NERk4zci13Wld6dHJWUkRpWXdsY3VaYlVRVG5iVNIBggJBVV95cUxOZW1qcmV1djlQeEN4cmhZX2xBNVh0QXBqZUV1cnJxZDU3ckN1TWRPZ05PRUY5eGx2bnVfSDZFektLM29MeUhDSFprQlVFU1F2eFUwbS00ZzNPVUt3MV9XTE10VjdEOUpQS0dDZW9jcWJfcXAxWVJ1T2x0MFlRMTNYWmdTRFZ4d2RQWDg2RXdhX0t6c19oZGtRZjVfV2xyaDkzWDdUX1ZnMjAwaXItQWNaZzZYdlBMZHpzTjRqcEhxSEZseER4bFl3Q3NwOXZHeHN1ZlVBc0tFTEdCNHJxeDFUcWROZWhJNk4yWUd5ZVNKTjlXN1RmRjFyaU9BcVdtTDZQdHc?oc=5)
 

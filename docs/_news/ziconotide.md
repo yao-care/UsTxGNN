@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Ziconotide News
@@ -35,13 +35,73 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <li>open-angle glaucoma</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>primary hereditary glaucoma</li>
-<li class="indication-matched">preeclampsia<span class="indication-tag">📰 preeclampsia</span></li>
+<li class="indication-matched">preeclampsia<span class="indication-tag">📰 pre-eclampsia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Why Low-Calcium Pregnancies May Carry Hidden Preeclampsia Risk - Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZURFXzZ3MENZYTlBQk5Ncnk1NlVvdkRFNVNIWDFNT20xXzBLMmJ6dnByNk1wOFJScnNxdEdrVU51RFNRS1p2Z2RkbWV2R1oya3R3OFQ1Y3RoYUxHSkhaM05uS0k5SUtrWXg5d1FuNDIwQ0pqSDZadVhmWHZ6dWRZNFNXZWlJNnRORnRkdmFyaTYtd0lZRzVJYlE2YlJhMVh5RWgzVDhESFVCQmhueGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZURFXzZ3MENZYTlBQk5Ncnk1NlVvdkRFNVNIWDFNT20xXzBLMmJ6dnByNk1wOFJScnNxdEdrVU51RFNRS1p2Z2RkbWV2R1oya3R3OFQ1Y3RoYUxHSkhaM05uS0k5SUtrWXg5d1FuNDIwQ0pqSDZadVhmWHZ6dWRZNFNXZWlJNnRORnRkdmFyaTYtd0lZRzVJYlE2YlJhMVh5RWgzVDhESFVCQmhueGc?oc=5)
+
+---
+
+### [Routine blood test could help predict preeclampsia risk - study - FemTech World](https://news.google.com/rss/articles/CBMiowFBVV95cUxON1VRMUZxV2p5WEVEX3lSN1pqX1lCRGJkWVIzOVpMSnRaQy1JRkZPTUFfWkFoV2hKa0c4TG41cVNyTjRaeTFYbERadURKV3ZLV3hhVndDN3lfbEhXcTFiZFZFb3lkcjlwLVRDNm5NNk9hU2RuQ180Q2pjUU1IVWl5aG1mcWZTa19FOHVham5KVlQzMXY4TDZNTUpSZ3VEbzR6X1p3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [FemTech World](https://news.google.com/rss/articles/CBMiowFBVV95cUxON1VRMUZxV2p5WEVEX3lSN1pqX1lCRGJkWVIzOVpMSnRaQy1JRkZPTUFfWkFoV2hKa0c4TG41cVNyTjRaeTFYbERadURKV3ZLV3hhVndDN3lfbEhXcTFiZFZFb3lkcjlwLVRDNm5NNk9hU2RuQ180Q2pjUU1IVWl5aG1mcWZTa19FOHVham5KVlQzMXY4TDZNTUpSZ3VEbzR6X1p3?oc=5)
+
+---
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
+
+### [Preeclampsia Clue May Hide in a Routine Blood Test, but Platelet Size Cannot Predict the Condition Alone - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONy1SRm4tNmxsVGFpaUIwVkdhVG9tRVNQMHlJOWo1dkZSY3JjODJrTXJHTnVVTWcyWXc1bTEtT3h0ckRQbjNuMU5LdWNpdm1TaVBfUmFFVnBMQndqb0ZDQmVzZ2VlbW04WGdJUEpZOEprQUlSODl5N3htWUtDbGNIQWlPQnVmOHBHUlNB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONy1SRm4tNmxsVGFpaUIwVkdhVG9tRVNQMHlJOWo1dkZSY3JjODJrTXJHTnVVTWcyWXc1bTEtT3h0ckRQbjNuMU5LdWNpdm1TaVBfUmFFVnBMQndqb0ZDQmVzZ2VlbW04WGdJUEpZOEprQUlSODl5N3htWUtDbGNIQWlPQnVmOHBHUlNB?oc=5)
+
+---
+
+### [Pregnant woman with history of preeclampsia transported, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUC0tSWtWWU9lMFN0Uy1uX2ZkQTlTelpxRGpzeVFjZ0RMbGtKNERZUko2YTVqbEVWSUgxMVp5ZVMtV0c5dHNQVnp2MTY1eHhIRDhtRml0d3RHT1FVUUpYbXg3Q1UtUy1oTU9FVWdsTUZRcUluWlBGbnJ1Z2VURmRIeVlQZjgtT2NjQ095TUh5VER2NTJaTGJ3cHlqSXhIczZkWUE1ekxDYXpFd0U1UHFhVGUtZjd5NTFJajRkeGdyTTBlRUFhVW4xQkw1bVU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxOUC0tSWtWWU9lMFN0Uy1uX2ZkQTlTelpxRGpzeVFjZ0RMbGtKNERZUko2YTVqbEVWSUgxMVp5ZVMtV0c5dHNQVnp2MTY1eHhIRDhtRml0d3RHT1FVUUpYbXg3Q1UtUy1oTU9FVWdsTUZRcUluWlBGbnJ1Z2VURmRIeVlQZjgtT2NjQ095TUh5VER2NTJaTGJ3cHlqSXhIczZkWUE1ekxDYXpFd0U1UHFhVGUtZjd5NTFJajRkeGdyTTBlRUFhVW4xQkw1bVU?oc=5)
+
+---
+
+### [Routine Blood Test May Help Flag Preeclampsia Risk Early, Study Finds](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanh0UHNmTzJfSVlfV054WHR0ei11UjVXMlFDSHlUc0lWdFpCdjJORlkxYXY5bmY1dVgxTXlwTHZ3cjBiV3czSUFLZmNGYnRDanVWQVA1MXN5SnFNM2MyUkxfVGdUdXNJRHlIR1puelg0UFNPNlFRUXhyU1M0SkhLVktOWTlid213ZDdNdFh5Y2VaNVU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMikwFBVV95cUxOanh0UHNmTzJfSVlfV054WHR0ei11UjVXMlFDSHlUc0lWdFpCdjJORlkxYXY5bmY1dVgxTXlwTHZ3cjBiV3czSUFLZmNGYnRDanVWQVA1MXN5SnFNM2MyUkxfVGdUdXNJRHlIR1puelg0UFNPNlFRUXhyU1M0SkhLVktOWTlid213ZDdNdFh5Y2VaNVU?oc=5)
+
+---
 
 ### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
 
@@ -253,6 +313,26 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 
 ---
 
+### [Health: PS Atwine rallies men to champion pre-eclampsia figh](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHNYbTY0djZjWnY4RTZtaGVzVnd6V1h4NS1heUdXakc5T1llZnVCTldmcHpER21HZkhHSjJ6VmJQdEZmVDI4SE45SDZsV1QtTEQ4RzQ4WlV3QVhXQy1uNkw0ZXRrTm5GdGtvWkg2Ym40eV81SkduYkY1aEJZVnFsN21qQUNxLVhKOEJMdTlBay1uYjQ0NHpFcVRTeVQwY2tETzFNVVFxRHlPUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pre-eclampsia</span>
+
+<span class="news-basis">Link: “pre-eclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHNYbTY0djZjWnY4RTZtaGVzVnd6V1h4NS1heUdXakc5T1llZnVCTldmcHpER21HZkhHSjJ6VmJQdEZmVDI4SE45SDZsV1QtTEQ4RzQ4WlV3QVhXQy1uNkw0ZXRrTm5GdGtvWkg2Ym40eV81SkduYkY1aEJZVnFsN21qQUNxLVhKOEJMdTlBay1uYjQ0NHpFcVRTeVQwY2tETzFNVVFxRHlPUQ?oc=5)
+
+---
+
+### [Four Plasma Biomarkers Predict Twin Preeclampsia Early - OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0twZkc4QW9YVHJnZV9oYndMS3R4WFUwbVFxcElsZThtLVB6eDdXcERhM2hGRU90RVNWZktkcFhoQ3NadVJ1VVFDbXQ5allBYXh3bVpWQmF0LWh4OUlyOTl5M0JvVC0wRHNUT0hwRDN6ZmRsaFBCYnNWUHZYU0lR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVotV0twZkc4QW9YVHJnZV9oYndMS3R4WFUwbVFxcElsZThtLVB6eDdXcERhM2hGRU90RVNWZktkcFhoQ3NadVJ1VVFDbXQ5allBYXh3bVpWQmF0LWh4OUlyOTl5M0JvVC0wRHNUT0hwRDN6ZmRsaFBCYnNWUHZYU0lR?oc=5)
+
+---
+
 ### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure - PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
 
 2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
@@ -460,86 +540,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMilwFBVV95cUxQanloclow
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [STAT](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3JiSmRlMnM5MURJa2U1TTNnRFlNQVFtbVpDWm0zUVJ6X3VWQzV3WE1UREVDNURVYjlDTEJmbzdqRkhIYlliWXJjT3ZsOHBkUF80Um1TcUFoZXhCQTh3VjV6eEpKM2pHVHJianBlMWdYSGx0YThmamJELTg0b21jeG9PamwxeGs4dHVKQno4Q0xwRzBfQQ?oc=5)
-
----
-
-### [Lilly to take monthly obesity shot brenipatide into phase 3 next year](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlmVlRfdFpGbkdpNnRVUERBZ1pxaktwbmZlcE8xUndjblByN3FWb2w4eWpORndqU25ZMHo3Q2xpYnVWbktlWGg2cUJTRlRCTTVScWw4Um1leTFnRFl2VkN2endZb3FyamVNUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE93VW05NHlmVlRfdFpGbkdpNnRVUERBZ1pxaktwbmZlcE8xUndjblByN3FWb2w4eWpORndqU25ZMHo3Q2xpYnVWbktlWGg2cUJTRlRCTTVScWw4Um1leTFnRFl2VkN2endZb3FyamVNUQ?oc=5)
-
----
-
-### [Palatin's MC4R Expertise Stands Out as KKR and Blackstone Back Rare Obesity (NASDAQ: PTN)](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdy1IUGNDQzZMbmtyMTQ1MjFsbGxQOHFNSS1XQzhtZWhSc2Z0eUd3ZkFDajBfQkUyc1V5R1JPaE1UTUNuWXZJMGJhbFEzM1BTYXpObW1NeWREbUdCZzVpTVcwMlNUQjQzT0QtRTZDdUhxWVF2aFM1R1MzajZwYmxJTFNpSjZrMGtfbjJIcDFhOW5YdmNJRUJfTmxNSk1VaGpPcmdjcmxZdlpDNU1yUUZXcXh6N29oXzVIalJWaWpUSEtLMExmM0FVUmhjaEo1WVdXd2tyUldVMEE4OURCcTBwM0FR?oc=5)
-
----
-
-### [Lilly's retatrutide beats Zepbound in head-to-head obesity trial, with BLA incoming - The Pharma Letter](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWl3RHdvS2V0dEUtT2NwT1VNQkpFd2JON1hjVEtGWElkNVpINGFBRW9WMlczaTBGUEo2amlFOUdRUTJPMjY0MTZ1YlpQcDZJMkJVTHQ5S2V0MXBZb2Y3UUptZUpBRF8yMk9MNEtUdU5ZSkZ6UFFMRXZqUFdfbFlwWkY2cGNjeFM2Y2pac1ZnZ2RqOF9laWtwcm5lSUliTFRxRXhWOG03RXNRRVdqck04T29vUm1pR2l3bS00cThFQnNZa1k?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWl3RHdvS2V0dEUtT2NwT1VNQkpFd2JON1hjVEtGWElkNVpINGFBRW9WMlczaTBGUEo2amlFOUdRUTJPMjY0MTZ1YlpQcDZJMkJVTHQ5S2V0MXBZb2Y3UUptZUpBRF8yMk9MNEtUdU5ZSkZ6UFFMRXZqUFdfbFlwWkY2cGNjeFM2Y2pac1ZnZ2RqOF9laWtwcm5lSUliTFRxRXhWOG03RXNRRVdqck04T29vUm1pR2l3bS00cThFQnNZa1k?oc=5)
-
----
-
-### [High-Sensitivity Cardiac Troponin T and Mortality in Adults With Obesity and Low N-Terminal Pro-B-Type Natriuretic Peptide](https://news.google.com/rss/articles/CBMijAJBVV95cUxNTjUtXzZraFpPT3Q5OUd1LW5ESEtlSUJYYXRwTGxrNGtBTGRyc1J6aElDSExEc1NaNy1PSV9pQ3JUOGtXaVBIVFo0SW9kUEtxRVBXb3EwcXFVSEVPSzVQckhCV0laRHRuNFhqd2M3Rk1VdGhjTl9aVzc3ckRXY002cVFjTzlTb1lQVXlOb3JJb1VYYUllbHpOTXBicTB4WW91YmI1bXZ6U09rZlFhRDZrSFB4MU9leXVEbzZxbXdpMTdsdFotVG5yc3BqZ2xQN1RGMXhwbWVnS3Z2X3hKWXMxMERaWWU4Q1hheWZXd2E5akpOSmtTMVU3T3pGd01CclpMc2JSVHhJWU94MGUy?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMijAJBVV95cUxNTjUtXzZraFpPT3Q5OUd1LW5ESEtlSUJYYXRwTGxrNGtBTGRyc1J6aElDSExEc1NaNy1PSV9pQ3JUOGtXaVBIVFo0SW9kUEtxRVBXb3EwcXFVSEVPSzVQckhCV0laRHRuNFhqd2M3Rk1VdGhjTl9aVzc3ckRXY002cVFjTzlTb1lQVXlOb3JJb1VYYUllbHpOTXBicTB4WW91YmI1bXZ6U09rZlFhRDZrSFB4MU9leXVEbzZxbXdpMTdsdFotVG5yc3BqZ2xQN1RGMXhwbWVnS3Z2X3hKWXMxMERaWWU4Q1hheWZXd2E5akpOSmtTMVU3T3pGd01CclpMc2JSVHhJWU94MGUy?oc=5)
-
----
-
-### [Candace Cameron Bure’s Daughter Natasha Candidly Details ‘Super Difficult’ Postpartum Preeclampsia Diagnosis](https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJUNEk1UmJhb3IxdmQwUVZhc055dzhyTjVDZ0lOUTFQY0tvc1dOeFBkb0VrOE0tQlVvVkFIcDBKNEhmZ2dVV0Z2a3VLdGk5U2tFSVFVV21zRjU4UTRRU2k5OXFtQnhESWdFVlJldTZLOEU1YlNZT0tYSWg4MkNrdG1uQWxYT2dxbEdJUWtjN0hPOG9XY3AzM2syODZUSVZkSEhscU81YjltT09PWHZEQkRSX0tQQlAyYU5Fdlo2SEtnQVpMMUFtT1pINnc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJUNEk1UmJhb3IxdmQwUVZhc055dzhyTjVDZ0lOUTFQY0tvc1dOeFBkb0VrOE0tQlVvVkFIcDBKNEhmZ2dVV0Z2a3VLdGk5U2tFSVFVV21zRjU4UTRRU2k5OXFtQnhESWdFVlJldTZLOEU1YlNZT0tYSWg4MkNrdG1uQWxYT2dxbEdJUWtjN0hPOG9XY3AzM2syODZUSVZkSEhscU81YjltT09PWHZEQkRSX0tQQlAyYU5Fdlo2SEtnQVpMMUFtT1pINnc?oc=5)
-
----
-
-### [I’m a doctor — how to prevent going blind on a GLP-1 - New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1SWDhOa2RXNGlrT3AxRFEyNFBkMllmbEctVE9XTWV6UU5hQWg4cHJIMkhTSjRfZ3JlYjVIUndFc2JEd3NNRkxEUEVtMHVJQ3Jrck45aEI3d1RXUmZDVUxUbTVfbXRhX2hRVjVWR1FRYTIydFViUDd3TWhlYjZuZDg4UmdDVmt2bS1VYlMxVVI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWi1SWDhOa2RXNGlrT3AxRFEyNFBkMllmbEctVE9XTWV6UU5hQWg4cHJIMkhTSjRfZ3JlYjVIUndFc2JEd3NNRkxEUEVtMHVJQ3Jrck45aEI3d1RXUmZDVUxUbTVfbXRhX2hRVjVWR1FRYTIydFViUDd3TWhlYjZuZDg4UmdDVmt2bS1VYlMxVVI?oc=5)
-
----
-
-### [Preeclampsia Increases Cardiovascular Disease Risk for Life, With Cindy Anderson, PhD](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">preeclampsia</span>
-
-<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2dHNGk0U3dfTUVFRUVYSlBmOTlfcVI5VWR1RmdadVMxcExaR2JxdUF3M01lcTMwT3pnaFZiMDZDc1NvOVRrcjlBMHV0dXFGeWRkWUhDdmc1LUpnYjBGNnlWdmlFSEhOdUl5M3pVQkhWcVBOaGxXekpoR0dBTmdTQkN5M3A4enB0YlM3Y0RmWFpEWTdmYzhSV21ac3JpdGFxMkJWVmt0MmZrMlFSYnUwT05n?oc=5)
-
----
-
-### [Roche probes ‘potential’ cyber incident; Arrowhead provides Ph1/2a obesity data - Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE5GUERSTDdBR2NPdHEwRWI3M2pOV1B0LTZlRm1rUDBUYzhZVWhFc3VLOXNNc2FYTVlhdFFNanN3cDN5RlVtRDBVenJzNk5HSFBNV1lMUzIzV2twMWsxQXJxMzUxU3ZsRkVreThjWmJ3QldEdkpDMlVLelg4Y3IwNzhuVnFic0xxTHpxcktWbmEwN2dBTm9COExRcU03MWoyVkE?oc=5)
 
 ---
 

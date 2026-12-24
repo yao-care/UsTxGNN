@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetic retinopathy News"
+title: "diabetic eye disease (diabetic retinopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic retinopathy. 5 articles, 20 related drugs."
+description: "Health news about diabetic eye disease (diabetic retinopathy). 6 articles, 20 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
-# diabetic retinopathy News
+# diabetic eye disease (diabetic retinopathy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetic retinopathy?">
-<strong>diabetic retinopathy</strong> currently has <strong>5 news articles</strong> and 20 related drugs.
+<p class="key-answer" data-question="What news is there about diabetic eye disease (diabetic retinopathy)?">
+<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>6 news articles</strong> and 20 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetic retinopathy” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetic eye disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “diabetic retinopathy�
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
 
 ### [SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
 

@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 1240
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "TOLMETIN"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "rheumatoid nodulosis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "WHIM syndrome"]
-description: "Tolmetin: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In the US: 16 FDA applications (2 active)"
+description: "Tolmetin: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In the US: 16 FDA applications (3 active)"
 ---
 
 # Tolmetin
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **acromesomelic dysplasia, Hunt
 | Predicted New Indication | Acromesomelic dysplasia, Hunter-Thompson type |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 2 of 16) |
-| Number of FDA Applications | 16 (active: 2) |
+| US Market Status | Marketed (active FDA-approved applications: 3 of 16) |
+| Number of FDA Applications | 16 (active: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -97,7 +97,7 @@ Currently no related literature available.
 |------|------|------|------|------|
 | ANDA073393 | TOLMETIN SODIUM | RISING | Capsule; oral | Valid |
 | ANDA074473 | TOLMETIN SODIUM | RISING | Tablet; oral | Valid |
-| ANDA073290 | TOLMETIN SODIUM | PHARMAZONE | Capsule; oral | Discontinued in Drugs@FDA |
+| ANDA073290 | TOLMETIN SODIUM | PHARMAZONE | Capsule; oral | Valid |
 | ANDA073308 | TOLMETIN SODIUM | ANI PHARMS | Capsule; oral | Discontinued in Drugs@FDA |
 | ANDA073310 | TOLMETIN SODIUM | SUN PHARM INDUSTRIES | Tablet; oral | Discontinued in Drugs@FDA |
 

@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 1163
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "SIMVASTATIN"
 predicted_indications: ["brain stem infarction", "cholesterol-ester transfer protein deficiency", "HIV infectious disease", "ABri amyloidosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Simvastatin: predicted new indication Brain stem infarction (evidence level L5). In the US: 30 FDA applications (16 active)"
+description: "Simvastatin: predicted new indication Brain stem infarction (evidence level L5). In the US: 30 FDA applications (15 active)"
 ---
 
 # Simvastatin
@@ -48,8 +48,8 @@ Simvastatin is a statin (HMG-CoA reductase inhibitor) originally used for hyperl
 | Predicted New Indication | Brain stem infarction |
 | TxGNN Prediction Score | 0.9941 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 16 of 30) |
-| Number of FDA Applications | 30 (active: 16) |
+| US Market Status | Marketed (active FDA-approved applications: 15 of 30) |
+| Number of FDA Applications | 30 (active: 15) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

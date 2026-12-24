@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 27 articles, 3 related drugs."
+description: "Health news about depression. 32 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
+<strong>depression</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,47 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (32)
+
+### [Childhood Appraisals and Social Support Associate With Anxiety in Untreated Depression](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
+
+---
+
+### [Depression and Anxiety Formed Distinct Communities in Interns’ Survey Responses](https://news.google.com/rss/articles/CBMipgFBVV95cUxObVZSUXhJXzYwZkh3Y1FsRXNXN2NDQ2dtbmdHMy15X1R2MUFEUjEzaEFGbmJWelAwTmFaenBCZmJ5cHQzb1FjNGtCNWxpSnFTZ3hkRGk4WE5pUXFQeExGZVh0MndRT3B3c0IxdW1QQ1lleWgwTDJaZTZrcVZEN1pXTVlDNWJTbDlDMmVkRzhGdmxmTkFiVmRRMjZRUVFmaVZwcVQ3VWZ3?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxObVZSUXhJXzYwZkh3Y1FsRXNXN2NDQ2dtbmdHMy15X1R2MUFEUjEzaEFGbmJWelAwTmFaenBCZmJ5cHQzb1FjNGtCNWxpSnFTZ3hkRGk4WE5pUXFQeExGZVh0MndRT3B3c0IxdW1QQ1lleWgwTDJaZTZrcVZEN1pXTVlDNWJTbDlDMmVkRzhGdmxmTkFiVmRRMjZRUVFmaVZwcVQ3VWZ3?oc=5)
+
+---
+
+### [Nightmares and mental health: When bad dreams point to anxiety, trauma or depression | Exclusive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVVodHM4bmZ5clNEUjNReXVvbEtmdVdJUWRJc3Z4d1Ixd01vbnBQV1F6cUFBV1hILXZDc3dOX1hWbUZfYTZJLWJSLVlDbHpaSUxsbUktUEVVMk5nTHI4Z01jbDNDN2s5WDdqUnR3VXlfdkREU0RPLUZQWVU2ZXVOTm9rVi00Vkpab2thYzhWS2tRYUJCZlc5Y09oWkJ1M3lGTE1ZZErSAa4BQVVfeXFMTlJlTDRyd2kyM2xwR091b0QweHlPcjdEYzdYUGMwMlJJa0lZcWZLR19BemhmZk1pN1BsRHZKcXJZeG1PTThfdzNKTFI3Ukw5akRvNXJtWWlic3FXcjJPeWd1TjB4c2YwMmVHSHpTNjVWb0FlYjRZOXBuVjFiM1lhdnUxbHozMEhWcXMxaFAtWmF2c2hVNDNBZ1dzbFY5OVJLOW5FM3JXeUV2bmVfdm13?oc=5)
+
+2026-12-21
+
+Source: [News9live](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVVodHM4bmZ5clNEUjNReXVvbEtmdVdJUWRJc3Z4d1Ixd01vbnBQV1F6cUFBV1hILXZDc3dOX1hWbUZfYTZJLWJSLVlDbHpaSUxsbUktUEVVMk5nTHI4Z01jbDNDN2s5WDdqUnR3VXlfdkREU0RPLUZQWVU2ZXVOTm9rVi00Vkpab2thYzhWS2tRYUJCZlc5Y09oWkJ1M3lGTE1ZZErSAa4BQVVfeXFMTlJlTDRyd2kyM2xwR091b0QweHlPcjdEYzdYUGMwMlJJa0lZcWZLR19BemhmZk1pN1BsRHZKcXJZeG1PTThfdzNKTFI3Ukw5akRvNXJtWWlic3FXcjJPeWd1TjB4c2YwMmVHSHpTNjVWb0FlYjRZOXBuVjFiM1lhdnUxbHozMEhWcXMxaFAtWmF2c2hVNDNBZ1dzbFY5OVJLOW5FM3JXeUV2bmVfdm13?oc=5)
+
+---
+
+### [For depression — to the family doctor, just like with a common cold: the Rada wants to simplify access to antidepressants - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+2026-12-21
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+---
+
+### [On the Depression Epidemic](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
+
+2026-12-20
+
+Source: [Quadrant](https://news.google.com/rss/articles/CBMifEFVX3lxTFAybncweFh3TkVsWUhOZjBQWllFdTI0dFBpWS01dTl0TDRVa0k0cm85WVM2bXFGcmNhWTlJc3FPMkZha29ZdE8wOGp3TGJKY1FST0pMM2dzN1U3NzdsYW1wQnVzbmZ6NkwxV1JoQjVHTlQxcUdlSFBjREJKUXg?oc=5)
+
+---
 
 ### [This Food Was Linked To Fewer Depression Symptoms, Study Reveals](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWVEZ1NFU19Ua0xxRkZFNmw2dy1ERDNfMGljdkl4ZUI1MEFHb0c2QzNwOFV1OTZlVE5FMjRSZF85NXdPc2QzNFYtbFJIR3BJZGxObUVpUmQtRVZtTlRZRWQ2Nzl3SXkwQ2lEbHpmQmRhSlZoeF9tbjB5TzVTMnozSlQwTk1HVGd1VU1hSHdB?oc=5)
 

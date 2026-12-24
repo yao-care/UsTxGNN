@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Sotagliflozin News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 
 ## Related News (50)
 
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">eye disease</span> <span class="news-indication-tag">diabetic eye disease</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [One common snack may slash diabetes risk, while another popular favorite falls short - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUk51U0xjMjk3M1QzRkR4MjhPLUpNby1jS01RcHhGRmxkVUxSSkxfSExIUlR0Z0dyUkRZYnNHMUctbF9wc3h0QTJIYTloT2lFNE9tMU1jcnlaTWl2eHJ1Ui0wYlgyUGtjNEVYQTFydWhqYWI3SFROUmpqV1FYa1h5c0NFWnpNTDcxc3ozb1JUVmZVRWl2QWE3NVRCU23SAaIBQVVfeXFMT054WnpNbFE3d0R4em5pUkpWV3RnYmdXZldOMVRnQ2xoWW82cm5wZk9XQzNXdV9LUWxpVHk5a3JQUndmM093eW82MHF2MjB4N21wa0U2V3pJTTJqaHRSZVNCTTIwMlNmYnMtb0tLRXI3RzBFRHp3SV84NnVIRG1Dekp5eF9YWm5vZVJpTm9YemdIQjVUb05vOWgyMl9VcGtlRHVB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUk51U0xjMjk3M1QzRkR4MjhPLUpNby1jS01RcHhGRmxkVUxSSkxfSExIUlR0Z0dyUkRZYnNHMUctbF9wc3h0QTJIYTloT2lFNE9tMU1jcnlaTWl2eHJ1Ui0wYlgyUGtjNEVYQTFydWhqYWI3SFROUmpqV1FYa1h5c0NFWnpNTDcxc3ozb1JUVmZVRWl2QWE3NVRCU23SAaIBQVVfeXFMT054WnpNbFE3d0R4em5pUkpWV3RnYmdXZldOMVRnQ2xoWW82cm5wZk9XQzNXdV9LUWxpVHk5a3JQUndmM093eW82MHF2MjB4N21wa0U2V3pJTTJqaHRSZVNCTTIwMlNmYnMtb0tLRXI3RzBFRHp3SV84NnVIRG1Dekp5eF9YWm5vZVJpTm9YemdIQjVUb05vOWgyMl9VcGtlRHVB?oc=5)
+
+---
+
+### [This simple upgrade to the Mediterranean diet cuts diabetes risk by 31% - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGdJZHppdDlEUEJGazFxOE5SNGVwM29IQmJqbk9FcWgyUG5SMDV3aHBROGZhZEdHX2xZb0VyWlh5b1F3cFVpTE9hUXlHRmVYb3JJbnJ0SlUtYWw4a2VjaVdMUmRGMVlTTnVYMHBKSQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGdJZHppdDlEUEJGazFxOE5SNGVwM29IQmJqbk9FcWgyUG5SMDV3aHBROGZhZEdHX2xZb0VyWlh5b1F3cFVpTE9hUXlHRmVYb3JJbnJ0SlUtYWw4a2VjaVdMUmRGMVlTTnVYMHBKSQ?oc=5)
+
+---
+
 ### [The #1 Protein You Should Be Eating to Help Lower Cholesterol, According to Dietitians](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTVKZ3JaTUJyQVplTVFzdXlReF94NUExMndPbEE5ZFBkZ1VYWldqRGtIalpnU3g3ODJjeHlwdUxkUjI3dTR1YzJTcXYzQnJJRTdRNzg0TUZoelIySWFYNjNCWEd6OVVXYkxpTTlzcGp2V2t4Wi1Pam14OXJTRjNBV0ZUUUh5UQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">diabetes</span>
@@ -70,6 +100,26 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNkRz
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
+
+---
+
+### [Cross-Sectional Study Finds Thicker Central Macula in Diabetes](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5)
+
+---
+
+### [Person receives 1st-of-its-kind gene therapy for Type 1 diabetes treatment in a clinical trial - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFNBVlRGZE9PXzdWaG5ET3VlZ3RRTGd3cV9DOG1mUWJtaG5YRDdIS1hyLW5YR3VycEtnNzdRRWhTdmQ2c1NNTk9Mc3VYbFkyQUZHakNwNHgzR3lCb0M3REp6Zm1xLU9rYU8zWkxna08yX3h4aHBpNmREYWhLM3NUMkNySy1FQm1tNmZHSlpqM0hYUS1K?oc=5)
 
 ---
 
@@ -103,7 +153,7 @@ Source: [Good News Network](https://news.google.com/rss/articles/CBMijwFBVV95cUx
 
 ---
 
-### [Eating tree nuts like hazelnuts every day linked to lower diabetes risk - Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVJNSjF2MV9wNHdFcWZsbEVTWGEzb0ZwVThval9tdWpmRHJXaUcwd2VKbnpYVlpQd3ZUWkZPc2xJTkVqS0N3Nl9Vb0xySmF4VkE1SHhyUVdOUWI2bTBPNl9QX2VhZmkxNlZPLWRhaWYtYURHUGdxVVRNWEp6ZVU4Z0FxcEFweFJVbHliZHVVelhmLUE2LU9yeGJjTWRUQ05sTWRpUkJpU1NoWEVIRHJtVUd4aw?oc=5)
+### [Hazelnuts, walnuts linked to lower diabetes risk, less weight gain - Medical News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVJNSjF2MV9wNHdFcWZsbEVTWGEzb0ZwVThval9tdWpmRHJXaUcwd2VKbnpYVlpQd3ZUWkZPc2xJTkVqS0N3Nl9Vb0xySmF4VkE1SHhyUVdOUWI2bTBPNl9QX2VhZmkxNlZPLWRhaWYtYURHUGdxVVRNWEp6ZVU4Z0FxcEFweFJVbHliZHVVelhmLUE2LU9yeGJjTWRUQ05sTWRpUkJpU1NoWEVIRHJtVUd4aw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">diabetes</span>
 
@@ -490,56 +540,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUc
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
-
----
-
-### [GLP-1s Are Changing How Much We Eat — But Are We Getting What We Need?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnNpM0t3WFlnYnloajl1LUswTlhteDJlbHJ5OUZVSkhVY2R6RlkyT09ZRExtZkFkWjU5Yl90eGR3cHRxazNWMHVlaWRnVndDY0t1NmFHRFZUcUZxNkhTaGNicEhudEhhYUpQMThzVWdkYm5PWjdtWU9RSm52TVJXZWNRM3MzZC1HUTNETjVPbXhMd00xZmc0b0hyZ3NlLUlsWGdjdGFCZTFhdkE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnNpM0t3WFlnYnloajl1LUswTlhteDJlbHJ5OUZVSkhVY2R6RlkyT09ZRExtZkFkWjU5Yl90eGR3cHRxazNWMHVlaWRnVndDY0t1NmFHRFZUcUZxNkhTaGNicEhudEhhYUpQMThzVWdkYm5PWjdtWU9RSm52TVJXZWNRM3MzZC1HUTNETjVPbXhMd00xZmc0b0hyZ3NlLUlsWGdjdGFCZTFhdkE?oc=5)
-
----
-
-### [Optometrists invited to take part in diabetes eye disease survey - Insight News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdTTWZPV2FaN1BHaXFCME5IUFhMN1hyTV83Y3VaendWb3dTbkNZclFDLU5CZlFMdzRHLVdZR3BKdmFjdEo3VkFmbEJhUjdUekF4RkRWZ3VPUzV6UHR5NFVDN21Udzd4bVBTYjQwWl9BdmFPSnl2VThKUmRUQUZhZjdMZ19uTEtHaUVDLUpoLTJEem9kX0xLUVR6clA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Insight News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdTTWZPV2FaN1BHaXFCME5IUFhMN1hyTV83Y3VaendWb3dTbkNZclFDLU5CZlFMdzRHLVdZR3BKdmFjdEo3VkFmbEJhUjdUekF4RkRWZ3VPUzV6UHR5NFVDN21Udzd4bVBTYjQwWl9BdmFPSnl2VThKUmRUQUZhZjdMZ19uTEtHaUVDLUpoLTJEem9kX0xLUVR6clA?oc=5)
-
----
-
-### [Chemicals in everyday foods linked to cardiovascular disease](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPS29DYmFTNV9XZVpqWTh1RUM5WnpuTHJqUF9JZ1AySEFuTzVaZXB4R1RUbFgzYTd3S2FHRi10X3A3OG5KYnJIZVhIcGZiUmtneHN1Tmw3RnJnVlNYb3Vua2t2Ylh6RnFrSUgtTW5oc2ZVYTJSR0dSMi1JMHBRSmdGWXdXVVpWY0xCT1R0b1Bja1hUVU85OVNlVG5Bdzh4S1REbnlyamhfNU5zRHJTUkVfU1MtVlVhdVZGSll1cm4tdGM1aHFP?oc=5)
-
----
-
-### [Health Focus: Treatment for diabetic retinopathy - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZHRHFMV3lkeDJNYkVDWW1qUWRtdktVOF96MXA0bDZNZjZNTEl4cHFGek9MS3JvUXEzOG5oUWdsSTd0XzREODhTWnoxdUYwM0k1d1RpRWcyeldSeUpuNTN2RUw1ankxaUN5LVppaVZFdE5pdV83UW5YQko1SDlFc0ZjQ1QySkJkZ2NCTzNQWnRFb3BJeVdGbE8ydU9VVHRVV2c?oc=5)
-
----
-
-### [Common Contaminants in Our Food Are Linked to Diabetes And Heart Disease, Major Study Finds](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjFSWVpVSVdDX0tncDV2cUF4YW1ZbW5hdXdFSV9MN241NzNiQ1A2MFVTd1Zfemc5M2F0cjZkaDB5Qlk4OTc3RWpRc3I0dTF1T2pQSUstaWNldjhxME1NREJiZHVlWGxlZ3N5MF8xdjA4TzZPMVhES0d2WjllRUdoeW9pZ2EwbFpIRnd4Y3lYcG1NTmFMZUV6c05xMnZZSlVOUXpFMjAySWc0aklpNEZKSWhrajVIem1vSW5r?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pentobarbital. 9 predicted indications."
 permalink: /news/pentobarbital/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Pentobarbital News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Pentobarbital with the lates
 </div>
 
 ## Related News (50)
+
+### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
+
+---
 
 ### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ?oc=5)
-
----
-
-### [Deaths due to obesity, 2023 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENKbTVvV3NoSHU0WHRZTTdqdFhlNnFIZjFaejdZRDJhc2RrZmVyaWV0RWR0TmhrUFVrdXV6VHVJWlNoQkhzSFNjNmZUZWlUMzlsZk84cUZtNkxESDdYUVRwVm9JVG5VSF9GblhHRGN0TDc2SzhZbmhQbHlyX1ROTVROZU5vSW5QZDdKa2FxS2h5b2JHdEdLQXNRVzRwY2JwT3Z1U29pY2VtbHExQnFTNHQtUFp4UVhNQmhXUmFYWGR1T3k2WXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENKbTVvV3NoSHU0WHRZTTdqdFhlNnFIZjFaejdZRDJhc2RrZmVyaWV0RWR0TmhrUFVrdXV6VHVJWlNoQkhzSFNjNmZUZWlUMzlsZk84cUZtNkxESDdYUVRwVm9JVG5VSF9GblhHRGN0TDc2SzhZbmhQbHlyX1ROTVROZU5vSW5QZDdKa2FxS2h5b2JHdEdLQXNRVzRwY2JwT3Z1U29pY2VtbHExQnFTNHQtUFp4UVhNQmhXUmFYWGR1T3k2WXc?oc=5)
 
 ---
 

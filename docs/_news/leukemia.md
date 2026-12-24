@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 31 articles, 6 related drugs."
+description: "Health news about blood cancer (leukemia). 32 articles, 6 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # blood cancer (leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>31 news articles</strong> and 6 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>32 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Can hair dyeing lead to leukemia?](https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTmlfenVuOWhmYmhrQkNudTZfUGJSWFZLNEZMQWZ4M0N2LV8yeXpBUlhZWGx4dGFDdTFYSG93emN2bHVNNzR0aTN2al81UXhVVi1BSHdGdUVwZFdHUWItbERSOXI3VE1jQmc?oc=5)
+
+2026-12-19
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTmlfenVuOWhmYmhrQkNudTZfUGJSWFZLNEZMQWZ4M0N2LV8yeXpBUlhZWGx4dGFDdTFYSG93emN2bHVNNzR0aTN2al81UXhVVi1BSHdGdUVwZFdHUWItbERSOXI3VE1jQmc?oc=5)
+
+---
 
 ### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
 

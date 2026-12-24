@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nilotinib. 1 predicted indications."
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Nilotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Can hair dyeing lead to leukemia?](https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTmlfenVuOWhmYmhrQkNudTZfUGJSWFZLNEZMQWZ4M0N2LV8yeXpBUlhZWGx4dGFDdTFYSG93emN2bHVNNzR0aTN2al81UXhVVi1BSHdGdUVwZFdHUWItbERSOXI3VE1jQmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTmlfenVuOWhmYmhrQkNudTZfUGJSWFZLNEZMQWZ4M0N2LV8yeXpBUlhZWGx4dGFDdTFYSG93emN2bHVNNzR0aTN2al81UXhVVi1BSHdGdUVwZFdHUWItbERSOXI3VE1jQmc?oc=5)
+
+---
 
 ### [Blood cancer can progress rapidly, so why is it often detected late?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaEdXS0R4dEpaMHNNNDEzY0xab1VEbWkxM1Q4ajFXVmZ6cmlYZlRpazA1SEJXWVdFREQwMFlZXzg3NDhmbEdNY1ZpcUZDTkRTQS1tSGtncm4wcGRfVHdRSkU3QTZxOWFJT2ZydzdNR1E3VjlTVEJsWHRMTHJrU2RqZHBiaUk2WlZ2SXFqaFZNMGVwUQ?oc=5)
 

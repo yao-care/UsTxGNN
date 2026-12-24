@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Less Dark Urine Leaves Suspected Alkaptonuria Unconfirmed](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeElac2tkTWVFSjJocTBOQTM5UzdLdzI0dEtfYXFhbm1xeU8wa3NldVBwMVdXNktQRHdiTnFxWUdmN0ZLYUJ3YUtzdE9Xb0owVVNIR0s2a2s0RXhaUkloTUNkcmNaZVNqUjNNdEtNeG5uRF9uSnZ4a0h1NS15NXI5RktoaVh3V1VwY2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alkaptonuria</span>
+
+<span class="news-basis">Link: “alkaptonuria” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeElac2tkTWVFSjJocTBOQTM5UzdLdzI0dEtfYXFhbm1xeU8wa3NldVBwMVdXNktQRHdiTnFxWUdmN0ZLYUJ3YUtzdE9Xb0owVVNIR0s2a2s0RXhaUkloTUNkcmNaZVNqUjNNdEtNeG5uRF9uSnZ4a0h1NS15NXI5RktoaVh3V1VwY2c?oc=5)
+
+---
 
 ### [Swiss Study Finds Peer and Quality-of-Life Challenges in Galactosemia](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWpMZ0Rvd0dpZkxYdkZiXzZ5XzhVcFVrdWJzdnNrZjF4bV9tTC1aYjhhMVQ4elFTeERmSE1VdGpobjlQT3FvcnI5RVNfek9JN3dtX2pYSnNkcUhQMkd1X1hJcmlFWVhTRjRhQjcwRm5fWXhNWW8xWFE0OXhxbndjLVlzQVVja2lQM2lZUm5rS2N6V1lQbVgzTVBB?oc=5)
 

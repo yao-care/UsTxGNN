@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasterone. 10 predicted indications."
 permalink: /news/prasterone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Prasterone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Prasterone?">
-<strong>Prasterone</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Prasterone</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prasterone with the latest h
 <p><a href="{{ '/drugs/prasterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [AstraZeneca lupus drug Saphnelo succeeds in late-stage skin trial - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMingFBVV95cUxOTVdFMXVMelNyNFBfYU0xZlVST1dzY29Qc2NJVVctWmNHRDNmYUZzUGdIYkhabUpwSFVMXzZibHNCd1lWQ2RnaXJBUS1YOTJ3Rk9xV0RnQ09SOG9XMEswRVVMd3M0UklWcFVZcEFRcktyMmU5cWhiTFhIZDlyc1pTNktfU2RiV0I5SFJMay0tWExER2xaZllPSlQ4RzB2UQ?oc=5)
 
@@ -111,6 +111,16 @@ Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMie0FVX3lx
 <span class="news-basis">Link: “lupus” → original (approved) indication</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTTEpHNW5EMnMxTGVpTmZDOUhvclNncjhsY2ZCTHpfdUhoVURURzkyMGxUVFJWbTJYbzM5aXMxXzkzVVBVS2NURzhuakc3ejkxZHc3X1dxaFBjWGFUZmxMbTd1cEhlN2RO?oc=5) · [Demokratis.co.id](https://news.google.com/rss/articles/CBMid0FVX3lxTE9QeU8yTElOY09LV1JNS3VQRlJCc190T1pqa0FBek5LNVQ2MV9uLXZLRU5vZUFvN0JmTjY2NHZ6bE5lN1N4eHF2N3RBTmw0MjhuODc3V2ZEdnJwYzZ4Y2dLZURvbVJyTk9UYk42Y0U2aG1SWHB4bFRJ?oc=5)
+
+---
+
+### [Antigen-resolved remodeling of EBV-specific CD8⁺ T cell immunity in people with multiple sclerosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xSDVNSVhoUmpuc0hGYUYwa2NOYTlhczNfRGRENTBGZ3JaX1N1MHo5RjBZcldzSjdDb1VYTzd5Y1ZJTzl3MHl1ZlRHNWc2QnJsTy1kTG9NQ0tZU3hsOUsw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">autoimmune disease</span>
+
+<span class="news-basis">Link: “autoimmune disease” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xSDVNSVhoUmpuc0hGYUYwa2NOYTlhczNfRGRENTBGZ3JaX1N1MHo5RjBZcldzSjdDb1VYTzd5Y1ZJTzl3MHl1ZlRHNWc2QnJsTy1kTG9NQ0tZU3hsOUsw?oc=5)
 
 ---
 

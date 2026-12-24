@@ -3,9 +3,9 @@ layout: default
 title: "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 7 articles, 2 related drugs."
+description: "Health news about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset). 10 articles, 2 related drugs."
 permalink: /news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-24
 ---
 
 # Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)?">
-<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “Pompe disease” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [Nanopore Flongle amplicon sequencing for allelic phasing of GAA variants associated with Pompe disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5)
+
+2026-12-22
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iYV9kdnZkTVI4SEhrSFBLTlJCYlpLbzBFSHZYNHRhSFl1RnN5WWRkSm1iWHFUaDQ2alczNW5uNUZrMVY4ZGJjRDgyblRGNG1ERlFlR0pKMEFkZk9mUFpv?oc=5)
+
+---
+
+### [FDA Expands Pombiliti + Opfolda to Adolescents With Late-Onset Pompe Disease - Neurology Advisor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGhSakRjc3pBNzkzS0FDRExBZFc3QTNtcFMzRF96aTFpLVJxM2dOZVNFd3pCRkR5ZkZuNzdyamlOOVNoYmNnd2Q0QlVDSlk3bExObjN0ZW9lWFd4Nl80S3M3cm5LdG0zd0VkMF9pVnlOTGlxMkZGSi0zc1dhTk5Kb1NRVllOdkhNQU05M1JYczBxWURUT2pmWWZGVS13UWJrbHd1OG4xVng?oc=5)
+
+2026-12-21
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGhSakRjc3pBNzkzS0FDRExBZFc3QTNtcFMzRF96aTFpLVJxM2dOZVNFd3pCRkR5ZkZuNzdyamlOOVNoYmNnd2Q0QlVDSlk3bExObjN0ZW9lWFd4Nl80S3M3cm5LdG0zd0VkMF9pVnlOTGlxMkZGSi0zc1dhTk5Kb1NRVllOdkhNQU05M1JYczBxWURUT2pmWWZGVS13UWJrbHd1OG4xVng?oc=5)
+
+---
+
+### [FDA expands approval of late-onset Pompe therapy to ages 12 and older - Pompe Disease News](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1JRM2hvTnNWRW1JNE5tcl9wRHJWRzJTeDR2U1p5cEVaUmUxTHBKRmtQUVB2VEZjQjhaY3BnOFZIdVVQd3dFbkpITndIRTJOdnF1bE9ueDFlRmlocktSbk02Z0pEV3ZTclNBcHZ1RGt4RHpIY3VPUXEwclU0TFFEMUd2WkVjcU0xbnlCZWRB?oc=5)
+
+2026-12-17
+
+Source: [Pompe Disease News](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1JRM2hvTnNWRW1JNE5tcl9wRHJWRzJTeDR2U1p5cEVaUmUxTHBKRmtQUVB2VEZjQjhaY3BnOFZIdVVQd3dFbkpITndIRTJOdnF1bE9ueDFlRmlocktSbk02Z0pEV3ZTclNBcHZ1RGt4RHpIY3VPUXEwclU0TFFEMUd2WkVjcU0xbnlCZWRB?oc=5)
+
+---
 
 ### [FDA Expands Pombiliti Plus Opfolda Approval to Adolescents 12 Years and Older With Late-Onset Pompe Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1M2Um9Hdm9pWHFWTEtQZkdvTWdmejAwOTFWNWtLa3plakxreldKVDJiRUlqYkhNOTM2cW9McndUNDF5OTBsWXdtVXY5dmFHS2N4Ykw3WUE3eGlvQmJibXVud2s2MVRCSURmSkNLMlpWQjF1TW5Hak55RmtvWENrNEoxTFVQWk04QW93VE5nS0p3N1JEMWxyNGlEWlRLM0Q3WTB0SGpoalJpSy1FOU8wSlViNWtZdWFIR2lIVXdEYzJqa0lRZEtjZ29R?oc=5)
 

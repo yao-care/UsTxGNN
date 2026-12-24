@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [HMRI](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+---
 
 ### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
 
@@ -74,6 +84,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORlMwU0Vi
 
 ---
 
+### [FDA Expands Pombiliti Plus Opfolda Approval, Sodium Dichloroacetate Becomes First FDA-Approved Primary PDCD Therapy, Ianalumab Becomes First Targeted Treatment for Severe Sjögren’s Disease](https://news.google.com/rss/articles/CBMioAJBVV95cUxNRjJIOWVZT2FkaEFwaE5hZENUMVpzSkF1N1FITFNocWQxUTNJN0ppSnBNdXVibWdQejB4REp0UFJGN0FhS1NHSXRTNVljVWhHZTlsVjNmdDVfdXZHRGliOHhVRW9TazJiS0xwMXpwT1VGeERoa0RhVTI5Tk15UGktaGVvemtibkh6bzVLc0wtOVQ5RTVNbGFYWF9SVEt1d0hfa200ajdiQ2xiajllcFlkeDI1MWpBOHpZaTJ5NXI4b3JhZnNXbmlDLURpVkJGRkRnVjdnNFVoSFREWjM1bEg1U090SzRUSTEzZTdqbXRwQkk4MG9PZWZzbFhYRERfMmtKR2lVeW8yX0hwbTlTX3BYODJwY0R4ZkJkbGNwVGdNTmQ?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Sodium</span>
+
+<span class="news-basis">Link: “sodium” → the news mentions this drug</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMioAJBVV95cUxNRjJIOWVZT2FkaEFwaE5hZENUMVpzSkF1N1FITFNocWQxUTNJN0ppSnBNdXVibWdQejB4REp0UFJGN0FhS1NHSXRTNVljVWhHZTlsVjNmdDVfdXZHRGliOHhVRW9TazJiS0xwMXpwT1VGeERoa0RhVTI5Tk15UGktaGVvemtibkh6bzVLc0wtOVQ5RTVNbGFYWF9SVEt1d0hfa200ajdiQ2xiajllcFlkeDI1MWpBOHpZaTJ5NXI4b3JhZnNXbmlDLURpVkJGRkRnVjdnNFVoSFREWjM1bEg1U090SzRUSTEzZTdqbXRwQkk4MG9PZWZzbFhYRERfMmtKR2lVeW8yX0hwbTlTX3BYODJwY0R4ZkJkbGNwVGdNTmQ?oc=5)
+
+---
+
 ### [England records five more ceftriaxone-resistant gonorrhoea cases in latest update - London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NyNUFwbHJyOS03cnRkdXAzYWQtcEhpdURjSXNiWVM5VWM0T3ZYNE56Q2lfVkdNX3N1Tm9sTVhFZHd4ZHNkU0VEV1JZS1dIVUd5aFhaMlRpQTI2b2F0Q2xRVWZQYUN6al91YkFlWXR6eGp6U08xX2JSX2xibWpERzNXOTJJZ2Faek1fM3dKQ0RJZzcybnBseW01ZVB5bTRnTzRxazktOEVZcy1RQWVmcQ?oc=5)
 
 2026-12-18 <span class="news-drug-tag">Ceftriaxone</span> <span class="news-indication-tag">gonorrhoea</span>
@@ -91,6 +111,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMisAFBVV95cUx
 <span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5)
+
+---
+
+### [Interpretation notes for the provisional data on diagnoses of syphilis and gonorrhoea in England](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTmxvcjhsTnBuWk01U3hrMkdjNkdUMjJMQUM5T3RVSHRJRmNQQ1BPaDYxUVMxM1luQ3c5WmpINzJ4SkY1OC1fel9XZ3VQZzJWeTd1Z1RFMHhpVHZxOXZ6dnR6UVBiSVQ5NFVHNG1xTDN1NlFwZVRIX19fZWlxSjZkMk0xc1dwOVlZZkZIU0lCaHNKRnluaTZqdDJma00xQTRYZWxIYTZvS1hVREViOE9oS2FpMGFrdXdfRUtLZnRmc05vQlpNUDRaUmJ3dUx0RlFGVXp0T0RFQThVTXk0VFpvT2RMVExaR1owY3JJM2cwRFhyclhYSlIyYjVaSElWeWRLU0JmaWNiaHFwU2V6TWx6WmhhOEFzV3dZMjFMTVc0SDVySGQ5NENONw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTmxvcjhsTnBuWk01U3hrMkdjNkdUMjJMQUM5T3RVSHRJRmNQQ1BPaDYxUVMxM1luQ3c5WmpINzJ4SkY1OC1fel9XZ3VQZzJWeTd1Z1RFMHhpVHZxOXZ6dnR6UVBiSVQ5NFVHNG1xTDN1NlFwZVRIX19fZWlxSjZkMk0xc1dwOVlZZkZIU0lCaHNKRnluaTZqdDJma00xQTRYZWxIYTZvS1hVREViOE9oS2FpMGFrdXdfRUtLZnRmc05vQlpNUDRaUmJ3dUx0RlFGVXp0T0RFQThVTXk0VFpvT2RMVExaR1owY3JJM2cwRFhyclhYSlIyYjVaSElWeWRLU0JmaWNiaHFwU2V6TWx6WmhhOEFzV3dZMjFMTVc0SDVySGQ5NENONw?oc=5)
 
 ---
 

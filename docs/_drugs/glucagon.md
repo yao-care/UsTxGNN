@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "GLUCAGON"
 predicted_indications: ["irritable bowel syndrome"]
-last_modified_at: 2026-11-20
-description: "Glucagon: predicted new indication Irritable bowel syndrome (evidence level L5). In the US: 12 FDA applications (7 active), plus 3 OTC monograph/unapproved NDC listings"
+last_modified_at: 2026-12-23
+description: "Glucagon: predicted new indication Irritable bowel syndrome (evidence level L5). In the US: 13 FDA applications (8 active), plus 3 OTC monograph/unapproved NDC listings"
 ---
 
 # Glucagon
@@ -51,8 +51,8 @@ The TxGNN model predicts it may be useful for **irritable bowel syndrome**, but 
 | Predicted New Indication | Irritable bowel syndrome |
 | TxGNN Prediction Score | 0.9924 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 7 of 12; OTC monograph / unapproved listings: 3) |
-| Number of FDA Applications | 12 (active: 7) |
+| US Market Status | Marketed (active FDA-approved applications: 8 of 13; OTC monograph / unapproved listings: 3) |
+| Number of FDA Applications | 13 (active: 8) |
 | Recommended Decision | Hold |
 
 ---
@@ -101,9 +101,9 @@ This link is indirect. The clinical and literature evidence concerns GLP-1 recep
 | ANDA208086 | GLUCAGON | AMPHASTAR PHARMS INC | Injectable; injection | Valid |
 | ANDA214457 | GLUCAGON | LUPIN | Injectable; injection | Valid |
 | ANDA218813 | GLUCAGON | CIPLA | Injectable; injection | Valid |
-| NDA201849 | GLUCAGON | FRESENIUS KABI USA | Powder; intramuscular, intravenous, subcutaneous | Valid |
+| ANDA218955 | GLUCAGON | NANJING KING FRIEND | Powder; intramuscular, intravenous | Valid |
 
-Showing 5 of 15 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 16 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

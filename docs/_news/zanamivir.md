@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>34 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,13 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
 <li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
-<li>disorder of tyrosine metabolism</li>
+<li class="indication-matched">disorder of tyrosine metabolism<span class="indication-tag">📰 alkaptonuria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [Seasonal flu: Ministry of Health urges vaccination and prevention - Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY0T3NWRGMzeUZNZ3M4bnI2dWhYRDZBcVZ3czA5NlVqaUhQUmNicUVSV3NVcWc0c2VUQlJOcHJKUGl4d1gzWWxLckxxX1JsSVl3VTh0MUJWcklCZ2dhRG5xVWduOEZ1Wnp0ams0Z1VGOUlwTnpXY05QRWRRa1Z4WFFKLTRES2lERHpka0NJZHZHYXZsdmRsTkRtMjlxY041ZTYyclIwMV9vVUHSAbMBQVVfeXFMTXhfUU1teDU5d1pZQ3VYX2cyeW5rN3laWDk4bmxHaXBqblVKYlFkXzU4dU9NTnJzWW0ybzBlUWdxNm9jMWc0Q0UzMU9xenZtYTlyMGw2clBFODBtZ0w5QmZuVlhZZm4yZ1ByTGxWRTRxMGM3bDF6UUZzT2dkcVZ1ZnVzQjRwNmtPdHc5NmFLdHJqVzJoalUtaGUtVDBQcjlJZzNGS2RPYlhOaUlEUU1uVVdjM1U?oc=5)
 
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <span class="news-basis">Link: “seasonal flu” → original (approved) indication</span>
 
 Source: [Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY0T3NWRGMzeUZNZ3M4bnI2dWhYRDZBcVZ3czA5NlVqaUhQUmNicUVSV3NVcWc0c2VUQlJOcHJKUGl4d1gzWWxLckxxX1JsSVl3VTh0MUJWcklCZ2dhRG5xVWduOEZ1Wnp0ams0Z1VGOUlwTnpXY05QRWRRa1Z4WFFKLTRES2lERHpka0NJZHZHYXZsdmRsTkRtMjlxY041ZTYyclIwMV9vVUHSAbMBQVVfeXFMTXhfUU1teDU5d1pZQ3VYX2cyeW5rN3laWDk4bmxHaXBqblVKYlFkXzU4dU9NTnJzWW0ybzBlUWdxNm9jMWc0Q0UzMU9xenZtYTlyMGw2clBFODBtZ0w5QmZuVlhZZm4yZ1ByTGxWRTRxMGM3bDF6UUZzT2dkcVZ1ZnVzQjRwNmtPdHc5NmFLdHJqVzJoalUtaGUtVDBQcjlJZzNGS2RPYlhOaUlEUU1uVVdjM1U?oc=5)
+
+---
+
+### [Less Dark Urine Leaves Suspected Alkaptonuria Unconfirmed](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeElac2tkTWVFSjJocTBOQTM5UzdLdzI0dEtfYXFhbm1xeU8wa3NldVBwMVdXNktQRHdiTnFxWUdmN0ZLYUJ3YUtzdE9Xb0owVVNIR0s2a2s0RXhaUkloTUNkcmNaZVNqUjNNdEtNeG5uRF9uSnZ4a0h1NS15NXI5RktoaVh3V1VwY2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alkaptonuria</span>
+
+<span class="news-basis">Link: “alkaptonuria” → predicted indication “disorder of tyrosine metabolism” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeElac2tkTWVFSjJocTBOQTM5UzdLdzI0dEtfYXFhbm1xeU8wa3NldVBwMVdXNktQRHdiTnFxWUdmN0ZLYUJ3YUtzdE9Xb0owVVNIR0s2a2s0RXhaUkloTUNkcmNaZVNqUjNNdEtNeG5uRF9uSnZ4a0h1NS15NXI5RktoaVh3V1VwY2c?oc=5)
+
+---
+
+### [Respiratory illnesses rise in Mobile County during holidays](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNndiTS1CaEtyckRYWmRua21lRnkxNTBBTFF2V2FOXzNaM3ZQUzhGdlkzdTh6ME9KdXhyRTRmbS1IVWwxdTlwdWRDRFFuSmxHSkRITnNrT0l4SHFXSWRhejZmZ0tHWGdxM21oVmlfV1dZcDl6ZGttWHFucXZScmI0aTBpajFmSmJiM0xGcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNndiTS1CaEtyckRYWmRua21lRnkxNTBBTFF2V2FOXzNaM3ZQUzhGdlkzdTh6ME9KdXhyRTRmbS1IVWwxdTlwdWRDRFFuSmxHSkRITnNrT0l4SHFXSWRhejZmZ0tHWGdxM21oVmlfV1dZcDl6ZGttWHFucXZScmI0aTBpajFmSmJiM0xGcw?oc=5)
 
 ---
 
@@ -86,6 +106,16 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxORzU
 
 ---
 
+### [The sickest flu patients have long been given Tamiflu. Now a randomized trial shows no benefit.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTBzSlNoa1UwYW0teXN4SVp4ekluSTEtMWVLcHM3VVdmMzFyb1JrRFMwWG96X0l5NUE2M3hIUTh5UU9sYjdNRjMzUm8yX0VFX1JBVERoc0JqOVZHOE84aXk2cmV4TTRxaS03SWx2M18xT05HUDRQWmVHb0tDOWJDeUJSQnllV2p0ZDVFYUYxblNyZzIyWVRWMkd1MU1MT1RZaGxGSDYtNVFWMDFQR0lQSDQyOWJ0SFJ2ZENuM05xLXFsUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTBzSlNoa1UwYW0teXN4SVp4ekluSTEtMWVLcHM3VVdmMzFyb1JrRFMwWG96X0l5NUE2M3hIUTh5UU9sYjdNRjMzUm8yX0VFX1JBVERoc0JqOVZHOE84aXk2cmV4TTRxaS03SWx2M18xT05HUDRQWmVHb0tDOWJDeUJSQnllV2p0ZDVFYUYxblNyZzIyWVRWMkd1MU1MT1RZaGxGSDYtNVFWMDFQR0lQSDQyOWJ0SFJ2ZENuM05xLXFsUQ?oc=5)
+
+---
+
 ### [Woman with kidney infection has left flank pain, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHdndmdLX05CSHhPZ1JNUjBTWXZyRXRfS1VQTnJ0QnVZSElicTNGcUFJamZqV1d6VHYyZnN5Vmo1VlRzMVJVME9oNmltTnFNbGxGenk1R1lGVnpsZWd1Uk9KYjA3bTkydWlwbXNyMy1oVTV4MVVwMWZVX1VQZkJpaGlaU0hWWUY4VThwczhKVVcxWEc0ZGdtU0FCTC03bk52X2N3QWtLcTJlcWp3THo0RUNPRlVHRHNEVlJ3U0FCV0U?oc=5)
 
 2026-12-17 <span class="news-indication-tag">kidney infection</span>
@@ -123,6 +153,16 @@ Source: [The BMJ](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Mdl9wT2hWd
 <span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDRndTBCNk1oX01SYnBJc2VKTWFJV1BORnhYSFJ6TWNEUVBJY1VpU1hVaHlHVmlESXpuZ2loRF9aRHZ5OTktSDRVRVRiem1GZGdZcTNVMGE0akVVeVMyN3BEbTFFdW03U2VfbUtBQVFPejBNOE1ZZThucG5ja2wwR055d3hqTGFDdk1weERFeXpteE9lcGRIM3dYTFVwdmpCYUE0ZnV4c0w?oc=5)
+
+---
+
+### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHp2QXJReG9ndDlFcURmQjhjRWxZZDA4elN1Y0t0YXA5Slpkekg2ekpSa1JRTVhEOTRveGRJRFRvOGZsT1RvU0dWMGpmRjJIRmh0bWNrY3NHcWRyWjdGWjdMN0tfWnpObXgzWVhHRU9mNFBNdGFrWUdBUG9ZMjRIQ0hRMHpLWXl6dDlqaXB0bzA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHp2QXJReG9ndDlFcURmQjhjRWxZZDA4elN1Y0t0YXA5Slpkekg2ekpSa1JRTVhEOTRveGRJRFRvOGZsT1RvU0dWMGpmRjJIRmh0bWNrY3NHcWRyWjdGWjdMN0tfWnpObXgzWVhHRU9mNFBNdGFrWUdBUG9ZMjRIQ0hRMHpLWXl6dDlqaXB0bzA?oc=5)
 
 ---
 
@@ -323,56 +363,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2NRMDdXN
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [The Boston Globe](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmx5SHlGWklRbDBFd3VtVkZrTzdveDRmOFdYRnF3RldhMUtXWlJoYXctUl9oMHVwOWxVRFhOMTZKRm9KYm5MUjJ6dlBYdVNVV0hVOFZRdUdVV24weUR6WnU3U1hmNE5MR0ZxRDM2UHJWOTVYMkI0VlBZajNmR002ckdtRW5md0VmQkFJZmdn?oc=5)
-
----
-
-### [The CDC stays quiet on flu as an early season catches many Americans off-guard](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSDVQX2tUa2Z5ZHcwRV8ycmZ1dWMxSWoyZ19fbW9iVnNPNG1XWTdqS0Z4OVZ3Mm9VS01yTW9uZTJMb2h4blBUbGl5aFg0eG9WalV2bGQ5cWNyMGw2UUhpWW4tcFZXRkxaVWRsQUJ3?oc=5)
-
-2026-11-24 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [CNN](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSDVQX2tUa2Z5ZHcwRV8ycmZ1dWMxSWoyZ19fbW9iVnNPNG1XWTdqS0Z4OVZ3Mm9VS01yTW9uZTJMb2h4blBUbGl5aFg0eG9WalV2bGQ5cWNyMGw2UUhpWW4tcFZXRkxaVWRsQUJ3?oc=5)
-
----
-
-### [Bird flu detected among cows at Grant County dairy farm](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXRTRWtsVFROeERUa3ZiUUpFRDZzRUZCZWlWbnNKX3hGMjVIV1FVNHh4cFhTSmc1SktMWVA2NTRONDU1TDNyQTV0MWdZQ2hPYjZJa0ludU1ORURfUFZpVEZnT3FOUXRqZFVoTWRsb0VPQ0dGb3dsRDJ3SGUya0JOV21TQkZMZnpNWjJSakxteUVUdnh5S3JWS2VMX2Vqb1ppMkRmdkVYRllPNWxwbG9MWFlyemoyV3k3dDg5UWxMVGlDbG1Zd09vTm9MamtuRktaN0ktUDJkd1FRZXRfNXhUNg?oc=5)
-
-2026-11-24 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [KREM](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXRTRWtsVFROeERUa3ZiUUpFRDZzRUZCZWlWbnNKX3hGMjVIV1FVNHh4cFhTSmc1SktMWVA2NTRONDU1TDNyQTV0MWdZQ2hPYjZJa0ludU1ORURfUFZpVEZnT3FOUXRqZFVoTWRsb0VPQ0dGb3dsRDJ3SGUya0JOV21TQkZMZnpNWjJSakxteUVUdnh5S3JWS2VMX2Vqb1ppMkRmdkVYRllPNWxwbG9MWFlyemoyV3k3dDg5UWxMVGlDbG1Zd09vTm9MamtuRktaN0ktUDJkd1FRZXRfNXhUNg?oc=5)
-
----
-
-### [Critical incident at Nottingham hospitals over flu and Covid](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFSG4zT1Zlc24wQi1OTktHZEZhY0g0c25XdGVyZjlnU05Famxid0Q0Y21La2h4NzRzdDBYWnltUFZFel9tLVBVNHJVSlBUMDJuUmhDd3VJaDlZSzA?oc=5)
-
-2026-11-23 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFSG4zT1Zlc24wQi1OTktHZEZhY0g0c25XdGVyZjlnU05Famxid0Q0Y21La2h4NzRzdDBYWnltUFZFel9tLVBVNHJVSlBUMDJuUmhDd3VJaDlZSzA?oc=5)
-
----
-
-### [Reported flu cases surge across New York ahead of Thanksgiving](https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzA4Xy0wRG9xMVV3WWRsT29GQVNRM2lnZ3NvWHI1U2Q1blBsbTNTb3ZYTXJPdG1GWmxhVWdGX1ZOZHh4a1VGc2xWeTZpcWEtaGdReTNNS0JjenBrQVNEVkFjTHlLWnFlUzM5bGFNcWpNREZGTWhQbWRRTDhlUmhYVXMtLUQtYXRDY294eEVEaWdmMzg?oc=5)
-
-2026-11-23 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [Gothamist](https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzA4Xy0wRG9xMVV3WWRsT29GQVNRM2lnZ3NvWHI1U2Q1blBsbTNTb3ZYTXJPdG1GWmxhVWdGX1ZOZHh4a1VGc2xWeTZpcWEtaGdReTNNS0JjenBrQVNEVkFjTHlLWnFlUzM5bGFNcWpNREZGTWhQbWRRTDhlUmhYVXMtLUQtYXRDY294eEVEaWdmMzg?oc=5)
-
----
-
-### [Sniffles? Sore throat? Here’s exactly what you should do at the first signs you’re getting sick - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
-
-2026-11-23 <span class="news-indication-tag">sore throat</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
 
 ---
 

@@ -6,7 +6,7 @@ nav_order: 329
 drugbank_id: DB00381
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Amlodipine: predicted new indication Brain stem infarction (evidence level L5). Approved use: Hypertension (also stroke, cerebral infarction, Prinzmetal angina)"
 monitor_inn: "AMLODIPINE"
 predicted_indications: ["brain stem infarction", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
@@ -51,8 +51,8 @@ Amlodipine is a calcium channel blocker originally used to treat hypertension an
 | Predicted New Indication | Brain stem infarction |
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 68 of 116) |
-| Number of FDA Applications | 116 (active: 68) |
+| US Market Status | Marketed (active FDA-approved applications: 67 of 116) |
+| Number of FDA Applications | 116 (active: 67) |
 | Recommended Decision | Hold |
 
 ---
@@ -109,7 +109,7 @@ The five main ones are shown below. Approved indication text was not available f
 | ANDA076719 | AMLODIPINE BESYLATE | MACLEODS PHARMS | Tablet; oral | Valid |
 | ANDA076846 | AMLODIPINE BESYLATE | TEVA | Tablet; oral | Valid |
 | ANDA077073 | AMLODIPINE BESYLATE | CIPLA | Tablet; oral | Valid |
-| ANDA077955 | AMLODIPINE BESYLATE | INVAGEN PHARMS | Tablet; oral | Valid |
+| ANDA077955 | AMLODIPINE BESYLATE | INVAGEN PHARMS | Tablet; oral | Discontinued in Drugs@FDA |
 
 Showing 5 of 116 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 

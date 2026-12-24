@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "CELECOXIB"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "hypermobility of coccyx", "brachyolmia", "rheumatoid nodulosis", "WHIM syndrome"]
-last_modified_at: 2026-11-24
-description: "Celecoxib: predicted new indication acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In the US: 32 FDA applications (22 active)"
+last_modified_at: 2026-12-23
+description: "Celecoxib: predicted new indication acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In the US: 32 FDA applications (21 active)"
 ---
 
 # Celecoxib
@@ -48,8 +48,8 @@ Celecoxib is an oral COX-2 inhibitor of the NSAID class, with locally recorded l
 | Predicted New Indication | acromesomelic dysplasia, Hunter-Thompson type |
 | TxGNN Prediction Score | 0.9988 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 22 of 32) |
-| Number of FDA Applications | 32 (active: 22) |
+| US Market Status | Marketed (active FDA-approved applications: 21 of 32) |
+| Number of FDA Applications | 32 (active: 21) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -95,7 +95,7 @@ Currently no related literature available.
 | ANDA076898 | CELECOXIB | TEVA | Capsule; oral | Valid |
 | ANDA200562 | CELECOXIB | WATSON LABS INC | Capsule; oral | Valid |
 | ANDA202240 | CELECOXIB | LUPIN | Capsule; oral | Valid |
-| ANDA204197 | CELECOXIB | APOTEX | Capsule; oral | Valid |
+| ANDA204197 | CELECOXIB | APOTEX | Capsule; oral | Discontinued in Drugs@FDA |
 | ANDA204519 | CELECOXIB | ALEMBIC | Capsule; oral | Valid |
 
 Showing 5 of 32 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).

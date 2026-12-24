@@ -3,9 +3,9 @@ layout: default
 title: "NMIBC (non-invasive bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 16 articles, 2 related drugs."
+description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 25 articles, 2 related drugs."
 permalink: /news/non-invasive-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # NMIBC (non-invasive bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about NMIBC (non-invasive bladder urothelial carcinoma)?">
-<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,79 @@ This page brings together the latest health news about “NMIBC” and lists the
 </ul>
 </div>
 
-## Related News (16)
+## Related News (25)
+
+### [FDA expands ANKTIVA plus BCG use for adults with BCG-unresponsive NMIBC](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkVIdXNWSzlXVGt0ZjhqTU4yMlJsTXVQUGZST2taQmdHUWpPa0NsSEF1ejJ0eE9EVGVwd01iU3YwZlZKNUp0VXFrRVhlaVMxUnB4TF8zZ3JwS3pFdzl0ZHlmX3ZzMXlpTTBZSzRhYU1MQjg4SEIxWi1aclY4ZHA5ZktkZVVZT01wd1VrVXBpR3lmOWY4QUNzLV9RSmRLUGJIclBKdkx6OHRId090aklNb3R6TVJSQQ?oc=5)
+
+2026-12-23
+
+Source: [WACH.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkVIdXNWSzlXVGt0ZjhqTU4yMlJsTXVQUGZST2taQmdHUWpPa0NsSEF1ejJ0eE9EVGVwd01iU3YwZlZKNUp0VXFrRVhlaVMxUnB4TF8zZ3JwS3pFdzl0ZHlmX3ZzMXlpTTBZSzRhYU1MQjg4SEIxWi1aclY4ZHA5ZktkZVVZT01wd1VrVXBpR3lmOWY4QUNzLV9RSmRLUGJIclBKdkx6OHRId090aklNb3R6TVJSQQ?oc=5)
+
+---
+
+### [Real-world study examines UGN-102 use for low-grade NMIBC - Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjNmcWxLZ0djYjRHZXdCeDlsV1ZqYW9zWjlsUzB2bXd2T0czQmFyQjhKN1BQUGltRW1yT3p5MlFBS3lFMGRXaTZTS3pSTWlBZkpWb0hJTWl4c192bmZiWWZsRE5rd0tKVV94MWpnU2xkOHExMzdGb1RxYXAtbG1zak5fcS1vRkNTNmFJWmdDcGoyZlM4alE?oc=5)
+
+2026-12-23
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjNmcWxLZ0djYjRHZXdCeDlsV1ZqYW9zWjlsUzB2bXd2T0czQmFyQjhKN1BQUGltRW1yT3p5MlFBS3lFMGRXaTZTS3pSTWlBZkpWb0hJTWl4c192bmZiWWZsRE5rd0tKVV94MWpnU2xkOHExMzdGb1RxYXAtbG1zak5fcS1vRkNTNmFJWmdDcGoyZlM4alE?oc=5)
+
+---
+
+### [Defining BCG-Unresponsive Disease in Papillary-Only NMIBC - Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHQ0UDZRYURSeFp4LWxCTjBaYU1KcDRKZHE1Y0dSWFRSaERielVWY0QwaEEwWjM3Z2pYeGxzTmRhQWZ4QkExbWNpOVdHUU1RdnhYakl4a1NpTWdlMlhRdGt5UjhrcE52NjVrRkdDbW82bjFqckFsWUMyLWp3d0x2N0JGOFpVSVpxTXphc2NhTVdMUlpvSGc?oc=5)
+
+2026-12-22
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHQ0UDZRYURSeFp4LWxCTjBaYU1KcDRKZHE1Y0dSWFRSaERielVWY0QwaEEwWjM3Z2pYeGxzTmRhQWZ4QkExbWNpOVdHUU1RdnhYakl4a1NpTWdlMlhRdGt5UjhrcE52NjVrRkdDbW82bjFqckFsWUMyLWp3d0x2N0JGOFpVSVpxTXphc2NhTVdMUlpvSGc?oc=5)
+
+---
+
+### [Bladder Preservation in BCG-Unresponsive, Papillary-Only NMIBC - Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NMSVBIN3BmTUstVkJKejR4bVNELXcwUE1KTV9GR1g1Q2hXaUZYUHhDTjBlZGxqT1lYd2NkVGFOSm5PLXpBYnNlNVVHTkQtSGhVLXRyLXN6VjFaM3k5dUxPdW14SUtsVktldGNQNUYwcmZ3TmxucVVodjc3anJXNXJGZHpvMmNOUEVqNms0a0JySmFqcnZkckhJd0pUQm9N?oc=5)
+
+2026-12-22
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NMSVBIN3BmTUstVkJKejR4bVNELXcwUE1KTV9GR1g1Q2hXaUZYUHhDTjBlZGxqT1lYd2NkVGFOSm5PLXpBYnNlNVVHTkQtSGhVLXRyLXN6VjFaM3k5dUxPdW14SUtsVktldGNQNUYwcmZ3TmxucVVodjc3anJXNXJGZHpvMmNOUEVqNms0a0JySmFqcnZkckhJd0pUQm9N?oc=5)
+
+---
+
+### [Recurrence Risk and Treatment Gaps in Intermediate-Risk NMIBC](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTNUczU4ZFJQejdTNXFCRm45ZllNbHpwQVBWQnZBemdhZkJOcTU5RUZDRXFoZjZrSDlMSHVLb1pmcmllWjFlUmNMdmpONG9nTzVRbkZrOE5uNFYwdVY5Vk9mSVZmNzMzMXQzMFJKZEN1eXZiS0FMdlZwMmpvZHdzNjd6UlN4VFY4NEkzY1RfOTNwd2Fv?oc=5)
+
+2026-12-21
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTNUczU4ZFJQejdTNXFCRm45ZllNbHpwQVBWQnZBemdhZkJOcTU5RUZDRXFoZjZrSDlMSHVLb1pmcmllWjFlUmNMdmpONG9nTzVRbkZrOE5uNFYwdVY5Vk9mSVZmNzMzMXQzMFJKZEN1eXZiS0FMdlZwMmpvZHdzNjd6UlN4VFY4NEkzY1RfOTNwd2Fv?oc=5)
+
+---
+
+### [PIVOT-006 Design and Topline Results in Intermediate-Risk NMIBC - Urology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOc09jSVFCMTFFUTRURFFwLXc2OWRiWUQwamQzcnc2RmQxSlBIeF9tSHlnNjZjeGVteWVaai0wZ0ItZzA1VlJCQ21hOGtRMWxqejhkTFNkNWw4RkVOeUtVOXV1MV9uMnR4dEpMTUpYcDlJaV9tdXhCWmZTaTBEU2dIMUZUMGc5THZmV0tFM1hnVjUwdU55aGk5ZVk2ZHRXZw?oc=5)
+
+2026-12-21
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOc09jSVFCMTFFUTRURFFwLXc2OWRiWUQwamQzcnc2RmQxSlBIeF9tSHlnNjZjeGVteWVaai0wZ0ItZzA1VlJCQ21hOGtRMWxqejhkTFNkNWw4RkVOeUtVOXV1MV9uMnR4dEpMTUpYcDlJaV9tdXhCWmZTaTBEU2dIMUZUMGc5THZmV0tFM1hnVjUwdU55aGk5ZVk2ZHRXZw?oc=5)
+
+---
+
+### [Where Adjuvant Therapy Fits in Intermediate-Risk NMIBC Care - Urology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNczlVdVpuZWNFOC1hQm14OGl2MU1OTFVQVFZmR3cwZEZOQVdSREVIVkxkY0pXbXZJeVJyUXVCN1FyODFiMmZOTHlyMHpTeUFOR1pRT09TMTlsT1k0dlJTWk9BSlRqXzExeml3bXhvRnBmRXg5UnA2cDFPcnNHYi1TZXhKS3FQOUhZQjBUZWQtSmNmd09iS0JCYw?oc=5)
+
+2026-12-21
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNczlVdVpuZWNFOC1hQm14OGl2MU1OTFVQVFZmR3cwZEZOQVdSREVIVkxkY0pXbXZJeVJyUXVCN1FyODFiMmZOTHlyMHpTeUFOR1pRT09TMTlsT1k0dlJTWk9BSlRqXzExeml3bXhvRnBmRXg5UnA2cDFPcnNHYi1TZXhKS3FQOUhZQjBUZWQtSmNmd09iS0JCYw?oc=5)
+
+---
+
+### [Two-Year Disease-Free Survival and Progression in Papillary NMIBC - Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+
+---
+
+### [Comparing Bladder-Sparing Options for BCG-Unresponsive Papillary NMIBC - Urology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnAybVFKTEZ1TGd4YmxMV3BjZHZORlVZMng0bXRoeFkwTkplY2RzVGVwZGlpYlByQ0w1bC1FVmNrdW5ReFA0QVhCMVRuY2JWS21mNUk3eHQ1Q2NhZmMxUWlzS0cwZ1J4SjBNTkJMTy1lU0JwdjBkdmRuV0Fic1RKS3gtbjJXbnpPUEQ3MGpQMGVfa0NTd1JBYm0tcmlaTXVKXzlnWjlOOA?oc=5)
+
+2026-12-18
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnAybVFKTEZ1TGd4YmxMV3BjZHZORlVZMng0bXRoeFkwTkplY2RzVGVwZGlpYlByQ0w1bC1FVmNrdW5ReFA0QVhCMVRuY2JWS21mNUk3eHQ1Q2NhZmMxUWlzS0cwZ1J4SjBNTkJMTy1lU0JwdjBkdmRuV0Fic1RKS3gtbjJXbnpPUEQ3MGpQMGVfa0NTd1JBYm0tcmlaTXVKXzlnWjlOOA?oc=5)
+
+---
 
 ### [Cystectomy-Free Survival, Safety, and Quality of Life in NMIBC - Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVZkUXdLTW9UWHZoVDR6SVhORFdVTGxsUUpxanZ6cF96MUJ5NDBPc1ZXTmZhTFFfMnpreEs4bGIzWFlzNUFPbFoxbXJIZkZXNk5iNUxUdklSUzYtQk9weVNTQy1Cd1JvUU1CeVQzc3QxZmdJVGxyUFZaU0xUNm1Qa3dBd1hjeXBrSzlvY0NBc0V6RHJRQWFlV2hR?oc=5)
 
@@ -41,11 +113,11 @@ Source: [Urology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVZ
 
 ---
 
-### [Two-Year Disease-Free Survival and Progression in Papillary NMIBC - Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+### [Why BCG-Unresponsive Papillary-Only NMIBC Remains a Challenge - Urology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFVKczFNUUlxOXp2Tno5N1RaOWhTbkFLQmlQUVRmYWxjN1JrWkJabUsxdEJTVU1fSFA5Q28zM0V4VWtCWUJWeklOWFN0ZWtldS1jWHNVX3RvRWhnRWtjQW93bTFReS12YTlhQzdvMm5JbFZhcHdocmJBUUc3cDUzc05RQXZZZFNqUG92YnY5N3hDeVZuRHBuc0h1SQ?oc=5)
 
 2026-12-18
 
-Source: [Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVMSm9pdFpxWXBsaUt3Sms0aUtfZWR1NmctOUZPTnZrTnMzSEtGQllZcGxSTmVfTU1NbHBwUDBTNkhMT241SEI1SnV6bzY5M3prOUJpakRheXFGTTdBblhUd21rV1hJYTNUd19uOUo4c0NGX1Rpamdsamt1WXdVY1d5bl82NTB5Z1gzaC1Jd095OFFCaGVDMmQ1Zkl0a29D?oc=5)
+Source: [Urology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFVKczFNUUlxOXp2Tno5N1RaOWhTbkFLQmlQUVRmYWxjN1JrWkJabUsxdEJTVU1fSFA5Q28zM0V4VWtCWUJWeklOWFN0ZWtldS1jWHNVX3RvRWhnRWtjQW93bTFReS12YTlhQzdvMm5JbFZhcHdocmJBUUc3cDUzc05RQXZZZFNqUG92YnY5N3hDeVZuRHBuc0h1SQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
 
@@ -261,16 +261,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSN
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [PR Newswire UK](https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDVYNklMTktub01ickVhSHlET1VxVTFTNDhUNFd1TldLVU1UWEFMdTJKNFBYMVdBMDNhNjk1ZVJaLW1QVldyLU5hYUFhcnd4R3pucGlmV3RWRDhTMkFPVEljdU5Yam12dDRDV2pPczUyOHN0LTBldWk3ZzdJQmQyWldsYV9zSGxrbnp3bGs5VENrU19KMkJEQ3E0R29zWVNUODJjT2QtNlRBSF9iM3pBc3p2amhreWI3TFRGX2VlNFJKZ2gtczVORHBKUUhTM3B4aE9JMTltQkhMSmlIZGluWXF3ZzE4R0R1TkRXRTk5ZFc1eXJoZW9vZGVXUDBfRFh5ZjUzeTk3MzVydVRlanlvbXdPaXJGaEkwdXJKaGdESGZfdw?oc=5)
-
----
-
-### [Sniffles? Sore throat? Here’s exactly what you should do at the first signs you’re getting sick - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
-
-2026-11-23 <span class="news-indication-tag">sore throat</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dTUnFVU1NLMGZ5LWZMVS1mSG1UTDRPdElDTEdaM19MWWRTemJuU3dyY0RlUkttY2wtQjNqZlhHZUFvdHNrSV9STXZpbTdkRURpQmFyV19RcGpwbFg0WkczTFNqdDlZQTBjSE52ejNiZ3pGeFUxRG1FbGJoNVhXc1V2WFJ4TTJNeW91ekxCVkNsZEpMRXpVa2s5R1FyZw?oc=5)
 
 ---
 

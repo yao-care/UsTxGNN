@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofloxacin. 10 predicted indications."
 permalink: /news/ofloxacin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Ofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ofloxacin?">
-<strong>Ofloxacin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Ofloxacin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ofloxacin with the latest he
 <p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Nuwati Toxaway Tea Recall: Possible Salmonella](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoQXN0V3k0ajQyT2FGanU3QUVhQXVfbXhyYXFnNlREc1lxVlRpR1ZGODlXUkFVRmNKWkVERkUtX0tuMG9YZTBvVkROeHV6M0VHVG8yeVYzOEhKc1FQdVpjb1NjdkpWXy1PODYxSm1lSDAwUlV6?oc=5)
 
@@ -121,6 +121,16 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5i
 <span class="news-basis">Link: “salmonella” → original (approved) indication</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnlWSENKVC05Uks3RWtNYVlwT3BLX0Q3WEpuaktYMEhPQ0JyUVFrRXBIRTdrTjdQYWprTzVUX2ktdE5RMjdnMnloN085bHZXd05KbVVxUFM0VndTRm45ZjVfMTV1VTJnNlhLN1JHNXRBN2FsNU1OZ3ktbklaZE12Ty1yQjF5VjJocTF3VTBodkY2Q2hHTG54eUdaNFJ2UEpFMmxDaQ?oc=5)
+
+---
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
 
 ---
 

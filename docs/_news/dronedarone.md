@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Dronedarone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [What happens when you smoke weed on weight-loss drugs](https://news.google.com/rss/articles/CBMingFBVV95cUxNaThwd0toN2hfSllYSlEwUk1ya2pDbG9JNlQ0NlVuSXdzeGZYSkVJLVA5VF93R1U0NGFUOXFpY2hadnBhOUQyYXMwM1JPU2syVmhWeDl5ZXo5RGp6ZElKaTJQRHBBdUpBYkxCLVVVSkJrOHVycG9kRVZHTUJfYnhOTzZvREJXNjZIalBYR2JLblhPM3FwOUE5dVc4YV9Gd9IBsgFBVV95cUxQNkEzZ1pZMUd5N19ReTlDejQyMUR4VFhHS3lud0pNS1JVZW5rOVNlcWhuTW8yNXJUTjk2emZaR2tkaHFfSUJ4VFFvOXNTdWJNWUd2UlVZLWJXVkxnRmRabkN0aW9xVFZ5eW50S1B6al9TSUdlRVd1R2hmU0laOF9WLWw3MnozYmhZajhabDFudXc4emhnSWs0S3R6blhVNUNmd1VXeXNOSldwZ1lZTElWTW1B?oc=5)
+
+2026-12-23 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNaThwd0toN2hfSllYSlEwUk1ya2pDbG9JNlQ0NlVuSXdzeGZYSkVJLVA5VF93R1U0NGFUOXFpY2hadnBhOUQyYXMwM1JPU2syVmhWeDl5ZXo5RGp6ZElKaTJQRHBBdUpBYkxCLVVVSkJrOHVycG9kRVZHTUJfYnhOTzZvREJXNjZIalBYR2JLblhPM3FwOUE5dVc4YV9Gd9IBsgFBVV95cUxQNkEzZ1pZMUd5N19ReTlDejQyMUR4VFhHS3lud0pNS1JVZW5rOVNlcWhuTW8yNXJUTjk2emZaR2tkaHFfSUJ4VFFvOXNTdWJNWUd2UlVZLWJXVkxnRmRabkN0aW9xVFZ5eW50S1B6al9TSUdlRVd1R2hmU0laOF9WLWw3MnozYmhZajhabDFudXc4emhnSWs0S3R6blhVNUNmd1VXeXNOSldwZ1lZTElWTW1B?oc=5)
+
+---
 
 ### [Microglial Myo19 Drives Mitochondrial Fragment Transfer in Stroke Model](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
 
@@ -113,6 +123,16 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVI5TkNndXZJ
 
 ---
 
+### [From Golden Globes Week to New Delhi: Singaporean Stroke Survivor Terence Ang’s Global Showcases and Aphasia Exhibition - Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Knoxville News Sentinel](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTU9WSXRGTDk0QWk1ZC1NQVVuYl9GZXgzQl9GWk9PYnhzR2xqcHpQcE54OUVEbkxaQWRDdXdIb2cwMzdUX1ZLSko1eGMwenA0VXBMdGFaZVhOZ0s3VWg3SmRLV1VDWDI0R1BVUzRnemRadFpDTUIydTI0UzhHNUZnM3lnWDJnU1hQZnFqU1pTV1NrQTBXQl8tR1lwZVpuNlJZSk8wek8wY0ZmN2JWZ0hhT3ljSUV6VTFva3BPQU5YWHJJVkg5SmNBOEJOaWg1Umw2MDktc0lPc1RmMlI4QTRDNVllSHlsbWV1NTRCRWstdEJlbVJNLVNYZnBCYTMzc2M?oc=5) · [PRLog](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaVlGZ0diOGRBX1dNZ1NyejV2R29VSHRoUDRIZzFnZ18xZkdYNGpDMHV0Rks4OWNQUUJmc1laMlRIYmRTWlZYemUwUXZCZW9ESTJkXzEwMTJNTkJYTVotRm50Y3V5QS1MRVc4WFpzODVqQ2JOa1o2VjM0R2tIRGJadlZySG5TZG9HeFhJV1pROHhoZ3RGWnhCWjhPaHJCQTRkZ1hmb1VWWWdUNGd3YWZ0WFFOelVha3FPWTZsTXBHcmFZc0cxTkx6a0dOSEkwRm9QVnhJZHBJV0xzUlpmTDJJd3FwMWNaOGRXYU4xUWFRdGxPdkFnMUdJQVlB?oc=5)
+
+---
+
 ### [Gut Microbes and Three Genes Linked to Stroke Prognosis in Overweight Patients](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVkRaek5vZUZUN1dULXlNd21VZktZUk9BMk1ydURFa0VfRi1nVVZEd1dMNDkzTkptUlg0c0JXeE1IVmR2YXJGSWdlcDRfYkQ4X2VLcXBoQ3cyMjFoa0ZuRHEtd2pkUWRLTEx4ejQ5UDJicXhMZ1dRNjRiVjFjMUtCNEhOMWdkRmpOcjRzVmlnbnFBbGlmSTF1a2tZTEQxNWs4WEtKRUR3?oc=5)
 
 2026-12-21 <span class="news-indication-tag">stroke</span>
@@ -120,16 +140,6 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVI5TkNndXZJ
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVkRaek5vZUZUN1dULXlNd21VZktZUk9BMk1ydURFa0VfRi1nVVZEd1dMNDkzTkptUlg0c0JXeE1IVmR2YXJGSWdlcDRfYkQ4X2VLcXBoQ3cyMjFoa0ZuRHEtd2pkUWRLTEx4ejQ5UDJicXhMZ1dRNjRiVjFjMUtCNEhOMWdkRmpOcjRzVmlnbnFBbGlmSTF1a2tZTEQxNWs4WEtKRUR3?oc=5)
-
----
-
-### [The curious collision of cannabis and weight-loss drugs - The Washington Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNXzFLSGJZRkRGdnJxLWRnQ1ZwY3doTGQ5YUFmNGVsc244OHZYc1NweGdUOWlwNnlhRW1UUVNOaUtwd1BqMFpXdnIxZkF3dndRNDZOOFlfV09QZU1SZUJ2UEo5Ny1FWnlwVVpiQ2Z4TFRWdGp3dzdmWlE1VWFBdkZuVUVZc2p4S1NHaWlmMl9NVms0Sk5JNkFvMVlhMVhoQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNXzFLSGJZRkRGdnJxLWRnQ1ZwY3doTGQ5YUFmNGVsc244OHZYc1NweGdUOWlwNnlhRW1UUVNOaUtwd1BqMFpXdnIxZkF3dndRNDZOOFlfV09QZU1SZUJ2UEo5Ny1FWnlwVVpiQ2Z4TFRWdGp3dzdmWlE1VWFBdkZuVUVZc2p4S1NHaWlmMl9NVms0Sk5JNkFvMVlhMVhoQQ?oc=5)
 
 ---
 
@@ -150,6 +160,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOV
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “ischemic stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mb2hac002RGViOEZON29XLVgzSkR1SGVxR2VXTW45M2hsY21RVGlLZUFUZk8zdjdsN1g5NmUyZThUTnlTWVJGUnB1WlN6bUhkb1phWW5mLU9GcGZCNDVv?oc=5)
+
+---
+
+### [The curious collision of cannabis and weight-loss drugs - The Washington Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNXzFLSGJZRkRGdnJxLWRnQ1ZwY3doTGQ5YUFmNGVsc244OHZYc1NweGdUOWlwNnlhRW1UUVNOaUtwd1BqMFpXdnIxZkF3dndRNDZOOFlfV09QZU1SZUJ2UEo5Ny1FWnlwVVpiQ2Z4TFRWdGp3dzdmWlE1VWFBdkZuVUVZc2p4S1NHaWlmMl9NVms0Sk5JNkFvMVlhMVhoQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNXzFLSGJZRkRGdnJxLWRnQ1ZwY3doTGQ5YUFmNGVsc244OHZYc1NweGdUOWlwNnlhRW1UUVNOaUtwd1BqMFpXdnIxZkF3dndRNDZOOFlfV09QZU1SZUJ2UEo5Ny1FWnlwVVpiQ2Z4TFRWdGp3dzdmWlE1VWFBdkZuVUVZc2p4S1NHaWlmMl9NVms0Sk5JNkFvMVlhMVhoQQ?oc=5)
+
+---
+
+### [Heart surgeon names early leg symptom that your heart is already in trouble - Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Bhaskar English](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
-
----
-
-### [Masahito de Hitachi, uncle of Japan’s emperor, enters with a cerebral infarction](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVV5YmgwNnVJWVJmb1hXTkF0a3V4VEpzeWlDRzVWcTY3YlJGT3ZfU3ZNa3Y4SXV5UzNDNDJFeTlHTC12UW1naXFPajU0cEVPNEI2WmIzWXRISDZNVUZGUDhTeXhvQ2Q3N3dmVXlOaTl0aV81YlZYdzlNVVM4aTFacWNpWXAyZkVpdWJBcFpnWWM0blpJTTIxWExZUUZTUjFYUFY1UnRvQ2xQcFc2cm92NEJ3T1hfbjNsdVJVMVlB0gHDAUFVX3lxTE95bk1vSnhkSkNZZ1I3SEZHR2Y0dkI5LXpRMkROekZkWVpoWU1TakltX0p1eFVTUHNTOHpwRUdQV2RXalJrSmpDNnBzN0NieGplQk85MTVFeC1LWmZPN1RHWWNncmVOZjM3RmpDZEFUYktTYnkzRWZKSm9CUGJxMDMwUE5HWi1wcFE2bDZYNUVUQzBJV1NXdi1RSFhOS0Zxc3JsVW9ENW1oNE9ZdGJCY1F3TUJ2V0lwcjRXY21zaXkxQkZxZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cerebral infarction</span>
-
-<span class="news-basis">Link: “cerebral infarction” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Demócrata](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVV5YmgwNnVJWVJmb1hXTkF0a3V4VEpzeWlDRzVWcTY3YlJGT3ZfU3ZNa3Y4SXV5UzNDNDJFeTlHTC12UW1naXFPajU0cEVPNEI2WmIzWXRISDZNVUZGUDhTeXhvQ2Q3N3dmVXlOaTl0aV81YlZYdzlNVVM4aTFacWNpWXAyZkVpdWJBcFpnWWM0blpJTTIxWExZUUZTUjFYUFY1UnRvQ2xQcFc2cm92NEJ3T1hfbjNsdVJVMVlB0gHDAUFVX3lxTE95bk1vSnhkSkNZZ1I3SEZHR2Y0dkI5LXpRMkROekZkWVpoWU1TakltX0p1eFVTUHNTOHpwRUdQV2RXalJrSmpDNnBzN0NieGplQk85MTVFeC1LWmZPN1RHWWNncmVOZjM3RmpDZEFUYktTYnkzRWZKSm9CUGJxMDMwUE5HWi1wcFE2bDZYNUVUQzBJV1NXdi1RSFhOS0Zxc3JsVW9ENW1oNE9ZdGJCY1F3TUJ2V0lwcjRXY21zaXkxQkZxZw?oc=5)
-
----
-
-### [Prince Hitachi hospitalized with cerebral infarction - The Japan Times](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNlhfd0pYRFN2ajFPRnV6NmRpNHU3WE10ZllBNnB4THpKNUdtdFp2SC1RdHZOMlRiNXFFVGZ2NUd3aG1IYWxQNHVNa3hOWTNqUHpDVEdqVXd2cDctMHJyRmotNDRidExNMjZVZjBENkNrX0JzTWxPTVEwamlfZTNjZE1BZjd4YW1peUkxZzNxbw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cerebral infarction</span>
-
-<span class="news-basis">Link: “cerebral infarction” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [The Japan Times](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNlhfd0pYRFN2ajFPRnV6NmRpNHU3WE10ZllBNnB4THpKNUdtdFp2SC1RdHZOMlRiNXFFVGZ2NUd3aG1IYWxQNHVNa3hOWTNqUHpDVEdqVXd2cDctMHJyRmotNDRidExNMjZVZjBENkNrX0JzTWxPTVEwamlfZTNjZE1BZjd4YW1peUkxZzNxbw?oc=5)
-
----
-
-### [Japan’s Prince Hitachi Hospitalized with Cerebral Infarction - jiji press](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBndUhpd2l3dm5ZSmxNMTZ5bEt3V3Mta1JMWmdXZlo1U1hEaEIwTFdYZE1ycGNWLXc1T1FBakRCTU5wTFY5YmZac0Z6OTVHZXJQZ3poY3o3MXF1dlBUV1E?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cerebral infarction</span>
-
-<span class="news-basis">Link: “cerebral infarction” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [jiji press](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBndUhpd2l3dm5ZSmxNMTZ5bEt3V3Mta1JMWmdXZlo1U1hEaEIwTFdYZE1ycGNWLXc1T1FBakRCTU5wTFY5YmZac0Z6OTVHZXJQZ3poY3o3MXF1dlBUV1E?oc=5)
 
 ---
 

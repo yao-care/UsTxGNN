@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 1215
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-23
 monitor_inn: "Teriparatide"
 predicted_indications: ["duodenal ulcer (disease)", "non-syndromic esophageal malformation", "duodenal obstruction", "duodenogastric reflux", "esophageal disease", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "succinyl-CoA:3-ketoacid CoA transferase deficiency", "amenorrhea (disease)"]
-description: "Teriparatide: predicted new indication Duodenal ulcer (disease) (evidence level L5). In the US: 8 FDA applications (7 active)"
+description: "Teriparatide: predicted new indication Duodenal ulcer (disease) (evidence level L5). In the US: 9 FDA applications (8 active)"
 ---
 
 # Teriparatide
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **duodenal ulcer**, but there a
 | Predicted New Indication | Duodenal ulcer (disease) |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 7 of 8) |
-| Number of FDA Applications | 8 (active: 7) |
+| US Market Status | Marketed (active FDA-approved applications: 8 of 9) |
+| Number of FDA Applications | 9 (active: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -83,10 +83,10 @@ Currently no related literature available.
 | ANDA211097 | TERIPARATIDE | APOTEX | Solution; subcutaneous | Valid |
 | ANDA213641 | TERIPARATIDE | AMPHASTAR PHARMS INC | Solution; subcutaneous | Valid |
 | ANDA214412 | TERIPARATIDE | DR REDDYS | Solution; subcutaneous | Valid |
+| ANDA215844 | TERIPARATIDE | ORBICULAR | Solution; subcutaneous | Valid |
 | NDA021318 | FORTEO | LILLY | Solution; subcutaneous | Valid |
-| NDA211939 | BONSITY | ALVOGEN | Solution; subcutaneous | Valid |
 
-Showing 6 of 8 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 6 of 9 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

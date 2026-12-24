@@ -3,9 +3,9 @@ layout: default
 title: "autoimmune disease (lupus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune disease (lupus). 21 articles, 2 related drugs."
+description: "Health news about autoimmune disease (lupus). 22 articles, 2 related drugs."
 permalink: /news/lupus/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # autoimmune disease (lupus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune disease (lupus)?">
-<strong>autoimmune disease (lupus)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
+<strong>autoimmune disease (lupus)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “autoimmune disease” 
 </ul>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [AstraZeneca lupus drug Saphnelo succeeds in late-stage skin trial - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMingFBVV95cUxOTVdFMXVMelNyNFBfYU0xZlVST1dzY29Qc2NJVVctWmNHRDNmYUZzUGdIYkhabUpwSFVMXzZibHNCd1lWQ2RnaXJBUS1YOTJ3Rk9xV0RnQ09SOG9XMEswRVVMd3M0UklWcFVZcEFRcktyMmU5cWhiTFhIZDlyc1pTNktfU2RiV0I5SFJMay0tWExER2xaZllPSlQ4RzB2UQ?oc=5)
 
@@ -86,6 +86,14 @@ Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMie0FVX3lx
 2026-12-22
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTTEpHNW5EMnMxTGVpTmZDOUhvclNncjhsY2ZCTHpfdUhoVURURzkyMGxUVFJWbTJYbzM5aXMxXzkzVVBVS2NURzhuakc3ejkxZHc3X1dxaFBjWGFUZmxMbTd1cEhlN2RO?oc=5) · [Demokratis.co.id](https://news.google.com/rss/articles/CBMid0FVX3lxTE9QeU8yTElOY09LV1JNS3VQRlJCc190T1pqa0FBek5LNVQ2MV9uLXZLRU5vZUFvN0JmTjY2NHZ6bE5lN1N4eHF2N3RBTmw0MjhuODc3V2ZEdnJwYzZ4Y2dLZURvbVJyTk9UYk42Y0U2aG1SWHB4bFRJ?oc=5)
+
+---
+
+### [Antigen-resolved remodeling of EBV-specific CD8⁺ T cell immunity in people with multiple sclerosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xSDVNSVhoUmpuc0hGYUYwa2NOYTlhczNfRGRENTBGZ3JaX1N1MHo5RjBZcldzSjdDb1VYTzd5Y1ZJTzl3MHl1ZlRHNWc2QnJsTy1kTG9NQ0tZU3hsOUsw?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xSDVNSVhoUmpuc0hGYUYwa2NOYTlhczNfRGRENTBGZ3JaX1N1MHo5RjBZcldzSjdDb1VYTzd5Y1ZJTzl3MHl1ZlRHNWc2QnJsTy1kTG9NQ0tZU3hsOUsw?oc=5)
 
 ---
 

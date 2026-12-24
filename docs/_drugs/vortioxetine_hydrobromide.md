@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB09068
 monitor_inn: "Vortioxetine"
 predicted_indications: ["neurotic disorder", "benign paroxysmal torticollis of infancy"]
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 description: "Vortioxetine Hydrobromide: predicted new indication Neurotic disorder (evidence level L5). In the US: 2 FDA applications (1 active)"
 ---
 
@@ -50,8 +50,8 @@ The TxGNN model predicts it may be effective for **neurotic disorder**, but the 
 | Predicted New Indication | Neurotic disorder |
 | TxGNN Prediction Score | 0.9924 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 1 of 2) |
-| Number of FDA Applications | 2 (active: 1) |
+| US Market Status | Marketed (active FDA-approved applications: 6 of 7) |
+| Number of FDA Applications | 7 (active: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -78,8 +78,13 @@ Currently no related clinical trials registered.
 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
-| NDA204447 | TRINTELLIX | TAKEDA PHARMS USA | Tablet; oral | Valid |
-| ANDA211146 | VORTIOXETINE HYDROBROMIDE | ZYDUS PHARMS | Tablet; oral | Discontinued in Drugs@FDA |
+| ANDA210987 | Vortioxetine | Camber Pharmaceuticals, Inc. | Tablet, film coated; oral | Valid |
+| ANDA211066 | VORTIOXETINE HYDROBROMIDE | ALEMBIC | Tablet; oral | Valid |
+| ANDA211085 | VORTIOXETINE HYDROBROMIDE | CIPLA | Tablet; oral | Valid |
+| ANDA211105 | Vortioxetine | Lupin Pharmaceuticals, Inc. | Tablet; oral | Valid |
+| ANDA211165 | VORTIOXETINE HYDROBROMIDE | MACLEODS PHARMS | Tablet; oral | Valid |
+
+Showing 5 of 7 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

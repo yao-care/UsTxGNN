@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 1089
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "PROGESTERONE"
 predicted_indications: ["breast fibrocystic disease", "benign mammary dysplasia", "renal hypoplasia, bilateral", "renal hypoplasia (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast"]
-description: "Progesterone: predicted new indication Breast fibrocystic disease (evidence level L4). In the US: 27 FDA applications (20 active), plus 45 OTC monograph/unapproved NDC listings"
+description: "Progesterone: predicted new indication Breast fibrocystic disease (evidence level L4). In the US: 28 FDA applications (21 active), plus 45 OTC monograph/unapproved NDC listings"
 ---
 
 # Progesterone
@@ -55,8 +55,8 @@ The TxGNN model predicts it may be useful for **breast fibrocystic disease**, bu
 | Predicted New Indication | Breast fibrocystic disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 20 of 27; OTC monograph / unapproved listings: 45) |
-| Number of FDA Applications | 27 (active: 20) |
+| US Market Status | Marketed (active FDA-approved applications: 21 of 28; OTC monograph / unapproved listings: 45) |
+| Number of FDA Applications | 28 (active: 21) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -104,7 +104,7 @@ Currently no related clinical trials registered.
 | ANDA200900 | PROGESTERONE | BIONPHARMA | Capsule; oral | Valid |
 | ANDA205229 | PROGESTERONE | XIROMED | Capsule; oral | Valid |
 
-Showing 5 of 72 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 73 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

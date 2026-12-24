@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 1304
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Zidovudine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). Approved use: HIV infectious disease, AIDS"
 monitor_inn: "ZIDOVUDINE"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
@@ -51,8 +51,8 @@ The TxGNN model predicts it may be effective for **simian immunodeficiency virus
 | Predicted New Indication | Simian immunodeficiency virus infection |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 14 of 36) |
-| Number of FDA Applications | 36 (active: 14) |
+| US Market Status | Marketed (active FDA-approved applications: 12 of 36) |
+| Number of FDA Applications | 36 (active: 12) |
 | Recommended Decision | Hold |
 
 ---

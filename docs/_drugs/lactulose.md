@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "LACTULOSE"
 predicted_indications: ["acute urate nephropathy", "nephrolithiasis", "obstructive jaundice", "bile duct disease", "biliary tract disease", "hyperphosphatemia (disease)", "exercise-induced malignant hyperthermia", "bile duct neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Lactulose: predicted new indication acute urate nephropathy (evidence level L5). Approved use: Hepatic encephalopathy, hepatic coma…"
 ---
 
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be useful for **obstructive jaundice** (the top-
 | Predicted New Indication | Obstructive jaundice (best-supported; the TxGNN top-ranked prediction is acute urate nephropathy) |
 | TxGNN Prediction Score | 0.9953 (obstructive jaundice); 0.9989 (acute urate nephropathy, no evidence) |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 14 of 38) |
-| Number of FDA Applications | 38 (active: 14) |
+| US Market Status | Marketed (active FDA-approved applications: 15 of 39) |
+| Number of FDA Applications | 39 (active: 15) |
 | Recommended Decision | Hold (the indication is a research question, not ready for development) |
 
 ## Why is This Prediction Reasonable?
@@ -104,7 +104,7 @@ Approved indication text was not available.
 | ANDA074712 | LACTULOSE | APOTEX | For solution; oral | Valid |
 | ANDA075911 | LACTULOSE | PHARMOBEDIENT | Solution; oral | Valid |
 
-Showing 5 of 38 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 39 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

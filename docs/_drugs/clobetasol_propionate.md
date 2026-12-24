@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "CLOBETASOL PROPIONATE"
 predicted_indications: ["vulvar inverted follicular keratosis", "acrodermatitis chronica atrophicans", "exanthem (disease)", "acne keloid", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
-last_modified_at: 2026-11-24
-description: "Clobetasol Propionate: predicted new indication vulvar inverted follicular keratosis (evidence level L5). In the US: 100 FDA applications (57 active)"
+last_modified_at: 2026-12-23
+description: "Clobetasol Propionate: predicted new indication vulvar inverted follicular keratosis (evidence level L5). In the US: 100 FDA applications (58 active)"
 ---
 
 # Clobetasol Propionate
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be relevant for **vulvar inverted follicular ker
 | Predicted New Indication | vulvar inverted follicular keratosis |
 | TxGNN Prediction Score | 0.9946 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 57 of 100) |
-| Number of FDA Applications | 100 (active: 57) |
+| US Market Status | Marketed (active FDA-approved applications: 58 of 100) |
+| Number of FDA Applications | 100 (active: 58) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

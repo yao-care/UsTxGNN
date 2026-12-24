@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hemin. 10 predicted indications."
 permalink: /news/hemin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Hemin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Hemin?">
-<strong>Hemin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Hemin</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Hemin with the latest health
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (25)
+
+### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+---
+
+### [Metagenomi to Host Virtual R&D Day Event Highlighting MGX-001: an Investigational, One-Time Genome Editing Treatment for Hemophilia A Advancing into the Clinic - The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+---
+
+### [Acquired Hemophilia A Pipeline Landscape 2026: Late-Stage Candidates, MOA Trends, and ROA by DelveInsight](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFR0N0FoSjRTNTk2T2oydmhOSmczcXplTnM4cGw1c1FQaERNRGtVRjFVaS14NlZzT3UxZHJJbVRoTl9ydnBUSHJMWTZNaUpOcW56YVU0QzRlSjkxZmVQdW5weWxvSklreEdLV0R1VlAzRXU5QVFRaWN0Q0xtNkdYUDhoU0k5OGxySHJnOFhVRktOWkZYVmVR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFR0N0FoSjRTNTk2T2oydmhOSmczcXplTnM4cGw1c1FQaERNRGtVRjFVaS14NlZzT3UxZHJJbVRoTl9ydnBUSHJMWTZNaUpOcW56YVU0QzRlSjkxZmVQdW5weWxvSklreEdLV0R1VlAzRXU5QVFRaWN0Q0xtNkdYUDhoU0k5OGxySHJnOFhVRktOWkZYVmVR?oc=5)
+
+---
+
+### [Hemophilia A genetic testing may help assess bleeding risk in females - Hemophilia News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeURTM3lkOHNPUVdDQURCeXdtNGxVMnNWTEk2NWt2MVJRcUJrNWZPY0txUVJJc1JSOGQ2MFhQSjUyTHI3VjRLVTdVXzdfVUNQN0RqeVFzV0JxakVubkNTT3Vjc1E2RXF4UzQwQmxKQWh6Y0RYS2xScHp4N0xjV0l6YlBmVFdldGlNV1c3dlpTelcwX1RWUXR0WEZvTXFKaVU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxPeURTM3lkOHNPUVdDQURCeXdtNGxVMnNWTEk2NWt2MVJRcUJrNWZPY0txUVJJc1JSOGQ2MFhQSjUyTHI3VjRLVTdVXzdfVUNQN0RqeVFzV0JxakVubkNTT3Vjc1E2RXF4UzQwQmxKQWh6Y0RYS2xScHp4N0xjV0l6YlBmVFdldGlNV1c3dlpTelcwX1RWUXR0WEZvTXFKaVU?oc=5)
+
+---
+
+### [Hemophilia Society–Durgapur Chapter Hosts Annual Picnic at Maithon Dam, Bringing Joy and Togetherness to Families - IBG News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlZ3aFR2Qk85UmxwaF90akVSQXBZZEprd0NvbGpZOExoa0NMWnFXeWMtLXpZamRRMXpoMWFDMXN3cGpOUndkZEEydUNpTzJkRkRKdHBHNDhwVlYzTHVMcVE3clEyRGxUc0trZ1dHNnA1aGdsekwzbTI3MkJESE1VU1Y2WktIWlhqN0swakhkd0UzY2pKbkp6bWtpcVNIUVE0OGZrbkFrbG0td1ZwWktPZk55dFZ4QmpZMHU5S2hTSXhBUVdPUlBLS2ZJSDdteGQwazFGVnAyNVFkb0xl?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [IBG News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlZ3aFR2Qk85UmxwaF90akVSQXBZZEprd0NvbGpZOExoa0NMWnFXeWMtLXpZamRRMXpoMWFDMXN3cGpOUndkZEEydUNpTzJkRkRKdHBHNDhwVlYzTHVMcVE3clEyRGxUc0trZ1dHNnA1aGdsekwzbTI3MkJESE1VU1Y2WktIWlhqN0swakhkd0UzY2pKbkp6bWtpcVNIUVE0OGZrbkFrbG0td1ZwWktPZk55dFZ4QmpZMHU5S2hTSXhBUVdPUlBLS2ZJSDdteGQwazFGVnAyNVFkb0xl?oc=5)
+
+---
 
 ### [Two Hemophilia Cases Yield Different F8 and F9 Variant Classifications](https://news.google.com/rss/articles/CBMimwFBVV95cUxQME5OdDF0dHdVZU15c3ZjZGd0TVF2ZWVrYllxU0Z0eVBaeTNISzFOZW9pdEduZjctYjB0Q0JRX1JEeEF2aXdPN1dRS3lsLW1FeXNFcklZeWJORlBIQldDNGNublY2bzBpOE9JRWxrWUlYcGV0V24xdllhUEVBNVM2cnZZd2ZOLVdqUWplaVNSdk00QTQ2aVJwdVpnZw?oc=5)
 
@@ -51,16 +101,6 @@ This page combines the AI-predicted indications for Hemin with the latest health
 <span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQME5OdDF0dHdVZU15c3ZjZGd0TVF2ZWVrYllxU0Z0eVBaeTNISzFOZW9pdEduZjctYjB0Q0JRX1JEeEF2aXdPN1dRS3lsLW1FeXNFcklZeWJORlBIQldDNGNublY2bzBpOE9JRWxrWUlYcGV0V24xdllhUEVBNVM2cnZZd2ZOLVdqUWplaVNSdk00QTQ2aVJwdVpnZw?oc=5)
-
----
-
-### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hemophilia</span>
-
-<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
-
-Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
 
 ---
 

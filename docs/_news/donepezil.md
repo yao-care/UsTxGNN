@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Donepezil News
@@ -41,6 +41,56 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 </div>
 
 ## Related News (50)
+
+### [Stanford scientists discover a surprising way to reverse memory loss through the gut - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB6UEpybkw2SW5GdzRVSHY3RE11VEU1WnZDZjA0Qkw3RTkwazdsNm5MSUEtS0x4VVE0VkR1RXJ2UFg1OXJEelluejZtN3pMNWc4aUUta0t0VkE0VHNTN0lRTDdTcXVselBUMUJpMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">memory loss</span>
+
+<span class="news-basis">Link: “memory loss” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB6UEpybkw2SW5GdzRVSHY3RE11VEU1WnZDZjA0Qkw3RTkwazdsNm5MSUEtS0x4VVE0VkR1RXJ2UFg1OXJEelluejZtN3pMNWc4aUUta0t0VkE0VHNTN0lRTDdTcXVselBUMUJpMA?oc=5)
+
+---
+
+### [Northern Michigan parents blindsided by 8-year-old daughter's dementia - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+---
+
+### [Alzheimer’s Shot Shows Promising Results in First Human Trial](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbldkaWxfa3NZOXRXX1pmX2QwR3RtRWJWRmgtYUFQcGNWalZIY3VJNm5pclEyX3psWEpsZmptd2Z5bjR4YzBOSmNLaUd5UDNlVnN5REJSUDlPQW9CVVM2ZTUteTJFZlN4X3pfZW5ZeWpmYXJLUEFRWk1YN3lvMVJqYVhpZTEyQXM5VG84NWlaRzBQX1NlOEIxcGhB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbldkaWxfa3NZOXRXX1pmX2QwR3RtRWJWRmgtYUFQcGNWalZIY3VJNm5pclEyX3psWEpsZmptd2Z5bjR4YzBOSmNLaUd5UDNlVnN5REJSUDlPQW9CVVM2ZTUteTJFZlN4X3pfZW5ZeWpmYXJLUEFRWk1YN3lvMVJqYVhpZTEyQXM5VG84NWlaRzBQX1NlOEIxcGhB?oc=5)
+
+---
+
+### [New Research Says These Three Factors Are Linked to Significantly Higher Risk of Dementia](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswaGtCY1JWTDJVUE1DaWRxY0hjRnU0aEJtMG9fc0hqWmM1V1ZvSGdCeFUxODhKRzJNWEdjbVlqQmJIVHN4MWdPcWRsUWRnUVNfQjBsZ1BjdWtzWVRSeHcwV1hOY1F2ODRQWU5iR0xDa2JPZ2JBYktPTDVNeERZM2o?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswaGtCY1JWTDJVUE1DaWRxY0hjRnU0aEJtMG9fc0hqWmM1V1ZvSGdCeFUxODhKRzJNWEdjbVlqQmJIVHN4MWdPcWRsUWRnUVNfQjBsZ1BjdWtzWVRSeHcwV1hOY1F2ODRQWU5iR0xDa2JPZ2JBYktPTDVNeERZM2o?oc=5)
+
+---
+
+### [Metro Atlanta father fights for 5-year-old son diagnosed with rare "childhood Alzheimer's" disorder - CBS News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2RvUWxjZjMzS2pIblczNWRIb25ua2RzTXN3c3VBaHowc1F2UHNHV3g3d1NyV1BRQU00VEswbm0wZmx5UjBUcExrS25QbXE3Z3dEbWQ3dlQ3a2tpZjJEWUZxSElfX1RqVTBoSWpZc253ZjdMRDZrNURUcWV0VXVyUk1ZcTRCY3ZsNFVITHZpZjF5dHhBT24zek5kT1p1N3JGYmxIRmk3Umd1cUViVTNyRXU4TXV0aVN4RzlIX08xSEx5eGlWTlhnYWR3d1lPZGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2RvUWxjZjMzS2pIblczNWRIb25ua2RzTXN3c3VBaHowc1F2UHNHV3g3d1NyV1BRQU00VEswbm0wZmx5UjBUcExrS25QbXE3Z3dEbWQ3dlQ3a2tpZjJEWUZxSElfX1RqVTBoSWpZc253ZjdMRDZrNURUcWV0VXVyUk1ZcTRCY3ZsNFVITHZpZjF5dHhBT24zek5kT1p1N3JGYmxIRmk3Umd1cUViVTNyRXU4TXV0aVN4RzlIX08xSEx5eGlWTlhnYWR3d1lPZGc?oc=5)
+
+---
 
 ### [Opinion | People hurled ‘dementia’ at my father. Now other presidents face the word. - The Washington Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFROS1l6WktfS1lKQnR6UjV0ckh4aGhTcW8wYS1TdFpHY0ZQUnpsTHVqYnBJTzRTdTQyNmo5MElESnJ5N3hBZjdNQnpJZGZQcnAzcGs1czdHM2JhUXJfS1pYazRsakZOa2k5Y2NlS2dOaEx6QVFaSl91cnF4ZkNyaENfZmxDYUtySlF1MW9GVmFzdTlCclh5b3hfVnREb3M?oc=5)
 
@@ -109,16 +159,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd2
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjNFOVFJWjNmdVV5SDN1RzlMZWN1LWhKNng3VGdyVVIzaHM4RzZ0dFVIUnhPckJORzNBVGxiMlE5bXRaOUtHdzlrVUxhNGt6N2tFNVRBcllzZmFHRFBkQjRhUzItdlpGZURZR2dMTk5yMHh2bzl6TDlmSWtBdjNoZzYxX1k0TWJCOGY0MUEzYmlLbjV5d2pfODdn?oc=5)
-
----
-
-### [These 3 common sleep habits may be quietly aging your brain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQeVZmU0FWMDIwOTNyd0U4Ry0zRFBtS0tERGZOMnQwam5zT2ZMTV9qaVFGc0t3TUtiSHBldHVCTEE2b3BSV2pYLVl1WC11RUFKRlFiQ0dydG5JUHp0cWJVSXRBdVYtbHFBcTliLUc5dw?oc=5)
 
 ---
 
@@ -499,46 +539,6 @@ Source: [Newser](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdvOGVHcVp3Qjg3MVRxcURPUkY1aC1SUm9zemQ5ZGpIc3RVMXh0UmtKamdlNkVFNjBYYmpINjJlWGFKbnU3cDRrckdaV3N2YnFZV3Z4MFNyNjNfT2xvQ3VqMEpEQVdFTmVnV3FZdll0am9JRlBnOUg4c2lIXzU5WFRSSV9yeVBUUzF3SjNJeDE2MXhBWmJLUEUzS2xxcTQ0SDZZaDlHdGJlZUx1dHlPY21EQlU?oc=5)
-
----
-
-### [Short bursts of activity linked to lower risk of dementia: Study - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0IzT0pOZWhuQk4tb0lRS0M4Q3MxbnYxWXFWbGdHQjlicFRjRDBhdmNXRW1JRHJJbjA2RTNSY1R4cC1xUDlnRF9ocmFqckhIVDBpVG5tdFFQLThYSGRYRTd1bkRmZTNGN1pkdV9PbGMycVdCVkdKSTQ5RXRsYlBlLUUzc251WmFLWTVGT2RSM3lrWWE1RWNOckRvc21lOU9jUVZBQzJhckotZ9IBrwFBVV95cUxPbUpWY09jZUVBNGItVTk5OHhnTExyRGJIZjBZcGxRT1plMU9wVUY5SVFaWGZnSWRYZHhRTEFONlJtVU42RGU5bDJ1MDNQTlpUTThBbGtzTE9Cc2JFNHV2R1cwQTNkSVFFTkJVVmtGWXYyLVpFMkhIbFB2SHFoSXJkMTdUWWlrQnItN2pydWstakRWRW05dVhqdVFqa3RtdEJYbHRoOTJyTkFlbU04T2lj?oc=5)
-
-2026-12-09 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0IzT0pOZWhuQk4tb0lRS0M4Q3MxbnYxWXFWbGdHQjlicFRjRDBhdmNXRW1JRHJJbjA2RTNSY1R4cC1xUDlnRF9ocmFqckhIVDBpVG5tdFFQLThYSGRYRTd1bkRmZTNGN1pkdV9PbGMycVdCVkdKSTQ5RXRsYlBlLUUzc251WmFLWTVGT2RSM3lrWWE1RWNOckRvc21lOU9jUVZBQzJhckotZ9IBrwFBVV95cUxPbUpWY09jZUVBNGItVTk5OHhnTExyRGJIZjBZcGxRT1plMU9wVUY5SVFaWGZnSWRYZHhRTEFONlJtVU42RGU5bDJ1MDNQTlpUTThBbGtzTE9Cc2JFNHV2R1cwQTNkSVFFTkJVVmtGWXYyLVpFMkhIbFB2SHFoSXJkMTdUWWlrQnItN2pydWstakRWRW05dVhqdVFqa3RtdEJYbHRoOTJyTkFlbU04T2lj?oc=5)
-
----
-
-### [Man facing triple Alzheimer’s risk practices 5 key steps to protect brain - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjllYlMxT3FjanBfWmhJdWtTa2FCUkVPUkt5bGpRSDhBTklFRm5LM2hoOFhJVGM5cDJodlN0MERvakU5ZXJNZU9XV1RWb1k2Q0o0a0FNdVRHM1p5TjRQZFpFU2M5NldDbjNVTEl1eHl3Y3l6S3pSSXdVUU4zQ1JYU3J2RGJaNEJoSWlmal9rUU5DM0J3TmtpbDI3WXo1dTZkNXfSAacBQVVfeXFMTTdwcHlSTkJIbHZhUWlFenRKTmZXenV5VXNrVnJIX3h0RllyQUpDdGt1djdiSk4xVENkdmpjdEZCalJfTE5JM2hOMkh6a2dSS2h0TzY1cFJaMF9DZVAwclZvMnRncGlLcDZHR2ZBRUVDU0lhX1hrVnNMVFk2eHExTHpSV3N2TzJXTXBiMnl1a0J1Z1cyOXNMbXg2ZkRUYldRMTVlN2RCQXM?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjllYlMxT3FjanBfWmhJdWtTa2FCUkVPUkt5bGpRSDhBTklFRm5LM2hoOFhJVGM5cDJodlN0MERvakU5ZXJNZU9XV1RWb1k2Q0o0a0FNdVRHM1p5TjRQZFpFU2M5NldDbjNVTEl1eHl3Y3l6S3pSSXdVUU4zQ1JYU3J2RGJaNEJoSWlmal9rUU5DM0J3TmtpbDI3WXo1dTZkNXfSAacBQVVfeXFMTTdwcHlSTkJIbHZhUWlFenRKTmZXenV5VXNrVnJIX3h0RllyQUpDdGt1djdiSk4xVENkdmpjdEZCalJfTE5JM2hOMkh6a2dSS2h0TzY1cFJaMF9DZVAwclZvMnRncGlLcDZHR2ZBRUVDU0lhX1hrVnNMVFk2eHExTHpSV3N2TzJXTXBiMnl1a0J1Z1cyOXNMbXg2ZkRUYldRMTVlN2RCQXM?oc=5)
-
----
-
-### [Herpes May Strain Brain Cells In Ways Tied To Dementia](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QcUZoeUVGRTRNOWhIWWhXTG5KS1o0QjQwM0JWLWY3bUZoeFRGMl9LV1pNNWRHVHhGX3lOS0RKbWd1RUppV2lTOHNrbEJPN0RQeVF5QjNfai11OE0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [StudyFinds](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QcUZoeUVGRTRNOWhIWWhXTG5KS1o0QjQwM0JWLWY3bUZoeFRGMl9LV1pNNWRHVHhGX3lOS0RKbWd1RUppV2lTOHNrbEJPN0RQeVF5QjNfai11OE0?oc=5)
-
----
-
-### [Five minutes of vigorous activity a day linked to 50% lower risk of dementia - The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngyV0ozWExtZ2UyMlZyVGNBNkRUTVFNd3VKNnBBOTR5Yi1ab3k4MWE3TXpvblpuaWh6SlE3NWNYdVk2UXMyTEpidGRnYnlLLU40eHMzbDlodXlKR19YbU8yblAzVHc0MVNNV3Rhdi1XLV84TUxUT1Vqdl9nX1RBZmN1STBTdDhDNVlBYkMyLXljeTdycUdxU3FR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngyV0ozWExtZ2UyMlZyVGNBNkRUTVFNd3VKNnBBOTR5Yi1ab3k4MWE3TXpvblpuaWh6SlE3NWNYdVk2UXMyTEpidGRnYnlLLU40eHMzbDlodXlKR19YbU8yblAzVHc0MVNNV3Rhdi1XLV84TUxUT1Vqdl9nX1RBZmN1STBTdDhDNVlBYkMyLXljeTdycUdxU3FR?oc=5)
 
 ---
 

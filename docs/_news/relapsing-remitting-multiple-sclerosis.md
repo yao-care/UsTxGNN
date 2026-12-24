@@ -3,9 +3,9 @@ layout: default
 title: "RRMS (relapsing-remitting multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 5 articles, 6 related drugs."
+description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 6 articles, 6 related drugs."
 permalink: /news/relapsing-remitting-multiple-sclerosis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # RRMS (relapsing-remitting multiple sclerosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about RRMS (relapsing-remitting multiple sclerosis)?">
-<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>5 news articles</strong> and 6 related drugs.
+<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “RRMS” and lists the 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
+
+2026-12-23
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
+
+---
 
 ### [Disability Worsening Persists With Rituximab in RRMS](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkRhRkp6RE5fY0VfdGZvZVpJanpMazMzYVRYRnNlS2NiXzdxWm5kMWZ3SnppSzlPSVZTTDRXVWNWZzNWdTB6SG54ZVdEN2liaVZQS013ell0ekJLTS1lVXhWLXp5UUVZV0pVNFhkYkl6Q0FhZVNjS0w1QnBHYnBtemc4MThIZUxFVm8xOUtNeDREdDRPX2hfMHhNaEMzdlRpc2wxWC0yQW9Vd2kw?oc=5)
 

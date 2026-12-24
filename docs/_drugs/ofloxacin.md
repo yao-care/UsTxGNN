@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 984
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Ofloxacin: predicted new indication Hyperamylasemia (evidence level L5). Approved use: Bacterial infections (typhoid fever, salmonellosis…"
 monitor_inn: "OFLOXACIN"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder", "punctate epithelial keratoconjunctivitis"]
@@ -52,8 +52,8 @@ The prediction rests on the model alone. The only predicted indication with mean
 | Predicted New Indication | Hyperamylasemia (top-ranked prediction) |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 21 of 34) |
-| Number of FDA Applications | 34 (active: 21) |
+| US Market Status | Marketed (active FDA-approved applications: 22 of 35) |
+| Number of FDA Applications | 35 (active: 22) |
 | Recommended Decision | Hold |
 
 ---
@@ -114,7 +114,7 @@ The drug has been marketed in the US (current status: see the Quick Overview and
 | ANDA076407 | OFLOXACIN | SENTISS | Solution/drops; ophthalmic | Valid |
 | ANDA076513 | OFLOXACIN | APOTEX INC | Solution/drops; ophthalmic | Valid |
 
-Showing 5 of 34 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 35 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

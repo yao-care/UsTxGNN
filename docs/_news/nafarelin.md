@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nafarelin. 9 predicted indications."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Nafarelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Nafarelin?">
-<strong>Nafarelin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Nafarelin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [86-year-old woman with prolapsed uterus at Schubert St, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU1oV2JFRjZDSVVvNWc4LUR5clJYSFVxMWNXbFRMbUJ4bjl2TVhaSWZ2bm41bE1WNndKcUFGNTB4bndqVXVjbXdPb2J6ZnpXUWEtLTE4ckt1RlJxV2Y5NWxsZjUwMFRSNlRRTkZHOUxaNUNvRUlXQTFIa0s1NHAwUGFCS005OFJXMHR3OTJvXzVLMnVLTnZmSTE2bEMtSGpRWFZrdTdhUVhUdHZfelZmcV8xZjQ5MmQtVmpuOVhzM0ktTFU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">prolapsed uterus</span>
+
+<span class="news-basis">Link: “prolapsed uterus” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU1oV2JFRjZDSVVvNWc4LUR5clJYSFVxMWNXbFRMbUJ4bjl2TVhaSWZ2bm41bE1WNndKcUFGNTB4bndqVXVjbXdPb2J6ZnpXUWEtLTE4ckt1RlJxV2Y5NWxsZjUwMFRSNlRRTkZHOUxaNUNvRUlXQTFIa0s1NHAwUGFCS005OFJXMHR3OTJvXzVLMnVLTnZmSTE2bEMtSGpRWFZrdTdhUVhUdHZfelZmcV8xZjQ5MmQtVmpuOVhzM0ktTFU0?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNMUFmdEdoWURScS1OMGhpSVZhNmZNQ29JN2xSYnUxZm9vbzAwbFRqV29zNnVjaFJERjVNaXdMVTJoWExZc2dqcVpUUktEX3lhdGJEWnJlVDFfaGxXdXdESy1uZjV2MXpGaDhGT08xZTM0ZGtOaGV3VEdCMkZIbXRlSld2Z0JISnNqLUVUNHpHRlJvVXdKTXRmUnJwRnUyUXZQeUp0d2F5a0Y0Wm83SnpfX1ZmZk9LUll3cW5zMHVxWFdrN0ZR?oc=5)
+
+---
 
 ### [Mastering laparoscopic surgical techniques for treating pelvic organ prolapse.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
 

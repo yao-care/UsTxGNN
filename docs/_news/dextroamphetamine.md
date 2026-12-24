@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dextroamphetamine. 7 predicted indications."
 permalink: /news/dextroamphetamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Dextroamphetamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dextroamphetamine?">
-<strong>Dextroamphetamine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Dextroamphetamine</strong> currently has <strong>28 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,87 @@ This page combines the AI-predicted indications for Dextroamphetamine with the l
 <p><a href="{{ '/drugs/dextroamphetamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (28)
+
+### [Hotel manager ordered chimney pots be covered with plastic bags; then a guest’s room was filled with poisonous gas: ‘selfish actions to save money’](https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1pZN3BvUDNfOXhiVUdXZE5oaHhIUlNoa0tlREFrcFFNTk1sSnl6dTk5TGtkUWtKUFFKVGJUXzVvRkhEdmF0QTI3MEtldlZFZXNvU09pY2M1X01vbDl1SVEzTEwzQzBFbDVuUVJKVUJqejNmODJqbzdjcjVBX1dPMkE4cUpTaW5Vc2dmTUd3WDZEQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1pZN3BvUDNfOXhiVUdXZE5oaHhIUlNoa0tlREFrcFFNTk1sSnl6dTk5TGtkUWtKUFFKVGJUXzVvRkhEdmF0QTI3MEtldlZFZXNvU09pY2M1X01vbDl1SVEzTEwzQzBFbDVuUVJKVUJqejNmODJqbzdjcjVBX1dPMkE4cUpTaW5Vc2dmTUd3WDZEQQ?oc=5)
+
+---
+
+### [First £5 million of wider Greater Manchester High Streets Fund pots now available to local businesses - I Love Manchester](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlFSNUlMRzFSYUN1MC1GdWctcmxmRnlsY0hlYUJvdHA0MmRlelpBRUx4VlVQNkI4UGxhNlMwUDhLSDUxSGlhOVZST1dvUzEzZkNmWTJfaWYxcGV4Z3BnZEpvWlVDYUZURFBHQjhqZ3pqaFRUVmhhYUNSZ1pja0ZuVFp6OE9KNkhiWTZOa1h4amI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [I Love Manchester](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlFSNUlMRzFSYUN1MC1GdWctcmxmRnlsY0hlYUJvdHA0MmRlelpBRUx4VlVQNkI4UGxhNlMwUDhLSDUxSGlhOVZST1dvUzEzZkNmWTJfaWYxcGV4Z3BnZEpvWlVDYUZURFBHQjhqZ3pqaFRUVmhhYUNSZ1pja0ZuVFp6OE9KNkhiWTZOa1h4amI?oc=5)
+
+---
+
+### [Stars' Joel Kiviranta: Pots goal Tuesday - CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3dWl1SXFXZFJtZkJCNm00Xzl0YUxyazVRVVk5VGxLNXdPcjNuTEo3NklNdnhQZzl3MUZNSGhXT090c1lDcHppLU9ZVnVJa2JSdDNPM3hkWE9DOXZBZk5haVdxUmRXYzhZVU16TVJVOE93aE5Fc2wwaXJVR0k2VmhmOUVRZVVySG5ubzl3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3dWl1SXFXZFJtZkJCNm00Xzl0YUxyazVRVVk5VGxLNXdPcjNuTEo3NklNdnhQZzl3MUZNSGhXT090c1lDcHppLU9ZVnVJa2JSdDNPM3hkWE9DOXZBZk5haVdxUmRXYzhZVU16TVJVOE93aE5Fc2wwaXJVR0k2VmhmOUVRZVVySG5ubzl3?oc=5)
+
+---
+
+### [Joel Kiviranta News: Pots goal Tuesday](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZwSjg5WEQyWF90ZzZweTBLQTV3T0N3RFM3YkJ0TzVCUHFsWEZ4bzZFYzAxblRDcEUtLWdXQkF0VTd4V3lKODVkeENDM3VadmhkQmJDNmszelhuN1FPbEFaaURfUlZaVUk0RXBDX2Z3WFY4dFJ3T2lnVnBQMzJyUEFKcGtJUDN3SlZNV18tYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZwSjg5WEQyWF90ZzZweTBLQTV3T0N3RFM3YkJ0TzVCUHFsWEZ4bzZFYzAxblRDcEUtLWdXQkF0VTd4V3lKODVkeENDM3VadmhkQmJDNmszelhuN1FPbEFaaURfUlZaVUk0RXBDX2Z3WFY4dFJ3T2lnVnBQMzJyUEFKcGtJUDN3SlZNV18tYw?oc=5)
+
+---
+
+### [Virginia watermen urged to report missing crab pots, potential for their return - WBOC TV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcHhOMWN6QkdLZzZwczJFdGU4WWlfX2lGZkhtSklPSm00emd5VVBxd0hwNGZKZm5QeDd5dEZPR2Q4VzVWT0ZNbFRXeWxnZlcyTUZ3dk1ZMFpWdEVzNEJDWTlUTGVBMVA3djJPY01yRV9jZ3NrNV9MM19FbjdaSlRlSlJieGFTQk1tY01jTC1iWUpCdzducm5iZFVESkxaeU5QbnRDQ1NsWHA5akw5MkZfZlZ5cGNyMXZOMmxfNkZMLURDdmJUMnVDaWVyRzBYS3dHREstSkpJTS1aSEtYUEtwdFZmVmJ2TFZuZkE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [WBOC TV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcHhOMWN6QkdLZzZwczJFdGU4WWlfX2lGZkhtSklPSm00emd5VVBxd0hwNGZKZm5QeDd5dEZPR2Q4VzVWT0ZNbFRXeWxnZlcyTUZ3dk1ZMFpWdEVzNEJDWTlUTGVBMVA3djJPY01yRV9jZ3NrNV9MM19FbjdaSlRlSlJieGFTQk1tY01jTC1iWUpCdzducm5iZFVESkxaeU5QbnRDQ1NsWHA5akw5MkZfZlZ5cGNyMXZOMmxfNkZMLURDdmJUMnVDaWVyRzBYS3dHREstSkpJTS1aSEtYUEtwdFZmVmJ2TFZuZkE?oc=5)
+
+---
+
+### [Christmas Cracker – Three Hot Pots I Want to Take On – Market Form](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4Uk8wcVJsR1FBV3R4V2stcXBvVWxrZTVCbC1WWlhENmxnYjJkaU1pRFIwQV9HUVZUc2RZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4Uk8wcVJsR1FBV3R4V2stcXBvVWxrZTVCbC1WWlhENmxnYjJkaU1pRFIwQV9HUVZUc2RZ?oc=5)
+
+---
+
+### [Missing Silver Pots Of Chittoor Sreekrishna Swami Temple Under State Board A Matter Of Grave Concern:...](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01OUzVxS3pZeHg3TURmMlliTEJLTVJBemEtWjVRUTM3aVRYclpRRUhNRG1xUlcwUTNyS2pUeEdRMXZxVkx3VFdRYmtnS2ZwVDYtS01GUFpKakZTdlR2X09ZbkFhUjl0U2dpZ3o2M0dhSXE0VUhjLU9OY1lySWU5NzVFbDB6TlhfREx5ak1VbDFLMTRlNFdVNGx2eGt6el9YRVNpTnNrY9IBrAFBVV95cUxPaTVKUmpyaElJWmdpRU9Wamx2VExQMExQQm91cFZDMDRPeVZ0cDdwRTBoeFlXTUpVTzQzMkF6d3NlTEdHZEZNYmJMbTRvd2Y0VWJMN3RfMFpPWmlrbHlMQkZfYXU0NWEyWjNOQ3hnaWF5dUhoOUFjLWZxdUE2VWNLbnN0YzU0Y0FVcDQ5MHNZSXlncHUtNXVfTXpMZEYzdU1yLWp6dm5CdFpseTNP?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Silver</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Verdictum](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01OUzVxS3pZeHg3TURmMlliTEJLTVJBemEtWjVRUTM3aVRYclpRRUhNRG1xUlcwUTNyS2pUeEdRMXZxVkx3VFdRYmtnS2ZwVDYtS01GUFpKakZTdlR2X09ZbkFhUjl0U2dpZ3o2M0dhSXE0VUhjLU9OY1lySWU5NzVFbDB6TlhfREx5ak1VbDFLMTRlNFdVNGx2eGt6el9YRVNpTnNrY9IBrAFBVV95cUxPaTVKUmpyaElJWmdpRU9Wamx2VExQMExQQm91cFZDMDRPeVZ0cDdwRTBoeFlXTUpVTzQzMkF6d3NlTEdHZEZNYmJMbTRvd2Y0VWJMN3RfMFpPWmlrbHlMQkZfYXU0NWEyWjNOQ3hnaWF5dUhoOUFjLWZxdUE2VWNLbnN0YzU0Y0FVcDQ5MHNZSXlncHUtNXVfTXpMZEYzdU1yLWp6dm5CdFpseTNP?oc=5)
+
+---
+
+### [Kerala HC asks State to probe disappearance of silver pots from Chittoor temple](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUJzU0dBaGdKaFQ5S1VJcXZjNEllTk9faDE2dUR5RnV6enNXTXY4SVFYMVFFOXM4dWJ1NkJ4YXkzMGtRZzNwNWh3VVZLOWVXbzJDMnJfMHVqNFZfc25pbktGVWQ1azE2Qk01WjJzSTJqcEtGbVV6eDdJVHFmb2xWYkxWNU9LWEV2TTFYbGpCbE1UR1lsbWdRY0FNa05FQ1BjcUhvTFlUUzQzR1lWNS1EMm1n?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Silver</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUJzU0dBaGdKaFQ5S1VJcXZjNEllTk9faDE2dUR5RnV6enNXTXY4SVFYMVFFOXM4dWJ1NkJ4YXkzMGtRZzNwNWh3VVZLOWVXbzJDMnJfMHVqNFZfc25pbktGVWQ1azE2Qk01WjJzSTJqcEtGbVV6eDdJVHFmb2xWYkxWNU9LWEV2TTFYbGpCbE1UR1lsbWdRY0FNa05FQ1BjcUhvTFlUUzQzR1lWNS1EMm1n?oc=5)
+
+---
 
 ### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
 

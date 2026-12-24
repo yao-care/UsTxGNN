@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Solriamfetol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Solriamfetol?">
-<strong>Solriamfetol</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Solriamfetol</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <li>chondromyxoid fibroma</li>
 <li>specific developmental disorder</li>
 <li>variably protease-sensitive prionopathy</li>
-<li class="indication-matched">multiple system atrophy<span class="indication-tag">📰 multiple system atrophy</span></li>
+<li>multiple system atrophy</li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>disorder of peroxisomal alpha-, beta- and omega-oxidation</li>
 </ul></li>
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Hotel manager ordered chimney pots be covered with plastic bags; then a guest’s room was filled with poisonous gas: ‘selfish actions to save money’](https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1pZN3BvUDNfOXhiVUdXZE5oaHhIUlNoa0tlREFrcFFNTk1sSnl6dTk5TGtkUWtKUFFKVGJUXzVvRkhEdmF0QTI3MEtldlZFZXNvU09pY2M1X01vbDl1SVEzTEwzQzBFbDVuUVJKVUJqejNmODJqbzdjcjVBX1dPMkE4cUpTaW5Vc2dmTUd3WDZEQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1pZN3BvUDNfOXhiVUdXZE5oaHhIUlNoa0tlREFrcFFNTk1sSnl6dTk5TGtkUWtKUFFKVGJUXzVvRkhEdmF0QTI3MEtldlZFZXNvU09pY2M1X01vbDl1SVEzTEwzQzBFbDVuUVJKVUJqejNmODJqbzdjcjVBX1dPMkE4cUpTaW5Vc2dmTUd3WDZEQQ?oc=5)
+
+---
+
+### [First £5 million of wider Greater Manchester High Streets Fund pots now available to local businesses - I Love Manchester](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlFSNUlMRzFSYUN1MC1GdWctcmxmRnlsY0hlYUJvdHA0MmRlelpBRUx4VlVQNkI4UGxhNlMwUDhLSDUxSGlhOVZST1dvUzEzZkNmWTJfaWYxcGV4Z3BnZEpvWlVDYUZURFBHQjhqZ3pqaFRUVmhhYUNSZ1pja0ZuVFp6OE9KNkhiWTZOa1h4amI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [I Love Manchester](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlFSNUlMRzFSYUN1MC1GdWctcmxmRnlsY0hlYUJvdHA0MmRlelpBRUx4VlVQNkI4UGxhNlMwUDhLSDUxSGlhOVZST1dvUzEzZkNmWTJfaWYxcGV4Z3BnZEpvWlVDYUZURFBHQjhqZ3pqaFRUVmhhYUNSZ1pja0ZuVFp6OE9KNkhiWTZOa1h4amI?oc=5)
+
+---
+
+### [Stars' Joel Kiviranta: Pots goal Tuesday - CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3dWl1SXFXZFJtZkJCNm00Xzl0YUxyazVRVVk5VGxLNXdPcjNuTEo3NklNdnhQZzl3MUZNSGhXT090c1lDcHppLU9ZVnVJa2JSdDNPM3hkWE9DOXZBZk5haVdxUmRXYzhZVU16TVJVOE93aE5Fc2wwaXJVR0k2VmhmOUVRZVVySG5ubzl3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3dWl1SXFXZFJtZkJCNm00Xzl0YUxyazVRVVk5VGxLNXdPcjNuTEo3NklNdnhQZzl3MUZNSGhXT090c1lDcHppLU9ZVnVJa2JSdDNPM3hkWE9DOXZBZk5haVdxUmRXYzhZVU16TVJVOE93aE5Fc2wwaXJVR0k2VmhmOUVRZVVySG5ubzl3?oc=5)
+
+---
+
+### [Joel Kiviranta News: Pots goal Tuesday](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZwSjg5WEQyWF90ZzZweTBLQTV3T0N3RFM3YkJ0TzVCUHFsWEZ4bzZFYzAxblRDcEUtLWdXQkF0VTd4V3lKODVkeENDM3VadmhkQmJDNmszelhuN1FPbEFaaURfUlZaVUk0RXBDX2Z3WFY4dFJ3T2lnVnBQMzJyUEFKcGtJUDN3SlZNV18tYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZwSjg5WEQyWF90ZzZweTBLQTV3T0N3RFM3YkJ0TzVCUHFsWEZ4bzZFYzAxblRDcEUtLWdXQkF0VTd4V3lKODVkeENDM3VadmhkQmJDNmszelhuN1FPbEFaaURfUlZaVUk0RXBDX2Z3WFY4dFJ3T2lnVnBQMzJyUEFKcGtJUDN3SlZNV18tYw?oc=5)
+
+---
+
+### [Virginia watermen urged to report missing crab pots, potential for their return - WBOC TV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcHhOMWN6QkdLZzZwczJFdGU4WWlfX2lGZkhtSklPSm00emd5VVBxd0hwNGZKZm5QeDd5dEZPR2Q4VzVWT0ZNbFRXeWxnZlcyTUZ3dk1ZMFpWdEVzNEJDWTlUTGVBMVA3djJPY01yRV9jZ3NrNV9MM19FbjdaSlRlSlJieGFTQk1tY01jTC1iWUpCdzducm5iZFVESkxaeU5QbnRDQ1NsWHA5akw5MkZfZlZ5cGNyMXZOMmxfNkZMLURDdmJUMnVDaWVyRzBYS3dHREstSkpJTS1aSEtYUEtwdFZmVmJ2TFZuZkE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [WBOC TV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcHhOMWN6QkdLZzZwczJFdGU4WWlfX2lGZkhtSklPSm00emd5VVBxd0hwNGZKZm5QeDd5dEZPR2Q4VzVWT0ZNbFRXeWxnZlcyTUZ3dk1ZMFpWdEVzNEJDWTlUTGVBMVA3djJPY01yRV9jZ3NrNV9MM19FbjdaSlRlSlJieGFTQk1tY01jTC1iWUpCdzducm5iZFVESkxaeU5QbnRDQ1NsWHA5akw5MkZfZlZ5cGNyMXZOMmxfNkZMLURDdmJUMnVDaWVyRzBYS3dHREstSkpJTS1aSEtYUEtwdFZmVmJ2TFZuZkE?oc=5)
+
+---
+
+### [Christmas Cracker – Three Hot Pots I Want to Take On – Market Form](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4Uk8wcVJsR1FBV3R4V2stcXBvVWxrZTVCbC1WWlhENmxnYjJkaU1pRFIwQV9HUVZUc2RZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4Uk8wcVJsR1FBV3R4V2stcXBvVWxrZTVCbC1WWlhENmxnYjJkaU1pRFIwQV9HUVZUc2RZ?oc=5)
+
+---
+
+### [Missing Silver Pots Of Chittoor Sreekrishna Swami Temple Under State Board A Matter Of Grave Concern:...](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01OUzVxS3pZeHg3TURmMlliTEJLTVJBemEtWjVRUTM3aVRYclpRRUhNRG1xUlcwUTNyS2pUeEdRMXZxVkx3VFdRYmtnS2ZwVDYtS01GUFpKakZTdlR2X09ZbkFhUjl0U2dpZ3o2M0dhSXE0VUhjLU9OY1lySWU5NzVFbDB6TlhfREx5ak1VbDFLMTRlNFdVNGx2eGt6el9YRVNpTnNrY9IBrAFBVV95cUxPaTVKUmpyaElJWmdpRU9Wamx2VExQMExQQm91cFZDMDRPeVZ0cDdwRTBoeFlXTUpVTzQzMkF6d3NlTEdHZEZNYmJMbTRvd2Y0VWJMN3RfMFpPWmlrbHlMQkZfYXU0NWEyWjNOQ3hnaWF5dUhoOUFjLWZxdUE2VWNLbnN0YzU0Y0FVcDQ5MHNZSXlncHUtNXVfTXpMZEYzdU1yLWp6dm5CdFpseTNP?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Silver</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Verdictum](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01OUzVxS3pZeHg3TURmMlliTEJLTVJBemEtWjVRUTM3aVRYclpRRUhNRG1xUlcwUTNyS2pUeEdRMXZxVkx3VFdRYmtnS2ZwVDYtS01GUFpKakZTdlR2X09ZbkFhUjl0U2dpZ3o2M0dhSXE0VUhjLU9OY1lySWU5NzVFbDB6TlhfREx5ak1VbDFLMTRlNFdVNGx2eGt6el9YRVNpTnNrY9IBrAFBVV95cUxPaTVKUmpyaElJWmdpRU9Wamx2VExQMExQQm91cFZDMDRPeVZ0cDdwRTBoeFlXTUpVTzQzMkF6d3NlTEdHZEZNYmJMbTRvd2Y0VWJMN3RfMFpPWmlrbHlMQkZfYXU0NWEyWjNOQ3hnaWF5dUhoOUFjLWZxdUE2VWNLbnN0YzU0Y0FVcDQ5MHNZSXlncHUtNXVfTXpMZEYzdU1yLWp6dm5CdFpseTNP?oc=5)
+
+---
+
+### [Kerala HC asks State to probe disappearance of silver pots from Chittoor temple](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUJzU0dBaGdKaFQ5S1VJcXZjNEllTk9faDE2dUR5RnV6enNXTXY4SVFYMVFFOXM4dWJ1NkJ4YXkzMGtRZzNwNWh3VVZLOWVXbzJDMnJfMHVqNFZfc25pbktGVWQ1azE2Qk01WjJzSTJqcEtGbVV6eDdJVHFmb2xWYkxWNU9LWEV2TTFYbGpCbE1UR1lsbWdRY0FNa05FQ1BjcUhvTFlUUzQzR1lWNS1EMm1n?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Silver</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUJzU0dBaGdKaFQ5S1VJcXZjNEllTk9faDE2dUR5RnV6enNXTXY4SVFYMVFFOXM4dWJ1NkJ4YXkzMGtRZzNwNWh3VVZLOWVXbzJDMnJfMHVqNFZfc25pbktGVWQ1azE2Qk01WjJzSTJqcEtGbVV6eDdJVHFmb2xWYkxWNU9LWEV2TTFYbGpCbE1UR1lsbWdRY0FNa05FQ1BjcUhvTFlUUzQzR1lWNS1EMm1n?oc=5)
+
+---
 
 ### [MEF to Host Parent Webinar on Navigating ADHD](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWTdFTXpldVpBa0ZvbkhMQWtnSWVQSGw4MS01Nm5lMkRNc1VkTDl6S2Q4bXltZk5kZzk3TkpLWnBZWjd1UGw5TmI4ZWw0LXEzRC1LbUhhUDU1cGN0OHJkdEpfaGtZTXdwaTJtTGhPU1Z0Ympt?oc=5)
 
@@ -461,66 +541,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [Leader Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yLUI0S040SHJjS05qbDZJTzlBeC1wSmhySVN3UkxfRlVCSHhOYVV3VWN3bWVzVzVvQlNnaThWeUJNT0YzRXo0RUpwX2tDVW5palk0Um5NWjIxNWdkYmREbXZQbEdmbkRBUTJnTzI3cldTZTV3aTVqY2dqSlMyWERfU19BQ2VhX1g3RHpVOUJFLUU3S0ZodDItMG9VZHhC?oc=5)
-
----
-
-### [Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
-
----
-
-### [Multiple System Atrophy Market Outlook 2036: Growth Trends,](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnZ0bTVwNHZLWThIWVNQeHBKRENLQWdYTi1pRi1CZDVaUEN2WkJuSFpCY1ZOcUppRUZfUmY0VTFZQ2dDZURsRjYzanBRVG8wdDZVWWJRXzE2b0ZZdVhvZ1VuczhJb3NKWFA2bUFBVVpMRHhHV3FoR1dTOUQyLVB5NXRqSmFySTg4Z1Rqdy02UnpnMFdxY0dUSw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnZ0bTVwNHZLWThIWVNQeHBKRENLQWdYTi1pRi1CZDVaUEN2WkJuSFpCY1ZOcUppRUZfUmY0VTFZQ2dDZURsRjYzanBRVG8wdDZVWWJRXzE2b0ZZdVhvZ1VuczhJb3NKWFA2bUFBVVpMRHhHV3FoR1dTOUQyLVB5NXRqSmFySTg4Z1Rqdy02UnpnMFdxY0dUSw?oc=5)
-
----
-
-### [Why Alterity Therapeutics (ASX:ATH) is seeking a path to fund its Phase 3 trial in multiple system atrophy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
-
----
-
-### [What Does Alterity Therapeutics' (ASX:ATH) FDA Meeting Outcome Mean for Its Multiple System Atrophy Program?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
-
----
-
-### [ADHD Is the Disorder That Never Sleeps](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpPSjFuY2Rncy1mRDM1SkEtV211YXJBbVBpRExxVTBhTlRTZlRyb0xBQV9mMzJHdDNsanpoQkJvVXl5Z1pacEIyREJyeGd0dkJ4aWc1d09oMnYzTUF6QkQ2V2JKbkpKSjN3UVV5N2YwYlR5VGU5X2ZMM3gwWjgzSQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpPSjFuY2Rncy1mRDM1SkEtV211YXJBbVBpRExxVTBhTlRTZlRyb0xBQV9mMzJHdDNsanpoQkJvVXl5Z1pacEIyREJyeGd0dkJ4aWc1d09oMnYzTUF6QkQ2V2JKbkpKSjN3UVV5N2YwYlR5VGU5X2ZMM3gwWjgzSQ?oc=5)
-
----
-
-### [A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvT1FOQmo4SjREMzdZSnF0eGlhbnBhNlJZQ3VtNVdMX0lReUlfQmtydnBUczNqMk0yd3MwZE84bFg0N28zZmRGS0hva0s2VC1INGFIMlBUTjJtQU0?oc=5)
 
 ---
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "DRONABINOL"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia", "pulmonary hypertension", "hypertrichosis (disease)", "kyphoscoliotic heart disease", "Ambras type hypertrichosis universalis congenita", "atrophoderma vermiculata"]
-last_modified_at: 2026-11-20
-description: "Dronabinol: predicted new indication Migraine disorder (evidence level L5). In the US: 7 FDA applications (2 active)"
+last_modified_at: 2026-12-23
+description: "Dronabinol: predicted new indication Migraine disorder (evidence level L5). In the US: 7 FDA applications (3 active)"
 ---
 
 # Dronabinol
@@ -50,8 +50,8 @@ Evidence is limited: **1 completed Phase 2 clinical trial** without available re
 | Predicted New Indication | Migraine disorder |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 2 of 7) |
-| Number of FDA Applications | 7 (active: 2) |
+| US Market Status | Marketed (active FDA-approved applications: 3 of 7) |
+| Number of FDA Applications | 7 (active: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

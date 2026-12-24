@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 536
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "CLOBAZAM"
 predicted_indications: ["febrile infection-related epilepsy syndrome", "perioral myoclonia with absences", "cryptogenic late-onset epileptic spasms", "photosensitive occipital lobe epilepsy", "atypical childhood epilepsy with centrotemporal spikes", "childhood onset epileptic encephalopathy", "benign occipital epilepsy", "early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation", "restless legs syndrome", "polymicrogyria with optic nerve hypoplasia"]
-description: "Clobazam: predicted new indication Febrile infection-related epilepsy syndrome (evidence level L5). In the US: 34 FDA applications (20 active)"
+description: "Clobazam: predicted new indication Febrile infection-related epilepsy syndrome (evidence level L5). In the US: 35 FDA applications (21 active)"
 ---
 
 # Clobazam
@@ -50,8 +50,8 @@ Clobazam is a benzodiazepine anticonvulsant that acts on GABA-A receptors. The T
 | Predicted New Indication | Febrile infection-related epilepsy syndrome |
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 20 of 34) |
-| Number of FDA Applications | 34 (active: 20) |
+| US Market Status | Marketed (active FDA-approved applications: 21 of 35) |
+| Number of FDA Applications | 35 (active: 21) |
 | Recommended Decision | Hold |
 
 ---
@@ -93,7 +93,7 @@ Currently no related clinical trials registered.
 | ANDA209718 | CLOBAZAM | AMNEAL PHARMS CO | Tablet; oral | Valid |
 | ANDA209795 | CLOBAZAM | HETERO LABS LTD III | Tablet; oral | Valid |
 
-Showing 5 of 34 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 35 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

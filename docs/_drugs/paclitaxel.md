@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 1007
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "PACLITAXEL"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
-description: "Paclitaxel: predicted new indication Parameningeal embryonal rhabdomyosarcoma (evidence level L5). In the US: 24 FDA applications (16 active)"
+description: "Paclitaxel: predicted new indication Parameningeal embryonal rhabdomyosarcoma (evidence level L5). In the US: 25 FDA applications (17 active)"
 ---
 
 # Paclitaxel
@@ -50,8 +50,8 @@ The data compiled for this report include **40 clinical trials** and **20 public
 | Predicted New Indication | Parameningeal embryonal rhabdomyosarcoma |
 | TxGNN Prediction Score | 0.9973 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 16 of 24) |
-| Number of FDA Applications | 24 (active: 16) |
+| US Market Status | Marketed (active FDA-approved applications: 17 of 25) |
+| Number of FDA Applications | 25 (active: 17) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---
@@ -120,7 +120,7 @@ The table shows five of the main ones.
 | ANDA077574 | PACLITAXEL | FRESENIUS KABI USA | Injectable; injection | Valid |
 | ANDA090130 | PACLITAXEL | ACTAVIS TOTOWA | Injectable; injection | Valid |
 
-Showing 5 of 24 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 25 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

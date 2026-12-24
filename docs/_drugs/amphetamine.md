@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "AMPHETAMINE"
 predicted_indications: ["faciodigitogenital syndrome", "chondromyxoid fibroma", "specific developmental disorder", "trichotillomania", "postural orthostatic tachycardia syndrome"]
-last_modified_at: 2026-11-24
-description: "Amphetamine: predicted new indication faciodigitogenital syndrome (evidence level L5). In the US: 70 FDA applications (48 active)"
+last_modified_at: 2026-12-23
+description: "Amphetamine: predicted new indication faciodigitogenital syndrome (evidence level L5). In the US: 70 FDA applications (47 active)"
 ---
 
 # Amphetamine
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be relevant to **faciodigitogenital syndrome**, 
 | Predicted New Indication | faciodigitogenital syndrome |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 48 of 70) |
-| Number of FDA Applications | 70 (active: 48) |
+| US Market Status | Marketed (active FDA-approved applications: 47 of 70) |
+| Number of FDA Applications | 70 (active: 47) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -81,7 +81,7 @@ Currently no related literature available.
 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
-| ANDA200166 | EVEKEO | AZURITY | Tablet; oral | Valid |
+| ANDA200166 | EVEKEO | AZURITY | Tablet; oral | Discontinued in Drugs@FDA |
 | ANDA209253 | AMPHETAMINE | ACTAVIS LABS FL INC | Tablet, orally disintegrating, extended release; oral | Valid |
 | ANDA211139 | AMPHETAMINE SULFATE | AMNEAL PHARMS | Tablet; oral | Valid |
 | ANDA211639 | AMPHETAMINE SULFATE | AUROLIFE PHARMA LLC | Tablet; oral | Valid |

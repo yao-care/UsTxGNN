@@ -8,8 +8,8 @@ indication_count: 1
 drugbank_id: DB00736
 monitor_inn: "Esomeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-20
-description: "Esomeprazole Magnesium: predicted new indication Duodenal obstruction (evidence level L5). In the US: 64 FDA applications (48 active)"
+last_modified_at: 2026-12-23
+description: "Esomeprazole Magnesium: predicted new indication Duodenal obstruction (evidence level L5). In the US: 65 FDA applications (49 active)"
 ---
 
 # Esomeprazole Magnesium
@@ -51,8 +51,8 @@ The TxGNN model predicts it may be useful for **duodenal obstruction**, but this
 | Predicted New Indication | Duodenal obstruction |
 | TxGNN Prediction Score | 0.9945 |
 | Evidence Level | L5 |
-| US Market Status | Marketed (active FDA-approved applications: 48 of 64) |
-| Authorization Number | 64 (active: 48) |
+| US Market Status | Marketed (active FDA-approved applications: 49 of 65) |
+| Authorization Number | 65 (active: 49) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -85,7 +85,7 @@ The licence records compiled for this report (64 in total; 45 single-ingredient 
 | ANDA205563 | ESOMEPRAZOLE MAGNESIUM | LANNETT CO INC | Capsule, delayed rel pellets; oral | Valid |
 | ANDA205606 | ESOMEPRAZOLE MAGNESIUM | AUROBINDO PHARMA LTD | Capsule, delayed rel pellets; oral | Valid |
 
-Showing 5 of 64 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 65 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

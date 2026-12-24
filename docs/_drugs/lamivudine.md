@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 830
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "LAMIVUDINE"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "chronic hepatitis C virus infection"]
-description: "Lamivudine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In the US: 65 FDA applications (34 active)"
+description: "Lamivudine: predicted new indication Simian immunodeficiency virus infection (evidence level L4). In the US: 65 FDA applications (32 active)"
 ---
 
 # Lamivudine
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **simian immunodeficiency virus
 | Predicted New Indication | Simian immunodeficiency virus infection |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L4 |
-| US Market Status | Marketed (active FDA-approved applications: 34 of 65) |
-| Number of FDA Applications | 65 (active: 34) |
+| US Market Status | Marketed (active FDA-approved applications: 32 of 65) |
+| Number of FDA Applications | 65 (active: 32) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -97,7 +97,7 @@ The drug has been marketed in this country, and no approved indication text is a
 
 | Application / NDC | Product | Holder | Dosage form | Status |
 |------|------|------|------|------|
-| ANDA077221 | LAMIVUDINE | CIPLA | Tablet; oral | Valid |
+| ANDA077221 | LAMIVUDINE | CIPLA | Tablet; oral | Discontinued in Drugs@FDA |
 | ANDA077464 | LAMIVUDINE | AUROBINDO PHARMA | Tablet; oral | Valid |
 | ANDA077695 | LAMIVUDINE | AUROBINDO PHARMA | Solution; oral | Valid |
 | ANDA090198 | LAMIVUDINE | MACLEODS PHARMS | Tablet; oral | Valid |

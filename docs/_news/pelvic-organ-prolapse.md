@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "pelvic organ prolapse News"
+title: "prolapsed uterus (pelvic organ prolapse) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pelvic organ prolapse. 2 articles, 2 related drugs."
+description: "Health news about prolapsed uterus (pelvic organ prolapse). 3 articles, 2 related drugs."
 permalink: /news/pelvic-organ-prolapse/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
-# pelvic organ prolapse News
+# prolapsed uterus (pelvic organ prolapse) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about pelvic organ prolapse?">
-<strong>pelvic organ prolapse</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about prolapsed uterus (pelvic organ prolapse)?">
+<strong>prolapsed uterus (pelvic organ prolapse)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “pelvic organ prolapse” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “prolapsed uterus” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “pelvic organ prolapse�
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [86-year-old woman with prolapsed uterus at Schubert St, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU1oV2JFRjZDSVVvNWc4LUR5clJYSFVxMWNXbFRMbUJ4bjl2TVhaSWZ2bm41bE1WNndKcUFGNTB4bndqVXVjbXdPb2J6ZnpXUWEtLTE4ckt1RlJxV2Y5NWxsZjUwMFRSNlRRTkZHOUxaNUNvRUlXQTFIa0s1NHAwUGFCS005OFJXMHR3OTJvXzVLMnVLTnZmSTE2bEMtSGpRWFZrdTdhUVhUdHZfelZmcV8xZjQ5MmQtVmpuOVhzM0ktTFU0?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU1oV2JFRjZDSVVvNWc4LUR5clJYSFVxMWNXbFRMbUJ4bjl2TVhaSWZ2bm41bE1WNndKcUFGNTB4bndqVXVjbXdPb2J6ZnpXUWEtLTE4ckt1RlJxV2Y5NWxsZjUwMFRSNlRRTkZHOUxaNUNvRUlXQTFIa0s1NHAwUGFCS005OFJXMHR3OTJvXzVLMnVLTnZmSTE2bEMtSGpRWFZrdTdhUVhUdHZfelZmcV8xZjQ5MmQtVmpuOVhzM0ktTFU0?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNMUFmdEdoWURScS1OMGhpSVZhNmZNQ29JN2xSYnUxZm9vbzAwbFRqV29zNnVjaFJERjVNaXdMVTJoWExZc2dqcVpUUktEX3lhdGJEWnJlVDFfaGxXdXdESy1uZjV2MXpGaDhGT08xZTM0ZGtOaGV3VEdCMkZIbXRlSld2Z0JISnNqLUVUNHpHRlJvVXdKTXRmUnJwRnUyUXZQeUp0d2F5a0Y0Wm83SnpfX1ZmZk9LUll3cW5zMHVxWFdrN0ZR?oc=5)
+
+---
 
 ### [Mastering laparoscopic surgical techniques for treating pelvic organ prolapse.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
 

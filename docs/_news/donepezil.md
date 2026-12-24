@@ -82,6 +82,16 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswa
 
 ---
 
+### [Reduce your dementia risk by ‘snacking’ on daylight - The Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXh6VmVycTNTSW9YVWMzUGU4S0c0ZnlDTHRiLTF2NkRQSkpmYzBGUXlZd1ExNmRucF9Ga1dkZ3JhaTUtejN0YUNSRXBSWEVEYmV2Y2tlczlFaWU5V0dicVVVSGFsVFlGUTlsUnZ2RUt5V1l3d25KYUVSR1M4UWdDRHBFVGZzd1JWamlHWm96WWQ0dGdxUFBPS1k5LS1PM09F?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXh6VmVycTNTSW9YVWMzUGU4S0c0ZnlDTHRiLTF2NkRQSkpmYzBGUXlZd1ExNmRucF9Ga1dkZ3JhaTUtejN0YUNSRXBSWEVEYmV2Y2tlczlFaWU5V0dicVVVSGFsVFlGUTlsUnZ2RUt5V1l3d25KYUVSR1M4UWdDRHBFVGZzd1JWamlHWm96WWQ0dGdxUFBPS1k5LS1PM09F?oc=5)
+
+---
+
 ### [Metro Atlanta father fights for 5-year-old son diagnosed with rare "childhood Alzheimer's" disorder - CBS News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2RvUWxjZjMzS2pIblczNWRIb25ua2RzTXN3c3VBaHowc1F2UHNHV3g3d1NyV1BRQU00VEswbm0wZmx5UjBUcExrS25QbXE3Z3dEbWQ3dlQ3a2tpZjJEWUZxSElfX1RqVTBoSWpZc253ZjdMRDZrNURUcWV0VXVyUk1ZcTRCY3ZsNFVITHZpZjF5dHhBT24zek5kT1p1N3JGYmxIRmk3Umd1cUViVTNyRXU4TXV0aVN4RzlIX08xSEx5eGlWTlhnYWR3d1lPZGc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Alzheimer's</span>
@@ -529,16 +539,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSd
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Newser](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl9lYUV2Slg2QlNqZXZ6V2tXUmJINzVvQjNIN25JbF9kVWJtOTlDU1BCRnJMN2tneVRieG0zcFRGTmljSkdUNVJxQmJHUGQ0MmxjWE00R0hPNzcwaHk2d215eGFkMzBwckp2SFVHdDZxZ1YxNGNJa0FRLUZfMzUyS0ZiQ3RUWE93TzQ1ck9qeDh1cA?oc=5)
-
----
-
-### [Expert facing triple Alzheimer’s risk practices 6 key habits to protect brain - New York Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdvOGVHcVp3Qjg3MVRxcURPUkY1aC1SUm9zemQ5ZGpIc3RVMXh0UmtKamdlNkVFNjBYYmpINjJlWGFKbnU3cDRrckdaV3N2YnFZV3Z4MFNyNjNfT2xvQ3VqMEpEQVdFTmVnV3FZdll0am9JRlBnOUg4c2lIXzU5WFRSSV9yeVBUUzF3SjNJeDE2MXhBWmJLUEUzS2xxcTQ0SDZZaDlHdGJlZUx1dHlPY21EQlU?oc=5)
-
-2026-12-09 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdvOGVHcVp3Qjg3MVRxcURPUkY1aC1SUm9zemQ5ZGpIc3RVMXh0UmtKamdlNkVFNjBYYmpINjJlWGFKbnU3cDRrckdaV3N2YnFZV3Z4MFNyNjNfT2xvQ3VqMEpEQVdFTmVnV3FZdll0am9JRlBnOUg4c2lIXzU5WFRSSV9yeVBUUzF3SjNJeDE2MXhBWmJLUEUzS2xxcTQ0SDZZaDlHdGJlZUx1dHlPY21EQlU?oc=5)
 
 ---
 

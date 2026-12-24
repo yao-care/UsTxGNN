@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Paclitaxel. 2 predicted indications."
 permalink: /news/paclitaxel/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Paclitaxel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Paclitaxel?">
-<strong>Paclitaxel</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Paclitaxel</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Paclitaxel with the latest h
 <p><a href="{{ '/drugs/paclitaxel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [(Relacorilant) Plus Nab-Paclitaxel for Patients with Platinum-Resistant Ovarian Cancer - Business Wire](https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2dIZGpxUkU3cWs2TUtYUmlfWGhjd1NDZThheFZTQlJMSkFaT2lrTHUzM05SOFlwVjAyS3lPd3RUb2Nrci00ekFXMWl1eW5zRjl3UEdTV05kTEZLRDRtRFVscmlWNUhxSl9TUzBLaDNqbEk5SXFCamN1aHNFOTJnbXRmZ1ZpQWtsQy1vakxvZGptNUtPSnhYOWRDblZTUzk0S2FtWUgzX1hIZHMxZGd2SXNGS3hFZ2ZUd0FXeC0zbGxPR0lRcEwwV2FtVU1TcVVTMWJXMWM4cmFLWmUzVFFGZF9POWY2Skkybmc3RDQzZHNTVUdQcnNHSnZtXzRUTDNmUGpEQUxQUmRpRmtScHNha3FoM3lyRGs?oc=5)
 
@@ -53,16 +53,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2d
 <span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
-
----
-
-### [Scientists Used Tobacco to Affordably Grow Anti-Cancer Drug Taxol](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnBpajNPVHdPVDBOV2pkdUJWeTc2cWVVVW5JdVZHNVY4M2liMVhQMVYzVGVsNFRFdERmM3lvRUkxSE43N1ZvM1BPTWtObkpmOERYYkxob1JNNkFqTlJwTXFjSEc0dU1HZzZQWG1xTkd4dWJHSDRjM0pXYktLb0dxRkFyQm9ILWpwOEdiVndZVGRXUXp5NXZlRUNYOHBuZXZ4R2xTSlNKUGJKVmJVUFozcw?oc=5)
-
-2026-11-24 <span class="news-drug-tag">Paclitaxel</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “paclitaxel” → the news mentions this drug</span>
-
-Source: [Gizmodo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnBpajNPVHdPVDBOV2pkdUJWeTc2cWVVVW5JdVZHNVY4M2liMVhQMVYzVGVsNFRFdERmM3lvRUkxSE43N1ZvM1BPTWtObkpmOERYYkxob1JNNkFqTlJwTXFjSEc0dU1HZzZQWG1xTkd4dWJHSDRjM0pXYktLb0dxRkFyQm9ILWpwOEdiVndZVGRXUXp5NXZlRUNYOHBuZXZ4R2xTSlNKUGJKVmJVUFozcw?oc=5)
 
 ---
 

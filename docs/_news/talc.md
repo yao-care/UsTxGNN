@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Talc. 10 predicted indications."
 permalink: /news/talc/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Talc News
@@ -174,16 +174,6 @@ Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UW
 
 ---
 
-### [Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">fibromyalgia</span>
-
-<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
-
----
-
 ### [Fibromyalgia Scoring With 2016 ACR Criteria and Overlapping Pain - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">fibromyalgia</span>
@@ -191,6 +181,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5)
+
+---
+
+### [Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Losartan. 7 predicted indications."
 permalink: /news/losartan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Losartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Losartan?">
-<strong>Losartan</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Losartan</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Losartan with the latest hea
 <p><a href="{{ '/drugs/losartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Losartan with the latest hea
 <span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
+### [Losartan Boosts Checkpoint Therapy in Schwannoma Mouse Models](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Losartan</span> <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “losartan” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "prolapsed uterus (pelvic organ prolapse) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about prolapsed uterus (pelvic organ prolapse). 3 articles, 2 related drugs."
+description: "Health news about prolapsed uterus (pelvic organ prolapse). 4 articles, 2 related drugs."
 permalink: /news/pelvic-organ-prolapse/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # prolapsed uterus (pelvic organ prolapse) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about prolapsed uterus (pelvic organ prolapse)?">
-<strong>prolapsed uterus (pelvic organ prolapse)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>prolapsed uterus (pelvic organ prolapse)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “prolapsed uterus” an
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Bladder, Uterus, and Rectum Can Sag With ‘Pelvic Organ Prolapse’... Women ‘Like This’ Should Be Especially Careful](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5)
+
+2026-12-20
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5)
+
+---
 
 ### [86-year-old woman with prolapsed uterus at Schubert St, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU1oV2JFRjZDSVVvNWc4LUR5clJYSFVxMWNXbFRMbUJ4bjl2TVhaSWZ2bm41bE1WNndKcUFGNTB4bndqVXVjbXdPb2J6ZnpXUWEtLTE4ckt1RlJxV2Y5NWxsZjUwMFRSNlRRTkZHOUxaNUNvRUlXQTFIa0s1NHAwUGFCS005OFJXMHR3OTJvXzVLMnVLTnZmSTE2bEMtSGpRWFZrdTdhUVhUdHZfelZmcV8xZjQ5MmQtVmpuOVhzM0ktTFU0?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "mesothelioma (pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mesothelioma (pleural mesothelioma). 20 articles, 2 related drugs."
+description: "Health news about mesothelioma (pleural mesothelioma). 21 articles, 2 related drugs."
 permalink: /news/pleural-mesothelioma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # mesothelioma (pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about mesothelioma (pleural mesothelioma)?">
-<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
+<strong>mesothelioma (pleural mesothelioma)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “mesothelioma” and li
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Study identifies a molecular "on switch" that may help asbestos-related mesothelioma grow and spread—but no treatment exists yet - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
 
 2026-12-20
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1dEckZXTml5XzJVVUUzVWxLeXdwLWp2YjlhVlhFNzRJYWh3SnJGVE5CZlZWZzJrbjNDb1RpLXBBRkRPTEtnUDNrYWY4OHVROV9qdTU2ZFRscHhPenhBRmxlTDdzYlQyVkVnOVpiWmJoTkFBVVhJUXZMcEMwQmwxT1J4RGpvek9MZDB3?oc=5)
+
+---
+
+### [What Is the Mesothelioma Lawsuit About in 2026? - Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
+
+2026-12-18
+
+Source: [Sokolove Law](https://news.google.com/rss/articles/CBMid0FVX3lxTE51Q2pYYW5oai1QMGJmTTUwLS1Wb2pxVWxjMVhHbUNCQnZjc3lPaHhhVHItSG15ekZVM1FaWjJCQmRLOGNNRFlwdDlqTVl5OXBTcmljY0JXQzhLQ2xfR2dvYzVWRTZvY1E0MzJPa3pVUGVtc0t4MHJB?oc=5)
 
 ---
 

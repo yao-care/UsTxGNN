@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 
 ## Related News (50)
 
+### [It’s Not Just in Your Head—New Research Suggests Anxiety Actually Starts Here - Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
+
+---
+
+### [People With Depression Have Brains That Look Years Older Than They Are, Scans Show](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVERqODZMMmxrdlJsTUV4em9wNC1xd0pPOHNaT2FUZ1czeVllMUI1Uy1jd1pRb1Z0V0lYNFl6cTRsRzdHUmpaWFRJVmJsWmxSVy1Kc01Vb0g0cV9CNTNRT3BzaS05N3RXVFdlQU1DTHNUSjluQ0t6NldocW1kYk1iUjFUQ3l1OWstWFl1UWlqX1JFV2xCOXpVcExmd051b2hyWjl3bXM2N1RZX2NtajBB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVERqODZMMmxrdlJsTUV4em9wNC1xd0pPOHNaT2FUZ1czeVllMUI1Uy1jd1pRb1Z0V0lYNFl6cTRsRzdHUmpaWFRJVmJsWmxSVy1Kc01Vb0g0cV9CNTNRT3BzaS05N3RXVFdlQU1DTHNUSjluQ0t6NldocW1kYk1iUjFUQ3l1OWstWFl1UWlqX1JFV2xCOXpVcExmd051b2hyWjl3bXM2N1RZX2NtajBB?oc=5)
+
+---
+
+### [Cbd Anxiety Gummies For Dogs — For Peak Performance & Confidence - View V2Mu8iS10](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5)
+
+---
+
 ### [We Asked a Pharmacist How Long Magnesium Takes To Work for Sleep](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
 
 2026-12-23 <span class="news-indication-tag">anxiety</span>
@@ -511,36 +541,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFVL
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Newser](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
-
----
-
-### [The strange recovery in teenage mental health - Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
-
----
-
-### [Woman with anxiety and shortness of breath after funeral, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
-
----
-
-### [Wayne State study could change how we think about and treat anxiety - WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
 
 ---
 

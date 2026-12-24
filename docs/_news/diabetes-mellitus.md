@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetic (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic (diabetes mellitus). 50 articles, 3 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
 
-# diabetic (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
-<strong>diabetic (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetic” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,6 +32,14 @@ This page brings together the latest health news about “diabetic” and lists 
 </div>
 
 ## Related News (50)
+
+### [One common snack may slash diabetes risk, while another popular favorite falls short - New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTNDd3pDem1MODBBUjg2TjNXVHdiRG9DNXY3cEFJblZkTmF5aTFUdEUxd2xIMDBFNnNTQ1hqLUs3c0NxSVBjOER3NkJsZmUyWDFFX0dpN2IxNjBBRDh6d3BGRUItS3FUTkNOUzFzNW45WlRWRkpnaTlVTjh5cmllVEhNQXFOVkNvNUdVN3pIb3J6Q1ZDZkx5WHFYU3BpNWMzTGcwVTZ6ck8wVWZILUs3UlF3?oc=5)
+
+2026-12-24
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTNDd3pDem1MODBBUjg2TjNXVHdiRG9DNXY3cEFJblZkTmF5aTFUdEUxd2xIMDBFNnNTQ1hqLUs3c0NxSVBjOER3NkJsZmUyWDFFX0dpN2IxNjBBRDh6d3BGRUItS3FUTkNOUzFzNW45WlRWRkpnaTlVTjh5cmllVEhNQXFOVkNvNUdVN3pIb3J6Q1ZDZkx5WHFYU3BpNWMzTGcwVTZ6ck8wVWZILUs3UlF3?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -422,14 +430,6 @@ Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV9
 2026-12-11
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUcxQnp3am9fMWZVc0o4WmN6SzU5QTZPTndBYUVnU0dOSE52emNUNkJYck5CbXRqdU9nQ2RfZzZ4ZlVZeTRTYWYzVmFCNHJwVzBfcEZUUi1PX2tjWGFRUHU1M1YzMzVWdjc4cFl6Zw?oc=5)
-
----
-
-### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
-
-2026-12-10
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
 
 ---
 

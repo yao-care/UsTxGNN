@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Does Vaping Cause Lung Cancer? Research and Facts](https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0NsWmk2bVdnTEZ1Q1lOXzFXRlFCNTBxVVhTNVlmZDBwUW5fTmN1dXVfLUJiYUpSSzBhUG0xYWdrVmliRHVhazFOaFFna0pqaklXbzJwSVpmVFZEelVmQUt3S0taeHpBTENYV2tES3JWbU1ZRnJMZjJNMUQwTnQ0Zg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Healthline](https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0NsWmk2bVdnTEZ1Q1lOXzFXRlFCNTBxVVhTNVlmZDBwUW5fTmN1dXVfLUJiYUpSSzBhUG0xYWdrVmliRHVhazFOaFFna0pqaklXbzJwSVpmVFZEelVmQUt3S0taeHpBTENYV2tES3JWbU1ZRnJMZjJNMUQwTnQ0Zg?oc=5)
+
+---
+
+### ["Smoking Ends in Lung Cancer": Cigarette Health Warnings Strengthened and Newly Applied](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUmFrZW50bXVfakM2akhEcFFPMjFNV3BKVUhFSURQalY4Nkh4YV9BVHZzOWtsVkdndW5GYkhBMXJGLVh3Zi1LN2JrOEJkVHFDRVNFQzU1ZWVGbHVmX3FEakp6NnR6WGRydFJ6VXdn?oc=5)
+
+---
 
 ### [Personal Trainer Diagnosed With Stage 4 Lung Cancer Shares Confusing First Symptom: ‘Complete Surprise’](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmhTb3Vfd2RuWVRNc1JaTThPOHQwUUZGN1NYUENXcEtreDQ4RWxkSkNfM1hvQ2FvVnFRUnFuVTFNeGR1UldCUGlXUURBUE1HV2FhcVhPdFB5TWJDVW95R0FkY0x2dXlzdXVLZ0VxVy13Z1haU0pLZkY4bnNBWTVBNkw0bXNWV2hDT2wyYkJJdWRmUkpkREY0dnhRNlhjMU0tQ3N2VFlZWWY0RDUydkxodw?oc=5)
 

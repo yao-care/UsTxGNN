@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 6 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 11 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (11)
+
+### [UNCW Freshman Guard Jazlyn Bowman Opens Up About Stage 3 Ovarian Cancer Battle](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdDQVB3cW9PMERDdlBfVkdXSkhNbHQ0YzVsaFZ6SHR4a0txaUJSRUpUX21NZlVyWUVmY3h6UW5NTHpzQ1R1ZkNWZkhRby0taXkySVMydE5HOVAzR09HNk5vRF82X1NxSU42RTJGR1djTmlmZEM0LWYyMEJUbjdLbk9ZQzBCZzZqbHYxR1VWZy1VbEtwMElJTjNjeFdESDBiU19pdG9wQ3BLUW9tZFllUHNUQXVDRVNjbXVuNFJXOWpqU3h2U3MxRGJkdkRXUUJuUGNFSFBjVmcwdw?oc=5)
+
+2026-12-23
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdDQVB3cW9PMERDdlBfVkdXSkhNbHQ0YzVsaFZ6SHR4a0txaUJSRUpUX21NZlVyWUVmY3h6UW5NTHpzQ1R1ZkNWZkhRby0taXkySVMydE5HOVAzR09HNk5vRF82X1NxSU42RTJGR1djTmlmZEM0LWYyMEJUbjdLbk9ZQzBCZzZqbHYxR1VWZy1VbEtwMElJTjNjeFdESDBiU19pdG9wQ3BLUW9tZFllUHNUQXVDRVNjbXVuNFJXOWpqU3h2U3MxRGJkdkRXUUJuUGNFSFBjVmcwdw?oc=5)
+
+---
+
+### [Abhishek Shankar։ Calling on Women in India to Participate in the Lancet Ovarian Cancer Commission's Global Patient Survey](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpbmhNVXJqN1N3R1ZLVy1ZNGZnQm9DNVpWaDQydW1OMnhfbTNHbGwtdnZUZTdKdGF0c3AyQkhGaWFWR1hiMS0yOWxZb1FHb2NzX2RLRElHMXpkMzRINDlMSnVkLXctcjlZTENnQUdMWHhhbG9uX0FLYWFR?oc=5)
+
+2026-12-23
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpbmhNVXJqN1N3R1ZLVy1ZNGZnQm9DNVpWaDQydW1OMnhfbTNHbGwtdnZUZTdKdGF0c3AyQkhGaWFWR1hiMS0yOWxZb1FHb2NzX2RLRElHMXpkMzRINDlMSnVkLXctcjlZTENnQUdMWHhhbG9uX0FLYWFR?oc=5)
+
+---
+
+### [UCLH begins European recruitment for experimental ovarian cancer treatment trial - London Daily News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGcxeWVhbW5QU05TSl9oc1ZBZ3lpTm4xUGZVcGVPcGkwOGtQQk1NVFBrbk5pWFh6MnJFRGNjbjhpT09sQ2NUM0FaV2F1Z1pLM0VWRlZHYXV3NlhTNWRVMjgxWlBDMGtDblNCU1NEVU1BeVVWUG93YXAzX0kwUk5Kc2hIUV9kNHJUMGtqbHBWY3RPSFp6ZVctU0JPVHNicDFMUVl3RWc4VGdSWER3akh3?oc=5)
+
+2026-12-23
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGcxeWVhbW5QU05TSl9oc1ZBZ3lpTm4xUGZVcGVPcGkwOGtQQk1NVFBrbk5pWFh6MnJFRGNjbjhpT09sQ2NUM0FaV2F1Z1pLM0VWRlZHYXV3NlhTNWRVMjgxWlBDMGtDblNCU1NEVU1BeVVWUG93YXAzX0kwUk5Kc2hIUV9kNHJUMGtqbHBWY3RPSFp6ZVctU0JPVHNicDFMUVl3RWc4VGdSWER3akh3?oc=5)
+
+---
+
+### [UK Markey Cancer Center Expands Free Ovarian Cancer Screening Program to Ashland](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5)
+
+2026-12-23
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5) · [UKNow](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTzVwRUhXaW1oRjBGeXNtWWczcGEwSUg4RFNKWGl6NGlRcjBLOHJPZFhnRk5VcnJ4TEpNTTlfMGM5UU02TVlLWXhrM3dPRXZsX01VTEdGUmZvamRVMl9MM3NJNWdVV1llZXFqNlM2d2d0d1ktbUxVNE9vWXI4RzVEY0V5dGVocDBwMTRSYmpnUDFvLXFJaXJBQzZLQ0xUZVNWMU5PWmR0X2V3clRUSjZrVEZNUQ?oc=5)
+
+---
+
+### [Detecting ovarian cancer early](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WUhLRnlWaEt6VnQyNTFFUS1ZUFBkUFB6dHJiek15RURUMVJieE5yVzFpVXE2RDRZR1M4bjZqOVZlanJqSFUzbDdtV3RyMkJwU0RMNlVFbFFnOVNPWE9F?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WUhLRnlWaEt6VnQyNTFFUS1ZUFBkUFB6dHJiek15RURUMVJieE5yVzFpVXE2RDRZR1M4bjZqOVZlanJqSFUzbDdtV3RyMkJwU0RMNlVFbFFnOVNPWE9F?oc=5)
+
+---
 
 ### [Simvastatin Trial Misses Feasibility Target in Recurrent Ovarian Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzRlQ1lPNjg3TS1uVkp2eUlaT2x1T2xoQmRISzg4UFQ3dDlvY1BjZGpROGdkalJzc3ZhT1BCODVTYW5lVGZld3dfVnRNazFFRWdrUEdPZWRTRlJUTURUV0ZCNXNQMmRFQXlzM0dud3lkSGdMZE43d2FYRUxvd3RYZ0NXYnZCNHltTEY3aWo2YUFRRnZHaTJ1MjBXMXQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (16)
 
 ### [Viral Infections May Trigger Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2xoZHlWOVBJX2x6d01vWlB0bTBYb3NlS3JOZXBFX0p6VDk0ZG1kWi0xTWdmdVNCLXlZSWlnUG9zV2VTd2NkZFBpM2VlZW0xekRxbmpEajdGaGl1dVRUWnFocUFhS1NReG5HbUg5VGFua1NBTmtUWWFWTmFtM2FUUU9ROG1xMGotbDlCX0d6M0dObVA3dThiWA?oc=5)
 
@@ -199,26 +199,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UF
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [Newborn hepatitis B vaccination rates dropped sharply after RFK Jr.-led confusion - The Hill](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHl4QmhTejFqRUpuTG4zN3ZOQ2trajFfRXZhUWdxdGZXRGxDM3RqbjBuSWxJUnpUb2xXTDJZQno3S21QdXFRTFlrV3dILXJYU29tNUU3bFZjQkxYRHFrRXV3aTFOVm8yekNZZnE4UXhwMHM0UnZUUHl5eHM4c1lISHVGd9IBiAFBVV95cUxOejhDS0x4cWJIQjJtTTFaazJZZVNYbzc3REJXbzV0MUJ5aDRiMnpfbTRaekY4WWJDdm5CeWp6Q0xfZlNFMk1kdnY4Wnlfa2NvSkpqYnhCc201NS1CZ1ltTnd4bV9iVVMwdTc4ZTItbTJ0dTducUo2NHlzN2lDb1phOG5Uenk3bHJL?oc=5)
-
-2026-11-24 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [The Hill](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHl4QmhTejFqRUpuTG4zN3ZOQ2trajFfRXZhUWdxdGZXRGxDM3RqbjBuSWxJUnpUb2xXTDJZQno3S21QdXFRTFlrV3dILXJYU29tNUU3bFZjQkxYRHFrRXV3aTFOVm8yekNZZnE4UXhwMHM0UnZUUHl5eHM4c1lISHVGd9IBiAFBVV95cUxOejhDS0x4cWJIQjJtTTFaazJZZVNYbzc3REJXbzV0MUJ5aDRiMnpfbTRaekY4WWJDdm5CeWp6Q0xfZlNFMk1kdnY4Wnlfa2NvSkpqYnhCc201NS1CZ1ltTnd4bV9iVVMwdTc4ZTItbTJ0dTducUo2NHlzN2lDb1phOG5Uenk3bHJL?oc=5)
-
----
-
-### [‘Shocking’ drop in hep B vaccination, including babies with infected mothers - NBC News](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG1aSWY0Z0VucTRnUEVoODR3dnlUazFFOFNDcEVEcVZWR29mVUhEQlBJY1VBNDYzR1ZjRGltMmREcFFPbVBUVi1FYlpiU2RwUUkxN0s3ZWx2dzd1aXZDcGtGYmE2dFhHQzlfRGp1MXR1VExkLWJvQmpSb2x6TVpEQ2h6VHp1VHRvTWFHQmFNVWtNRDJHd3R6VktrY2ZSRWJDRmFrRGhxdGhjUTdMNHh0TmRCVHA?oc=5)
-
-2026-11-24 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [NBC News](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG1aSWY0Z0VucTRnUEVoODR3dnlUazFFOFNDcEVEcVZWR29mVUhEQlBJY1VBNDYzR1ZjRGltMmREcFFPbVBUVi1FYlpiU2RwUUkxN0s3ZWx2dzd1aXZDcGtGYmE2dFhHQzlfRGp1MXR1VExkLWJvQmpSb2x6TVpEQ2h6VHp1VHRvTWFHQmFNVWtNRDJHd3R6VktrY2ZSRWJDRmFrRGhxdGhjUTdMNHh0TmRCVHA?oc=5)
 
 ---
 

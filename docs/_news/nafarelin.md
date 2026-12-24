@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nafarelin. 9 predicted indications."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nafarelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Nafarelin?">
-<strong>Nafarelin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Nafarelin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Bladder, Uterus, and Rectum Can Sag With ‘Pelvic Organ Prolapse’... Women ‘Like This’ Should Be Especially Careful](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5)
+
+---
 
 ### [86-year-old woman with prolapsed uterus at Schubert St, Binghamton NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU1oV2JFRjZDSVVvNWc4LUR5clJYSFVxMWNXbFRMbUJ4bjl2TVhaSWZ2bm41bE1WNndKcUFGNTB4bndqVXVjbXdPb2J6ZnpXUWEtLTE4ckt1RlJxV2Y5NWxsZjUwMFRSNlRRTkZHOUxaNUNvRUlXQTFIa0s1NHAwUGFCS005OFJXMHR3OTJvXzVLMnVLTnZmSTE2bEMtSGpRWFZrdTdhUVhUdHZfelZmcV8xZjQ5MmQtVmpuOVhzM0ktTFU0?oc=5)
 

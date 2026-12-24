@@ -3,9 +3,9 @@ layout: default
 title: "schwannoma (peripheral nerve schwannoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schwannoma (peripheral nerve schwannoma). 6 articles, 2 related drugs."
+description: "Health news about schwannoma (peripheral nerve schwannoma). 7 articles, 2 related drugs."
 permalink: /news/peripheral-nerve-schwannoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # schwannoma (peripheral nerve schwannoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about schwannoma (peripheral nerve schwannoma)?">
-<strong>schwannoma (peripheral nerve schwannoma)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>schwannoma (peripheral nerve schwannoma)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “schwannoma” and list
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [UK Registry Finds Vestibular Schwannoma Incidence Peaked in 2016](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2dpU1JXd3U4T3VSU3dkd0h1cm82dEdwRi1EQ1pib0V5VlN3Y0NJenNyeFFwNEgteDdoWXlLX1VuX2ZOX3FMVVZ5a3dCeG4zeVpUNVFMcG9BeFdnRkpxZ2F6VTB3Tm83ZTdUdTJTeXpBT2lBZDdiekVESW11RjJHX3dQWXpYWUhSN0VsZmM1ZnVpWjQ?oc=5)
 
@@ -46,6 +46,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ
 2026-12-22
 
 Source: [Applied Radiology](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVBtZW9Ka05UQVk4ZTRfV1pPVEd5X2hWXzdSMkcyMjZ6U0JjZjFlWkJqUnJRRDVfT1g1bThxbkRyR0s0NXJjVFVqMjljSG1VcUlPNUZCdEVLOFpycVRyRGoteHA0Rjc2NVNKeGNscEd1bnlTbE11VU1YLUlLSUJHdk9YVkVQanRsNmRITkdER3pmdnVRTks4Q1ZxNEc2OXIzTlVTRlI4czBVY0YxQ3FSOA?oc=5)
+
+---
+
+### [Losartan Boosts Checkpoint Therapy in Schwannoma Mouse Models](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
+
+2026-12-20
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
 
 ---
 

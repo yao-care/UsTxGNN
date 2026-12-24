@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 8 articles, 3 related drugs."
+description: "Health news about pancreatitis. 13 articles, 3 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>8 news articles</strong> and 3 related drugs.
+<strong>pancreatitis</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (13)
+
+### [This is Debbie, 39, and her 13-year old daughter Ella. Tragically, Debbie has been given days to live just before Christmas 💔
+
+Debbie had been admitted to Royal Oldham in August after suffering with a chest infection.
+
+But medics discovered the Bury hairdresser had pancreatitis. 
+
+She remained in hospital while her condition slowly deteriorated.
+
+Debbie was moved to intensive care last month, but last Thursday (December 17) her family were given the shattering news that there was nothing more that could be done to save her. 
+
+She has since been moved to a quieter ward to allow for visitors in her final days.
+
+Debbie's brother says the family are now doing whatever they can to support Ella. 
+
+He told the Manchester Evening News: "She's going to lose her mum, and especially at Christmas time. It could not be any worse."
+
+A fundraising page has now been launched for Debbie and Ella. Truly awful news - our thoughts are with their entire family 💔](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRXZ4dVNOSUcwNGJiMzlPZFpwY19tV1d5aHlpaDBpbGUyQlJONVVjcjBfYTZuSk05RE9uNC12bVJnSzlfeGVBUFd2MkR0OUlsNVdDeVg3VkF4TVZBR0lPbG5SYzNzQy00enJfXzRrelZndnMzb0lRd1VudVRvRF82TUlsOGJpZ29HNHRvY2JhaXFURjN0Q2RnRjJRbVhYQllzbXd2WmJoYXJtNHpwSlMwV2U0aWNBQmdjc2pYRTlDYnkzMXZ1WEhWaFFVNnQzeDNJNXh3dDBGWWNwZHBZaDJ0VWg4RFdvZw?oc=5)
+
+2026-12-24
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRXZ4dVNOSUcwNGJiMzlPZFpwY19tV1d5aHlpaDBpbGUyQlJONVVjcjBfYTZuSk05RE9uNC12bVJnSzlfeGVBUFd2MkR0OUlsNVdDeVg3VkF4TVZBR0lPbG5SYzNzQy00enJfXzRrelZndnMzb0lRd1VudVRvRF82TUlsOGJpZ29HNHRvY2JhaXFURjN0Q2RnRjJRbVhYQllzbXd2WmJoYXJtNHpwSlMwV2U0aWNBQmdjc2pYRTlDYnkzMXZ1WEhWaFFVNnQzeDNJNXh3dDBGWWNwZHBZaDJ0VWg4RFdvZw?oc=5)
+
+---
+
+### [Accidental Pancreatic Duct Cannulation Increases Post-ERCP Pancreatitis Risk Nearly Six-Fold: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUU5VQVRGYVlWWDlOcllhR1BzRDVWYWwxNEFxN2pLRnIxRTYtejNJYXhJYjhnYmJjNlg4cFBvMEp1TU9uQnpjSWF5SjhWNzF3NWdKWVN3WkxwVmNpeDE1YlAzWTcyemRkeGpFRERxclhNUG5paG12X1V1ZUp6czE3WFRBR1lBdTdUM1NTYWRNQWtKaUZRd3JpWU1PZGw3SFFLS0NxZEdYaFo0NWhSSzlDazZRVDN1eGVJXzU2Xzllb1IxVmdZM3lSNmxiSXJaS1dKQUxHd1JnMEItRWF4Y2Q1RUY5anVWcWdiWmpJ0gHwAUFVX3lxTE1BSXY5UmlFbEFHV3JRaXdOS0RQdUVZNHY3aXk3c3VObW02MDI0SkN1QnpJUnFGNm5HN19UOHo4Y3ZIZm1wTWlnMXZ1S2VRbURIelIxSmttLWxZdVFTeFZ0ZDFaR3VJNnZ2b0FVUjlZVjR3bG00dGcxN3JxaWw1aF8xMWFNeTl4Y0xNeTE4Y2FCMlN6X3g3azd4TXR3YkRrdjI1YW4xbWNoc1AtaC1jWU5BaGpxaWQ0ZGVUN2pVRUVFMEdZVUFIbjhNOW5pWTgzSUdpem1EOE9Gd2ZYQS1kcWs5LWtmQWl4N042Sk1takFSZQ?oc=5)
+
+2026-12-24
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUU5VQVRGYVlWWDlOcllhR1BzRDVWYWwxNEFxN2pLRnIxRTYtejNJYXhJYjhnYmJjNlg4cFBvMEp1TU9uQnpjSWF5SjhWNzF3NWdKWVN3WkxwVmNpeDE1YlAzWTcyemRkeGpFRERxclhNUG5paG12X1V1ZUp6czE3WFRBR1lBdTdUM1NTYWRNQWtKaUZRd3JpWU1PZGw3SFFLS0NxZEdYaFo0NWhSSzlDazZRVDN1eGVJXzU2Xzllb1IxVmdZM3lSNmxiSXJaS1dKQUxHd1JnMEItRWF4Y2Q1RUY5anVWcWdiWmpJ0gHwAUFVX3lxTE1BSXY5UmlFbEFHV3JRaXdOS0RQdUVZNHY3aXk3c3VObW02MDI0SkN1QnpJUnFGNm5HN19UOHo4Y3ZIZm1wTWlnMXZ1S2VRbURIelIxSmttLWxZdVFTeFZ0ZDFaR3VJNnZ2b0FVUjlZVjR3bG00dGcxN3JxaWw1aF8xMWFNeTl4Y0xNeTE4Y2FCMlN6X3g3azd4TXR3YkRrdjI1YW4xbWNoc1AtaC1jWU5BaGpxaWQ0ZGVUN2pVRUVFMEdZVUFIbjhNOW5pWTgzSUdpem1EOE9Gd2ZYQS1kcWs5LWtmQWl4N042Sk1takFSZQ?oc=5)
+
+---
+
+### [Christmas feasting: Could your pet’s festive treats cause pancreatitis?](https://news.google.com/rss/articles/CBMingFBVV95cUxNbXZUTUdtM3YyMUc0M2FnVjBaX0RQUkJ4ZmMtVHVqREJOeEsyM0RpVUVCQ3I3NE5vMFRnSDVtV0FoY0JzclIyaHEwdmlSbkV2ZG5ySkNuWnRhRlBZSm9mQm56RnA0eDhxMkkwSjN0T0RsRHQ5ZlktMWF6Y0laTWtqcllqZ1U0dnFKcTU4MTcyUWpRemgya0xIR3ZQbUw0dw?oc=5)
+
+2026-12-23
+
+Source: [https://franklintimes.co.nz/](https://news.google.com/rss/articles/CBMingFBVV95cUxNbXZUTUdtM3YyMUc0M2FnVjBaX0RQUkJ4ZmMtVHVqREJOeEsyM0RpVUVCQ3I3NE5vMFRnSDVtV0FoY0JzclIyaHEwdmlSbkV2ZG5ySkNuWnRhRlBZSm9mQm56RnA0eDhxMkkwSjN0T0RsRHQ5ZlktMWF6Y0laTWtqcllqZ1U0dnFKcTU4MTcyUWpRemgya0xIR3ZQbUw0dw?oc=5)
+
+---
+
+### [Etiology, radiological severity, and in-hospital outcomes of acute pancreatitis in two hospitals in the Aseer region of Saudi Arabia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GaW5sTGZkOE9MU3UxMDVSaEFxUEJYZlNtS1ZSZmJsNmp4clp2TldlWUFmODNEVkNvRjdUaU1yeU5USm9jQjhHd1RQTmE5ZjBsZmlQOGtYc1hEeno4WUhF?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GaW5sTGZkOE9MU3UxMDVSaEFxUEJYZlNtS1ZSZmJsNmp4clp2TldlWUFmODNEVkNvRjdUaU1yeU5USm9jQjhHd1RQTmE5ZjBsZmlQOGtYc1hEeno4WUhF?oc=5)
+
+---
+
+### [Hemoadsorption in Severe Hypertriglyceridemia-Induced Acute Pancreatitis: An 87% Reduction in Serum Triglycerides After a Single Session](https://news.google.com/rss/articles/CBMigwJBVV95cUxPcDR5bGVEZVJrWUxWck9rQ1k0TGdtZ1Y5TmlKNFVJVXJ5Z3hMWXFwc2doYU1VV2dfc0JNZWJLMUkzcDJ3d0J5aEVTSmpXS1pXTDRrRW15Uk9RQkNwLWwzNFlZd09IdFVIdUlEaW45a18wUkdydzQ0ZXcyTkI1cUZkUzI4LWE5MmJhUm5hYm1SQTF4T1d5anZ3MVJIY0ZvVTJKNHlxcUdEZUNleFBiUHdXak9FSG1qeUh5a2t6b2RtQzlEVGlhZ1htMl9HOTRFaVRRTTROSEpnTUNDMXRZbjQwaXFhWjFGYzdTTDdnUkdSeG1Xb3RheWU2Wk1tRkRTX0kzdnVB?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPcDR5bGVEZVJrWUxWck9rQ1k0TGdtZ1Y5TmlKNFVJVXJ5Z3hMWXFwc2doYU1VV2dfc0JNZWJLMUkzcDJ3d0J5aEVTSmpXS1pXTDRrRW15Uk9RQkNwLWwzNFlZd09IdFVIdUlEaW45a18wUkdydzQ0ZXcyTkI1cUZkUzI4LWE5MmJhUm5hYm1SQTF4T1d5anZ3MVJIY0ZvVTJKNHlxcUdEZUNleFBiUHdXak9FSG1qeUh5a2t6b2RtQzlEVGlhZ1htMl9HOTRFaVRRTTROSEpnTUNDMXRZbjQwaXFhWjFGYzdTTDdnUkdSeG1Xb3RheWU2Wk1tRkRTX0kzdnVB?oc=5)
+
+---
 
 ### [Pancreatitis Scan Revealed Cysts in 3 Organs and a Rare Fluid-Filled Adrenal Tumor](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSVJOenFtdXQwQ1MwYXJvX3BPaWlYTDlqc1FoanhBbDd3ekZyY29ZNHJFa1hHX0E1Mm41aVhjNXBiM19VaWFIbTRtWFdMRmxKai1HR0xMcVJwSnBaYktCd29ad3VJR0RlYUZhcnlidS1CTFNhZWdJak92QmlUUFkyRVk5UzV4OG1XQ0hYLU52RHB4d1BYVEpjOUtHTF9nUndFbG5YcTJhT28wUF8z?oc=5)
 

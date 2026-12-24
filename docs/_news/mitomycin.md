@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mitomycin. 7 predicted indications."
 permalink: /news/mitomycin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Mitomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Mitomycin?">
-<strong>Mitomycin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Mitomycin</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Mitomycin with the latest he
 <p><a href="{{ '/drugs/mitomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Mauna Kea Technologies moves closer to reimbursement for a pancreatic cyst examination - Idéal Investisseur](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYl92MUlQbzQtcmFnUEFuRU5wdm1KbXBaamxjYkRfWlQ4ZmxYSXdVSk9SOHdTazE4RENFQm9rdE9TMnA1dGJ6QVRBWWhpUVZTdW9KWXpkT0RJUlNwYnVCYXg5RU9IMmtYVkdzOTlDeUNkQmpvUlVNdEIxb3NoRkFDSmxUX2NBQlYtODREaHpXWFhFSUI0Zm5uTzVqc0RFSk5xaFBlLXBQZ0Fmb0c5dmN2OEs1MTRwQ185dWtVSXNqX183SnVjQnowaXI1THFlYldQYTZZZkJyUTVFbmd1X3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pancreatic cyst</span>
+
+<span class="news-basis">Link: “pancreatic cyst” → predicted indication “pancreatic intraductal papillary-mucinous neoplasm” (L5)</span>
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYl92MUlQbzQtcmFnUEFuRU5wdm1KbXBaamxjYkRfWlQ4ZmxYSXdVSk9SOHdTazE4RENFQm9rdE9TMnA1dGJ6QVRBWWhpUVZTdW9KWXpkT0RJUlNwYnVCYXg5RU9IMmtYVkdzOTlDeUNkQmpvUlVNdEIxb3NoRkFDSmxUX2NBQlYtODREaHpXWFhFSUI0Zm5uTzVqc0RFSk5xaFBlLXBQZ0Fmb0c5dmN2OEs1MTRwQ185dWtVSXNqX183SnVjQnowaXI1THFlYldQYTZZZkJyUTVFbmd1X3c?oc=5)
+
+---
 
 ### [King’s College Hospital London – Dubai first in MENA to introduce advanced tech for pancreatic cyst assessment - Gulf News](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ2ktUk9ra2dDdHV4TklVU2hDXzR1NWZLRnNGMFB0Sjk2QUpZX2VzSXIwNWpTaXA3RHZuOU80TEVTNWVLeENMdWlJdVotVHV2OERLNVRzLXdvMXRUOWhDRnVjQXlNMndxd1lHekpSYTdoeDFlVzFWT1Zzb1daWkZjeDNoNmlwRWNCeWUyU1gtd3B1WXprbGFYam1zYzZ2dW9odjR3TGV6dk9XVGZXUjNTNF9lbnBCbHdLTlpaMHhkTkZJek80X1FoZEF2c0M5RktDWm93dTE5QjVQYkF0c002Qng2T2JBUdIB-AFBVV95cUxNWDRZbU5yVm5Nbk5SajAzcHdTTVNQQ2JDRGUtOVBxLUhoWVAtTUlnV2RlekhjMHh1bmIwWWw2TU5HTDRsNkltWlZFV2NEdHVnRDBhRnRVZkVMWVVzaWRhZ2FLNWVtNTExb0pwb0lpaU9YeHhMcWJVOFVNSDZLSndVWDdhNmJOQVBwWkpyVjZScXA3SGxnaFJBVXZpaXRINXQwQ3d5SUdHa3FhWTBWSkRXa0J6YU1GZEVRdUEwekd4MkhpclRma1hiT3NXT3VqZ1VFcmNES0d5a1BuSHIzWlVSdW4wUXBFU1p0WHlGaWRBNlhYektHcHNXag?oc=5)
 

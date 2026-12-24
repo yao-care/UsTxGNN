@@ -41,7 +41,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -136,12 +136,12 @@
     {
       "url": "/news/alectinib/",
       "title": "Alectinib News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/alfuzosin/": [
@@ -244,12 +244,12 @@
     {
       "url": "/news/amifampridine/",
       "title": "Amifampridine News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 49
+      "count": 48
     }
   ],
   "/drugs/amikacin/": [
@@ -467,12 +467,12 @@
     {
       "url": "/news/arsenic/",
       "title": "Arsenic News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -511,7 +511,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 30
+      "count": 29
     }
   ],
   "/drugs/atezolizumab/": [
@@ -1123,7 +1123,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/depression/",
@@ -1162,12 +1162,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "Cabergoline News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 49
+      "count": 48
     }
   ],
   "/drugs/cabotegravir/": [
@@ -1458,12 +1458,12 @@
     {
       "url": "/news/ceritinib/",
       "title": "Ceritinib News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/cetirizine/": [
@@ -1686,7 +1686,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1694,13 +1694,13 @@
       "count": 29
     },
     {
-      "url": "/news/anxiety/",
-      "title": "nervousness (anxiety) News",
-      "count": 4
-    },
-    {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
+      "count": 5
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "nervousness (anxiety) News",
       "count": 4
     },
     {
@@ -2039,6 +2039,18 @@
       "count": 1
     }
   ],
+  "/drugs/dalteparin/": [
+    {
+      "url": "/news/dalteparin/",
+      "title": "Dalteparin News",
+      "count": 1
+    },
+    {
+      "url": "/news/neuropathy-painful/",
+      "title": "painful neuropathy (neuropathy, painful) News",
+      "count": 1
+    }
+  ],
   "/drugs/danazol/": [
     {
       "url": "/news/danazol/",
@@ -2114,7 +2126,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/liposarcoma/",
@@ -2211,7 +2223,7 @@
     {
       "url": "/news/desipramine/",
       "title": "Desipramine News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2221,7 +2233,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/desonide/": [
@@ -2257,12 +2269,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Desvenlafaxine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -2568,7 +2580,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/dolutegravir/": [
@@ -2702,7 +2714,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/doxycycline/": [
@@ -2797,12 +2809,12 @@
     {
       "url": "/news/duloxetine/",
       "title": "Duloxetine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -2835,12 +2847,12 @@
     {
       "url": "/news/duvelisib/",
       "title": "Duvelisib News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -2874,12 +2886,12 @@
     {
       "url": "/news/ecallantide/",
       "title": "Ecallantide News",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/pancreatitis/",
       "title": "pancreatitis News",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/efavirenz/": [
@@ -3159,12 +3171,12 @@
     {
       "url": "/news/esketamine/",
       "title": "Esketamine News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/eslicarbazepine/": [
@@ -3229,12 +3241,12 @@
     {
       "url": "/news/etoposide/",
       "title": "Etoposide News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/everolimus/": [
@@ -3694,21 +3706,21 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Fluvoxamine News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 41
-    },
-    {
-      "url": "/news/anxiety/",
-      "title": "nervousness (anxiety) News",
-      "count": 4
+      "count": 43
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
+      "count": 5
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "nervousness (anxiety) News",
       "count": 4
     },
     {
@@ -3947,12 +3959,12 @@
     {
       "url": "/news/gepirone/",
       "title": "Gepirone News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/glucagon/": [
@@ -4136,12 +4148,12 @@
     {
       "url": "/news/histrelin/",
       "title": "Histrelin News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pelvic-organ-prolapse/",
       "title": "prolapsed uterus (pelvic organ prolapse) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/hyaluronidase/": [
@@ -4597,17 +4609,17 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 19
+      "count": 24
+    },
+    {
+      "url": "/news/pancreatitis/",
+      "title": "pancreatitis News",
+      "count": 13
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 11
-    },
-    {
-      "url": "/news/pancreatitis/",
-      "title": "pancreatitis News",
-      "count": 8
     }
   ],
   "/drugs/landiolol/": [
@@ -4794,7 +4806,7 @@
     {
       "url": "/news/levomilnacipran/",
       "title": "Levomilnacipran News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -4804,7 +4816,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/levothyroxine/": [
@@ -4927,19 +4939,19 @@
     {
       "url": "/news/lorlatinib/",
       "title": "Lorlatinib News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/losartan/": [
     {
       "url": "/news/losartan/",
       "title": "Losartan News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -5121,12 +5133,19 @@
     {
       "url": "/news/megestrol/",
       "title": "Megestrol News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 6
+      "count": 11
+    }
+  ],
+  "/drugs/meloxicam/": [
+    {
+      "url": "/news/meloxicam/",
+      "title": "Meloxicam News",
+      "count": 1
     }
   ],
   "/drugs/memantine/": [
@@ -5400,12 +5419,12 @@
     {
       "url": "/news/metreleptin/",
       "title": "Metreleptin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/peripheral-nerve-schwannoma/",
       "title": "schwannoma (peripheral nerve schwannoma) News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/rhabdoid-tumor/",
@@ -5538,12 +5557,12 @@
     {
       "url": "/news/mitomycin/",
       "title": "Mitomycin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pancreatic-intraductal-papillary-mucinous-neoplasm/",
       "title": "pancreatic cyst (pancreatic intraductal papillary-mucinous neoplasm) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/mitoxantrone/": [
@@ -5669,12 +5688,12 @@
     {
       "url": "/news/nafarelin/",
       "title": "Nafarelin News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pelvic-organ-prolapse/",
       "title": "prolapsed uterus (pelvic organ prolapse) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/naphazoline/": [
@@ -6015,12 +6034,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Olanzapine News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/oliceridine/": [
@@ -6172,12 +6191,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Oxazepam News",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
@@ -6218,7 +6237,7 @@
     {
       "url": "/news/paclitaxel/",
       "title": "Paclitaxel News",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/palbociclib/": [
@@ -6440,7 +6459,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/schizophrenia/",
@@ -6561,7 +6580,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -6772,12 +6791,12 @@
     {
       "url": "/news/pralatrexate/",
       "title": "Pralatrexate News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
@@ -7284,12 +7303,12 @@
     {
       "url": "/news/ramucirumab/",
       "title": "Ramucirumab News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 16
+      "count": 18
     }
   ],
   "/drugs/ranitidine/": [
@@ -7513,7 +7532,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 10
+      "count": 8
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -7552,12 +7571,12 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 49
+      "count": 48
     }
   ],
   "/drugs/ropinirole/": [
@@ -7743,12 +7762,12 @@
     {
       "url": "/news/selumetinib/",
       "title": "Selumetinib News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/peripheral-nerve-schwannoma/",
       "title": "schwannoma (peripheral nerve schwannoma) News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/rhabdoid-tumor/",
@@ -7777,7 +7796,12 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 41
+      "count": 43
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "agoraphobia News",
+      "count": 5
     },
     {
       "url": "/news/anxiety/",
@@ -7787,11 +7811,6 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraines (migraine disorder) News",
-      "count": 4
-    },
-    {
-      "url": "/news/agoraphobia/",
-      "title": "agoraphobia News",
       "count": 4
     },
     {
@@ -7974,12 +7993,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
-      "count": 18
+      "count": 16
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 10
+      "count": 8
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -8046,7 +8065,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     }
   ],
@@ -8506,7 +8525,7 @@
     {
       "url": "/news/thyroid/",
       "title": "Thyroid News",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/migraine-disorder/",
@@ -8644,12 +8663,12 @@
     {
       "url": "/news/topotecan/",
       "title": "Topotecan News",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 6
+      "count": 11
     }
   ],
   "/drugs/toremifene/": [
@@ -8702,7 +8721,7 @@
     {
       "url": "/news/tranylcypromine/",
       "title": "Tranylcypromine News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -8712,7 +8731,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/trastuzumab-strf/": [
@@ -8748,7 +8767,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/hypertension/",
@@ -8770,7 +8789,7 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/depression/",
@@ -8785,7 +8804,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -9100,12 +9119,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -9137,7 +9156,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -9256,7 +9275,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/mantle-cell-lymphoma/",

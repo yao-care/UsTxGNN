@@ -64,6 +64,14 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswa
 
 ---
 
+### [Reduce your dementia risk by ‘snacking’ on daylight - The Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXh6VmVycTNTSW9YVWMzUGU4S0c0ZnlDTHRiLTF2NkRQSkpmYzBGUXlZd1ExNmRucF9Ga1dkZ3JhaTUtejN0YUNSRXBSWEVEYmV2Y2tlczlFaWU5V0dicVVVSGFsVFlGUTlsUnZ2RUt5V1l3d25KYUVSR1M4UWdDRHBFVGZzd1JWamlHWm96WWQ0dGdxUFBPS1k5LS1PM09F?oc=5)
+
+2026-12-23
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXh6VmVycTNTSW9YVWMzUGU4S0c0ZnlDTHRiLTF2NkRQSkpmYzBGUXlZd1ExNmRucF9Ga1dkZ3JhaTUtejN0YUNSRXBSWEVEYmV2Y2tlczlFaWU5V0dicVVVSGFsVFlGUTlsUnZ2RUt5V1l3d25KYUVSR1M4UWdDRHBFVGZzd1JWamlHWm96WWQ0dGdxUFBPS1k5LS1PM09F?oc=5)
+
+---
+
 ### [Metro Atlanta father fights for 5-year-old son diagnosed with rare "childhood Alzheimer's" disorder - CBS News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2RvUWxjZjMzS2pIblczNWRIb25ua2RzTXN3c3VBaHowc1F2UHNHV3g3d1NyV1BRQU00VEswbm0wZmx5UjBUcExrS25QbXE3Z3dEbWQ3dlQ3a2tpZjJEWUZxSElfX1RqVTBoSWpZc253ZjdMRDZrNURUcWV0VXVyUk1ZcTRCY3ZsNFVITHZpZjF5dHhBT24zek5kT1p1N3JGYmxIRmk3Umd1cUViVTNyRXU4TXV0aVN4RzlIX08xSEx5eGlWTlhnYWR3d1lPZGc?oc=5)
 
 2026-12-22
@@ -421,14 +429,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjllYlMx
 2026-12-09
 
 Source: [StudyFinds](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QcUZoeUVGRTRNOWhIWWhXTG5KS1o0QjQwM0JWLWY3bUZoeFRGMl9LV1pNNWRHVHhGX3lOS0RKbWd1RUppV2lTOHNrbEJPN0RQeVF5QjNfai11OE0?oc=5)
-
----
-
-### [Five minutes of vigorous activity a day linked to 50% lower risk of dementia - The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngyV0ozWExtZ2UyMlZyVGNBNkRUTVFNd3VKNnBBOTR5Yi1ab3k4MWE3TXpvblpuaWh6SlE3NWNYdVk2UXMyTEpidGRnYnlLLU40eHMzbDlodXlKR19YbU8yblAzVHc0MVNNV3Rhdi1XLV84TUxUT1Vqdl9nX1RBZmN1STBTdDhDNVlBYkMyLXljeTdycUdxU3FR?oc=5)
-
-2026-12-09
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngyV0ozWExtZ2UyMlZyVGNBNkRUTVFNd3VKNnBBOTR5Yi1ab3k4MWE3TXpvblpuaWh6SlE3NWNYdVk2UXMyTEpidGRnYnlLLU40eHMzbDlodXlKR19YbU8yblAzVHc0MVNNV3Rhdi1XLV84TUxUT1Vqdl9nX1RBZmN1STBTdDhDNVlBYkMyLXljeTdycUdxU3FR?oc=5)
 
 ---
 

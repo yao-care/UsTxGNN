@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Clonidine News
@@ -244,6 +244,16 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVW9
 
 ---
 
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+---
+
 ### [Ascletis Starts Phase I Trial of Once-Weekly Oral Obesity Drug ASC36_37o - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzZRdnpVbGFxNGhUamxCdndxYlZDRHhBVTAxYTJHdkZIZXBtVktfVTFuYktpQThhREl0dUc1MlVsWm1zeVpwZW84M1dsbHBxa21NaXhMTHZwYTdMZ0tSYzdLTGhqb3RVVDlsU2pENjV3TVhtV0hFV3FfVWw5bk9CU1RxcXdUVkNITTVOaUtTZzJqb0JJZVVBUEZEYnE3OV9GeDgyRmFWZ00wczVkTG9Yakh2eHNFeDA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">obesity</span>
@@ -301,6 +311,16 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMirwFBV
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1NkQ2FYTW1iRnY1NnNsNXdMUE8zeXhoU1Fnb1k1aGV4Qy1GWWFaVTMzYjYzdHRPYUQ4YlcybWQ2MFgzOEJiVjJaUElYQ2p1bXZxVGNSbkI4blU3YWVqRUl5Vy16a292TFhBV01aeTBYbmZiWFUtRWVhczlfUEdpdUZKVHY1RG9ZS0dxUjBHVE9Sc3pUSTNBZndFRjVEdm9Pel9hekVWdjhPRmJq?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNU
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQX244ZmFoR3V0NV93ZW1FdFNwTE1BTWQxM1JabVdiLXhnZk9qMFp1X0FJRGtJbW5zbEdPVU5sbXZHU0xvRGpscnpKU1U2TEdGYV9kTFNoVzJBQjhvMGQwcGhkQVRJbkdQc1ROajJWdnJHSlZsVkljRW90cUJUcHoyWDhQQTA2em5KZ2MtZXBSOTZPdmZKaHZ6TDdDNWc?oc=5)
-
----
-
-### [What’s the link between obesity and psoriatic disease? Understanding the bigger picture - The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95cUxPUFdSVm12REthQW5jZmRsX0pRTG5RazhSRGVYa2V3T0cza1J5Vk1GYjNtZkJzYjM4d2tRLUhMVDVxUXp6cUQzV1NBaXAzak1admxMeUlyeXRpU010akIxZ3FWQUIxMWROandQZnU1VWRfOGVNMFVHcG9TcE9uV3FPSkhqLXYzUXphMWViR2gyaUxCajFfNjhmSTlxdnJ3dnRwV2RzS21PNzFQN0pSeU9IRHc0MDh5MHpIaFFHcnJDcUJNdlc2eFdxUE13ZGV6aTFKQ2VOcGZ4SlZjNS1EYTFjWWtsSWhFbGx6WWxUbnBUS3F0dC15WnBjZEwxMGZWQjZYdFRSbzUxQ3lVT3NwRmFGYzJCcWFqdDdWdFlQbzlZRl9BangzVUVrQXgyWV8?oc=5)
-
-2026-12-14 <span class="news-indication-tag">psoriatic disease</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95cUxPUFdSVm12REthQW5jZmRsX0pRTG5RazhSRGVYa2V3T0cza1J5Vk1GYjNtZkJzYjM4d2tRLUhMVDVxUXp6cUQzV1NBaXAzak1admxMeUlyeXRpU010akIxZ3FWQUIxMWROandQZnU1VWRfOGVNMFVHcG9TcE9uV3FPSkhqLXYzUXphMWViR2gyaUxCajFfNjhmSTlxdnJ3dnRwV2RzS21PNzFQN0pSeU9IRHc0MDh5MHpIaFFHcnJDcUJNdlc2eFdxUE13ZGV6aTFKQ2VOcGZ4SlZjNS1EYTFjWWtsSWhFbGx6WWxUbnBUS3F0dC15WnBjZEwxMGZWQjZYdFRSbzUxQ3lVT3NwRmFGYzJCcWFqdDdWdFlQbzlZRl9BangzVUVrQXgyWV8?oc=5) · [Omak-Okanogan County Chronicle](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZG41N2tHbUJBSmhyZFVCMHI1cE1rX2tZZUNDaHZaZ2NOSHQyQlhHS1dpclJGNVJSakxsQUVUX1lDUjVNR2lhQ2ZoQWZBOXVtcEpfMEVTRkEwVmViNzFZWnJRTXV4SlpjMjZWcEp3QV9saGtsaFd2bHdGOFB4d1lkTEhzUVY2b3VuaHlUSEx0VEVTTXBCbVdXczFoU09iQ2E0NDdpMnNHTkpVQjBhOW5GaGFIa2hZcmEzdHVGUGc5SUhGd2RnSmFfYXc3d2w5RTVpbzR5dURrZlZjYjV0TTlLX1U4bkJNNWtsN0NRRExLY3M2RHpNaUR3VzJrMkRRR2wtZW1kekE5dWd5b3hKdGNobnQtT2xtajl3U1ZqMmJyYjhkSzRlRi0zNzdn?oc=5) · [Kemmerer Gazette](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVjBxUFNmZmFqRDZRQUM5dTZMRDAtblpQNk9KUjAxZEVsZHV4dGsyWEx3eEdOdXdHc3ZpaEZZOFo0UHNUV0RvS1ctZTQ5X2FpOTdjT0tUeE0yV0lTNmlqZHo1YUdvTXE4TlVhak5IM2dwcHUxLV9STW5heHJOVnN6Tm43TFk3eFZIanR0LVBtb1FrXzRlTk0zUXNIRE5ZTHdCcVNIbUhEbTdrYjFBcDVoaU0wNGpPQXhPVjZIYmZXak9PaWJsMURkYkVqV3hTRmZQR3lxSy0wQVl2WEROUGlRVVBnajl0Zw?oc=5)
-
----
-
-### [Short exercise test may help predict pulmonary hypertension progression - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
 
 ---
 

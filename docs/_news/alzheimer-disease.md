@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # dementia (alzheimer disease) News
@@ -32,11 +32,35 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
+### [Northern Michigan parents blindsided by 8-year-old daughter's dementia - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+2026-12-24
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+---
+
+### [Alzheimer’s Shot Shows Promising Results in First Human Trial](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbldkaWxfa3NZOXRXX1pmX2QwR3RtRWJWRmgtYUFQcGNWalZIY3VJNm5pclEyX3psWEpsZmptd2Z5bjR4YzBOSmNLaUd5UDNlVnN5REJSUDlPQW9CVVM2ZTUteTJFZlN4X3pfZW5ZeWpmYXJLUEFRWk1YN3lvMVJqYVhpZTEyQXM5VG84NWlaRzBQX1NlOEIxcGhB?oc=5)
+
+2026-12-23
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbldkaWxfa3NZOXRXX1pmX2QwR3RtRWJWRmgtYUFQcGNWalZIY3VJNm5pclEyX3psWEpsZmptd2Z5bjR4YzBOSmNLaUd5UDNlVnN5REJSUDlPQW9CVVM2ZTUteTJFZlN4X3pfZW5ZeWpmYXJLUEFRWk1YN3lvMVJqYVhpZTEyQXM5VG84NWlaRzBQX1NlOEIxcGhB?oc=5)
+
+---
+
 ### [New Research Says These Three Factors Are Linked to Significantly Higher Risk of Dementia](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswaGtCY1JWTDJVUE1DaWRxY0hjRnU0aEJtMG9fc0hqWmM1V1ZvSGdCeFUxODhKRzJNWEdjbVlqQmJIVHN4MWdPcWRsUWRnUVNfQjBsZ1BjdWtzWVRSeHcwV1hOY1F2ODRQWU5iR0xDa2JPZ2JBYktPTDVNeERZM2o?oc=5)
 
 2026-12-23
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEJzQUswaGtCY1JWTDJVUE1DaWRxY0hjRnU0aEJtMG9fc0hqWmM1V1ZvSGdCeFUxODhKRzJNWEdjbVlqQmJIVHN4MWdPcWRsUWRnUVNfQjBsZ1BjdWtzWVRSeHcwV1hOY1F2ODRQWU5iR0xDa2JPZ2JBYktPTDVNeERZM2o?oc=5)
+
+---
+
+### [Metro Atlanta father fights for 5-year-old son diagnosed with rare "childhood Alzheimer's" disorder - CBS News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2RvUWxjZjMzS2pIblczNWRIb25ua2RzTXN3c3VBaHowc1F2UHNHV3g3d1NyV1BRQU00VEswbm0wZmx5UjBUcExrS25QbXE3Z3dEbWQ3dlQ3a2tpZjJEWUZxSElfX1RqVTBoSWpZc253ZjdMRDZrNURUcWV0VXVyUk1ZcTRCY3ZsNFVITHZpZjF5dHhBT24zek5kT1p1N3JGYmxIRmk3Umd1cUViVTNyRXU4TXV0aVN4RzlIX08xSEx5eGlWTlhnYWR3d1lPZGc?oc=5)
+
+2026-12-22
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2RvUWxjZjMzS2pIblczNWRIb25ua2RzTXN3c3VBaHowc1F2UHNHV3g3d1NyV1BRQU00VEswbm0wZmx5UjBUcExrS25QbXE3Z3dEbWQ3dlQ3a2tpZjJEWUZxSElfX1RqVTBoSWpZc253ZjdMRDZrNURUcWV0VXVyUk1ZcTRCY3ZsNFVITHZpZjF5dHhBT24zek5kT1p1N3JGYmxIRmk3Umd1cUViVTNyRXU4TXV0aVN4RzlIX08xSEx5eGlWTlhnYWR3d1lPZGc?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMimgFBVV95cUxObngy
 2026-12-08
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWI3eDVqbkg5dTVFZlJVSENXaE1mMFd4QTNxU3BXRlNBNmg1X21Yamg4TUtNWF83Z1FLZlhaamJkODFUdDQ4V2ZkQjl0ZW56b1RzLUhKSHNNZlVNWFRCWkcyUTh4RjlBQmUyNTlmSlRFZnRsa0JYWDdzc0VUZ1FGSVZwMHBUTmxTNWRVRlMzTHhJQ3JkUmhKQjB6cXYxcjZTa3dPejZZcUZIS3BGNzhZVTVwZ2RTNWdYNDk4QjQ1NmRWX2FiYXc?oc=5)
-
----
-
-### [4 over-the-counter meds that could increase your dementia risk - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2ZYZXMxb0hiQndmVk91NjlpbGh1WXpPdFRRR0NkMFZidEpsS1VpdlRkZFRhNm11c3p2cWJVQzE3REg3Z0Q1UDRqalZCZHJfdi02WU9Oc3d1cXd5Tk5fSWhKSGZlMEd5LVVjR0d2WmtETnEzVGx5cEJjajNwTnhaY1hUUE9xMnJOb3FqcjBXYlo4RjZ4UjBfaUFwNA?oc=5)
-
-2026-12-08
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2ZYZXMxb0hiQndmVk91NjlpbGh1WXpPdFRRR0NkMFZidEpsS1VpdlRkZFRhNm11c3p2cWJVQzE3REg3Z0Q1UDRqalZCZHJfdi02WU9Oc3d1cXd5Tk5fSWhKSGZlMEd5LVVjR0d2WmtETnEzVGx5cEJjajNwTnhaY1hUUE9xMnJOb3FqcjBXYlo4RjZ4UjBfaUFwNA?oc=5)
-
----
-
-### [Science Suggests These Foods May Help Reduce Your Risk of Cognitive Decline](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
-
-2026-12-06
-
-Source: [EatingWell](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVGF1NDFaTjJoQTc3cktKYmNscVBBR1JlcVg2UmNONUx0UWgweXlPU3R5cGI0NUhieEwwOGNRV0w1ajlXWnBsYW45bUNBV3V0dWN4QXFTYXJoMlRBR0dWT29LQ2JhY0N2NGFjWnRndnozRUNiWmlaUl9NRFc?oc=5)
-
----
-
-### [Five health conditions may be mistaken for old age - or Alzheimer's - The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNESU5xd0I1dG9QWURrVkdaQ0tFRXAxX0twdXJJS3BzanR4SzVLemdveU5uNFF2eUI2X2RaVndZaXBoUzFfNU5JQ29kd25nVF95dGJJYkhGNS1ENnRQZE5HVF9nSmE4aWQ0QlUwYlpFaVptTmZUZlBZR3VjcE9seE42dmdnS2dTUFZVWTNza9IBlAFBVV95cUxNNGx2dmExaE4tTl9pRlZjT05LYjZWZ1ZqcndxUlJ1MTFUVUtCOWhGOE5YT3NUYjhuMWRCN0hSVEZjWldzTkYtX1pBdnZEWjNoSlRYUEU0TnA0bFh1ZjBWMWRHaHFCQkg4VGxUV3Fqc0NhLU03QWtST1kwUkdlbDk4ckVCTVdWSW1rRE5BLWRFM0l1ekpY?oc=5)
-
-2026-12-06
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNESU5xd0I1dG9QWURrVkdaQ0tFRXAxX0twdXJJS3BzanR4SzVLemdveU5uNFF2eUI2X2RaVndZaXBoUzFfNU5JQ29kd25nVF95dGJJYkhGNS1ENnRQZE5HVF9nSmE4aWQ0QlUwYlpFaVptTmZUZlBZR3VjcE9seE42dmdnS2dTUFZVWTNza9IBlAFBVV95cUxNNGx2dmExaE4tTl9pRlZjT05LYjZWZ1ZqcndxUlJ1MTFUVUtCOWhGOE5YT3NUYjhuMWRCN0hSVEZjWldzTkYtX1pBdnZEWjNoSlRYUEU0TnA0bFh1ZjBWMWRHaHFCQkg4VGxUV3Fqc0NhLU03QWtST1kwUkdlbDk4ckVCTVdWSW1rRE5BLWRFM0l1ekpY?oc=5)
 
 ---
 

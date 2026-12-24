@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telavancin. 9 predicted indications."
 permalink: /news/telavancin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Telavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Telavancin?">
-<strong>Telavancin</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
+<strong>Telavancin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Telavancin with the latest h
 <p><a href="{{ '/drugs/telavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [Frankie Valli’s cause of death revealed as ‘pneumonia due to respiratory failure’ - Steamboat Radio](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDN5US1pVmh5aS1iZHdiWjE3WUJMYXdpV1hNUHJIUUd0ZXZvbnhFdVdrTjRNVEg1Uk12RVFpR2NtU2I0eDhEbWtJb0NER01EVEJxX1VTeWhQUnJwa3B1MktENmJnTFV4VUhsUVZXQTdQZnREVDliQXhmOVhnWG5SNlgwX1p6QUtEeTFpbGdvYlNMaXhGWGZpMGdqS2VILUxoYjUwVkw4RGZoMnlCNHRNY05adm1EQXhkeDIydFZB?oc=5)
 
@@ -70,6 +70,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [WFLA](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVBza1duV0phYkpUVzl6QnJwVTR3RkZTMXExdkhLOEdBWFJvZEN1QjFPMUw2SmNldEp3dDc0endOZ2RwMkM2ZVMzWlZmNGszcDVidHMtYmJwdmdESUFJbTVMS3U0YURPSHVVOGhJbWxUWmZoalo5N2hrYXd3ZWR4UEFiTGh1TlRlVGRjSE9OTHpUbXVvVlRSY1NqSlBJYlRtbUZB0gGoAUFVX3lxTE1IZHIwb1VaRXJyMHZNMEc2TFRCYnQ1bU12M2ttV0ozN1pTZklJUDliaHRWbi1aeXFPX0YwMWZTN3ZDSFZpemdXdWV6Q0dIZE1kWERtQmNGc3ZZTE1qQVM3RlB2eG5UVElJZTAyZHNSbEF2c0hNbmxxRFZIaXl3aF9nWWFvLXpKeWhnNGpRR2QzQ3pUWkluNC1Ga09LY1BjMEJ0Wm4xc1RfTg?oc=5)
+
+---
+
+### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">MGUS</span>
+
+<span class="news-basis">Link: “MGUS” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
 
 ---
 

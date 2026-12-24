@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lubiprostone. 10 predicted indications."
 permalink: /news/lubiprostone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Lubiprostone News
@@ -324,6 +324,16 @@ Source: [Agência FAPESP](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN
 
 ---
 
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+---
+
 ### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
@@ -351,6 +361,16 @@ Source: [The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cU
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjV
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Oninvest](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDU2dXZSWTVvYkdxcDFPYzEyR3ZUZVRyM3ZZRC1kSmkxb2hfaFlIaklDU1djOEZ3MTBKVURfWTRTWnBYTnM1ZjBpcWdiLVZPREhUbjJQeXIwcTdLbXVpblZkenFoVm81S1N6QXJHWnc1WTRBeXdwRFh4WVRrSEZ6SFdvRjlrWUtpM01DYThHVGNkakRJSXpOVnBzUjg2aks5Z281VE1rc3VjZ3JtbW5DQQ?oc=5)
-
----
-
-### [Absci stock price target raised to $19 by BTIG on hair loss trial data - Investing.com Australia](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXIxajhiTWc2QUVHYUtGRlduQjZXNDZMU1VVa1pDUk9tTHM3ODdycFNpaFFsdmNuQm9YQTJvSTFiSDBVRVktdE4yX1VvNGYwRVNrcVlSZndzQndGd0ZfRDlHOE5DSUl4MEt0Qjhlak15NFdEX2lJV1pMeC1kcnBHSVFWTS1pamR4Z1lIOU9LTGNsQUx1VUVnYjg5UUtDVThFMHVPZEotd2N5cTBtNE5ydHN6ZjdSYjlqZGE2RFFTRUV1Y0h2VUJtWmVn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Investing.com Australia](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXIxajhiTWc2QUVHYUtGRlduQjZXNDZMU1VVa1pDUk9tTHM3ODdycFNpaFFsdmNuQm9YQTJvSTFiSDBVRVktdE4yX1VvNGYwRVNrcVlSZndzQndGd0ZfRDlHOE5DSUl4MEt0Qjhlak15NFdEX2lJV1pMeC1kcnBHSVFWTS1pamR4Z1lIOU9LTGNsQUx1VUVnYjg5UUtDVThFMHVPZEotd2N5cTBtNE5ydHN6ZjdSYjlqZGE2RFFTRUV1Y0h2VUJtWmVn?oc=5)
-
----
-
-### [Absci stock rating reaffirmed by H.C. Wainwright on ABS-201 hair loss data](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbS02cGNaLTc1bExwbFZEVzluNWgtendmVlhUa1Y1enpTdnJFczE0WjFNbWhuZjZIY0xfMW1RejBFR1hSeVlBcEJ2NG9KNkhiRXF2eFc2bk1hbFZKUTVoRnFkdjlxU195TTBfR2ZOTUN4X2ZnbHE2SlpYR3REVGMwekVuTFcwc1FYNTdWS19jSkh5c0Y2NEpJTk5XOFRjLTNnUXg0NTZPRGlmcFNYZmhCXzdkQ0xrb3JaWEp3TE5DVUQ1eXdQd3J1Mkxzcw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbS02cGNaLTc1bExwbFZEVzluNWgtendmVlhUa1Y1enpTdnJFczE0WjFNbWhuZjZIY0xfMW1RejBFR1hSeVlBcEJ2NG9KNkhiRXF2eFc2bk1hbFZKUTVoRnFkdjlxU195TTBfR2ZOTUN4X2ZnbHE2SlpYR3REVGMwekVuTFcwc1FYNTdWS19jSkh5c0Y2NEpJTk5XOFRjLTNnUXg0NTZPRGlmcFNYZmhCXzdkQ0xrb3JaWEp3TE5DVUQ1eXdQd3J1Mkxzcw?oc=5)
 
 ---
 

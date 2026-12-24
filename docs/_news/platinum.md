@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Platinum. 10 predicted indications."
 permalink: /news/platinum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Platinum News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Platinum with the latest hea
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">urinary bladder carcinoma<span class="indication-tag">📰 bladder cancer</span></li>
 <li class="indication-matched">infiltrating bladder urothelial carcinoma<span class="indication-tag">📰 muscle-invasive bladder cancer</span></li>
-<li>non-invasive bladder urothelial carcinoma</li>
+<li class="indication-matched">non-invasive bladder urothelial carcinoma<span class="indication-tag">📰 NMIBC</span></li>
 <li>bladder urachal urothelial carcinoma</li>
 <li>bladder signet ring cell adenocarcinoma</li>
 <li>bladder colonic type adenocarcinoma</li>
@@ -44,16 +44,6 @@ This page combines the AI-predicted indications for Platinum with the latest hea
 
 ## Related News (50)
 
-### [The 26 Coolest Scientific Achievements of 2026 - The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5)
-
----
-
 ### [Takeout containers could be fueling colorectal cancer: study - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNYUpoRUlpc29vczNPa2RtYWVadHpjcVBjOE9wRmhkSDMzbVRNSE1XeE5yc2Y5bHJYcm9RZWswSDFnMDNEN3AxbGlsYklHd0NxNEwyS0NLRnMtTEcwbW15RFlEQWpxNC1XZ1pXZV9Tc1VCeGwzZEpDQTJMUUNxZmI1RGd2Rm5UUjlRQ0ZCbW8wX1g0WXV3ejBVbXJXSjdYUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -61,6 +51,36 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNYUpoRUlpc29vczNPa2RtYWVadHpjcVBjOE9wRmhkSDMzbVRNSE1XeE5yc2Y5bHJYcm9RZWswSDFnMDNEN3AxbGlsYklHd0NxNEwyS0NLRnMtTEcwbW15RFlEQWpxNC1XZ1pXZV9Tc1VCeGwzZEpDQTJMUUNxZmI1RGd2Rm5UUjlRQ0ZCbW8wX1g0WXV3ejBVbXJXSjdYUQ?oc=5)
+
+---
+
+### [FDA expands ANKTIVA plus BCG use for adults with BCG-unresponsive NMIBC](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkVIdXNWSzlXVGt0ZjhqTU4yMlJsTXVQUGZST2taQmdHUWpPa0NsSEF1ejJ0eE9EVGVwd01iU3YwZlZKNUp0VXFrRVhlaVMxUnB4TF8zZ3JwS3pFdzl0ZHlmX3ZzMXlpTTBZSzRhYU1MQjg4SEIxWi1aclY4ZHA5ZktkZVVZT01wd1VrVXBpR3lmOWY4QUNzLV9RSmRLUGJIclBKdkx6OHRId090aklNb3R6TVJSQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [WACH.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkVIdXNWSzlXVGt0ZjhqTU4yMlJsTXVQUGZST2taQmdHUWpPa0NsSEF1ejJ0eE9EVGVwd01iU3YwZlZKNUp0VXFrRVhlaVMxUnB4TF8zZ3JwS3pFdzl0ZHlmX3ZzMXlpTTBZSzRhYU1MQjg4SEIxWi1aclY4ZHA5ZktkZVVZT01wd1VrVXBpR3lmOWY4QUNzLV9RSmRLUGJIclBKdkx6OHRId090aklNb3R6TVJSQQ?oc=5)
+
+---
+
+### [Turning a Breast Cancer Diagnosis Into a Mission to Save Lives - Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
+
+---
+
+### [Real-world study examines UGN-102 use for low-grade NMIBC - Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjNmcWxLZ0djYjRHZXdCeDlsV1ZqYW9zWjlsUzB2bXd2T0czQmFyQjhKN1BQUGltRW1yT3p5MlFBS3lFMGRXaTZTS3pSTWlBZkpWb0hJTWl4c192bmZiWWZsRE5rd0tKVV94MWpnU2xkOHExMzdGb1RxYXAtbG1zak5fcS1vRkNTNmFJWmdDcGoyZlM4alE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjNmcWxLZ0djYjRHZXdCeDlsV1ZqYW9zWjlsUzB2bXd2T0czQmFyQjhKN1BQUGltRW1yT3p5MlFBS3lFMGRXaTZTS3pSTWlBZkpWb0hJTWl4c192bmZiWWZsRE5rd0tKVV94MWpnU2xkOHExMzdGb1RxYXAtbG1zak5fcS1vRkNTNmFJWmdDcGoyZlM4alE?oc=5)
 
 ---
 
@@ -201,6 +221,26 @@ Source: [Black Health Matters](https://news.google.com/rss/articles/CBMigwFBVV95
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fZXI3YUFNOThJREJ0R1A0NHd1NkpZZ2pwbzlIQmswRzFKTVBiQnUzLUxac2Y5Z0pSS3pUSUd1R0JEWmMteVRHOFZEVk1SekhpclFtY3NCUFBqODhaR0tfYzRZRTJ0WnppbGMyZ1Q0SE1UN3d0MTJSX0NPNA?oc=5)
+
+---
+
+### [Defining BCG-Unresponsive Disease in Papillary-Only NMIBC - Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHQ0UDZRYURSeFp4LWxCTjBaYU1KcDRKZHE1Y0dSWFRSaERielVWY0QwaEEwWjM3Z2pYeGxzTmRhQWZ4QkExbWNpOVdHUU1RdnhYakl4a1NpTWdlMlhRdGt5UjhrcE52NjVrRkdDbW82bjFqckFsWUMyLWp3d0x2N0JGOFpVSVpxTXphc2NhTVdMUlpvSGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHQ0UDZRYURSeFp4LWxCTjBaYU1KcDRKZHE1Y0dSWFRSaERielVWY0QwaEEwWjM3Z2pYeGxzTmRhQWZ4QkExbWNpOVdHUU1RdnhYakl4a1NpTWdlMlhRdGt5UjhrcE52NjVrRkdDbW82bjFqckFsWUMyLWp3d0x2N0JGOFpVSVpxTXphc2NhTVdMUlpvSGc?oc=5)
+
+---
+
+### [Bladder Preservation in BCG-Unresponsive, Papillary-Only NMIBC - Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NMSVBIN3BmTUstVkJKejR4bVNELXcwUE1KTV9GR1g1Q2hXaUZYUHhDTjBlZGxqT1lYd2NkVGFOSm5PLXpBYnNlNVVHTkQtSGhVLXRyLXN6VjFaM3k5dUxPdW14SUtsVktldGNQNUYwcmZ3TmxucVVodjc3anJXNXJGZHpvMmNOUEVqNms0a0JySmFqcnZkckhJd0pUQm9N?oc=5)
+
+2026-12-22 <span class="news-indication-tag">NMIBC</span>
+
+<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2NMSVBIN3BmTUstVkJKejR4bVNELXcwUE1KTV9GR1g1Q2hXaUZYUHhDTjBlZGxqT1lYd2NkVGFOSm5PLXpBYnNlNVVHTkQtSGhVLXRyLXN6VjFaM3k5dUxPdW14SUtsVktldGNQNUYwcmZ3TmxucVVodjc3anJXNXJGZHpvMmNOUEVqNms0a0JySmFqcnZkckhJd0pUQm9N?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQejhL
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2); “bladder cancer” → predicted indication “urinary bladder carcinoma” (L1)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWY1Sm54Y2RwVkpHeHFyaUFlcUxsTkJ6MjI0RUNUamRMOTN2Nm5ZMVVqS1RZSXVOR3Yzc05YV3NlaHNqY081UDdUMjdtN3B3ejkzLXozN3JCRWEyZ05ZbXZPTVZPRENxMDlraExHb2xkSThDRmFES0g0LWtOTFNrRkJBZ2xxZVpEZFFuVkU0WTU4WFBl?oc=5)
-
----
-
-### [Japan Approves ctDNA-Guided Atezolizumab for Adjuvant Treatment of Muscle-Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
-
-2026-12-21 <span class="news-drug-tag">Atezolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span> <span class="news-indication-tag">muscle-invasive bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2); “bladder cancer” → predicted indication “urinary bladder carcinoma” (L1); “muscle-invasive bladder cancer” → predicted indication “infiltrating bladder urothelial carcinoma” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMGowTHZhNC1FRG41aDlSbmMzQ3o5a1RhTlhlU3JYaWE3M0pxQXBqaVhNcmp1bW5CREpKQ0lEUHZBMVFHUVk0azY2Y0JhTVN0Ql9EVFUwZi02c2RtbVhxM0lVaVFMMV9SbVlxcnhqc2NyckpHdzJacVln?oc=5)
-
----
-
-### [How Diet and Meal Timing May Help People With Kidney Cancer - Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTZaOEZSeTdqQUw5dVJ5V0lIdkhKUHlBY1hzMC1lb3NiTnRIYkNjemkzcXdDZU1Ob1N5QjdvQi1pam81VHdWVDBVc2k3c0E2ME43RlJUZmFYSFlFbnNkbDBMNzU3bmJ3OTVnYjh3WnpGSzRNZkZNMmRmSFh1VTVUMWZOQ1REUTdIdDJmNV9QcHV4Undy?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTZaOEZSeTdqQUw5dVJ5V0lIdkhKUHlBY1hzMC1lb3NiTnRIYkNjemkzcXdDZU1Ob1N5QjdvQi1pam81VHdWVDBVc2k3c0E2ME43RlJUZmFYSFlFbnNkbDBMNzU3bmJ3OTVnYjh3WnpGSzRNZkZNMmRmSFh1VTVUMWZOQ1REUTdIdDJmNV9QcHV4Undy?oc=5)
-
----
-
-### [BGB-43395 Takes On CDK4/6 Inhibitors Head-to-Head in First-Line HR+/HER2– Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkZHSDBzT0pxWTk0TXdDb2RHQjdjT3EtRHhWOF9WeUJoanJYWWlUclpFTDh0bHJIQ01EQlBQMExvaXgzVGJyTk9Nb2cwaVpOeUowSXlqY01LMWRCOHg4bkwxRVh1eVRvYVh6UUctbnQ2cmJNZVBWUHUwb1FTSEF6ZzJLaC15ZzFESXFGVUNadk9oZVdObjJuU2syeE43ZW9iVXhoZGt2SlFfZ2gzV083LTJST3AzbE41Nm4xS2dfUjRDekk?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkZHSDBzT0pxWTk0TXdDb2RHQjdjT3EtRHhWOF9WeUJoanJYWWlUclpFTDh0bHJIQ01EQlBQMExvaXgzVGJyTk9Nb2cwaVpOeUowSXlqY01LMWRCOHg4bkwxRVh1eVRvYVh6UUctbnQ2cmJNZVBWUHUwb1FTSEF6ZzJLaC15ZzFESXFGVUNadk9oZVdObjJuU2syeE43ZW9iVXhoZGt2SlFfZ2gzV083LTJST3AzbE41Nm4xS2dfUjRDekk?oc=5)
-
----
-
-### [Kidney Cancer Liquid Biopsies Show Promise but Remain Investigational](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWlyM0x6SVNCQkZwNjhneG1JY3ZlRFJfMkduYWl0SVRPbl9MWk1UaTRjVng5cnF6aW9DcWdBV25CQmZJa2VOZDhFczd6SEtwYnNWUDd3ZDNKMlpoTlVVME9zT0RaYS11YnhpdWVMbkY0MHBaYVFDeVA1YVdHX3JQWFlCSjVqUWZIaGRXM2ZJaUE2NEJCNG1KZEtn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWlyM0x6SVNCQkZwNjhneG1JY3ZlRFJfMkduYWl0SVRPbl9MWk1UaTRjVng5cnF6aW9DcWdBV25CQmZJa2VOZDhFczd6SEtwYnNWUDd3ZDNKMlpoTlVVME9zT0RaYS11YnhpdWVMbkY0MHBaYVFDeVA1YVdHX3JQWFlCSjVqUWZIaGRXM2ZJaUE2NEJCNG1KZEtn?oc=5)
 
 ---
 

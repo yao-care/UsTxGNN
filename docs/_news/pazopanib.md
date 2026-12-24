@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pazopanib. 6 predicted indications."
 permalink: /news/pazopanib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Pazopanib News
@@ -40,16 +40,6 @@ This page combines the AI-predicted indications for Pazopanib with the latest he
 
 ## Related News (50)
 
-### [The 26 Coolest Scientific Achievements of 2026 - The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5)
-
----
-
 ### [Takeout containers could be fueling colorectal cancer: study - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNYUpoRUlpc29vczNPa2RtYWVadHpjcVBjOE9wRmhkSDMzbVRNSE1XeE5yc2Y5bHJYcm9RZWswSDFnMDNEN3AxbGlsYklHd0NxNEwyS0NLRnMtTEcwbW15RFlEQWpxNC1XZ1pXZV9Tc1VCeGwzZEpDQTJMUUNxZmI1RGd2Rm5UUjlRQ0ZCbW8wX1g0WXV3ejBVbXJXSjdYUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
@@ -57,6 +47,16 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNYUpoRUlpc29vczNPa2RtYWVadHpjcVBjOE9wRmhkSDMzbVRNSE1XeE5yc2Y5bHJYcm9RZWswSDFnMDNEN3AxbGlsYklHd0NxNEwyS0NLRnMtTEcwbW15RFlEQWpxNC1XZ1pXZV9Tc1VCeGwzZEpDQTJMUUNxZmI1RGd2Rm5UUjlRQ0ZCbW8wX1g0WXV3ejBVbXJXSjdYUQ?oc=5)
+
+---
+
+### [Turning a Breast Cancer Diagnosis Into a Mission to Save Lives - Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
 
 ---
 

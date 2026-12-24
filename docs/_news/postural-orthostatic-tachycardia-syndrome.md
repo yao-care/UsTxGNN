@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 16 articles, 8 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 24 articles, 8 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>16 news articles</strong> and 8 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>24 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,71 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (24)
+
+### [Hotel manager ordered chimney pots be covered with plastic bags; then a guest’s room was filled with poisonous gas: ‘selfish actions to save money’](https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1pZN3BvUDNfOXhiVUdXZE5oaHhIUlNoa0tlREFrcFFNTk1sSnl6dTk5TGtkUWtKUFFKVGJUXzVvRkhEdmF0QTI3MEtldlZFZXNvU09pY2M1X01vbDl1SVEzTEwzQzBFbDVuUVJKVUJqejNmODJqbzdjcjVBX1dPMkE4cUpTaW5Vc2dmTUd3WDZEQQ?oc=5)
+
+2026-12-24
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1pZN3BvUDNfOXhiVUdXZE5oaHhIUlNoa0tlREFrcFFNTk1sSnl6dTk5TGtkUWtKUFFKVGJUXzVvRkhEdmF0QTI3MEtldlZFZXNvU09pY2M1X01vbDl1SVEzTEwzQzBFbDVuUVJKVUJqejNmODJqbzdjcjVBX1dPMkE4cUpTaW5Vc2dmTUd3WDZEQQ?oc=5)
+
+---
+
+### [First £5 million of wider Greater Manchester High Streets Fund pots now available to local businesses - I Love Manchester](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlFSNUlMRzFSYUN1MC1GdWctcmxmRnlsY0hlYUJvdHA0MmRlelpBRUx4VlVQNkI4UGxhNlMwUDhLSDUxSGlhOVZST1dvUzEzZkNmWTJfaWYxcGV4Z3BnZEpvWlVDYUZURFBHQjhqZ3pqaFRUVmhhYUNSZ1pja0ZuVFp6OE9KNkhiWTZOa1h4amI?oc=5)
+
+2026-12-23
+
+Source: [I Love Manchester](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlFSNUlMRzFSYUN1MC1GdWctcmxmRnlsY0hlYUJvdHA0MmRlelpBRUx4VlVQNkI4UGxhNlMwUDhLSDUxSGlhOVZST1dvUzEzZkNmWTJfaWYxcGV4Z3BnZEpvWlVDYUZURFBHQjhqZ3pqaFRUVmhhYUNSZ1pja0ZuVFp6OE9KNkhiWTZOa1h4amI?oc=5)
+
+---
+
+### [Stars' Joel Kiviranta: Pots goal Tuesday - CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3dWl1SXFXZFJtZkJCNm00Xzl0YUxyazVRVVk5VGxLNXdPcjNuTEo3NklNdnhQZzl3MUZNSGhXT090c1lDcHppLU9ZVnVJa2JSdDNPM3hkWE9DOXZBZk5haVdxUmRXYzhZVU16TVJVOE93aE5Fc2wwaXJVR0k2VmhmOUVRZVVySG5ubzl3?oc=5)
+
+2026-12-23
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGd3dWl1SXFXZFJtZkJCNm00Xzl0YUxyazVRVVk5VGxLNXdPcjNuTEo3NklNdnhQZzl3MUZNSGhXT090c1lDcHppLU9ZVnVJa2JSdDNPM3hkWE9DOXZBZk5haVdxUmRXYzhZVU16TVJVOE93aE5Fc2wwaXJVR0k2VmhmOUVRZVVySG5ubzl3?oc=5)
+
+---
+
+### [Joel Kiviranta News: Pots goal Tuesday](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZwSjg5WEQyWF90ZzZweTBLQTV3T0N3RFM3YkJ0TzVCUHFsWEZ4bzZFYzAxblRDcEUtLWdXQkF0VTd4V3lKODVkeENDM3VadmhkQmJDNmszelhuN1FPbEFaaURfUlZaVUk0RXBDX2Z3WFY4dFJ3T2lnVnBQMzJyUEFKcGtJUDN3SlZNV18tYw?oc=5)
+
+2026-12-23
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZwSjg5WEQyWF90ZzZweTBLQTV3T0N3RFM3YkJ0TzVCUHFsWEZ4bzZFYzAxblRDcEUtLWdXQkF0VTd4V3lKODVkeENDM3VadmhkQmJDNmszelhuN1FPbEFaaURfUlZaVUk0RXBDX2Z3WFY4dFJ3T2lnVnBQMzJyUEFKcGtJUDN3SlZNV18tYw?oc=5)
+
+---
+
+### [Virginia watermen urged to report missing crab pots, potential for their return - WBOC TV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcHhOMWN6QkdLZzZwczJFdGU4WWlfX2lGZkhtSklPSm00emd5VVBxd0hwNGZKZm5QeDd5dEZPR2Q4VzVWT0ZNbFRXeWxnZlcyTUZ3dk1ZMFpWdEVzNEJDWTlUTGVBMVA3djJPY01yRV9jZ3NrNV9MM19FbjdaSlRlSlJieGFTQk1tY01jTC1iWUpCdzducm5iZFVESkxaeU5QbnRDQ1NsWHA5akw5MkZfZlZ5cGNyMXZOMmxfNkZMLURDdmJUMnVDaWVyRzBYS3dHREstSkpJTS1aSEtYUEtwdFZmVmJ2TFZuZkE?oc=5)
+
+2026-12-23
+
+Source: [WBOC TV](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcHhOMWN6QkdLZzZwczJFdGU4WWlfX2lGZkhtSklPSm00emd5VVBxd0hwNGZKZm5QeDd5dEZPR2Q4VzVWT0ZNbFRXeWxnZlcyTUZ3dk1ZMFpWdEVzNEJDWTlUTGVBMVA3djJPY01yRV9jZ3NrNV9MM19FbjdaSlRlSlJieGFTQk1tY01jTC1iWUpCdzducm5iZFVESkxaeU5QbnRDQ1NsWHA5akw5MkZfZlZ5cGNyMXZOMmxfNkZMLURDdmJUMnVDaWVyRzBYS3dHREstSkpJTS1aSEtYUEtwdFZmVmJ2TFZuZkE?oc=5)
+
+---
+
+### [Christmas Cracker – Three Hot Pots I Want to Take On – Market Form](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4Uk8wcVJsR1FBV3R4V2stcXBvVWxrZTVCbC1WWlhENmxnYjJkaU1pRFIwQV9HUVZUc2RZ?oc=5)
+
+2026-12-23
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4Uk8wcVJsR1FBV3R4V2stcXBvVWxrZTVCbC1WWlhENmxnYjJkaU1pRFIwQV9HUVZUc2RZ?oc=5)
+
+---
+
+### [Missing Silver Pots Of Chittoor Sreekrishna Swami Temple Under State Board A Matter Of Grave Concern:...](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01OUzVxS3pZeHg3TURmMlliTEJLTVJBemEtWjVRUTM3aVRYclpRRUhNRG1xUlcwUTNyS2pUeEdRMXZxVkx3VFdRYmtnS2ZwVDYtS01GUFpKakZTdlR2X09ZbkFhUjl0U2dpZ3o2M0dhSXE0VUhjLU9OY1lySWU5NzVFbDB6TlhfREx5ak1VbDFLMTRlNFdVNGx2eGt6el9YRVNpTnNrY9IBrAFBVV95cUxPaTVKUmpyaElJWmdpRU9Wamx2VExQMExQQm91cFZDMDRPeVZ0cDdwRTBoeFlXTUpVTzQzMkF6d3NlTEdHZEZNYmJMbTRvd2Y0VWJMN3RfMFpPWmlrbHlMQkZfYXU0NWEyWjNOQ3hnaWF5dUhoOUFjLWZxdUE2VWNLbnN0YzU0Y0FVcDQ5MHNZSXlncHUtNXVfTXpMZEYzdU1yLWp6dm5CdFpseTNP?oc=5)
+
+2026-12-23
+
+Source: [Verdictum](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01OUzVxS3pZeHg3TURmMlliTEJLTVJBemEtWjVRUTM3aVRYclpRRUhNRG1xUlcwUTNyS2pUeEdRMXZxVkx3VFdRYmtnS2ZwVDYtS01GUFpKakZTdlR2X09ZbkFhUjl0U2dpZ3o2M0dhSXE0VUhjLU9OY1lySWU5NzVFbDB6TlhfREx5ak1VbDFLMTRlNFdVNGx2eGt6el9YRVNpTnNrY9IBrAFBVV95cUxPaTVKUmpyaElJWmdpRU9Wamx2VExQMExQQm91cFZDMDRPeVZ0cDdwRTBoeFlXTUpVTzQzMkF6d3NlTEdHZEZNYmJMbTRvd2Y0VWJMN3RfMFpPWmlrbHlMQkZfYXU0NWEyWjNOQ3hnaWF5dUhoOUFjLWZxdUE2VWNLbnN0YzU0Y0FVcDQ5MHNZSXlncHUtNXVfTXpMZEYzdU1yLWp6dm5CdFpseTNP?oc=5)
+
+---
+
+### [Kerala HC asks State to probe disappearance of silver pots from Chittoor temple](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUJzU0dBaGdKaFQ5S1VJcXZjNEllTk9faDE2dUR5RnV6enNXTXY4SVFYMVFFOXM4dWJ1NkJ4YXkzMGtRZzNwNWh3VVZLOWVXbzJDMnJfMHVqNFZfc25pbktGVWQ1azE2Qk01WjJzSTJqcEtGbVV6eDdJVHFmb2xWYkxWNU9LWEV2TTFYbGpCbE1UR1lsbWdRY0FNa05FQ1BjcUhvTFlUUzQzR1lWNS1EMm1n?oc=5)
+
+2026-12-23
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUJzU0dBaGdKaFQ5S1VJcXZjNEllTk9faDE2dUR5RnV6enNXTXY4SVFYMVFFOXM4dWJ1NkJ4YXkzMGtRZzNwNWh3VVZLOWVXbzJDMnJfMHVqNFZfc25pbktGVWQ1azE2Qk01WjJzSTJqcEtGbVV6eDdJVHFmb2xWYkxWNU9LWEV2TTFYbGpCbE1UR1lsbWdRY0FNa05FQ1BjcUhvTFlUUzQzR1lWNS1EMm1n?oc=5)
+
+---
 
 ### [HMRC clarifies more detail on IHT on pension pots - Business & Accountancy Daily](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDR2YzZJcWJHbVNiR1ZkTS1YRGdUUzg5ckx6OUxXLWR5RzBhbEdtakhHemt2MUFfcGxhU2IzM3dxNFQ5ZVhRQURvQXJkZDdpWWV6Ujd5eXJQNkhPTzVPcTh3b0l6VGtVeGxwVjd2NnptRDZkR1hjVDZsSVFhS2pyaw?oc=5)
 

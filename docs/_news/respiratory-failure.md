@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 5 articles, 2 related drugs."
+description: "Health news about respiratory failure. 6 articles, 2 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>respiratory failure</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Frankie Valli’s cause of death revealed as ‘pneumonia due to respiratory failure’ - Steamboat Radio](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDN5US1pVmh5aS1iZHdiWjE3WUJMYXdpV1hNUHJIUUd0ZXZvbnhFdVdrTjRNVEg1Uk12RVFpR2NtU2I0eDhEbWtJb0NER01EVEJxX1VTeWhQUnJwa3B1MktENmJnTFV4VUhsUVZXQTdQZnREVDliQXhmOVhnWG5SNlgwX1p6QUtEeTFpbGdvYlNMaXhGWGZpMGdqS2VILUxoYjUwVkw4RGZoMnlCNHRNY05adm1EQXhkeDIydFZB?oc=5)
 
@@ -77,6 +77,14 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VRk9nOWNsY
 2026-12-22
 
 Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5) · [Limapagi](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PckdzejBHZlNSM2NYU1NoMDJmc1FIdC1Qc0lTWXM2a2VQalp4MmdtYzZDaDVvcFVYcGRKZG9aZW5hWktyZ3paRDZFM0MzU3B3Qlo0anloZlVQeUVjMXVmTzBB?oc=5) · [bsinews.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUVpRTDk0RHRsMkxQQTNDeW9zUUlPaHczSGJrcjdWZm44cnV5UDk2X01ib1ExWmtmR0IybU5Odkp1YkFxOTRiUFUzTW5WclBKV1pPcUd6VHdYN0NDT2xGNFpXMWJ0RmM?oc=5)
+
+---
+
+### [Persistent fever, respiratory failure due to Strongyloides septicemia, and multiple organ failure.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
+
+2026-12-21
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
 
 ---
 

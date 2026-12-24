@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Warning: There is a risk of lifelong infection with Strongyloides worms.](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Strongyloides</span>
+
+<span class="news-basis">Link: “Strongyloides” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxORGhNaXJGR2h1N251dFBmOWZRSmRLT2pWMzdLbjZLRm9HbGVPRl93VmxlYWdDU1dMbXNQdHVOdURxcDJRdlNLaElMZUpqVHh0T041QjdXaEVJbEpraFhMd092dTVfQllCOGZoYkc2YVNxMDBIa3ZMQV9nTWI3d2Nka1FGcnhvT3FSZGw1eVVZM2VuZw?oc=5)
+
+---
+
+### [Persistent fever, respiratory failure due to Strongyloides septicemia, and multiple organ failure.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Strongyloides</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “Strongyloides” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
+
+---
 
 ### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
 

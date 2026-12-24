@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bendamustine. 10 predicted indications."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Bendamustine News
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 <li>breast mucosa-associated lymphoid tissue lymphoma</li>
 <li>tonsillar lymphoma</li>
 <li>MALT lymphoma</li>
-<li>relapsing-remitting multiple sclerosis</li>
+<li class="indication-matched">relapsing-remitting multiple sclerosis<span class="indication-tag">📰 RRMS</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/bendamustine/' | relative_url }}">View full drug report →</a></p>
@@ -44,13 +44,13 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 
 ## Related News (50)
 
-### [The 26 Coolest Scientific Achievements of 2026 - The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5)
+### [Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
 
-2026-12-23 <span class="news-indication-tag">cancer</span>
+2026-12-23 <span class="news-indication-tag">RRMS</span>
 
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+<span class="news-basis">Link: “RRMS” → predicted indication “relapsing-remitting multiple sclerosis” (L5)</span>
 
-Source: [The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5)
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
 
 ---
 
@@ -61,6 +61,16 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNYUpoRUlpc29vczNPa2RtYWVadHpjcVBjOE9wRmhkSDMzbVRNSE1XeE5yc2Y5bHJYcm9RZWswSDFnMDNEN3AxbGlsYklHd0NxNEwyS0NLRnMtTEcwbW15RFlEQWpxNC1XZ1pXZV9Tc1VCeGwzZEpDQTJMUUNxZmI1RGd2Rm5UUjlRQ0ZCbW8wX1g0WXV3ejBVbXJXSjdYUQ?oc=5)
+
+---
+
+### [Turning a Breast Cancer Diagnosis Into a Mission to Save Lives - Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTZaOE
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkZHSDBzT0pxWTk0TXdDb2RHQjdjT3EtRHhWOF9WeUJoanJYWWlUclpFTDh0bHJIQ01EQlBQMExvaXgzVGJyTk9Nb2cwaVpOeUowSXlqY01LMWRCOHg4bkwxRVh1eVRvYVh6UUctbnQ2cmJNZVBWUHUwb1FTSEF6ZzJLaC15ZzFESXFGVUNadk9oZVdObjJuU2syeE43ZW9iVXhoZGt2SlFfZ2gzV083LTJST3AzbE41Nm4xS2dfUjRDekk?oc=5)
-
----
-
-### [Kidney Cancer Liquid Biopsies Show Promise but Remain Investigational](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWlyM0x6SVNCQkZwNjhneG1JY3ZlRFJfMkduYWl0SVRPbl9MWk1UaTRjVng5cnF6aW9DcWdBV25CQmZJa2VOZDhFczd6SEtwYnNWUDd3ZDNKMlpoTlVVME9zT0RaYS11YnhpdWVMbkY0MHBaYVFDeVA1YVdHX3JQWFlCSjVqUWZIaGRXM2ZJaUE2NEJCNG1KZEtn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWlyM0x6SVNCQkZwNjhneG1JY3ZlRFJfMkduYWl0SVRPbl9MWk1UaTRjVng5cnF6aW9DcWdBV25CQmZJa2VOZDhFczd6SEtwYnNWUDd3ZDNKMlpoTlVVME9zT0RaYS11YnhpdWVMbkY0MHBaYVFDeVA1YVdHX3JQWFlCSjVqUWZIaGRXM2ZJaUE2NEJCNG1KZEtn?oc=5)
 
 ---
 

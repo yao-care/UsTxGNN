@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about seasonal flu (influenza). 27 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # seasonal flu (influenza) News
@@ -93,6 +93,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWx
 2026-12-17
 
 Source: [The BMJ](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Mdl9wT2hWdklDWkR4R1FldDBTQ2RhZk84Q0t6RWtkZVNRdVhBVUhTZHE2WldBSzBXUTJzLW9JTUtWOFVKaTQya3dRSTZUdVZPcDJFV2w1UzRKcVk?oc=5)
+
+---
+
+### [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial - The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHp2QXJReG9ndDlFcURmQjhjRWxZZDA4elN1Y0t0YXA5Slpkekg2ekpSa1JRTVhEOTRveGRJRFRvOGZsT1RvU0dWMGpmRjJIRmh0bWNrY3NHcWRyWjdGWjdMN0tfWnpObXgzWVhHRU9mNFBNdGFrWUdBUG9ZMjRIQ0hRMHpLWXl6dDlqaXB0bzA?oc=5)
+
+2026-12-17
+
+Source: [The Lancet](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHp2QXJReG9ndDlFcURmQjhjRWxZZDA4elN1Y0t0YXA5Slpkekg2ekpSa1JRTVhEOTRveGRJRFRvOGZsT1RvU0dWMGpmRjJIRmh0bWNrY3NHcWRyWjdGWjdMN0tfWnpObXgzWVhHRU9mNFBNdGFrWUdBUG9ZMjRIQ0hRMHpLWXl6dDlqaXB0bzA?oc=5)
 
 ---
 
@@ -237,14 +245,6 @@ Source: [The Boston Globe](https://news.google.com/rss/articles/CBMijgFBVV95cUxP
 2026-11-24
 
 Source: [CNN](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSDVQX2tUa2Z5ZHcwRV8ycmZ1dWMxSWoyZ19fbW9iVnNPNG1XWTdqS0Z4OVZ3Mm9VS01yTW9uZTJMb2h4blBUbGl5aFg0eG9WalV2bGQ5cWNyMGw2UUhpWW4tcFZXRkxaVWRsQUJ3?oc=5)
-
----
-
-### [Bird flu detected among cows at Grant County dairy farm](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXRTRWtsVFROeERUa3ZiUUpFRDZzRUZCZWlWbnNKX3hGMjVIV1FVNHh4cFhTSmc1SktMWVA2NTRONDU1TDNyQTV0MWdZQ2hPYjZJa0ludU1ORURfUFZpVEZnT3FOUXRqZFVoTWRsb0VPQ0dGb3dsRDJ3SGUya0JOV21TQkZMZnpNWjJSakxteUVUdnh5S3JWS2VMX2Vqb1ppMkRmdkVYRllPNWxwbG9MWFlyemoyV3k3dDg5UWxMVGlDbG1Zd09vTm9MamtuRktaN0ktUDJkd1FRZXRfNXhUNg?oc=5)
-
-2026-11-24
-
-Source: [KREM](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZXRTRWtsVFROeERUa3ZiUUpFRDZzRUZCZWlWbnNKX3hGMjVIV1FVNHh4cFhTSmc1SktMWVA2NTRONDU1TDNyQTV0MWdZQ2hPYjZJa0ludU1ORURfUFZpVEZnT3FOUXRqZFVoTWRsb0VPQ0dGb3dsRDJ3SGUya0JOV21TQkZMZnpNWjJSakxteUVUdnh5S3JWS2VMX2Vqb1ppMkRmdkVYRllPNWxwbG9MWFlyemoyV3k3dDg5UWxMVGlDbG1Zd09vTm9MamtuRktaN0ktUDJkd1FRZXRfNXhUNg?oc=5)
 
 ---
 

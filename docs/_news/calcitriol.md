@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcitriol. 5 predicted indications."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # Calcitriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Calcitriol?">
-<strong>Calcitriol</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Calcitriol</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Calcitriol with the latest h
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [I’m a vitamin D specialist. This is the dose you really need at 50 - The Telegraph](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWNMWXM5LXpxVXk0QVd0cEh6VmkxNlR6SlpJUm1aWExfNTBhbWQydDEyekI2UUp4N1NXcG15M0RGSlZXa0w4XzJkdU1VV3VITFc0ZXpSNGhGUHQ0Uk00M2JfY2ZyTU8wYzFHWURSVDZhQW1aSDZNWTBCSDY1MGQyYTdXczNFLUItRXNlLVhTU2wwYUE?oc=5)
 
@@ -66,16 +66,6 @@ Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYk
 <span class="news-basis">Link: “vitamin D deficiency” → predicted indication “obsolete vitamin D deficiency” (L5)</span>
 
 Source: [Haberler.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmxSOXJZdnlTaWptUk5SNkVhcE5wamQzclVCemNCekRqWm9SNG9KTlpKT1RRVkQ2U1hyYWEyaGkyV0dmUHczVFZnYWNDWnNkTHVPUmp2cXIyazdta3RFeGlWYk1wTnJoa3FLY3FEeVBpZUJSM2JIN0NyVEJoOXY0bTZHTFVEUQ?oc=5)
-
----
-
-### [Summer vitamin D levels may say more about your health than in winter](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFlqNjBSa29wT3BtbmhzZ1JXUkZYelo0VGhVLXNZaFgzcnk1dzBTcDgxaXdOLUhLYkM0VVZGSzZPNDlzR1Zmazc3ekNwTDkyZXNiOXREWkNZWnFjUmNsR2c5MFU1b1Baa1d3cVhGUTRLWHJxaVBhNnpKYWk4aVljMWNIelZDT3l1WlZ3UXhMM05haG9EQV9sVUVHUGd3Mk5vOEh4MDJZUl9oZ1pZR1I2c01hWFdXY3VXbnNFYXVB?oc=5)
-
-2026-11-25 <span class="news-indication-tag">vitamin D deficiency</span>
-
-<span class="news-basis">Link: “vitamin D deficiency” → predicted indication “obsolete vitamin D deficiency” (L5)</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFlqNjBSa29wT3BtbmhzZ1JXUkZYelo0VGhVLXNZaFgzcnk1dzBTcDgxaXdOLUhLYkM0VVZGSzZPNDlzR1Zmazc3ekNwTDkyZXNiOXREWkNZWnFjUmNsR2c5MFU1b1Baa1d3cVhGUTRLWHJxaVBhNnpKYWk4aVljMWNIelZDT3l1WlZ3UXhMM05haG9EQV9sVUVHUGd3Mk5vOEh4MDJZUl9oZ1pZR1I2c01hWFdXY3VXbnNFYXVB?oc=5)
 
 ---
 

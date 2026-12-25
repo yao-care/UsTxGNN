@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 27 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 26 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (27)
+## Related News (26)
 
 ### [Seasonal flu: Ministry of Health urges vaccination and prevention - Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY0T3NWRGMzeUZNZ3M4bnI2dWhYRDZBcVZ3czA5NlVqaUhQUmNicUVSV3NVcWc0c2VUQlJOcHJKUGl4d1gzWWxLckxxX1JsSVl3VTh0MUJWcklCZ2dhRG5xVWduOEZ1Wnp0ams0Z1VGOUlwTnpXY05QRWRRa1Z4WFFKLTRES2lERHpka0NJZHZHYXZsdmRsTkRtMjlxY041ZTYyclIwMV9vVUHSAbMBQVVfeXFMTXhfUU1teDU5d1pZQ3VYX2cyeW5rN3laWDk4bmxHaXBqblVKYlFkXzU4dU9NTnJzWW0ybzBlUWdxNm9jMWc0Q0UzMU9xenZtYTlyMGw2clBFODBtZ0w5QmZuVlhZZm4yZ1ByTGxWRTRxMGM3bDF6UUZzT2dkcVZ1ZnVzQjRwNmtPdHc5NmFLdHJqVzJoalUtaGUtVDBQcjlJZzNGS2RPYlhOaUlEUU1uVVdjM1U?oc=5)
 
@@ -237,14 +237,6 @@ Source: [FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMi
 2026-11-27
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2NRMDdXNzE1NFUwb3hrWGVqSy1BZlBwQklLd2d4cVA1ZndlN045TzNiSWFhWk1Md005a2V0OTQxLWdTckxjb2s3V1BfVFJrUzE4UXhHMjBHTHF2MGQ4RWxpYTVwRG5FMGhmZ2diVUQ2NG1CZnFVUXBHVHl1ZXUwaktoQQ?oc=5)
-
----
-
-### [Flu cases and deaths are climbing early this year. Here’s what you need to know. - The Boston Globe](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmx5SHlGWklRbDBFd3VtVkZrTzdveDRmOFdYRnF3RldhMUtXWlJoYXctUl9oMHVwOWxVRFhOMTZKRm9KYm5MUjJ6dlBYdVNVV0hVOFZRdUdVV24weUR6WnU3U1hmNE5MR0ZxRDM2UHJWOTVYMkI0VlBZajNmR002ckdtRW5md0VmQkFJZmdn?oc=5)
-
-2026-11-25
-
-Source: [The Boston Globe](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmx5SHlGWklRbDBFd3VtVkZrTzdveDRmOFdYRnF3RldhMUtXWlJoYXctUl9oMHVwOWxVRFhOMTZKRm9KYm5MUjJ6dlBYdVNVV0hVOFZRdUdVV24weUR6WnU3U1hmNE5MR0ZxRDM2UHJWOTVYMkI0VlBZajNmR002ckdtRW5md0VmQkFJZmdn?oc=5)
 
 ---
 

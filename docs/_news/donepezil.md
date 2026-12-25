@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Donepezil News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [Gut bacteria linked to cognitive function in Okinawa's older adults - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWU0U2xQTzNEYkJtdFZfZkhZb2hNY0Nza0lkZF8ydnBaR21CWGhPYzRzNk5zbm1tdW9ISThPWllHd1R5dVVxTmVBVk04YVdBU29aOEJ6V0RPYXZmM0ttbVZHX1puOXhHWVJianIxWTI0VGRkdVNBQlhHUURWLVZqUU5iaDNoMUxTcmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">memory loss</span>
+
+<span class="news-basis">Link: “memory loss” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWU0U2xQTzNEYkJtdFZfZkhZb2hNY0Nza0lkZF8ydnBaR21CWGhPYzRzNk5zbm1tdW9ISThPWllHd1R5dVVxTmVBVk04YVdBU29aOEJ6V0RPYXZmM0ttbVZHX1puOXhHWVJianIxWTI0VGRkdVNBQlhHUURWLVZqUU5iaDNoMUxTcmc?oc=5)
+
+---
+
+### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cognitive decline</span> <span class="news-indication-tag">human immunodeficiency virus</span>
+
+<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+---
+
 ### [Stanford scientists discover a surprising way to reverse memory loss through the gut - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB6UEpybkw2SW5GdzRVSHY3RE11VEU1WnZDZjA0Qkw3RTkwazdsNm5MSUEtS0x4VVE0VkR1RXJ2UFg1OXJEelluejZtN3pMNWc4aUUta0t0VkE0VHNTN0lRTDdTcXVselBUMUJpMA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">memory loss</span>
@@ -59,6 +79,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+---
+
+### [Alzheimer's shot shows promising results in first human trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZmlEdzJUbmtwSlV2UEw5ZTRwY1Nsb0tOdlEtRzBiV2dRNTI4bUhzYUl0NzZIcVgwNnBOQ0duVFViTjV5ZGYzM2hwLUR2ZnhVMDB0YzltTDV2b0R5Y3kwY2prbVpXaGlOX281ck1tNWFSbHB5MWl5b1JVVlRNcjNFX2VzZkdwOE9iTXdhY0REdGhDNjBqc0dRTlZxZXlTTUk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZmlEdzJUbmtwSlV2UEw5ZTRwY1Nsb0tOdlEtRzBiV2dRNTI4bUhzYUl0NzZIcVgwNnBOQ0duVFViTjV5ZGYzM2hwLUR2ZnhVMDB0YzltTDV2b0R5Y3kwY2prbVpXaGlOX281ck1tNWFSbHB5MWl5b1JVVlRNcjNFX2VzZkdwOE9iTXdhY0REdGhDNjBqc0dRTlZxZXlTTUk?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VK
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA1bFF6U3pzaVdHOENLeWdCV2JWUlU2REtSNFYwRlluaWhxaGg3ek5CYkxFWm5vMzlkVHJad1RTbjZSTVppTkRkZ0dTS3VtanhZTXBjMzE1S0I1WjZ1TWRFTEU0NzNzX3FuZktBRlQ3NA?oc=5)
-
----
-
-### [​Forget 10,000 steps; just THIS amount of time climbing the stairs each day could slash dementia risk by 50%, study finds​ - The Times of India](https://news.google.com/rss/articles/CBMingJBVV95cUxNNDJyLWluMTNsbXNxNDFNd0lqZHg0MkViY2xaS05FMHBEY3hOeFNGcUg2amdNdS1MMEl0NzNDMUtYTlZwd1FuSmlYNnpuSWdENUI4bnJvNDJhazRETkVYeVVaYUpKbjQwaEh2Smo3ek5CcFNycEtsNTZ0Rng0ZDdjRDJ6cFhZT2V6TzZQSV9WYk1PNU0tV0ZYMG52MmRTdFNTdm1ZWTk0OW9UbE9IQnhwZXJGaVRMZzlEYkpPU3VDTnpvV0s2MzBaa05CR2tQaXpqdkhBY05MMmhIejk1NVVfWkw3UUROSEtGUm1iOTM5M1ZOSXBNeG5wZUZ0MEJfNjlLenJRaGVWRlJNQm04U3M2QnlDbEhxUGFhbmRxOEVR0gGmAkFVX3lxTE5QRS0zV1hrNmwybWhYdmxIbGVHZHdRU3FXYzU4SThyTXdJdW0wN0RZM3l1dEtfeW1Sakt1SlpkRzVfUUFGQjlqc0ZoYXhMZkZEU1BMelh1VHNoSE1LaHdSWlhfSnpST3Zoc2c4SUVuZWE2dUd0WHBMNlNFQjNrOTA2MFNVWWhGYUd4WVZzMGtrWU9kUWdHVElSR1dWZ1hpSzBNX0x4U2FoQzFyQVAyb2hqZTZDY1g0UGtjT2gwNFUtVm1Rd1l2THdRTDlaYkktTlZ3Ung4cU9kaDExNWZkOVFRcVd6MTU2RzBEaW5sX3ktVkNyNGVmUXp6ZllzVC1wcWEwNjVaR3FaZTQyNllreDhmQ1ItdlVuU0NQS0FiZ0JqTjNZTmlvQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMingJBVV95cUxNNDJyLWluMTNsbXNxNDFNd0lqZHg0MkViY2xaS05FMHBEY3hOeFNGcUg2amdNdS1MMEl0NzNDMUtYTlZwd1FuSmlYNnpuSWdENUI4bnJvNDJhazRETkVYeVVaYUpKbjQwaEh2Smo3ek5CcFNycEtsNTZ0Rng0ZDdjRDJ6cFhZT2V6TzZQSV9WYk1PNU0tV0ZYMG52MmRTdFNTdm1ZWTk0OW9UbE9IQnhwZXJGaVRMZzlEYkpPU3VDTnpvV0s2MzBaa05CR2tQaXpqdkhBY05MMmhIejk1NVVfWkw3UUROSEtGUm1iOTM5M1ZOSXBNeG5wZUZ0MEJfNjlLenJRaGVWRlJNQm04U3M2QnlDbEhxUGFhbmRxOEVR0gGmAkFVX3lxTE5QRS0zV1hrNmwybWhYdmxIbGVHZHdRU3FXYzU4SThyTXdJdW0wN0RZM3l1dEtfeW1Sakt1SlpkRzVfUUFGQjlqc0ZoYXhMZkZEU1BMelh1VHNoSE1LaHdSWlhfSnpST3Zoc2c4SUVuZWE2dUd0WHBMNlNFQjNrOTA2MFNVWWhGYUd4WVZzMGtrWU9kUWdHVElSR1dWZ1hpSzBNX0x4U2FoQzFyQVAyb2hqZTZDY1g0UGtjT2gwNFUtVm1Rd1l2THdRTDlaYkktTlZ3Ung4cU9kaDExNWZkOVFRcVd6MTU2RzBEaW5sX3ktVkNyNGVmUXp6ZllzVC1wcWEwNjVaR3FaZTQyNllreDhmQ1ItdlVuU0NQS0FiZ0JqTjNZTmlvQQ?oc=5)
-
----
-
-### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
-
----
-
-### [5 Minutes of Movement Tied to Half the Dementia Risk](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl9lYUV2Slg2QlNqZXZ6V2tXUmJINzVvQjNIN25JbF9kVWJtOTlDU1BCRnJMN2tneVRieG0zcFRGTmljSkdUNVJxQmJHUGQ0MmxjWE00R0hPNzcwaHk2d215eGFkMzBwckp2SFVHdDZxZ1YxNGNJa0FRLUZfMzUyS0ZiQ3RUWE93TzQ1ck9qeDh1cA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Newser](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl9lYUV2Slg2QlNqZXZ6V2tXUmJINzVvQjNIN25JbF9kVWJtOTlDU1BCRnJMN2tneVRieG0zcFRGTmljSkdUNVJxQmJHUGQ0MmxjWE00R0hPNzcwaHk2d215eGFkMzBwckp2SFVHdDZxZ1YxNGNJa0FRLUZfMzUyS0ZiQ3RUWE93TzQ1ck9qeDh1cA?oc=5)
 
 ---
 

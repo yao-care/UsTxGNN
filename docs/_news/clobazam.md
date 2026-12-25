@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobazam. 10 predicted indications."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Clobazam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Clobazam?">
-<strong>Clobazam</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Clobazam</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Clobazam with the latest hea
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (37)
+
+### [Preventing battery fires](https://news.google.com/rss/articles/CBMicEFVX3lxTE4wam82UEZleVNvdUNwdDJ6TGZWeF9SekMwQmYtSTkzR3VFWjBlblB5aUtEZDVwUC1LajJYbkJOTXk1MGtUaDQ5cHZXZFlNSk5GRVpTb0pNZ3dPU2tNRVU3MUNVZkVPRHZNVjMxMVhsNWw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [WBRC](https://news.google.com/rss/articles/CBMicEFVX3lxTE4wam82UEZleVNvdUNwdDJ6TGZWeF9SekMwQmYtSTkzR3VFWjBlblB5aUtEZDVwUC1LajJYbkJOTXk1MGtUaDQ5cHZXZFlNSk5GRVpTb0pNZ3dPU2tNRVU3MUNVZkVPRHZNVjMxMVhsNWw?oc=5)
+
+---
+
+### [First Day Hikes at Riverside State Park explore the Spokane Complex Fires - Spokane Public Radio](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3VjdE52cG1IcTFsUVgtY0p5RjR0N1FsRk1yMzZCdXdJQ2phS1k0YWhKQ3A0NmVIMngxcDZyMXRmQkIycEdLZ002dW9CUUNPS1N6WmxDVkZfQTlYUHowVmhEeW5GVHpjWkxqSm4zTUdBcms5M3h3X0NqV0hiTlk4MGVwZGYwZk5Xa2xWTjFTYV8yT252RUpPNFlNLW4yRmpVbkdBck9WWDBWSExTV1ZGcXlQbkE3QU4yZ0JzaE1taEhyZEdKU1lzMXFaZm5jdw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Spokane Public Radio](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3VjdE52cG1IcTFsUVgtY0p5RjR0N1FsRk1yMzZCdXdJQ2phS1k0YWhKQ3A0NmVIMngxcDZyMXRmQkIycEdLZ002dW9CUUNPS1N6WmxDVkZfQTlYUHowVmhEeW5GVHpjWkxqSm4zTUdBcms5M3h3X0NqV0hiTlk4MGVwZGYwZk5Xa2xWTjFTYV8yT252RUpPNFlNLW4yRmpVbkdBck9WWDBWSExTV1ZGcXlQbkE3QU4yZ0JzaE1taEhyZEdKU1lzMXFaZm5jdw?oc=5)
+
+---
+
+### [Cambria County house fires hospitalize 2 people, kill 2 animals](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeGt2OXlOaUMzc1JTWm54ZFlsN0RhdGhyQ080VWpQanotdEdYeHBwWE15UXJPR0VZOUlQdHo1WHJBVTVVanVKZjJ6eTRpMnF3d3dqUkI1bFhZYzhhWXpDYnRYakx0TXp0bEVvaUdDY2xtVWoyejdQNkF1aFBGYTFzOUowNV9ibkM3TXdXdlZ4aHRSUlZCb3pJMUpkdGVqd1ZNYnI2REtIZ2VXQ3VpQmU40gG0AUFVX3lxTE9YQlczT0pUTjFxUm4zNUJXQjlVVlhwX1U1WU02NnZBQ2k3bFVfeUo4Nzc1S2owZ1VpanRHVlpoTUt0VjE1WGU0WHoyOERVTzZTLVBXbTlkeUY0eXpnRlc3bVN1Nnc2Umo3cGdxaGsxdVBfTkRHZ3dqNktLaDNPeUF3dVNvd2NsdWdwLWNFOHhsQjBWc2loVFVsOVB5QW9DZGpHVXV2T2lJQWxhQU5QV0h6OGlVMw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [WTAJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeGt2OXlOaUMzc1JTWm54ZFlsN0RhdGhyQ080VWpQanotdEdYeHBwWE15UXJPR0VZOUlQdHo1WHJBVTVVanVKZjJ6eTRpMnF3d3dqUkI1bFhZYzhhWXpDYnRYakx0TXp0bEVvaUdDY2xtVWoyejdQNkF1aFBGYTFzOUowNV9ibkM3TXdXdlZ4aHRSUlZCb3pJMUpkdGVqd1ZNYnI2REtIZ2VXQ3VpQmU40gG0AUFVX3lxTE9YQlczT0pUTjFxUm4zNUJXQjlVVlhwX1U1WU02NnZBQ2k3bFVfeUo4Nzc1S2owZ1VpanRHVlpoTUt0VjE1WGU0WHoyOERVTzZTLVBXbTlkeUY0eXpnRlc3bVN1Nnc2Umo3cGdxaGsxdVBfTkRHZ3dqNktLaDNPeUF3dVNvd2NsdWdwLWNFOHhsQjBWc2loVFVsOVB5QW9DZGpHVXV2T2lJQWxhQU5QV0h6OGlVMw?oc=5)
+
+---
+
+### [Cowboys' Jerry Jones fires back at critics for 'bum rap' over his spending on coaches - Dallas News](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZThIRXNoRmktVmVDRndJaDZHWWZrZFZWMlBPUFRYRFdaQTA5ZVFlQ25nZXlUMEFCNG9WYkhLdEs4OXBDcllZd2VkTm9zR2E2V1RJN3gySy1xcjFmd1JlSkhGbzhzemZyN1R2ZzVHYndoX05Dc2RPUmFuZl9qRDhvRkNtNVh1NzN3a1RlWHdiLXN4Y3hJeGdfWUpJMGp6Q1hiM3lLNnR2MHU1bmhqUVFtNg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Dallas News](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZThIRXNoRmktVmVDRndJaDZHWWZrZFZWMlBPUFRYRFdaQTA5ZVFlQ25nZXlUMEFCNG9WYkhLdEs4OXBDcllZd2VkTm9zR2E2V1RJN3gySy1xcjFmd1JlSkhGbzhzemZyN1R2ZzVHYndoX05Dc2RPUmFuZl9qRDhvRkNtNVh1NzN3a1RlWHdiLXN4Y3hJeGdfWUpJMGp6Q1hiM3lLNnR2MHU1bmhqUVFtNg?oc=5)
+
+---
+
+### [Benz driver on sushi burger mission fires at man in Doral road rage incident, cops say - WPLG Local 10](https://news.google.com/rss/articles/CBMizAFBVV95cUxPX292NWZlR216M0hXSEppeU9fQ2FVWVR3NE9GbzByRENiRlZJdWFlT2M0RHpqQ0pLb2ZQcmdnNVA5S1ZmbWJXeXlMWWlXVUZfOUlqeG0yZmFselhVa2ZKT3FXa0dhRzJfQ2tuQnhPd2dyMksxWEZqbGdUWXdjY2hPUVlMLVhCMEFnWmduUnZTS3BQT204TDNsZ1lvVG9WT1Y1QVcwQVVRN3BUeXIwZXBHWWtXNFhnZmhzMTdCTG1hWlVIaDFSZnNlLUo3Y1I?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [WPLG Local 10](https://news.google.com/rss/articles/CBMizAFBVV95cUxPX292NWZlR216M0hXSEppeU9fQ2FVWVR3NE9GbzByRENiRlZJdWFlT2M0RHpqQ0pLb2ZQcmdnNVA5S1ZmbWJXeXlMWWlXVUZfOUlqeG0yZmFselhVa2ZKT3FXa0dhRzJfQ2tuQnhPd2dyMksxWEZqbGdUWXdjY2hPUVlMLVhCMEFnWmduUnZTS3BQT204TDNsZ1lvVG9WT1Y1QVcwQVVRN3BUeXIwZXBHWWtXNFhnZmhzMTdCTG1hWlVIaDFSZnNlLUo3Y1I?oc=5)
+
+---
+
+### [Trashed lithium-ion batteries sparked 400 NYC garbage truck and recycling plant fires this year - Bushwick Daily](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZxUHBCWG1iUTVwalJsWEFmX2lienZXeDI5d201ZFZ0MEhNSUpDX2RERENqZWtTa2pUUUlrZDFQUGFVTUJrQklXSkFVcXRNY1o5OHlMRTc2NDdnVUI0clpvdE4zVXVucmZhX1U3TlpHaDJpOUlpeFF3RmlLd19URHZkcmNobjN4aXlUX3htdHI2Tnp6TTRrSGlKcXp5QjJOU19FTEYxdTlxMmxlOHBNRDBSVUZMLW9FMDhpa1dKZUU4ODk1ZUE?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Lithium</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZxUHBCWG1iUTVwalJsWEFmX2lienZXeDI5d201ZFZ0MEhNSUpDX2RERENqZWtTa2pUUUlrZDFQUGFVTUJrQklXSkFVcXRNY1o5OHlMRTc2NDdnVUI0clpvdE4zVXVucmZhX1U3TlpHaDJpOUlpeFF3RmlLd19URHZkcmNobjN4aXlUX3htdHI2Tnp6TTRrSGlKcXp5QjJOU19FTEYxdTlxMmxlOHBNRDBSVUZMLW9FMDhpa1dKZUU4ODk1ZUE?oc=5)
+
+---
+
+### [Avoid holiday fires with Louisiana safety advice](https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3RFcUg3ZW9jX3ZJb1REV00tbWFKbmw3TEw0Yno0V05oRkF1S0JoQ1g3OThVMXo4NGdBdEQ1RWplclZkUU9aRGRpT21sYWlOWlNPREp6ZFkyVW9WWWlvdG5lMmt3czA1cVZFdWlZbGxaRHlDaW5ubjZodGMzbnZES1Y0QjNSRC1ueG43bXAtM1VKc2xRaWlmM9IBngFBVV95cUxQc3U3N2hGZDgyblhLeEx3QTF0R2FTUHhzQ3l5X202UjlUTG5hTzZHcVhEb1pNQmxhSUk5cUpGYWpPYUhzNFNob2M2T3Bqd0FhQUZEU2tZX2tfNmkzM3E0cWE5cFVyTmFHVmxOYi1jU3NCLTVlck5waXBmOGhFel9sdjdCY2JtMngzWVRYRXRiMjJTYjlMdVc2bHRZRzlMdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [KLFY.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPY3RFcUg3ZW9jX3ZJb1REV00tbWFKbmw3TEw0Yno0V05oRkF1S0JoQ1g3OThVMXo4NGdBdEQ1RWplclZkUU9aRGRpT21sYWlOWlNPREp6ZFkyVW9WWWlvdG5lMmt3czA1cVZFdWlZbGxaRHlDaW5ubjZodGMzbnZES1Y0QjNSRC1ueG43bXAtM1VKc2xRaWlmM9IBngFBVV95cUxQc3U3N2hGZDgyblhLeEx3QTF0R2FTUHhzQ3l5X202UjlUTG5hTzZHcVhEb1pNQmxhSUk5cUpGYWpPYUhzNFNob2M2T3Bqd0FhQUZEU2tZX2tfNmkzM3E0cWE5cFVyTmFHVmxOYi1jU3NCLTVlck5waXBmOGhFel9sdjdCY2JtMngzWVRYRXRiMjJTYjlMdVc2bHRZRzlMdw?oc=5)
+
+---
+
+### [Man shot multiple times after gunman fires into West Seattle RV - Westside Seattle](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjNhb2NYUDhWNUtEOUk0MTQ3X3dQS0l5bklXRDVaZm9jVVhxUkVEOVFNVkpZeVJGSHlqOVc2NlR2MWhseXpJWllOcW45S2FkWFNieWNWbGtRd3M3U0ZrZzhBT0JrR25pbHk0ZkRKMnVxWllURTNUSTBQcVBFelhLUFRrNzdSVjdINERCNlZYT0hYZmE0VWxVaXR1Z19pb3RNU0xDRkpxUE11SU16VVRZQ3U4QWwzNzl6?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Westside Seattle](https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjNhb2NYUDhWNUtEOUk0MTQ3X3dQS0l5bklXRDVaZm9jVVhxUkVEOVFNVkpZeVJGSHlqOVc2NlR2MWhseXpJWllOcW45S2FkWFNieWNWbGtRd3M3U0ZrZzhBT0JrR25pbHk0ZkRKMnVxWllURTNUSTBQcVBFelhLUFRrNzdSVjdINERCNlZYT0hYZmE0VWxVaXR1Z19pb3RNU0xDRkpxUE11SU16VVRZQ3U4QWwzNzl6?oc=5)
+
+---
+
+### [Uzbek president fires state oil and gas company head as fuel runs short](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5)
+
+---
+
+### [Uzbek President Fires State Oil And Gas Chief As Energy Crisis Deepens - Radio Free Europe/Radio Liberty](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWhlZDlYcnpuTjJsT0lDbEJJcTZVeFYtT0tLdkxUeHFlQ2QtX1hPcDYxUHM1QVJVbGpUR0NpRXBSRTg0M1NrTFNKTVJrUl8zZGpJUndONFF3WUh6Z21fU1hVSlFmY29JdzF4NFdyQjJmdmIwRHBFNndCb0p2NFRsbWNwLXZYQ3pIazVqaUN3dEFsZEg3Vl83Q0hB0gGcAUFVX3lxTFB5bEtPcWhvdlFycEQ1OHBGTWF1a1RTN1Vrbm1rTm83UVoxUnAtVUo1OTBEdU9Kb3g5d2dYdHVWaVZjbHR0aDFTS3JBa2U0TWlRb0Z0Q1VPeXJsbzdCYWFub3ZCa01KdU5CdktLNjVlM2VaSUhaSE4xdnF3a0xXYUxYdGNQM0NyWmpnZUN6bXFRazRpNjlwLVpILVUyRw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “FIRES” → predicted indication “febrile infection-related epilepsy syndrome” (L5)</span>
+
+Source: [Radio Free Europe/Radio Liberty](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWhlZDlYcnpuTjJsT0lDbEJJcTZVeFYtT0tLdkxUeHFlQ2QtX1hPcDYxUHM1QVJVbGpUR0NpRXBSRTg0M1NrTFNKTVJrUl8zZGpJUndONFF3WUh6Z21fU1hVSlFmY29JdzF4NFdyQjJmdmIwRHBFNndCb0p2NFRsbWNwLXZYQ3pIazVqaUN3dEFsZEg3Vl83Q0hB0gGcAUFVX3lxTFB5bEtPcWhvdlFycEQ1OHBGTWF1a1RTN1Vrbm1rTm83UVoxUnAtVUo1OTBEdU9Kb3g5d2dYdHVWaVZjbHR0aDFTS3JBa2U0TWlRb0Z0Q1VPeXJsbzdCYWFub3ZCa01KdU5CdktLNjVlM2VaSUhaSE4xdnF3a0xXYUxYdGNQM0NyWmpnZUN6bXFRazRpNjlwLVpILVUyRw?oc=5)
+
+---
 
 ### [Weekend fires destroy Breaux Bridge home, Duson grocery store](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWRiQU04Y0VZRUJsdUFaMDhGUldDZ2ZNMG9EVEZSYlRpd3lyNjFiUHN1MVluYlhaVzB2cWNYMXNtU3JIN1BGbC1OUVRobWNzNDFQVHhhR01NWlVRVmdQWVFzcC1Zck5hVDlTWE1zTFI0X1Z1N1ZRell2UVJmZXdOeHRBY0xZcXhNY2pMZXJqMGRFRFZhUnFZaVc5MTQ2dGZ3MmUxZzlGMlhId9IBvgFBVV95cUxPNldTUXdNRDFXenhSYmt0STJKdjlkX3VqSncwVllWTTNpMzVwdXJfVXFCdzZVUFdKVXhVWE50MksyaUstdUpjZzd6STUzLUgtSWJudldsYUFJQjd0RkdwR1VEa3FjM2hBb0d1cW10WVUwa2RTTGYxd1djVmt6RXJKM3FqcGVySV82cXdXZmRJSGE3bVBhbWhKRXNjYndITVNrTWJXdkt0c3JKMTd4NWNXZHBkZ3VQQUJSUkxRX2VB?oc=5)
 

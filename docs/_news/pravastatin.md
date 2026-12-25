@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pravastatin. 6 predicted indications."
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Pravastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Pravastatin?">
-<strong>Pravastatin</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Pravastatin</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Pravastatin with the latest 
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [29 people with HIV infection registered in Montenegro this year](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5)
 

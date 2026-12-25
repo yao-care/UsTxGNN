@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Ritonavir News
@@ -36,6 +36,36 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cognitive decline</span> <span class="news-indication-tag">human immunodeficiency virus</span>
+
+<span class="news-basis">Link: “human immunodeficiency virus” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+---
+
+### [Mukono Religious Leaders Urge Christians to Protect Themselves from HIV/AIDS during Chrismas festival - Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
+
+---
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication; “HIV infection” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [Viral Infections May Trigger Autoimmune Hepatitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2xoZHlWOVBJX2x6d01vWlB0bTBYb3NlS3JOZXBFX0p6VDk0ZG1kWi0xTWdmdVNCLXlZSWlnUG9zV2VTd2NkZFBpM2VlZW0xekRxbmpEajdGaGl1dVRUWnFocUFhS1NReG5HbUg5VGFua1NBTmtUWWFWTmFtM2FUUU9ROG1xMGotbDlCX0d6M0dObVA3dThiWA?oc=5)
 
@@ -504,36 +534,6 @@ Source: [localmemphis.com](https://news.google.com/rss/articles/CBMipgJBVV95cUxP
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3WktMNFowZ0tzTlM2ZklNR2lrODhIMFRIRzBHQWdINjJjTFVlN0l4SlVRVHFVN05fb0Q4SjFyQWwwRzRrR2dKby1qMmdlQnc1dF9sSW5SVXlRS2NUM2hhWWNxR3pfUkd3aVRYa0ZSenhZQkl4T0NhR1ZiU1lWa2lKSkJxcV9VVTdmU2d2M1h5WHdsX1c3Q2ZPNmhPR1BGZzhYeVo3empVNWhFZjBpaXh5ZV81X2ZMZXRZTG02UmJEckhPclVVbw?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
-
----
-
-### [Recognising Early Signs of HIV on World AIDS Day 2026 - The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
-
----
-
-### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
 
 ---
 

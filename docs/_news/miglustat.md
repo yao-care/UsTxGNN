@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>autosomal ichthyosis syndrome with fatal disease course</li>
-<li>cholesteryl ester storage disease</li>
+<li class="indication-matched">cholesteryl ester storage disease<span class="indication-tag">📰 CESD</span></li>
 <li>Krabbe disease</li>
 <li class="indication-matched">metachromatic leukodystrophy<span class="indication-tag">📰 metachromatic leukodystrophy</span></li>
 <li>Wolman disease with hypolipoproteinemia and acanthocytosis</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [CESD La Djiri](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUmd3bGFyMzNFcG1pckJFbGI0VURsYWhuUUl1TDQ0QXlDOU9WUjBmZXRZX3pvSmVKU3VrN2d0WTlsZ3VJYUV6eVVldllDQ0oydjk4WEtPa0drQ2NwNFlvbl9GclZsTnJzMWNQV0tya3VqOEZB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">CESD</span>
+
+<span class="news-basis">Link: “CESD” → predicted indication “cholesteryl ester storage disease” (L5)</span>
+
+Source: [Transfermarkt](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUmd3bGFyMzNFcG1pckJFbGI0VURsYWhuUUl1TDQ0QXlDOU9WUjBmZXRZX3pvSmVKU3VrN2d0WTlsZ3VJYUV6eVVldllDQ0oydjk4WEtPa0drQ2NwNFlvbl9GclZsTnJzMWNQV0tya3VqOEZB?oc=5)
+
+---
+
+### [CESD, Red Deer Catholic seek permission to display Treaty, Métis, world flags - The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">CESD</span>
+
+<span class="news-basis">Link: “CESD” → predicted indication “cholesteryl ester storage disease” (L5)</span>
+
+Source: [The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+---
 
 ### [Tom Fahn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3VYdU55dXpTQ3lta2I5bXBUek9SWUVtckRrUkxhQkdYUEc5S2ZfTXFFZkd0Sy1xdWNSVTdZYXFNVFZieW16dWIwM0g4WFdmMlZ2Zms0MUdXdUp6bUU4RVJ6T09aUXZLdkNHcG95R1JsZEUtdkN1S3RxcTdWLU9pZzVJcGhIa19MaTNCOQ?oc=5)
 

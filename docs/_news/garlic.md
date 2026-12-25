@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Garlic. 10 predicted indications."
 permalink: /news/garlic/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Garlic News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Garlic?">
-<strong>Garlic</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Garlic</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Garlic with the latest healt
 <p><a href="{{ '/drugs/garlic/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [Identification of microbiota-host genes associated with prognosis of ischemic stroke patients with overweight](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTm1DMHdSOGxYcjN1WjA1NmY3U3NYb1B0QU0yVmNnUTlIWEVjZVlnMzUtNzhNdVU5cGtLSnhLM29pN0dpbkY3RTU1eVRwS0lnU2J0QV80MURvRFgzaU04ZHYxMmN5THotVXZYamd5YUwzc291a2VDMWpWTFBWYnhibkJEWElXUWhQSnRKaGIwUTNKVHFmQjFXRXc4T1VURHRKbmo3VjRpMHhPQQ?oc=5)
 

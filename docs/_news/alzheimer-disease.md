@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about memory loss (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # memory loss (alzheimer disease) News
@@ -32,6 +32,22 @@ This page brings together the latest health news about “memory loss” and lis
 
 ## Related News (50)
 
+### [Gut bacteria linked to cognitive function in Okinawa's older adults - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWU0U2xQTzNEYkJtdFZfZkhZb2hNY0Nza0lkZF8ydnBaR21CWGhPYzRzNk5zbm1tdW9ISThPWllHd1R5dVVxTmVBVk04YVdBU29aOEJ6V0RPYXZmM0ttbVZHX1puOXhHWVJianIxWTI0VGRkdVNBQlhHUURWLVZqUU5iaDNoMUxTcmc?oc=5)
+
+2026-12-24
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWU0U2xQTzNEYkJtdFZfZkhZb2hNY0Nza0lkZF8ydnBaR21CWGhPYzRzNk5zbm1tdW9ISThPWllHd1R5dVVxTmVBVk04YVdBU29aOEJ6V0RPYXZmM0ttbVZHX1puOXhHWVJianIxWTI0VGRkdVNBQlhHUURWLVZqUU5iaDNoMUxTcmc?oc=5)
+
+---
+
+### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+---
+
 ### [Stanford scientists discover a surprising way to reverse memory loss through the gut - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB6UEpybkw2SW5GdzRVSHY3RE11VEU1WnZDZjA0Qkw3RTkwazdsNm5MSUEtS0x4VVE0VkR1RXJ2UFg1OXJEelluejZtN3pMNWc4aUUta0t0VkE0VHNTN0lRTDdTcXVselBUMUJpMA?oc=5)
 
 2026-12-24
@@ -45,6 +61,14 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB
 2026-12-24
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+---
+
+### [Alzheimer's shot shows promising results in first human trial](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZmlEdzJUbmtwSlV2UEw5ZTRwY1Nsb0tOdlEtRzBiV2dRNTI4bUhzYUl0NzZIcVgwNnBOQ0duVFViTjV5ZGYzM2hwLUR2ZnhVMDB0YzltTDV2b0R5Y3kwY2prbVpXaGlOX281ck1tNWFSbHB5MWl5b1JVVlRNcjNFX2VzZkdwOE9iTXdhY0REdGhDNjBqc0dRTlZxZXlTTUk?oc=5)
+
+2026-12-23
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZmlEdzJUbmtwSlV2UEw5ZTRwY1Nsb0tOdlEtRzBiV2dRNTI4bUhzYUl0NzZIcVgwNnBOQ0duVFViTjV5ZGYzM2hwLUR2ZnhVMDB0YzltTDV2b0R5Y3kwY2prbVpXaGlOX281ck1tNWFSbHB5MWl5b1JVVlRNcjNFX2VzZkdwOE9iTXdhY0REdGhDNjBqc0dRTlZxZXlTTUk?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Newser](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWVvUHdPNl
 2026-12-09
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFdvOGVHcVp3Qjg3MVRxcURPUkY1aC1SUm9zemQ5ZGpIc3RVMXh0UmtKamdlNkVFNjBYYmpINjJlWGFKbnU3cDRrckdaV3N2YnFZV3Z4MFNyNjNfT2xvQ3VqMEpEQVdFTmVnV3FZdll0am9JRlBnOUg4c2lIXzU5WFRSSV9yeVBUUzF3SjNJeDE2MXhBWmJLUEUzS2xxcTQ0SDZZaDlHdGJlZUx1dHlPY21EQlU?oc=5)
-
----
-
-### [Short bursts of activity linked to lower risk of dementia: Study - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0IzT0pOZWhuQk4tb0lRS0M4Q3MxbnYxWXFWbGdHQjlicFRjRDBhdmNXRW1JRHJJbjA2RTNSY1R4cC1xUDlnRF9ocmFqckhIVDBpVG5tdFFQLThYSGRYRTd1bkRmZTNGN1pkdV9PbGMycVdCVkdKSTQ5RXRsYlBlLUUzc251WmFLWTVGT2RSM3lrWWE1RWNOckRvc21lOU9jUVZBQzJhckotZ9IBrwFBVV95cUxPbUpWY09jZUVBNGItVTk5OHhnTExyRGJIZjBZcGxRT1plMU9wVUY5SVFaWGZnSWRYZHhRTEFONlJtVU42RGU5bDJ1MDNQTlpUTThBbGtzTE9Cc2JFNHV2R1cwQTNkSVFFTkJVVmtGWXYyLVpFMkhIbFB2SHFoSXJkMTdUWWlrQnItN2pydWstakRWRW05dVhqdVFqa3RtdEJYbHRoOTJyTkFlbU04T2lj?oc=5)
-
-2026-12-09
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0IzT0pOZWhuQk4tb0lRS0M4Q3MxbnYxWXFWbGdHQjlicFRjRDBhdmNXRW1JRHJJbjA2RTNSY1R4cC1xUDlnRF9ocmFqckhIVDBpVG5tdFFQLThYSGRYRTd1bkRmZTNGN1pkdV9PbGMycVdCVkdKSTQ5RXRsYlBlLUUzc251WmFLWTVGT2RSM3lrWWE1RWNOckRvc21lOU9jUVZBQzJhckotZ9IBrwFBVV95cUxPbUpWY09jZUVBNGItVTk5OHhnTExyRGJIZjBZcGxRT1plMU9wVUY5SVFaWGZnSWRYZHhRTEFONlJtVU42RGU5bDJ1MDNQTlpUTThBbGtzTE9Cc2JFNHV2R1cwQTNkSVFFTkJVVmtGWXYyLVpFMkhIbFB2SHFoSXJkMTdUWWlrQnItN2pydWstakRWRW05dVhqdVFqa3RtdEJYbHRoOTJyTkFlbU04T2lj?oc=5)
-
----
-
-### [Man facing triple Alzheimer’s risk practices 5 key steps to protect brain - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjllYlMxT3FjanBfWmhJdWtTa2FCUkVPUkt5bGpRSDhBTklFRm5LM2hoOFhJVGM5cDJodlN0MERvakU5ZXJNZU9XV1RWb1k2Q0o0a0FNdVRHM1p5TjRQZFpFU2M5NldDbjNVTEl1eHl3Y3l6S3pSSXdVUU4zQ1JYU3J2RGJaNEJoSWlmal9rUU5DM0J3TmtpbDI3WXo1dTZkNXfSAacBQVVfeXFMTTdwcHlSTkJIbHZhUWlFenRKTmZXenV5VXNrVnJIX3h0RllyQUpDdGt1djdiSk4xVENkdmpjdEZCalJfTE5JM2hOMkh6a2dSS2h0TzY1cFJaMF9DZVAwclZvMnRncGlLcDZHR2ZBRUVDU0lhX1hrVnNMVFk2eHExTHpSV3N2TzJXTXBiMnl1a0J1Z1cyOXNMbXg2ZkRUYldRMTVlN2RCQXM?oc=5)
-
-2026-12-09
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjllYlMxT3FjanBfWmhJdWtTa2FCUkVPUkt5bGpRSDhBTklFRm5LM2hoOFhJVGM5cDJodlN0MERvakU5ZXJNZU9XV1RWb1k2Q0o0a0FNdVRHM1p5TjRQZFpFU2M5NldDbjNVTEl1eHl3Y3l6S3pSSXdVUU4zQ1JYU3J2RGJaNEJoSWlmal9rUU5DM0J3TmtpbDI3WXo1dTZkNXfSAacBQVVfeXFMTTdwcHlSTkJIbHZhUWlFenRKTmZXenV5VXNrVnJIX3h0RllyQUpDdGt1djdiSk4xVENkdmpjdEZCalJfTE5JM2hOMkh6a2dSS2h0TzY1cFJaMF9DZVAwclZvMnRncGlLcDZHR2ZBRUVDU0lhX1hrVnNMVFk2eHExTHpSV3N2TzJXTXBiMnl1a0J1Z1cyOXNMbXg2ZkRUYldRMTVlN2RCQXM?oc=5)
-
----
-
-### [Herpes May Strain Brain Cells In Ways Tied To Dementia](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QcUZoeUVGRTRNOWhIWWhXTG5KS1o0QjQwM0JWLWY3bUZoeFRGMl9LV1pNNWRHVHhGX3lOS0RKbWd1RUppV2lTOHNrbEJPN0RQeVF5QjNfai11OE0?oc=5)
-
-2026-12-09
-
-Source: [StudyFinds](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QcUZoeUVGRTRNOWhIWWhXTG5KS1o0QjQwM0JWLWY3bUZoeFRGMl9LV1pNNWRHVHhGX3lOS0RKbWd1RUppV2lTOHNrbEJPN0RQeVF5QjNfai11OE0?oc=5)
 
 ---
 

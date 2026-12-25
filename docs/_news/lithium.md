@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lithium. 1 predicted indications."
 permalink: /news/lithium/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # Lithium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Lithium?">
-<strong>Lithium</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Lithium</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Lithium with the latest heal
 <p><a href="{{ '/drugs/lithium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Trashed lithium-ion batteries sparked 400 NYC garbage truck and recycling plant fires this year - Bushwick Daily](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZxUHBCWG1iUTVwalJsWEFmX2lienZXeDI5d201ZFZ0MEhNSUpDX2RERENqZWtTa2pUUUlrZDFQUGFVTUJrQklXSkFVcXRNY1o5OHlMRTc2NDdnVUI0clpvdE4zVXVucmZhX1U3TlpHaDJpOUlpeFF3RmlLd19URHZkcmNobjN4aXlUX3htdHI2Tnp6TTRrSGlKcXp5QjJOU19FTEYxdTlxMmxlOHBNRDBSVUZMLW9FMDhpa1dKZUU4ODk1ZUE?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Lithium</span> <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Link: “lithium” → the news mentions this drug</span>
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzZxUHBCWG1iUTVwalJsWEFmX2lienZXeDI5d201ZFZ0MEhNSUpDX2RERENqZWtTa2pUUUlrZDFQUGFVTUJrQklXSkFVcXRNY1o5OHlMRTc2NDdnVUI0clpvdE4zVXVucmZhX1U3TlpHaDJpOUlpeFF3RmlLd19URHZkcmNobjN4aXlUX3htdHI2Tnp6TTRrSGlKcXp5QjJOU19FTEYxdTlxMmxlOHBNRDBSVUZMLW9FMDhpa1dKZUU4ODk1ZUE?oc=5)
+
+---
 
 ### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 

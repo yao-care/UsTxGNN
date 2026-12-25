@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pertuzumab. 6 predicted indications."
 permalink: /news/pertuzumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Pertuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Pertuzumab?">
-<strong>Pertuzumab</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Pertuzumab</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Pertuzumab with the latest h
 <p><a href="{{ '/drugs/pertuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [The tumor lymphocytes help identify who benefits most from pertuzumab](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXI3U3NWeEdac1NwcmlEdDA2LWlzNEc4SHNIU1pGcXlnYjZZYUVvRVJDdDl5djZZQnZRQlpyT1NJWHQ2dDNVb2NzeG5nOHl5bkpWSHY2TDZwYkFtNDlEcVpmZENqV1E3M2pUdG1HVXVaTWtDVlJRcTVTNWdnbjV5NzliX1FXRnJLSVFBaFBncVJ6NTVmOEdkSkN3LXo1S3VWNmNvbnZ5akbSAa4BQVVfeXFMUGVFSUxNU3RYMzlQQ2puaHpUcm5kT1NXaDJuMUMxNncxRXd1akdDY0ZITFdDS2xleW41WmpsMElwMHMtV0FTa1Q3MGlXc3RPVEdRQzdwS1dnU1NKc0kzNEtMZXRzRkRPV3FkbEVTVGlyYlFUVzNINkZCUU5CTFBfcDFOSWlISy15dTR0VmdvLUpOYlVvb1pmNkJ6LTJURjg0cUFRakhZUzlpNGNpZktn?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Pertuzumab</span> <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “pertuzumab” → the news mentions this drug</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXI3U3NWeEdac1NwcmlEdDA2LWlzNEc4SHNIU1pGcXlnYjZZYUVvRVJDdDl5djZZQnZRQlpyT1NJWHQ2dDNVb2NzeG5nOHl5bkpWSHY2TDZwYkFtNDlEcVpmZENqV1E3M2pUdG1HVXVaTWtDVlJRcTVTNWdnbjV5NzliX1FXRnJLSVFBaFBncVJ6NTVmOEdkSkN3LXo1S3VWNmNvbnZ5akbSAa4BQVVfeXFMUGVFSUxNU3RYMzlQQ2puaHpUcm5kT1NXaDJuMUMxNncxRXd1akdDY0ZITFdDS2xleW41WmpsMElwMHMtV0FTa1Q3MGlXc3RPVEdRQzdwS1dnU1NKc0kzNEtMZXRzRkRPV3FkbEVTVGlyYlFUVzNINkZCUU5CTFBfcDFOSWlISy15dTR0VmdvLUpOYlVvb1pmNkJ6LTJURjg0cUFRakhZUzlpNGNpZktn?oc=5)
+
+---
 
 ### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
 

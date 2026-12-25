@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxazepam. 1 predicted indications."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Oxazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Oxazepam?">
-<strong>Oxazepam</strong> currently has <strong>46 news articles</strong>, with 1 predicted indications.
+<strong>Oxazepam</strong> currently has <strong>45 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Oxazepam with the latest hea
 <p><a href="{{ '/drugs/oxazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [It’s Not Just in Your Head—New Research Suggests Anxiety Actually Starts Here - Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
 
@@ -482,16 +482,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [NPR](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
-
----
-
-### [Common sleep and anxiety drugs could be harming aging brains](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WQnVwWGZqV3FwRkJzQTZBY0daR2xJMDQycGpqZGNfaGtVbE5Nd1I1SXVIOVJ4R0NQUnAzQktVT3kyTW5mUjI1alNpN0gtdWlXX0V1ZG05T1JZc05va1dhM083OTdvYnhiUGNnRGg1MA?oc=5)
-
-2026-11-25 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WQnVwWGZqV3FwRkJzQTZBY0daR2xJMDQycGpqZGNfaGtVbE5Nd1I1SXVIOVJ4R0NQUnAzQktVT3kyTW5mUjI1alNpN0gtdWlXX0V1ZG05T1JZc05va1dhM083OTdvYnhiUGNnRGg1MA?oc=5)
 
 ---
 

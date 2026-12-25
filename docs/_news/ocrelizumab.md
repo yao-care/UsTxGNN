@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>30 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Study links MS relapses to immune activation beyond EBV cells - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxPV3JQanRNQXAxRjgwVFBabjh0VFZSY2c2eFpsSGlUeGZKaU1WWVhGVUV1QzlyV2R6SzBMOGdDRjBBLTg1Sk42ZEs4RzZiWFZ1bkMzd21Od1g5LXlpaWcySFhydlNLQ2dHejd0NUpmdVdYSzB6X3NuNHR6Q1dfendhbEZSS25IbW9MYTh6czRMX3FYam1HX3RCVzdkVkp1am4yX3lmcm1NWExPbUsyU292SzJQUW9lMVctOFE2aA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxPV3JQanRNQXAxRjgwVFBabjh0VFZSY2c2eFpsSGlUeGZKaU1WWVhGVUV1QzlyV2R6SzBMOGdDRjBBLTg1Sk42ZEs4RzZiWFZ1bkMzd21Od1g5LXlpaWcySFhydlNLQ2dHejd0NUpmdVdYSzB6X3NuNHR6Q1dfendhbEZSS25IbW9MYTh6czRMX3FYam1HX3RCVzdkVkp1am4yX3lmcm1NWExPbUsyU292SzJQUW9lMVctOFE2aA?oc=5)
+
+---
 
 ### [Effects of 25-hydroxyvitamin D3 on the pro-inflammatory and immune-regulatory balance in patients with multiple sclerosis: a randomized, double-blind clinical trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQjJzUWg2UnBkWG9MUUhNZGk1Z2x6MFlLclB4WVRRQUxqQ01EdVZZWmFQZXZYUzVLX2NKUkxRZTU0aExPcjdaMGgtY2tXWFItTUN0bDB4MmxlSWxTM3dJ?oc=5)
 

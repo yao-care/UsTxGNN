@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Vilazodone News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 </div>
 
 ## Related News (50)
+
+### [New window into the human brain could unlock personalized treatments for depression - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
+
+---
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
 
 ### [People With Depression Have Brains That Look Years Older Than They Are, Scans Show](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVERqODZMMmxrdlJsTUV4em9wNC1xd0pPOHNaT2FUZ1czeVllMUI1Uy1jd1pRb1Z0V0lYNFl6cTRsRzdHUmpaWFRJVmJsWmxSVy1Kc01Vb0g0cV9CNTNRT3BzaS05N3RXVFdlQU1DTHNUSjluQ0t6NldocW1kYk1iUjFUQ3l1OWstWFl1UWlqX1JFV2xCOXpVcExmd051b2hyWjl3bXM2N1RZX2NtajBB?oc=5)
 
@@ -518,26 +538,6 @@ Source: [Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUx
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Concert Review: Neurosis - Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Spectrum Culture](https://news.google.com/rss/articles/CBMicEFVX3lxTE0yTC1SdE1jVzNmODQyb2ZOcVlKT2p4VUhMSENnY1RZVmpIbFdxN0JYMHhzaURZa0lWaFBzUEpjY0NwNmt5LUZ6dFNqVjVsdnhCazNmMzJkTnp4T1BmNmRRbG5RTjRqbWZ3akRtLU9CYTA?oc=5)
-
----
-
-### [Chinese brain cap boosts learning speed by 10% with painless electric currents - South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
 
 ---
 

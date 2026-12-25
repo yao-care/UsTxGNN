@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lubiprostone. 10 predicted indications."
 permalink: /news/lubiprostone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Lubiprostone News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Lubiprostone with the latest
 </div>
 
 ## Related News (50)
+
+### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
+
+---
+
+### [Repurposed antiviral drug reverses pulmonary hypertension in animal models](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+---
 
 ### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [WKRC](https://news.google.com/rss/articles/CBMitgJBVV95cUxOMVRNcEh2RTk4bW9MbWNkU1Q0U0g3Zk1kNXRwbzFfUEJ5S08wRmRGYmlkb0ZKQzRpa1VFRXF5Rm9CUS1pdUlFT0E5c2d1UUZSV1ZUXy1MMmZOZk9fbVdxdUtwX3Z0cWRWTWlLWWhxR2dseTZ1MGRndHlMdVQ3V1dTUXphbWw2cmxhakR4RTgtV091cWdzbXFzRGFhNkN6aUthTnhLWFZhbjNWQktQRGprazJseFFIdnY2b0V0OHdRV0VxTzRERjhxWTNHVlY1bEh1Y0VZSW1jNWZhTlFJWW5oNDdsN1U4Z21jeGJtT2o1S2h6TVFQc3gyUkFzOUJKdEpFTWNsTGVrV1k3bGFwX2pJeHZQbFQ1bnFuRzBWZjcwdGRPalh0WGkzU1VaVWZQbkJCVTVPN2d3?oc=5)
-
----
-
-### [Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjVZaWxPbHlBNlMtcFlfZ0Y1WThQQmtEVjZORzJnbUppeTJDS0xUSmQ3NXdDZks0RWc5YU1vd0xMR3NTeUcwYlJBZTRiNmZHWWliZmc4YzJMUlFBZEpseUo4QnBPaVh2WlhlTk1jNVVQcl9Kc0Y2VXNpNHVMNWd2RXdTS3AzU2hJQnJPbmxBV3A?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjVZaWxPbHlBNlMtcFlfZ0Y1WThQQmtEVjZORzJnbUppeTJDS0xUSmQ3NXdDZks0RWc5YU1vd0xMR3NTeUcwYlJBZTRiNmZHWWliZmc4YzJMUlFBZEpseUo4QnBPaVh2WlhlTk1jNVVQcl9Kc0Y2VXNpNHVMNWd2RXdTS3AzU2hJQnJPbmxBV3A?oc=5)
-
----
-
-### [Absci's stock plummeted 33%. Its hair loss treatment yielded inconclusive results.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDU2dXZSWTVvYkdxcDFPYzEyR3ZUZVRyM3ZZRC1kSmkxb2hfaFlIaklDU1djOEZ3MTBKVURfWTRTWnBYTnM1ZjBpcWdiLVZPREhUbjJQeXIwcTdLbXVpblZkenFoVm81S1N6QXJHWnc1WTRBeXdwRFh4WVRrSEZ6SFdvRjlrWUtpM01DYThHVGNkakRJSXpOVnBzUjg2aks5Z281VE1rc3VjZ3JtbW5DQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Oninvest](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDU2dXZSWTVvYkdxcDFPYzEyR3ZUZVRyM3ZZRC1kSmkxb2hfaFlIaklDU1djOEZ3MTBKVURfWTRTWnBYTnM1ZjBpcWdiLVZPREhUbjJQeXIwcTdLbXVpblZkenFoVm81S1N6QXJHWnc1WTRBeXdwRFh4WVRrSEZ6SFdvRjlrWUtpM01DYThHVGNkakRJSXpOVnBzUjg2aks5Z281VE1rc3VjZ3JtbW5DQQ?oc=5)
 
 ---
 

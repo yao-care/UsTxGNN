@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Arginine. 1 predicted indications."
 permalink: /news/arginine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Arginine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Arginine?">
-<strong>Arginine</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Arginine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Arginine with the latest hea
 <p><a href="{{ '/drugs/arginine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [l Arginine Sexual Benefits: Real Evidence and Practical Reality Check - View M5Goz79sb](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcERxanJXTjV1SWtjcnQ2cE44UWprUjF1cEtqc3hDZDVId2dUSWthbkdJNEFsOUhSb25HODd0cXQxOWVMSDhHTUU3N1ZsUG1OTjdSVlV3dWNhbm9aN0o1aktTc2lpc3NGQnNhVXNkUlc2TVNkRWJyak95YVQtWW0zSG1nNjlLaHg4bDR6VThuVmNsRnFaaVpF?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Arginine</span>
+
+<span class="news-basis">Link: “arginine” → the news mentions this drug</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPcERxanJXTjV1SWtjcnQ2cE44UWprUjF1cEtqc3hDZDVId2dUSWthbkdJNEFsOUhSb25HODd0cXQxOWVMSDhHTUU3N1ZsUG1OTjdSVlV3dWNhbm9aN0o1aktTc2lpc3NGQnNhVXNkUlc2TVNkRWJyak95YVQtWW0zSG1nNjlLaHg4bDR6VThuVmNsRnFaaVpF?oc=5)
+
+---
 
 ### [Is L-Arginine Safe For Long Time Use — With Pine Bark & Beetroot Extract - View c5EyKcxFO](https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1psVHZqNDdVaWIxSnh2NGY2Z1FMN0VxTk5ld2VWaHRVSVZYOXZ2UGNuclZtcTI3NllTRG5jLVc0WVdKcklMSW5xUTVSSEJ4Qi1xaDN0Mi1rdGNLVTRsVmR5QUVkNUU0bWNGT3VuM0ZwaEtPM3pFWDBxa1BJZnFVSjh4VDA2VzRWVERNWVJ0NkZFY1NSQ1o4?oc=5)
 

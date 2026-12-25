@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Dr Jane Wilcock on how to ease indigestion after Christmas dinner - Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJMck5BUGdGdFRYWGR3d1Q4YTdPbzI5UnRzd3FFQ1N4REVSdjZab0c0Y3duemRxblpweGVtRDFfN2FrOVUyQ01RUkFIcDlSSWVlLUVfYmVRZDFRM0w5dWVReFJxZ3RCWVMybmtZc3hud1NtWHlpaUt3cWJBQXFJaHZHZktwbzhzdVJKUEN5OWdFR1lBVU1HeTBPY1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJMck5BUGdGdFRYWGR3d1Q4YTdPbzI5UnRzd3FFQ1N4REVSdjZab0c0Y3duemRxblpweGVtRDFfN2FrOVUyQ01RUkFIcDlSSWVlLUVfYmVRZDFRM0w5dWVReFJxZ3RCWVMybmtZc3hud1NtWHlpaUt3cWJBQXFJaHZHZktwbzhzdVJKUEN5OWdFR1lBVU1HeTBPY1E?oc=5)
+
+---
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 

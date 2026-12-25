@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Girl, 16, dies of mononucleosis complications](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">mononucleosis</span>
+
+<span class="news-basis">Link: “mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
+
+---
+
+### [DAPHNE Protocol Will Test Dalbavancin Exposure Against Infection Outcomes](https://news.google.com/rss/articles/CBMinwFBVV95cUxOalhKUU4yUmZaaWxJaS1KemU0RUN0ZHhESElKdjl3cFUzX09Obi14bDROTUJLbk1Fc3ZJczBuVV8wVlZDanF0R2J3cUI4dFhSQjhWYXFpTjJqUXVhbWI5YjVaejJMTlNtd1gyUU8tSnV0SGhLaFNnN1h3dklvOWVqOXkxUzVKUkZWV3ZPYmVZcU1kaDJaWk5sUUVUMGZiWnc?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Dalbavancin</span>
+
+<span class="news-basis">Link: “dalbavancin” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOalhKUU4yUmZaaWxJaS1KemU0RUN0ZHhESElKdjl3cFUzX09Obi14bDROTUJLbk1Fc3ZJczBuVV8wVlZDanF0R2J3cUI4dFhSQjhWYXFpTjJqUXVhbWI5YjVaejJMTlNtd1gyUU8tSnV0SGhLaFNnN1h3dklvOWVqOXkxUzVKUkZWV3ZPYmVZcU1kaDJaWk5sUUVUMGZiWnc?oc=5)
+
+---
 
 ### [Mono portrait 111 - Agostina by nellacphoto](https://news.google.com/rss/articles/CBMiekFVX3lxTE9rdmZMQ0hJY3FtemdESUE5OFVsLWFOTFR0M1owdjQ2a0VHcG5aTEZfa29YMmIwTTlTTlJ1UUgzNWZRQXRCcmJ6WWg4V3Utbng4clRrOW9pbmtQMFhnaGlvNWk3THRWS0N2N2FRZGNmalV2dFp1bmFmQ1VB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tocilizumab. 5 predicted indications."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Tocilizumab News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>ankylosing spondylitis</li>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 ankylosing spondylitis</span></li>
 <li>hypermobility of coccyx</li>
 <li>inflammatory spondylopathy</li>
 <li>Kummell disease</li>
@@ -39,13 +39,13 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 
 ## Related News (31)
 
-### [The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
+### [Recurrent Prosthetic Aortic Valve Dehiscence and Suspected Inflammatory Aortopathy in Longstanding Ankylosing Spondylitis: A Case Report](https://news.google.com/rss/articles/CBMingJBVV95cUxPT1p2Snpwbm5ZcG4xZlg1YmlZT1hwM0V5bXh5aHA5MFctR2tZU2dZUjBwMW9zaVJRN3Z0UVlZUHNRN05UYnoxZGFvdUdFdDlJM3VlUFNMbXRUWnlkQkc3eDB6MkZJOWJMMWwzYTJqWWpUZ2lzdVRqUHF1cEJJMGNwR0xhQzlVRExTX0Z3TGhGbEI5dXc5SHR1V21VdW5LYUppa3NBTzZ3c205UnF6MHh5MkNhWnNVUWZFOENTclQwUGo0QWdaUmZzNlduN0lqYlA2dkQ2a1hkcy14amc2T3FxYkxNSlJXUE1OMmZjYUM5dFU4dkw4Q0g3YmJ0bVpGQ2U2TDBlZUN0WVRkYzlUdjJKbTZ2MmU0WGRJaV8taTBR?oc=5)
 
-2026-12-23 <span class="news-indication-tag">arthritis</span>
+2026-12-23 <span class="news-indication-tag">ankylosing spondylitis</span>
 
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
 
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxPT1p2Snpwbm5ZcG4xZlg1YmlZT1hwM0V5bXh5aHA5MFctR2tZU2dZUjBwMW9zaVJRN3Z0UVlZUHNRN05UYnoxZGFvdUdFdDlJM3VlUFNMbXRUWnlkQkc3eDB6MkZJOWJMMWwzYTJqWWpUZ2lzdVRqUHF1cEJJMGNwR0xhQzlVRExTX0Z3TGhGbEI5dXc5SHR1V21VdW5LYUppa3NBTzZ3c205UnF6MHh5MkNhWnNVUWZFOENTclQwUGo0QWdaUmZzNlduN0lqYlA2dkQ2a1hkcy14amc2T3FxYkxNSlJXUE1OMmZjYUM5dFU4dkw4Q0g3YmJ0bVpGQ2U2TDBlZUN0WVRkYzlUdjJKbTZ2MmU0WGRJaV8taTBR?oc=5)
 
 ---
 

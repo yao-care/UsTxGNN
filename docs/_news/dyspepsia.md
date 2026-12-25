@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 2 articles, 5 related drugs."
+description: "Health news about indigestion (dyspepsia). 3 articles, 5 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Dr Jane Wilcock on how to ease indigestion after Christmas dinner - Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJMck5BUGdGdFRYWGR3d1Q4YTdPbzI5UnRzd3FFQ1N4REVSdjZab0c0Y3duemRxblpweGVtRDFfN2FrOVUyQ01RUkFIcDlSSWVlLUVfYmVRZDFRM0w5dWVReFJxZ3RCWVMybmtZc3hud1NtWHlpaUt3cWJBQXFJaHZHZktwbzhzdVJKUEN5OWdFR1lBVU1HeTBPY1E?oc=5)
+
+2026-12-25
+
+Source: [Lancashire Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaEJMck5BUGdGdFRYWGR3d1Q4YTdPbzI5UnRzd3FFQ1N4REVSdjZab0c0Y3duemRxblpweGVtRDFfN2FrOVUyQ01RUkFIcDlSSWVlLUVfYmVRZDFRM0w5dWVReFJxZ3RCWVMybmtZc3hud1NtWHlpaUt3cWJBQXFJaHZHZktwbzhzdVJKUEN5OWdFR1lBVU1HeTBPY1E?oc=5)
+
+---
 
 ### [The ‘old wives tales’ that are science-backed from indigestion to immunity - The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
 

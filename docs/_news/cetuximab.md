@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (31)
+
+### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">rectal cancer</span>
+
+<span class="news-basis">Link: “rectal cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
+
+---
+
+### [Diagnosed with colorectal cancer at age 17.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
+
+---
 
 ### [Takeout containers could be fueling colorectal cancer: study - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxNYUpoRUlpc29vczNPa2RtYWVadHpjcVBjOE9wRmhkSDMzbVRNSE1XeE5yc2Y5bHJYcm9RZWswSDFnMDNEN3AxbGlsYklHd0NxNEwyS0NLRnMtTEcwbW15RFlEQWpxNC1XZ1pXZV9Tc1VCeGwzZEpDQTJMUUNxZmI1RGd2Rm5UUjlRQ0ZCbW8wX1g0WXV3ejBVbXJXSjdYUQ?oc=5)
 

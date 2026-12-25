@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Sanfilippo (sanfilippo syndrome) News"
+title: "childhood dementia (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 28 articles, 3 related drugs."
+description: "Health news about childhood dementia (sanfilippo syndrome). 29 articles, 3 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# Sanfilippo (sanfilippo syndrome) News
+# childhood dementia (sanfilippo syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about childhood dementia (sanfilippo syndrome)?">
+<strong>childhood dementia (sanfilippo syndrome)</strong> currently has <strong>29 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Sanfilippo” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “childhood dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Northern Michigan parents blindsided by 8-year-old daughter's dementia - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+2026-12-25
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+---
 
 ### [Parents talk about 8-year-old daughter's disease, Sanfilippo Syndrome - The Detroit News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVEltSzRiZ0oydlFQU0Vrc3dUNkZuTTdaOFBHbDMycndnZTRVcUMyaXRZLUJ0dG1LOEVoUTdfOXkyRzMwVUJRWWxsS0d4dkV1bUg3d1Z1ZUd0dzE3OGxoSFUyVDBWUVk0anNkeDJJZ3Y0dW9hT3d0OEVhZGhpbjBTY3FLb0hpU2JMdmRlSXpPMzJWeGJCSV92S29uX0tOVUdyMXhvVkMtdnRXZGFRRVpndTIzV3hmaWotS2hMWGl4MTFFX0xaZDRNRVg3dnFpMjhKc2hEQWxJcE5SeFQwYkRR?oc=5)
 

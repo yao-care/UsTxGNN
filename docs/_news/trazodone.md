@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
+
+### [New window into the human brain could unlock personalized treatments for depression - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
+
+---
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
 
 ### [People With Depression Have Brains That Look Years Older Than They Are, Scans Show](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVERqODZMMmxrdlJsTUV4em9wNC1xd0pPOHNaT2FUZ1czeVllMUI1Uy1jd1pRb1Z0V0lYNFl6cTRsRzdHUmpaWFRJVmJsWmxSVy1Kc01Vb0g0cV9CNTNRT3BzaS05N3RXVFdlQU1DTHNUSjluQ0t6NldocW1kYk1iUjFUQ3l1OWstWFl1UWlqX1JFV2xCOXpVcExmd051b2hyWjl3bXM2N1RZX2NtajBB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Bupropion News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 </div>
 
 ## Related News (50)
+
+### [New window into the human brain could unlock personalized treatments for depression - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
+
+---
+
+### [Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
 
 ### [It’s Not Just in Your Head—New Research Suggests Anxiety Actually Starts Here - Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [The Crescent-News](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
-
----
-
-### [NASA Image Shows a Near-Perfect Hole Punched Into The Ice of Mars](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFVLNm1yNVc1SXczZ1JTU2tSSTJNM0k1LVBpZTZkTHJsWHNDYXp6S2M3eWk4ZFhRWXdZQ1VMaGVNcnBrbkJzQVNGZFN3SFRRQkFBZVdLX1FrSkRpMDA3NC0wam4yVGYwNWt4azc4SHY4X1hnV1Zndk41UTdrZzVhQTJLSllWNWRSSTBGNXJsem4yVGVpd3ozRVJhNkhDdml2eEE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFVLNm1yNVc1SXczZ1JTU2tSSTJNM0k1LVBpZTZkTHJsWHNDYXp6S2M3eWk4ZFhRWXdZQ1VMaGVNcnBrbkJzQVNGZFN3SFRRQkFBZVdLX1FrSkRpMDA3NC0wam4yVGYwNWt4azc4SHY4X1hnV1Zndk41UTdrZzVhQTJLSllWNWRSSTBGNXJsem4yVGVpd3ozRVJhNkhDdml2eEE?oc=5)
-
----
-
-### [Magnesium for Sleep? It May Just Produce 'Expensive Urine'](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Newser](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
 
 ---
 

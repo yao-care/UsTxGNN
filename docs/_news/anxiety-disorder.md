@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 43 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 42 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>43 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>42 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (43)
+## Related News (42)
 
 ### [It’s Not Just in Your Head—New Research Suggests Anxiety Actually Starts Here - Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
 
@@ -377,14 +377,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cU
 2026-11-27
 
 Source: [NPR](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
-
----
-
-### [Common sleep and anxiety drugs could be harming aging brains](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WQnVwWGZqV3FwRkJzQTZBY0daR2xJMDQycGpqZGNfaGtVbE5Nd1I1SXVIOVJ4R0NQUnAzQktVT3kyTW5mUjI1alNpN0gtdWlXX0V1ZG05T1JZc05va1dhM083OTdvYnhiUGNnRGg1MA?oc=5)
-
-2026-11-25
-
-Source: [ScienceDaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WQnVwWGZqV3FwRkJzQTZBY0daR2xJMDQycGpqZGNfaGtVbE5Nd1I1SXVIOVJ4R0NQUnAzQktVT3kyTW5mUjI1alNpN0gtdWlXX0V1ZG05T1JZc05va1dhM083OTdvYnhiUGNnRGg1MA?oc=5)
 
 ---
 

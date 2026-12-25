@@ -3,9 +3,9 @@ layout: default
 title: "TRAPS (autosomal dominant familial periodic fever) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about TRAPS (autosomal dominant familial periodic fever). 46 articles, 2 related drugs."
+description: "Health news about TRAPS (autosomal dominant familial periodic fever). 47 articles, 2 related drugs."
 permalink: /news/autosomal-dominant-familial-periodic-fever/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # TRAPS (autosomal dominant familial periodic fever) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about TRAPS (autosomal dominant familial periodic fever)?">
-<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>46 news articles</strong> and 2 related drugs.
+<strong>TRAPS (autosomal dominant familial periodic fever)</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “TRAPS” and lists the
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
 
 ### [6 major cold weather traps that harm blood vessels - The Standard (HK)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUktODNXZ3k3RTg5aWt5c0ZTYmZsRl85VnVwRjZnSW81NkhFV2pZVnR2Q0h0WF9pTmR1U3B2S3BIckQ1anJ0VXRpanpXZ1hGaVdMWDZ1NWlOM2ZoOGRGZE0zbnQ3OGIxWDM2QjhicGV1NVFYNUdlOGV0aGZTbXZPTl8yUlpwRFc1N29rb1hyTUdfSnJRc2cwalhUR2pLTl9VdVhpRldyeXk?oc=5)
 
@@ -93,6 +93,14 @@ Source: [The Irish Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc
 2026-12-23
 
 Source: [PYMNTS.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQek1HR1VCSENDbkZ2UG9kQ093UDlZeUxUSEV2aTk0OVFWQVhYT1gxbEN5U0pNZ1ZoeWNmZk1GdEJPc3k4SzZoWnM1XzNUcWtPd1M5U1VISFlnTlFDa0lCODJzOE1fUVR6UGV3UFdMdEhzeEFiZ0oyaUlOaUM1ZUFuZXNvaWNRZ3NNTGkxRFd5THMtdkFubi1Db3ptLUR2T0lMR0xXckZMOENFQ3hr?oc=5)
+
+---
+
+### [Hernia traps intestine in 92-year-old with weak heart, doctors perform emergency robotic surgery - The Times of India](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeGFTRGxoblo1ZjNDTERPSFFYd3pHOG9tUDB3WHJSX3Q5SmI5aTBfS2E5cGZNeUxWRGh3TFZLZnFFTF9XYi1iT25rVk1LTGtxZkFaajR0YnVIaUl6NDJuem1RaDVGWmlyb05tbnlrMmhRMGpmeTVJZTdUeWxZR0R2REJrVWNKZlVGSC1YM3NsUFR6QXdEdGpWUG90M3BRWTR3OTVncDZaYzIxdFUyMk1vSDJkNHdoUzd1ZE1iVHlVV2ZBMHIxUGJSSkNlWVJZOVRacGhhVF80MkowSGFyYTVUeE5lUnNwTWtNT1ZtYWJRYjdEXzBJS0doU1hxZ2fSAYICQVVfeXFMTmVtanJldXY5UHhDeHJoWV9sQTVYdEFwamVFdXJycWQ1N3JDdU1kT2dOT0VGOXhsdm51X0g2RXpLSzNvTHlIQ0haa0JVRVNRdnhVMG0tNGczT1VLdzFfV0xNdFY3RDlKUEtHQ2VvY3FiX3FwMVlSdU9sdDBZUTEzWFpnU0RWeHdkUFg4NkV3YV9LenNfaGRrUWY1X1dscmg5M1g3VF9WZzIwMGlyLUFjWmc2WHZQTGR6c040anBIcUhGbHhEeGxZd0NzcDl2R3hzdWZVQXNLRUxHQjRycXgxVHFkTmVoSTZOMllHeWVTSk45VzdUZkYxcmlPQXFXbUw2UHR3?oc=5)
+
+2026-12-19
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeGFTRGxoblo1ZjNDTERPSFFYd3pHOG9tUDB3WHJSX3Q5SmI5aTBfS2E5cGZNeUxWRGh3TFZLZnFFTF9XYi1iT25rVk1LTGtxZkFaajR0YnVIaUl6NDJuem1RaDVGWmlyb05tbnlrMmhRMGpmeTVJZTdUeWxZR0R2REJrVWNKZlVGSC1YM3NsUFR6QXdEdGpWUG90M3BRWTR3OTVncDZaYzIxdFUyMk1vSDJkNHdoUzd1ZE1iVHlVV2ZBMHIxUGJSSkNlWVJZOVRacGhhVF80MkowSGFyYTVUeE5lUnNwTWtNT1ZtYWJRYjdEXzBJS0doU1hxZ2fSAYICQVVfeXFMTmVtanJldXY5UHhDeHJoWV9sQTVYdEFwamVFdXJycWQ1N3JDdU1kT2dOT0VGOXhsdm51X0g2RXpLSzNvTHlIQ0haa0JVRVNRdnhVMG0tNGczT1VLdzFfV0xNdFY3RDlKUEtHQ2VvY3FiX3FwMVlSdU9sdDBZUTEzWFpnU0RWeHdkUFg4NkV3YV9LenNfaGRrUWY1X1dscmg5M1g3VF9WZzIwMGlyLUFjWmc2WHZQTGR6c040anBIcUhGbHhEeGxZd0NzcDl2R3hzdWZVQXNLRUxHQjRycXgxVHFkTmVoSTZOMllHeWVTSk45VzdUZkYxcmlPQXFXbUw2UHR3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aficamten. 10 predicted indications."
 permalink: /news/aficamten/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Aficamten News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Aficamten?">
-<strong>Aficamten</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Aficamten</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Aficamten with the latest he
 <p><a href="{{ '/drugs/aficamten/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Temporary Aficamten Interruption Shows No Distinct Rebound Effect](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWRoT21FM0xxUHZzX09mZWdpeVZXOTV5YkZjTjctUGx2QTFjUWZkUTFlODQ2LV8xcHpDMUUybGNBREpnME9fNk9oQTFQRVRTeTQyczB3a3E4cE5TVEdSbkF3czJXTjVjQTFUX3U3RENybnhNVUtFNGh6T09BOThES3pXbGNDajVnaU1wTURoYkQtVjR2QWVMLTdvbG5LZVQzblYzTUY2M0UzcTFjYnc?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Aficamten</span>
+
+<span class="news-basis">Link: “aficamten” → the news mentions this drug</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWRoT21FM0xxUHZzX09mZWdpeVZXOTV5YkZjTjctUGx2QTFjUWZkUTFlODQ2LV8xcHpDMUUybGNBREpnME9fNk9oQTFQRVRTeTQyczB3a3E4cE5TVEdSbkF3czJXTjVjQTFUX3U3RENybnhNVUtFNGh6T09BOThES3pXbGNDajVnaU1wTURoYkQtVjR2QWVMLTdvbG5LZVQzblYzTUY2M0UzcTFjYnc?oc=5)
+
+---
 
 ### [Optimal neoadjuvant radiotherapy for resectable esophageal squamous cell carcinoma in the era of immunotherapy - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBUMjVON3RTTHYzRlVtVHkxV1FCZnVCV2tONlUyYTRUZjFOeEQyWWlFYnFnMHczMjJzandBdnA0XzVleldtRDRKUXZ5cGo4Ql8yWEtrMFFQWllNU3VBRHkzNnp2eWpEeUZYd3Rj?oc=5)
 

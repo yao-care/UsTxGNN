@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mono (infectious mononucleosis) News"
+title: "mononucleosis (infectious mononucleosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mono (infectious mononucleosis). 12 articles, 1 related drugs."
+description: "Health news about mononucleosis (infectious mononucleosis). 13 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
-# mono (infectious mononucleosis) News
+# mononucleosis (infectious mononucleosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
-<strong>mono (infectious mononucleosis)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about mononucleosis (infectious mononucleosis)?">
+<strong>mononucleosis (infectious mononucleosis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mono” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “mononucleosis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mono” and lists the 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Girl, 16, dies of mononucleosis complications](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
+
+2026-12-25
+
+Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
+
+---
 
 ### [Mono portrait 111 - Agostina by nellacphoto](https://news.google.com/rss/articles/CBMiekFVX3lxTE9rdmZMQ0hJY3FtemdESUE5OFVsLWFOTFR0M1owdjQ2a0VHcG5aTEZfa29YMmIwTTlTTlJ1UUgzNWZRQXRCcmJ6WWg4V3Utbng4clRrOW9pbmtQMFhnaGlvNWk3THRWS0N2N2FRZGNmalV2dFp1bmFmQ1VB?oc=5)
 

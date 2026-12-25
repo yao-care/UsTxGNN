@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 44 articles, 2 related drugs."
+description: "Health news about heart failure. 45 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>44 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
 
@@ -102,6 +102,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQY
 2026-12-23
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0hqaEZQQ1RvVUYzcGRFMnZBZEVESi00c05RVGs4MVdjZ1BqV3RCODhidDNsaGlVZjVzV1pJYzY0eUF2YmZVRzFQaXZsQzlPWnhlcFlROUVRZ3FvcnpZR25ldzBGRlVjcFQtQVRFejdUZmszRjE2Z29wQTAwZ2ZKdGNXYWtiX21fY3RyUlViTGZEYlk2NTdFRFJsMFg4UnZpUUE?oc=5)
+
+---
+
+### [Early Heart Failure Signs Often Mistaken for Aging - Everyday Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzhEc2NBYzRoVHVuaWV3WFgzc3pGeHM1bm9US3hFQTNuejdXcm5XZ2lIY0xrMVgzSVF3NDhzTkdNY3Z1T0pHaGpHVzZCTGw0T1c4Z1otTkZ4M0tITUFSMzlqSUROeDQ4blBob1ctTWFfYzN4Nm5jei1wNHh2UHEyUFd3?oc=5)
+
+2026-12-22
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiggFBVV95cUxORzhEc2NBYzRoVHVuaWV3WFgzc3pGeHM1bm9US3hFQTNuejdXcm5XZ2lIY0xrMVgzSVF3NDhzTkdNY3Z1T0pHaGpHVzZCTGw0T1c4Z1otTkZ4M0tITUFSMzlqSUROeDQ4blBob1ctTWFfYzN4Nm5jei1wNHh2UHEyUFd3?oc=5)
 
 ---
 

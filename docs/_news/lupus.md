@@ -3,9 +3,9 @@ layout: default
 title: "autoimmune disease (lupus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune disease (lupus). 22 articles, 2 related drugs."
+description: "Health news about autoimmune disease (lupus). 23 articles, 2 related drugs."
 permalink: /news/lupus/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # autoimmune disease (lupus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune disease (lupus)?">
-<strong>autoimmune disease (lupus)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>autoimmune disease (lupus)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “autoimmune disease” 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [AstraZeneca lupus drug Saphnelo succeeds in late-stage skin trial - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMingFBVV95cUxOTVdFMXVMelNyNFBfYU0xZlVST1dzY29Qc2NJVVctWmNHRDNmYUZzUGdIYkhabUpwSFVMXzZibHNCd1lWQ2RnaXJBUS1YOTJ3Rk9xV0RnQ09SOG9XMEswRVVMd3M0UklWcFVZcEFRcktyMmU5cWhiTFhIZDlyc1pTNktfU2RiV0I5SFJMay0tWExER2xaZllPSlQ4RzB2UQ?oc=5)
 
@@ -46,6 +46,14 @@ Source: [Daily Voice Of Asia](https://news.google.com/rss/articles/CBMingFBVV95c
 2026-12-22
 
 Source: [더파마뉴스](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFpBVGsxbEEtdFpMTklsd3VtM1VsLVhyN2pab1N5blVzSVNwOHRTd3hUTGdNTXdEbTVmNWFIcDdNSXhkS2liZHlrQ09tWGdaODBaWEpnOC0wWWNsc3I0ZjFCX1hjNHplUVN1WUVwUEVLZzVCaFdXU01FWVJsY3JuRV94RkE1VDZ1UWc?oc=5)
+
+---
+
+### [How genetics may affect autoimmune disease risk - NIH (.gov)](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHZLTkhZS2dBUFIxVFVYZjBOcnl2SWJXUl9ROTdBM2dBSzlPc3J3c2dSSEFwMmhST2p6SDdMMHRISnFQeDd0YzBhU1FySGFLYnRRQWstNG1KbDAwZHE5cklVVi1MQjdwUWhRZUlyMlVwMTlIZ18zTzVET0F2UUV1ZXIwbGlwbzBmeTBmN2pnUndlYWdZcFNDbDdDTFBsTjFmUXc?oc=5)
+
+2026-12-22
+
+Source: [NIH (.gov)](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHZLTkhZS2dBUFIxVFVYZjBOcnl2SWJXUl9ROTdBM2dBSzlPc3J3c2dSSEFwMmhST2p6SDdMMHRISnFQeDd0YzBhU1FySGFLYnRRQWstNG1KbDAwZHE5cklVVi1MQjdwUWhRZUlyMlVwMTlIZ18zTzVET0F2UUV1ZXIwbGlwbzBmeTBmN2pnUndlYWdZcFNDbDdDTFBsTjFmUXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Sotagliflozin News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Sotagliflozin with the lates
 <li>opsismodysplasia</li>
 <li>thiamine-responsive dysfunction syndrome</li>
 <li>focal stiff limb syndrome</li>
-<li>classic stiff person syndrome</li>
+<li class="indication-matched">classic stiff person syndrome<span class="indication-tag">📰 stiff person syndrome</span></li>
 <li>autoimmune oophoritis</li>
 <li>drug-induced localized lipodystrophy</li>
 <li>centrifugal lipodystrophy</li>
@@ -63,6 +63,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV
 
 ---
 
+### [One common snack may slash diabetes risk, while another popular favorite falls short](https://news.google.com/rss/articles/CBMiekFVX3lxTE15SERaX0tXLXZhTEtHT3lLdTI0MjNwMTlSQkpzLTBybC0yQjJ6ZXYySGdrdkN3Y0RMQ09nVE9vUnZucVVYeGdEWlA1X3FHZ2NydVByeV85Tnh1RDBTNXdiVEdQS1AzSmk1UTEyck0wcTlFN084UEo1d213?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE15SERaX0tXLXZhTEtHT3lLdTI0MjNwMTlSQkpzLTBybC0yQjJ6ZXYySGdrdkN3Y0RMQ09nVE9vUnZucVVYeGdEWlA1X3FHZ2NydVByeV85Tnh1RDBTNXdiVEdQS1AzSmk1UTEyck0wcTlFN084UEo1d213?oc=5)
+
+---
+
 ### [One common snack may slash diabetes risk, while another popular favorite falls short - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUk51U0xjMjk3M1QzRkR4MjhPLUpNby1jS01RcHhGRmxkVUxSSkxfSExIUlR0Z0dyUkRZYnNHMUctbF9wc3h0QTJIYTloT2lFNE9tMU1jcnlaTWl2eHJ1Ui0wYlgyUGtjNEVYQTFydWhqYWI3SFROUmpqV1FYa1h5c0NFWnpNTDcxc3ozb1JUVmZVRWl2QWE3NVRCU23SAaIBQVVfeXFMT054WnpNbFE3d0R4em5pUkpWV3RnYmdXZldOMVRnQ2xoWW82cm5wZk9XQzNXdV9LUWxpVHk5a3JQUndmM093eW82MHF2MjB4N21wa0U2V3pJTTJqaHRSZVNCTTIwMlNmYnMtb0tLRXI3RzBFRHp3SV84NnVIRG1Dekp5eF9YWm5vZVJpTm9YemdIQjVUb05vOWgyMl9VcGtlRHVB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">diabetes</span>
@@ -80,6 +90,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUk51U0xj
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGdJZHppdDlEUEJGazFxOE5SNGVwM29IQmJqbk9FcWgyUG5SMDV3aHBROGZhZEdHX2xZb0VyWlh5b1F3cFVpTE9hUXlHRmVYb3JJbnJ0SlUtYWw4a2VjaVdMUmRGMVlTTnVYMHBKSQ?oc=5)
+
+---
+
+### [Kyverna (KYTX) 8-K: FDA Accepts BLA for Miv-cel in Stiff Person Syndrome, Grants Priority Review — PDUFA Set for June 15, 2027](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Minichart](https://news.google.com/rss/articles/CBMinAJBVV95cUxOSEZ5V2VyWkZNVWxnemJ3ekZhYm93aUpNZ2VXZ1NHbkFlVXVTcWdoYXA0QWdodVczaDdza05QS2d0SElRMjRHUjU5b2xjOVVRWFVqWHQ1clZhME85M0huTmRVNFF4a0JpUjM3T0g4bkZ4Um8tTmZGRVFFYmpwMy0wNUdTVnhZYW9tdTRRTjI0T0hEWXV4am9lajI2YWpqUHpqWlpGSjlrREhTMEJWOTk2YzBDLVpFb0d6MXloV1Bmc3dTNjU0Z3ZOUWwwSWphQU5GMjY1VWJPQ2Q5RzZ1QU4yZUFiamY1Q2RfQWJkUGlFQjE0Ym81LS1RVEVuMk0tNUUtWFZtUTFMdmxwZGsta2xIVURSeTB1WkNlWWlGNQ?oc=5)
 
 ---
 
@@ -150,6 +170,16 @@ Source: [Healthline](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmVBTH
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlp1MUNvbV9vSVRJUEI2RktZTmVKZ1VSM1doQjVRS0ZTTUdWQ2lXTTE0RXhSQzFYQTBJamtIand0UmZtZ2lCUlJVcmRzWFRHSjJCTnFKTWkzTXhubW5fRFZrQnA1cXVFRWxzYmhHM0RIbUN3Q3JXTkhZQXFMdmVzLVRVdTBWNlMteFhWbFdaQ29IdDZ2VTYwY2N1RGQzanlGNS1jYmIzRnlzdw?oc=5)
+
+---
+
+### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
-
----
-
-### [Metabolic disease - Diabetes, Glycogen Storage, Hypoglycemia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
----
-
-### [UT San Antonio faculty help shape international recommendations for diabetes-related nerve damage - UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
-
----
-
-### [Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUcxQnp3am9fMWZVc0o4WmN6SzU5QTZPTndBYUVnU0dOSE52emNUNkJYck5CbXRqdU9nQ2RfZzZ4ZlVZeTRTYWYzVmFCNHJwVzBfcEZUUi1PX2tjWGFRUHU1M1YzMzVWdjc4cFl6Zw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUcxQnp3am9fMWZVc0o4WmN6SzU5QTZPTndBYUVnU0dOSE52emNUNkJYck5CbXRqdU9nQ2RfZzZ4ZlVZeTRTYWYzVmFCNHJwVzBfcEZUUi1PX2tjWGFRUHU1M1YzMzVWdjc4cFl6Zw?oc=5)
 
 ---
 

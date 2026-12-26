@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ibuprofen. 7 predicted indications."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-26
 ---
 
 # Ibuprofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ibuprofen?">
-<strong>Ibuprofen</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Ibuprofen</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Ibuprofen with the latest he
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Urgent warning to Brits taking ibuprofen - 'could be fatal' - Daily Express](https://news.google.com/rss/articles/CBMingFBVV95cUxORHdzRmVyMzFNLWpYZnY4VHEySDNLa045djVFZ3pGdGNsM1prWGRfRHZ4TWViZkhrbTBGNGthZHY5MlpZUEc3aWN3R1B1ZFJ0RDExMGI1TEhpc0tIRUs2c0NwUlgwTmpQeWRNYVA0M0t3cEo1eUhzRUpobXBUOWsxTUpBcFFESlBsWGo3YUVlbnVsLWdRVTJiUFhnYk15UdIBowFBVV95cUxNejdSd3gybHJVZEp3R1JidmQyTFhkUDB0ZWJaeUVqckpSX2FZdGJUcGw1bXU0S3l6UThpeW5PbmdfUklDbndTZ01SVGo1U1pMS2ppR0IwaG5LWnlLUkZ2dk9vVldjSVpIdGFZWFJKRFFpUkZYNGpFb3pnTmFnM0c3RzZzbnlhU21UemtzNlVrZ0ZxUTNqWnp6MTJaWURlSkVlR25J?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Ibuprofen</span>
+
+<span class="news-basis">Link: “ibuprofen” → the news mentions this drug</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMingFBVV95cUxORHdzRmVyMzFNLWpYZnY4VHEySDNLa045djVFZ3pGdGNsM1prWGRfRHZ4TWViZkhrbTBGNGthZHY5MlpZUEc3aWN3R1B1ZFJ0RDExMGI1TEhpc0tIRUs2c0NwUlgwTmpQeWRNYVA0M0t3cEo1eUhzRUpobXBUOWsxTUpBcFFESlBsWGo3YUVlbnVsLWdRVTJiUFhnYk15UdIBowFBVV95cUxNejdSd3gybHJVZEp3R1JidmQyTFhkUDB0ZWJaeUVqckpSX2FZdGJUcGw1bXU0S3l6UThpeW5PbmdfUklDbndTZ01SVGo1U1pMS2ppR0IwaG5LWnlLUkZ2dk9vVldjSVpIdGFZWFJKRFFpUkZYNGpFb3pnTmFnM0c3RzZzbnlhU21UemtzNlVrZ0ZxUTNqWnp6MTJaWURlSkVlR25J?oc=5)
+
+---
 
 ### [Mumbai Doctors Warn: Dengue Risks Can Spike After Fever Breaks; Avoid Ibuprofen and Watch for Warning Signs - Mumbai Mirror](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iQjduNFF6TU5JQ01lMVZhQTdaYW1xNkZaeGlQLXRqSkt3UUd2SWtqRVFCMGE3bk9CYU1uejI2TW50NDN5M2ZSLVlHOWN3UVlTcklzVnpaMmp0c1YxTU9EYV9OdjZQMTVJaXJaeFpGVVQ?oc=5)
 

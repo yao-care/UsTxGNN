@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipilimumab. 1 predicted indications."
 permalink: /news/ipilimumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Ipilimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Ipilimumab?">
-<strong>Ipilimumab</strong> currently has <strong>26 news articles</strong>, with 1 predicted indications.
+<strong>Ipilimumab</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ipilimumab with the latest h
 <p><a href="{{ '/drugs/ipilimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Melanoma Study Finds Copper-Responsive Gene Changes, Not Proof of Cuproptosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTFlWXo4N0hKVTUxakpmXzZCSFJ6czJKSy1hWEhrM1pBMjhvMlhxcE5aaEZkSW9DOEhlOEZfM01rcUZlVlRKRmRuVXQ5WEVOTHgzRVUxNjdvUmd5blpZbnJpX0M1Y3JWVm8zTkxyVXJiZ0xmdTR4UUJmRi12ZnNveXhWSHRIaTNIdGQzY3dMdk1hdGZoOG4xTkE3eXF6dkVuRGxJ?oc=5)
 
@@ -112,6 +112,16 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEQyd
 <span class="news-basis">Link: “melanoma” → original (approved) indication</span>
 
 Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RwbldlTGc2ZUc2WlpsZXRyVnBMeVFYMTFLeUlaUFIxRzhuV3lZNnNld2hTai1tREE5aDd2Tk1LSlhQNTJXMzgtZVJDOVNaV2FqNWszZjlEaUlVY1F3SUFQQWtNSVpGZkFGMHJyOWhVT0xGZXBoUmpBa3NUd0NZY2ZMOHlIMG9GeVRpYXA0UnV5YkZjbFRybEFMdHFUQQ?oc=5)
+
+---
+
+### [Immatics reports 32% response rate for IMA402 in melanoma at ESMO 2026](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalBRcWxDQlkwZHV0alNpZDFLMWw0OGs5U2FuWk04WGttY2R1Z292aFNPdmo4dUUxdlFBLXlXLWhzelJEbHNHVUpvcXhTc1RVeHFZcXdSb3I4V1BBb1hTY0pTREh2RlFjM2xtQlRKX1FXdk1rdG1HOHg0STJTYmh3U2F4c1E1Ukt1cTFkcFdMai00RGlmTndERkpRMURKVnUwNnE3S1o4X2RRN0tYaXdrbGJEYmRfcUk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalBRcWxDQlkwZHV0alNpZDFLMWw0OGs5U2FuWk04WGttY2R1Z292aFNPdmo4dUUxdlFBLXlXLWhzelJEbHNHVUpvcXhTc1RVeHFZcXdSb3I4V1BBb1hTY0pTREh2RlFjM2xtQlRKX1FXdk1rdG1HOHg0STJTYmh3U2F4c1E1Ukt1cTFkcFdMai00RGlmTndERkpRMURKVnUwNnE3S1o4X2RRN0tYaXdrbGJEYmRfcUk?oc=5)
 
 ---
 

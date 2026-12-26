@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Ethan Klein Denies Cocaine Use On Livestream; Says Sniffing Is A Tourette’s Tic](https://news.google.com/rss/articles/CBMiO0FVX3lxTE50U2ROdlZTZXFNQVFPSG15TGstUDZxU2NZVUNlRE96T0ZmNWszc2VudERQd2N0ZXNxN2Rj?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Cocaine</span>
+
+<span class="news-basis">Link: “cocaine” → the news mentions this drug</span>
+
+Source: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE50U2ROdlZTZXFNQVFPSG15TGstUDZxU2NZVUNlRE96T0ZmNWszc2VudERQd2N0ZXNxN2Rj?oc=5)
+
+---
 
 ### [Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Clonidine News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li>migraine disorder</li>
 <li>manic bipolar affective disorder</li>
 </ul></li>
 </ul>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L2)</span>
+
+Source: [Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
+
+---
+
+### [Pregnant woman with high blood pressure and nausea en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+---
 
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -74,6 +94,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iVjZLV
 
 ---
 
+### [A woman with Tourette syndrome is pulled over and has a warm conversation with Officer Morgan They laugh discuss their experiences with tics and brighten each others day #audit #firstamendment - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPOU5ZcVRKTkVPUDdGUjdSSXpSN3JfVTV0YmV0WTE3b1RUUkdSRlVvSjNLcE5oamxqZDRzN0UyTW5MY1k4bGRkMVBiV0RGSmxKVERiZjc0UUVvb2IyYkcxbTVBRFIzX0hYVVgzX0pKVE04RGNvSWdLcm5vMHZ5UF8tRE85LWZONk1QelpfZ3ROeVpXemstMlIxcUJrVi1VTjJiR3VBcnkwbHAzSTloX3NSOVJYMUswT0Rsc3BYdnVIa3lHWm5YN2VTeFZVbGNsSFh1UHo0bUlWSUNoWFNvRDhSdVNIcXAwS0pTdklmdEtzVUpiZXR3am9xWnNiN1MwM0tmcExhNExHQTI1cFh2cXhKMS1pVTEyUkdmbFoya2EtazVIc3ZNSWljY3hUUlNoaTk5aGxtX3lFdlFrNl9aYm5iT0cyekd3eGxtSFEzb2lGc2xOaFBaNUxTQnVZb0NKa1J0aTczUnd0Q3lRQUJ2QW11cVNybw?oc=5)
+
+---
+
 ### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span>
@@ -101,6 +131,26 @@ Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cU
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [KPLC 7 News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjhVNS0tWWpxUnVFU01uWE12amZLS2NtSDFhWGlGeWgycVhpeUV2YnlCR25PZ2FYNVNlODJESm1MVURKZDZyU2w4YjMtdXFzZEhLV3dheG5HMEY2UmxSb3JiQ0pTOTZ5Z1ZtM2NXTy1Da0R0WmJFdzFXTnlFWGNmeExwNC1ONlFDZWJnODAtQVQ4MlhrZmlCZ3pCTXNkMm9NcC0welBmWU9ldzTSAb8BQVVfeXFMTUF6STRqbC1kdDF4djZia1prVllhWnkxRi1IWkRCM2VJbWRoSHJqNEFhZ2o3cW5ITE5nSFRmQXEwRUZtdFk1Wld3R0ktUVl0b0NUUDdXRWI4cUM3QnR0Nk5NVXRhU1UwY0QzU3hLbXpBcV9rRzdfQVV3SlZWb0luNEllRzltZ1VIQ1VxNldYbkFUc3p0YzRIWW1ZUXcwcHk1R1pWdWduaGV5M0FhcFl3cnQ5bXFIaC1UWXJHajQ1Wkk?oc=5)
+
+---
+
+### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+---
+
+### ["I swear to God, I'm not doing c*caine": Ethan Klein shuts down drug use allegations and addresses his Tourette syndrome](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
+
+Source: [Sportskeeda](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFTenVVdEFYbmROclQ4V3pob204eWJsT1JpS1RuQ2NIeGtNMGZ5cURBVG5nSmxVM2lMd3pfM2NvMHM1M0tubmh5VTFJd21jYVNqRlFSNG9Za0VrSVp2aFJoZ1NxYk5DQ3Z6Vy1QVlNlc05pQnN1YzUyUmNqUkZuNktVbW80UmdDQmlBazhocjZPOGIzQVZjWC1WN2pRYVQ1REM4NVRBY3ZJOFVuQjF5RklxRGprYTdUSGpUVXUweDhZd2RlLThFaTctblFpVEkyTGc?oc=5)
 
 ---
 
@@ -181,6 +231,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
+
+---
+
+### [Targeted DBS May Improve Tic Severity in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0pWWkNEWk1pZWNheUVJQW1nWE9Zakt4WS1GU2Rwa1lXSlQwNWZYMVgydUFiX195Q195bHFvT2lPanhtanYxcHVLZVg0ZmJPSlY5OGVyTXRHYnI4M2I0eTBudzZmeDNpRF9JUy1qQWg1NTBiV0xkY3JHVC1RazBfeTJhRVZKZE14cV9BT0ZzVmc3UWZLVC1sdS1IX2ZwWGtuWWpsbXB3?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L2)</span>
 
 Source: [JoBlo](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5)
-
----
-
-### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
----
-
-### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Treprostinil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
----
-
-### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
----
-
-### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">migraines</span> <span class="news-indication-tag">ear infection</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L3)</span>
-
-Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
-
----
-
-### [GLP-1s, Obesity, and Psoriatic Disease + Closing Takeaways](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUhDTWdtTVBqUktTVTljT2VVdFBFeHlZdms2dzdTU2xGNlRNMjJfRDUtNnMyRXJGRzVTbkdYVjFvMklRZ1dYOVYyMEJCTWNLcjFRUFVrSkhIRF9BNU9uOVZDZExYRjEtN2lnZmxwUWUzek1NYkpzV0RFUVFyUUw5N2NUUUxPUmJtcFVF?oc=5)
-
-2026-12-16 <span class="news-indication-tag">psoriatic disease</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUhDTWdtTVBqUktTVTljT2VVdFBFeHlZdms2dzdTU2xGNlRNMjJfRDUtNnMyRXJGRzVTbkdYVjFvMklRZ1dYOVYyMEJCTWNLcjFRUFVrSkhIRF9BNU9uOVZDZExYRjEtN2lnZmxwUWUzek1NYkpzV0RFUVFyUUw5N2NUUUxPUmJtcFVF?oc=5)
 
 ---
 

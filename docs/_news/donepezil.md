@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Donepezil News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <li>chronic tic disorder</li>
 <li>primary orthostatic tremor</li>
 <li>benign shuddering attacks</li>
-<li>extrapyramidal and movement disease</li>
+<li class="indication-matched">extrapyramidal and movement disease<span class="indication-tag">📰 movement disorder</span></li>
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
 <li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
@@ -79,6 +79,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWW
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+---
+
+### [A Review Tracks Seven Decades of Tardive Movement Disorder Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
 
 ---
 
@@ -172,6 +182,16 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTZrS
 
 ---
 
+### [Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+---
+
 ### [Scientists hail ‘major step forward’ with jab that could halt dementia - The Independent](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ09tdUJrT0gtZVNtWkw2T282aTQtMFdnU3cwLUo1RDBtaDBqVGxITHlOdzZhUWt6QmxjNERoSXJxWEhFQjl1Tm4xdU1SQThnNVd6MTVqeFFISWVkNUppbUJmamVyVlo1QmRKeGlGLTNhZ1ZCVTc1VWZqXzRjUVZPcGdBT2oweTBjeWFiZnpfLTRZb2lzNm13MU9KUWUtcko0aUtSZUVwSlg5Zw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Alzheimer's</span>
@@ -189,6 +209,16 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc25lMGJFVnoyY01KamRvb2RzbzEtMEdoQUtTUmx5TWduaXJJRVJoX085LUhIMTBuUGVtM09iOUVMNFpuV1ZUWk9XZ3UzaWRwM1ZqNzlVUU12bTZQVTBIdUJtNkRRVlRWZFZOWUFlVkNWaEFuR3FrLXBWbDNQTHZac1NGZks5SDB2cjBXS2RfNUZYRUJ6dVJhUTVuejdydDNHdmFIbnh6YVXSAa4BQVVfeXFMTnM0OGdyb2kyRl90c3dNMG5MR0VFLTViNHJtUHNyeFlELTBRM3M2SGNkZUwtODYySFhPMEZrQzhxbnRpcnJrUFlxOXBFczB1dmhyb0NyS0E0a213ZkZ1cXprZExtdzBTbzhxeHphLWRremJ3Y2dhVzRZMXZkNHptbThVY201WTR2Vm1JZVpBeXg4YW11Y2oyQmVKeDFlUEt3VlNZcVhHWDZDRGl3Q2lB?oc=5)
+
+---
+
+### [Why a very early Alzheimer's jab trial is showing promise](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IZkh4UjRYRmR3RWlWUFlJWnlhMGtIa0RFVmo2Y0xzZno2V0hEUmt4SU5rNzlNWFdBOTZPOFB4UmNkaVJTSTVWUDNtdmZRME43NHVoRVZ4d2FSSWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IZkh4UjRYRmR3RWlWUFlJWnlhMGtIa0RFVmo2Y0xzZno2V0hEUmt4SU5rNzlNWFdBOTZPOFB4UmNkaVJTSTVWUDNtdmZRME43NHVoRVZ4d2FSSWc?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dV
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SbU5NaHlaZ2xGX0VrYWZOUVdKcUp1cjJVYUpUZnlXMFBrMlpWdnZ4cWc1bEFPYV9WYUE3elo3Um1xdHljZWlmR3MzTWFGdlZoOGhCdXhjeDZIdVQ3LXlPR1N1SWQ4UVJlc3lRSWt0MUpNemdUb3JybWRRQm10QdIBgwFBVV95cUxPQWVRbkxKejZPWEJsMW5HX245VHhiMDNVMTJsSm1hWVJjenpFQnhwM05TeGpjNGo2bWVITDlRUzBvRk1HLWh3X3ZIakFkUHFwZm1WQ3FPSFQxc202UTdCdldBeE92aml4aVBkRFFtT1RSVVN1YUNQeWZQelRNNlpmRFRrYw?oc=5)
-
----
-
-### [Mouse Study Hints at a Surprising Link Between Nose-Picking And Alzheimer's](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHdWcnFjRlQ5a0ZjMmJqVTZ3N1REZEtRMTdQYXhFbzBqUTUtWnI5c2VHanVEZDZOMnRPalQzejMzdTlBUkc3cmF0aS1ycjN2UFhIakw0V3VlLUVkekFkUEl6dzNTNXl0cDdIZWtaaXFHc2RnYjZ3QWlfSjBKYlhOTXFPSFdlemJKNU1nM3kzQWdielFoMUUwV2F2dEI1cUhzdXdQdEJ3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHdWcnFjRlQ5a0ZjMmJqVTZ3N1REZEtRMTdQYXhFbzBqUTUtWnI5c2VHanVEZDZOMnRPalQzejMzdTlBUkc3cmF0aS1ycjN2UFhIakw0V3VlLUVkekFkUEl6dzNTNXl0cDdIZWtaaXFHc2RnYjZ3QWlfSjBKYlhOTXFPSFdlemJKNU1nM3kzQWdielFoMUUwV2F2dEI1cUhzdXdQdEJ3?oc=5)
-
----
-
-### [Mouse Study Hints at a Surprising Link Between Nose-Picking And Alzheimer's](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkpMRVpnY3NGN2g5Zm15S2dqZDhlOWhlbFo4YW9ZczhUUWdFSWZESHNfaU5OWElRQ3Rpc29VZmN2TWw0MWVrcEpaUkxYeGQ4U0F6R0hzdF9pTVBfWURiWFJKS21hV3kwaGtxZl9WYnp1TExYWWR5V3dpV0tRRG1SbGYtYUtBUHlUN3g3UklEcjh5UlZGcExVLWxVOA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkpMRVpnY3NGN2g5Zm15S2dqZDhlOWhlbFo4YW9ZczhUUWdFSWZESHNfaU5OWElRQ3Rpc29VZmN2TWw0MWVrcEpaUkxYeGQ4U0F6R0hzdF9pTVBfWURiWFJKS21hV3kwaGtxZl9WYnp1TExYWWR5V3dpV0tRRG1SbGYtYUtBUHlUN3g3UklEcjh5UlZGcExVLWxVOA?oc=5)
-
----
-
-### [Scientists Identify Sleep And Activity Patterns Linked to Nearly Double The Risk of Dementia](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa1VKSDBqeHlOMFJtOVlYa0lQeVYyYWw4czZvNnBVQWliTGVnUm5mWUlMck9JZHZ4UnFBNE14RnFPMWIycTBtZDJsc05lVXhyU0R3SFppYlFfWGtqMVg3NHdEOUt3a0RyTklDYktTRVEya0IyQ2hmZ1c2SWFSd2t2S1pOeXR5SGNydXVnaFI1bTF0a3R6RGYzUk1UTmEyZVlEX2JIcVp5SkpGeWZ0WU9fUUpKdmh2MWozU0ZXYTlR?oc=5)
 
 ---
 

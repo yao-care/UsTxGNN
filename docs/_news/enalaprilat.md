@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Enalaprilat. 1 predicted indications."
 permalink: /news/enalaprilat/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Enalaprilat News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 </div>
 
 ## Related News (50)
+
+### [Pregnant woman with high blood pressure and nausea en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+---
 
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -92,6 +102,16 @@ Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cU
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [KPLC 7 News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjhVNS0tWWpxUnVFU01uWE12amZLS2NtSDFhWGlGeWgycVhpeUV2YnlCR25PZ2FYNVNlODJESm1MVURKZDZyU2w4YjMtdXFzZEhLV3dheG5HMEY2UmxSb3JiQ0pTOTZ5Z1ZtM2NXTy1Da0R0WmJFdzFXTnlFWGNmeExwNC1ONlFDZWJnODAtQVQ4MlhrZmlCZ3pCTXNkMm9NcC0welBmWU9ldzTSAb8BQVVfeXFMTUF6STRqbC1kdDF4djZia1prVllhWnkxRi1IWkRCM2VJbWRoSHJqNEFhZ2o3cW5ITE5nSFRmQXEwRUZtdFk1Wld3R0ktUVl0b0NUUDdXRWI4cUM3QnR0Nk5NVXRhU1UwY0QzU3hLbXpBcV9rRzdfQVV3SlZWb0luNEllRzltZ1VIQ1VxNldYbkFUc3p0YzRIWW1ZUXcwcHk1R1pWdWduaGV5M0FhcFl3cnQ5bXFIaC1UWXJHajQ1Wkk?oc=5)
+
+---
+
+### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
----
-
-### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Treprostinil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
 
 ---
 

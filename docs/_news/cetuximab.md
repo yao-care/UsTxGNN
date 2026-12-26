@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
 
@@ -341,16 +341,6 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd1Z2LXlo
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFhiTmVUOGoxNkpPYVFhN3JORkhyUnFTaF9ybXYzZjJ4YWV6aUNmeHMxQkFZdU9FdzBBY0NZUUZJY1I1V20tUEJ0d3Nudnl4cmx4TFlqNWJnVDdsQ0YzNF9NQWVaeFBTRFFLQzdsLXVldkVIeGV3WWR1WEQySGpaQkdReXFOVXNQY1VWRHM2LWNabjJjaHBwcHhZOGNlS1hzcXB6YkRFN0I3OW9yVGZpU2dMbWJmTVNYQzFJ0gHAAUFVX3lxTFBYTGdPdmVkZGF1Q2JDeVlSYWtlQzdmdGxEUmRtX28yQUoyc29NbUdaS0kya25SUnRpR3NheHFNbUlOalR2cHBqMEg5NnRpd0Q1bW5ZdXBVenhfMUw2OVVIU01ScGJmZlFjM1drbDBiYWdDQnpZd2xlWUwwdVl2V294MDdUSlFHaXhGNlVOVDA0ZC1sRlkwVjRpQWJJV3A2NUd3UDNlYmNEeHltQU5LMnNhdEFTb205R2ZGdkg0cjFRMA?oc=5)
-
----
-
-### [Heterogeneity co-evolves with architecture to determine colon cancer outcome](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MSlZhWnB4SDdQQXhKN0JIT0hPSVpEVGdnVk1GWFB6dmROWk90QVNfSXVqT2pvRzMtcndSWmJfWGVfTURpX0RPM1dZX1BpQU00OG1YTVhEYVpfUG9TdS1Z?oc=5)
-
-2026-11-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MSlZhWnB4SDdQQXhKN0JIT0hPSVpEVGdnVk1GWFB6dmROWk90QVNfSXVqT2pvRzMtcndSWmJfWGVfTURpX0RPM1dZX1BpQU00OG1YTVhEYVpfUG9TdS1Z?oc=5)
 
 ---
 

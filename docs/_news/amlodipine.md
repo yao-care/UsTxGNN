@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Amlodipine News
@@ -35,13 +35,23 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <li>Braddock syndrome</li>
 <li>MRI defined brain infarct</li>
 <li>ABri amyloidosis</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Pregnant woman with high blood pressure and nausea en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+---
 
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -100,6 +110,16 @@ Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cU
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [KPLC 7 News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjhVNS0tWWpxUnVFU01uWE12amZLS2NtSDFhWGlGeWgycVhpeUV2YnlCR25PZ2FYNVNlODJESm1MVURKZDZyU2w4YjMtdXFzZEhLV3dheG5HMEY2UmxSb3JiQ0pTOTZ5Z1ZtM2NXTy1Da0R0WmJFdzFXTnlFWGNmeExwNC1ONlFDZWJnODAtQVQ4MlhrZmlCZ3pCTXNkMm9NcC0welBmWU9ldzTSAb8BQVVfeXFMTUF6STRqbC1kdDF4djZia1prVllhWnkxRi1IWkRCM2VJbWRoSHJqNEFhZ2o3cW5ITE5nSFRmQXEwRUZtdFk1Wld3R0ktUVl0b0NUUDdXRWI4cUM3QnR0Nk5NVXRhU1UwY0QzU3hLbXpBcV9rRzdfQVV3SlZWb0luNEllRzltZ1VIQ1VxNldYbkFUc3p0YzRIWW1ZUXcwcHk1R1pWdWduaGV5M0FhcFl3cnQ5bXFIaC1UWXJHajQ1Wkk?oc=5)
+
+---
+
+### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
 
 ---
 
@@ -534,26 +554,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtC
 <span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L1)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQenRMdmdLcTZQOXI5SVdoSDFJemVubWotdVVCRmE5NXR0RnlBcE01V2ZlZG5DUEh5WHZMSGhWNjhObThIczFlcVRVZEEzM25pU2NVcTlPSlFpcXNYdFlpRVBiQ3VxaVR6aFRfSFlQWFF5bjRPNThFLWE4Y1hSVENIay1PVEdkNFJlX2VDdmR3elR4RkpwM1VVX2xnOU5jSktucjdyRGhWUXcxZkkyeXYwRVNCV1hDZUFkWnNSREpZVQ?oc=5)
-
----
-
-### [Community rallies around Wicklow teenager after brain haemorrhage in Germany - Irish Independent](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZk1NdFlhSzlnZC16NGYtSTBqd2FZM19kVHBNTi1oNGFueUVabmF0c3liUS1EUzd3Si1kM0d4QWlWdXNZYVkzNjB2cDBGXzZNWkJXQWtWMkFhUVBWWENJQ2wxSmd6Ung0RHRXVmtZN21SU2lRX3kwUXhwTTh5N1JPX3NRbXpPWE1zVjF2MTRLQ3RlVkhZSmRoSUFJQ3cyOFpuWVhzNFNwN1V6NlYwd1pJUEhFVl9NUEF0WVpIa2N1eVRmNXBtbkRRZi1HVUswcXRY?oc=5)
-
-2026-12-09 <span class="news-indication-tag">brain haemorrhage</span>
-
-<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L1)</span>
-
-Source: [Irish Independent](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZk1NdFlhSzlnZC16NGYtSTBqd2FZM19kVHBNTi1oNGFueUVabmF0c3liUS1EUzd3Si1kM0d4QWlWdXNZYVkzNjB2cDBGXzZNWkJXQWtWMkFhUVBWWENJQ2wxSmd6Ung0RHRXVmtZN21SU2lRX3kwUXhwTTh5N1JPX3NRbXpPWE1zVjF2MTRLQ3RlVkhZSmRoSUFJQ3cyOFpuWVhzNFNwN1V6NlYwd1pJUEhFVl9NUEF0WVpIa2N1eVRmNXBtbkRRZi1HVUswcXRY?oc=5)
-
----
-
-### [Winter's silent stroke surge - The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">silent stroke</span>
-
-<span class="news-basis">Link: “silent stroke” → predicted indication “MRI defined brain infarct” (L5)</span>
-
-Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
 
 ---
 

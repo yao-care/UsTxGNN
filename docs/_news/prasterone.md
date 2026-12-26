@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasterone. 10 predicted indications."
 permalink: /news/prasterone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Prasterone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prasterone with the latest h
 </div>
 
 ## Related News (23)
+
+### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
+
+---
 
 ### [AstraZeneca lupus drug Saphnelo succeeds in late-stage skin trial - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMingFBVV95cUxOTVdFMXVMelNyNFBfYU0xZlVST1dzY29Qc2NJVVctWmNHRDNmYUZzUGdIYkhabUpwSFVMXzZibHNCd1lWQ2RnaXJBUS1YOTJ3Rk9xV0RnQ09SOG9XMEswRVVMd3M0UklWcFVZcEFRcktyMmU5cWhiTFhIZDlyc1pTNktfU2RiV0I5SFJMay0tWExER2xaZllPSlQ4RzB2UQ?oc=5)
 
@@ -131,16 +141,6 @@ Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTTEpHN
 <span class="news-basis">Link: “autoimmune disease” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xSDVNSVhoUmpuc0hGYUYwa2NOYTlhczNfRGRENTBGZ3JaX1N1MHo5RjBZcldzSjdDb1VYTzd5Y1ZJTzl3MHl1ZlRHNWc2QnJsTy1kTG9NQ0tZU3hsOUsw?oc=5)
-
----
-
-### [She noticed a red spot on her thigh. Then came agonizing pain. It took months to learn why. - CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">autoimmune disease</span>
-
-<span class="news-basis">Link: “autoimmune disease” → original (approved) indication</span>
-
-Source: [CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)
 
 ---
 

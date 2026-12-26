@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # diabetes (diabetes mellitus) News
@@ -46,6 +46,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTN
 2026-12-24
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [One common snack may slash diabetes risk, while another popular favorite falls short](https://news.google.com/rss/articles/CBMiekFVX3lxTE15SERaX0tXLXZhTEtHT3lLdTI0MjNwMTlSQkpzLTBybC0yQjJ6ZXYySGdrdkN3Y0RMQ09nVE9vUnZucVVYeGdEWlA1X3FHZ2NydVByeV85Tnh1RDBTNXdiVEdQS1AzSmk1UTEyck0wcTlFN084UEo1d213?oc=5)
+
+2026-12-23
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiekFVX3lxTE15SERaX0tXLXZhTEtHT3lLdTI0MjNwMTlSQkpzLTBybC0yQjJ6ZXYySGdrdkN3Y0RMQ09nVE9vUnZucVVYeGdEWlA1X3FHZ2NydVByeV85Tnh1RDBTNXdiVEdQS1AzSmk1UTEyck0wcTlFN084UEo1d213?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3
 2026-12-11
 
 Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
-
----
-
-### [Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUcxQnp3am9fMWZVc0o4WmN6SzU5QTZPTndBYUVnU0dOSE52emNUNkJYck5CbXRqdU9nQ2RfZzZ4ZlVZeTRTYWYzVmFCNHJwVzBfcEZUUi1PX2tjWGFRUHU1M1YzMzVWdjc4cFl6Zw?oc=5)
-
-2026-12-11
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB3SUcxQnp3am9fMWZVc0o4WmN6SzU5QTZPTndBYUVnU0dOSE52emNUNkJYck5CbXRqdU9nQ2RfZzZ4ZlVZeTRTYWYzVmFCNHJwVzBfcEZUUi1PX2tjWGFRUHU1M1YzMzVWdjc4cFl6Zw?oc=5)
 
 ---
 

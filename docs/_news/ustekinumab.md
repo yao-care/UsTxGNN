@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ustekinumab News
@@ -91,6 +91,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0lDTHo4LVRQU1ZVZ1RlMWlpSEtuSzNOaGhtcFRNSzZrRjllcXNHTFhhenptaTNoWGFfYUMyQy13TnpwZlRVY0VleVd5dWRYRnNkSEFqY1VpT3ZtV0hIa2ptRElXWUF6a21OZ0Y4Ri1SRndubXNlUEV1dnB1RE5xWkxjSkxLdGJJaWJRODdmd1dOVVFp?oc=5)
+
+---
+
+### [The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJqNEdzck1sTjdkdUFRQjVQRG5nY1FQUFpDZnYzNHJCNzdScUY4LXRLNm5Ga3RpWHlLWUpSU3JaOXZqVGVhMnJ2Qlh1S2c5X2ZveDcyR3BPZndwUDdONVh1RHFTR09OZGpKMDNIdFJIQ0ZxRWtjeWYyaGM4dUF4Z3NZazU3WXNSLXcwUTBGYmVUTEtOM2c?oc=5)
-
----
-
-### [Topical Neo-A improved psoriasis-like lesions in mice](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGVQMVdmYl8zOWI2S2JCTUJ3ZHVRamlXV0JoVWstWV9SbkZkcWxldVBmNVd3anpMYzVMLXNPSF9FX3pYZVlqQ2NDREZ5aEt1MnRoRGJLQk9GRXZGS2ZMcXF2XzZ2eHJqWUtDYk9yTVFCcXZKNTZPMmVaZ2QxMTNmaGhOYTY?oc=5)
-
-2026-12-12 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGVQMVdmYl8zOWI2S2JCTUJ3ZHVRamlXV0JoVWstWV9SbkZkcWxldVBmNVd3anpMYzVMLXNPSF9FX3pYZVlqQ2NDREZ5aEt1MnRoRGJLQk9GRXZGS2ZMcXF2XzZ2eHJqWUtDYk9yTVFCcXZKNTZPMmVaZ2QxMTNmaGhOYTY?oc=5)
 
 ---
 

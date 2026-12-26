@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint. 10 predicted indications."
 permalink: /news/peppermint/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Peppermint News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Peppermint?">
-<strong>Peppermint</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Peppermint</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <p><a href="{{ '/drugs/peppermint/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
 
@@ -221,16 +221,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb
 <span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPem5PQkZWeF9aV1VZOE1OSzhjNi05VUpqTm1EWXJxMEVDTHNoeGxhN3VSOWlLZUhCUzNrRi1lU0wtcUJkUTQzYkFpWUw5ZGpMdF9UYzZqd3VvdHp6dkF6Vl9wOWZzWVZSUHNad29mc1NONE9STnZIRnVnTVFWbU1OR3k3R1Y0dW9lcFJILWh4amk3ZmU5anhXS1FGdkZkSmctY2oza1hINFI3TFIzd1QzeGpoeGllUThCZWkzQXE5TDk2eEFzdWlBTFNZb1I5Ynhr?oc=5)
-
----
-
-### [Single-cell variant-to-enhancer-to-gene map for coronary artery disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2TEViX2Vac2ZvQXFZV2VuN0UtT1ZoeDd1d1VBS2E5b3QzYURRWWRuUG5vc2FMTEVDdDRVUUZGVEo0ZzI4NDZfYU5ZWVJ3VkJCY3dvZ084Q21yeXZ4Q1pn?oc=5)
-
-2026-11-25 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">coronary artery disease</span>
-
-<span class="news-basis">Link: “coronary artery disease” → predicted indication “coronary artery disease” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2TEViX2Vac2ZvQXFZV2VuN0UtT1ZoeDd1d1VBS2E5b3QzYURRWWRuUG5vc2FMTEVDdDRVUUZGVEo0ZzI4NDZfYU5ZWVJ3VkJCY3dvZ084Q21yeXZ4Q1pn?oc=5)
 
 ---
 

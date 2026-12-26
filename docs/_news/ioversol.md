@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ioversol. 9 predicted indications."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ioversol News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>osteoarthritis</li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>brachyolmia</li>
 <li>hemoglobinopathy</li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Ioversol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [The Best Time to Take Vitamin D, According to Experts](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3VFSWtxa1FXendXTWlZS29OZmM3VzZCR1laQmt0RFowSjhHYXZabXloVXAwWlBOOVd1N2NnREYwSkVuMFd6SUh6M1IzVll3S1huOE9Wd2FHbzFNNXVoV3JrRWUtWjg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3VFSWtxa1FXendXTWlZS29OZmM3VzZCR1laQmt0RFowSjhHYXZabXloVXAwWlBOOVd1N2NnREYwSkVuMFd6SUh6M1IzVll3S1huOE9Wd2FHbzFNNXVoV3JrRWUtWjg?oc=5)
+
+---
+
+### [Health Talk: Winter Hair Loss May Stem From Events Three Months Earlier](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+---
 
 ### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
 
@@ -70,6 +90,16 @@ Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1saEE1NFJac
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Post and Courier](https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUFEbTFSWmFxakNDSkhNd1ItNURlWS1COXFCMUo0MnFNY0RLNkFDVUdmaGd4dWRTOWc2eVdlQ3NpalZTc04zUjNiLXdEX0NDSC1tbXp0ZWxsZ3Z0dE1obnQ5aW96cFdVMGFNeTJ2d2Zwdy1Dc1VMN3NCZWU1ZFFIVnJpRV9pN29sZzVOaUdEcENmT2hMWWtPR0ZXb1ZoLUFINGNKUHRVSFAtNFFOSUJkczVpTXhYb01kUFVsdjd6RW90VTR4TjBuOC1jQ3JTaFE?oc=5)
+
+---
+
+### [The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0M
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
-
----
-
-### [Grapefruit-based targeted nanoparticles realize effective gene therapy for osteoarthritis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
-
----
-
-### [‘I suffer with hair loss – this is the shampoo routine I use to stop shedding’ - Daily Express](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcE1Nb1J0em1fcDI0YkNTQ0JLT29VS09hLTRxcm1EcS1PVmxMSWdGZnZGcUlGcWlSeHdVMzZBY3V3M2VSblRWNjc2SUYzMldva29BN1FEbUViZnJEcHRZdFN6eTVaOVJIamdJSUxCemNNN3hJOTlpVVBNVmtqZUx3NGpmbzFKSHJYeURj0gGQAUFVX3lxTE9yeE5uYkNHSFVJdDVBVkJCTGhnT2xlSGJscWlxd0N6Y0xHcDQzWDFHWmNyR1pzREdWcHBoOFhaSGE2MnJRMEtNcGNMUkJsWHFILVpBUGZJaE16ZHJabzV1SDc0NWQ5WEtQS3BOYVpMV2NqY0lwVHVtSVZYSmJQVE9LSkdpbk14WDVxTXZGQWVkTA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcE1Nb1J0em1fcDI0YkNTQ0JLT29VS09hLTRxcm1EcS1PVmxMSWdGZnZGcUlGcWlSeHdVMzZBY3V3M2VSblRWNjc2SUYzMldva29BN1FEbUViZnJEcHRZdFN6eTVaOVJIamdJSUxCemNNN3hJOTlpVVBNVmtqZUx3NGpmbzFKSHJYeURj0gGQAUFVX3lxTE9yeE5uYkNHSFVJdDVBVkJCTGhnT2xlSGJscWlxd0N6Y0xHcDQzWDFHWmNyR1pzREdWcHBoOFhaSGE2MnJRMEtNcGNMUkJsWHFILVpBUGZJaE16ZHJabzV1SDc0NWQ5WEtQS3BOYVpMV2NqY0lwVHVtSVZYSmJQVE9LSkdpbk14WDVxTXZGQWVkTA?oc=5)
-
----
-
-### [Erosive Hand Osteoarthritis Market Outlook 2034: Growth](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
 
 ---
 

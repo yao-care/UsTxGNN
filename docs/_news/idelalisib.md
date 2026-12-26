@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Idelalisib News
@@ -170,6 +170,16 @@ Source: [Morris County NJ News | Daily Record](https://news.google.com/rss/artic
 
 ---
 
+### [Breakthrough experimental vaccine may protect against stomach cancer - The Independent](https://news.google.com/rss/articles/CBMipgFBVV95cUxNazVNRnd4S0FjX0txaDk4SkwtS2dhMG8xTWdGZWo4dU5qWkpYX3QyX09vNERSV2RkRFVGUXJ5UnJfSDZOb3NWS01wcHJnNURKUGp0eFVvTmw2QUFwTmdtSC0wS1pYUFgxRWlFdE9XZlFpOWpFcDAxWHFzWENNVVZjZDVQZWctNDd2aUxWdTZ2b0ttQXp1aVJ6dV9INjhhY1NaY2ZOOHNB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMipgFBVV95cUxNazVNRnd4S0FjX0txaDk4SkwtS2dhMG8xTWdGZWo4dU5qWkpYX3QyX09vNERSV2RkRFVGUXJ5UnJfSDZOb3NWS01wcHJnNURKUGp0eFVvTmw2QUFwTmdtSC0wS1pYUFgxRWlFdE9XZlFpOWpFcDAxWHFzWENNVVZjZDVQZWctNDd2aUxWdTZ2b0ttQXp1aVJ6dV9INjhhY1NaY2ZOOHNB?oc=5)
+
+---
+
 ### [Bangladesh Study Links Micronutrient Differences to Cancer Types](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDVzaVJtbjVCOUVtdzJpcEhCcTg5cFAxdGRMQzdMZlJfeVE3d05DYkNHbzBUZDIxdEZJLVVXakpYVGM3Q1pfeUV4YzZycXpZbldSczVUU240dlhvQnFJc3FfV2ozSDA4M3hrbUZld2tNUXBuU3I4QWRzalZja3JORXhzd1ZVcmE2MFl6c0dNd2FPczQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -177,6 +187,16 @@ Source: [Morris County NJ News | Daily Record](https://news.google.com/rss/artic
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDVzaVJtbjVCOUVtdzJpcEhCcTg5cFAxdGRMQzdMZlJfeVE3d05DYkNHbzBUZDIxdEZJLVVXakpYVGM3Q1pfeUV4YzZycXpZbldSczVUU240dlhvQnFJc3FfV2ozSDA4M3hrbUZld2tNUXBuU3I4QWRzalZja3JORXhzd1ZVcmE2MFl6c0dNd2FPczQ?oc=5)
+
+---
+
+### [Pancreatic Sarcoma Case Leaves Tumor Origin Unresolved](https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3B3bG1QU201Wlc1Ty1ZYmtFMGlrTldaX2NVRkVaSkVQel9XS3lXc0pXTkF5am90MmVPWlk5Y2l5dHNSQ1RIZGhZRGhJMmJiS21tMUhrUUtyNjBMUjFFejVPXzhrWUV1VEpINHlCOFU5RjZzdVdxZTdCbEVQaUpSSHpBdHNTUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3B3bG1QU201Wlc1Ty1ZYmtFMGlrTldaX2NVRkVaSkVQel9XS3lXc0pXTkF5am90MmVPWlk5Y2l5dHNSQ1RIZGhZRGhJMmJiS21tMUhrUUtyNjBMUjFFejVPXzhrWUV1VEpINHlCOFU5RjZzdVdxZTdCbEVQaUpSSHpBdHNTUQ?oc=5)
 
 ---
 
@@ -200,6 +220,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRd
 
 ---
 
+### [New vaccine shows promise in protecting against stomach cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqYTlSMU9IXzFfRGRLa1BHQmhreWs5Q3I0RFZkd09oU3hGSXlGSnZuSXY4eHRnVUkwdklZdDZnVC1wRTVwYWJFbDlXU2dvQWNfRllvdDFFeHJ2?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqYTlSMU9IXzFfRGRLa1BHQmhreWs5Q3I0RFZkd09oU3hGSXlGSnZuSXY4eHRnVUkwdklZdDZnVC1wRTVwYWJFbDlXU2dvQWNfRllvdDFFeHJ2?oc=5)
+
+---
+
 ### [Conemaugh Valley rallies behind freshman battling cancer with upcoming fundraiser](https://news.google.com/rss/articles/CBMisAFBVV95cUxQckJTOTRPemg3NTNNeEVIOU42bUM2WGgyMlFCTnEwZTlxWk9TcG4yeTZBSkh3dFg0VGprbUZzYTl2MElqc1lZR1lRVlpYOFVGY0htVzJlNmV2c1E2akhXU2NnWTkzQkllQVVuUEhyT19DZTVGVjBQMTN0LVFEbGdyX3F0V1loQUJmQWtaSDZUWjMxVmRCX0ttTzhDQ21nelZXOXpJd2dNRnBFNTFUNi16MQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -217,6 +247,16 @@ Source: [WJAC](https://news.google.com/rss/articles/CBMisAFBVV95cUxQckJTOTRPemg3
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NVZRUUV4YmZ0am5FN0ZqeGZMb1AyWS1uV3NsV20yZEN4b29XSjZZUWJOcTluLU9DZU9VUXFJLU52RG5aU2RubXBVb3hOQXZCTnFtRnh2UDdWNXRYRl91MENR?oc=5)
+
+---
+
+### [New vaccine shows promis results against stomach cancer - Göteborgs universitet](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhXU3NTSEx6cUk5UXRaZ0hOUFhEY2JCdzJQbVZmS0RBZWJJaDF1Q0xUeDV1ajhjWU9aQXdqSXQzRGlrenhrTFFWczhrblJ1T1owczhwTDZZbno0eENsZXJNUmp2cXozT2pBYk5PVzAzZFV4Z2xXbExnRlFONGQ0MFp0M3ZEejRo?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [Göteborgs universitet](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhXU3NTSEx6cUk5UXRaZ0hOUFhEY2JCdzJQbVZmS0RBZWJJaDF1Q0xUeDV1ajhjWU9aQXdqSXQzRGlrenhrTFFWczhrblJ1T1owczhwTDZZbno0eENsZXJNUmp2cXozT2pBYk5PVzAzZFV4Z2xXbExnRlFONGQ0MFp0M3ZEejRo?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5)
-
----
-
-### ['I died for 30 hours – and what I saw there cleared my cancer in five weeks' - Yorkshire Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGFmb0hfdmF5WW5nbzJIaEg0cEtfX2Y3R3I3RGFNWTA3cWJ6TTczam5nRm1LQ1lhZ1pjZHEtNmtYbDFSR1VYNGx2anFicFN6LVliT3NPRXltYVdLLV9VTU95bmx1QWk0T21JNmFiUnRNYk1yV2ZjSzAwY2w3QjhZaNIBhgFBVV95cUxNRjhjZUxubC14b2NHbmhBeUNtZXotM2d2OVU0TmtXU3cxeXZCdXFCRUFKcTB5RE5hVFlJMWJDTU9mcy1sM0JkVExDUWVJaVZUbVBTVjA5M2l3WmczYTQyNDdtVUpad0N1aGRfVmZtWG5nelFabk5Ock4temN4N2RiVVBodEdMdw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGFmb0hfdmF5WW5nbzJIaEg0cEtfX2Y3R3I3RGFNWTA3cWJ6TTczam5nRm1LQ1lhZ1pjZHEtNmtYbDFSR1VYNGx2anFicFN6LVliT3NPRXltYVdLLV9VTU95bmx1QWk0T21JNmFiUnRNYk1yV2ZjSzAwY2w3QjhZaNIBhgFBVV95cUxNRjhjZUxubC14b2NHbmhBeUNtZXotM2d2OVU0TmtXU3cxeXZCdXFCRUFKcTB5RE5hVFlJMWJDTU9mcy1sM0JkVExDUWVJaVZUbVBTVjA5M2l3WmczYTQyNDdtVUpad0N1aGRfVmZtWG5nelFabk5Ock4temN4N2RiVVBodEdMdw?oc=5)
-
----
-
-### [Woman with terminal cancer 'died' but a message on 'other side' brought her back - Daily Express US](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0ZkM3NqMWZGcGV1X3oyaGcycHoyQkZoTXFvVkNqeHBwSG9fYzc0Q093SDVJUFE1cjdrWk9vV2J0QVFJSkxQYWR1YmJXeXE3bUVhNnE0b203MVdjMUJkM1AxMnZzbGYyQW5zN3loU3RFenJ4RllTbXdJYmFqbUZPZ2ljbDJOOFotcU5OR0VR0gGTAUFVX3lxTE9tVUZUVXlVNzVSOTFoc0VDTU9KYURzNVVDVWhGa3MydHB0X2l1NVc5UUNtR0tTTW5HbmloQWY2MEpxSllqWHJxMV9QZ1dWcW9xaV92NWJOV0dYWmlvVmpKQVJPUU5EeHpBWjBRcGg1Wk5yVnBrWXU5NTR0V1FEQkFGeEphbzhaYzZOcnEzb25zTF9PYw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Daily Express US](https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0ZkM3NqMWZGcGV1X3oyaGcycHoyQkZoTXFvVkNqeHBwSG9fYzc0Q093SDVJUFE1cjdrWk9vV2J0QVFJSkxQYWR1YmJXeXE3bUVhNnE0b203MVdjMUJkM1AxMnZzbGYyQW5zN3loU3RFenJ4RllTbXdJYmFqbUZPZ2ljbDJOOFotcU5OR0VR0gGTAUFVX3lxTE9tVUZUVXlVNzVSOTFoc0VDTU9KYURzNVVDVWhGa3MydHB0X2l1NVc5UUNtR0tTTW5HbmloQWY2MEpxSllqWHJxMV9QZ1dWcW9xaV92NWJOV0dYWmlvVmpKQVJPUU5EeHpBWjBRcGg1Wk5yVnBrWXU5NTR0V1FEQkFGeEphbzhaYzZOcnEzb25zTF9PYw?oc=5)
-
----
-
-### [Review Proposes a Framework for Earlier Pancreatic Cancer Risk Assessment](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWUR0RFAzbm1ZdVZsamd1SFozci1hb0J2WXdwTHpsUTFUQ2pRNFFBX3ZzZjZHRDY0LThEcDZZbUg1em9aeFVEaU1Cc1BHOTZWUExENDZ6dEE1aXNuUUhUc29wcngxVGFPbmtQUnV3LVJqVUswMDJiUExIU3h6YWVKYXduTGY1YXQxd2RwZExaRUE5WVRRN2F6Rm1ITDktTkU?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWUR0RFAzbm1ZdVZsamd1SFozci1hb0J2WXdwTHpsUTFUQ2pRNFFBX3ZzZjZHRDY0LThEcDZZbUg1em9aeFVEaU1Cc1BHOTZWUExENDZ6dEE1aXNuUUhUc29wcngxVGFPbmtQUnV3LVJqVUswMDJiUExIU3h6YWVKYXduTGY1YXQxd2RwZExaRUE5WVRRN2F6Rm1ITDktTkU?oc=5)
-
----
-
-### [California-Developed Galleri blood test approved for adults 50 and older](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNVRqSGVaNFVJNWF3QlpoX2Y3QWhhZEltM3psaWpXYTNOTDJDdmU2VldFakVVQUdnd25wenN6SHpSSWswMktKV1UzdThvd0lBZ0JNOFdZd3NXQXFYbFcwY2o4dzJQdzhOX3RJWUV3LVlsejVLNTIyM19oQTdKdUdEMkdpd3hwNXg5UmE2b1ZrbzQ5b28?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [KCRA](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNVRqSGVaNFVJNWF3QlpoX2Y3QWhhZEltM3psaWpXYTNOTDJDdmU2VldFakVVQUdnd25wenN6SHpSSWswMktKV1UzdThvd0lBZ0JNOFdZd3NXQXFYbFcwY2o4dzJQdzhOX3RJWUV3LVlsejVLNTIyM19oQTdKdUdEMkdpd3hwNXg5UmE2b1ZrbzQ5b28?oc=5)
 
 ---
 

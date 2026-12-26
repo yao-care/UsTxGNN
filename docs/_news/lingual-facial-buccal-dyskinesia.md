@@ -3,9 +3,9 @@ layout: default
 title: "tardive dyskinesia (lingual-facial-buccal dyskinesia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 3 articles, 5 related drugs."
+description: "Health news about tardive dyskinesia (lingual-facial-buccal dyskinesia). 4 articles, 5 related drugs."
 permalink: /news/lingual-facial-buccal-dyskinesia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # tardive dyskinesia (lingual-facial-buccal dyskinesia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about tardive dyskinesia (lingual-facial-buccal dyskinesia)?">
-<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>tardive dyskinesia (lingual-facial-buccal dyskinesia)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “tardive dyskinesia” 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+2026-12-22
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+---
 
 ### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
 

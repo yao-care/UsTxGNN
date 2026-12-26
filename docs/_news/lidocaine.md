@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <li>conjunctival disorder</li>
 <li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
 <li>non-human animal disease</li>
-<li>tinea corporis</li>
+<li class="indication-matched">tinea corporis<span class="indication-tag">📰 tinea corporis</span></li>
 <li>sporadic idiopathic steroid-resistant nephrotic syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">tinea corporis</span>
+
+<span class="news-basis">Link: “tinea corporis” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+---
 
 ### [Atopic Keratoconjunctivitis Market Outlook 2026-2036: FDA](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkhyUzVRZWFSWU1ha3BOb2ttUmx0bDdRa0ZQcjlXdDJzT2hHR2Jsb1I0MEJyWjBxaEtFX0NvYVdhRmthN19qa0xhZGdLZFk4YnVyMVBBR1NLYk5hTkdjeVVUdmNjOWg0UkgxdTU5T2l6eWxwVVBhV3VJcXY4OXdYc29KS1hmeGFmU0E4NVZYZEx0Njh2Y0Rj?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Cyclosporine News
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSDh1em0xYVFpRXo5SFlkRFozUk44WDJvLS01S0piSUxTX3JmcVBFQXpaZFRaOVFpNXRGOVR6TGltcXJuREJOeUc3SzhDMVVmbHJzZWNDUGxqa2dPV1Ew?oc=5)
+
+---
+
+### [The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Quantisnow](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDBQN3
 <span class="news-basis">Link: “dry eye” → original (approved) indication</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
-
----
-
-### [A Rs 30 lakh machine that offers relief from chronic dry eye has been lying defunct at Chandigarh PGI for - The Times of India](https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWdvTmVSMWVwb01pcnBmZkhiWWRzb3BJMzFkYlVfWkI4S3JUZF91ZzNOdFJkTDJvM01CMEtWbVluSXMxNEIxQW9Uc2I4eWhsWEtfTXRtUHdET0RYbU01V0lIekZzcGYybFZuVUU5NGNfajJXLVZ0UE9NcjhPWmt4Zm9jOWVKTE5sRW8xQVF2TFFrczJVV1R2RXFDUXNUNzVYZVctbjBwclhVMFAyS3BFNGc3QzRWOWx2elR6Y2JVT2lfN19Ici05WHJGNUFsYUZmV0ZxR2NSN0h6ellfTTZ5WWppYnFFU3ZCdEwtLWxoUWY1TUs3Z0RZRjhsRzNyei1pZ2htN3lzSnNfYmdhbFVDZGJhazRPSnotLW5CMnBYR2pUMEtreV9zenlBckk3UnVfRkhfdlc3MXNRTFNNNHhkbVNWQ2RhZnZtZ0NVNkF3S1gzWC1tNlo2RkdIMXYtUThtVzE3OE1KUTNOMXVJeWdpRUthRkV6WXNQWmlmaDkyTDI5RkFTTDU40gGMA0FVX3lxTE01RHVqSjBOS0ltV2d2TXVmZGN2ek5RSXBIb18tTXh6T2NIemNyam1TTGVzeGliZzdLRDVCSllBdlktaUh1aWpjUjVRYWNzZHRDdEUyLWU5YV9oZG1pQUNlVEJFUWk4STh5U21vTEFBY3JNMkNjckxoaktxLXUwSXc4MlJYUWtQTzZoM0NxTmxQR2tiTXAxVmxsOW90WUNWNzd4ejRONHU2aTA1MW8ydFpYN1RzSWZHbmc1RUtVNXBsRTdPRV92cS00cmVvTGF0R0xBdW5PQkI5SE9FUnllMEw3aWExWVZqeENRX21hcHg4a0hSY3owU2FyTldtVU9rYS1qWDZFUmVoNFJDVTdiWFMwVkpnM3VXNl8tM01rU2lweHNHY1lsLTVXMjZ2a0VKLUpKUldJQURoZUoyLXI5YUE3UTFmcF9XbzBfdExVYy1NU0dkQ0VwbmZFS2k3U3hzdzNIZ2hjVHpZdWo0SVF0REVfdVJWWElTeUNQU1ctYzEwcTBxR2RlemRDMklTZg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWdvTmVSMWVwb01pcnBmZkhiWWRzb3BJMzFkYlVfWkI4S3JUZF91ZzNOdFJkTDJvM01CMEtWbVluSXMxNEIxQW9Uc2I4eWhsWEtfTXRtUHdET0RYbU01V0lIekZzcGYybFZuVUU5NGNfajJXLVZ0UE9NcjhPWmt4Zm9jOWVKTE5sRW8xQVF2TFFrczJVV1R2RXFDUXNUNzVYZVctbjBwclhVMFAyS3BFNGc3QzRWOWx2elR6Y2JVT2lfN19Ici05WHJGNUFsYUZmV0ZxR2NSN0h6ellfTTZ5WWppYnFFU3ZCdEwtLWxoUWY1TUs3Z0RZRjhsRzNyei1pZ2htN3lzSnNfYmdhbFVDZGJhazRPSnotLW5CMnBYR2pUMEtreV9zenlBckk3UnVfRkhfdlc3MXNRTFNNNHhkbVNWQ2RhZnZtZ0NVNkF3S1gzWC1tNlo2RkdIMXYtUThtVzE3OE1KUTNOMXVJeWdpRUthRkV6WXNQWmlmaDkyTDI5RkFTTDU40gGMA0FVX3lxTE01RHVqSjBOS0ltV2d2TXVmZGN2ek5RSXBIb18tTXh6T2NIemNyam1TTGVzeGliZzdLRDVCSllBdlktaUh1aWpjUjVRYWNzZHRDdEUyLWU5YV9oZG1pQUNlVEJFUWk4STh5U21vTEFBY3JNMkNjckxoaktxLXUwSXc4MlJYUWtQTzZoM0NxTmxQR2tiTXAxVmxsOW90WUNWNzd4ejRONHU2aTA1MW8ydFpYN1RzSWZHbmc1RUtVNXBsRTdPRV92cS00cmVvTGF0R0xBdW5PQkI5SE9FUnllMEw3aWExWVZqeENRX21hcHg4a0hSY3owU2FyTldtVU9rYS1qWDZFUmVoNFJDVTdiWFMwVkpnM3VXNl8tM01rU2lweHNHY1lsLTVXMjZ2a0VKLUpKUldJQURoZUoyLXI5YUE3UTFmcF9XbzBfdExVYy1NU0dkQ0VwbmZFS2k3U3hzdzNIZ2hjVHpZdWo0SVF0REVfdVJWWElTeUNQU1ctYzEwcTBxR2RlemRDMklTZg?oc=5)
 
 ---
 

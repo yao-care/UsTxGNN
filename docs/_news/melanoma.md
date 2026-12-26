@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 26 articles, 3 related drugs."
+description: "Health news about melanoma. 27 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Melanoma Study Finds Copper-Responsive Gene Changes, Not Proof of Cuproptosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTFlWXo4N0hKVTUxakpmXzZCSFJ6czJKSy1hWEhrM1pBMjhvMlhxcE5aaEZkSW9DOEhlOEZfM01rcUZlVlRKRmRuVXQ5WEVOTHgzRVUxNjdvUmd5blpZbnJpX0M1Y3JWVm8zTkxyVXJiZ0xmdTR4UUJmRi12ZnNveXhWSHRIaTNIdGQzY3dMdk1hdGZoOG4xTkE3eXF6dkVuRGxJ?oc=5)
 
@@ -102,6 +102,14 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEQyd
 2026-12-19
 
 Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RwbldlTGc2ZUc2WlpsZXRyVnBMeVFYMTFLeUlaUFIxRzhuV3lZNnNld2hTai1tREE5aDd2Tk1LSlhQNTJXMzgtZVJDOVNaV2FqNWszZjlEaUlVY1F3SUFQQWtNSVpGZkFGMHJyOWhVT0xGZXBoUmpBa3NUd0NZY2ZMOHlIMG9GeVRpYXA0UnV5YkZjbFRybEFMdHFUQQ?oc=5)
+
+---
+
+### [Immatics reports 32% response rate for IMA402 in melanoma at ESMO 2026](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalBRcWxDQlkwZHV0alNpZDFLMWw0OGs5U2FuWk04WGttY2R1Z292aFNPdmo4dUUxdlFBLXlXLWhzelJEbHNHVUpvcXhTc1RVeHFZcXdSb3I4V1BBb1hTY0pTREh2RlFjM2xtQlRKX1FXdk1rdG1HOHg0STJTYmh3U2F4c1E1Ukt1cTFkcFdMai00RGlmTndERkpRMURKVnUwNnE3S1o4X2RRN0tYaXdrbGJEYmRfcUk?oc=5)
+
+2026-12-19
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalBRcWxDQlkwZHV0alNpZDFLMWw0OGs5U2FuWk04WGttY2R1Z292aFNPdmo4dUUxdlFBLXlXLWhzelJEbHNHVUpvcXhTc1RVeHFZcXdSb3I4V1BBb1hTY0pTREh2RlFjM2xtQlRKX1FXdk1rdG1HOHg0STJTYmh3U2F4c1E1Ukt1cTFkcFdMai00RGlmTndERkpRMURKVnUwNnE3S1o4X2RRN0tYaXdrbGJEYmRfcUk?oc=5)
 
 ---
 

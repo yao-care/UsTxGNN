@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voxelotor. 7 predicted indications."
 permalink: /news/voxelotor/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-26
 ---
 
 # Voxelotor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Voxelotor?">
-<strong>Voxelotor</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Voxelotor</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Voxelotor with the latest he
 <p><a href="{{ '/drugs/voxelotor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Novartis' Ianalumab Wins FDA Approval for Sjögren’s Disease but Misses Phase 3 Immune Thrombocytopenia Goal](https://news.google.com/rss/articles/CBMiigFBVV95cUxPclZ0VU9RdUlIY3lYUzB0Qll5QVVsYzBJeXg2ekdJVTM2V0Y5amc0dkRzNkNGaWpzX1dCQnA2LU1VakVGWnR5S2MwS0M1YTA3UXpwYTdfYTM2S3dpTUNSTTZXcVhCcTAwV2U4TEZFX0hsdk5CWUt5c2lDZkJ1b3RsUEh5RUxiRXlMUlE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “thrombocytopenia” → predicted indication “thrombocytopenia” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPclZ0VU9RdUlIY3lYUzB0Qll5QVVsYzBJeXg2ekdJVTM2V0Y5amc0dkRzNkNGaWpzX1dCQnA2LU1VakVGWnR5S2MwS0M1YTA3UXpwYTdfYTM2S3dpTUNSTTZXcVhCcTAwV2U4TEZFX0hsdk5CWUt5c2lDZkJ1b3RsUEh5RUxiRXlMUlE?oc=5)
+
+---
 
 ### [Lakefront Biotherapeutics: 84% of responses to immune thrombocytopenia treatment are maintained - Idéal Investisseur](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXB0aENHdlJrUFUyUVA4dy1lbnZyQjFsZHhpMmZKNmVlTllKb2syUWxOQmVGbU5tTnBfajdMclhBc3hjZUozZWducXRJRFp3ek1HRnBTNFd0alp0VFoxQVVUS3VhSmxnT1VseVR2THJjZXhnSXpBNDc4cWVOaWlUN3FHN1l6bDliOWRMZUV0cmdKV3Rjd1JCWW8zdTI3U1RSLVlEV0VqT2F5SjlrNDNTZkV3c3hnUE9uZWh0MXhPUEZwdERDcVRfd1FFakRydWczbHRZbUZwXzVrZzQwWUJiS19YcGEwMDA?oc=5)
 

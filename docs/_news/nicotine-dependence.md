@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "nicotine addiction (nicotine dependence) News"
+title: "tobacco addiction (nicotine dependence) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nicotine addiction (nicotine dependence). 13 articles, 1 related drugs."
+description: "Health news about tobacco addiction (nicotine dependence). 15 articles, 1 related drugs."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
-# nicotine addiction (nicotine dependence) News
+# tobacco addiction (nicotine dependence) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about nicotine addiction (nicotine dependence)?">
-<strong>nicotine addiction (nicotine dependence)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about tobacco addiction (nicotine dependence)?">
+<strong>tobacco addiction (nicotine dependence)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “nicotine addiction” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “tobacco addiction” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “nicotine addiction” 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Alcohol and tobacco addiction taking hold among schoolchildren](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5)
+
+2026-12-23
+
+Source: [myRepublica](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3VBSnVSaXRTdGdLcHZYZnlkUFRmbmNkYWQtNFdzeHNtdC0yWEVoaVlOYm8wTldQam82bHJwLUhfc1UzZE9FT1RnbmExcHlLbVIxeU1rYThqS0NmMVZTOGE1c0hnRVdMRENSYzBNeGozRWlUT0RnM1NUWE5VRGxTNU1LVWJoUXlkRHM4YWEzT1F0azljU2RmLVFNRUlkeWFnRnZ0Z2hlQTN1Xzl4TWJtMHM5S0o1bU5U?oc=5) · [Hamro Patro](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbTl1QmctZk5DV080VmhBenhNMklXLVRSUzFCV3Bzb1ZWVUJ2Vi01YnVqcVNfYnFGaTM4dHlzYS1RNWFYU1RDU2JxMFUyQXBkcXh6Y1FzbkMxSFhkMjVmdXJzdk9qQUJaZGJXbXJFZ0VFNW1lSTZ3aUNXQ3hNSUxMS1NESEY3cWtVdTVIZUcwYzFIbTUzOFA2cnpzSG15UTFzVXpTU2Q0RTdDMHhzaE5TRmxZd2w5WW9DM0x4UHZSTEZIZw?oc=5)
+
+---
+
+### [Nottinghamshire health leaders prepare for ‘new era in the fight against tobacco addiction’ - Newark Advertiser](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmNpSTh3TnlCVEtadFlrT0xXQ1JEX0xjZGRXNFNGa2FhcFFuQnFwcWh5UU5BQXZyRTVhNlJwc2QwM1ozMkZwMUpJcmFFb0VYWmY2aVRnSG4zZ01mbktfTEpnaFE4UHNhRER4aVpKMW4zR2VXdHpZekcwNlRpQXl5QUNSOVVsWnotS04zUFdoa2ExbExfcTRROGRxYjRzZ0hqYzZuX3E4MnVnTHpB?oc=5)
+
+2026-12-22
+
+Source: [Newark Advertiser](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmNpSTh3TnlCVEtadFlrT0xXQ1JEX0xjZGRXNFNGa2FhcFFuQnFwcWh5UU5BQXZyRTVhNlJwc2QwM1ozMkZwMUpJcmFFb0VYWmY2aVRnSG4zZ01mbktfTEpnaFE4UHNhRER4aVpKMW4zR2VXdHpZekcwNlRpQXl5QUNSOVVsWnotS04zUFdoa2ExbExfcTRROGRxYjRzZ0hqYzZuX3E4MnVnTHpB?oc=5)
+
+---
 
 ### [Social media and the changing face of nicotine addiction - Medical Independent](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzR3ZDBKdzByU2NqU2VpX0ZsTHNSUWY0WXJpdTB4RHpqdm5sVm85Q3BqTVV0TW92a0wtNlBxS3BOZlJ4bGZybWJQT1dCeFdvc0dVTy01X2hrRVEtT0s1RE81V0tMTERveGZ2S1d3d0ZMeVQwb0dMaTZWc3F4SnVLbEJFS041MTdlOTRDUEoteW9tdFBxS2o5WUZCblZyLVhraGxJNGxfVUVlTnFBckFDUU8wdng?oc=5)
 

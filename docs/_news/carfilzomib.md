@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Carfilzomib News
@@ -136,6 +136,16 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEQyd
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RwbldlTGc2ZUc2WlpsZXRyVnBMeVFYMTFLeUlaUFIxRzhuV3lZNnNld2hTai1tREE5aDd2Tk1LSlhQNTJXMzgtZVJDOVNaV2FqNWszZjlEaUlVY1F3SUFQQWtNSVpGZkFGMHJyOWhVT0xGZXBoUmpBa3NUd0NZY2ZMOHlIMG9GeVRpYXA0UnV5YkZjbFRybEFMdHFUQQ?oc=5)
+
+---
+
+### [Immatics reports 32% response rate for IMA402 in melanoma at ESMO 2026](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalBRcWxDQlkwZHV0alNpZDFLMWw0OGs5U2FuWk04WGttY2R1Z292aFNPdmo4dUUxdlFBLXlXLWhzelJEbHNHVUpvcXhTc1RVeHFZcXdSb3I4V1BBb1hTY0pTREh2RlFjM2xtQlRKX1FXdk1rdG1HOHg0STJTYmh3U2F4c1E1Ukt1cTFkcFdMai00RGlmTndERkpRMURKVnUwNnE3S1o4X2RRN0tYaXdrbGJEYmRfcUk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalBRcWxDQlkwZHV0alNpZDFLMWw0OGs5U2FuWk04WGttY2R1Z292aFNPdmo4dUUxdlFBLXlXLWhzelJEbHNHVUpvcXhTc1RVeHFZcXdSb3I4V1BBb1hTY0pTREh2RlFjM2xtQlRKX1FXdk1rdG1HOHg0STJTYmh3U2F4c1E1Ukt1cTFkcFdMai00RGlmTndERkpRMURKVnUwNnE3S1o4X2RRN0tYaXdrbGJEYmRfcUk?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISldQOVZ
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME0yakUzQUt6VDFwTlZ1NmM5dXE5amdER3hsbWMxSnRXeXZGWkh6UzNqR1dZRUJDcC1JeUF2VUxiRk5ZMVlDVjZIVDNKRzNGMGNGZVN6dk9tclE5WEthTzFINFo5TnpISDBzNkZMMTdjajluNVFUMktRZ210V2dzbEwtbEVHb01INlZPM2J6QVRCZ2Fj?oc=5)
-
----
-
-### [The evidence reshaping multiple myeloma care ahead of ASH 2026 - Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTdpaHpIMEV5X2VaLVdkcWFUWnk5QVVsRkt3a1pQa2tmc0tHbFRoVVp5YUJfU1JURmJzb21YUTQ1a3JONkFERXV2bEhKbWg1bHhxdkN4aXhnWGhUU1E0dEg0di00Zm4xdUVuT2dPMTczRFpNc2xDazlaWXRVWUxmbkdQWWU4QQ?oc=5)
 
 ---
 

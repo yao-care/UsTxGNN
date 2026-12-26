@@ -3,9 +3,9 @@ layout: default
 title: "bleed on the brain (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bleed on the brain (intracerebral hemorrhage). 16 articles, 4 related drugs."
+description: "Health news about bleed on the brain (intracerebral hemorrhage). 17 articles, 4 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # bleed on the brain (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about bleed on the brain (intracerebral hemorrhage)?">
-<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>16 news articles</strong> and 4 related drugs.
+<strong>bleed on the brain (intracerebral hemorrhage)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “bleed on the brain” 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Guidelines Developed for Managing Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
 
 2026-12-23
 
 Source: [HealthDay](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
+
+---
+
+### [Man suffers bleed on the brain and broken leg in early hours Sunderland city centre attack - Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
+
+2026-12-21
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
 
 ---
 

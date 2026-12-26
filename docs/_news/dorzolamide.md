@@ -51,6 +51,26 @@ Source: [Health.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3VFSW
 
 ---
 
+### [Scientists Develop Electric Comb That Could Help Treat Baldness - SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [SUCH TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG9JTk5YNzdaTW1uTXRKN1lpRTk3a3dxSHZyQVZpUl9NUzJLZmNyTU5pV2JXa1RpRkdORVVjbmpBM2dpYkJHMFYya1kyeHF4c2pqSXFEeXM1aGFMVFlXY3pXTUd0cC1LV0RmSDdxTEFXOXM3QkM5bDJHRUMtc0JTdXNkclBEN2FfcExubGxlOVZuV1lWSWtMcDJSbm1LWjBReGU1VF90TUhrM05jTlE?oc=5)
+
+---
+
+### [Can an AI-Designed Drug Cure Baldness? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHN6a3Y1UHpITVJ1MVdEWU93azJudFdZSnBJQjNMWHhaQzBFVEhtUkFJQUxVSGpMRmdkVFpFRVZjdzhJdjYyWTNfRUJ6ZTFjUUlWMVBWRUpjbC1mYWxzMGN3ZTVmRl9vLU42cGpialdjdk9tRUZoem1tRDZGaTU4VnZySWhoRUljWXpzcFB1V2RSYmw4SmtCQmY0Q19TLTJCbVlYOVZhYw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipwFBVV95cUxNaHN6a3Y1UHpITVJ1MVdEWU93azJudFdZSnBJQjNMWHhaQzBFVEhtUkFJQUxVSGpMRmdkVFpFRVZjdzhJdjYyWTNfRUJ6ZTFjUUlWMVBWRUpjbC1mYWxzMGN3ZTVmRl9vLU42cGpialdjdk9tRUZoem1tRDZGaTU4VnZySWhoRUljWXpzcFB1V2RSYmw4SmtCQmY0Q19TLTJCbVlYOVZhYw?oc=5)
+
+---
+
 ### [Health Talk: Winter Hair Loss May Stem From Events Three Months Earlier](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hair loss</span>
@@ -58,6 +78,16 @@ Source: [Health.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3VFSW
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+---
+
+### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+2026-12-23 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
 
 ---
 
@@ -311,6 +341,16 @@ Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1
 
 ---
 
+### [Does Creatine Actually Cause Hair Loss? Here's What the Science Says - Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
+
+---
+
 ### [Persistent fever, respiratory failure due to Strongyloides septicemia, and multiple organ failure.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Strongyloides</span> <span class="news-indication-tag">respiratory failure</span>
@@ -498,46 +538,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13N0xFRTEx
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [WKRC](https://news.google.com/rss/articles/CBMitgJBVV95cUxOMVRNcEh2RTk4bW9MbWNkU1Q0U0g3Zk1kNXRwbzFfUEJ5S08wRmRGYmlkb0ZKQzRpa1VFRXF5Rm9CUS1pdUlFT0E5c2d1UUZSV1ZUXy1MMmZOZk9fbVdxdUtwX3Z0cWRWTWlLWWhxR2dseTZ1MGRndHlMdVQ3V1dTUXphbWw2cmxhakR4RTgtV091cWdzbXFzRGFhNkN6aUthTnhLWFZhbjNWQktQRGprazJseFFIdnY2b0V0OHdRV0VxTzRERjhxWTNHVlY1bEh1Y0VZSW1jNWZhTlFJWW5oNDdsN1U4Z21jeGJtT2o1S2h6TVFQc3gyUkFzOUJKdEpFTWNsTGVrV1k3bGFwX2pJeHZQbFQ1bnFuRzBWZjcwdGRPalh0WGkzU1VaVWZQbkJCVTVPN2d3?oc=5)
-
----
-
-### [Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjVZaWxPbHlBNlMtcFlfZ0Y1WThQQmtEVjZORzJnbUppeTJDS0xUSmQ3NXdDZks0RWc5YU1vd0xMR3NTeUcwYlJBZTRiNmZHWWliZmc4YzJMUlFBZEpseUo4QnBPaVh2WlhlTk1jNVVQcl9Kc0Y2VXNpNHVMNWd2RXdTS3AzU2hJQnJPbmxBV3A?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjVZaWxPbHlBNlMtcFlfZ0Y1WThQQmtEVjZORzJnbUppeTJDS0xUSmQ3NXdDZks0RWc5YU1vd0xMR3NTeUcwYlJBZTRiNmZHWWliZmc4YzJMUlFBZEpseUo4QnBPaVh2WlhlTk1jNVVQcl9Kc0Y2VXNpNHVMNWd2RXdTS3AzU2hJQnJPbmxBV3A?oc=5)
-
----
-
-### [Absci's stock plummeted 33%. Its hair loss treatment yielded inconclusive results.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDU2dXZSWTVvYkdxcDFPYzEyR3ZUZVRyM3ZZRC1kSmkxb2hfaFlIaklDU1djOEZ3MTBKVURfWTRTWnBYTnM1ZjBpcWdiLVZPREhUbjJQeXIwcTdLbXVpblZkenFoVm81S1N6QXJHWnc1WTRBeXdwRFh4WVRrSEZ6SFdvRjlrWUtpM01DYThHVGNkakRJSXpOVnBzUjg2aks5Z281VE1rc3VjZ3JtbW5DQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Oninvest](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDU2dXZSWTVvYkdxcDFPYzEyR3ZUZVRyM3ZZRC1kSmkxb2hfaFlIaklDU1djOEZ3MTBKVURfWTRTWnBYTnM1ZjBpcWdiLVZPREhUbjJQeXIwcTdLbXVpblZkenFoVm81S1N6QXJHWnc1WTRBeXdwRFh4WVRrSEZ6SFdvRjlrWUtpM01DYThHVGNkakRJSXpOVnBzUjg2aks5Z281VE1rc3VjZ3JtbW5DQQ?oc=5)
-
----
-
-### [Absci stock price target raised to $19 by BTIG on hair loss trial data - Investing.com Australia](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXIxajhiTWc2QUVHYUtGRlduQjZXNDZMU1VVa1pDUk9tTHM3ODdycFNpaFFsdmNuQm9YQTJvSTFiSDBVRVktdE4yX1VvNGYwRVNrcVlSZndzQndGd0ZfRDlHOE5DSUl4MEt0Qjhlak15NFdEX2lJV1pMeC1kcnBHSVFWTS1pamR4Z1lIOU9LTGNsQUx1VUVnYjg5UUtDVThFMHVPZEotd2N5cTBtNE5ydHN6ZjdSYjlqZGE2RFFTRUV1Y0h2VUJtWmVn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Investing.com Australia](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXIxajhiTWc2QUVHYUtGRlduQjZXNDZMU1VVa1pDUk9tTHM3ODdycFNpaFFsdmNuQm9YQTJvSTFiSDBVRVktdE4yX1VvNGYwRVNrcVlSZndzQndGd0ZfRDlHOE5DSUl4MEt0Qjhlak15NFdEX2lJV1pMeC1kcnBHSVFWTS1pamR4Z1lIOU9LTGNsQUx1VUVnYjg5UUtDVThFMHVPZEotd2N5cTBtNE5ydHN6ZjdSYjlqZGE2RFFTRUV1Y0h2VUJtWmVn?oc=5)
-
----
-
-### [Absci stock rating reaffirmed by H.C. Wainwright on ABS-201 hair loss data](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbS02cGNaLTc1bExwbFZEVzluNWgtendmVlhUa1Y1enpTdnJFczE0WjFNbWhuZjZIY0xfMW1RejBFR1hSeVlBcEJ2NG9KNkhiRXF2eFc2bk1hbFZKUTVoRnFkdjlxU195TTBfR2ZOTUN4X2ZnbHE2SlpYR3REVGMwekVuTFcwc1FYNTdWS19jSkh5c0Y2NEpJTk5XOFRjLTNnUXg0NTZPRGlmcFNYZmhCXzdkQ0xrb3JaWEp3TE5DVUQ1eXdQd3J1Mkxzcw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbS02cGNaLTc1bExwbFZEVzluNWgtendmVlhUa1Y1enpTdnJFczE0WjFNbWhuZjZIY0xfMW1RejBFR1hSeVlBcEJ2NG9KNkhiRXF2eFc2bk1hbFZKUTVoRnFkdjlxU195TTBfR2ZOTUN4X2ZnbHE2SlpYR3REVGMwekVuTFcwc1FYNTdWS19jSkh5c0Y2NEpJTk5XOFRjLTNnUXg0NTZPRGlmcFNYZmhCXzdkQ0xrb3JaWEp3TE5DVUQ1eXdQd3J1Mkxzcw?oc=5)
 
 ---
 

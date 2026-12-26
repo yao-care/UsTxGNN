@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Bupropion News
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 
 ## Related News (50)
 
+### [Global experts publish updated consensus statement on ADHD - DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
+
+---
+
+### [Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
+
+---
+
 ### [New window into the human brain could unlock personalized treatments for depression - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">depression</span>
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
+
+---
+
+### [Genetic risk for depression shows most consistent links to heart and metabolic disease, Nordic-Baltic study finds](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFkb1UwbFZldGVBTDZnRkUzTjg0NDlGZE1tMEZGbUNhcHBWYkNRa3BmTFh6SDc1cTF2Q0gzeHp4OTV2Nzc3R0dlalNCNDVtVldpMFFvZkkzaFlRcHhTNjFmbTlOYWRtTzRmRVh6QlJMbTl6MHlzaVdXZmFKV1pTVXVYNnFKSC1VZE1UdGVMamM3ZkpPREpYWU45WlByZjF1eUFra0xYamkzcTJOZzR0N3JBalhpQ3o4QkNnbVl0SVJIejZHUktKTGlSNjlvR0JxUlIwQ0NvMWhn?oc=5)
 
 ---
 
@@ -71,6 +101,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
+
+---
+
+### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
 
 ---
 
@@ -101,6 +141,46 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVX
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQklyVXNTdlZXeWtCc21jUEt3NjIwVkoydGxDc3pZM2dWeGlfUWpiNHNJT2ZHSjVLSFdtM1hlZ0lNMnVQN3pHbXM3dGVkcWJFTTZCU0ZGVWx2MmEtSzg5cUFpY0Z5d2dGTWJ5aGhaajVjZkt0MGNFa3ltTkYyZ1gwYUwtazE?oc=5)
+
+---
+
+### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
+
+---
+
+### [Brain recordings reveal a double hit behind listening struggles in children with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwSEdYWVZjZk1kSTZsbU41QXV4bFlkb0h6ZENfWUJVMVpzYXdNZmYxVl9ReXFJUXdaaHpJZWpMVWI0dnRmc2RUQ2VCQ0w0dmJUSG9rSEJHVGdGbHdoclRhbVRnaDB6MzlXbjNnNi16QU8wdE45Q1ZyTkxTZXhEQ1BSRnRfZDlJMUUzbkxlejZxS2piMHo2eFdERWozTEhaQU8wZXVNOU5yYzJZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwSEdYWVZjZk1kSTZsbU41QXV4bFlkb0h6ZENfWUJVMVpzYXdNZmYxVl9ReXFJUXdaaHpJZWpMVWI0dnRmc2RUQ2VCQ0w0dmJUSG9rSEJHVGdGbHdoclRhbVRnaDB6MzlXbjNnNi16QU8wdE45Q1ZyTkxTZXhEQ1BSRnRfZDlJMUUzbkxlejZxS2piMHo2eFdERWozTEhaQU8wZXVNOU5yYzJZ?oc=5)
+
+---
+
+### [Sue Perkins says her "ADHD is no superpower" after diagnosis at 53: plus 36 other celebs with ADHD](https://news.google.com/rss/articles/CBMie0FVX3lxTE1VMEZvSEhrMXFSeld3Vm0wZ0ZYbXJSZGpUVW9EbVVJLVVzazJmMHktby05Yk95WnVyTnZDRWVpSjI5S19CZ3VIVEtFWXNyc2ZSa2hLdlZYS2RaX2I2ZjkyWTIwN2s3OXB4Und2VHVvUU0xRThqbnJhUkNZMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [Cosmopolitan](https://news.google.com/rss/articles/CBMie0FVX3lxTE1VMEZvSEhrMXFSeld3Vm0wZ0ZYbXJSZGpUVW9EbVVJLVVzazJmMHktby05Yk95WnVyTnZDRWVpSjI5S19CZ3VIVEtFWXNyc2ZSa2hLdlZYS2RaX2I2ZjkyWTIwN2s3OXB4Und2VHVvUU0xRThqbnJhUkNZMA?oc=5)
+
+---
+
+### [Vyvanse: Why Popular ADHD Medication Is Called The 'Divorce Drug' - Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Source: [The Economic Times](https://news.google.com/rss/articles/CBMi1wFBVV95cU
 <span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3hINmo3eWIyanVjVEViYkhhOGZxUklEejdJNlFPMEQzSW5KTGJaTXlsTWZ0OE5mMUxUQ0ZXRERMQjhRajRkdjk2VUlwcEptRThzWjNzZG5aamNncFNraTlBZHB5X3dQdmZDV2ZzMA?oc=5)
-
----
-
-### [Research roundup 2 – December: restless legs, ADHD, TB and tramadol - Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">restless legs</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3RxT1VfakQ4d3J1Ry1qRXl3dy0tckFQdmpfLWlvc2lZMGQtWUJ1ak5la3V4LWhzODlfNU04NXU2RDV3SHJaTEEtVVJQMy1aLVhTU1RNQ0FtZWFNUHlGb2VEY1RCaDlheDlTQ2J5V1BGcDlQcFpQN3Q0VjZOWU8wdkZKY0pDSkI2MHFvWmd1UFNVdVVRMnlEYVRTQTRkN3IzVldSRnlfQU1mcE1Bc0dWWVE1VWQ?oc=5)
-
----
-
-### ["Same Bed, Different Dreams 2": J Black, Marie Recall Depression [Star Night TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
-
----
-
-### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
-
----
-
-### [Anxiety and Depression – Health Challenges in Adolescence - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjVPM2lRS0F6bDNRaVpDUjc2a3RFZmZPbldHZjlVdGpYLVJQdVRBTERZX0lhODZfT2FsNTVodlBLb3RjaEhLanNFdWozbmk1Y2JmWVZTMUp5aGZsUGFKMUdybVdwN21rWVlETUVDZENwY29PaTdjRDZEWEY1cUc0aGl6djU2cmo1U3VqbzNR?oc=5)
-
----
-
-### [Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry - The Conversation](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXdVd3FuU1BJSFFYdzF5V2pmZHdZY0ZvZGlNRVJSZjk5aWFUN1VHamM4UDJ5WnczeG9jdWNOMk04eHlscXdyRmV5b0MyTDI4Nm1XdWVYZkdZNTZidWkzckxyb3JKZUk0alcwUHN0eVVHQkxENkRhTVN6NjA2RFU1NW5hbDExMUoxUlhQblFYRGtMalpoYU54NEVuRnBHUjBwYUpsUmh2MU81Y1VCNW13U2tvbHQtbUpzNzl4UGlFZ1BDVDUxckdHYUlHSmFGMWZhNFRSSHBjRkxJTVZQNnhoaUhkcw?oc=5)
-
-2026-12-15 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXdVd3FuU1BJSFFYdzF5V2pmZHdZY0ZvZGlNRVJSZjk5aWFUN1VHamM4UDJ5WnczeG9jdWNOMk04eHlscXdyRmV5b0MyTDI4Nm1XdWVYZkdZNTZidWkzckxyb3JKZUk0alcwUHN0eVVHQkxENkRhTVN6NjA2RFU1NW5hbDExMUoxUlhQblFYRGtMalpoYU54NEVuRnBHUjBwYUpsUmh2MU81Y1VCNW13U2tvbHQtbUpzNzl4UGlFZ1BDVDUxckdHYUlHSmFGMWZhNFRSSHBjRkxJTVZQNnhoaUhkcw?oc=5)
-
----
-
-### [“Circadian Depression” May Affect 1 in 4 People with Depressive Symptoms](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
-
----
-
-### [Yook Joong-wan Says Kim Kwang-kyu, Yoon Taek Pulled Him Through Panic Disorder - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDE1aXBzUUpUZkhhNTRfcWRSRG0zWlQ1SkR0LVZ4Qi10eV9LSWozUXZ3OVJ5d0ZZRVJwUHhwVkRDUTExX1FDWXdfNWtNNENKQTNGQUxranltOUVvYUEzUkRBelZtYnI2eXZQTGpqQVVPVWdjUnRXcE5Oc2ZNajR4ejA3RmVsWFd5VTk2NzFSdVM3a1I5ZTUwOXFWcGw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDE1aXBzUUpUZkhhNTRfcWRSRG0zWlQ1SkR0LVZ4Qi10eV9LSWozUXZ3OVJ5d0ZZRVJwUHhwVkRDUTExX1FDWXdfNWtNNENKQTNGQUxranltOUVvYUEzUkRBelZtYnI2eXZQTGpqQVVPVWdjUnRXcE5Oc2ZNajR4ejA3RmVsWFd5VTk2NzFSdVM3a1I5ZTUwOXFWcGw?oc=5)
-
----
-
-### [Michael Roizen, M.D.: Make anti-depression therapy more effective; the measles menace - The Crescent](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Crescent-News](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNi1xcU5teHVGb1g4Qm1PMGsyZnRxWG5STEgyMUNGb2wySVRyT1dOQkpzb3ZxbGVQeV9qVXhEM0NBVkZ2WFk2UDNqdkNLdnA5d3dvM1RpRFItVFhjZDRoZUpCa3hITEN6RTBNbVVWRFk5M3J1ZUllNnFjeTVzRVlNblZLaFdLNlVBWndCS21GRm16VEd5Mlh5S2VsM21yRDBzY3REN0lQTGlMYmtqYWRTTXc1aV9iTEpzOFJheGxELV91R0lzRW8wWmtDX2JyUXhLZzV1blA3dzBqRlU4LUdseksyaWtZa2tnSTFaYnJETFdkQmR3TjZqYngyNFJnZUJGa2tFNUc1SVBNNW56WmI0RnZ4cXEtN29fTUlZXzVEYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zileuton. 7 predicted indications."
 permalink: /news/zileuton/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Zileuton News
@@ -40,6 +40,36 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 </div>
 
 ## Related News (50)
+
+### [New heart disease guidelines change how doctors calculate risk — and how you can lower it](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGVPNXd6OHN2WFY4bGk3YWxMcU16X2EtbGt2QVlVVEJKbUlnVzczc3VWV0JHcmtNdTJqZ1B3QWxPdGc1Q3RmaHNxem5uZ2pqUnBTY2RFUHJkS2s5QVd2a3ozUWc2X1l5Ymlqb3hXSVlTY25Jak8yeExrTTdRVmFtOHhFVQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGVPNXd6OHN2WFY4bGk3YWxMcU16X2EtbGt2QVlVVEJKbUlnVzczc3VWV0JHcmtNdTJqZ1B3QWxPdGc1Q3RmaHNxem5uZ2pqUnBTY2RFUHJkS2s5QVd2a3ozUWc2X1l5Ymlqb3hXSVlTY25Jak8yeExrTTdRVmFtOHhFVQ?oc=5)
+
+---
+
+### [Study suggests sunlight health benefits beyond Vitamin D | ITV News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2pZOUlHdkpXN0Y3YVJ1SmZFb3FoTVpaWHZ5RGpIZHR5T1hmaUZNSkxudVhXejl2dkxvNDhEWDNfelZnRTdxODNzaU45Y0w1VGNmWTFjU0RDMmozVFlXbkk3dEtBWVZncEVETnMxZUp6RGZZZUUzU09pY0QxMlV2YzRTNlowUTBuY2ZOcXdYYnIxRV9mVW1r?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [ITVX](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2pZOUlHdkpXN0Y3YVJ1SmZFb3FoTVpaWHZ5RGpIZHR5T1hmaUZNSkxudVhXejl2dkxvNDhEWDNfelZnRTdxODNzaU45Y0w1VGNmWTFjU0RDMmozVFlXbkk3dEtBWVZncEVETnMxZUp6RGZZZUUzU09pY0QxMlV2YzRTNlowUTBuY2ZOcXdYYnIxRV9mVW1r?oc=5)
+
+---
+
+### [Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNU1fSEFqQkZsZGphNlZRRlB4NFJoVjRzMEFxVnpidEYtSWhSMFZCQ05nREY1cDdkaG5KNVlmMXlHUHZMZU9KZUFROFpVNmU0aFFuNTdLSm1USG1TWjJlWWdIWmwxUEg4NWRNRERPdFRyRHN1RTJSeTMyZ1FUc09ESHh5aDNHV19vTlJUS0N4d2JXWHVyYkJqVTIzSVJqaHdFTWtkU2pGelFuaTA2R1RHc3N3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">heart condition</span>
+
+<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNU1fSEFqQkZsZGphNlZRRlB4NFJoVjRzMEFxVnpidEYtSWhSMFZCQ05nREY1cDdkaG5KNVlmMXlHUHZMZU9KZUFROFpVNmU0aFFuNTdLSm1USG1TWjJlWWdIWmwxUEg4NWRNRERPdFRyRHN1RTJSeTMyZ1FUc09ESHh5aDNHV19vTlJUS0N4d2JXWHVyYkJqVTIzSVJqaHdFTWtkU2pGelFuaTA2R1RHc3N3?oc=5)
+
+---
 
 ### [Bratayley star Hayley LeBlanc reveals she has same heart condition that killed her brother - Daily Mail](https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1A5S2dqN1pGbXBab1NaakRBdlN2TkJxWTk0MnBkb1d2N2xWeUZFbzRXeUhMU3RMVmt5V1Z1R3Ftck41c1MxYk5MbDdKcVloNHZ0TnJ5LTBOTnJLeUdWenpndWhid2U1Q0xZaXdHX1pldW5XQ1N2dmd2VGlMTFJ6TG8yMC1FaU1kblkxc1Q5YmloQnFkczE3YkFTQ3pUMjlXaEw0djlUaVF3OW9iRmtJ?oc=5)
 
@@ -131,6 +161,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQd
 
 ---
 
+### [Using ECG only may fail to detect blocked arteries in heart attacks - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blocked arteries</span>
+
+<span class="news-basis">Link: “blocked arteries” → predicted indication “heart disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+---
+
 ### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
 
 2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -158,6 +198,16 @@ Source: [StudyFinds](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqOHR3aX
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMingFBVV95cUxQUl96YV91MUYxRWM1bmVUOC1zRnJaQ1JZa2RJZ1Z2NlhqVDQ1QUp1SzFnOVZKUVczM2Y3UEQyYkhyV2pvbXB1ZUpGWnY4akQ1UG5yMUZMQjgzaHVXZFdBcU5BSTlaaFNRa0R6a01pQkxWenNCQWQ5RENBQ2FQMmNIbzViNFJoejdpSkY2Mnd5U3NQQ2ZuOGtRX28xMmNmUQ?oc=5)
+
+---
+
+### [This Overlooked Fitness Metric May Predict Your Heart Disease Risk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
 
 ---
 
@@ -488,56 +538,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
-
----
-
-### [Parent Reports Reveal Selective Quality-of-Life Patterns in Pediatric Heart Disease](https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzN4VHhGM0IydExKTHlOQlRNaWtWRnRPdGFJaUg0TTNrNjFXUlNueTU0Nlp2eDFYMURiTW5IOVFUMU1oX0lydUgxbGNjM0dvVkpZbk45MUZwWnNwcUlrZ1d0U0ljSmNXcnFHczBCMkpOTXhKUVg1bC1jUUZiRHplUk9pQmg5My0ySk1ELXl5cjNIWm5sWE5HU0htQkpmZlVxYTJhMDZhS1lJSWZS?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzN4VHhGM0IydExKTHlOQlRNaWtWRnRPdGFJaUg0TTNrNjFXUlNueTU0Nlp2eDFYMURiTW5IOVFUMU1oX0lydUgxbGNjM0dvVkpZbk45MUZwWnNwcUlrZ1d0U0ljSmNXcnFHczBCMkpOTXhKUVg1bC1jUUZiRHplUk9pQmg5My0ySk1ELXl5cjNIWm5sWE5HU0htQkpmZlVxYTJhMDZhS1lJSWZS?oc=5)
-
----
-
-### [What doctors want patients to know about preventing heart disease - American Medical Association | AMA](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWN1V0RWMUZIa3Utd2IwR1NUU0dWU1dWbVQwRWhyN2F0WnhDZHBVUjRybVlsWjZCbldNdEFQUnpmNHFmUXB5MlgwTGFTdzI5VVZHUnEzOF8xaVpXQXl2OXFsMEpVVWQxUWpHV2lwUEdiY2w2Um52X25GcWJQb3pYVXotNkhsT2FKLWYySXdodkFTeFNvTXZGV0xpeUd1UGdzU0NaU054Y3pwMjVvbjZvWDdZaWlDQ2NVekxoMnFB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [American Medical Association | AMA](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWN1V0RWMUZIa3Utd2IwR1NUU0dWU1dWbVQwRWhyN2F0WnhDZHBVUjRybVlsWjZCbldNdEFQUnpmNHFmUXB5MlgwTGFTdzI5VVZHUnEzOF8xaVpXQXl2OXFsMEpVVWQxUWpHV2lwUEdiY2w2Um52X25GcWJQb3pYVXotNkhsT2FKLWYySXdodkFTeFNvTXZGV0xpeUd1UGdzU0NaU054Y3pwMjVvbjZvWDdZaWlDQ2NVekxoMnFB?oc=5)
-
----
-
-### [Erectile dysfunction and low sperm may be signs of serious health concerns](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXB2QXpzY054TjRjU1pUb0hSOW5vY2RpM09DTFdnNFNkeEZSQ0xyRmFUN21PUGd0TWtlTWtaSnFlQW1CR2IxUGZTZGRsVkphNWlOeG10X2dWNE1xVVJuT3k3c2JER01JUm1JcXVoaVF3d0o1Y2tYNDVXY0E3SXhlUFZxcDB4WVkxWjdWRFJ0RzNfUGRocmc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [CNN](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXB2QXpzY054TjRjU1pUb0hSOW5vY2RpM09DTFdnNFNkeEZSQ0xyRmFUN21PUGd0TWtlTWtaSnFlQW1CR2IxUGZTZGRsVkphNWlOeG10X2dWNE1xVVJuT3k3c2JER01JUm1JcXVoaVF3d0o1Y2tYNDVXY0E3SXhlUFZxcDB4WVkxWjdWRFJ0RzNfUGRocmc?oc=5)
-
----
-
-### [Cincinnati Children’s Funded to Lead Global Program to Reduce Burden of Rheumatic Heart Disease - Research Horizons](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVE9ISDFCN3F5SjhOdTdvLTFta1d0QlZoeEJtaFMtUWg2U2V1TEZlSGpySEVFZjRMaFFReGJaak16d3ZSWWpyTm5XU3BwSWlDN1psMHhWcjE1MGdUMmo5WUY5bjFLcEI3dlBPQm1XNnJ0NHExY1BTSHlrMm8zUXFkbHpZU3B5eGdqeUZsY1ZLY3pBZG5XdU5KS3JCNC1vcnJVSVVyZEZrN3NfQzAyeUhxeTlhTDA1OXZjaTl3eGEyNkNmMENock92TkNJLWp6dnBEelhLeHNn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Research Horizons](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVE9ISDFCN3F5SjhOdTdvLTFta1d0QlZoeEJtaFMtUWg2U2V1TEZlSGpySEVFZjRMaFFReGJaak16d3ZSWWpyTm5XU3BwSWlDN1psMHhWcjE1MGdUMmo5WUY5bjFLcEI3dlBPQm1XNnJ0NHExY1BTSHlrMm8zUXFkbHpZU3B5eGdqeUZsY1ZLY3pBZG5XdU5KS3JCNC1vcnJVSVVyZEZrN3NfQzAyeUhxeTlhTDA1OXZjaTl3eGEyNkNmMENock92TkNJLWp6dnBEelhLeHNn?oc=5)
-
----
-
-### [Men with private issue had double the chance of testicular cancer — plus higher risk of heart disease and dying early: study - New York Post](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbk00LVktLUQ2N01EUGFFNWpJZlFwVldLcG9oeWNnS3JCd0h1cDdJRWxYTFBKSG0yajcwMnFYUlZQY3VxMllQM0E2Z0RsbXh6b0YxTWxnSUtUY0o0QzJGT2JGaHVPQ2hPZnMyd3VidDdleVNoOVdPMEJ0VjB1Z3d6Z2hUVTVKZUJGZjRPUGxUdXFGOWsyanZUVUhMT2dhSEV4SWNGbzlqeEQyeU9OdE01a1ZXY0xBT3kzUk1LMHcxSl9razQyQW9oYWQ5b3dOVmllbUlUMVl2cHVkT1EyOUF0STgtd3FvMjNLUWJtNk1WczQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbk00LVktLUQ2N01EUGFFNWpJZlFwVldLcG9oeWNnS3JCd0h1cDdJRWxYTFBKSG0yajcwMnFYUlZQY3VxMllQM0E2Z0RsbXh6b0YxTWxnSUtUY0o0QzJGT2JGaHVPQ2hPZnMyd3VidDdleVNoOVdPMEJ0VjB1Z3d6Z2hUVTVKZUJGZjRPUGxUdXFGOWsyanZUVUhMT2dhSEV4SWNGbzlqeEQyeU9OdE01a1ZXY0xBT3kzUk1LMHcxSl9razQyQW9oYWQ5b3dOVmllbUlUMVl2cHVkT1EyOUF0STgtd3FvMjNLUWJtNk1WczQ?oc=5)
 
 ---
 

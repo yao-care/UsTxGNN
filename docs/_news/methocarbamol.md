@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methocarbamol. 10 predicted indications."
 permalink: /news/methocarbamol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Methocarbamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Methocarbamol?">
-<strong>Methocarbamol</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Methocarbamol</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Methocarbamol with the lates
 <p><a href="{{ '/drugs/methocarbamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+---
 
 ### [Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
 

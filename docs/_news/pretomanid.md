@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Pretomanid?">
-<strong>Pretomanid</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
+<strong>Pretomanid</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Pretomanid with the latest h
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Using ECG only may fail to detect blocked arteries in heart attacks - Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blocked arteries</span>
+
+<span class="news-basis">Link: “blocked arteries” → predicted indication “coronary artery disease” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiekFVX3lxTE5pYmw4V0FJUXROMnI2TmhmX0dIa2lYcVhKa3BfNmR6OWFwa29jTlhRMWctNDhxdGI2WjdIcEYtZWdxNVNMNkFMNVYxTUl2RkhCZXNoWGgyUjNKNFdhV0hKZEszaDdLYW5qcVNIVTlNSnN5NkRGbTY4WldR?oc=5)
+
+---
 
 ### [The loneliest hermit thrush in North America](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnVaWkpGU3BDWDhjT1IzbmltY3YxNXlpRXdjV3FBRG1zamFGeUNtX0dFc0k3YzZBakl5aWhxYm4xNVZGZTAxSU5rNmlLYnJ4d2MyYVM1SFNDa19McjZoZGlqS21pUmlJNEZtQ0l5RjNLZm9XY0NVNUhRWWFNbFdaODdYVDM4dDFqa1U1a3ZiSnNIZ0JnMUE?oc=5)
 

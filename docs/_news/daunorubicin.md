@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Vietnamese fashion designer, 25, reveals two-year battle with leukemia - VnExpress International](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXVYX1cxYWFFV3B2VzJaU1dURkZta25PY2haMkRxLXp0NV96MmlGa1hsbzAzc2NHNVdYejY3eDUzWmhlV0t1ZGVVOXB6MF9HdFBSVnNxVFh0VXFxZGJ0ZHlEc0JPU1Q4cGxrZnpPRnBGMWhsekZyREN6eHBRS3VXNzE5WjZHVlk1V2N0d29fYzVfLXVMUHZzZ3A4aFFoOWMwZFpYMzdiU0c1SURYdVBueGp4YzdMc2ZJLU9LQTZtVmExbHVkVGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [VnExpress International](https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXVYX1cxYWFFV3B2VzJaU1dURkZta25PY2haMkRxLXp0NV96MmlGa1hsbzAzc2NHNVdYejY3eDUzWmhlV0t1ZGVVOXB6MF9HdFBSVnNxVFh0VXFxZGJ0ZHlEc0JPU1Q4cGxrZnpPRnBGMWhsekZyREN6eHBRS3VXNzE5WjZHVlk1V2N0d29fYzVfLXVMUHZzZ3A4aFFoOWMwZFpYMzdiU0c1SURYdVBueGp4YzdMc2ZJLU9LQTZtVmExbHVkVGc?oc=5)
+
+---
 
 ### [Neuroblastoma Gene Signature Tracks Risk in Single-Cell Analysis](https://news.google.com/rss/articles/CBMikwFBVV95cUxObHhQclg0Nm5XYTZZMHVtUjNVS1gtZUFEVkVBTUlvMnF4ejZJTkRSUEtjYlQxMUJ6SGFUWUtSRUhJdGVHVmNkaWptV1lGeHE5YTVwQWFmN2RkbDhhV0JiOXd3Snh5M1ZEcXRqSnp5TEJHMGcxRGxNYU9TMU94MEloRV9aYnRidmFJMGdhUTJSdWtmajg?oc=5)
 

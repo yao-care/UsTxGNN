@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valrubicin. 10 predicted indications."
 permalink: /news/valrubicin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Valrubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Valrubicin?">
-<strong>Valrubicin</strong> currently has <strong>43 news articles</strong>, with 10 predicted indications.
+<strong>Valrubicin</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Valrubicin with the latest h
 <p><a href="{{ '/drugs/valrubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (50)
+
+### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">cystitis</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
+
+---
+
+### [Shilpa Gupta: When Is ctDNA Truly Actionable in Bladder Cancer?](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZVkNNUFFJWXNoaHJ0M3RCNnd6TkdsbE04cUlqRUlFcktDa190dkdlR212UHczR0p0YXd4dmVpU1JITHNhUWdXNi1OUk9zTmhzQjlGT1lsYVBzaFJLMmNHM0JxVjhkX29jVnVwZlNQalY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZVkNNUFFJWXNoaHJ0M3RCNnd6TkdsbE04cUlqRUlFcktDa190dkdlR212UHczR0p0YXd4dmVpU1JITHNhUWdXNi1OUk9zTmhzQjlGT1lsYVBzaFJLMmNHM0JxVjhkX29jVnVwZlNQalY?oc=5)
+
+---
+
+### [Shahrokh Shariat։ Discussing Phase III SunRISe-2 Trial Results on Bladder Preservation in Muscle-Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE1VdmNUdVR0cVQ3WjJQVGJQMm9EaUxjbkRORXJQeHc3ZWpmVFVqWG41TkJvcVNxZXdXNy1VWkVGbXZnNUpMREN1RmF2b3lIbXM0SnhjNEdjYlVvUHVFOV9IV3RQd1pqbGZtMWY4RGl6VEdqMHBhcnZF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span> <span class="news-indication-tag">muscle-invasive bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1VdmNUdVR0cVQ3WjJQVGJQMm9EaUxjbkRORXJQeHc3ZWpmVFVqWG41TkJvcVNxZXdXNy1VWkVGbXZnNUpMREN1RmF2b3lIbXM0SnhjNEdjYlVvUHVFOV9IV3RQd1pqbGZtMWY4RGl6VEdqMHBhcnZF?oc=5)
+
+---
+
+### [EDHMI Disrupts Mitotic Control in Bladder Cancer Models](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNVZvdlZrWjVfczE1WDR6SWw0bjhwQzNEdExPOTB3TDUwZVVYRjZVYlZRUXUzZ05uT19ZdVlmR3BVVFFrR1IxOFotR0FCLU1OX0JyODNub1hSLWZPT3NKaVV2ckRELWV4cjFFNVRiZ0pCQ0tyamNhVWpiYjdsTTN2N3ZZRTQ1ckU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNVZvdlZrWjVfczE1WDR6SWw0bjhwQzNEdExPOTB3TDUwZVVYRjZVYlZRUXUzZ05uT19ZdVlmR3BVVFFrR1IxOFotR0FCLU1OX0JyODNub1hSLWZPT3NKaVV2ckRELWV4cjFFNVRiZ0pCQ0tyamNhVWpiYjdsTTN2N3ZZRTQ1ckU?oc=5)
+
+---
+
+### [The Top Bladder Cancer News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FTGlmaUltSDgyZ1ZpVTYyTzJrV3lwbC1QUlhtbUlQYXNaRFVSUmwzLU1MZmJia2xraVBSeEF6U01MQURRTjBqeFljeTUxSzlIQ3dpcVNyVkw4aTBsUkFVeXJRZ3A?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FTGlmaUltSDgyZ1ZpVTYyTzJrV3lwbC1QUlhtbUlQYXNaRFVSUmwzLU1MZmJia2xraVBSeEF6U01MQURRTjBqeFljeTUxSzlIQ3dpcVNyVkw4aTBsUkFVeXJRZ3A?oc=5)
+
+---
+
+### [UCK2 Tracks Bladder Cancer Outcomes, but Gene Programs Vary by Cohort](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkpweUlsT1llTEpfLWx1N2kwZDVDQ2pMbl8tYjJpTGIwWUl0UzZPcl9tanB2LU5NY2sxclJOYnJxRUF5akh3S3BsWm04NWt6OHVfN3hxQXNUQmJaZ1dBSHdXTEFOS2FTQldOSnY1eHRYU29vRGEyYVZibUdUVTQ3SmlBYXdZdUk2WE50bWJpQTFIYmRyQ0kyNw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkpweUlsT1llTEpfLWx1N2kwZDVDQ2pMbl8tYjJpTGIwWUl0UzZPcl9tanB2LU5NY2sxclJOYnJxRUF5akh3S3BsWm04NWt6OHVfN3hxQXNUQmJaZ1dBSHdXTEFOS2FTQldOSnY1eHRYU29vRGEyYVZibUdUVTQ3SmlBYXdZdUk2WE50bWJpQTFIYmRyQ0kyNw?oc=5)
+
+---
+
+### [Relmada Files FDA Application for Bladder Cancer Drug, Targets Phase 3 Launch in Early 2027 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wTmZYeXZCMThhVlhyWjlsMVF6T0EwdnNWa1FkWk84bkVRQkJqRnBHUnpBLWtYZFprQ3Exc2prQjZQNG11WlRta0czdWNtdUFrY3JrX24xaU9qcmNtOVhmS0FSZU9LWXM0eUlzUm1RbmdJa0ZxaWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wTmZYeXZCMThhVlhyWjlsMVF6T0EwdnNWa1FkWk84bkVRQkJqRnBHUnpBLWtYZFprQ3Exc2prQjZQNG11WlRta0czdWNtdUFrY3JrX24xaU9qcmNtOVhmS0FSZU9LWXM0eUlzUm1RbmdJa0ZxaWc?oc=5)
+
+---
+
+### [Why Is Relmada (RLMD) Stock Up Today? FDA Filing for Bladder Cancer Drug Lifts Shares](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDRGMUg4enVERGdWcE9DaWtueFNaSFU3ZW4yMTFKMWp0bFZEQ0wwbjlyb0tmUWpqRUFOTVZRSDR2VUNMSXRCcTU1NHBsNVFfNEtQSzVOWEd0RnNiSXVQZkJlZjFHU3ZOMmhUdFE4aXNJbS1HMzB5eUx1aHdCQkt0bVJpWi0yLVJaOFZVRGFETEhOajlSRi1HRFFwZldKalZqUmNONEt0bjJ2VlZ2MHpXVjZOYnRIMi1GRk9wUjBn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDRGMUg4enVERGdWcE9DaWtueFNaSFU3ZW4yMTFKMWp0bFZEQ0wwbjlyb0tmUWpqRUFOTVZRSDR2VUNMSXRCcTU1NHBsNVFfNEtQSzVOWEd0RnNiSXVQZkJlZjFHU3ZOMmhUdFE4aXNJbS1HMzB5eUx1aHdCQkt0bVJpWi0yLVJaOFZVRGFETEhOajlSRi1HRFFwZldKalZqUmNONEt0bjJ2VlZ2MHpXVjZOYnRIMi1GRk9wUjBn?oc=5)
+
+---
+
+### [Bladder Cancer Urine Organoid Study Sets Out Longitudinal Protocol](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRkhRbDFBSG54bVh5Q21HeV9sQVlGcTNRSmEwU1lkRnV1ZHJqS2F6SVV1WUtiUHljVGt6ME9Ea25mNUt0ZjFMVER6a3ZkbWg3cVE5VUY4TVl5ejZQQ3J2VFJmYVM1T093X3c3S2MwbXpHemcyWTNlZ2pneWdmcmxhZEFVR2xkVHZtSHVxdDc0ajRQMmtLZkE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRkhRbDFBSG54bVh5Q21HeV9sQVlGcTNRSmEwU1lkRnV1ZHJqS2F6SVV1WUtiUHljVGt6ME9Ea25mNUt0ZjFMVER6a3ZkbWg3cVE5VUY4TVl5ejZQQ3J2VFJmYVM1T093X3c3S2MwbXpHemcyWTNlZ2pneWdmcmxhZEFVR2xkVHZtSHVxdDc0ajRQMmtLZkE?oc=5)
+
+---
 
 ### [Adaptive Radioresistance in Muscle-Invasive Bladder Cancer and Tumor Microenvironment Co-Evolution - Ananya Choudhury](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd19xX01WVzNtRlJiV1NmOFNhSy1JLW1tOTNfSFVKV213czg5Vk9OelppYmNQYS1vanVTTS1zczEwV0dvTXQtVldHMVdibFA1emVhT2NnaFdQZDhYMnVFYmJwVEl4SGhkbHNHQmRqWno0eDFWQzlhaVEzT3JSMFpoSUlKOXdmSXFkMTMtZFZ3elZzR1Z2S1AyekZjUUxjS2V3OVN1aGRScGVWeEtkMzlHdGNHc1lkY2hsWDh1Q1E2Sks4QWVpNktsakdiNWNXajNJVFdGek5GZ3BycDZfQXpJQXkzcjJvWEw4dUNaWEd2aXZqVFhvUUhMMkwzU2RfVVJuWFRxY003NTFEOVAtY2s0RERlTmYtcUpaMDRjT293YmQ?oc=5)
 
@@ -451,26 +541,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3l
 <span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
 
 Source: [KELO-AM](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWN2bmxsbjNpemNqcjFGejY5ckRwU05tTzVsX3RHY3JTTUk4ZjBraG9oTVBGWHJBN1R4OTl5dUFaVThTdmpjdE5fWGVEMFF5RmIySlZLbTZza0xkdTBMZ0RhSDQzaWF4aW1jbzJBaEFNS1pERHBOSURtSlM0LUNMWEFTbXJVSV9fOHE1OEZoY3BqZWI2VVNSS3E3MXZkMEhoaG5OS3ktVGo0R2M?oc=5)
-
----
-
-### [Pascale Institute Honored for Excellence in Bladder Cancer Care - Il Mattino](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGF3YVZMcEt3SkVDd3hZNmJIXy1JZW9LWVZXTVp0OFl3eWxTYjl0OG5QV203SVRNSllSZ1dTUUpXTUVxLXpub0FmSVBXYjJ2VU5yLXppV29QRGFBUU5vUURHRW5ZRFAzcU9wSnlqazBoaTU2czVfa25XWE51d1IyVkFLTjItemVaMnFpX1d3LXNvUnlRc2VVZnc1MXBMb0JoSE9Fb194SdIBrAFBVV95cUxOdnNmMno2cThyaVhmMFZtSk41eDNWU01wMkZlelE0OTNTWEd3aFp0dVNnVnFvdkIwa3N5aGhFUkhaMUp2N1p4SmFDeEFDNjNuNGluRFJnUENqa0RtYkJvdmVnYlAwRlZrTEs2OF9XTUlnYkZHM1NvUnZpVDhyUTlpa2hXSnN2ekp3SHpnWWFVQWN0SXotR3FsQ2NZV18xTUtTLVJTQ2lWNVpZVmR5?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGF3YVZMcEt3SkVDd3hZNmJIXy1JZW9LWVZXTVp0OFl3eWxTYjl0OG5QV203SVRNSllSZ1dTUUpXTUVxLXpub0FmSVBXYjJ2VU5yLXppV29QRGFBUU5vUURHRW5ZRFAzcU9wSnlqazBoaTU2czVfa25XWE51d1IyVkFLTjItemVaMnFpX1d3LXNvUnlRc2VVZnc1MXBMb0JoSE9Fb194SdIBrAFBVV95cUxOdnNmMno2cThyaVhmMFZtSk41eDNWU01wMkZlelE0OTNTWEd3aFp0dVNnVnFvdkIwa3N5aGhFUkhaMUp2N1p4SmFDeEFDNjNuNGluRFJnUENqa0RtYkJvdmVnYlAwRlZrTEs2OF9XTUlnYkZHM1NvUnZpVDhyUTlpa2hXSnN2ekp3SHpnWWFVQWN0SXotR3FsQ2NZV18xTUtTLVJTQ2lWNVpZVmR5?oc=5)
-
----
-
-### [Cretostimogene Lowers Risk of Bladder Cancer Coming Back After Surgery - Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHd5MngzN0tydF9SekRDVFZ2dGlEb09RNF8tVGctT2pWRnYtczZwcXVvNUxGN3BGd0NJX0hXRGcxYTRYMnRYVURRLWpmdEMtejhtNG14NTdRUnU1Y1U3ZzB1ZVp6NlNUMEM5ekljMmF1dHJyWDBPRXpzVi1QbGFVUlVoSHpvbXMyNDNxWDQzZFpSTkNXRDNVQ1NQYTRlR3ZVVnYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHd5MngzN0tydF9SekRDVFZ2dGlEb09RNF8tVGctT2pWRnYtczZwcXVvNUxGN3BGd0NJX0hXRGcxYTRYMnRYVURRLWpmdEMtejhtNG14NTdRUnU1Y1U3ZzB1ZVp6NlNUMEM5ekljMmF1dHJyWDBPRXpzVi1QbGFVUlVoSHpvbXMyNDNxWDQzZFpSTkNXRDNVQ1NQYTRlR3ZVVnYw?oc=5)
 
 ---
 

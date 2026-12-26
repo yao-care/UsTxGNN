@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenic (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 13 articles, 11 related drugs."
+description: "Health news about schizophrenic (schizophrenia). 14 articles, 11 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # schizophrenic (schizophrenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>13 news articles</strong> and 11 related drugs.
+<strong>schizophrenic (schizophrenia)</strong> currently has <strong>14 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “schizophrenic” and l
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
+
+2026-12-26
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
+
+---
 
 ### [Singer Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Shocking Viral Video](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
 

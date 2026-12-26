@@ -3,9 +3,9 @@ layout: default
 title: "NMIBC (non-invasive bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 25 articles, 2 related drugs."
+description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 26 articles, 2 related drugs."
 permalink: /news/non-invasive-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # NMIBC (non-invasive bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about NMIBC (non-invasive bladder urothelial carcinoma)?">
-<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “NMIBC” and lists the
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [FDA expands ANKTIVA plus BCG use for adults with BCG-unresponsive NMIBC](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3ZsS1BDSkhSQ241RDk3bFdoTEFPTVBDOV9NQnpsbUdBRkhNMHhQdmFOVWZhT2NMTHo1TllXanFXMHNsQUdtOHl0bElNUG5MeFBPdHRYZFE1WDFNdkNGZmdITGlqQ0Jzc1N1Q1lmaEpSRTctLUlvclluTkp0QW93Q1R6di1wY2NRdnZSVHQyREgzX05VQUtlSXhiU3NBdEVKZDRGMHYzLXlPaDE5VExpNUFfeTdjZDQ3VzZLN01yYTVHa0FqM3hDOWlhUzB0VVF6b3Q0?oc=5)
+
+2026-12-23
+
+Source: [WACH.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3ZsS1BDSkhSQ241RDk3bFdoTEFPTVBDOV9NQnpsbUdBRkhNMHhQdmFOVWZhT2NMTHo1TllXanFXMHNsQUdtOHl0bElNUG5MeFBPdHRYZFE1WDFNdkNGZmdITGlqQ0Jzc1N1Q1lmaEpSRTctLUlvclluTkp0QW93Q1R6di1wY2NRdnZSVHQyREgzX05VQUtlSXhiU3NBdEVKZDRGMHYzLXlPaDE5VExpNUFfeTdjZDQ3VzZLN01yYTVHa0FqM3hDOWlhUzB0VVF6b3Q0?oc=5)
+
+---
 
 ### [FDA expands ANKTIVA plus BCG use for adults with BCG-unresponsive NMIBC](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkVIdXNWSzlXVGt0ZjhqTU4yMlJsTXVQUGZST2taQmdHUWpPa0NsSEF1ejJ0eE9EVGVwd01iU3YwZlZKNUp0VXFrRVhlaVMxUnB4TF8zZ3JwS3pFdzl0ZHlmX3ZzMXlpTTBZSzRhYU1MQjg4SEIxWi1aclY4ZHA5ZktkZVVZT01wd1VrVXBpR3lmOWY4QUNzLV9RSmRLUGJIclBKdkx6OHRId090aklNb3R6TVJSQQ?oc=5)
 

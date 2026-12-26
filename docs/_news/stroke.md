@@ -96,6 +96,14 @@ Source: [Cleveland.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNaTh
 
 ---
 
+### [50-year-old female shows stroke-like symptoms at apartment, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemJRMWZhME9RWWVEV0pZVmgySGNrdHY0NUQ5aG9KYTdWbzc3QkVKYTdqRkJ2dW0zS2hTbFJVSXNPREdMUG1vRXZJbkxUTUJNVW9fVkpvbVFQcGE5ZHVjU25GdFA1T3JRQTdnT0tKUi03Y05YWFd3SWZhTVlRd1NnRXdrSEhfTm9XMFdpSzlNcDdDNXBsRkpieGJNWlZwRDJybmRSeWNmY1c4YnAtMkFvZGZudnNvYmQ5RHdQQU1nVzJzV0g1MjVUNzduZmlTdzRF?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemJRMWZhME9RWWVEV0pZVmgySGNrdHY0NUQ5aG9KYTdWbzc3QkVKYTdqRkJ2dW0zS2hTbFJVSXNPREdMUG1vRXZJbkxUTUJNVW9fVkpvbVFQcGE5ZHVjU25GdFA1T3JRQTdnT0tKUi03Y05YWFd3SWZhTVlRd1NnRXdrSEhfTm9XMFdpSzlNcDdDNXBsRkpieGJNWlZwRDJybmRSeWNmY1c4YnAtMkFvZGZudnNvYmQ5RHdQQU1nVzJzV0g1MjVUNzduZmlTdzRF?oc=5)
+
+---
+
 ### [Microglial Myo19 Drives Mitochondrial Fragment Transfer in Stroke Model](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHZTRklLOEdqR2pVMzNzc3hZNk9EbHUyd2hvdE5HOUxnUm1veENNb0o5YVY3Q2ZaanlJVHppaGpNbm9vVHBBQ2dXS0xxSk1hQWpRTHZBLUFhbFJ4QzBKd0NvRVQ0djNRNmYzRG1qZjFseVBsUHBLWU1FaTQ1SnVHUERYMllQSWdRdFdKNUVSbFFXeDRiWld1Q2xDUlE?oc=5)
 
 2026-12-22
@@ -421,14 +429,6 @@ Source: [The University of Alabama at Birmingham](https://news.google.com/rss/ar
 2026-12-15
 
 Source: [FOX 7 Austin](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kU3RoTnRBbWY4Q0V0aUZDbDgyV0RJeUhTVFMwOWhKNGdUaUh4MlVKY2xhNTI0enFvYzRkWmJfNE1iajF6TFJrOEQ3ZnFIZW5DbnJRVnFyelA0WTc3azBxSUV3VdIBaEFVX3lxTE0wUGU3SUtDRmo2cVFkLXI5NFJEbmJZQ05IN3Jia3pYV18xOU5zOWFpQy02WlpsWTBaYmZJeGpRY2t2THBqWm9VUGJDMjVhcXRxQzJMWDEyTFN6aGpuQWZ2aFJWOWgwVXpv?oc=5)
-
----
-
-### [UAMS Health-Jefferson Regional becomes Stroke Ready Hospital - Pine Bluff Commercial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnJkdldMc05Ka3BfRWMxa3RScnBVclZBUWxnOFRjcjlWY0xjZk1oWnl4NG94RmJWX3VUNE8xbmRqOV8xR3R6MWNPTFFtV2RpNnJlb1FZcU80QlVUc2JjSll3TThrLUJHZWJHUUVMN05RN28yZ09fbFVCMWQ0bkF4NE5HMzE1OVJVMTZNTkNHOG5FZUV5?oc=5)
-
-2026-12-15
-
-Source: [Pine Bluff Commercial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnJkdldMc05Ka3BfRWMxa3RScnBVclZBUWxnOFRjcjlWY0xjZk1oWnl4NG94RmJWX3VUNE8xbmRqOV8xR3R6MWNPTFFtV2RpNnJlb1FZcU80QlVUc2JjSll3TThrLUJHZWJHUUVMN05RN28yZ09fbFVCMWQ0bkF4NE5HMzE1OVJVMTZNTkNHOG5FZUV5?oc=5)
 
 ---
 

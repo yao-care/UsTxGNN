@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
 
@@ -331,16 +331,6 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlh
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd1Z2LXloMDBjQW1MdkR1aGVxdmduRzlmeXdlSTM4amF1ZV9LR040aVhmVjA2bElVVXU0cXIySGloYUxWX2RlZW5KWEZST3V4UjVKWmdpX0N4LWRFZGJob0R0XzNQQ3FTd0NZQk92TEs0aWM2NlhYU0E5RnlCeFJIT1Z2bWMzdkN6c1NCZ3VoQy10aEk2dXFDWjhrV0ozQnhZVHdWMlhlTEpGbXZJWWY5b1RkbGNKSWU0TTBtaUJZbzFjcUhDMG1ZcDdTTmJfb0JMUkhoemtabFN6Z9IB3wFBVV95cUxQVHZSV2FPMmlqS2Ryd05CM3ZyZENjX1lfMFBzY00xdjRvQmQ1dU9NRXRMOXRvTWFPLWRyR1JqUzljdl9HLW1CX0xWZ0gweVEyUlBCa1UtUGUteDJfUXdsYkYyNDl2NTN3MTlwNmhIUzQzSDlfQ0F0Y18xdjBlSFRlTUFyUWdhUml5eWUyV2Vlc0lYZE1qcS1nbkUxLVlVWlN1bGhodWFJNVV5Q0MxcmplRjgwQTNldjloQ3lJck52aGQ1ZEdaQWtfUjlXWVgtblFRNS1EdG1PVHcxWTRLWVNZ?oc=5)
-
----
-
-### [Can Sparkling Water Increase Your Risk Of Colorectal Cancer?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFhiTmVUOGoxNkpPYVFhN3JORkhyUnFTaF9ybXYzZjJ4YWV6aUNmeHMxQkFZdU9FdzBBY0NZUUZJY1I1V20tUEJ0d3Nudnl4cmx4TFlqNWJnVDdsQ0YzNF9NQWVaeFBTRFFLQzdsLXVldkVIeGV3WWR1WEQySGpaQkdReXFOVXNQY1VWRHM2LWNabjJjaHBwcHhZOGNlS1hzcXB6YkRFN0I3OW9yVGZpU2dMbWJmTVNYQzFJ0gHAAUFVX3lxTFBYTGdPdmVkZGF1Q2JDeVlSYWtlQzdmdGxEUmRtX28yQUoyc29NbUdaS0kya25SUnRpR3NheHFNbUlOalR2cHBqMEg5NnRpd0Q1bW5ZdXBVenhfMUw2OVVIU01ScGJmZlFjM1drbDBiYWdDQnpZd2xlWUwwdVl2V294MDdUSlFHaXhGNlVOVDA0ZC1sRlkwVjRpQWJJV3A2NUd3UDNlYmNEeHltQU5LMnNhdEFTb205R2ZGdkg0cjFRMA?oc=5)
-
-2026-11-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFhiTmVUOGoxNkpPYVFhN3JORkhyUnFTaF9ybXYzZjJ4YWV6aUNmeHMxQkFZdU9FdzBBY0NZUUZJY1I1V20tUEJ0d3Nudnl4cmx4TFlqNWJnVDdsQ0YzNF9NQWVaeFBTRFFLQzdsLXVldkVIeGV3WWR1WEQySGpaQkdReXFOVXNQY1VWRHM2LWNabjJjaHBwcHhZOGNlS1hzcXB6YkRFN0I3OW9yVGZpU2dMbWJmTVNYQzFJ0gHAAUFVX3lxTFBYTGdPdmVkZGF1Q2JDeVlSYWtlQzdmdGxEUmRtX28yQUoyc29NbUdaS0kya25SUnRpR3NheHFNbUlOalR2cHBqMEg5NnRpd0Q1bW5ZdXBVenhfMUw2OVVIU01ScGJmZlFjM1drbDBiYWdDQnpZd2xlWUwwdVl2V294MDdUSlFHaXhGNlVOVDA0ZC1sRlkwVjRpQWJJV3A2NUd3UDNlYmNEeHltQU5LMnNhdEFTb205R2ZGdkg0cjFRMA?oc=5)
 
 ---
 

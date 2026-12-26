@@ -249,6 +249,16 @@ Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZD
 
 ---
 
+### [Heart attack patients reach treatment in just 13, 14 minutes - Hometown News Treasure Coast](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQblFreVRPU2psb1NDVlpOalZjZWZweWtuQWl3cmZxOEhuQlFSN1RPMHBxUGZlamVBUlN3Yk00bkYzc1RGY2Jwa1NvQ3ZwSlRQRnI5NzJTV25MVnkzYWpseTZwaHBFWDAtdE9NNG9tUkluSkttNnlwaUNMaGFlMk5ZNnc0SmpGTjR5ZTNpdDgyZHBnVmdYWG81ZFBqODdSUHVnR3pycXdDeC1IQXlLRGJJRGNfbzRlQU5UcHF2TG85YWhOajBKLUxiQm5nSV9YS045elA4YlZDZXJrSThuR0VZMHg0SVV1Zng2LUhTQzhfb3dkeHM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Hometown News Treasure Coast](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQblFreVRPU2psb1NDVlpOalZjZWZweWtuQWl3cmZxOEhuQlFSN1RPMHBxUGZlamVBUlN3Yk00bkYzc1RGY2Jwa1NvQ3ZwSlRQRnI5NzJTV25MVnkzYWpseTZwaHBFWDAtdE9NNG9tUkluSkttNnlwaUNMaGFlMk5ZNnc0SmpGTjR5ZTNpdDgyZHBnVmdYWG81ZFBqODdSUHVnR3pycXdDeC1IQXlLRGJJRGNfbzRlQU5UcHF2TG85YWhOajBKLUxiQm5nSV9YS045elA4YlZDZXJrSThuR0VZMHg0SVV1Zng2LUhTQzhfb3dkeHM?oc=5)
+
+---
+
 ### [Heart surgeon names early leg symptom that your heart is already in trouble - Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF1Ui1RRGh0aHktR0l2cEd6SldGYnZkRDhNN3R6Mk1XTXhicHNjdE55RDhOOTVhWklSTDNoUGZnMm53RXdyb3hmcGFtYzBpMlRwS0cxbFNSbXJVbTRGbFVIc1lSRC12R1FzLUlhZW1FQUdxVFpfT0NJZUVodHJ6NWZuR3dhaTh3M0J4Ump6cUdGTF9kT2ww0gGcAUFVX3lxTE9sWGtNVHU0SnEtZDZvQXRNc1p0bHFEeGl1TjNsN0M0VjJGbGpWU3htdnp6UE45M3dXMEVRMFBtaUl3WGdiczhlMXRiMzRNZWU3VUNQQzZvYTNUMmRJaFhZQ2EyNU54VE5lZXVSOFdZNk9COGdhdkE4ZXN1NjRmRlJITGhpRVozQmFsd21Gbkt6R2lqNGhrU3dWbW5XaA?oc=5)
 
 2026-12-20 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
@@ -526,16 +536,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVA
 <span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
 
 Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
-
----
-
-### [An Apple Watch detected heart attack ECG changes in a hospital study—but a normal reading still cannot rule out a heart attack - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSEJFQ1g3WWU2eGl6RUFPYnRtNHEtRkd4RFRXelFqVml3MFRLWHBvNXRsVWp3cTBkbjU1b0w0a2dqX2JVTV9XR0c3OTkzY1lnVDhoR3pvSDdwYkM0STBKSG1GN3JkU1VTeWhEbGI3WTVWV19XLU80bmVJRTZvcVBlVEdTTDFJa3p1?oc=5)
-
-2026-12-10 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSEJFQ1g3WWU2eGl6RUFPYnRtNHEtRkd4RFRXelFqVml3MFRLWHBvNXRsVWp3cTBkbjU1b0w0a2dqX2JVTV9XR0c3OTkzY1lnVDhoR3pvSDdwYkM0STBKSG1GN3JkU1VTeWhEbGI3WTVWV19XLU80bmVJRTZvcVBlVEdTTDFJa3p1?oc=5)
 
 ---
 

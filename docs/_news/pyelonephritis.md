@@ -3,9 +3,9 @@ layout: default
 title: "kidney infection (pyelonephritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney infection (pyelonephritis). 5 articles, 4 related drugs."
+description: "Health news about kidney infection (pyelonephritis). 8 articles, 4 related drugs."
 permalink: /news/pyelonephritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # kidney infection (pyelonephritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about kidney infection (pyelonephritis)?">
-<strong>kidney infection (pyelonephritis)</strong> currently has <strong>5 news articles</strong> and 4 related drugs.
+<strong>kidney infection (pyelonephritis)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ This page brings together the latest health news about “kidney infection” an
 </ul>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Person bedridden with kidney infection at Pulaski St, Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
+
+---
+
+### [YCEE Announces Passing Of Elder Brother Following Kidney Infection, High Blood Pressure - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+2026-12-24
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+---
+
+### [Female with abdominal and back pain from kidney infection, Bridgeview IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmYtTW5WWkUyUkk0YU00U1UwN3JBNzJHZzFEN0d4UldTbk5xQTNRVl9QR1R3VHVsOUJqZEpYZEVKTEhXRFZzUEJWOXQzSEpHUUhyTFVhTC0tc0RjOTlHUEFGZDRCakMzOFlWNDFVMVlYcU1aeEw1UGpVcUIwbWw3dUNIR2YtSnJMSHRsUjRzRTlMa3ZjenpHZVRKNG1XTnU2VzhlS0Q3a1JLZUlodHBnVkdTTkw0TVF1NlYyaDN4VjdxaEdWNC1LWg?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmYtTW5WWkUyUkk0YU00U1UwN3JBNzJHZzFEN0d4UldTbk5xQTNRVl9QR1R3VHVsOUJqZEpYZEVKTEhXRFZzUEJWOXQzSEpHUUhyTFVhTC0tc0RjOTlHUEFGZDRCakMzOFlWNDFVMVlYcU1aeEw1UGpVcUIwbWw3dUNIR2YtSnJMSHRsUjRzRTlMa3ZjenpHZVRKNG1XTnU2VzhlS0Q3a1JLZUlodHBnVkdTTkw0TVF1NlYyaDN4VjdxaEdWNC1LWg?oc=5)
+
+---
 
 ### [Woman with kidney infection has left flank pain, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHdndmdLX05CSHhPZ1JNUjBTWXZyRXRfS1VQTnJ0QnVZSElicTNGcUFJamZqV1d6VHYyZnN5Vmo1VlRzMVJVME9oNmltTnFNbGxGenk1R1lGVnpsZWd1Uk9KYjA3bTkydWlwbXNyMy1oVTV4MVVwMWZVX1VQZkJpaGlaU0hWWUY4VThwczhKVVcxWEc0ZGdtU0FCTC03bk52X2N3QWtLcTJlcWp3THo0RUNPRlVHRHNEVlJ3U0FCV0U?oc=5)
 

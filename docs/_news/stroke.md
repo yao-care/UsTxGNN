@@ -32,6 +32,22 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Early MRA Suggests Recanalization After Neonatal Stroke, but Cannot Confirm It](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
+
+---
+
+### [Scientific workshop "The Land of Blooming Stones" on the diagnosis and treatment of cerebrovascular diseases and stroke.](https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWhsTi1BUDliY1dCeHBDb2tlNnRGRTlCVmRXTUZaTkpzenNoUjB1T3RYZG8tTzduenZmaE54NFJnMkpXS0QydE0zcVlCbWxsS2lvaWJNT1hrUUVCQ1JJMlVLSnhHR3ZKZ1JieDFRajIxelVtMWFtbG5hUDVoTjBDODIzd0F2MkFHcFBPcEdIamFrcVNEaVVwWnUtQTJzVmR2N1V2RVNwYTUxVFBiTElQaTdR?oc=5)
+
+2026-12-26
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWhsTi1BUDliY1dCeHBDb2tlNnRGRTlCVmRXTUZaTkpzenNoUjB1T3RYZG8tTzduenZmaE54NFJnMkpXS0QydE0zcVlCbWxsS2lvaWJNT1hrUUVCQ1JJMlVLSnhHR3ZKZ1JieDFRajIxelVtMWFtbG5hUDVoTjBDODIzd0F2MkFHcFBPcEdIamFrcVNEaVVwWnUtQTJzVmR2N1V2RVNwYTUxVFBiTElQaTdR?oc=5)
+
+---
+
 ### [Stroke survivor returns home for holidays after three years - FOX 5 San Diego & KUSI News](https://news.google.com/rss/articles/CBMia0FVX3lxTE95Q2xHUjhWLUV5aWxiWnhEUkZQUHRYRmJ3Y0MxQW1lTGJVSEl5b0hBR2N1STVOMnRPaEo2UHhZRUs2WWl6TEN3alE1V0xQWE14UUtsYmc5MEdsU1FQU1pNQmtmMllaODhTV2440gFwQVVfeXFMT2hVaEE1R0F6dGFJd3ZnQ3dVUjRtRnBGeDJCTzZyUVhMbUs0eGpWRzZsNFNpWS1jRDhSbmpLVGRqRnA5NVpSWUVXZ3cxTVNLbUxlRG5NZHRLSklHNG1OSXdzM3M0em12ZzRzMUFYcDF4RA?oc=5)
 
 2026-12-26
@@ -72,6 +88,22 @@ Source: [The Daily Tribune News](https://news.google.com/rss/articles/CBMi4wFBVV
 
 ---
 
+### [Ribo Submits European Clinical Trial Application for RNA-Based Stroke Prevention Therapy - BioPharma APAC](https://news.google.com/rss/articles/CBMizAFBVV95cUxPejg2endnQ2hJWHNHdlRlNUlNOTg2allDdmFydm1CcHBmMGZWcTRsZEJMSWQ4dUE4YkZrTks4d2R0bEt3VHdkMnItMWp6aFlZUDY3MVVUc3NRdjRhOXVjUERSOXpVRnRNZk82SndieGFtSnV1cV92b3ZZTmVZZDhaWWEtalpQVFR5NkNqSTZVQTZQRno3WW5rQnlrdmpJUjRiT1NLSE5BVDQ2ems5UnpyZGVPSktUSGlLR2RESTJFLXpUY0xKZTUtaEltUDA?oc=5)
+
+2026-12-25
+
+Source: [BioPharma APAC](https://news.google.com/rss/articles/CBMizAFBVV95cUxPejg2endnQ2hJWHNHdlRlNUlNOTg2allDdmFydm1CcHBmMGZWcTRsZEJMSWQ4dUE4YkZrTks4d2R0bEt3VHdkMnItMWp6aFlZUDY3MVVUc3NRdjRhOXVjUERSOXpVRnRNZk82SndieGFtSnV1cV92b3ZZTmVZZDhaWWEtalpQVFR5NkNqSTZVQTZQRno3WW5rQnlrdmpJUjRiT1NLSE5BVDQ2ems5UnpyZGVPSktUSGlLR2RESTJFLXpUY0xKZTUtaEltUDA?oc=5)
+
+---
+
+### [Stroke: A Major Public Health Issue in Nepal Requiring Awareness and Timely Treatment](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd1VJdVJiSlZGSElSOGRxREhSdEdnNXF2QkhBai12V0pCTGtCNkZtbG94ZEY2dVJrajhSSmoyQmhZb2ZzV2RaeUlxV296ejVkcGlUdEdSX0I4V0ROMnBsbGx6dF9rYTNiRkduM25mWmcxVERFckY5WjRjT09XVVJBQzN6eXpwQmgtV1B1Rk1zSzRCc2NNQjIyQlpQYXktODhhMUJn?oc=5)
+
+2026-12-25
+
+Source: [Ratopati](https://news.google.com/rss/articles/CBMiowFBVV95cUxQd1VJdVJiSlZGSElSOGRxREhSdEdnNXF2QkhBai12V0pCTGtCNkZtbG94ZEY2dVJrajhSSmoyQmhZb2ZzV2RaeUlxV296ejVkcGlUdEdSX0I4V0ROMnBsbGx6dF9rYTNiRkduM25mWmcxVERFckY5WjRjT09XVVJBQzN6eXpwQmgtV1B1Rk1zSzRCc2NNQjIyQlpQYXktODhhMUJn?oc=5)
+
+---
+
 ### [‘I just function differently’: Acworth stroke survivor embraces differences to inspire others - Marietta Daily Journal](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVE1PdHBWZmx0cWI5QWoyWFpQQXJvd3VDc19uWFVjamZHZlVFUFZlMHA3R2hpcHlycUhNbllyUWE2YjdJOUdhREtYVWdsckNFS1pXNjFwUVdGUDB4dEU5R194MnhnU25OVmdhSmNaeEFDdlJibURCdlRNRkRhRTBMY0g5M0pQQVRWM08wUkNIYkNZVGgyWml4SHh1ZlFVVnR2NTVjd25PNUw2c0RBancxXzFNaEZwQ19tSlYxOEpyY2oxeTlYNFE4UURHM3VrMnh6NU9sUks4aTNqdndfUnFHekswSklIdVp4N3l1b29nZGxjNmFMMTdMNWlzUHI2SGRZMF95ZzAtTmk?oc=5)
 
 2026-12-25
@@ -88,11 +120,35 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTlZX0N5
 
 ---
 
+### [Early Bile Acid Pattern Linked to Cognitive Status After Stroke](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFJ6MEhZN0daMjZXNk5ZVVRTbG1TQ0lRLUw4czk4cGVBQ1RUY0YzVXFqM29BVTlPd0FTYmlySGVISEJlWjJDaEFwZ0pIa3hpdC1mMk41SHUxVEs4UFNES3JjQ094WmJNQmhuMlhQeFo5U094RHJQUGZlSVltdHllWkwyeU9YcnVPVkpOUzY3UklqQQ?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFJ6MEhZN0daMjZXNk5ZVVRTbG1TQ0lRLUw4czk4cGVBQ1RUY0YzVXFqM29BVTlPd0FTYmlySGVISEJlWjJDaEFwZ0pIa3hpdC1mMk41SHUxVEs4UFNES3JjQ094WmJNQmhuMlhQeFo5U094RHJQUGZlSVltdHllWkwyeU9YcnVPVkpOUzY3UklqQQ?oc=5)
+
+---
+
+### [Severe cold weather and the risk of stroke: Don't miss the golden hour for emergency treatment.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYndWbWs4NDVPem9UT283MDZuTU5MMnVzY2syWml2c2hyZmlDLWZPVm1BZHhETUhQdjRSNXVtZGlPbFFyTWloMzhuUFVZMEFTbS1QeF84VXlNSlNxdkZUMjNjdkJzZjNIY1FDTGJaVFJUbEY2QmNmSzdyT01sNjVwU2hXcFFHMHNBcmFSRXFoN1J4S2lDU3c?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYndWbWs4NDVPem9UT283MDZuTU5MMnVzY2syWml2c2hyZmlDLWZPVm1BZHhETUhQdjRSNXVtZGlPbFFyTWloMzhuUFVZMEFTbS1QeF84VXlNSlNxdkZUMjNjdkJzZjNIY1FDTGJaVFJUbEY2QmNmSzdyT01sNjVwU2hXcFFHMHNBcmFSRXFoN1J4S2lDU3c?oc=5)
+
+---
+
 ### [What happens when you smoke weed on weight-loss drugs](https://news.google.com/rss/articles/CBMingFBVV95cUxNaThwd0toN2hfSllYSlEwUk1ya2pDbG9JNlQ0NlVuSXdzeGZYSkVJLVA5VF93R1U0NGFUOXFpY2hadnBhOUQyYXMwM1JPU2syVmhWeDl5ZXo5RGp6ZElKaTJQRHBBdUpBYkxCLVVVSkJrOHVycG9kRVZHTUJfYnhOTzZvREJXNjZIalBYR2JLblhPM3FwOUE5dVc4YV9Gd9IBsgFBVV95cUxQNkEzZ1pZMUd5N19ReTlDejQyMUR4VFhHS3lud0pNS1JVZW5rOVNlcWhuTW8yNXJUTjk2emZaR2tkaHFfSUJ4VFFvOXNTdWJNWUd2UlVZLWJXVkxnRmRabkN0aW9xVFZ5eW50S1B6al9TSUdlRVd1R2hmU0laOF9WLWw3MnozYmhZajhabDFudXc4emhnSWs0S3R6blhVNUNmd1VXeXNOSldwZ1lZTElWTW1B?oc=5)
 
 2026-12-23
 
 Source: [Cleveland.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNaThwd0toN2hfSllYSlEwUk1ya2pDbG9JNlQ0NlVuSXdzeGZYSkVJLVA5VF93R1U0NGFUOXFpY2hadnBhOUQyYXMwM1JPU2syVmhWeDl5ZXo5RGp6ZElKaTJQRHBBdUpBYkxCLVVVSkJrOHVycG9kRVZHTUJfYnhOTzZvREJXNjZIalBYR2JLblhPM3FwOUE5dVc4YV9Gd9IBsgFBVV95cUxQNkEzZ1pZMUd5N19ReTlDejQyMUR4VFhHS3lud0pNS1JVZW5rOVNlcWhuTW8yNXJUTjk2emZaR2tkaHFfSUJ4VFFvOXNTdWJNWUd2UlVZLWJXVkxnRmRabkN0aW9xVFZ5eW50S1B6al9TSUdlRVd1R2hmU0laOF9WLWw3MnozYmhZajhabDFudXc4emhnSWs0S3R6blhVNUNmd1VXeXNOSldwZ1lZTElWTW1B?oc=5)
+
+---
+
+### [Tirofiban’s Stroke Outcome Signal Faded After Statistical Adjustment](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTJNYkZWZVVZN0M2RVlCamxrbjI3SUV1WDRiV0g0NXVzV2ROTXFhZ0dqbkFPMTBFN0prNGI4R0RuVEtneWtNWURRRXAzZHFHQjU4Q1kxM3owSFBrYTlOdXpEMVV3QnJKZFlBcWM1SUxkQmhlNDFvdFFBaU1yYWkwNEEwNlFreUZXSzNlQUFObXRhMnBEd0Z3?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTJNYkZWZVVZN0M2RVlCamxrbjI3SUV1WDRiV0g0NXVzV2ROTXFhZ0dqbkFPMTBFN0prNGI4R0RuVEtneWtNWURRRXAzZHFHQjU4Q1kxM3owSFBrYTlOdXpEMVV3QnJKZFlBcWM1SUxkQmhlNDFvdFFBaU1yYWkwNEEwNlFreUZXSzNlQUFObXRhMnBEd0Z3?oc=5)
 
 ---
 
@@ -373,62 +429,6 @@ Source: [Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0
 2026-12-16
 
 Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
-
----
-
-### [Nexalin Reports Clinical Study Showing Cognitive Improvements In Stroke Survivors; Shares Rise](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFoyLW5YX2lSRW9lSkwzR3JXX3hmRk5zdk5jY0UydGlvOWRCUlN6eWwzS3Zvb004TnBEVHRXZEIxcXh3N0FVSnpCaXB3QXNlbTBKZmFlV0VEZHp3QkF6Q3RYcGRPNld3YkJwWG1WTTZtZENlX3lHUWZwTWwxcUFmU3d3LWt3eFR6X0tYdzNlVHNMOS1TMGtEeWZ1QzNfa2FBOUlSRC1IaURMUHJkc0d3UU5VRXh5Tk5CeE16MFFFOA?oc=5)
-
-2026-12-16
-
-Source: [Nasdaq](https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFoyLW5YX2lSRW9lSkwzR3JXX3hmRk5zdk5jY0UydGlvOWRCUlN6eWwzS3Zvb004TnBEVHRXZEIxcXh3N0FVSnpCaXB3QXNlbTBKZmFlV0VEZHp3QkF6Q3RYcGRPNld3YkJwWG1WTTZtZENlX3lHUWZwTWwxcUFmU3d3LWt3eFR6X0tYdzNlVHNMOS1TMGtEeWZ1QzNfa2FBOUlSRC1IaURMUHJkc0d3UU5VRXh5Tk5CeE16MFFFOA?oc=5)
-
----
-
-### [Is stroke becoming more common in younger adults? - Peter Attia MD](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwbFRoVzFOUTh0U3VBUnBHVWFKY2dxN3JKY0tsczRDcERfRnNyNms0V1IwblNTU016YzRCbzBrZEdGYWtqRHBqU1V1UEFDTDNDSGFLSEh5ajl0ZTNoVWc?oc=5)
-
-2026-12-16
-
-Source: [Peter Attia MD](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwbFRoVzFOUTh0U3VBUnBHVWFKY2dxN3JKY0tsczRDcERfRnNyNms0V1IwblNTU016YzRCbzBrZEdGYWtqRHBqU1V1UEFDTDNDSGFLSEh5ajl0ZTNoVWc?oc=5)
-
----
-
-### [Stroke research](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWTd4RGtPNUp1bjN4cGhfQUZ3OEVRNDA4dENSOEw4bjZuV21NLW1jR0dGcFAwVE42T0QtV20wR1E0LVJHX1hQektyYV9zanpYd2J6VGR0TjBIWUltMG1zaDZWbWhjeDRQcURkcXdCM0gyOTMzRGtVZzhfTzl2bjFqRHNBOFJwREdnLU5tUHFLX3ppZ2VxU2wzTDdB?oc=5)
-
-2026-12-16
-
-Source: [cbs19news.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWTd4RGtPNUp1bjN4cGhfQUZ3OEVRNDA4dENSOEw4bjZuV21NLW1jR0dGcFAwVE42T0QtV20wR1E0LVJHX1hQektyYV9zanpYd2J6VGR0TjBIWUltMG1zaDZWbWhjeDRQcURkcXdCM0gyOTMzRGtVZzhfTzl2bjFqRHNBOFJwREdnLU5tUHFLX3ppZ2VxU2wzTDdB?oc=5)
-
----
-
-### [Stroke experts want to see studies to identify biomarkers](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2k0YjcyYUhKNU1DaWg2WEcweDBwQkdULVBBZ2JNTzVUNFZnU0U3c25RdUxBSjVYWGk4aDZKY05HQ09iYndGS2JxQl9XSXFZeXFQYjkwUU11NlN0UDZtM1N2UDlQTE15cEN5VDBnMG5rdjVrcUhtcTFBZVdVbVcwd2tIWndBMnlxMUdCTzFtU3V5WmJJaVp0bHJvNXRxUHBTNE9rdWJjbEVDV3ZCR0ltY2puY0h2MDhxSV9vS3BnOTdvMWJCODc2MVc4eGRIdUpZWjQ2Sw?oc=5)
-
-2026-12-16
-
-Source: [cbs19news.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2k0YjcyYUhKNU1DaWg2WEcweDBwQkdULVBBZ2JNTzVUNFZnU0U3c25RdUxBSjVYWGk4aDZKY05HQ09iYndGS2JxQl9XSXFZeXFQYjkwUU11NlN0UDZtM1N2UDlQTE15cEN5VDBnMG5rdjVrcUhtcTFBZVdVbVcwd2tIWndBMnlxMUdCTzFtU3V5WmJJaVp0bHJvNXRxUHBTNE9rdWJjbEVDV3ZCR0ltY2puY0h2MDhxSV9vS3BnOTdvMWJCODc2MVc4eGRIdUpZWjQ2Sw?oc=5)
-
----
-
-### [Jose's Recovery From Stroke - Kindred Hospitals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGhwVFRDdGdlcnJ1QUFIQXdJUkhZcUVFRF9ZNjZxeUZNSWJYczRRU2NXb3c3cV95QlNPRnkwdmhHc2pWOVJ4MVAyNVIyaElfLXNhODVfUVlEcXZMT1NQT3dmZVZfcm9ianRKaFZ6YXZ6M1A4OF9kSEtjQlpLd0t4S2lVaUFUdXkyZnhIeExjMnFsTjFuc1k2dlJra2U5RDdwM0ZTU3BWZHdURHlCVjZmRi1NM1hGZkU?oc=5)
-
-2026-12-15
-
-Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGhwVFRDdGdlcnJ1QUFIQXdJUkhZcUVFRF9ZNjZxeUZNSWJYczRRU2NXb3c3cV95QlNPRnkwdmhHc2pWOVJ4MVAyNVIyaElfLXNhODVfUVlEcXZMT1NQT3dmZVZfcm9ianRKaFZ6YXZ6M1A4OF9kSEtjQlpLd0t4S2lVaUFUdXkyZnhIeExjMnFsTjFuc1k2dlJra2U5RDdwM0ZTU3BWZHdURHlCVjZmRi1NM1hGZkU?oc=5)
-
----
-
-### [What to know about stroke during the holiday season - The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG9JU2FIZGxSNkV0VzFHWXoyTFNuTFBpa2YtS180bjYtZm1aQTZrc3JzODVDNlpIZnBsTEI3NlZZbzNxU3YxWWVHLWo2NUlTSHJ6WGdzeFVJMENzY3EwUV82OVNyOGxLRzRjRmp0dW01VDhjd0wwai1RakNJYXV3Q3YzdnpjWlVwaTZFbHZLLTc4cV9Ja1dyMUNiN3YzLUpKRFNMOExn?oc=5)
-
-2026-12-15
-
-Source: [The University of Alabama at Birmingham](https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG9JU2FIZGxSNkV0VzFHWXoyTFNuTFBpa2YtS180bjYtZm1aQTZrc3JzODVDNlpIZnBsTEI3NlZZbzNxU3YxWWVHLWo2NUlTSHJ6WGdzeFVJMENzY3EwUV82OVNyOGxLRzRjRmp0dW01VDhjd0wwai1RakNJYXV3Q3YzdnpjWlVwaTZFbHZLLTc4cV9Ja1dyMUNiN3YzLUpKRFNMOExn?oc=5)
-
----
-
-### [5 early heart and stroke red flags - FOX 7 Austin](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kU3RoTnRBbWY4Q0V0aUZDbDgyV0RJeUhTVFMwOWhKNGdUaUh4MlVKY2xhNTI0enFvYzRkWmJfNE1iajF6TFJrOEQ3ZnFIZW5DbnJRVnFyelA0WTc3azBxSUV3VdIBaEFVX3lxTE0wUGU3SUtDRmo2cVFkLXI5NFJEbmJZQ05IN3Jia3pYV18xOU5zOWFpQy02WlpsWTBaYmZJeGpRY2t2THBqWm9VUGJDMjVhcXRxQzJMWDEyTFN6aGpuQWZ2aFJWOWgwVXpv?oc=5)
-
-2026-12-15
-
-Source: [FOX 7 Austin](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kU3RoTnRBbWY4Q0V0aUZDbDgyV0RJeUhTVFMwOWhKNGdUaUh4MlVKY2xhNTI0enFvYzRkWmJfNE1iajF6TFJrOEQ3ZnFIZW5DbnJRVnFyelA0WTc3azBxSUV3VdIBaEFVX3lxTE0wUGU3SUtDRmo2cVFkLXI5NFJEbmJZQ05IN3Jia3pYV18xOU5zOWFpQy02WlpsWTBaYmZJeGpRY2t2THBqWm9VUGJDMjVhcXRxQzJMWDEyTFN6aGpuQWZ2aFJWOWgwVXpv?oc=5)
 
 ---
 

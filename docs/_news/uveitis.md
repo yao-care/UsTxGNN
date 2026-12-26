@@ -3,7 +3,7 @@ layout: default
 title: "uveitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about uveitis. 15 articles, 3 related drugs."
+description: "Health news about uveitis. 16 articles, 3 related drugs."
 permalink: /news/uveitis/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about uveitis?">
-<strong>uveitis</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
+<strong>uveitis</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “uveitis” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
 
 2026-12-25
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
+
+---
+
+### [Pediatric uveitis prevalence doubled since 2016, study finds - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMisgFBVV95cUxQemJOQnhlWTNwZHhpNWE1VWpwcmNDdzl2dEExWFhrUWJrSDFtckxUVFJWNlFoREdMNEV3bkJnS1c4cGpBY3FHUXk0dW1sZmJNaDhvWUQzU1NzX2ZPQWI3X0FJSzVsUkJiZHhKYzlKS1pGeGsxRi10aGpKeG9pSVBpcWpjb1B1U0RPclgyQnRqeXBoRTBXYnA2ZWF2aS1NMFFkLTVwTjFaV1V1SkJkUXVtU3pn?oc=5)
+
+2026-12-21
+
+Source: [Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMisgFBVV95cUxQemJOQnhlWTNwZHhpNWE1VWpwcmNDdzl2dEExWFhrUWJrSDFtckxUVFJWNlFoREdMNEV3bkJnS1c4cGpBY3FHUXk0dW1sZmJNaDhvWUQzU1NzX2ZPQWI3X0FJSzVsUkJiZHhKYzlKS1pGeGsxRi10aGpKeG9pSVBpcWpjb1B1U0RPclgyQnRqeXBoRTBXYnA2ZWF2aS1NMFFkLTVwTjFaV1V1SkJkUXVtU3pn?oc=5)
 
 ---
 

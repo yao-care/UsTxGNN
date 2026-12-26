@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Erdafitinib with the latest 
 
 ## Related News (50)
 
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
+
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -527,16 +537,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndz
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
----
-
-### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
 
 ---
 

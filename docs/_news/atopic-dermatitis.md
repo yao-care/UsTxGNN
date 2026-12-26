@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dermatitis (atopic dermatitis) News"
+title: "eczema (atopic dermatitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dermatitis (atopic dermatitis). 34 articles, 1 related drugs."
+description: "Health news about eczema (atopic dermatitis). 36 articles, 1 related drugs."
 permalink: /news/atopic-dermatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
-# dermatitis (atopic dermatitis) News
+# eczema (atopic dermatitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dermatitis (atopic dermatitis)?">
-<strong>dermatitis (atopic dermatitis)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about eczema (atopic dermatitis)?">
+<strong>eczema (atopic dermatitis)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dermatitis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “eczema” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “dermatitis” and list
 </ul>
 </div>
 
-## Related News (34)
+## Related News (36)
 
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 
@@ -45,6 +45,22 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUx
 2026-12-23
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0cyckNPc3lkT3VTTHBBSVlyYzZUUkFYYzRnNmdSV2lrekhzb2w5dVRHRS1JMzVYbE43XzNFZTd1Y0ZZeW0yazd0UGRhcm44YmtXOFkySTFyTFlLYTE5V3FZeGJHM1VlMlRPX3V0MnotalJDd2NVRHA1U3FPcUdubFJhSFhKdXFaZzA4a2Rza0FmeUlHTFdTeFlFYWhGWVdIQXZwbmJkajluWXZBZjJISVZWSnoybDRadFE?oc=5)
+
+---
+
+### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+2026-12-23
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+---
+
+### [Review Links Workplace Dermatitis to Barrier Damage and Sensitization](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
 
 ---
 

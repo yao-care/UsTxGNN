@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
+
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 
 2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">dermatitis</span>
@@ -531,16 +541,6 @@ Source: [The Davis Enterprise](https://news.google.com/rss/articles/CBMirAJBVV95
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
-
----
-
-### [Osteoarthritis Review Finds No Consistent Gut Diversity Difference](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJqNEdzck1sTjdkdUFRQjVQRG5nY1FQUFpDZnYzNHJCNzdScUY4LXRLNm5Ga3RpWHlLWUpSU3JaOXZqVGVhMnJ2Qlh1S2c5X2ZveDcyR3BPZndwUDdONVh1RHFTR09OZGpKMDNIdFJIQ0ZxRWtjeWYyaGM4dUF4Z3NZazU3WXNSLXcwUTBGYmVUTEtOM2c?oc=5)
-
-2026-12-12 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJqNEdzck1sTjdkdUFRQjVQRG5nY1FQUFpDZnYzNHJCNzdScUY4LXRLNm5Ga3RpWHlLWUpSU3JaOXZqVGVhMnJ2Qlh1S2c5X2ZveDcyR3BPZndwUDdONVh1RHFTR09OZGpKMDNIdFJIQ0ZxRWtjeWYyaGM4dUF4Z3NZazU3WXNSLXcwUTBGYmVUTEtOM2c?oc=5)
 
 ---
 

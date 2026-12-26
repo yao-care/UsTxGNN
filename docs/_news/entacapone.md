@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Experimental treatment linked to 87% drop in Parkinson’s biomarker - Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
+
+---
+
+### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication; “juvenile parkinsonism” → predicted indication “paralysis agitans, juvenile, of Hunt” (L5)</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
+
+### [Parkinson’s treatment tied to slower decline for some in clinical trial - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
+
+---
 
 ### [Scientists may have found a way to stop Parkinson’s in its tracks - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5)
 

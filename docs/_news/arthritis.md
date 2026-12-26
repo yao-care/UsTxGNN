@@ -3,7 +3,7 @@ layout: default
 title: "osteoarthritis (arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis (arthritis). 31 articles, 46 related drugs."
+description: "Health news about osteoarthritis (arthritis). 32 articles, 46 related drugs."
 permalink: /news/arthritis/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis (arthritis)?">
-<strong>osteoarthritis (arthritis)</strong> currently has <strong>31 news articles</strong> and 46 related drugs.
+<strong>osteoarthritis (arthritis)</strong> currently has <strong>32 news articles</strong> and 46 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -73,7 +73,15 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
 
 ### [The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
 

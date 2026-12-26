@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Talc?">
-<strong>Talc</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Talc</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Talc with the latest health 
 <p><a href="{{ '/drugs/talc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
 
 ### [The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
 

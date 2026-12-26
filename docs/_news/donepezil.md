@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [This simple blood test can reveal a key risk factor for dementia - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
+
+---
+
 ### [I’m a neuroscientist — the best-kept secrets of dementia prevention - New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUdsZ283cFhaeEFyREdpVXlTT3VXZWVsSUxRRGtBWnJGVVJmT2s2bUVhcTM3S0dGX1kwSTE1VGhKUWRELVlMMzJhblZhdl9hSnFDcDdWb0FTUTRLd1dIQ1B1cXRrLU9iMTZIM0gwa0hiSlA2RlRLaVpuQ1hVN0dPZ2JtcjhHZUJTRk1TdV8zRXJNUlF0VGFYNlE1T2lycHdOZHF0TQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">dementia</span>
@@ -529,16 +539,6 @@ Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1
 <span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dVJBcXBNVUZwSGI0amV1UE96Z2l2OGF0NEdMbHdwenQ0bl9MZmE4VGRIU0JHeUFWUVBCR3dxVFRJaXNYbi12dHNobFJ3QTA0NlR5QkdGYS0tT3hjMjR0NVZzdWhGQVB5eDByM1hoU0tWWXRYeEVNV2ZaT240R0NFdTVkcmZoR0N4QjRSQ0ZiSks4T3pPMnRCcENhSmdVQXRlMWRuV1BoTVU4cGFveUI2Nldkc1o4b3Z1M2Q0akRvS3JReGc5NjRxbS1BZlZKM3VpUXVUMWJMejVQRFAtRVN0MUQ3aUNGZTNR?oc=5)
-
----
-
-### [Sleep red flag that's common early symptom of dementia — before memory loss - The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SbU5NaHlaZ2xGX0VrYWZOUVdKcUp1cjJVYUpUZnlXMFBrMlpWdnZ4cWc1bEFPYV9WYUE3elo3Um1xdHljZWlmR3MzTWFGdlZoOGhCdXhjeDZIdVQ3LXlPR1N1SWQ4UVJlc3lRSWt0MUpNemdUb3JybWRRQm10QdIBgwFBVV95cUxPQWVRbkxKejZPWEJsMW5HX245VHhiMDNVMTJsSm1hWVJjenpFQnhwM05TeGpjNGo2bWVITDlRUzBvRk1HLWh3X3ZIakFkUHFwZm1WQ3FPSFQxc202UTdCdldBeE92aml4aVBkRFFtT1RSVVN1YUNQeWZQelRNNlpmRFRrYw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMifkFVX3lxTE5SbU5NaHlaZ2xGX0VrYWZOUVdKcUp1cjJVYUpUZnlXMFBrMlpWdnZ4cWc1bEFPYV9WYUE3elo3Um1xdHljZWlmR3MzTWFGdlZoOGhCdXhjeDZIdVQ3LXlPR1N1SWQ4UVJlc3lRSWt0MUpNemdUb3JybWRRQm10QdIBgwFBVV95cUxPQWVRbkxKejZPWEJsMW5HX245VHhiMDNVMTJsSm1hWVJjenpFQnhwM05TeGpjNGo2bWVITDlRUzBvRk1HLWh3X3ZIakFkUHFwZm1WQ3FPSFQxc202UTdCdldBeE92aml4aVBkRFFtT1RSVVN1YUNQeWZQelRNNlpmRFRrYw?oc=5)
 
 ---
 

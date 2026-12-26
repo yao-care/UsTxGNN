@@ -3,7 +3,7 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 27 articles, 3 related drugs."
+description: "Health news about melanoma. 28 articles, 3 related drugs."
 permalink: /news/melanoma/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Children With Uveal Melanoma Had Lower Adjusted Metastasis Hazard](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcnB4QU83bm9tR0FfOEh3b0Y3cmh4V3pvWGt3UDcyNjNpbjU1Y1UzM3ZRcVpPdlphWGRGVjJZVnhMQ3BOcG1GY3NZSHE2OTZWSnM3aUxnUHplSWpKM3BoYm8tTUtNckNtV2duLVJBRWxPcFNrTTNiNks4MUpFem1QNGtMNmNyb2xFMW5rODZpdHoweWxD?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcnB4QU83bm9tR0FfOEh3b0Y3cmh4V3pvWGt3UDcyNjNpbjU1Y1UzM3ZRcVpPdlphWGRGVjJZVnhMQ3BOcG1GY3NZSHE2OTZWSnM3aUxnUHplSWpKM3BoYm8tTUtNckNtV2duLVJBRWxPcFNrTTNiNks4MUpFem1QNGtMNmNyb2xFMW5rODZpdHoweWxD?oc=5)
+
+---
 
 ### [Melanoma Study Finds Copper-Responsive Gene Changes, Not Proof of Cuproptosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTFlWXo4N0hKVTUxakpmXzZCSFJ6czJKSy1hWEhrM1pBMjhvMlhxcE5aaEZkSW9DOEhlOEZfM01rcUZlVlRKRmRuVXQ5WEVOTHgzRVUxNjdvUmd5blpZbnJpX0M1Y3JWVm8zTkxyVXJiZ0xmdTR4UUJmRi12ZnNveXhWSHRIaTNIdGQzY3dMdk1hdGZoOG4xTkE3eXF6dkVuRGxJ?oc=5)
 

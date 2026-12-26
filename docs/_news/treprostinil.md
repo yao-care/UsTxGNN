@@ -109,6 +109,16 @@ Source: [KPLC 7 News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjhVN
 
 ---
 
+### [YCEE Announces Passing Of Elder Brother Following Kidney Infection, High Blood Pressure - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+---
+
 ### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lupus</span>
@@ -526,16 +536,6 @@ Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVEN
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [CalciMedica (CALC) Clears FDA IND for Auxora in Pulmonary Hypertension Study](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
 
 ---
 

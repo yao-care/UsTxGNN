@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Trihexyphenidyl?">
-<strong>Trihexyphenidyl</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Trihexyphenidyl</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
 
 ### [Global experts publish updated consensus statement on ADHD - DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
 
@@ -71,6 +71,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5M
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+---
+
+### [Experimental treatment linked to 87% drop in Parkinson’s biomarker - Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
 
 ---
 
@@ -114,6 +124,16 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJ
 
 ---
 
+### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
+
 ### [MEF to Host Parent Webinar on Navigating ADHD](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWTdFTXpldVpBa0ZvbkhMQWtnSWVQSGw4MS01Nm5lMkRNc1VkTDl6S2Q4bXltZk5kZzk3TkpLWnBZWjd1UGw5TmI4ZWw0LXEzRC1LbUhhUDU1cGN0OHJkdEpfaGtZTXdwaTJtTGhPU1Z0Ympt?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ADHD</span>
@@ -121,6 +141,16 @@ Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJ
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [COLlive](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWTdFTXpldVpBa0ZvbkhMQWtnSWVQSGw4MS01Nm5lMkRNc1VkTDl6S2Q4bXltZk5kZzk3TkpLWnBZWjd1UGw5TmI4ZWw0LXEzRC1LbUhhUDU1cGN0OHJkdEpfaGtZTXdwaTJtTGhPU1Z0Ympt?oc=5)
+
+---
+
+### [Parkinson’s treatment tied to slower decline for some in clinical trial - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
 
 ---
 

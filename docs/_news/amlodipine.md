@@ -113,6 +113,16 @@ Source: [KPLC 7 News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjhVN
 
 ---
 
+### [YCEE Announces Passing Of Elder Brother Following Kidney Infection, High Blood Pressure - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+---
+
 ### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">lupus</span>
@@ -544,16 +554,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVA
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L1)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5)
-
----
-
-### [High blood pressure rewires the immune system to drive heart disease](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5)
 
 ---
 

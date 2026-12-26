@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 
 ## Related News (50)
 
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
+
 ### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
@@ -525,16 +535,6 @@ Source: [CUHK Communications and Public Relations Office](https://news.google.co
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [Patients with gout develop joint deformities and adrenal insufficiency due to self-medication.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU9Lamt3TFlVdmpjakJ6cDlkM1VsQWE3bXAwYXRRMnVSTVROcFJXb0RZTGhYRDZqUk42aDlDcll4Y1hLTWhiRWt1eXIxV2p5aWJBNWVnT0tJYkphdE5hcFdsclBVdjBkTkNOOVhlU3RvTmxxV29vY2xqM3d6eWt2VmZuVGtUeGZ4UExuYjc5YnE5LWdzcnUyMVItNA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">adrenal insufficiency</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU9Lamt3TFlVdmpjakJ6cDlkM1VsQWE3bXAwYXRRMnVSTVROcFJXb0RZTGhYRDZqUk42aDlDcll4Y1hLTWhiRWt1eXIxV2p5aWJBNWVnT0tJYkphdE5hcFdsclBVdjBkTkNOOVhlU3RvTmxxV29vY2xqM3d6eWt2VmZuVGtUeGZ4UExuYjc5YnE5LWdzcnUyMVItNA?oc=5)
 
 ---
 

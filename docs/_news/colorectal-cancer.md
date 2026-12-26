@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "rectal cancer (colorectal cancer) News"
+title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rectal cancer (colorectal cancer). 26 articles, 1 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 30 articles, 1 related drugs."
 permalink: /news/colorectal-cancer/
 last_modified_at: 2026-12-26
 ---
 
-# rectal cancer (colorectal cancer) News
+# colon cancer (colorectal cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about rectal cancer (colorectal cancer)?">
-<strong>rectal cancer (colorectal cancer)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “rectal cancer” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colon cancer” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “rectal cancer” and l
 </ul>
 </div>
 
-## Related News (26)
+## Related News (30)
+
+### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
+
+2026-12-26
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
+
+---
+
+### [Unwanted colon cancer tests are showing up on doorsteps. Who is profiting? - Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
+
+2026-12-26
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
+
+---
+
+### [Young-Onset Colon Cancer: 39-Year-Old Woman Dies Two Months After Diagnosis Following Years of Back Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+2026-12-25
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+---
 
 ### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
 
@@ -45,6 +69,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2
 2026-12-25
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
+
+---
+
+### [Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development - Science | AAAS](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kcDhaU0ZrSFlzNHdjMWRfOVFrcUg4RjMwYmZaeTFfU3BMVTVOQ0pGWGlwT2oydDNFUHZKZjZ5Vzk0dU5zVGQ4YTloT1VmblhlUE1EMUdJdUYxOGFoakZWa3pxMzlTdzA?oc=5)
+
+2026-12-23
+
+Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kcDhaU0ZrSFlzNHdjMWRfOVFrcUg4RjMwYmZaeTFfU3BMVTVOQ0pGWGlwT2oydDNFUHZKZjZ5Vzk0dU5zVGQ4YTloT1VmblhlUE1EMUdJdUYxOGFoakZWa3pxMzlTdzA?oc=5)
 
 ---
 

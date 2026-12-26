@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (33)
+
+### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
+
+---
+
+### [Unwanted colon cancer tests are showing up on doorsteps. Who is profiting? - Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
+
+---
+
+### [Young-Onset Colon Cancer: 39-Year-Old Woman Dies Two Months After Diagnosis Following Years of Back Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
+
+<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
+
+---
 
 ### [After experiencing bloody stools, a 17-year-old boy was diagnosed with rectal cancer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2x0Y2U3enVFdGd6dVRhME1DWDVya0MteUFPdVllTHlUdE1TdFAyUS1Gel93Y3dlNXBRaDJLNlJZQUw0cDV5a191ZE5nMHJDc2x4NEtrczJkc3VkaWY5Tm5HV0cteVlabWxyZ0ZmRFBjemxQenI3VFo4UmVITzkwRXNCdXVRRXQ5MTBYdjJkVFE?oc=5)
 
@@ -61,6 +91,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjBXY2
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zemg3STZMczFFM0NEdHBFeVdPbDJCdUNlaW9NNFZUX3hWYm5DTFpzUmlNTlVCQTZmX3RNSlhYWUNMNnhBaXVHU3o4aTMzZFN1bWJUbXZZQnphcHkySlRkRHQ1MGlkWjFOR1dhRw?oc=5)
+
+---
+
+### [Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development - Science | AAAS](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kcDhaU0ZrSFlzNHdjMWRfOVFrcUg4RjMwYmZaeTFfU3BMVTVOQ0pGWGlwT2oydDNFUHZKZjZ5Vzk0dU5zVGQ4YTloT1VmblhlUE1EMUdJdUYxOGFoakZWa3pxMzlTdzA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Science | AAAS](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kcDhaU0ZrSFlzNHdjMWRfOVFrcUg4RjMwYmZaeTFfU3BMVTVOQ0pGWGlwT2oydDNFUHZKZjZ5Vzk0dU5zVGQ4YTloT1VmblhlUE1EMUdJdUYxOGFoakZWa3pxMzlTdzA?oc=5)
 
 ---
 

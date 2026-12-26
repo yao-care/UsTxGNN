@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Reflecting on the Importance of Federal Funding for Kidney Cancer Research – KidneyCAN](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IM1FTQl9qQ3lrMG1yRVREbDlETzM0M0hzNmpwT1pwV3hqNGp1X2ZCWHBGTHF1UW5nV0VvY0hEbnA5ZHBzdUpKNjNWUDVScEtMNUlkTk8xNHA1M3RkdzBqTHhsdDc4b2lBaDRV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IM1FTQl9qQ3lrMG1yRVREbDlETzM0M0hzNmpwT1pwV3hqNGp1X2ZCWHBGTHF1UW5nV0VvY0hEbnA5ZHBzdUpKNjNWUDVScEtMNUlkTk8xNHA1M3RkdzBqTHhsdDc4b2lBaDRV?oc=5)
+
+---
+
+### [Mashukur Rahman: Are All Lymph Node Metastases in Kidney Cancer Considered Stage IV?](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Hc3Nhb0RqTENGN01QQk9DcFhHZFRpZFNjMlMzel9YMU51eHpmN1R1d2FiRjhjWnVXdXhxd1NBR2xid2xSSWVKSUh1MkY0UEZ2Vm9odzl3d3k3WHN3YUdLNzkyWXc0QldpSnhTRFVlU3ZsN0tN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Hc3Nhb0RqTENGN01QQk9DcFhHZFRpZFNjMlMzel9YMU51eHpmN1R1d2FiRjhjWnVXdXhxd1NBR2xid2xSSWVKSUh1MkY0UEZ2Vm9odzl3d3k3WHN3YUdLNzkyWXc0QldpSnhTRFVlU3ZsN0tN?oc=5)
+
+---
+
+### [Man vomits with history of kidney cancer at home, Shrewsbury MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHIxUlBfMkNreGpveDNsaTZxaDVOUWhyUkRIaW5JUS1PdkpRZXlPcGgxZHVWbk5GcWNxd0JJcDluRGxTWU84OTlVSXZBRU5SSVBxSExxN3NpdjE5UEV6U3lqRWxQUmh4MlJOSTB5eVpkNGthQU53MHN4b3JibVhWUk9yT0lpQnRtazdFeS02aHk3c3NOVmladkozMEh1R21xQ3NKYlA3QlFkZjMxV2NKdktuNDkyMEotLWZONw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHIxUlBfMkNreGpveDNsaTZxaDVOUWhyUkRIaW5JUS1PdkpRZXlPcGgxZHVWbk5GcWNxd0JJcDluRGxTWU84OTlVSXZBRU5SSVBxSExxN3NpdjE5UEV6U3lqRWxQUmh4MlJOSTB5eVpkNGthQU53MHN4b3JibVhWUk9yT0lpQnRtazdFeS02aHk3c3NOVmladkozMEh1R21xQ3NKYlA3QlFkZjMxV2NKdktuNDkyMEotLWZONw?oc=5)
+
+---
+
+### [When Could Telix (ASX:TLX) (NASDAQ:TLX) Win US Approval for Its Kidney Cancer Imaging Agent?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDJ0bkNhZUNWWjBBajIySGk1bXJTalFXcFMtT1JFU1ZBQ2Q4RjVWYmdzLUUwak0xVGdiQnlvNG5UTXVOTVZ2NEh3cWRRMFhWRjExN3VwVS1STTBlXzE5UmVDLWw2dWE5RWZvaTdGMlhWazl3d21QOE9RQTB5VWFkdGVtUjIwV3dEY25URUZyX2lJWTdxbFhXRGtHeUVnb0tMYmxod1ZaT3psd3d3T2ZMTGZBVWd2eFpGeVBTcllCMXZWUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDJ0bkNhZUNWWjBBajIySGk1bXJTalFXcFMtT1JFU1ZBQ2Q4RjVWYmdzLUUwak0xVGdiQnlvNG5UTXVOTVZ2NEh3cWRRMFhWRjExN3VwVS1STTBlXzE5UmVDLWw2dWE5RWZvaTdGMlhWazl3d21QOE9RQTB5VWFkdGVtUjIwV3dEY25URUZyX2lJWTdxbFhXRGtHeUVnb0tMYmxod1ZaT3psd3d3T2ZMTGZBVWd2eFpGeVBTcllCMXZWUQ?oc=5)
+
+---
+
+### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">clear cell kidney cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “clear cell kidney cancer” → predicted indication “clear cell renal carcinoma” (L5); “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+---
 
 ### [Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5)
 

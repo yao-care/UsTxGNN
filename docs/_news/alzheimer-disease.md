@@ -32,6 +32,14 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
+### [This simple blood test can reveal a key risk factor for dementia - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
+
+2026-12-26
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
+
+---
+
 ### [I’m a neuroscientist — the best-kept secrets of dementia prevention - New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUdsZ283cFhaeEFyREdpVXlTT3VXZWVsSUxRRGtBWnJGVVJmT2s2bUVhcTM3S0dGX1kwSTE1VGhKUWRELVlMMzJhblZhdl9hSnFDcDdWb0FTUTRLd1dIQ1B1cXRrLU9iMTZIM0gwa0hiSlA2RlRLaVpuQ1hVN0dPZ2JtcjhHZUJTRk1TdV8zRXJNUlF0VGFYNlE1T2lycHdOZHF0TQ?oc=5)
 
 2026-12-25
@@ -421,14 +429,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFA1bFF
 2026-12-11
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMingJBVV95cUxNNDJyLWluMTNsbXNxNDFNd0lqZHg0MkViY2xaS05FMHBEY3hOeFNGcUg2amdNdS1MMEl0NzNDMUtYTlZwd1FuSmlYNnpuSWdENUI4bnJvNDJhazRETkVYeVVaYUpKbjQwaEh2Smo3ek5CcFNycEtsNTZ0Rng0ZDdjRDJ6cFhZT2V6TzZQSV9WYk1PNU0tV0ZYMG52MmRTdFNTdm1ZWTk0OW9UbE9IQnhwZXJGaVRMZzlEYkpPU3VDTnpvV0s2MzBaa05CR2tQaXpqdkhBY05MMmhIejk1NVVfWkw3UUROSEtGUm1iOTM5M1ZOSXBNeG5wZUZ0MEJfNjlLenJRaGVWRlJNQm04U3M2QnlDbEhxUGFhbmRxOEVR0gGmAkFVX3lxTE5QRS0zV1hrNmwybWhYdmxIbGVHZHdRU3FXYzU4SThyTXdJdW0wN0RZM3l1dEtfeW1Sakt1SlpkRzVfUUFGQjlqc0ZoYXhMZkZEU1BMelh1VHNoSE1LaHdSWlhfSnpST3Zoc2c4SUVuZWE2dUd0WHBMNlNFQjNrOTA2MFNVWWhGYUd4WVZzMGtrWU9kUWdHVElSR1dWZ1hpSzBNX0x4U2FoQzFyQVAyb2hqZTZDY1g0UGtjT2gwNFUtVm1Rd1l2THdRTDlaYkktTlZ3Ung4cU9kaDExNWZkOVFRcVd6MTU2RzBEaW5sX3ktVkNyNGVmUXp6ZllzVC1wcWEwNjVaR3FaZTQyNllreDhmQ1ItdlVuU0NQS0FiZ0JqTjNZTmlvQQ?oc=5)
-
----
-
-### [Bleeding Gums Linked to 61% Higher Alzheimer's Risk, Study Finds](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
-
-2026-12-10
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE91dUVGY3dSdTZ0dmU3SHVoRGdfWWpJRm45WnhlLXRMRFFURWVMM3daSnVQS0pvam03T1oxQ29KbF9teUhNUl92MHZWaEwxX24zYThaUVlCODZ0ZzV2RlYxbm1wYVV3YWdiY09MMlRSUUhsbndRWERaNjFMZGtLd1E?oc=5)
 
 ---
 

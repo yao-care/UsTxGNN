@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>32 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (35)
+
+### [Person bedridden with kidney infection at Pulaski St, Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
+
+2026-12-25 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
+
+---
+
+### [YCEE Announces Passing Of Elder Brother Following Kidney Infection, High Blood Pressure - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+---
+
+### [Female with abdominal and back pain from kidney infection, Bridgeview IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmYtTW5WWkUyUkk0YU00U1UwN3JBNzJHZzFEN0d4UldTbk5xQTNRVl9QR1R3VHVsOUJqZEpYZEVKTEhXRFZzUEJWOXQzSEpHUUhyTFVhTC0tc0RjOTlHUEFGZDRCakMzOFlWNDFVMVlYcU1aeEw1UGpVcUIwbWw3dUNIR2YtSnJMSHRsUjRzRTlMa3ZjenpHZVRKNG1XTnU2VzhlS0Q3a1JLZUlodHBnVkdTTkw0TVF1NlYyaDN4VjdxaEdWNC1LWg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmYtTW5WWkUyUkk0YU00U1UwN3JBNzJHZzFEN0d4UldTbk5xQTNRVl9QR1R3VHVsOUJqZEpYZEVKTEhXRFZzUEJWOXQzSEpHUUhyTFVhTC0tc0RjOTlHUEFGZDRCakMzOFlWNDFVMVlYcU1aeEw1UGpVcUIwbWw3dUNIR2YtSnJMSHRsUjRzRTlMa3ZjenpHZVRKNG1XTnU2VzhlS0Q3a1JLZUlodHBnVkdTTkw0TVF1NlYyaDN4VjdxaEdWNC1LWg?oc=5)
+
+---
 
 ### [Seasonal flu: Ministry of Health urges vaccination and prevention - Nessma TV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEtvMWY0T3NWRGMzeUZNZ3M4bnI2dWhYRDZBcVZ3czA5NlVqaUhQUmNicUVSV3NVcWc0c2VUQlJOcHJKUGl4d1gzWWxLckxxX1JsSVl3VTh0MUJWcklCZ2dhRG5xVWduOEZ1Wnp0ams0Z1VGOUlwTnpXY05QRWRRa1Z4WFFKLTRES2lERHpka0NJZHZHYXZsdmRsTkRtMjlxY041ZTYyclIwMV9vVUHSAbMBQVVfeXFMTXhfUU1teDU5d1pZQ3VYX2cyeW5rN3laWDk4bmxHaXBqblVKYlFkXzU4dU9NTnJzWW0ybzBlUWdxNm9jMWc0Q0UzMU9xenZtYTlyMGw2clBFODBtZ0w5QmZuVlhZZm4yZ1ByTGxWRTRxMGM3bDF6UUZzT2dkcVZ1ZnVzQjRwNmtPdHc5NmFLdHJqVzJoalUtaGUtVDBQcjlJZzNGS2RPYlhOaUlEUU1uVVdjM1U?oc=5)
 

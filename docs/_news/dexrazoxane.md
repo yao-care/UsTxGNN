@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (19)
+
+### [Person bedridden with kidney infection at Pulaski St, Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
+
+2026-12-25 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
+
+---
 
 ### [Can Bladder Infection Cause Erectile Dysfunction? - View pI6kpiLPI](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJDU2t6RTh5eThQLVpDYk5uMFhiM0VWMTdlYjczeDJQa1pVV2UtTEREQnU3SURxSEhyVlBjOGFRNUNzV3ZuaF8tLVgwak9QMDR6S2dmbXl5OEp2ZFdLSmhQYlllMkRTRDlKRDR0UUdSaXl6VEZIUVo2YkhmWjdiN1UzTDNtUnZFV3lEd3Npanl4VlkzWE5F?oc=5)
 
@@ -64,6 +74,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUx
 
 ---
 
+### [YCEE Announces Passing Of Elder Brother Following Kidney Infection, High Blood Pressure - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+---
+
 ### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">sclerosing cholangitis</span>
@@ -71,6 +91,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUx
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
+
+---
+
+### [Female with abdominal and back pain from kidney infection, Bridgeview IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmYtTW5WWkUyUkk0YU00U1UwN3JBNzJHZzFEN0d4UldTbk5xQTNRVl9QR1R3VHVsOUJqZEpYZEVKTEhXRFZzUEJWOXQzSEpHUUhyTFVhTC0tc0RjOTlHUEFGZDRCakMzOFlWNDFVMVlYcU1aeEw1UGpVcUIwbWw3dUNIR2YtSnJMSHRsUjRzRTlMa3ZjenpHZVRKNG1XTnU2VzhlS0Q3a1JLZUlodHBnVkdTTkw0TVF1NlYyaDN4VjdxaEdWNC1LWg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmYtTW5WWkUyUkk0YU00U1UwN3JBNzJHZzFEN0d4UldTbk5xQTNRVl9QR1R3VHVsOUJqZEpYZEVKTEhXRFZzUEJWOXQzSEpHUUhyTFVhTC0tc0RjOTlHUEFGZDRCakMzOFlWNDFVMVlYcU1aeEw1UGpVcUIwbWw3dUNIR2YtSnJMSHRsUjRzRTlMa3ZjenpHZVRKNG1XTnU2VzhlS0Q3a1JLZUlodHBnVkdTTkw0TVF1NlYyaDN4VjdxaEdWNC1LWg?oc=5)
 
 ---
 

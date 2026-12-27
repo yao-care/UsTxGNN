@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Ritonavir News
@@ -36,6 +36,26 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Increase in Hepatitis A cases in Tajikistan, especially in the Sughd region - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk5Nc25pQXBPQVNoX1FqTEpEVTBqX3ItMnE4U28xMjZRbHFhdGVPYTNfcUwxZm1Pb2RZU2JEcVNQUlhndFlCelRwcnoyNzlQSU1pbDRiN3FNZk44YnlQRmFDV0FqR2R1Rk5zUkhORXlQTUxNUXplWkZFUXZ3LUU1YnRjYXFKb0pUZUFzbmU2TXlNcW9KcjNGT2g1SWtTWVBmUjV1cU8xQnFvZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk5Nc25pQXBPQVNoX1FqTEpEVTBqX3ItMnE4U28xMjZRbHFhdGVPYTNfcUwxZm1Pb2RZU2JEcVNQUlhndFlCelRwcnoyNzlQSU1pbDRiN3FNZk44YnlQRmFDV0FqR2R1Rk5zUkhORXlQTUxNUXplWkZFUXZ3LUU1YnRjYXFKb0pUZUFzbmU2TXlNcW9KcjNGT2g1SWtTWVBmUjV1cU8xQnFvZw?oc=5)
+
+---
+
+### [Active Hepatitis E outbreaks in South Sudan - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
+
+---
 
 ### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
 
@@ -514,26 +534,6 @@ Source: [Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeX
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
-
----
-
-### [‘Mommy, I’m going to be okay’: 19-year-old Memphis woman, mother share journey of living with HIV on World AIDS Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxPeHZiczhVZkw4WU5ZT0x2a25mLWRNZThBWUF4dE9aVjlwRHRmOUxvYzFUTXRaRDBfNFBacGwxOFdRaGR3TmFRQ0RLdHZqRDNURkdLYzd0V2FZbUxJSW1aUy1mOTJpUXVMZ253RE9fTm0xbzhkYndENkJxcWtvaXFWb3dVMEhENWRBNHpnZHpjT0FaWWU5aXpjVzlzRGxPWlV0VWl6eDU4a3BIbGh0NFJBVG91ZGZXQUJtUE1fYlkxUm41QmhMVmdLWmNsdzlyZ1piRFFGNHkySnRZZ2JoaDJTaVJLRkloMzBsLU9XSzRCYi1pQ0M4UmNweFJhUGRWcTRfckRQdWNsYUZCS0k4RVBjREJwbW02RTJVUEdoUl9kRldEekJ3MVE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [localmemphis.com](https://news.google.com/rss/articles/CBMipgJBVV95cUxPeHZiczhVZkw4WU5ZT0x2a25mLWRNZThBWUF4dE9aVjlwRHRmOUxvYzFUTXRaRDBfNFBacGwxOFdRaGR3TmFRQ0RLdHZqRDNURkdLYzd0V2FZbUxJSW1aUy1mOTJpUXVMZ253RE9fTm0xbzhkYndENkJxcWtvaXFWb3dVMEhENWRBNHpnZHpjT0FaWWU5aXpjVzlzRGxPWlV0VWl6eDU4a3BIbGh0NFJBVG91ZGZXQUJtUE1fYlkxUm41QmhMVmdLWmNsdzlyZ1piRFFGNHkySnRZZ2JoaDJTaVJLRkloMzBsLU9XSzRCYi1pQ0M4UmNweFJhUGRWcTRfckRQdWNsYUZCS0k4RVBjREJwbW02RTJVUEdoUl9kRldEekJ3MVE?oc=5)
-
----
-
-### [Atlanta woman living with HIV encourages others to get tested for virus, fights misconceptions - CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3WktMNFowZ0tzTlM2ZklNR2lrODhIMFRIRzBHQWdINjJjTFVlN0l4SlVRVHFVN05fb0Q4SjFyQWwwRzRrR2dKby1qMmdlQnc1dF9sSW5SVXlRS2NUM2hhWWNxR3pfUkd3aVRYa0ZSenhZQkl4T0NhR1ZiU1lWa2lKSkJxcV9VVTdmU2d2M1h5WHdsX1c3Q2ZPNmhPR1BGZzhYeVo3empVNWhFZjBpaXh5ZV81X2ZMZXRZTG02UmJEckhPclVVbw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3WktMNFowZ0tzTlM2ZklNR2lrODhIMFRIRzBHQWdINjJjTFVlN0l4SlVRVHFVN05fb0Q4SjFyQWwwRzRrR2dKby1qMmdlQnc1dF9sSW5SVXlRS2NUM2hhWWNxR3pfUkd3aVRYa0ZSenhZQkl4T0NhR1ZiU1lWa2lKSkJxcV9VVTdmU2d2M1h5WHdsX1c3Q2ZPNmhPR1BGZzhYeVo3empVNWhFZjBpaXh5ZV81X2ZMZXRZTG02UmJEckhPclVVbw?oc=5)
 
 ---
 

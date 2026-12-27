@@ -3,9 +3,9 @@ layout: default
 title: "meningococcal disease (meningococcal infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about meningococcal disease (meningococcal infection). 10 articles, 3 related drugs."
+description: "Health news about meningococcal disease (meningococcal infection). 9 articles, 3 related drugs."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # meningococcal disease (meningococcal infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about meningococcal disease (meningococcal infection)?">
-<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
+<strong>meningococcal disease (meningococcal infection)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about â€œmeningococcal diseaseâ
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Proactive prevention and control of the risk of meningococcal disease spread.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
 
@@ -101,14 +101,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1Rl
 2026-11-28
 
 Source: [Newsradio WGAN |](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXJvaUQwOXc2VXZhNlJoZmR2QkZGZllHU1VoSXVfb2lrZzNyekZjaHVQU3Z3WXFzYTVobktfU3lzRHAwQjhfb3hSa3J4b1lRYTNlOEc4V2tPbGlBelMzMTV3Y2FiLTczZHloYThvR2R0MU1vTkJVZHlVcTluZFBYS3RqUGVNMi1mamZFdDJoem9iaW8xTWlYa1dvSkp0dw?oc=5)
-
----
-
-### [2 more infected with meningococcal disease in Washington County - Bangor Daily News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWnk5Tmlmc1BrSFI4SS01WThvTzh1VmczckFzUFNiMVA3bWZWNkF4dWdobk9xOVFmdWVMMS0zRWxpUVVSVWt2b0VIRmduQzlaWUpmenoxSXM3d3F4aFVOYUtiQi1qTlZ4eXJzd1hvWlhNdVZJZXFhRG8xX3JldkpHOXM4UDRtdDFtTmhHVWlMNW9PdFBDc01OMkJTWDU5MXhUalBhd0F3dDZuZDhhVl9FRVNWOWJtcVdSZnhsaVB1V2h6d0pZ?oc=5)
-
-2026-11-27
-
-Source: [Bangor Daily News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOWnk5Tmlmc1BrSFI4SS01WThvTzh1VmczckFzUFNiMVA3bWZWNkF4dWdobk9xOVFmdWVMMS0zRWxpUVVSVWt2b0VIRmduQzlaWUpmenoxSXM3d3F4aFVOYUtiQi1qTlZ4eXJzd1hvWlhNdVZJZXFhRG8xX3JldkpHOXM4UDRtdDFtTmhHVWlMNW9PdFBDc01OMkJTWDU5MXhUalBhd0F3dDZuZDhhVl9FRVNWOWJtcVdSZnhsaVB1V2h6d0pZ?oc=5)
 
 ---
 

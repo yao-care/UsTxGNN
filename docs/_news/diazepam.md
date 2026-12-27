@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [Man with schizophrenia transported for hallucinations and insomnia, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
+
+---
+
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
 
 ---
 

@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk - Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5)
+
+---
+
+### [Your brain may start slowing down decades before you expect it to](https://news.google.com/rss/articles/CBMiakFVX3lxTFBabE1wMU9zMkt6OGxOQjZ2aUV6OFFmQl9TYWJDdkJFNTYzZWJ3b01LV0hNVEt2NmRsSG1kTThzd3FlTnlCZDg2LUVuZEtEeW1nT243OC1VZUpqcVFlaVRjSEdmakM3Q04xMHc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cognitive decline</span>
+
+<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTFBabE1wMU9zMkt6OGxOQjZ2aUV6OFFmQl9TYWJDdkJFNTYzZWJ3b01LV0hNVEt2NmRsSG1kTThzd3FlTnlCZDg2LUVuZEtEeW1nT243OC1VZUpqcVFlaVRjSEdmakM3Q04xMHc?oc=5)
+
+---
+
 ### [This simple blood test can reveal a key risk factor for dementia - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
 
 2026-12-27 <span class="news-indication-tag">dementia</span>
@@ -519,26 +539,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3p
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
-
----
-
-### [Choosing and Accessing VMAT2 Inhibitors for Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
-
-<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
-
----
-
-### [Napping and Brain Health; Alzheimer's Blood Tests Rising; JAMA Expression of Concern - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
 
 ---
 

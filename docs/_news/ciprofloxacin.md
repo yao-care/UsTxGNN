@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ciprofloxacin?">
-<strong>Ciprofloxacin</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Ciprofloxacin</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ciprofloxacin with the lates
 <p><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (36)
 
 ### [Weekend Wrap-Up: Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples Five Days After CDC Closed the Oyster Outbreak. A Washington State Lab Found Listeria in a Bag of organicgirl Salad the Company’s Own Review Had Clear](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMk1xRldRczVERnBLck1NMC1tNHU3NE9IWU01UElOY25tdW5scDRxcUZRSHpVVlVpZy1qeUEwRXdPLVlNN0dlTkFlQTd1Z0JtQ3pTTFpxLWxYR0w2UU9BR1lTQkZMcHRQRldSLWdOOHRzOFZack9KVlgyRUc2MjZHdWRTbjFab3VETHVqUXV5YUZtUQ?oc=5)
 
@@ -153,6 +153,16 @@ Source: [Top Class Actions](https://news.google.com/rss/articles/CBMi0gFBVV95cUx
 
 ---
 
+### [Raw Flour, E. coli and Salmonella: The Outbreak Record, the Science, and What Bakers and Industry Can Do - Marler Blog](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblQwTEJRWDFTWWRpWlRTbGJ3N3dQM08wOFkyV1lXZUlpWVpvb1Nrd0llekQzQ05aanRBUTZBa3dmaURsSFFnZmFyMmYya1BRZmtDQURVdU9YUmFGbzNLeWlfVVFybERxRWY3SzhreEl1a0E5bzlvSUVvT1VlYi1TcF9mMVc5Vk1TamNMQXRsSlVfU1lMZFBOSlpDdHpPOFdvYzNJcGNTUTdlTWZmZDR1OWpJT1JNb29femw5OFEtUkNxT0RWNjhIc3l2Vk1DOENHR3ZF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Marler Blog](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblQwTEJRWDFTWWRpWlRTbGJ3N3dQM08wOFkyV1lXZUlpWVpvb1Nrd0llekQzQ05aanRBUTZBa3dmaURsSFFnZmFyMmYya1BRZmtDQURVdU9YUmFGbzNLeWlfVVFybERxRWY3SzhreEl1a0E5bzlvSUVvT1VlYi1TcF9mMVc5Vk1TamNMQXRsSlVfU1lMZFBOSlpDdHpPOFdvYzNJcGNTUTdlTWZmZDR1OWpJT1JNb29femw5OFEtUkNxT0RWNjhIc3l2Vk1DOENHR3ZF?oc=5)
+
+---
+
 ### [Nuwati Toxaway Tea Recall: Possible Salmonella](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoQXN0V3k0ajQyT2FGanU3QUVhQXVfbXhyYXFnNlREc1lxVlRpR1ZGODlXUkFVRmNKWkVERkUtX0tuMG9YZTBvVkROeHV6M0VHVG8yeVYzOEhKc1FQdVpjb1NjdkpWXy1PODYxSm1lSDAwUlV6?oc=5)
 
 2026-12-22 <span class="news-indication-tag">salmonella</span>
@@ -250,6 +260,16 @@ Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1e
 <span class="news-basis">Link: “salmonellosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5)
+
+---
+
+### [CDC Closes Raw Oyster Salmonella Outbreak at 39 Cases in 17 States - Contagion Live](https://news.google.com/rss/articles/CBMiowFBVV95cUxORFFsVWJDckF2VU1MRV9NSW1HVTJwOTZsem9fbjRhRzJsNGNxZktEZWVuN052dFNOcC00YmlXNHZ6dkF4Y1M5RTI1QlNKZThFclNyYlpVM3drZ0c5OG9VWXc2ZWktMFVZOUJ3M1J1c0JLTlFzekdYaXFFU3Q0RXFsMkZLdWI5WGFNeFF3Mml6SGFRU3lLalM4aFA5ZTItamsyZUk4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMiowFBVV95cUxORFFsVWJDckF2VU1MRV9NSW1HVTJwOTZsem9fbjRhRzJsNGNxZktEZWVuN052dFNOcC00YmlXNHZ6dkF4Y1M5RTI1QlNKZThFclNyYlpVM3drZ0c5OG9VWXc2ZWktMFVZOUJ3M1J1c0JLTlFzekdYaXFFU3Q0RXFsMkZLdWI5WGFNeFF3Mml6SGFRU3lLalM4aFA5ZTItamsyZUk4?oc=5)
 
 ---
 

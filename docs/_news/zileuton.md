@@ -41,6 +41,106 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 
 ## Related News (50)
 
+### [Climbing Stairs Daily Can Reduce Heart Disease Death Risk by 39% - Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTZYUG1aSm1QT3NwdmpDY3YyLVpkR21qRHptaDJJSDRfUWhkeVZnTXJ3NFlXOXhhWnhTaHV4OGh4a1E0MHJtWFpwa2M5S19MQ0pGQmlQN0lZc09OX2d2VkotQ2xpbnRQTGplX0I0bXhuWWViRGlKSE5VYy1UTTVHbFoyYnlFS2oxYWhrbEpZSGRQZ3RMQTloQTdoQUlCQ3MyVVRnb3pvQm9zdENNX3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTZYUG1aSm1QT3NwdmpDY3YyLVpkR21qRHptaDJJSDRfUWhkeVZnTXJ3NFlXOXhhWnhTaHV4OGh4a1E0MHJtWFpwa2M5S19MQ0pGQmlQN0lZc09OX2d2VkotQ2xpbnRQTGplX0I0bXhuWWViRGlKSE5VYy1UTTVHbFoyYnlFS2oxYWhrbEpZSGRQZ3RMQTloQTdoQUlCQ3MyVVRnb3pvQm9zdENNX3c?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Fox News](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5)
+
+---
+
+### [Cardiologist Calls For Greater Focus On Preventing Heart Disease - Starcom Network](https://news.google.com/rss/articles/CBMirAFBVV95cUxNMHhFRExlNXNYUTFiVHdxbjc3TXlzQ25fZlpjTzlRRjVfeC1nY01GT0JCSmRzblFXWE9WV0ZBbGVLWWlwdlcwdzVzdjdnbEhaYy1iTU9iTmtVbV9rN1E3R2ZxaE9XN1hObkNhU3lFTlZ0dVFqeERCeGFadVZSdkMyamw4dG0yczhYRUhBcTFKNUR3WmhwdUVrT0dvSTJrUzFDZ1pOQUUwUVNVek1v?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Starcom Network](https://news.google.com/rss/articles/CBMirAFBVV95cUxNMHhFRExlNXNYUTFiVHdxbjc3TXlzQ25fZlpjTzlRRjVfeC1nY01GT0JCSmRzblFXWE9WV0ZBbGVLWWlwdlcwdzVzdjdnbEhaYy1iTU9iTmtVbV9rN1E3R2ZxaE9XN1hObkNhU3lFTlZ0dVFqeERCeGFadVZSdkMyamw4dG0yczhYRUhBcTFKNUR3WmhwdUVrT0dvSTJrUzFDZ1pOQUUwUVNVek1v?oc=5)
+
+---
+
+### [US Life Expectancy Hits New High As Deaths From Overdoses And Heart Disease Fall - Health and Me](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNalNNVkVXT2h1WEV2N0RIb0lpMlA3VDdCRVlZdWk5Z0lzc1BUSHUxU2M3dlE3alZRZXRiRkU4YkhqcFpIUWd4amY2TkJCUDQ3NTNrOFJVZDh3azdoVmFGclVDUWRDMERZLUxucUR3ODAzUHViWWJ2am9DMERPcFlzdk0tRGZHejJQd2J2WkJqWjJobHhkaF9JbEJDRHRMeWRzX05lR3FZdWlwellOLVVLZmh3MTlnenJvV09RbFZDNmgtc0EzWkJsbGhzQW9DYk5jSHJsMw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNalNNVkVXT2h1WEV2N0RIb0lpMlA3VDdCRVlZdWk5Z0lzc1BUSHUxU2M3dlE3alZRZXRiRkU4YkhqcFpIUWd4amY2TkJCUDQ3NTNrOFJVZDh3azdoVmFGclVDUWRDMERZLUxucUR3ODAzUHViWWJ2am9DMERPcFlzdk0tRGZHejJQd2J2WkJqWjJobHhkaF9JbEJDRHRMeWRzX05lR3FZdWlwellOLVVLZmh3MTlnenJvV09RbFZDNmgtc0EzWkJsbGhzQW9DYk5jSHJsMw?oc=5)
+
+---
+
+### [Little-known leg condition could be hidden sign of heart disease - Daily Express](https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2o5WW1wZkRMV05BSDItQW56SEFOQ1BjTWgyZktyQ2I1dENtSGJGTHRDYkRLc3BsNlg1dlpFQW5OUFlYZmtIR3NmMk1yOU1nUjAwX1VSbEdGSWpIVm16cm9yWkk1UENXV182QmF2T1hKWVBjQWg3bkVuYWM2dDdqQVlMdm84TUxSU1HSAY8BQVVfeXFMTWZCLTVaQWVXTlo4X0FzM3F6TGlnay02RFdWQ1hWc2xzMjEyUDk2T3NFMGsxejVQcVRfbGc3WHFWRkdCbGdsTFI5QVplbEdadmlCMENHaTBiTWdEdm1jNElIWll2QjBTa0t4c0pIMDl1eXVfUXp5U3gwc0VaQVBFakdvdFdTN0tJWk11TDFMaWM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2o5WW1wZkRMV05BSDItQW56SEFOQ1BjTWgyZktyQ2I1dENtSGJGTHRDYkRLc3BsNlg1dlpFQW5OUFlYZmtIR3NmMk1yOU1nUjAwX1VSbEdGSWpIVm16cm9yWkk1UENXV182QmF2T1hKWVBjQWg3bkVuYWM2dDdqQVlMdm84TUxSU1HSAY8BQVVfeXFMTWZCLTVaQWVXTlo4X0FzM3F6TGlnay02RFdWQ1hWc2xzMjEyUDk2T3NFMGsxejVQcVRfbGc3WHFWRkdCbGdsTFI5QVplbEdadmlCMENHaTBiTWdEdm1jNElIWll2QjBTa0t4c0pIMDl1eXVfUXp5U3gwc0VaQVBFakdvdFdTN0tJWk11TDFMaWM?oc=5)
+
+---
+
+### [Surgeons withdraw support for heart disease advice](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEloTzAxSGplLVc5bGpMVW96Q0FTWURnVkN1TmxXeUZEa3hxQ2paSmNiUDRvSXNSYW9RV3g1NXZPWlBoc2Rrd1hNclNaT1JRWkpld1JXTGMxQ3o3VS02c0k1R3g2S3VuNGE1QWVpZFd2UWxhdFJrTE13NXprbFJibGE1OU5mRlNKc0tZb0I5R3JNR3EtbHhsOHVHczY?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEloTzAxSGplLVc5bGpMVW96Q0FTWURnVkN1TmxXeUZEa3hxQ2paSmNiUDRvSXNSYW9RV3g1NXZPWlBoc2Rrd1hNclNaT1JRWkpld1JXTGMxQ3o3VS02c0k1R3g2S3VuNGE1QWVpZFd2UWxhdFJrTE13NXprbFJibGE1OU5mRlNKc0tZb0I5R3JNR3EtbHhsOHVHczY?oc=5)
+
+---
+
+### [CHOP and Penn opened new research institutes with major gifts in 2026, from brain cancer to heart disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Inquirer.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
+
+---
+
+### [New heart disease guidelines change how doctors calculate risk – and how you can lower it](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZzd0c1EwR1MwRFI0ZVZTa2tZRmJmenNWNjlOX05rMUlTOEZKVzlXVTRxYTZWbERHS2QtYi1EUV9GQ2JfYm93QWR6WkotYnA1NXJ2T3JIUDJFRENDakZldGpLcDUxR1EtenpDc2ozUTduLWMwZ3JULVhwS0ZWNzA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [PhillyVoice](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZzd0c1EwR1MwRFI0ZVZTa2tZRmJmenNWNjlOX05rMUlTOEZKVzlXVTRxYTZWbERHS2QtYi1EUV9GQ2JfYm93QWR6WkotYnA1NXJ2T3JIUDJFRENDakZldGpLcDUxR1EtenpDc2ozUTduLWMwZ3JULVhwS0ZWNzA?oc=5)
+
+---
+
+### [Heart Disease Risk Can Now Be Calculated From Age 30, Not 40: What New US Guidelines Recommend - Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeThpSVhsWGdRVHNkX1pER3hfRldocXE0YjRUamJwWkxiUEhhblVJWlZyTHBrVzR2QlBpUUtvd1VPeWZYVExKczZfVkRuRkRHRW5IbnFyX1NWSXVhak9fYlBhRmlaWGxsVmd1a3J6VzJld0FONFFmSlcxU0NRczZ5S0tBT01Cc09pWHg5LXZCUVBLaHBVWkdkS3JRdDhKcWpYRFZDclNrTWkwVGtUTVAzZW16ZGpsZDFJUnluOEpTMG4zeWVkdnYtNENhdGZXQmk4Qnc1cWUzOHJ2N2E1ZFAwRGc5empLTUZvcmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeThpSVhsWGdRVHNkX1pER3hfRldocXE0YjRUamJwWkxiUEhhblVJWlZyTHBrVzR2QlBpUUtvd1VPeWZYVExKczZfVkRuRkRHRW5IbnFyX1NWSXVhak9fYlBhRmlaWGxsVmd1a3J6VzJld0FONFFmSlcxU0NRczZ5S0tBT01Cc09pWHg5LXZCUVBLaHBVWkdkS3JRdDhKcWpYRFZDclNrTWkwVGtUTVAzZW16ZGpsZDFJUnluOEpTMG4zeWVkdnYtNENhdGZXQmk4Qnc1cWUzOHJ2N2E1ZFAwRGc5empLTUZvcmc?oc=5)
+
+---
+
+### [Sleeping Too Much Linked to Higher Death Risk in People With Heart Disease](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXVJWUItRnNESUoxQVhvaTFfQk1jUDEta3N2OU1YNmFvQU1FaXhqTkI4OFY4NTRIaXRoR2xKOFhfMVhWTUp2TlFzWFd1Y3dWNVMxT1dIY3pHdnZRRk1ESERPM1BQQWZzTWQ3RzhoV2dFZm1rZzExS29KQ3hoQWlGcVdaUFNXdWJJSWg0LVFFN25SNXh6Z3lVY1RSYWFsRHdSSkVVcVBGZ0lrbExONUI3ZUtzX0loZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXVJWUItRnNESUoxQVhvaTFfQk1jUDEta3N2OU1YNmFvQU1FaXhqTkI4OFY4NTRIaXRoR2xKOFhfMVhWTUp2TlFzWFd1Y3dWNVMxT1dIY3pHdnZRRk1ESERPM1BQQWZzTWQ3RzhoV2dFZm1rZzExS29KQ3hoQWlGcVdaUFNXdWJJSWg0LVFFN25SNXh6Z3lVY1RSYWFsRHdSSkVVcVBGZ0lrbExONUI3ZUtzX0loZw?oc=5)
+
+---
+
 ### [Life expectancy in the US hits record high, new data shows](https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZaeEdkZTlSQjdtaXRmTVhhM04tOWJ0RUozRFdQLTd5WXNmQjcyMFF3Q0NFcEV3NG5iQlhmRUVtUWRtVjZoZUJ0bnV6WWdJQzdOWk5LbGJLOXB5d2ZDaVJYc2ZNeTJuQmg1dnlVMWxQQjY4NlFTazktdkxXRk43Z3VhY2hFZC1QSGQxMw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">heart disease</span>
@@ -48,6 +148,26 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZaeEdkZTlSQjdtaXRmTVhhM04tOWJ0RUozRFdQLTd5WXNmQjcyMFF3Q0NFcEV3NG5iQlhmRUVtUWRtVjZoZUJ0bnV6WWdJQzdOWk5LbGJLOXB5d2ZDaVJYc2ZNeTJuQmg1dnlVMWxQQjY4NlFTazktdkxXRk43Z3VhY2hFZC1QSGQxMw?oc=5)
+
+---
+
+### ['My fitness tracker detected serious heart condition that even doctors didn't notice'](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjN2SE03TlpPUmhZNnVhZTd6NjVqRldoRmVTeU1UTkFoSjlYSWhPQ0FURTFDOWVJbXVTeE9qSHBMb19LNW56UU9xa2ZZY1E5eThSRldoa2tPUGRyZUcyLXA3Rl8xcXlZOENGdzJBY1RtRDNIdHptMTZRR0hkSEk5N3FBUTlBVEdJU0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart condition</span>
+
+<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjN2SE03TlpPUmhZNnVhZTd6NjVqRldoRmVTeU1UTkFoSjlYSWhPQ0FURTFDOWVJbXVTeE9qSHBMb19LNW56UU9xa2ZZY1E5eThSRldoa2tPUGRyZUcyLXA3Rl8xcXlZOENGdzJBY1RtRDNIdHptMTZRR0hkSEk5N3FBUTlBVEdJU0E?oc=5) · [The Mirror](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2tkMkozVmY5MUNpa2VTOTYtZE5oS0RCck8tbGpaT0pRWmV3YzRTS3VCNThyaWdocXIxUHkwMnBnRjFTSUJKR3JuYWxuOGlKcTlhZFIwYXNrN0tVQ1oyb05yd0NFYlAwSkczVmRuMFRWbFpLSmQybzVXUzhHbE1OU2o5NGZYQmJNQXfSAY8BQVVfeXFMUEFEMzZ5ZVlld0RfbnVBcExhLWN2cGFVX2tMV0ZpWHVnUzUtc0x3cWJCYkZMY1NiSzBxT2tsR2twTDJQZlN5ZmxObE9VNHpHVmtMV01OUE4wUllYbHM2UWNxVXpXYlg5NFJFVkxid2VXRm5BOEZVSEdLMEJvcDdhZnNVS1lIYXhNMmhrWHdYQU0?oc=5)
+
+---
+
+### [Doctor names little-known leg condition that could be hidden sign of heart disease - Irish Mirror](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0ZXcEU1bEdWb2l6LUNURnN1bXlwcHVMMG1Kb0pZR2Jqa2FFbm50eVQxNDh4TEJGMi1FR0tuWWExak0wcG1RVUR0aElBWnBKZWJncEhSVE8tM3JXaGNGb2o5NG9pb3JtbnhIRnlNUkpDT0JHNVY0ajV5NndpbUpwRUdMczgxM2tiVHpwX25LQXI3eElhcTNJSVY3bWkxTGvSAaQBQVVfeXFMUHRqY2QyOGNaSmRhV3F6OVB2U0FmOWJZbGdrck0xQjBVTF9aSjE0RXF5TjV3bThjV1U0cDRNMHVWMy1ZVVdhOVVSV01UbktrWkhjNVdvRkQ5ZTJFRnI5NXhmZURmbzVQNTByZTBWNFZGNWFrVEZoWDJndTM1MTRJRnhaRUxQOGIyS1BHaEJ2S1BVRUMxaDFhRG41ajRYTE0xMXZpWDk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0ZXcEU1bEdWb2l6LUNURnN1bXlwcHVMMG1Kb0pZR2Jqa2FFbm50eVQxNDh4TEJGMi1FR0tuWWExak0wcG1RVUR0aElBWnBKZWJncEhSVE8tM3JXaGNGb2o5NG9pb3JtbnhIRnlNUkpDT0JHNVY0ajV5NndpbUpwRUdMczgxM2tiVHpwX25LQXI3eElhcTNJSVY3bWkxTGvSAaQBQVVfeXFMUHRqY2QyOGNaSmRhV3F6OVB2U0FmOWJZbGdrck0xQjBVTF9aSjE0RXF5TjV3bThjV1U0cDRNMHVWMy1ZVVdhOVVSV01UbktrWkhjNVdvRkQ5ZTJFRnI5NXhmZURmbzVQNTByZTBWNFZGNWFrVEZoWDJndTM1MTRJRnhaRUxQOGIyS1BHaEJ2S1BVRUMxaDFhRG41ajRYTE0xMXZpWDk?oc=5)
 
 ---
 
@@ -98,16 +218,6 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNU1f
 <span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1A5S2dqN1pGbXBab1NaakRBdlN2TkJxWTk0MnBkb1d2N2xWeUZFbzRXeUhMU3RMVmt5V1Z1R3Ftck41c1MxYk5MbDdKcVloNHZ0TnJ5LTBOTnJLeUdWenpndWhid2U1Q0xZaXdHX1pldW5XQ1N2dmd2VGlMTFJ6TG8yMC1FaU1kblkxc1Q5YmloQnFkczE3YkFTQ3pUMjlXaEw0djlUaVF3OW9iRmtJ?oc=5)
-
----
-
-### [Are we starting statins too late? A study of nearly 20,000 young adults offers clues - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGaEhNalc4bnNzNk54ZEQwdm9zTkNVTmUwbVhVTF9CMVFxZ1FGR1gxQzV2bFdfcklZRHZqY0FJM1dyRmlydHh6RE94U3VwZGxoWFFjak9zT0xBOVlleHlPY2wxclRnWjdLaFhwVTZ4WQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGaEhNalc4bnNzNk54ZEQwdm9zTkNVTmUwbVhVTF9CMVFxZ1FGR1gxQzV2bFdfcklZRHZqY0FJM1dyRmlydHh6RE94U3VwZGxoWFFjak9zT0xBOVlleHlPY2wxclRnWjdLaFhwVTZ4WQ?oc=5)
 
 ---
 
@@ -428,116 +538,6 @@ Source: [USA Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQjNqSHB
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [GreaterGood](https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3otSk5KdUdUNVFSZ2FVS3diTU9zTkQyWlNDOXY0WVRZN3VMSER1NDZtNDVfRVE3UFZKampRanhYZEVDc3JmOWY1TTgwMDZPOUNfMVRmNWZITU9qUUNBU1ViYWUzMzBLdlI1d2cyS0lJWmRnYkZBTkJGbUZ2YXp2NGRwZ1E3djRzR0k5dzVzWUR2aF9Qb09LWTBuTnI3ck5Rc0JOWg?oc=5)
-
----
-
-### [Daniel Naroditsky Cause of Death Explained — The Hidden Heart Condition Behind the Chess Grandmaster’s Sudden Death at 29 - The Union Star](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcWZocDg5emNCWGd4RmhKdU5UYzB1UWZJSUJyYzNFTGFHQlNIRGhEQlRORWE5SnAtSFlCU28xTmJkT3pJTm0tQ1QwcGdhNmpQeWVKSS00QUdmdV83TlZfQVhZS3RlMUJD?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart condition</span>
-
-<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
-
-Source: [The Union Star](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcWZocDg5emNCWGd4RmhKdU5UYzB1UWZJSUJyYzNFTGFHQlNIRGhEQlRORWE5SnAtSFlCU28xTmJkT3pJTm0tQ1QwcGdhNmpQeWVKSS00QUdmdV83TlZfQVhZS3RlMUJD?oc=5)
-
----
-
-### [Boy’s Heart Condition Allegedly Overlooked by Doctor Days Before Fatal Arrest, Inquest Hears - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaUVJVWG0wYWdURTZQRjk0bnRhZnRsYzRHbk9ua3pXNkhkUlVsUTNDeWlJcTA0c2lyeTBwck5jVGhJOFBGb24wZmRMTFIyQ0F1ckxj?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart condition</span>
-
-<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
-
-Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaUVJVWG0wYWdURTZQRjk0bnRhZnRsYzRHbk9ua3pXNkhkUlVsUTNDeWlJcTA0c2lyeTBwck5jVGhJOFBGb24wZmRMTFIyQ0F1ckxj?oc=5)
-
----
-
-### [Erectile Dysfunction May Signal Increased Risk of Heart Disease - NBC Palm Springs](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa1hJempkNkl5S2RXZjhpdXY5Yzl4RTlUT0VEdVJGdDljZjgxSEhkUUFqVElPTG4wSnBTYzV0d3FVdG5oZndiMFQ1cFRuVzJOTHMxb3dmbmc3SUlSd25qY0ZRVTNoTDNaN1NyeEgxVUQzSTAySC1VTDR4TjBlcVNxV0pGOURRbnM5SHdOb0ZvNGdpNU1fbVdCUmdpSXhLVTdJWnBkWGFtTTE4M2pUendDRnREbXgwLVA3MTZ3a1A0V2Y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [NBC Palm Springs](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa1hJempkNkl5S2RXZjhpdXY5Yzl4RTlUT0VEdVJGdDljZjgxSEhkUUFqVElPTG4wSnBTYzV0d3FVdG5oZndiMFQ1cFRuVzJOTHMxb3dmbmc3SUlSd25qY0ZRVTNoTDNaN1NyeEgxVUQzSTAySC1VTDR4TjBlcVNxV0pGOURRbnM5SHdOb0ZvNGdpNU1fbVdCUmdpSXhLVTdJWnBkWGFtTTE4M2pUendDRnREbXgwLVA3MTZ3a1A0V2Y?oc=5)
-
----
-
-### [Erectile Dysfunction Can Be Early Warning of Future Heart Problems, Experts Warn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVF4c3JSdzBCTGI4b2otV0pCMUFLd016ZG1qMnAxZDljelZuQncxVEI4TGMyeDdjUy1LOVpBRTh0aXNZdGM5cnZFQXlmcTBIbkZhamczR20zMlVoZW9LczVxUVBralNzZUh4U1V4UE5pU2RiWTBkQmpSRlpFYlNpQ1ZIN1RJMF9td2NBLXNyYVVxZ2c3dHViWk5RMlRDVzBYR29JRG1CTXNUdnUyMmNj?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Gizmodo](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVF4c3JSdzBCTGI4b2otV0pCMUFLd016ZG1qMnAxZDljelZuQncxVEI4TGMyeDdjUy1LOVpBRTh0aXNZdGM5cnZFQXlmcTBIbkZhamczR20zMlVoZW9LczVxUVBralNzZUh4U1V4UE5pU2RiWTBkQmpSRlpFYlNpQ1ZIN1RJMF9td2NBLXNyYVVxZ2c3dHViWk5RMlRDVzBYR29JRG1CTXNUdnUyMmNj?oc=5)
-
----
-
-### [No chest pain, no warning: The silent heart condition that can cause a stroke](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qb1hTaU1IeUZuN2EzRXNrR21jWHJfWmdFaDI0ZXpfMzVIQUlwWEg5eURfTFBHM2xXX3FiOEVQOEJiQ3dQNm5RX2NWdEctLWxlcHNjaThiMldMNGFFV3NROXNTbXQ3VG1oTnc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
-
-Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qb1hTaU1IeUZuN2EzRXNrR21jWHJfWmdFaDI0ZXpfMzVIQUlwWEg5eURfTFBHM2xXX3FiOEVQOEJiQ3dQNm5RX2NWdEctLWxlcHNjaThiMldMNGFFV3NROXNTbXQ3VG1oTnc?oc=5)
-
----
-
-### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cognitive decline</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
-
----
-
-### [Should Your Mammogram Be Used to Help Detect Heart Disease? - Breast Cancer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFQ4ekdZTzVOY2FxdXA5UkhNYTBLZjVNd1hvTzd5SkxTVHM4a1h4V1N2SWJaQUVWYWNtemZOQURpc0FKeUdnb1dibVgzdDhxRHJkTml0aGVlTkRYZ1BnR2NSd0FiOVQxOG80REFWS2R0LWF2UUowcmJHRkJBdzMtUWUwcw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFQ4ekdZTzVOY2FxdXA5UkhNYTBLZjVNd1hvTzd5SkxTVHM4a1h4V1N2SWJaQUVWYWNtemZOQURpc0FKeUdnb1dibVgzdDhxRHJkTml0aGVlTkRYZ1BnR2NSd0FiOVQxOG80REFWS2R0LWF2UUowcmJHRkJBdzMtUWUwcw?oc=5)
-
----
-
-### [Director sues Eisai, alleges firing over heart condition travel request - Human Resources Director](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2x0aTJaZHU1emxXWjU0ald6UlpHNno5dVZEdlBhWWZFQUFCZ0l6NkEwdFFpQUc3bnZZT2ItTVZsQzh5Mi1kSWFadUNsODhSZWdEeC14NDZQLWc1LXZHWVJuMlc1N0RPWlhpYXJ4N2R0bXN4UkVXRlJPNWNQUkhOakt4eVBpSXdBV3pjZVFWTmM0QkQwUGo5NThkOE9kYzhOR0d1RGpqMXhpRHA4X1BzM2xhY0l6VUYwWEF0WlktV2tDRlMyTFZ2dnhkZ1JqQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart condition</span>
-
-<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
-
-Source: [Human Resources Director](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2x0aTJaZHU1emxXWjU0ald6UlpHNno5dVZEdlBhWWZFQUFCZ0l6NkEwdFFpQUc3bnZZT2ItTVZsQzh5Mi1kSWFadUNsODhSZWdEeC14NDZQLWc1LXZHWVJuMlc1N0RPWlhpYXJ4N2R0bXN4UkVXRlJPNWNQUkhOakt4eVBpSXdBV3pjZVFWTmM0QkQwUGo5NThkOE9kYzhOR0d1RGpqMXhpRHA4X1BzM2xhY0l6VUYwWEF0WlktV2tDRlMyTFZ2dnhkZ1JqQQ?oc=5)
-
----
-
-### [MRI Study Finds Shared Brain Synchrony in Heart Disease With Depression](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1dsUm5uQnQ3Y2dReThscDVZSXFsU1A2RzF3TWRONzJjc3dibkFVa3U4NnUxNU9DYjdTVmdtcUZmNml4aHIyZ3VPeC1rWjRNc1c1c3dtWWp0c1cwUlgyQnIzN0VkU19xVk81UkNDNG95Q0VYRHl6NHAxTmdZSUVMQWNDRzJvVndHejNmSFNZT05DaG1yWmlOaHpnWFo?oc=5)
-
----
-
-### [Wellness Wednesday: Vitamin B1 deficiency; cholesterol, brain health; heart disease](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdkFKY3BLY0duZy11LVl1Zk03WFZtZHZZelRUY25sdFZzc1R0TUNCZ1M4aXV6Z01ZV2dwT1BNYlUyT3AxWmtRSzJaR0RGd2lIejctS19kVldNR2JRclg3b0xTTkZ1X1BKaFRvLWFabjNrN0cxSkRUNlR2Z1NnVXF3dnJGSV96M3BJd092R3RNWGM3Vkd2Z3JwWThpMWluaDBiLU1QWUFWVDYxTjBoOFplMHptdloxTF9ob1pMaGdHN0prSmtZNzJGMlJQMXZGTFhoVXkyMGw4MjNBMGZYSTRzbHFKM05FOGtRRzN4Z3N5QkNSQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [wwltv.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdkFKY3BLY0duZy11LVl1Zk03WFZtZHZZelRUY25sdFZzc1R0TUNCZ1M4aXV6Z01ZV2dwT1BNYlUyT3AxWmtRSzJaR0RGd2lIejctS19kVldNR2JRclg3b0xTTkZ1X1BKaFRvLWFabjNrN0cxSkRUNlR2Z1NnVXF3dnJGSV96M3BJd092R3RNWGM3Vkd2Z3JwWThpMWluaDBiLU1QWUFWVDYxTjBoOFplMHptdloxTF9ob1pMaGdHN0prSmtZNzJGMlJQMXZGTFhoVXkyMGw4MjNBMGZYSTRzbHFKM05FOGtRRzN4Z3N5QkNSQQ?oc=5)
-
----
-
-### [A Simple Ultrasound Could Detect Heart Disease Early](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0JVOGp3RHZzV0t0TEJnbE0xYi1fTEg2WXlYMUdSeUFIejFsWkFMU2F6dzJyUE9qenJXV2k1a0xKQ0ltaUtnWkFVZjgwWTNDbWNqTnF2QXBFRUcxS0FpTlhObGJWRzVfTHNrUF9MclBvaTFtRlN5UktOQ1BwNkxWQUlESHVPYU5aeHRTVWkyZi1mNXJVdG5hSS1ZQ0t5d2RRN045NWN4LWl2NE5BdEFNTGp3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0JVOGp3RHZzV0t0TEJnbE0xYi1fTEg2WXlYMUdSeUFIejFsWkFMU2F6dzJyUE9qenJXV2k1a0xKQ0ltaUtnWkFVZjgwWTNDbWNqTnF2QXBFRUcxS0FpTlhObGJWRzVfTHNrUF9MclBvaTFtRlN5UktOQ1BwNkxWQUlESHVPYU5aeHRTVWkyZi1mNXJVdG5hSS1ZQ0t5d2RRN045NWN4LWl2NE5BdEFNTGp3?oc=5)
 
 ---
 

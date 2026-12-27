@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 45 articles, 2 related drugs."
+description: "Health news about heart failure. 48 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (45)
+## Related News (48)
+
+### [Mubarak Hospital’s Heart Failure Unit wins 2026 Safety Star Award - Kuwait Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXZLUXVLNXFzV1JDT1JqTlJ1MXNhMkxtN3Q4Z1NFZTdMRUJGakFHUUxHczJsc1Q3ckhLTnQ5czhzRktzZUw3WUZqcGJjQU9JVlhTaVRrMG1XTS1rb2F3ZDZ1Vkl4Q2JhLUtteXE2OU15ZFo1UDlBUWxUalRvSUJXbHhPUnJ1aXUzV0l5TDBVYW5DVDBkQUVLMEdleF9SVGE4dTZ4cFlRbVF2YmdZcDVtUks0Zl8yZGtGcmFQSnBn0gHCAUFVX3lxTE9IU2FETXNLQjJ1cklxTXFnXzdPZ054X2RLZkQyTkFLb3NndUxidnN4YVdleDNrLWZPV1VJWHZKdTM1U2Nfc2g0aUNyZDhRcUU4RDNtU1VWdF9BSjM2blJtd1IxejA1OVVPdlhhTFlFQVBrQWprd2VEc29fZHNNZ0VLZ2dUQThITTJzYXZmZ0tCejBLVGhKM2VxTlZOckdCcnF4RnhzdkZhYzY3UGNiblo2RlFkNV9XM3VrbTR3T25OZ2VB?oc=5)
+
+2026-12-27
+
+Source: [Kuwait Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXZLUXVLNXFzV1JDT1JqTlJ1MXNhMkxtN3Q4Z1NFZTdMRUJGakFHUUxHczJsc1Q3ckhLTnQ5czhzRktzZUw3WUZqcGJjQU9JVlhTaVRrMG1XTS1rb2F3ZDZ1Vkl4Q2JhLUtteXE2OU15ZFo1UDlBUWxUalRvSUJXbHhPUnJ1aXUzV0l5TDBVYW5DVDBkQUVLMEdleF9SVGE4dTZ4cFlRbVF2YmdZcDVtUks0Zl8yZGtGcmFQSnBn0gHCAUFVX3lxTE9IU2FETXNLQjJ1cklxTXFnXzdPZ054X2RLZkQyTkFLb3NndUxidnN4YVdleDNrLWZPV1VJWHZKdTM1U2Nfc2g0aUNyZDhRcUU4RDNtU1VWdF9BSjM2blJtd1IxejA1OVVPdlhhTFlFQVBrQWprd2VEc29fZHNNZ0VLZ2dUQThITTJzYXZmZ0tCejBLVGhKM2VxTlZOckdCcnF4RnhzdkZhYzY3UGNiblo2RlFkNV9XM3VrbTR3T25OZ2VB?oc=5)
+
+---
+
+### [Heart Failure Device Therapies Show Mixed Evidence Across Patient Groups](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
+
+---
+
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
 
 ### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Enalaprilat. 1 predicted indications."
 permalink: /news/enalaprilat/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Enalaprilat News
@@ -34,6 +34,36 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 </div>
 
 ## Related News (50)
+
+### [Mubarak Hospital’s Heart Failure Unit wins 2026 Safety Star Award - Kuwait Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXZLUXVLNXFzV1JDT1JqTlJ1MXNhMkxtN3Q4Z1NFZTdMRUJGakFHUUxHczJsc1Q3ckhLTnQ5czhzRktzZUw3WUZqcGJjQU9JVlhTaVRrMG1XTS1rb2F3ZDZ1Vkl4Q2JhLUtteXE2OU15ZFo1UDlBUWxUalRvSUJXbHhPUnJ1aXUzV0l5TDBVYW5DVDBkQUVLMEdleF9SVGE4dTZ4cFlRbVF2YmdZcDVtUks0Zl8yZGtGcmFQSnBn0gHCAUFVX3lxTE9IU2FETXNLQjJ1cklxTXFnXzdPZ054X2RLZkQyTkFLb3NndUxidnN4YVdleDNrLWZPV1VJWHZKdTM1U2Nfc2g0aUNyZDhRcUU4RDNtU1VWdF9BSjM2blJtd1IxejA1OVVPdlhhTFlFQVBrQWprd2VEc29fZHNNZ0VLZ2dUQThITTJzYXZmZ0tCejBLVGhKM2VxTlZOckdCcnF4RnhzdkZhYzY3UGNiblo2RlFkNV9XM3VrbTR3T25OZ2VB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Kuwait Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXZLUXVLNXFzV1JDT1JqTlJ1MXNhMkxtN3Q4Z1NFZTdMRUJGakFHUUxHczJsc1Q3ckhLTnQ5czhzRktzZUw3WUZqcGJjQU9JVlhTaVRrMG1XTS1rb2F3ZDZ1Vkl4Q2JhLUtteXE2OU15ZFo1UDlBUWxUalRvSUJXbHhPUnJ1aXUzV0l5TDBVYW5DVDBkQUVLMEdleF9SVGE4dTZ4cFlRbVF2YmdZcDVtUks0Zl8yZGtGcmFQSnBn0gHCAUFVX3lxTE9IU2FETXNLQjJ1cklxTXFnXzdPZ054X2RLZkQyTkFLb3NndUxidnN4YVdleDNrLWZPV1VJWHZKdTM1U2Nfc2g0aUNyZDhRcUU4RDNtU1VWdF9BSjM2blJtd1IxejA1OVVPdlhhTFlFQVBrQWprd2VEc29fZHNNZ0VLZ2dUQThITTJzYXZmZ0tCejBLVGhKM2VxTlZOckdCcnF4RnhzdkZhYzY3UGNiblo2RlFkNV9XM3VrbTR3T25OZ2VB?oc=5)
+
+---
+
+### [Heart Failure Device Therapies Show Mixed Evidence Across Patient Groups](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPaHM4cnI3QmVnQlZ1RDRqc1IyMTgzNHh5R3FIdXBUcVctMGxVemViNWFLMlRWV1I1c0t6R0ZILXpBaWk2eVBVUVBfOVVBRU9yQjFjbWl0U2pCVWJtRWdidEs3U3RqREpGSUJPQ3ZYSG9KMS1DTVdHQ0ZienZLTUpseVBiWE9zWjNTdHp0OXNZckdOb2ZibHlfUXg0b3VzZw?oc=5)
+
+---
+
+### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
+
+---
 
 ### [Pregnant woman with high blood pressure and nausea en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
 
@@ -502,36 +532,6 @@ Source: [Live Science](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWE5E
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
-
----
-
-### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
-
----
-
-### [Swollen ankles can be a sign of heart failure: what other symptoms should you look out for?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVhVemJEU0NESklnNjQ0a0x2ZDhMQWZjUEJqanRLeHpJZ2t2VFBBYXJpNWxvWVNnb3RYZDFJNW56SE1wR01iVUcxbHFvTXo0TjllNU91a1RJWkFhMmRNZEtKN1Vaenc1MV9WZmhRWEJILVJxMlRvQUx1RVp2Q1FBaG43bDVqWmpaTGZZdVEyeER2Q2VNeE42VGFrUVU2QkU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [www.unian.info](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVhVemJEU0NESklnNjQ0a0x2ZDhMQWZjUEJqanRLeHpJZ2t2VFBBYXJpNWxvWVNnb3RYZDFJNW56SE1wR01iVUcxbHFvTXo0TjllNU91a1RJWkFhMmRNZEtKN1Vaenc1MV9WZmhRWEJILVJxMlRvQUx1RVp2Q1FBaG43bDVqWmpaTGZZdVEyeER2Q2VNeE42VGFrUVU2QkU?oc=5)
-
----
-
-### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication; “congestive heart failure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
 
 ---
 

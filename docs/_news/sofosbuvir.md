@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sofosbuvir. 8 predicted indications."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Sofosbuvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Sofosbuvir?">
-<strong>Sofosbuvir</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
+<strong>Sofosbuvir</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Increase in Hepatitis A cases in Tajikistan, especially in the Sughd region - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk5Nc25pQXBPQVNoX1FqTEpEVTBqX3ItMnE4U28xMjZRbHFhdGVPYTNfcUwxZm1Pb2RZU2JEcVNQUlhndFlCelRwcnoyNzlQSU1pbDRiN3FNZk44YnlQRmFDV0FqR2R1Rk5zUkhORXlQTUxNUXplWkZFUXZ3LUU1YnRjYXFKb0pUZUFzbmU2TXlNcW9KcjNGT2g1SWtTWVBmUjV1cU8xQnFvZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk5Nc25pQXBPQVNoX1FqTEpEVTBqX3ItMnE4U28xMjZRbHFhdGVPYTNfcUwxZm1Pb2RZU2JEcVNQUlhndFlCelRwcnoyNzlQSU1pbDRiN3FNZk44YnlQRmFDV0FqR2R1Rk5zUkhORXlQTUxNUXplWkZFUXZ3LUU1YnRjYXFKb0pUZUFzbmU2TXlNcW9KcjNGT2g1SWtTWVBmUjV1cU8xQnFvZw?oc=5)
+
+---
 
 ### [Woman dies of Kyasanur Forest Disease in Sagar village, 27 cases recorded in state - Public TV English](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDdyQi1zS0VNVHZmRU0tY0tlenNxVDFLNXdTXzdULWZ0ZVhpOGttY0hldWRQSWEtcVlJZ1JNcklTS0VOdkY3UE9JSFhMYUlXUjlfbFFhMlF2T1pqVUIyYUVDaXphYUNpaXcxaDF0ZlpQZng1NGczYUxyY3JsdEJ2WkNEU3lJa1JMbGY5QVZlRHVEZm1Id2xqdm5BZGlTRE9CZUVPd3RtdTJackQyem53?oc=5)
 
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Sofosbuvir with the latest h
 <span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
 
 Source: [Public TV English](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDdyQi1zS0VNVHZmRU0tY0tlenNxVDFLNXdTXzdULWZ0ZVhpOGttY0hldWRQSWEtcVlJZ1JNcklTS0VOdkY3UE9JSFhMYUlXUjlfbFFhMlF2T1pqVUIyYUVDaXphYUNpaXcxaDF0ZlpQZng1NGczYUxyY3JsdEJ2WkNEU3lJa1JMbGY5QVZlRHVEZm1Id2xqdm5BZGlTRE9CZUVPd3RtdTJackQyem53?oc=5)
+
+---
+
+### [Active Hepatitis E outbreaks in South Sudan - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2JZYWswZFRRNGVnQTR4RHVGNXlaZkVXQko5SWVwTWRHNFZJUjg3Ni04YmNGNVZtMmlNdzRDX1F1WGFJamF6Y2wyWmd1RXZDbVNmRjY4a2NpZWRsWThEakcxWmladk9RMnV0aDJQU3E4WlVsbXpaeWNETjhQR0hlbw?oc=5)
 
 ---
 

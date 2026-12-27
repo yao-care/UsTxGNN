@@ -32,6 +32,22 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
+### [Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk - Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5)
+
+2026-12-27
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5)
+
+---
+
+### [Your brain may start slowing down decades before you expect it to](https://news.google.com/rss/articles/CBMiakFVX3lxTFBabE1wMU9zMkt6OGxOQjZ2aUV6OFFmQl9TYWJDdkJFNTYzZWJ3b01LV0hNVEt2NmRsSG1kTThzd3FlTnlCZDg2LUVuZEtEeW1nT243OC1VZUpqcVFlaVRjSEdmakM3Q04xMHc?oc=5)
+
+2026-12-27
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTFBabE1wMU9zMkt6OGxOQjZ2aUV6OFFmQl9TYWJDdkJFNTYzZWJ3b01LV0hNVEt2NmRsSG1kTThzd3FlTnlCZDg2LUVuZEtEeW1nT243OC1VZUpqcVFlaVRjSEdmakM3Q04xMHc?oc=5)
+
+---
+
 ### [This simple blood test can reveal a key risk factor for dementia - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
 
 2026-12-27
@@ -413,22 +429,6 @@ Source: [TODAY.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1B
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
-
----
-
-### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
-
-2026-12-15
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
-
----
-
-### [Low-Carb, High-Fat Diet Linked to Slower Cognitive Decline - Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
-
-2026-12-14
-
-Source: [Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
 
 ---
 

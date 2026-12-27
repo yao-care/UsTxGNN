@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Zanamivir News
@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 </div>
 
 ## Related News (35)
+
+### [Popular flu drug linked to worse outcomes for certain severely ill patients, study finds - Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5peg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5peg?oc=5)
+
+---
 
 ### [Person bedridden with kidney infection at Pulaski St, Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
 
@@ -373,16 +383,6 @@ Source: [Newsday](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVkZFTVBob
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
-
----
-
-### [Experts Say Older Adults Should Know About This Version of the Flu Shot—It's Linked to a Lower Alzheimer's Risk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2NRMDdXNzE1NFUwb3hrWGVqSy1BZlBwQklLd2d4cVA1ZndlN045TzNiSWFhWk1Md005a2V0OTQxLWdTckxjb2s3V1BfVFJrUzE4UXhHMjBHTHF2MGQ4RWxpYTVwRG5FMGhmZ2diVUQ2NG1CZnFVUXBHVHl1ZXUwaktoQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2NRMDdXNzE1NFUwb3hrWGVqSy1BZlBwQklLd2d4cVA1ZndlN045TzNiSWFhWk1Md005a2V0OTQxLWdTckxjb2s3V1BfVFJrUzE4UXhHMjBHTHF2MGQ4RWxpYTVwRG5FMGhmZ2diVUQ2NG1CZnFVUXBHVHl1ZXUwaktoQQ?oc=5)
 
 ---
 

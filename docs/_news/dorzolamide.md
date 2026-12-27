@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li>congestive heart failure</li>
 <li>acute pulmonary heart disease</li>
@@ -48,6 +48,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [BuzzFeed](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
+
+---
+
+### [Camrose community raises £2,000 for Withybush Hospital and hair loss care - Yahoo News UK](https://news.google.com/rss/articles/CBMie0FVX3lxTE5TQTJsYk5uUk44VjRhalRaa0JsbjlRV1h1NnU2VTI1am5GaTVoNzhCbjZsaDRVSl94eEVrMEcxY0Qxd25mbUFyUHRtSTBTWFpVMHp0SXVpZkR0MzRPQmszdllrbTdCSS1sUE1pdV9CUGtBcGhsM3ljZWY0NA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMie0FVX3lxTE5TQTJsYk5uUk44VjRhalRaa0JsbjlRV1h1NnU2VTI1am5GaTVoNzhCbjZsaDRVSl94eEVrMEcxY0Qxd25mbUFyUHRtSTBTWFpVMHp0SXVpZkR0MzRPQmszdllrbTdCSS1sUE1pdV9CUGtBcGhsM3ljZWY0NA?oc=5)
+
+---
+
+### [Does hard water cause hair loss? Expert explains what you need to know - ATV Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5WVl5Zm9UM0NwVVgxSUpxMXAzMnRtX3F1eG9aN1c1MmNoWm9LalRuNzBxaWpBZnpHRVRtMnY0RG5ucW8zcWhnQWxSZGtEMWZIVWFLamdjQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ATV Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5WVl5Zm9UM0NwVVgxSUpxMXAzMnRtX3F1eG9aN1c1MmNoWm9LalRuNzBxaWpBZnpHRVRtMnY0RG5ucW8zcWhnQWxSZGtEMWZIVWFLamdjQQ?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
-
----
-
-### [Persistent fever, respiratory failure due to Strongyloides septicemia, and multiple organ failure.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Strongyloides</span> <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWQzOHZfdFFGbjZkZU90TUJxbjA5MEdBVjVoeDdlRGJKejFCYl9TdnJ1cTg4b0laTEtxRHlzQnJZZTk3SzIyTmdkSUVhWlIzS2g2V3RMalQwYVpiV19faG12eHZKZU1lNkJCS2VQLWo2ajJpbVNNNHNvYzJtMEZwa1RqRXdUTjQ0S3UtaUM4Zkh2bGNTZEo1WnFKSVc?oc=5)
-
----
-
-### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
 
 ---
 

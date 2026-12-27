@@ -280,7 +280,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella (salmonellosis) News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/amikacin/",
@@ -535,7 +535,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 31
+      "count": 30
     }
   ],
   "/drugs/atezolizumab/": [
@@ -981,7 +981,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella (salmonellosis) News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/bismuth/",
@@ -1230,12 +1230,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/migraine/",
       "title": "migraine News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/neuralgia/",
@@ -1538,12 +1538,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "Chlordiazepoxide News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/chloroquine/": [
@@ -1623,12 +1623,12 @@
     {
       "url": "/news/ciprofloxacin/",
       "title": "Ciprofloxacin News",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella (salmonellosis) News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/typhoid-fever/",
@@ -2437,7 +2437,7 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2447,7 +2447,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/diazoxide/": [
@@ -3058,7 +3058,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "heart failure News",
-      "count": 45
+      "count": 48
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -3282,12 +3282,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Ethambutol News",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "meningococcal disease (meningococcal infection) News",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/infectious-otitis-media/",
@@ -3952,12 +3952,12 @@
     {
       "url": "/news/galcanezumab/",
       "title": "Galcanezumab News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/migraine/",
       "title": "migraine News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4204,12 +4204,12 @@
     {
       "url": "/news/hemin/",
       "title": "Hemin News",
-      "count": 25
+      "count": 28
     },
     {
       "url": "/news/hemophilia/",
       "title": "hemophilia News",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/thrombocytopenic-purpura/",
@@ -5509,12 +5509,12 @@
     {
       "url": "/news/methsuximide/",
       "title": "Methsuximide News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -6141,12 +6141,12 @@
     {
       "url": "/news/ofloxacin/",
       "title": "Ofloxacin News",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella (salmonellosis) News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/typhoid-fever/",
@@ -7707,7 +7707,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -8173,7 +8173,7 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/kyasanur-forest-disease/",
@@ -8183,7 +8183,7 @@
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -8280,7 +8280,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "heart failure News",
-      "count": 45
+      "count": 48
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -9287,7 +9287,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella (salmonellosis) News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/vancomycin/",

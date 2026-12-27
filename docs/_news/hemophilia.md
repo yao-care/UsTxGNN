@@ -3,9 +3,9 @@ layout: default
 title: "hemophilia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hemophilia. 24 articles, 2 related drugs."
+description: "Health news about hemophilia. 27 articles, 2 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # hemophilia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about hemophilia?">
-<strong>hemophilia</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>hemophilia</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ This page brings together the latest health news about “hemophilia” and list
 </ul>
 </div>
 
-## Related News (24)
+## Related News (27)
 
 ### [Hemophilia and HIV: A survivor’s fight for the next generati... - AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
 
-2026-12-22
+2026-12-26
 
 Source: [AFRO News](https://news.google.com/rss/articles/CBMingFBVV95cUxOa1prdVJxbVFFVkNDX1hRNkVEWTN0SXk4UnpGYUFHTzE4elgxdHQ0dE5fdElGSmJMazVIYzctQkZsdkptNkQ0Y01PWkFmclEta2FQeHZadUprMGlpRWswMUIyTWVDT0VqcDdESGxlTzF4Q1d5WFk0WlN3TXpRNFNjLUh1RWxlNTZ3VVQ5eTd1XzZzTmhsTXI2LWhqaGw1UQ?oc=5)
+
+---
+
+### [Karnataka Hemophilia Society Releases 2027 Calendar in Bengaluru](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
+
+2026-12-25
+
+Source: [PanAsiaBiz](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjFmT1JDbDBKUm80b1lfZW9MaXhNR200aDItNlBEckR3YXdMaTlzX1FMS2FaYi01QngyTFBBQWp1WUh3TGZhSFVKUVpKZW9uRVBBZW01SFFlSDZKRDlrcllPS3Z5LXBiMHktYkNLWURlSEhNX0dicUJaaU5ZWG83TFU4QQ?oc=5)
+
+---
+
+### [Hemophilia Patients in Afghanistan Report Shortages of Clotting Factors](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+2026-12-24
+
+Source: [TOLOnews](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UdTJXenN5X3hsZ2tLalJlc3RQeWRLek1wdWJEWlczVzZVTWFlcmJlcnZ5azduczR4dWhCQzNlN21hYk9fNFlSWFpDYm9XYWs?oc=5)
+
+---
+
+### [Things I’ve learned from the ‘chronic illness tax’ - Hemophilia News Today](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNVRWRGlDUzNmckJFRXJkb1kwTUdsc2l3N29rMDFoLWdEZUd3UkJ6dk0wVHRteEtJcS1BQ3FrZ3VZdjhoWW9KYjNuaEEzNFluUm51VlhWVjREb0h4aTVmVGUyb0hMQS1CQ1I2MHRiX2xFWldyV21udHdvUQ?oc=5)
+
+2026-12-23
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMie0FVX3lxTE9XNVRWRGlDUzNmckJFRXJkb1kwTUdsc2l3N29rMDFoLWdEZUd3UkJ6dk0wVHRteEtJcS1BQ3FrZ3VZdjhoWW9KYjNuaEEzNFluUm51VlhWVjREb0h4aTVmVGUyb0hMQS1CQ1I2MHRiX2xFWldyV21udHdvUQ?oc=5)
 
 ---
 

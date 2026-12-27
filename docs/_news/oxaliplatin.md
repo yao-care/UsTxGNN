@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxaliplatin. 4 predicted indications."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Oxaliplatin News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Oxaliplatin with the latest 
 </div>
 
 ## Related News (50)
+
+### [Integrated Planning Linked to Better Outcomes in CPA Tumor Surgery](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “malignant pleural mesothelioma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
+
+---
 
 ### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
 
@@ -525,16 +535,6 @@ Source: [AOL.ca](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc20tS0xnVk
 <span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
-
----
-
-### [T cell responses distinguish oral dysplasia cases that progressed to cancer](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eHY3ZFZCdkFDTGVmM0tGRGxtdlNfVldsVEI2XzgyQ0lBYm9vbGVpU0h4d1BHUUh0NHZGS1BtT3JwUjlRX200QUI0a0hsOGNqVzlMUnZUdzV6M0cxUTQw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “malignant pleural mesothelioma” (L2)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eHY3ZFZCdkFDTGVmM0tGRGxtdlNfVldsVEI2XzgyQ0lBYm9vbGVpU0h4d1BHUUh0NHZGS1BtT3JwUjlRX200QUI0a0hsOGNqVzlMUnZUdzV6M0cxUTQw?oc=5)
 
 ---
 

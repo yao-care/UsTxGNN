@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siponimod. 7 predicted indications."
 permalink: /news/siponimod/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Siponimod News
@@ -51,6 +51,26 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZ
 
 ---
 
+### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Does Winter Smog Aggravate Arthritis? - Times Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGRYQzBUcjdCaWZuMlNPby1HaVBQUV8zZlIxUVRNcU0zVUl3ejY1RVFrOENITENGaFdYUFVQSlQyTnY4QUI3aFZhbi1aQVM3WWlQMWZGMjJIYVNWRTN2a0NnTlB0dDQtbmJXU0lFYjNGeTBjRVFKdDlrcWZGWElWTkZwMnV0WDFZZWxCQVhub05nanBq0gGaAUFVX3lxTE93YzZRNTV1T1Jsd0NkTWQzSFpkal9nUExzSnFTZzRBNGRuTVlVOVJtNGt3NXlqVlZfeW8zZXJTbEhHN3ZwcHRtMkppTWlFbWVJNWwyeXhMZ2tPQlFQMm5vMnNmREMzX2tINFJyTTNaMjZpRnpuaXZOeThscE1PUmIxUW90M05peXVaVkJLX1cwd1pIT2Qta3cyOUE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Times Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGRYQzBUcjdCaWZuMlNPby1HaVBQUV8zZlIxUVRNcU0zVUl3ejY1RVFrOENITENGaFdYUFVQSlQyTnY4QUI3aFZhbi1aQVM3WWlQMWZGMjJIYVNWRTN2a0NnTlB0dDQtbmJXU0lFYjNGeTBjRVFKdDlrcWZGWElWTkZwMnV0WDFZZWxCQVhub05nanBq0gGaAUFVX3lxTE93YzZRNTV1T1Jsd0NkTWQzSFpkal9nUExzSnFTZzRBNGRuTVlVOVJtNGt3NXlqVlZfeW8zZXJTbEhHN3ZwcHRtMkppTWlFbWVJNWwyeXhMZ2tPQlFQMm5vMnNmREMzX2tINFJyTTNaMjZpRnpuaXZOeThscE1PUmIxUW90M05peXVaVkJLX1cwd1pIT2Qta3cyOUE?oc=5)
+
+---
+
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -68,6 +88,46 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJ
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3hMM0J4TEx1U1poVHRWTG1XanBJclRTblFYR0F4a0hOVTFSaUtXLXZtVGI0aXdEUUFyUzZ3SFdlTWNYSEl3WDhRRXdVMTRmODI0LWFvTmt2dDA4aHdOdWpmY1hBTVZLdmQwY0ZsdlgyMjJDVnUxZzd2RzRqLXp3WjFzcndYNlZRT2tuVFRuYk95Z2Fqc3gwUEQyNXA3UkV1MXVHZUVkVWlOR3dYc1FyQ253ajhtSVJJSVlJRk84QQ?oc=5)
+
+---
+
+### [Perforated Diverticulitis With Normal C-reactive Protein Levels During Tocilizumab Treatment for Rheumatoid Arthritis: A Case Report](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Tocilizumab</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTXFxRmJxQlYxcktEWUVNTkdHOUtDZXhaQWpGY1hEU0lXM1VhaXdtV01xM0tyWkQxV1lOMzhaczA3WTZNaEtiNHdNeDlFVHhkclFNTHFSNnBKaGREX2laQWNqemJzcFhXS2F1SWZnc21PQXVqOTk2SURNb1A0Qnl3TEQ2NktkWWdTM05SV1d2RFgtUC1PVVNKejlQZWxPUlJRRE1ia0lsQzZJY2xreGtkUW5yVXhfYVFVY0ZfRFRHa2QtNHZfTEhEU0ZwLW9kZEkyOGljM3ZYNFFjS3ZGRGVhY3ZWVFBDaWM4aDBuVWhqLUQ2UnFGWWpNQ3AxUlRSblk?oc=5)
+
+---
+
+### [Canadian survivors of severe childhood sexual abuse reported arthritis nearly twice as often—but researchers stress the study does not prove abuse caused the disease - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPczh0clU5a2JZMzd3a2VGWUhfb2lvVFdiOVpsRzdZQWw4MmpfSnZKTXVRVnRaRHJYLXRZdUc1ZGJTREUteFg3bVgwak1lSm1TUVJWR0l6SHhtdS1RRnBkUUJkLVFRaTBIYWRacThDRjYzVjU3YTFGWV9XLUgyVnpKSHZ6YnJhZm9taU45aGpDekZRa0Zh?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPczh0clU5a2JZMzd3a2VGWUhfb2lvVFdiOVpsRzdZQWw4MmpfSnZKTXVRVnRaRHJYLXRZdUc1ZGJTREUteFg3bVgwak1lSm1TUVJWR0l6SHhtdS1RRnBkUUJkLVFRaTBIYWRacThDRjYzVjU3YTFGWV9XLUgyVnpKSHZ6YnJhZm9taU45aGpDekZRa0Zh?oc=5)
+
+---
+
+### [Adults with childhood trauma report higher rates of rheumatoid arthritis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0aHdxejA1a0hmR0E2MlFjazg1M1FZVXFDNGhGTnZoU210cFBza2ZmVmhqS0JSbmZ6bE9Hb0IyV1JWQlFxWTVydlJra0Rpc1k1VzN0SGg0ZDhmQXVxdUlWeGEyMjFDcURFVndaR0xFTllybXB4TUpxa0hxSHNVcjlzcERiZWdQWHFlYnFJT0pPMk1iMG9sU3pHOW9MdXdQUUEyQTRzM09sYXB2eTNTczA5cllaS0lHNW1GMA?oc=5)
+
+---
+
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMir
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0F1LWJhVUt3d2pjclZhRXN6VVBveEQ4ZWhxNVJsc1pVR1kyeVF2SVRhZjQxbVBJSDhaaFFWNkVKendaU1BaQ1V4REdJV2I3c3dxeEpYU0NJWWxjWENBcFJ5b1o3WkIxbnoyWHlZV29ObjhtMHAtVkFNNVJEdnZNTTIzTldXUWtKQXc?oc=5)
-
----
-
-### [Osteoarthritis Review Finds No Consistent Gut Diversity Difference](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJqNEdzck1sTjdkdUFRQjVQRG5nY1FQUFpDZnYzNHJCNzdScUY4LXRLNm5Ga3RpWHlLWUpSU3JaOXZqVGVhMnJ2Qlh1S2c5X2ZveDcyR3BPZndwUDdONVh1RHFTR09OZGpKMDNIdFJIQ0ZxRWtjeWYyaGM4dUF4Z3NZazU3WXNSLXcwUTBGYmVUTEtOM2c?oc=5)
-
-2026-12-12 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJqNEdzck1sTjdkdUFRQjVQRG5nY1FQUFpDZnYzNHJCNzdScUY4LXRLNm5Ga3RpWHlLWUpSU3JaOXZqVGVhMnJ2Qlh1S2c5X2ZveDcyR3BPZndwUDdONVh1RHFTR09OZGpKMDNIdFJIQ0ZxRWtjeWYyaGM4dUF4Z3NZazU3WXNSLXcwUTBGYmVUTEtOM2c?oc=5)
-
----
-
-### [CUHK pioneers Hong Kong’s first hip replacement approach combining 3D printing and robotic technology Elevating precision and durability in complex hip osteoarthritis - CUHK Communications and Public Relations Office](https://news.google.com/rss/articles/CBMizgJBVV95cUxQRWFiVnFZaUNyZjBhNkR4Qmx1V1plRThJQUZtck5feHZVZnhRcVRkQXlJWnAteXFyeHpZbEdWT1ZTS09HTTNKblhESC1SX0x1Qm5EZTZHcVpESmI3V2ZvYXpBWklrU1pKem5DLTE3U0NYYWdjeWU2c3FnM1NIemRHRmJZQUNOWUQzNHpYUk1vRTVoZy1BaFJVNFNkbU1xZXNkTEUzdWpGSDN1d2pWd3pXaUwxYy1rNl9hbTNFZTVwSTl5VXk1QnJDbFZlSVo2ZHNhT05fT1hEOFdiR1pNQ1N4TlBlSkZyd1M1eVVIcy0wYm44Q2VsdHNJek5LTUNlX0xuU1AwQ0hyVGp6cGctYW5pd2YtcUkwemY1Wll1NTFzaVphLWYzR0M2eExnQkVBeTh1NFhtQUxCX1NwQlRYanRXWndtSVhrWW8xbFFuZlhR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [CUHK Communications and Public Relations Office](https://news.google.com/rss/articles/CBMizgJBVV95cUxQRWFiVnFZaUNyZjBhNkR4Qmx1V1plRThJQUZtck5feHZVZnhRcVRkQXlJWnAteXFyeHpZbEdWT1ZTS09HTTNKblhESC1SX0x1Qm5EZTZHcVpESmI3V2ZvYXpBWklrU1pKem5DLTE3U0NYYWdjeWU2c3FnM1NIemRHRmJZQUNOWUQzNHpYUk1vRTVoZy1BaFJVNFNkbU1xZXNkTEUzdWpGSDN1d2pWd3pXaUwxYy1rNl9hbTNFZTVwSTl5VXk1QnJDbFZlSVo2ZHNhT05fT1hEOFdiR1pNQ1N4TlBlSkZyd1M1eVVIcy0wYm44Q2VsdHNJek5LTUNlX0xuU1AwQ0hyVGp6cGctYW5pd2YtcUkwemY1Wll1NTFzaVphLWYzR0M2eExnQkVBeTh1NFhtQUxCX1NwQlRYanRXWndtSVhrWW8xbFFuZlhR?oc=5)
-
----
-
-### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [History of Migraines, Smoking Tied to Increased Early Stroke Risk in Women - Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHpCRF9Vd3VfSjNua0tWRUMzZjhlTHY4LThVeThnRkZuSjJ4WUF3d2lhbjFuMU5ZTEdRMW01QWFwbXNTY0hPR3dMdXJieXVJVXlrRnBJQVdPUWxlMGNnbEdFTmh0OUdNbGotb0hrNzJtQy03X3huMkZ0TmVBNm94UXlMV1gyeW90QXRVUUxQVXdaTDBnc0wtNlF2MEVoaWF2bzBLTFlpSzdnTWpaTFdobUttb1pVaVIxUmQwbURtMkxhMGpSMWNhUmVKTEJHQkNZdXc?oc=5)
-
----
-
-### [Best Mattress for Migraines of 2026: 12 Top Picks From 40+ Tested Mattresses](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUtEdWVTR08zWlRwRE9Kc2dnbW4wNzYzekhpT0Q0Vmx6NDZwaGVnMFh1QXpwdzltNUE5NHVpdE1yRFBGaklfeWpFTy1mRkx3emFBNUduMVFHZHlvMFV5d3hXeTNRNV9oOUMwbVNzSXVH?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [eachnight](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUtEdWVTR08zWlRwRE9Kc2dnbW4wNzYzekhpT0Q0Vmx6NDZwaGVnMFh1QXpwdzltNUE5NHVpdE1yRFBGaklfeWpFTy1mRkx3emFBNUduMVFHZHlvMFV5d3hXeTNRNV9oOUMwbVNzSXVH?oc=5)
 
 ---
 

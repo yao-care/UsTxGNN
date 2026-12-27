@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Zanubrutinib News
@@ -90,16 +90,6 @@ Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiiwFBVV95cU
 
 ---
 
-### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled - Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
-
----
-
 ### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0FISWpWZVMxdW5hOEdMLWJ3cDFjbDl1X3ZvcG5jcl9iMUM5d2hDVE9qYWh0VmctQ1ZVOWFYRndmWUl5U3FJdW5vVXp2RVhqbWFsb2ZIOTJEdDFId253MTd2dWl1bFozWWFyd1FxMUhCSEVycERMVy15U29xd3hQVmdrd0Q5UTBxNmQybjZSU1pIdw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
@@ -107,6 +97,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFm
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0FISWpWZVMxdW5hOEdMLWJ3cDFjbDl1X3ZvcG5jcl9iMUM5d2hDVE9qYWh0VmctQ1ZVOWFYRndmWUl5U3FJdW5vVXp2RVhqbWFsb2ZIOTJEdDFId253MTd2dWl1bFozWWFyd1FxMUhCSEVycERMVy15U29xd3hQVmdrd0Q5UTBxNmQybjZSU1pIdw?oc=5)
+
+---
+
+### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled - Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
 
 ---
 

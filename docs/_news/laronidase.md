@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>35 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (35)
+
+### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+---
 
 ### [Northern Michigan parents blindsided by 8-year-old daughter's dementia - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
 
@@ -42,6 +52,56 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+---
+
+### [Mum's horror as scammers raise £100k using son's childhood dementia story in sickening con - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3djOHlYWU10ZWp0TWRhOFRWX0VsSXhjaTZWdjB3WF96NXNOYkhOSFg5SW81a0hPMzN0d0p4cXpCZkYwbEJ6Ql90MF8wSld5SEU0aVpmNjQ1R0dvNFdYZlZxVkdLSWJZd1BvakM2dEd2bkFiOUMwNURaWGc4MFRjTloxaTU4QdIBiwFBVV95cUxNbVowa1lBVjNJd1p4anhHQy1fUm5rVHBleWNvY0Zsdm5ZdXk2OFpmcGg2X3o2ZjdPMjVOTm9aTmx2RmQ4N2U1UTNoaUZnaTlWM2thNDBWWk5nZi0zNTgyU2R1N0R3STVRbTJ6VkdGZWljY2VfTXhzVGtwdHZ2YlRjbFR6QXpYU3JaYVFB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3djOHlYWU10ZWp0TWRhOFRWX0VsSXhjaTZWdjB3WF96NXNOYkhOSFg5SW81a0hPMzN0d0p4cXpCZkYwbEJ6Ql90MF8wSld5SEU0aVpmNjQ1R0dvNFdYZlZxVkdLSWJZd1BvakM2dEd2bkFiOUMwNURaWGc4MFRjTloxaTU4QdIBiwFBVV95cUxNbVowa1lBVjNJd1p4anhHQy1fUm5rVHBleWNvY0Zsdm5ZdXk2OFpmcGg2X3o2ZjdPMjVOTm9aTmx2RmQ4N2U1UTNoaUZnaTlWM2thNDBWWk5nZi0zNTgyU2R1N0R3STVRbTJ6VkdGZWljY2VfTXhzVGtwdHZ2YlRjbFR6QXpYU3JaYVFB?oc=5)
+
+---
+
+### [David Walline on funding research for a Sanfilippo Syndrome cure for daughter Elle. - The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFAzT0R3YzZVUVBuMk8zYVFPZjNib0lVTENVWTlZX0dmX01xbzBZUG12bzM5U0dvMTkwU01VM053SHllb2lHWFdhTklTNVEtMG5tMlZzdDNSNXdHSk16WHFMSERYQjkwc2RXQ3pLdVlzYzZRck5hVWpCY1dKNHZIQWdrVVNXNzUzQUxubW85VHFMRjVKZ3JMMDA1WUVXOUZqNFBKRmZJZ3NsYm9DcFdmeGNPbndZVUR5X1ZnUm9EQ01fZjJXdmQzYmVDQlN6clJZSVhyNnZqbFBqYkp5T01rek5EaW1DMzdKZVRPYQ?oc=5)
+
+---
+
+### [8-year-old Traverse City girl with rare childhood dementia loves Santa - The Detroit News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFQwcUloaHBNOEZ5TnpmSlgzLWE3aFdJUzNEaHZQdWdPRy1YRzhyU2hfRVkxRUo5SlpWRFNhbWxrSVR3QW16MDhNXzlfRFJKU0I1djB5c0VtVVBQUXN5bVlmQ3gwbUNnbnpiYnJkaUlwVy1PX01FenZKSkdaVWYxSmZSaHZvblVPYi1PT0NpOVNjbmkyaWk4QkI3VkVmNThQMXZ3RkJOLWQtMTNEOXRlbmFuU2ZETkhmOGRvQTFCNi1DNXVjS2NCU0MtVWQ1WEFBMnhxVVZkUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFQwcUloaHBNOEZ5TnpmSlgzLWE3aFdJUzNEaHZQdWdPRy1YRzhyU2hfRVkxRUo5SlpWRFNhbWxrSVR3QW16MDhNXzlfRFJKU0I1djB5c0VtVVBQUXN5bVlmQ3gwbUNnbnpiYnJkaUlwVy1PX01FenZKSkdaVWYxSmZSaHZvblVPYi1PT0NpOVNjbmkyaWk4QkI3VkVmNThQMXZ3RkJOLWQtMTNEOXRlbmFuU2ZETkhmOGRvQTFCNi1DNXVjS2NCU0MtVWQ1WEFBMnhxVVZkUQ?oc=5)
+
+---
+
+### [British Boy, 6, with childhood dementia targeted by £100k online scam](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXRZeEM0SWVscjI1b1ZVdk5EZEFvZWQ1RzZIWlZwNG1rVFdmNmlDbGgzZ1dOa2NBMFVhXzNfYUtLUEJ6bmo5MEJoNnUtMXZPRVBTdGY3RUxLcnpIRmo2UUtNcTBUc2ZQZU1SMDlGcjhFcFhTZDU1QThlX041d0EzTUJXN2NlZU00NUxUQ0tmd3Y5Vmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXRZeEM0SWVscjI1b1ZVdk5EZEFvZWQ1RzZIWlZwNG1rVFdmNmlDbGgzZ1dOa2NBMFVhXzNfYUtLUEJ6bmo5MEJoNnUtMXZPRVBTdGY3RUxLcnpIRmo2UUtNcTBUc2ZQZU1SMDlGcjhFcFhTZDU1QThlX041d0EzTUJXN2NlZU00NUxUQ0tmd3Y5Vmc?oc=5)
+
+---
+
+### [Cedartown Father on Son's Sanfilippo Syndrome Diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk9BMGpRMFpOV0FWSDJUQnBHaXYtcEhOaGxpMmhSWGNzRS1qVVVXbzJ3akNYNlV3OWhNcXZManFsbW5kSHZzemI4eTVnZGxSWmgtZDFtTlF5LU8tN2FOYzBaN2xxQ2VqQlBzVTJ1TzRrM3pDMHNSSGN5SHY5TW04bHZCT3hpcnBncmRpMUN6VnJMTER3eW5WM2xUZFY2N2l1cThIa1ltbEUwYU1GeHc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk9BMGpRMFpOV0FWSDJUQnBHaXYtcEhOaGxpMmhSWGNzRS1qVVVXbzJ3akNYNlV3OWhNcXZManFsbW5kSHZzemI4eTVnZGxSWmgtZDFtTlF5LU8tN2FOYzBaN2xxQ2VqQlBzVTJ1TzRrM3pDMHNSSGN5SHY5TW04bHZCT3hpcnBncmRpMUN6VnJMTER3eW5WM2xUZFY2N2l1cThIa1ltbEUwYU1GeHc?oc=5)
 
 ---
 

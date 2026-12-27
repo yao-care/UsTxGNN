@@ -3,9 +3,9 @@ layout: default
 title: "salmonella (salmonellosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about salmonella (salmonellosis). 11 articles, 6 related drugs."
+description: "Health news about salmonella (salmonellosis). 22 articles, 6 related drugs."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # salmonella (salmonellosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> currently has <strong>11 news articles</strong> and 6 related drugs.
+<strong>salmonella (salmonellosis)</strong> currently has <strong>22 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,95 @@ This page brings together the latest health news about “salmonella” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (22)
+
+### [Weekend Wrap-Up: Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples Five Days After CDC Closed the Oyster Outbreak. A Washington State Lab Found Listeria in a Bag of organicgirl Salad the Company’s Own Review Had Clear](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMk1xRldRczVERnBLck1NMC1tNHU3NE9IWU01UElOY25tdW5scDRxcUZRSHpVVlVpZy1qeUEwRXdPLVlNN0dlTkFlQTd1Z0JtQ3pTTFpxLWxYR0w2UU9BR1lTQkZMcHRQRldSLWdOOHRzOFZack9KVlgyRUc2MjZHdWRTbjFab3VETHVqUXV5YUZtUQ?oc=5)
+
+2026-12-26
+
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMk1xRldRczVERnBLck1NMC1tNHU3NE9IWU01UElOY25tdW5scDRxcUZRSHpVVlVpZy1qeUEwRXdPLVlNN0dlTkFlQTd1Z0JtQ3pTTFpxLWxYR0w2UU9BR1lTQkZMcHRQRldSLWdOOHRzOFZack9KVlgyRUc2MjZHdWRTbjFab3VETHVqUXV5YUZtUQ?oc=5) · [Marler Blog](https://news.google.com/rss/articles/CBMivAJBVV95cUxNZ2xZQWI0eTNZSWRjaXlOUjZuOEdwaUtoU1FmWW9HRmFBZ2hhSFU4bHlMR2hTTVd5cUdQYVBiajZMRHYtQ2ZETDBvdl8tNmFaaFlwYm5JaXVfQjFDakJsWmhSUE9MNTQxc2ZQanEtSi1xdWd4dDZKWVUyOFg5SmhFT0VMWlU1QmRwM3RzUWE2ZjYtVjF2bER4bFFQWkdLNmFOS0ZjakUzcXVZQzlPdGtSOEtuNlFqUjdnOGJEVXJNTnRweURVTnBpSUhQM3AtOVRoZ1AxT21yU1RuTncwVDNyUlNXMFh4ZDlzNTNqdUtEODJyc0dxOV93aWVidmRxYUc0d0hldDRZTGRlWjA4SGk0a0ZpSUJsWGYxNlFXU2lRWi1VQ3NoSmdkZDhaUTFCczFsNzJYUTNzLWpqbGFH?oc=5)
+
+---
+
+### [Salmonella Positivity Linked to a Combined Place and Fasting Profile](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZrUGFfOVFkWTVrUmswMTVJS1NubHpuVkFXYm1FV2pnNWlXcTB6TkVuSWR6TUZxVVpYZmIxVkFMZXFCd2E2eXE3NXdON2Mwa0lxUUh1cEQtcVJ4UldGUkc5ck05dEwtVVk4SVRVX2RVeGRvUU9EM01qYl9rV2RZNW9KZWlROTE0ZTZMb0dteXIyN1VQdmNjVw?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZrUGFfOVFkWTVrUmswMTVJS1NubHpuVkFXYm1FV2pnNWlXcTB6TkVuSWR6TUZxVVpYZmIxVkFMZXFCd2E2eXE3NXdON2Mwa0lxUUh1cEQtcVJ4UldGUkc5ck05dEwtVVk4SVRVX2RVeGRvUU9EM01qYl9rV2RZNW9KZWlROTE0ZTZMb0dteXIyN1VQdmNjVw?oc=5)
+
+---
+
+### [Frozen cat food sold in Pennsylvania for possible salmonella contamination](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVZoLVk5Zktabll0QzIzTGlGRTdhR0VvNnJPYVIteHNzR3ExU0V0LU93UDhDUTVVQ29lSU9PX1RHQXJjQkFYWklaRkV1LUdSMi1LY2NKbEhsZWRvd1c2ZUFNWWlvZ2E3WmZ3WE9iM1kyWWdzaGJhWDNoSGZnZWJ5a0tGdkNfdlNzNEpWQWswc3U4QTNKb0FV?oc=5)
+
+2026-12-26
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVZoLVk5Zktabll0QzIzTGlGRTdhR0VvNnJPYVIteHNzR3ExU0V0LU93UDhDUTVVQ29lSU9PX1RHQXJjQkFYWklaRkV1LUdSMi1LY2NKbEhsZWRvd1c2ZUFNWWlvZ2E3WmZ3WE9iM1kyWWdzaGJhWDNoSGZnZWJ5a0tGdkNfdlNzNEpWQWswc3U4QTNKb0FV?oc=5)
+
+---
+
+### [Salmonella in chicken from a Lidl in Prague: what inspectors say - Around Prague](https://news.google.com/rss/articles/CBMingFBVV95cUxPUWs5TDlTT1owdXg5ekJYTV9OR1VzUjNsOVVWU1M2UjVVVndfY3lTcUdrQUNfTXZQUTg5cno0akdQWXJGQXdRWEJsOGkxUzdEUEVTOHVEeGNiaktkS3E3WHVZREpqZk1TdFhYTHNHQ3pHd3VERWtidk5EdEEzS1ZDSEhGSnZCMjlqWU13dU4wR0FmektRNjc2ODlQaWQ0Zw?oc=5)
+
+2026-12-26
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMingFBVV95cUxPUWs5TDlTT1owdXg5ekJYTV9OR1VzUjNsOVVWU1M2UjVVVndfY3lTcUdrQUNfTXZQUTg5cno0akdQWXJGQXdRWEJsOGkxUzdEUEVTOHVEeGNiaktkS3E3WHVZREpqZk1TdFhYTHNHQ3pHd3VERWtidk5EdEEzS1ZDSEhGSnZCMjlqWU13dU4wR0FmektRNjc2ODlQaWQ0Zw?oc=5)
+
+---
+
+### [Mexico study finds Salmonella in nearly 30% of ground beef samples - Vallarta Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5XUUhRSllPZ3lyc3g0UVFDZl94SXZLWjV2dDFneG5ZWGRtaFhER2VpTi1CRjBtcXRhWFp6LUE0X2dmUDU3WV9PcGN5cy1TZk5BNzE4UTZ3dGllbEs5ODl0ZFlVMWxWQUNQclMzb3JGRVlGazJwSmtPSUg5TQ?oc=5)
+
+2026-12-26
+
+Source: [Vallarta Daily](https://news.google.com/rss/articles/CBMie0FVX3lxTE5XUUhRSllPZ3lyc3g0UVFDZl94SXZLWjV2dDFneG5ZWGRtaFhER2VpTi1CRjBtcXRhWFp6LUE0X2dmUDU3WV9PcGN5cy1TZk5BNzE4UTZ3dGllbEs5ODl0ZFlVMWxWQUNQclMzb3JGRVlGazJwSmtPSUg5TQ?oc=5)
+
+---
+
+### [RAWR cat food sold in New York recalled over salmonella risk](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3BqVE5HXzY4RTlKNVdicjBwME9Vb2U5WmxubXpfTHFjU0lxRXhXSDdJdERiQUM1QXNKOTFSb1R0X2c0U3JvNTZvS3JGb0htcl9CMjlRNXRRYTBzOS12OVFtMXNWU3pocGhBWk9CWUVEN2NBTXVGMS0xN2lzcFNVWlAtVW84YXFXWWhHSjNjWTltNnZ3UWw5ZjlBaTJzSllwQ3hF?oc=5)
+
+2026-12-26
+
+Source: [Fingerlakes1.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3BqVE5HXzY4RTlKNVdicjBwME9Vb2U5WmxubXpfTHFjU0lxRXhXSDdJdERiQUM1QXNKOTFSb1R0X2c0U3JvNTZvS3JGb0htcl9CMjlRNXRRYTBzOS12OVFtMXNWU3pocGhBWk9CWUVEN2NBTXVGMS0xN2lzcFNVWlAtVW84YXFXWWhHSjNjWTltNnZ3UWw5ZjlBaTJzSllwQ3hF?oc=5)
+
+---
+
+### [Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
+
+2026-12-26
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
+
+---
+
+### [Taylor Farms recalls jalapeño products in 26 states over salmonella contamination concerns - Z93 Country](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yck9xZDV1RnRmbkY3aFlONFBPbUxzYWhhMmdjVy1jVEtGcTkzeXVDVkZKa05rYkNaMDBPRzQ2WDRIMUVpbW0xd0VSdWdmeUwyS1NwNElFTXh4SmlEaXpj?oc=5)
+
+2026-12-25
+
+Source: [Z93 Country](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yck9xZDV1RnRmbkY3aFlONFBPbUxzYWhhMmdjVy1jVEtGcTkzeXVDVkZKa05rYkNaMDBPRzQ2WDRIMUVpbW0xd0VSdWdmeUwyS1NwNElFTXh4SmlEaXpj?oc=5)
+
+---
+
+### [Children in Latvia get salmonella after eating raw instant noodles / Article - Latvian Public Service Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
+
+2026-12-25
+
+Source: [Latvian Public Service Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVdjZHJEZ2ZRMUpKYnBuWnVOemFmQlNtc1JpaFF1YzQzeEQ3cko0dXZTS1lTai0wYUU2R2xKXzJJRDRkSGpZZDhsVEJESm1yU1RHVHV6S3h2NlIwT0g4S1dDVEVWblUtUjVVRENJajk4LWIyXy10eS0zcTJWaFlRYy03Qk96QXhjYXRqTGNfWVRkX2UyVUZ2TkFkeVVQdEw3V1VwNTVGNm12SmxaWFJ1T05CTWRxN1RhaFJyTmR1Zm1ILTlrcGVN?oc=5)
+
+---
+
+### [Frozen Raw Cat Food Recalled Over Salmonella](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXVndVZEdHpxdUs5WVRHci03eUZERC1WU0RHcTVmNXd5ZlkwZVlxY3BnT3ZCR0Z6c1pJcmhFd0QwSERiZlQ0U0ZkcmFxVWhjRlNVLVhBUXR4NV8zYU1EZVFNaDZNLXZmSnVDcW1NcGlOampmSkJwWDdfLUhadGd3cjlhenIxNWg3bFh0SkxB?oc=5)
+
+2026-12-25
+
+Source: [Newser](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXVndVZEdHpxdUs5WVRHci03eUZERC1WU0RHcTVmNXd5ZlkwZVlxY3BnT3ZCR0Z6c1pJcmhFd0QwSERiZlQ0U0ZkcmFxVWhjRlNVLVhBUXR4NV8zYU1EZVFNaDZNLXZmSnVDcW1NcGlOampmSkJwWDdfLUhadGd3cjlhenIxNWg3bFh0SkxB?oc=5)
+
+---
+
+### [Recall Check: Freshpet Food for Small Dogs Recalled for Salmonella Concerns - Top Class Actions](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVM4WExkaHJaQ3BUT3d3SjhEbEFnZUZBNEoyWHlBak9BNzJjSkJ2bTV0aUJadUtQT2dRLTJnTlU1cjZ6VmgxcmVsUlhHbDZ3UVRyMjhzdE0xdG5WOXduTkRYOFZUVDU3ZjdzcHJfOTQ4aDNoMTY3WnBkNkwxaWhpZWpYMmVDcTEwdXB4Y2V0X19pSEltOEdMaGswdmUtSmhHWmVHOGoxYUxSanR1VGZ3QnVYbS1xSVVNdWg4VmtCaXM4MjEzY3k3VUh3ZGVHNURtQnc?oc=5)
+
+2026-12-25
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVM4WExkaHJaQ3BUT3d3SjhEbEFnZUZBNEoyWHlBak9BNzJjSkJ2bTV0aUJadUtQT2dRLTJnTlU1cjZ6VmgxcmVsUlhHbDZ3UVRyMjhzdE0xdG5WOXduTkRYOFZUVDU3ZjdzcHJfOTQ4aDNoMTY3WnBkNkwxaWhpZWpYMmVDcTEwdXB4Y2V0X19pSEltOEdMaGswdmUtSmhHWmVHOGoxYUxSanR1VGZ3QnVYbS1xSVVNdWg4VmtCaXM4MjEzY3k3VUh3ZGVHNURtQnc?oc=5)
+
+---
 
 ### [Nuwati Toxaway Tea Recall: Possible Salmonella](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoQXN0V3k0ajQyT2FGanU3QUVhQXVfbXhyYXFnNlREc1lxVlRpR1ZGODlXUkFVRmNKWkVERkUtX0tuMG9YZTBvVkROeHV6M0VHVG8yeVYzOEhKc1FQdVpjb1NjdkpWXy1PODYxSm1lSDAwUlV6?oc=5)
 

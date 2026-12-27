@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Dorzolamide News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [RSV can cause respiratory failure in young children, experts warn - Sinar Daily](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmRPdUE3dVNBVXFzbzctQnRhdi01cDQtWHgxYUVOR0d4MVVmZTJqMWo1TU1IdjhqeG5RVmlIdnZkc3FqZzNUYlhTaE1QN0pmVjI1WUdnSzgzZmNtQndxUHNxWGZKOFhrandkR2M0Vlo4RG84WU9mVUlJdjVWclRrb2I3ZEhUNExYT2l1OEJ5N3YtckI1Z1h0VzJVTnUtSVNUM1Jpb0JxYkdFMmlvZGtURDdVNDFoeFpVWVo3eA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Sinar Daily](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmRPdUE3dVNBVXFzbzctQnRhdi01cDQtWHgxYUVOR0d4MVVmZTJqMWo1TU1IdjhqeG5RVmlIdnZkc3FqZzNUYlhTaE1QN0pmVjI1WUdnSzgzZmNtQndxUHNxWGZKOFhrandkR2M0Vlo4RG84WU9mVUlJdjVWclRrb2I3ZEhUNExYT2l1OEJ5N3YtckI1Z1h0VzJVTnUtSVNUM1Jpb0JxYkdFMmlvZGtURDdVNDFoeFpVWVo3eA?oc=5)
+
+---
+
+### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
+
 ### [The Best Time to Take Vitamin D, According to Experts](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3VFSWtxa1FXendXTWlZS29OZmM3VzZCR1laQmt0RFowSjhHYXZabXloVXAwWlBOOVd1N2NnREYwSkVuMFd6SUh6M1IzVll3S1huOE9Wd2FHbzFNNXVoV3JrRWUtWjg?oc=5)
 
 2026-12-25 <span class="news-indication-tag">hair loss</span>
@@ -48,6 +68,46 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSM3VFSWtxa1FXendXTWlZS29OZmM3VzZCR1laQmt0RFowSjhHYXZabXloVXAwWlBOOVd1N2NnREYwSkVuMFd6SUh6M1IzVll3S1huOE9Wd2FHbzFNNXVoV3JrRWUtWjg?oc=5)
+
+---
+
+### [Patient with respiratory failure moved to hospital bed, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYzJKLWNrYWJXTEhzX0UxOEs5R2Q3QmY2Z0xSdTFFUi1BZzFtRU9WMllXQjNUc3g3OG5zZHNxdDJfdksxZmQ2NThocFBsZkxoSkdwNTIxZXpHQnotQkNjQ1hkWUNQZG5oQnRBTjJzRGR1R00xME9JcW5FbGgxMG1YWEdSemhmenJGdERnVHFOMC1oZV9rdzA4eko3Y1N5clVZQXA3Qm9ST2ZRNm5nbGpBMlBUZjlfSnRhSHFLT05VNWhqMTZhb0FJ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYzJKLWNrYWJXTEhzX0UxOEs5R2Q3QmY2Z0xSdTFFUi1BZzFtRU9WMllXQjNUc3g3OG5zZHNxdDJfdksxZmQ2NThocFBsZkxoSkdwNTIxZXpHQnotQkNjQ1hkWUNQZG5oQnRBTjJzRGR1R00xME9JcW5FbGgxMG1YWEdSemhmenJGdERnVHFOMC1oZV9rdzA4eko3Y1N5clVZQXA3Qm9ST2ZRNm5nbGpBMlBUZjlfSnRhSHFLT05VNWhqMTZhb0FJ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW9EMTdYdUgzd1hjTmdvUTByaDV6dW10NjFmUFZxUnpsdWQ2TkFncThTUDR5MzktZHVYeFB5LVpjS1dKTkhCcXFHczAwZTBadF9BRTVFSWlfblAyZlU2akhyUTBaRGV5c1JwZTItakxvVElVaHNzMkNDb29XS0NmZWxSOEhiZEQ5Wms5M1VYZGFWTWt3SEdka3VnSTZPM2xxQmJlWXc2eUZyNll5SW54Rko2OGk0dTIxRGNudEg0VEdOSmQ4RmlOeXQ5YWw5dw?oc=5)
+
+---
+
+### [4-story house fire in Ho Chi Minh City, one victim suffered severe respiratory failure complications](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWotcVZwR3prelN6MkN4bXpXRXBtLVhhamxNMFprMkszVlNRWF9lWi1LaTNqdGZxWWFZNzdvMnk0cG1WWGRZRF8xY3ZWb2RmUmhERE13ejJvbW5RZ0E0M25sOXBYd1BpTkx5NWc1ZE9Edlk3Qmt6Y2pOZTE5Zml5OExFai1ndGUzQXEydWZxZTh3NVQ2a1dHV0VRTU9Xc25GUW1NM3hTQlVrUnYtNGlSZFlvSUk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWotcVZwR3prelN6MkN4bXpXRXBtLVhhamxNMFprMkszVlNRWF9lWi1LaTNqdGZxWWFZNzdvMnk0cG1WWGRZRF8xY3ZWb2RmUmhERE13ejJvbW5RZ0E0M25sOXBYd1BpTkx5NWc1ZE9Edlk3Qmt6Y2pOZTE5Zml5OExFai1ndGUzQXEydWZxZTh3NVQ2a1dHV0VRTU9Xc25GUW1NM3hTQlVrUnYtNGlSZFlvSUk?oc=5)
+
+---
+
+### [83-year-old female with respiratory failure in ICU, Ahoskie NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZNNDhEMFM0ZjB0Y2VOV0Itckhsa1MtbXlmWEg3dFFqa28wdGNLR01iT0ZUQ3pRQmFQYmRHTXFraTBGcnZqZ1J6X1ZGY1FKSkU1UkE5VVpQbUVLR2FMeUszbklsWFd3MjBkUnAtcS1RY0pYY2l3QVVUWTFFOUxvWGF3aTdRbUdqaXAwZjFJc2J4M0VGenJ0R0VUd0kxRzZzTC00d0dndndlenIxRU5JY2lhNmxqX0swQ1I0Mjllb2JJUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZNNDhEMFM0ZjB0Y2VOV0Itckhsa1MtbXlmWEg3dFFqa28wdGNLR01iT0ZUQ3pRQmFQYmRHTXFraTBGcnZqZ1J6X1ZGY1FKSkU1UkE5VVpQbUVLR2FMeUszbklsWFd3MjBkUnAtcS1RY0pYY2l3QVVUWTFFOUxvWGF3aTdRbUdqaXAwZjFJc2J4M0VGenJ0R0VUd0kxRzZzTC00d0dndndlenIxRU5JY2lhNmxqX0swQ1I0Mjllb2JJUQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQc2pJQlh2OG1wdGI3Qm9DTmpLLVRsRU1MbGdEUWRpektlNERJWVJPN2JpMEc5R3RSazJ0NEktamkwWkNfNFQ2a0djS0QxUmlFTy1pZE5vNVhFeC1BQWsyZ0NOOUlTWXFpcmpGdEwwMzJwd3RObGhISldlam9mLWY5dmt4OHhHbl9JOTdQQmZISUJMV2JhMDB0Tjl2M21yLTlpVi1Cejd1VGQ3YXp4b1ZSaExXc0hzbEc2aUhwWnZBLUxJZVZDaGc?oc=5)
+
+---
+
+### [56-year-old man with respiratory failure airlifted to ICU, Murfreesboro TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzExMFdfZUttMFJxZC1kY1Q2aU8tUldxYzZnVXlUVnBxc1lJRlBxZmZ4THlWcVcxaVdsUHZWcEJ0Z092N2ZVU3BZNnVoYVRGN2lhQlNCVUppYTdlVWprcS13dC1URHRHNTUzMWNKb2JuVmxwNkdsS24zZldaSko3UWlvZExsaENwY2syaDIxdkp1NU5Sa2NLVS1oNUhQNnIwVmJ5YTVvck1pSHI3dmhVTlpiYlR4Si11alpJUS1HMU53MUpDWUlZMjFGZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzExMFdfZUttMFJxZC1kY1Q2aU8tUldxYzZnVXlUVnBxc1lJRlBxZmZ4THlWcVcxaVdsUHZWcEJ0Z092N2ZVU3BZNnVoYVRGN2lhQlNCVUppYTdlVWprcS13dC1URHRHNTUzMWNKb2JuVmxwNkdsS24zZldaSko3UWlvZExsaENwY2syaDIxdkp1NU5Sa2NLVS1oNUhQNnIwVmJ5YTVvck1pSHI3dmhVTlpiYlR4Si11alpJUS1HMU53MUpDWUlZMjFGZw?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ Source: [Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMl
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxS2drVzRsMkxYZDFYTVJHbENWSGt2Z0g3dmNwbHpiQ2lTNURTMS12dWk4cXgxd3N6WmROX2xKNHUyNHh4dHJINUoxRTRIYU5NOEJNUjF0QQ?oc=5)
-
----
-
-### [Veradermics Advances Daily Hair Loss Pill With Extended Release](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
-
----
-
-### [Veradermics Advances Daily Pill for Pattern Hair Loss](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
-
----
-
-### [Nearly 6 in 10 People With Significant Hair Loss Have Never Tried Treatment, Natural Transplants Survey of 1,360 Finds - Akron Beacon Journal](https://news.google.com/rss/articles/CBMihAJBVV95cUxPc3k4X3pXYmdGcURNUzVBdnIxUmoxY00zQ2F2VEtNS016OUM0LS1uNEtLSlczdFlZV0FDMjBRdF9DYkZwajdyYmU4aC1SNEdDVUxieHFOWVlxY1lyMkZsall0VkVKUzVLZ2NrbFRodW9VN1NaS0JoVkI2VjJoZEY0T0x3dTZMMUFwRTMyRlpYRC1iTy1CWVZsc3ZHVERIdnYzQzB0clJSc0djdmluRFNrNUxzYThQc2JkN3UwLVV0TDVOM2FPLTJQOVhyQnprTzZCRzQxUlVrcnBXcmo1X09uY1RQNzYtZ0lwQjN6QXN5ZldWcm5FNG9lLXhoa0dIcHNJZlAxRQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Akron Beacon Journal](https://news.google.com/rss/articles/CBMihAJBVV95cUxPc3k4X3pXYmdGcURNUzVBdnIxUmoxY00zQ2F2VEtNS016OUM0LS1uNEtLSlczdFlZV0FDMjBRdF9DYkZwajdyYmU4aC1SNEdDVUxieHFOWVlxY1lyMkZsall0VkVKUzVLZ2NrbFRodW9VN1NaS0JoVkI2VjJoZEY0T0x3dTZMMUFwRTMyRlpYRC1iTy1CWVZsc3ZHVERIdnYzQzB0clJSc0djdmluRFNrNUxzYThQc2JkN3UwLVV0TDVOM2FPLTJQOVhyQnprTzZCRzQxUlVrcnBXcmo1X09uY1RQNzYtZ0lwQjN6QXN5ZldWcm5FNG9lLXhoa0dIcHNJZlAxRQ?oc=5)
-
----
-
-### [63-year-old woman with congestive heart failure at Mellon Rd, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
-
----
-
-### [First-ever hair loss treatment for women could be on the horizon, drugmaker says - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13N0xFRTExM3ZEQXliWGFRRklSZWZwS2ZtQnJRYUJHdmhWMXkzUTVGd1BRWkdaOVdaelNrcG5MWURBZ0h5TDhtcENYd3pnWU85RDg0Q1BB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13N0xFRTExM3ZEQXliWGFRRklSZWZwS2ZtQnJRYUJHdmhWMXkzUTVGd1BRWkdaOVdaelNrcG5MWURBZ0h5TDhtcENYd3pnWU85RDg0Q1BB?oc=5)
-
----
-
-### [Hair loss treatments range from medications to transplants](https://news.google.com/rss/articles/CBMitgJBVV95cUxOMVRNcEh2RTk4bW9MbWNkU1Q0U0g3Zk1kNXRwbzFfUEJ5S08wRmRGYmlkb0ZKQzRpa1VFRXF5Rm9CUS1pdUlFT0E5c2d1UUZSV1ZUXy1MMmZOZk9fbVdxdUtwX3Z0cWRWTWlLWWhxR2dseTZ1MGRndHlMdVQ3V1dTUXphbWw2cmxhakR4RTgtV091cWdzbXFzRGFhNkN6aUthTnhLWFZhbjNWQktQRGprazJseFFIdnY2b0V0OHdRV0VxTzRERjhxWTNHVlY1bEh1Y0VZSW1jNWZhTlFJWW5oNDdsN1U4Z21jeGJtT2o1S2h6TVFQc3gyUkFzOUJKdEpFTWNsTGVrV1k3bGFwX2pJeHZQbFQ1bnFuRzBWZjcwdGRPalh0WGkzU1VaVWZQbkJCVTVPN2d3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [WKRC](https://news.google.com/rss/articles/CBMitgJBVV95cUxOMVRNcEh2RTk4bW9MbWNkU1Q0U0g3Zk1kNXRwbzFfUEJ5S08wRmRGYmlkb0ZKQzRpa1VFRXF5Rm9CUS1pdUlFT0E5c2d1UUZSV1ZUXy1MMmZOZk9fbVdxdUtwX3Z0cWRWTWlLWWhxR2dseTZ1MGRndHlMdVQ3V1dTUXphbWw2cmxhakR4RTgtV091cWdzbXFzRGFhNkN6aUthTnhLWFZhbjNWQktQRGprazJseFFIdnY2b0V0OHdRV0VxTzRERjhxWTNHVlY1bEh1Y0VZSW1jNWZhTlFJWW5oNDdsN1U4Z21jeGJtT2o1S2h6TVFQc3gyUkFzOUJKdEpFTWNsTGVrV1k3bGFwX2pJeHZQbFQ1bnFuRzBWZjcwdGRPalh0WGkzU1VaVWZQbkJCVTVPN2d3?oc=5)
 
 ---
 

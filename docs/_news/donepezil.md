@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Donepezil News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (8)</strong>:<ul>
-<li class="indication-matched">psychogenic movement disorders<span class="indication-tag">📰 functional neurological disorder</span></li>
+<li>psychogenic movement disorders</li>
 <li>chronic tic disorder</li>
 <li>primary orthostatic tremor</li>
 <li>benign shuddering attacks</li>
@@ -44,11 +44,31 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ### [This simple blood test can reveal a key risk factor for dementia - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
 
-2026-12-26 <span class="news-indication-tag">dementia</span>
+2026-12-27 <span class="news-indication-tag">dementia</span>
 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRFhaSXZWaHQwQVlvcFpBb3NtMzBGLThBZEE1dC1qN1NJLTBoZEs2TTR6amJ2RzhwOVBPWXk3ZkRFcVdLY254eUdza19GeHlLc0psNFRpYlRKbkNoMTRWV1B5U1M3UU1pTnd2NnBVUGZJN3ZZQ29NM0k4U3BvS2hTbG1WUHRvcndsQUloNmloQlZnMkhiTEtIYVVpcmFCZC1RbFhuRUlSbGl1V01ndnNF?oc=5)
+
+---
+
+### [Cooking linked to decreased dementia risk, study suggests](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTlhTXo3MGZWTWh0M3RBcWI2OWZzZTZoNXl5X2o0Zm9UbVBySk5wWHY0c25wUXZNMGlsWXhrNXM5MmF6SU4zTVV5TWpwOU9SVE9uX3BvVENaWVNMS3BJbERKMXg2M3otdlRrMlAwalVxd0ROcnJRSWVyZmhDNUFlbVp6YUtTRTFQdEg4dkt6YTdzRV80WGfSAZsBQVVfeXFMTW5JbzduV0k5cV9hc183cTVlaWRyRFhPUFh1cjAtc3UtV082Zm52ek50MUlBZ0dJOEhnb0l1N0FBRjk3U0FlU3VmMFo3NDlHWWNScjVZMENNY3psamdUbHR5cm85QzJISHp4VWxjTXhJWWljN2lLUEVnQmlvTFFJamZKTWJiX2ltY0REcVFWVl80TGp6b0tZWW0zRDQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [KTLA](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTlhTXo3MGZWTWh0M3RBcWI2OWZzZTZoNXl5X2o0Zm9UbVBySk5wWHY0c25wUXZNMGlsWXhrNXM5MmF6SU4zTVV5TWpwOU9SVE9uX3BvVENaWVNMS3BJbERKMXg2M3otdlRrMlAwalVxd0ROcnJRSWVyZmhDNUFlbVp6YUtTRTFQdEg4dkt6YTdzRV80WGfSAZsBQVVfeXFMTW5JbzduV0k5cV9hc183cTVlaWRyRFhPUFh1cjAtc3UtV082Zm52ek50MUlBZ0dJOEhnb0l1N0FBRjk3U0FlU3VmMFo3NDlHWWNScjVZMENNY3psamdUbHR5cm85QzJISHp4VWxjTXhJWWljN2lLUEVnQmlvTFFJamZKTWJiX2ltY0REcVFWVl80TGp6b0tZWW0zRDQ?oc=5)
+
+---
+
+### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
 
 ---
 
@@ -62,6 +82,16 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUd
 
 ---
 
+### [Girl, 8, will die agonizing death after being diagnosed with dementia - Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGNRNExVM09vUUNPOW9QTjBaV3VRb2tVbVBlNHNadUNRTzVWZVhKYjdWUU93UWhPeVFQbW96VWdOZzlSNG1URDExd3F3NHpuNk9hZzJtNDFZVGpTd2pDc21jVXlIRWZCanVrR2xqUHg5cnpDLUlCWTdwd1doSGlpUjljSzNlT3ZGXzc4MDd1bF8xRzhY?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGNRNExVM09vUUNPOW9QTjBaV3VRb2tVbVBlNHNadUNRTzVWZVhKYjdWUU93UWhPeVFQbW96VWdOZzlSNG1URDExd3F3NHpuNk9hZzJtNDFZVGpTd2pDc21jVXlIRWZCanVrR2xqUHg5cnpDLUlCWTdwd1doSGlpUjljSzNlT3ZGXzc4MDd1bF8xRzhY?oc=5)
+
+---
+
 ### [Northern Michigan parents blindsided by 8-year-old daughter's dementia - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
@@ -69,6 +99,36 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUd
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
+
+---
+
+### [Mum's horror as scammers raise £100k using son's childhood dementia story in sickening con - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3djOHlYWU10ZWp0TWRhOFRWX0VsSXhjaTZWdjB3WF96NXNOYkhOSFg5SW81a0hPMzN0d0p4cXpCZkYwbEJ6Ql90MF8wSld5SEU0aVpmNjQ1R0dvNFdYZlZxVkdLSWJZd1BvakM2dEd2bkFiOUMwNURaWGc4MFRjTloxaTU4QdIBiwFBVV95cUxNbVowa1lBVjNJd1p4anhHQy1fUm5rVHBleWNvY0Zsdm5ZdXk2OFpmcGg2X3o2ZjdPMjVOTm9aTmx2RmQ4N2U1UTNoaUZnaTlWM2thNDBWWk5nZi0zNTgyU2R1N0R3STVRbTJ6VkdGZWljY2VfTXhzVGtwdHZ2YlRjbFR6QXpYU3JaYVFB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxPY3djOHlYWU10ZWp0TWRhOFRWX0VsSXhjaTZWdjB3WF96NXNOYkhOSFg5SW81a0hPMzN0d0p4cXpCZkYwbEJ6Ql90MF8wSld5SEU0aVpmNjQ1R0dvNFdYZlZxVkdLSWJZd1BvakM2dEd2bkFiOUMwNURaWGc4MFRjTloxaTU4QdIBiwFBVV95cUxNbVowa1lBVjNJd1p4anhHQy1fUm5rVHBleWNvY0Zsdm5ZdXk2OFpmcGg2X3o2ZjdPMjVOTm9aTmx2RmQ4N2U1UTNoaUZnaTlWM2thNDBWWk5nZi0zNTgyU2R1N0R3STVRbTJ6VkdGZWljY2VfTXhzVGtwdHZ2YlRjbFR6QXpYU3JaYVFB?oc=5)
+
+---
+
+### [8-year-old Traverse City girl with rare childhood dementia loves Santa - The Detroit News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFQwcUloaHBNOEZ5TnpmSlgzLWE3aFdJUzNEaHZQdWdPRy1YRzhyU2hfRVkxRUo5SlpWRFNhbWxrSVR3QW16MDhNXzlfRFJKU0I1djB5c0VtVVBQUXN5bVlmQ3gwbUNnbnpiYnJkaUlwVy1PX01FenZKSkdaVWYxSmZSaHZvblVPYi1PT0NpOVNjbmkyaWk4QkI3VkVmNThQMXZ3RkJOLWQtMTNEOXRlbmFuU2ZETkhmOGRvQTFCNi1DNXVjS2NCU0MtVWQ1WEFBMnhxVVZkUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFQwcUloaHBNOEZ5TnpmSlgzLWE3aFdJUzNEaHZQdWdPRy1YRzhyU2hfRVkxRUo5SlpWRFNhbWxrSVR3QW16MDhNXzlfRFJKU0I1djB5c0VtVVBQUXN5bVlmQ3gwbUNnbnpiYnJkaUlwVy1PX01FenZKSkdaVWYxSmZSaHZvblVPYi1PT0NpOVNjbmkyaWk4QkI3VkVmNThQMXZ3RkJOLWQtMTNEOXRlbmFuU2ZETkhmOGRvQTFCNi1DNXVjS2NCU0MtVWQ1WEFBMnhxVVZkUQ?oc=5)
+
+---
+
+### [British Boy, 6, with childhood dementia targeted by £100k online scam](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXRZeEM0SWVscjI1b1ZVdk5EZEFvZWQ1RzZIWlZwNG1rVFdmNmlDbGgzZ1dOa2NBMFVhXzNfYUtLUEJ6bmo5MEJoNnUtMXZPRVBTdGY3RUxLcnpIRmo2UUtNcTBUc2ZQZU1SMDlGcjhFcFhTZDU1QThlX041d0EzTUJXN2NlZU00NUxUQ0tmd3Y5Vmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXRZeEM0SWVscjI1b1ZVdk5EZEFvZWQ1RzZIWlZwNG1rVFdmNmlDbGgzZ1dOa2NBMFVhXzNfYUtLUEJ6bmo5MEJoNnUtMXZPRVBTdGY3RUxLcnpIRmo2UUtNcTBUc2ZQZU1SMDlGcjhFcFhTZDU1QThlX041d0EzTUJXN2NlZU00NUxUQ0tmd3Y5Vmc?oc=5)
 
 ---
 
@@ -479,66 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNO
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
-
----
-
-### [Higher risk of acute kidney injury both before and after dementia diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
-
----
-
-### [Eat This Many Cups of Berries a Week to Reduce Dementia Risk, Dietitian Says](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
-
----
-
-### [Dementia fears fuel an $11B global market in unproven brain supplements](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NcG9OTThLRGFMY1pxNGlVYjZFUndjMEVldTBEQl8yaFhETDJWLVlqYS1HdjlHQlpGdVZoYlN5UnVHLVF1c2l6VWg5Z2ZSeC05dXdidUU3alNUUkpWLUM4N1o1cFBEZENMVUkzcFVxejNCc3NmNG5ocVZmbVd1dw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [CNN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NcG9OTThLRGFMY1pxNGlVYjZFUndjMEVldTBEQl8yaFhETDJWLVlqYS1HdjlHQlpGdVZoYlN5UnVHLVF1c2l6VWg5Z2ZSeC05dXdidUU3alNUUkpWLUM4N1o1cFBEZENMVUkzcFVxejNCc3NmNG5ocVZmbVd1dw?oc=5)
-
----
-
-### [Major Trial Challenges Popular Approach to Reversing Cognitive Decline - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cognitive decline</span>
-
-<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
-
----
-
-### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">functional neurological disorder</span>
-
-<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
-
-Source: [Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
-
----
-
-### [Focal Hand Dystonia of Spinal Origin Misdiagnosed as Functional Neurological Disorder: A Case Report](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dVJBcXBNVUZwSGI0amV1UE96Z2l2OGF0NEdMbHdwenQ0bl9MZmE4VGRIU0JHeUFWUVBCR3dxVFRJaXNYbi12dHNobFJ3QTA0NlR5QkdGYS0tT3hjMjR0NVZzdWhGQVB5eDByM1hoU0tWWXRYeEVNV2ZaT240R0NFdTVkcmZoR0N4QjRSQ0ZiSks4T3pPMnRCcENhSmdVQXRlMWRuV1BoTVU4cGFveUI2Nldkc1o4b3Z1M2Q0akRvS3JReGc5NjRxbS1BZlZKM3VpUXVUMWJMejVQRFAtRVN0MUQ3aUNGZTNR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">functional neurological disorder</span>
-
-<span class="news-basis">Link: “functional neurological disorder” → predicted indication “psychogenic movement disorders” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxONzlNVFY0dVJBcXBNVUZwSGI0amV1UE96Z2l2OGF0NEdMbHdwenQ0bl9MZmE4VGRIU0JHeUFWUVBCR3dxVFRJaXNYbi12dHNobFJ3QTA0NlR5QkdGYS0tT3hjMjR0NVZzdWhGQVB5eDByM1hoU0tWWXRYeEVNV2ZaT240R0NFdTVkcmZoR0N4QjRSQ0ZiSks4T3pPMnRCcENhSmdVQXRlMWRuV1BoTVU4cGFveUI2Nldkc1o4b3Z1M2Q0akRvS3JReGc5NjRxbS1BZlZKM3VpUXVUMWJMejVQRFAtRVN0MUQ3aUNGZTNR?oc=5)
 
 ---
 

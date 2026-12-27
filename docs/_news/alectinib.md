@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alectinib. 9 predicted indications."
 permalink: /news/alectinib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Alectinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Alectinib?">
-<strong>Alectinib</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Alectinib</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Alectinib with the latest he
 <p><a href="{{ '/drugs/alectinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [Navigating TROP2-Directed ADCs in EGFR-Mutated NSCLC and Metastatic TNBC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
 
@@ -220,16 +220,6 @@ Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [TODAY.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWThmM3hrLURPb2tuVUZqZ3lpTjBEel9GWnZxTXVnWlFTaFk2ekU0dkVwSDFjZUJEaGVxbC1QYlU2ZXpiaUJPRHNuMVlZN1BvVHF0cExJQ0hUS1VYOUw2OWFac2xUZWJUOEMtTVJuNXNwNW1lU3JyVUlUWTdMeGQ2SUNLQWx4SEE?oc=5)
-
----
-
-### [Something in New York City's Soil Kills Lung Cancer Cells](https://news.google.com/rss/articles/CBMijgFBVV95cUxQa05CZWg4aDU5ZUJ3ZXhMM002LWVweUxHazZpQWlReU9vRWc3SzZNdkk4ZFBLR2JzaGc1cHhQejlqX0lTY2NIVGtzeE5JRGFzVWs1cUs5dmwwZXREVDBvTk9NNW44R3VXblp6S0pvRHBzczdlTDlKRlc1YndpUlV3Z1p0eUREaGZnTWw2Y1hR?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung cancer</span>
-
-<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMijgFBVV95cUxQa05CZWg4aDU5ZUJ3ZXhMM002LWVweUxHazZpQWlReU9vRWc3SzZNdkk4ZFBLR2JzaGc1cHhQejlqX0lTY2NIVGtzeE5JRGFzVWs1cUs5dmwwZXREVDBvTk9NNW44R3VXblp6S0pvRHBzczdlTDlKRlc1YndpUlV3Z1p0eUREaGZnTWw2Y1hR?oc=5)
 
 ---
 

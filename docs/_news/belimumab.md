@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Belimumab. 6 predicted indications."
 permalink: /news/belimumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Belimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Belimumab?">
-<strong>Belimumab</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
+<strong>Belimumab</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Belimumab with the latest he
 <p><a href="{{ '/drugs/belimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Viral Infections Linked to Higher Autoimmune Disease Risk - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
+
+2026-12-26 <span class="news-indication-tag">autoimmune disease</span>
+
+<span class="news-basis">Link: “autoimmune disease” → original (approved) indication</span>
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
+
+---
 
 ### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 31 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 32 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+2026-12-26
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
 
 ### [Her Mom Has Lost Her Trust, And When She Fakes A Heart Attack, The Daughter Refuses To Call 911 And Leaves Her To Face The Consequences Of Her Actions](https://news.google.com/rss/articles/CBMikAJBVV95cUxQWTJGeWtqd0J0a3JiQU5Ld0pqb1lBTEQ0aGVTTE9rbzNQbzV2ZEZrc3lxQ05YRjh2ajNyVFBYTkZBNWVwdkNqTUxlTVBBdlUtV0NtTGhzNVVlOGdROHZWQkphMUxDTWY4eGtyeEt4RWJoR2FrT2xOamh6QkNXc3p2NDRlZVhtdEtGSEl0Q29Ld2RTRzlfNGwwQnFUR0t0MkRZaU1DZlUxVnF1QVg1LXhqT3lMUGNmbGpTVDhCSnlkRExXNGtSek5tMDNHRlBNNFNsMVFVcXA3UXlrYU9jbXNINFRzMXhTbDM1T2dOZ19WTTliUkZRZ2dJVGlOM1RLZlRoOVphTndPSFhSNWcxbi15TA?oc=5)
 

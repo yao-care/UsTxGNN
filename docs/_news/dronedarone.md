@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Dronedarone News
@@ -60,6 +60,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWhsTi1BUDliY1dCeHBDb2tlNnRGRTlCVmRXTUZaTkpzenNoUjB1T3RYZG8tTzduenZmaE54NFJnMkpXS0QydE0zcVlCbWxsS2lvaWJNT1hrUUVCQ1JJMlVLSnhHR3ZKZ1JieDFRajIxelVtMWFtbG5hUDVoTjBDODIzd0F2MkFHcFBPcEdIamFrcVNEaVVwWnUtQTJzVmR2N1V2RVNwYTUxVFBiTElQaTdR?oc=5)
+
+---
+
+### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [The News Mill](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUU9
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Kalinga TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSDg2c0stSTVOLWVLcjVzM1RKMlZZVGVUb2NPOXlPVUl2TGdleTA1Z3JqMFgwNVh2ZU1GekVhWUYzNUhEeEdCNzBGNS1XU1EyWC15UXpIM05EZUZXeURWNmZEZHFsMWg1b2VkM0xLLS1EQ09aTGlnZ09pRktiS0FTLVVvN21zdmp2eHoyUEZqUFBlZkNLRmcxRg?oc=5)
-
----
-
-### [Intervention for 17 patients in 6 days in Van! Cold weather increases the risk of stroke](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
-
-2026-12-16 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Haberler.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81SWdsY016RHlCQ1F1OW84TG1td0Jjb3lERGlYTDRMMWI0T2JpdU9jZmxsV2JGZ2pXOGRURG5SSzZBWElWRG9hbTE4UURKWjFXNVJTVVJYOF9OenhpdU1lcFF0OXpHbjV4SDdTcERrWWxNSjc4NVZ3cllzTXlWNXp4NDJDUHNtSlow?oc=5)
 
 ---
 

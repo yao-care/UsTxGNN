@@ -3,9 +3,9 @@ layout: default
 title: "autoimmune disease (lupus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune disease (lupus). 23 articles, 2 related drugs."
+description: "Health news about autoimmune disease (lupus). 24 articles, 2 related drugs."
 permalink: /news/lupus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # autoimmune disease (lupus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune disease (lupus)?">
-<strong>autoimmune disease (lupus)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>autoimmune disease (lupus)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “autoimmune disease” 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Viral Infections Linked to Higher Autoimmune Disease Risk - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
+
+2026-12-26
+
+Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
+
+---
 
 ### [FDA clears new hypertension drug and widens Cablivi use as Saphnelo succeeds in lupus trial - Manufacturing Chemist](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSExzcEtmeDZ0bXpRMTdaNVAyM3JBaVlzaktCamhtRFpFcE9zR0dzOThrekR5UkxIaE9zZkhhbWFYWldjT1BLQktXdmRnSkpQY00wU2doazdKbTJTR3Q0dUp6cmRHUzhqcUhJeXdGbGlfTVhhTG5BN01xLXFWRGtlMkYtSlMta2tzcHpHWg?oc=5)
 

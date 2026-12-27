@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "tinea corporis News"
+title: "ringworm (tinea corporis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tinea corporis. 1 articles, 4 related drugs."
+description: "Health news about ringworm (tinea corporis). 2 articles, 4 related drugs."
 permalink: /news/tinea-corporis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# tinea corporis News
+# ringworm (tinea corporis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about tinea corporis?">
-<strong>tinea corporis</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about ringworm (tinea corporis)?">
+<strong>ringworm (tinea corporis)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “tinea corporis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “ringworm” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “tinea corporis” and 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Pustular Tinea Corporis in an Immunocompromised Patient: A Case Report](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
 
 2026-12-21
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaWhiVThra1pLcmtyRkVMR0ZINENTTmJ2YjN4UG9yUHpDTjNZYkh6c0JWNm10QUdmcU5pWUtKYjFXWDZNdk51SkJlRWhlWGhOZGtNZzRVd1BtN1U2MG52U0E0STFESUF3Y3hlcGQ0U0RYWjJYUnZxbnVJbnpRRk1hRHlHNWcwVXppekhnUFVTRmZ0a3RqUFFRQkVMUk5Gb1lsSThvdDMyRzZCLXY4?oc=5)
+
+---
+
+### [Ringworm is no joke, but this is one of those pet-care moments where the whole household gets involved. Foster life means fast learning and plenty of "wait, what do we do now?" - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygJBVV95cUxQNXBGRVFwUVE3SzB3OVJkejAxQnZDMmt1Y05mcXNMRTFod3ZyQU14NWpKZ2ZIMk55SjdPVjlvMWpYb1JLelpZUFZsb2k4Y3VnRm1waVRRVnFsOWFGVFFBTlIxSXdteVZ6WngwQWt6ZDZuWTJjWlg2dWxPUHNsMXd0YTc4dHNPUWlQZ2ctSmdpendXaW42QXh6R205VXByU1JQak1Uamp5ZFBFRktwTXFVOUpLOTVmNV91eFJCaFg1VjVNTGl1NW80VHJXOFZJN2tWTHFwd1k4dkhnenhESDBTa3h4MFVRZkRGRHZqQTFmbTEtckpwRFo2ejM1OVI0NHUxa1Y3dVBmZ2pCcmZjcjFkV3lEdlhsOTVKckR2Wk1YYVFrcXhXNFZRRFNBY0g4OW5RdktmMHJHeXNwaWVtbGJtbUQ5MkduVW1CMWc?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygJBVV95cUxQNXBGRVFwUVE3SzB3OVJkejAxQnZDMmt1Y05mcXNMRTFod3ZyQU14NWpKZ2ZIMk55SjdPVjlvMWpYb1JLelpZUFZsb2k4Y3VnRm1waVRRVnFsOWFGVFFBTlIxSXdteVZ6WngwQWt6ZDZuWTJjWlg2dWxPUHNsMXd0YTc4dHNPUWlQZ2ctSmdpendXaW42QXh6R205VXByU1JQak1Uamp5ZFBFRktwTXFVOUpLOTVmNV91eFJCaFg1VjVNTGl1NW80VHJXOFZJN2tWTHFwd1k4dkhnenhESDBTa3h4MFVRZkRGRHZqQTFmbTEtckpwRFo2ejM1OVI0NHUxa1Y3dVBmZ2pCcmZjcjFkV3lEdlhsOTVKckR2Wk1YYVFrcXhXNFZRRFNBY0g4OW5RdktmMHJHeXNwaWVtbGJtbUQ5MkduVW1CMWc?oc=5)
 
 ---
 

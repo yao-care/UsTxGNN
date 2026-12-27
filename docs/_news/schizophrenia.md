@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenic (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 14 articles, 11 related drugs."
+description: "Health news about schizophrenic (schizophrenia). 26 articles, 11 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # schizophrenic (schizophrenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>14 news articles</strong> and 11 related drugs.
+<strong>schizophrenic (schizophrenia)</strong> currently has <strong>26 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,13 +45,109 @@ This page brings together the latest health news about “schizophrenic” and l
 </ul>
 </div>
 
-## Related News (14)
+## Related News (26)
+
+### [Man with schizophrenia transported for hallucinations and insomnia, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
+
+---
+
+### [Trouble Telling Smells Apart Is Tied to Schizophrenia Symptoms in New Brain Study - Around Prague](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVFjR0JJWXhTWVZqVGc2MXFuazdFUkZTVFA4bEVwYUtlMm1XdkFVb2E4Y08yc1FqaG15czVNY19kV1ZBQUJxSjN3M0VaeUc1d2N4YWlmN3Q5Ym0zR0dSTmRNenhWc0xmZUF0V09HUGQ4QUJTZy03aXhEWUtkQVFOZnRsVDc3YnNjdVBkME5tVG14d0ZYSWRBQzVOczZERWFaSU5tTldmd1o2d1dGZjBwYThZOHJfQQ?oc=5)
+
+2026-12-26
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVFjR0JJWXhTWVZqVGc2MXFuazdFUkZTVFA4bEVwYUtlMm1XdkFVb2E4Y08yc1FqaG15czVNY19kV1ZBQUJxSjN3M0VaeUc1d2N4YWlmN3Q5Ym0zR0dSTmRNenhWc0xmZUF0V09HUGQ4QUJTZy03aXhEWUtkQVFOZnRsVDc3YnNjdVBkME5tVG14d0ZYSWRBQzVOczZERWFaSU5tTldmd1o2d1dGZjBwYThZOHJfQQ?oc=5)
+
+---
+
+### [A Fading Sense of Smell May Offer Clues to Schizophrenia in The Brain](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3NSQVdyYUtaVkRVSHV4T25QekVJc2NROUtwQi15LXFYcWR6QmJRelIxQmFFTVdjTGo5VGYyRlRPdGs2YTIwMzhWUVBqSmxLenFMS3I5NEpQWkdDZm41Y19PQU1yaXo3MGVoQ3Bqa194MEdUV2tmTWE1VU8yRThHMXFRUFQwYXVzXzVHNWhtbkhYRDBYZmhVMzBveU5kT0U?oc=5)
+
+2026-12-26
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3NSQVdyYUtaVkRVSHV4T25QekVJc2NROUtwQi15LXFYcWR6QmJRelIxQmFFTVdjTGo5VGYyRlRPdGs2YTIwMzhWUVBqSmxLenFMS3I5NEpQWkdDZm41Y19PQU1yaXo3MGVoQ3Bqa194MEdUV2tmTWE1VU8yRThHMXFRUFQwYXVzXzVHNWhtbkhYRDBYZmhVMzBveU5kT0U?oc=5)
+
+---
 
 ### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
 2026-12-26
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
+
+---
+
+### [Woman experiencing schizophrenic episode at home, Summerville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVNQbnRHYU83MUVaVl85T0dsTjZpSkdBNVdKeEVhcHc1ZjdEcFk0NWJ4TmdVYUdwV09vWlVxOGVhSWJHaU5zT0xYUC1FaG9CbEFUMVltMEZtaUZqX1N2TXNnRlZ3LXE3aDJtSE44bEx2bUpwMjVWQ3dyMHR1cUNGNFFuQWFwVU5iWE1JbnR5bjctU29JOG5PYzNCVF91a3VBaWF5aUZ4Ym9PaFcwWmpCLUhQd3RVdDZwemNWbmFGbHFZZWc?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYVNQbnRHYU83MUVaVl85T0dsTjZpSkdBNVdKeEVhcHc1ZjdEcFk0NWJ4TmdVYUdwV09vWlVxOGVhSWJHaU5zT0xYUC1FaG9CbEFUMVltMEZtaUZqX1N2TXNnRlZ3LXE3aDJtSE44bEx2bUpwMjVWQ3dyMHR1cUNGNFFuQWFwVU5iWE1JbnR5bjctU29JOG5PYzNCVF91a3VBaWF5aUZ4Ym9PaFcwWmpCLUhQd3RVdDZwemNWbmFGbHFZZWc?oc=5)
+
+---
+
+### [Monica says Shannon Brown has schizophrenia and needs medication](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGFsWC1ockpEcGNPZ0EzSHFNTlZOUzJLZm9lYmdwRW5IakpIMVpfZDZjN3R4OVNKUXZEc0xPSldrSnkyaHFxOTRCWDVHLU83NFBBcDVhUS1tZDA0bDZRMlVtYk1ZSjVKemkyN19vWmJ2Y2ZNMG0waHNmRU9RWFN4TkxlZi1xa1ROSzM4?oc=5)
+
+2026-12-25
+
+Source: [dukagjini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGFsWC1ockpEcGNPZ0EzSHFNTlZOUzJLZm9lYmdwRW5IakpIMVpfZDZjN3R4OVNKUXZEc0xPSldrSnkyaHFxOTRCWDVHLU83NFBBcDVhUS1tZDA0bDZRMlVtYk1ZSjVKemkyN19vWmJ2Y2ZNMG0waHNmRU9RWFN4TkxlZi1xa1ROSzM4?oc=5)
+
+---
+
+### [Male with schizophrenia transported to hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnl5eTdmUVY5ZExMRGpWN2xhVjVKS3B0UEhpZzRLQ0FwaTh5TVk4QzZaLTNXNW9LLUpGLWJhVnZ5bXRmNVJYVGpaWHpOZUxyRTYwVUQzNElPdm81NEIyNl95RjhKTEtVRWVac2MtZ0NlYlpiRlJIUGp4a1BhMVUxb1YtM2ozcFB3N0c5X0VSemk3aDRXSU9YV0U5ckNncElMWEQwWFpoTnA0LWRjUVFIczVXV3E3QTJfLWt4d2FqVHM0UQ?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnl5eTdmUVY5ZExMRGpWN2xhVjVKS3B0UEhpZzRLQ0FwaTh5TVk4QzZaLTNXNW9LLUpGLWJhVnZ5bXRmNVJYVGpaWHpOZUxyRTYwVUQzNElPdm81NEIyNl95RjhKTEtVRWVac2MtZ0NlYlpiRlJIUGp4a1BhMVUxb1YtM2ozcFB3N0c5X0VSemk3aDRXSU9YV0U5ckNncElMWEQwWFpoTnA0LWRjUVFIczVXV3E3QTJfLWt4d2FqVHM0UQ?oc=5)
+
+---
+
+### [Man with schizophrenia leaves hospital during suicidal episode, Columbus OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxORUpfbG1USmIzOWNmc0Z3UmJfak9Oc0ItS1hiSjhtZDVQbVFFaVc0ZEt0Umluc0JPdS02M3ZUMU95NlRobzU3bE5uQVpadkJtckFmaWY3U2N3SW8yRm5tV1ZlOWdQZkNrcWdza0xWcnNWdUVGRExrdXppeXo3WnByMTF1LTl4eDVwNlRXcW1LUTNCUENHWHNTRTlwbTJJZ05ZOGN6QVpqZ3BramNUMWF3VnA3NXlxYWRnQm1NQng0d05TTjV0SlE5T3VoaWs?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxORUpfbG1USmIzOWNmc0Z3UmJfak9Oc0ItS1hiSjhtZDVQbVFFaVc0ZEt0Umluc0JPdS02M3ZUMU95NlRobzU3bE5uQVpadkJtckFmaWY3U2N3SW8yRm5tV1ZlOWdQZkNrcWdza0xWcnNWdUVGRExrdXppeXo3WnByMTF1LTl4eDVwNlRXcW1LUTNCUENHWHNTRTlwbTJJZ05ZOGN6QVpqZ3BramNUMWF3VnA3NXlxYWRnQm1NQng0d05TTjV0SlE5T3VoaWs?oc=5)
+
+---
+
+### [Welfare check for man possibly with schizophrenia at hotel, Howell MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaHdzRnc0N3JGQkJ3a1lqZTA1aVpYLXpTUFVxeVFldUxhVHJjTGFMdlBMc3h3dzQtMmp1d0lSb2pGVGQ0bzRfeENEaXcwdlcxd1dfcnNua3JuNlo4SUhZQ051bE5hbTYwUGFPX20zdWtiT2tTUE9EbEFoeE1ac3pWamk3MkRUbXFLekZtNjl5LU1OSlRiTjdGNHdpLWNXQXI4WGVVRFJHSkdJLW1FZDVRcm5OY25Pb2R0SnVWNHkyT3g0RVdC?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaHdzRnc0N3JGQkJ3a1lqZTA1aVpYLXpTUFVxeVFldUxhVHJjTGFMdlBMc3h3dzQtMmp1d0lSb2pGVGQ0bzRfeENEaXcwdlcxd1dfcnNua3JuNlo4SUhZQ051bE5hbTYwUGFPX20zdWtiT2tTUE9EbEFoeE1ac3pWamk3MkRUbXFLekZtNjl5LU1OSlRiTjdGNHdpLWNXQXI4WGVVRFJHSkdJLW1FZDVRcm5OY25Pb2R0SnVWNHkyT3g0RVdC?oc=5)
+
+---
+
+### [Monica Says Ex Shannon Brown Has Schizophrenia in Plea for Prayers](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCT1d5ZFRPU2N1NVVIUFN4dFZyU0t2WkFnWmR1eTZLbU5VUUcwMzJIazdadU81OEpxTGNzdkljdjRFLU5rSmxMVU1VdVllRnBCVTRibkx2UnNWRzAwRlpQd21RTE1Udk9ITjZycU5tY3luTzlDcnc2dWgzOA?oc=5)
+
+2026-12-23
+
+Source: [AOL.ca](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCT1d5ZFRPU2N1NVVIUFN4dFZyU0t2WkFnWmR1eTZLbU5VUUcwMzJIazdadU81OEpxTGNzdkljdjRFLU5rSmxMVU1VdVllRnBCVTRibkx2UnNWRzAwRlpQd21RTE1Udk9ITjZycU5tY3luTzlDcnc2dWgzOA?oc=5)
+
+---
+
+### [Former Lakers guard Shannon Brown’s rant leads Monica to reveal his schizophrenia diagnosis - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9HMEZGdjJVZEdsdnZkRjZQYlFaZG1KM2x3QzhNVi1TNFJNZ3Njb3RjZGVocDZJd1BFeFZzRTB3clROYW4xeFpGazlmU3JxZXhGSjZmOHZYNHl2bjBJdmM2YnZGUktSdmNEcm1ubVdZa0ZxUHVCQ2txb1BEc2JnRHBnMlF0by1aQWk5WDlyaG5WZV94Sl8wSVJPdkZZd1FYczgwbjNscW0wdVBiV2N0QkttWW9yM2tiY3M1ZUNR?oc=5)
+
+2026-12-23
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMF9HMEZGdjJVZEdsdnZkRjZQYlFaZG1KM2x3QzhNVi1TNFJNZ3Njb3RjZGVocDZJd1BFeFZzRTB3clROYW4xeFpGazlmU3JxZXhGSjZmOHZYNHl2bjBJdmM2YnZGUktSdmNEcm1ubVdZa0ZxUHVCQ2txb1BEc2JnRHBnMlF0by1aQWk5WDlyaG5WZV94Sl8wSVJPdkZZd1FYczgwbjNscW0wdVBiV2N0QkttWW9yM2tiY3M1ZUNR?oc=5)
+
+---
+
+### [Ex-Wife of Two-Time NBA Champ Begs Public for Help Locating Him Safely, Says He Is a 'Diagnosed Schizophrenic' - The Western Journal](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlhCNXdwUDZwMnRYVmJHcWhJLVNfSHRnM2lHTklkTFhCUWRkRXk3UWdmRHdHb0dZNl9CT1Rhdk1HOFJtYTF5ckJXNEJpc2dpVXZCNXd1MkE2WmtHOV9NWXVMbFl6MFk1UG9CUjkyQ3k3UmlsZ1ptVkxncG5yNG5VMmRudHV2ZjcwZmYzdzBRbEg1RGNQRThaZmF3VWd3M05zd3pJR2VrM1owWjBhLUZMVVhHZ2lPS1hsOWJFT2lzdHdRelU?oc=5)
+
+2026-12-23
+
+Source: [The Western Journal](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlhCNXdwUDZwMnRYVmJHcWhJLVNfSHRnM2lHTklkTFhCUWRkRXk3UWdmRHdHb0dZNl9CT1Rhdk1HOFJtYTF5ckJXNEJpc2dpVXZCNXd1MkE2WmtHOV9NWXVMbFl6MFk1UG9CUjkyQ3k3UmlsZ1ptVkxncG5yNG5VMmRudHV2ZjcwZmYzdzBRbEg1RGNQRThaZmF3VWd3M05zd3pJR2VrM1owWjBhLUZMVVhHZ2lPS1hsOWJFT2lzdHdRelU?oc=5)
+
+---
+
+### [Monica Says Ex Shannon Brown Has Schizophrenia, Asks for Prayers After His Concerning Posts - Us Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHFhVmdKWjYtRDRuTHpRN3VUVmppUnB1UDQ1VF9PVHo2di1yaklmNHN1aEgxaDlOWl9xUVRWdWItS1d4RDJ4aG92Yl8zVmdtSElSQnpaNnRfaVlLWHJvaGRWS3IzRkxiQ3ltdzlkRDJsQ2hEcThjTk41RTdZaC1qajRqaEpGSDdYMVNqUWZyMzZ5aHFJbE95NWd5WHRtVkRWbjhCMg?oc=5)
+
+2026-12-23
+
+Source: [Us Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHFhVmdKWjYtRDRuTHpRN3VUVmppUnB1UDQ1VF9PVHo2di1yaklmNHN1aEgxaDlOWl9xUVRWdWItS1d4RDJ4aG92Yl8zVmdtSElSQnpaNnRfaVlLWHJvaGRWS3IzRkxiQ3ltdzlkRDJsQ2hEcThjTk41RTdZaC1qajRqaEpGSDdYMVNqUWZyMzZ5aHFJbE95NWd5WHRtVkRWbjhCMg?oc=5)
 
 ---
 

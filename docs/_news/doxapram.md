@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxapram. 10 predicted indications."
 permalink: /news/doxapram/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Doxapram News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Doxapram?">
-<strong>Doxapram</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Doxapram</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Doxapram with the latest hea
 <p><a href="{{ '/drugs/doxapram/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (15)
+
+### [RSV can cause respiratory failure in young children, experts warn - Sinar Daily](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmRPdUE3dVNBVXFzbzctQnRhdi01cDQtWHgxYUVOR0d4MVVmZTJqMWo1TU1IdjhqeG5RVmlIdnZkc3FqZzNUYlhTaE1QN0pmVjI1WUdnSzgzZmNtQndxUHNxWGZKOFhrandkR2M0Vlo4RG84WU9mVUlJdjVWclRrb2I3ZEhUNExYT2l1OEJ5N3YtckI1Z1h0VzJVTnUtSVNUM1Jpb0JxYkdFMmlvZGtURDdVNDFoeFpVWVo3eA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [Sinar Daily](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmRPdUE3dVNBVXFzbzctQnRhdi01cDQtWHgxYUVOR0d4MVVmZTJqMWo1TU1IdjhqeG5RVmlIdnZkc3FqZzNUYlhTaE1QN0pmVjI1WUdnSzgzZmNtQndxUHNxWGZKOFhrandkR2M0Vlo4RG84WU9mVUlJdjVWclRrb2I3ZEhUNExYT2l1OEJ5N3YtckI1Z1h0VzJVTnUtSVNUM1Jpb0JxYkdFMmlvZGtURDdVNDFoeFpVWVo3eA?oc=5)
+
+---
+
+### [Warning of increased risk of stroke, heart attack, and respiratory failure during days of intense cold.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEZYRC1fSFp6N1FmSGZ3ME9ValdEZnlqSUlDaVA5VW82TmFadWhVU3Z6N0VXeHpXQW92X1lrZDRoVlAwVFB2QnNyRlJvN1ZUTmM0M3pubFF4SjNxMWlOY1lNOFR4WG1GUXN6T2J0WTZXVG9KSWVMRVh5Y3E4NmZ4MWFIZjI2VmMyMEZlRkpNZ1F0UlNvUm93YllsUHZRRjdtUk5CV01qanVmNlY2?oc=5)
+
+---
+
+### [Patient with respiratory failure moved to hospital bed, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYzJKLWNrYWJXTEhzX0UxOEs5R2Q3QmY2Z0xSdTFFUi1BZzFtRU9WMllXQjNUc3g3OG5zZHNxdDJfdksxZmQ2NThocFBsZkxoSkdwNTIxZXpHQnotQkNjQ1hkWUNQZG5oQnRBTjJzRGR1R00xME9JcW5FbGgxMG1YWEdSemhmenJGdERnVHFOMC1oZV9rdzA4eko3Y1N5clVZQXA3Qm9ST2ZRNm5nbGpBMlBUZjlfSnRhSHFLT05VNWhqMTZhb0FJ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYzJKLWNrYWJXTEhzX0UxOEs5R2Q3QmY2Z0xSdTFFUi1BZzFtRU9WMllXQjNUc3g3OG5zZHNxdDJfdksxZmQ2NThocFBsZkxoSkdwNTIxZXpHQnotQkNjQ1hkWUNQZG5oQnRBTjJzRGR1R00xME9JcW5FbGgxMG1YWEdSemhmenJGdERnVHFOMC1oZV9rdzA4eko3Y1N5clVZQXA3Qm9ST2ZRNm5nbGpBMlBUZjlfSnRhSHFLT05VNWhqMTZhb0FJ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW9EMTdYdUgzd1hjTmdvUTByaDV6dW10NjFmUFZxUnpsdWQ2TkFncThTUDR5MzktZHVYeFB5LVpjS1dKTkhCcXFHczAwZTBadF9BRTVFSWlfblAyZlU2akhyUTBaRGV5c1JwZTItakxvVElVaHNzMkNDb29XS0NmZWxSOEhiZEQ5Wms5M1VYZGFWTWt3SEdka3VnSTZPM2xxQmJlWXc2eUZyNll5SW54Rko2OGk0dTIxRGNudEg0VEdOSmQ4RmlOeXQ5YWw5dw?oc=5)
+
+---
+
+### [4-story house fire in Ho Chi Minh City, one victim suffered severe respiratory failure complications](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWotcVZwR3prelN6MkN4bXpXRXBtLVhhamxNMFprMkszVlNRWF9lWi1LaTNqdGZxWWFZNzdvMnk0cG1WWGRZRF8xY3ZWb2RmUmhERE13ejJvbW5RZ0E0M25sOXBYd1BpTkx5NWc1ZE9Edlk3Qmt6Y2pOZTE5Zml5OExFai1ndGUzQXEydWZxZTh3NVQ2a1dHV0VRTU9Xc25GUW1NM3hTQlVrUnYtNGlSZFlvSUk?oc=5)
+
+2026-12-25 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWotcVZwR3prelN6MkN4bXpXRXBtLVhhamxNMFprMkszVlNRWF9lWi1LaTNqdGZxWWFZNzdvMnk0cG1WWGRZRF8xY3ZWb2RmUmhERE13ejJvbW5RZ0E0M25sOXBYd1BpTkx5NWc1ZE9Edlk3Qmt6Y2pOZTE5Zml5OExFai1ndGUzQXEydWZxZTh3NVQ2a1dHV0VRTU9Xc25GUW1NM3hTQlVrUnYtNGlSZFlvSUk?oc=5)
+
+---
+
+### [83-year-old female with respiratory failure in ICU, Ahoskie NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZNNDhEMFM0ZjB0Y2VOV0Itckhsa1MtbXlmWEg3dFFqa28wdGNLR01iT0ZUQ3pRQmFQYmRHTXFraTBGcnZqZ1J6X1ZGY1FKSkU1UkE5VVpQbUVLR2FMeUszbklsWFd3MjBkUnAtcS1RY0pYY2l3QVVUWTFFOUxvWGF3aTdRbUdqaXAwZjFJc2J4M0VGenJ0R0VUd0kxRzZzTC00d0dndndlenIxRU5JY2lhNmxqX0swQ1I0Mjllb2JJUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZNNDhEMFM0ZjB0Y2VOV0Itckhsa1MtbXlmWEg3dFFqa28wdGNLR01iT0ZUQ3pRQmFQYmRHTXFraTBGcnZqZ1J6X1ZGY1FKSkU1UkE5VVpQbUVLR2FMeUszbklsWFd3MjBkUnAtcS1RY0pYY2l3QVVUWTFFOUxvWGF3aTdRbUdqaXAwZjFJc2J4M0VGenJ0R0VUd0kxRzZzTC00d0dndndlenIxRU5JY2lhNmxqX0swQ1I0Mjllb2JJUQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQc2pJQlh2OG1wdGI3Qm9DTmpLLVRsRU1MbGdEUWRpektlNERJWVJPN2JpMEc5R3RSazJ0NEktamkwWkNfNFQ2a0djS0QxUmlFTy1pZE5vNVhFeC1BQWsyZ0NOOUlTWXFpcmpGdEwwMzJwd3RObGhISldlam9mLWY5dmt4OHhHbl9JOTdQQmZISUJMV2JhMDB0Tjl2M21yLTlpVi1Cejd1VGQ3YXp4b1ZSaExXc0hzbEc2aUhwWnZBLUxJZVZDaGc?oc=5)
+
+---
+
+### [56-year-old man with respiratory failure airlifted to ICU, Murfreesboro TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzExMFdfZUttMFJxZC1kY1Q2aU8tUldxYzZnVXlUVnBxc1lJRlBxZmZ4THlWcVcxaVdsUHZWcEJ0Z092N2ZVU3BZNnVoYVRGN2lhQlNCVUppYTdlVWprcS13dC1URHRHNTUzMWNKb2JuVmxwNkdsS24zZldaSko3UWlvZExsaENwY2syaDIxdkp1NU5Sa2NLVS1oNUhQNnIwVmJ5YTVvck1pSHI3dmhVTlpiYlR4Si11alpJUS1HMU53MUpDWUlZMjFGZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzExMFdfZUttMFJxZC1kY1Q2aU8tUldxYzZnVXlUVnBxc1lJRlBxZmZ4THlWcVcxaVdsUHZWcEJ0Z092N2ZVU3BZNnVoYVRGN2lhQlNCVUppYTdlVWprcS13dC1URHRHNTUzMWNKb2JuVmxwNkdsS24zZldaSko3UWlvZExsaENwY2syaDIxdkp1NU5Sa2NLVS1oNUhQNnIwVmJ5YTVvck1pSHI3dmhVTlpiYlR4Si11alpJUS1HMU53MUpDWUlZMjFGZw?oc=5)
+
+---
 
 ### [Frankie Valli’s cause of death revealed as ‘pneumonia due to respiratory failure’ - Steamboat Radio](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDN5US1pVmh5aS1iZHdiWjE3WUJMYXdpV1hNUHJIUUd0ZXZvbnhFdVdrTjRNVEg1Uk12RVFpR2NtU2I0eDhEbWtJb0NER01EVEJxX1VTeWhQUnJwa3B1MktENmJnTFV4VUhsUVZXQTdQZnREVDliQXhmOVhnWG5SNlgwX1p6QUtEeTFpbGdvYlNMaXhGWGZpMGdqS2VILUxoYjUwVkw4RGZoMnlCNHRNY05adm1EQXhkeDIydFZB?oc=5)
 

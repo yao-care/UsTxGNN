@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [FPJ Exclusive | My Mother Never Gave Up: Sangram Singh Recalls Battling Rheumatoid Arthritis, Opens Up On - Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cUxNanNDRlV2Q3p0cnVZVEd3eEtoOWdydGVrYkVvUDhLMXVmbWMtVTZPaVdTa1hTTWs2blNpTHRTOXJVbERNMXg1eS1DS01OT2VONHQzOVpfemp1V1BwclpEclZCd0VjZXZHVmI3em02X0Q4N0dWWGpRd1dSOElSVE5FbzN5QXpraUwxRGhSY2JjR3ZKdXRCT2xITkpfU2pTa2ZEZEN0a08wNDk2YkZTMnlSR2FLSUlobGN5YWxZcjQwNXJHMkJPOG41VGFUejRtTEk2NTNWTXJBUFVUeDJTYzBjNWhpLTdEWVV6VUtjUzB5d0NRNzlsQmNDNTdkdUkyVUJ1UkhV0gGIAkFVX3lxTE5KMFE2NGJfRGFMY3EwcGdYby1NZ3l5WTJENFRNcXcyQmk5SU42N1JDUzVVVmhpejRWaGRwMzZpcmtMRFphbjJCODZyZmwtdWdDLWEzMW1RMlZ5am94R25BdlJUalNKSlVwcmV1ejRUcmZHR3NJREt0WVpEUEtZY21ValBRNUhGelpNbWJwcFlRWDZwbXRyb3ZRRXJVSTVPV2FtZHIwTFZ4eG1IeWx5d1BWSDU1bmdGTUU5U3A4YXoyaFVuT292SF90aHFPbU9SQk5YdWdQTmFhY2JzZ214ZjhTTEhrM1NYQy1VRXE5NWhlZTBFbzBZeTVURUJPWmg0cW5vS1M1czZ2SA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cUxNanNDRlV2Q3p0cnVZVEd3eEtoOWdydGVrYkVvUDhLMXVmbWMtVTZPaVdTa1hTTWs2blNpTHRTOXJVbERNMXg1eS1DS01OT2VONHQzOVpfemp1V1BwclpEclZCd0VjZXZHVmI3em02X0Q4N0dWWGpRd1dSOElSVE5FbzN5QXpraUwxRGhSY2JjR3ZKdXRCT2xITkpfU2pTa2ZEZEN0a08wNDk2YkZTMnlSR2FLSUlobGN5YWxZcjQwNXJHMkJPOG41VGFUejRtTEk2NTNWTXJBUFVUeDJTYzBjNWhpLTdEWVV6VUtjUzB5d0NRNzlsQmNDNTdkdUkyVUJ1UkhV0gGIAkFVX3lxTE5KMFE2NGJfRGFMY3EwcGdYby1NZ3l5WTJENFRNcXcyQmk5SU42N1JDUzVVVmhpejRWaGRwMzZpcmtMRFphbjJCODZyZmwtdWdDLWEzMW1RMlZ5am94R25BdlJUalNKSlVwcmV1ejRUcmZHR3NJREt0WVpEUEtZY21ValBRNUhGelpNbWJwcFlRWDZwbXRyb3ZRRXJVSTVPV2FtZHIwTFZ4eG1IeWx5d1BWSDU1bmdGTUU5U3A4YXoyaFVuT292SF90aHFPbU9SQk5YdWdQTmFhY2JzZ214ZjhTTEhrM1NYQy1VRXE5NWhlZTBFbzBZeTVURUJPWmg0cW5vS1M1czZ2SA?oc=5)
+
+---
+
+### [Scottish farmers with arthritis urged to take part in new study - The Edinburgh Reporter](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHBoZ1J6aTdxUmVxRnRPUUc0S3EtVmxIZGJ5S002aUYxRXdBcXdQUnV4RGItZmhfS3QycTYxX01wdlZiSndUWF9BaXJtTnRGNkVKMVFyN2Y4WlVlaUVuc2ZlV2tkZzR3VmtiVWJRdUdPaUZQdHZLVkhxT01fSzlad1dYdlIyRWVqWTNUbTdGTmlEdGZSeHF1cHJNdzRld0huRldfeHVyMm90c0U?oc=5)
+
+2026-12-27 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [The Edinburgh Reporter](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHBoZ1J6aTdxUmVxRnRPUUc0S3EtVmxIZGJ5S002aUYxRXdBcXdQUnV4RGItZmhfS3QycTYxX01wdlZiSndUWF9BaXJtTnRGNkVKMVFyN2Y4WlVlaUVuc2ZlV2tkZzR3VmtiVWJRdUdPaUZQdHZLVkhxT01fSzlad1dYdlIyRWVqWTNUbTdGTmlEdGZSeHF1cHJNdzRld0huRldfeHVyMm90c0U?oc=5)
+
+---
+
+### [Doctors Reveal How to Tell If Your Stiff, Painful Fingers Are Hinting at More Than Just Arthritis](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+---
+
 ### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
@@ -54,6 +84,16 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZ
 
 ---
 
+### [Ilizarov Compression Arthrodesis for Neglected Tuberculous Arthritis of the Knee With Triple Deformity: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxQTzNoVHJsV04yeGM0YnJWOGhHUzVfUHdUVXh2VHFoQUVPTFRsVWY2cXQ2WTM1T2l4YVVMaFE5UTkxOWRzUDV4Q0M1eDlCdkpaOUl3M3dsWDRDcUE1VC15Mm9zTk1TUzg1VVl1TjV1WWxEMVZpWFdYaTJ0SVpFUlQyaWZXdXhIY1V5amNaUWV4S1lCZ2FXdWk2bmhlWDRVNGF6ekVEcHl1Sk5XSzNZTHpOc3pFcGFaZXR2ZU1JRzM4NWx6cURkSzRZdENyLWFWdnp4REFPMjRQUlQ4aUJRam9QYk1YWnMzN0JFMVE1ek1Jb2xlaFl0MFZBenhlQjlPQ3hKbUJUMQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxQTzNoVHJsV04yeGM0YnJWOGhHUzVfUHdUVXh2VHFoQUVPTFRsVWY2cXQ2WTM1T2l4YVVMaFE5UTkxOWRzUDV4Q0M1eDlCdkpaOUl3M3dsWDRDcUE1VC15Mm9zTk1TUzg1VVl1TjV1WWxEMVZpWFdYaTJ0SVpFUlQyaWZXdXhIY1V5amNaUWV4S1lCZ2FXdWk2bmhlWDRVNGF6ekVEcHl1Sk5XSzNZTHpOc3pFcGFaZXR2ZU1JRzM4NWx6cURkSzRZdENyLWFWdnp4REFPMjRQUlQ4aUJRam9QYk1YWnMzN0JFMVE1ek1Jb2xlaFl0MFZBenhlQjlPQ3hKbUJUMQ?oc=5)
+
+---
+
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
 2026-12-25 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -61,6 +101,16 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZ
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Unbiased mattress review site Sleepline releases list of best mattresses for arthritis and joint pain](https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlvU2oydlI2ZThKRlhRN2lIUHNWMUQ5Ym56Ykp5V0tBczNFQnVLOEZ5ZlFzd0dmOElpWkotYWUwaUIwZmFnOGVLT25iWXkwM19NYUhrdUVLQThWUm9JenlUQW55N3F6Mm45VkNjRjJFOTBKYW5sVTh5LU5kVDlGZ1BQcFBoeXVHX1JKRnR3dXdVd1RIdk94VVkzS1NNZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlvU2oydlI2ZThKRlhRN2lIUHNWMUQ5Ym56Ykp5V0tBczNFQnVLOEZ5ZlFzd0dmOElpWkotYWUwaUIwZmFnOGVLT25iWXkwM19NYUhrdUVLQThWUm9JenlUQW55N3F6Mm45VkNjRjJFOTBKYW5sVTh5LU5kVDlGZ1BQcFBoeXVHX1JKRnR3dXdVd1RIdk94VVkzS1NNZw?oc=5)
 
 ---
 
@@ -124,6 +174,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQV
 
 ---
 
+### [Indo-Canadian physician-scientist Dr. Nigil Haroon named to University of Toronto arthritis research chair - The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
+
+---
+
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 
 2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">dermatitis</span>
@@ -171,6 +231,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0lDTHo4LVRQU1ZVZ1RlMWlpSEtuSzNOaGhtcFRNSzZrRjllcXNHTFhhenptaTNoWGFfYUMyQy13TnpwZlRVY0VleVd5dWRYRnNkSEFqY1VpT3ZtV0hIa2ptRElXWUF6a21OZ0Y4Ri1SRndubXNlUEV1dnB1RE5xWkxjSkxLdGJJaWJRODdmd1dOVVFp?oc=5)
+
+---
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
 
 ---
 
@@ -264,9 +334,9 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3F
 
 ---
 
-### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+### [Inflammatory Arthritis Tied to Higher Risk for Venous Thromboembolism Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
 
-2026-12-22 <span class="news-indication-tag">arthritis</span>
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">venous thromboembolism</span>
 
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
@@ -471,76 +541,6 @@ Source: [Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
-
----
-
-### [Grapefruit-based targeted nanoparticles realize effective gene therapy for osteoarthritis](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BcVl0QXR6dTFWVTNRT3JjcVA5VG1iVFhEZzA5Tmc1WE52UFBzT1RSWnBBazRWWTdnNzJoeFVpQ3NPQi0tYzYyNi0za0Q4RWNjNHlkRHd0WVV3Z0ts?oc=5)
-
----
-
-### [Erosive Hand Osteoarthritis Market Outlook 2034: Growth](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOckl6R09ZVC1OTmF3bEtnQldhNV9WZXlvaFp6SV9sdmk3cmxpclpIbEt1dVRfbnlFb0tKa3ZrYkRSMzF1QVhzUzNXOVktN3NOc3NzeElKWnRNNHdvc1lSU2ZFTGQydG1hVU1wSE1xdkJmMlNJeW1UU2M2ckJjQVFFRlZYZTZ2U2diNjlURHp2Ylo0dE9N?oc=5)
-
----
-
-### [Chen Cohen Industries Updates Dermad Psoriasis Therapeutic Cream Labeling on DailyMed](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3VfRDZFWTN4bFNudjJFZUx1a3VEa0xmbnJqWkVUc19ocGprRFFGTm5VU1J4VG90R05CVlgyajB1bWE5d1RYNjBISy0yZmZ2bmhwczZkdmZLcVYzSVZPMXFVZGFyRWU0XzhHX1RmekVzQ0ZZRlp3aENHMHpaZkhtSzh2aXVkUW9nbXRnQnlJbGVWU0tWOTJIangxZzJTcXAxUGJLNGFwck5WS2xVQWtkbU9rcw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [GeneOnline](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3VfRDZFWTN4bFNudjJFZUx1a3VEa0xmbnJqWkVUc19ocGprRFFGTm5VU1J4VG90R05CVlgyajB1bWE5d1RYNjBISy0yZmZ2bmhwczZkdmZLcVYzSVZPMXFVZGFyRWU0XzhHX1RmekVzQ0ZZRlp3aENHMHpaZkhtSzh2aXVkUW9nbXRnQnlJbGVWU0tWOTJIangxZzJTcXAxUGJLNGFwck5WS2xVQWtkbU9rcw?oc=5)
-
----
-
-### [Intralesional Methotrexate Effective for Nail Psoriasis: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Methotrexate</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVljOWY1UmNrSmgxQnJvbXFJTTFESFNYTFgzT0hVN0MtbTFGZmRNYmtDblJQMkhoeXpFWnk0c2dnMWlPbms0TXU1UUtWZTFGZW53R0RNQS14UlNzNDlIZUhpSlFCdzRiVWhfdEVzbkVUQmJBSkxCTDQ3MXlzWmRBTmk0U1J3dUhMZ200OGlSM1ozZ0gyTUFYdXNZMmRqeDZVQ0ZaT1FSOE5pNFRQeFpIOVRaSWEwZFhhckU4?oc=5)
-
----
-
-### [New treatments offer hope for people living with Psoriasis - New Day NW](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVlwTEV6ZzBPQ0djb1NoOUxkdVF0X3NqVjdhNlE0NVZhRnRTT1VzTC1NMGo2SU0xTXhzUHlHaW9wNDljaWYtRXRiV3RGeVlJYzZDVmlSd1YyTEdiX3c0bE40QnlrUEt5RDdfWG8tTXk3TF9JbmFJMGx4eTFBUEhscURpQjZFSWI2aUwweHJKaXZfS2lDMGV6NEVRQlhhejAzYnJKN3hXVzZ3ajNzZHhEY1Y1THBtYi1BR1h0WlhBOHB4UEtZbDRubXJLeEU3bGNyX3ZKMFpHajlmd0dJaWNZRm5YVDBXYXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [KING5.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVlwTEV6ZzBPQ0djb1NoOUxkdVF0X3NqVjdhNlE0NVZhRnRTT1VzTC1NMGo2SU0xTXhzUHlHaW9wNDljaWYtRXRiV3RGeVlJYzZDVmlSd1YyTEdiX3c0bE40QnlrUEt5RDdfWG8tTXk3TF9JbmFJMGx4eTFBUEhscURpQjZFSWI2aUwweHJKaXZfS2lDMGV6NEVRQlhhejAzYnJKN3hXVzZ3ajNzZHhEY1Y1THBtYi1BR1h0WlhBOHB4UEtZbDRubXJLeEU3bGNyX3ZKMFpHajlmd0dJaWNZRm5YVDBXYXc?oc=5)
-
----
-
-### [How to Respond Quickly and Constructively to a Psoriasis Flare - Yahoo News Singapore](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRhZTRXY2hWOE9lS1VQX1BvU3JCbWVfa3Vjc2JlWWwzOTZKTUtpLVRlMUVsWWdLTXNfcGg2ZldjMTRfX2l6Yml6X0NtcHpHWWVidDl6VXJvRGh5Q1VCY2p4T0tqdWlBNWRMWWpVeWxIaGNsa1RTUkYybTdtV0JFQ3d0a1o5a1pEZ1Ffa2FCb3Q?oc=5)
-
-2026-12-16 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRhZTRXY2hWOE9lS1VQX1BvU3JCbWVfa3Vjc2JlWWwzOTZKTUtpLVRlMUVsWWdLTXNfcGg2ZldjMTRfX2l6Yml6X0NtcHpHWWVidDl6VXJvRGh5Q1VCY2p4T0tqdWlBNWRMWWpVeWxIaGNsa1RTUkYybTdtV0JFQ3d0a1o5a1pEZ1Ffa2FCb3Q?oc=5)
-
----
-
-### [The BioPharm Brief: Yearly Psoriasis Dosing, GA, and B7-H3 - BioPharm International](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU9aTW1uNmQ2X0cwelI0b1M0Slp2YU9MSDFEdTNISlB2QjRNTXAzc0tuQXdRN3dyUzRrSEIwUExNR1Raai0xRnhRSEZSdWp5eXlPQjUxV1NSNy1RLUo2bnl2UjE4TGtSUzlVREU4Q2dxcDhoS0daRWhhMy0tVUpVbmRjUUx0azVrV3lCVE9SU3I4Z3Z4UHFqbTBSREJBbjg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [BioPharm International](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU9aTW1uNmQ2X0cwelI0b1M0Slp2YU9MSDFEdTNISlB2QjRNTXAzc0tuQXdRN3dyUzRrSEIwUExNR1Raai0xRnhRSEZSdWp5eXlPQjUxV1NSNy1RLUo2bnl2UjE4TGtSUzlVREU4Q2dxcDhoS0daRWhhMy0tVUpVbmRjUUx0azVrV3lCVE9SU3I4Z3Z4UHFqbTBSREJBbjg?oc=5)
 
 ---
 

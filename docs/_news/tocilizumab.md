@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Tocilizumab?">
-<strong>Tocilizumab</strong> currently has <strong>39 news articles</strong>, with 5 predicted indications.
+<strong>Tocilizumab</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (47)
+
+### [FPJ Exclusive | My Mother Never Gave Up: Sangram Singh Recalls Battling Rheumatoid Arthritis, Opens Up On - Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cUxNanNDRlV2Q3p0cnVZVEd3eEtoOWdydGVrYkVvUDhLMXVmbWMtVTZPaVdTa1hTTWs2blNpTHRTOXJVbERNMXg1eS1DS01OT2VONHQzOVpfemp1V1BwclpEclZCd0VjZXZHVmI3em02X0Q4N0dWWGpRd1dSOElSVE5FbzN5QXpraUwxRGhSY2JjR3ZKdXRCT2xITkpfU2pTa2ZEZEN0a08wNDk2YkZTMnlSR2FLSUlobGN5YWxZcjQwNXJHMkJPOG41VGFUejRtTEk2NTNWTXJBUFVUeDJTYzBjNWhpLTdEWVV6VUtjUzB5d0NRNzlsQmNDNTdkdUkyVUJ1UkhV0gGIAkFVX3lxTE5KMFE2NGJfRGFMY3EwcGdYby1NZ3l5WTJENFRNcXcyQmk5SU42N1JDUzVVVmhpejRWaGRwMzZpcmtMRFphbjJCODZyZmwtdWdDLWEzMW1RMlZ5am94R25BdlJUalNKSlVwcmV1ejRUcmZHR3NJREt0WVpEUEtZY21ValBRNUhGelpNbWJwcFlRWDZwbXRyb3ZRRXJVSTVPV2FtZHIwTFZ4eG1IeWx5d1BWSDU1bmdGTUU5U3A4YXoyaFVuT292SF90aHFPbU9SQk5YdWdQTmFhY2JzZ214ZjhTTEhrM1NYQy1VRXE5NWhlZTBFbzBZeTVURUJPWmg0cW5vS1M1czZ2SA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication; “rheumatoid arthritis” → original (approved) indication</span>
+
+Source: [Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cUxNanNDRlV2Q3p0cnVZVEd3eEtoOWdydGVrYkVvUDhLMXVmbWMtVTZPaVdTa1hTTWs2blNpTHRTOXJVbERNMXg1eS1DS01OT2VONHQzOVpfemp1V1BwclpEclZCd0VjZXZHVmI3em02X0Q4N0dWWGpRd1dSOElSVE5FbzN5QXpraUwxRGhSY2JjR3ZKdXRCT2xITkpfU2pTa2ZEZEN0a08wNDk2YkZTMnlSR2FLSUlobGN5YWxZcjQwNXJHMkJPOG41VGFUejRtTEk2NTNWTXJBUFVUeDJTYzBjNWhpLTdEWVV6VUtjUzB5d0NRNzlsQmNDNTdkdUkyVUJ1UkhV0gGIAkFVX3lxTE5KMFE2NGJfRGFMY3EwcGdYby1NZ3l5WTJENFRNcXcyQmk5SU42N1JDUzVVVmhpejRWaGRwMzZpcmtMRFphbjJCODZyZmwtdWdDLWEzMW1RMlZ5am94R25BdlJUalNKSlVwcmV1ejRUcmZHR3NJREt0WVpEUEtZY21ValBRNUhGelpNbWJwcFlRWDZwbXRyb3ZRRXJVSTVPV2FtZHIwTFZ4eG1IeWx5d1BWSDU1bmdGTUU5U3A4YXoyaFVuT292SF90aHFPbU9SQk5YdWdQTmFhY2JzZ214ZjhTTEhrM1NYQy1VRXE5NWhlZTBFbzBZeTVURUJPWmg0cW5vS1M1czZ2SA?oc=5)
+
+---
+
+### [Scottish farmers with arthritis urged to take part in new study - The Edinburgh Reporter](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHBoZ1J6aTdxUmVxRnRPUUc0S3EtVmxIZGJ5S002aUYxRXdBcXdQUnV4RGItZmhfS3QycTYxX01wdlZiSndUWF9BaXJtTnRGNkVKMVFyN2Y4WlVlaUVuc2ZlV2tkZzR3VmtiVWJRdUdPaUZQdHZLVkhxT01fSzlad1dYdlIyRWVqWTNUbTdGTmlEdGZSeHF1cHJNdzRld0huRldfeHVyMm90c0U?oc=5)
+
+2026-12-27 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [The Edinburgh Reporter](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHBoZ1J6aTdxUmVxRnRPUUc0S3EtVmxIZGJ5S002aUYxRXdBcXdQUnV4RGItZmhfS3QycTYxX01wdlZiSndUWF9BaXJtTnRGNkVKMVFyN2Y4WlVlaUVuc2ZlV2tkZzR3VmtiVWJRdUdPaUZQdHZLVkhxT01fSzlad1dYdlIyRWVqWTNUbTdGTmlEdGZSeHF1cHJNdzRld0huRldfeHVyMm90c0U?oc=5)
+
+---
+
+### [Doctors Reveal How to Tell If Your Stiff, Painful Fingers Are Hinting at More Than Just Arthritis](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+2026-12-26 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMid0FVX3lxTE94YnVJVTlHNDA1emg0QkhqMEJqZHBSdXQybUVvRW12NEptaHdCeU8tV1dnaFRzQUFELUV1a2dRR3dZRVp6Q0lTdWR6RkluS2hNbzQyU2JVc0EzTnlaaTlhQ3RTUm1wUU8zb1ZTaS1pM1NJOW11ZE1j?oc=5)
+
+---
 
 ### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
 
@@ -46,6 +76,16 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
 
 Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
+
+### [Ilizarov Compression Arthrodesis for Neglected Tuberculous Arthritis of the Knee With Triple Deformity: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxQTzNoVHJsV04yeGM0YnJWOGhHUzVfUHdUVXh2VHFoQUVPTFRsVWY2cXQ2WTM1T2l4YVVMaFE5UTkxOWRzUDV4Q0M1eDlCdkpaOUl3M3dsWDRDcUE1VC15Mm9zTk1TUzg1VVl1TjV1WWxEMVZpWFdYaTJ0SVpFUlQyaWZXdXhIY1V5amNaUWV4S1lCZ2FXdWk2bmhlWDRVNGF6ekVEcHl1Sk5XSzNZTHpOc3pFcGFaZXR2ZU1JRzM4NWx6cURkSzRZdENyLWFWdnp4REFPMjRQUlQ4aUJRam9QYk1YWnMzN0JFMVE1ek1Jb2xlaFl0MFZBenhlQjlPQ3hKbUJUMQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxQTzNoVHJsV04yeGM0YnJWOGhHUzVfUHdUVXh2VHFoQUVPTFRsVWY2cXQ2WTM1T2l4YVVMaFE5UTkxOWRzUDV4Q0M1eDlCdkpaOUl3M3dsWDRDcUE1VC15Mm9zTk1TUzg1VVl1TjV1WWxEMVZpWFdYaTJ0SVpFUlQyaWZXdXhIY1V5amNaUWV4S1lCZ2FXdWk2bmhlWDRVNGF6ekVEcHl1Sk5XSzNZTHpOc3pFcGFaZXR2ZU1JRzM4NWx6cURkSzRZdENyLWFWdnp4REFPMjRQUlQ4aUJRam9QYk1YWnMzN0JFMVE1ek1Jb2xlaFl0MFZBenhlQjlPQ3hKbUJUMQ?oc=5)
 
 ---
 
@@ -59,6 +99,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS
 
 ---
 
+### [Unbiased mattress review site Sleepline releases list of best mattresses for arthritis and joint pain](https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlvU2oydlI2ZThKRlhRN2lIUHNWMUQ5Ym56Ykp5V0tBczNFQnVLOEZ5ZlFzd0dmOElpWkotYWUwaUIwZmFnOGVLT25iWXkwM19NYUhrdUVLQThWUm9JenlUQW55N3F6Mm45VkNjRjJFOTBKYW5sVTh5LU5kVDlGZ1BQcFBoeXVHX1JKRnR3dXdVd1RIdk94VVkzS1NNZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlvU2oydlI2ZThKRlhRN2lIUHNWMUQ5Ym56Ykp5V0tBczNFQnVLOEZ5ZlFzd0dmOElpWkotYWUwaUIwZmFnOGVLT25iWXkwM19NYUhrdUVLQThWUm9JenlUQW55N3F6Mm45VkNjRjJFOTBKYW5sVTh5LU5kVDlGZ1BQcFBoeXVHX1JKRnR3dXdVd1RIdk94VVkzS1NNZw?oc=5)
+
+---
+
 ### [Does Winter Smog Aggravate Arthritis? - Times Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGRYQzBUcjdCaWZuMlNPby1HaVBQUV8zZlIxUVRNcU0zVUl3ejY1RVFrOENITENGaFdYUFVQSlQyTnY4QUI3aFZhbi1aQVM3WWlQMWZGMjJIYVNWRTN2a0NnTlB0dDQtbmJXU0lFYjNGeTBjRVFKdDlrcWZGWElWTkZwMnV0WDFZZWxCQVhub05nanBq0gGaAUFVX3lxTE93YzZRNTV1T1Jsd0NkTWQzSFpkal9nUExzSnFTZzRBNGRuTVlVOVJtNGt3NXlqVlZfeW8zZXJTbEhHN3ZwcHRtMkppTWlFbWVJNWwyeXhMZ2tPQlFQMm5vMnNmREMzX2tINFJyTTNaMjZpRnpuaXZOeThscE1PUmIxUW90M05peXVaVkJLX1cwd1pIT2Qta3cyOUE?oc=5)
 
 2026-12-25 <span class="news-indication-tag">arthritis</span>
@@ -66,6 +116,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGRYQzBUcjdCaWZuMlNPby1HaVBQUV8zZlIxUVRNcU0zVUl3ejY1RVFrOENITENGaFdYUFVQSlQyTnY4QUI3aFZhbi1aQVM3WWlQMWZGMjJIYVNWRTN2a0NnTlB0dDQtbmJXU0lFYjNGeTBjRVFKdDlrcWZGWElWTkZwMnV0WDFZZWxCQVhub05nanBq0gGaAUFVX3lxTE93YzZRNTV1T1Jsd0NkTWQzSFpkal9nUExzSnFTZzRBNGRuTVlVOVJtNGt3NXlqVlZfeW8zZXJTbEhHN3ZwcHRtMkppTWlFbWVJNWwyeXhMZ2tPQlFQMm5vMnNmREMzX2tINFJyTTNaMjZpRnpuaXZOeThscE1PUmIxUW90M05peXVaVkJLX1cwd1pIT2Qta3cyOUE?oc=5)
+
+---
+
+### [Ankylosing Spondylitis Erectile Dysfunction: Causes and Management - View rgnIoaD5p](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
 
 ---
 
@@ -109,6 +169,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQV
 
 ---
 
+### [Indo-Canadian physician-scientist Dr. Nigil Haroon named to University of Toronto arthritis research chair - The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [The American Bazaar](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZFRXMS1VZW5TQU01cFpoazZ2Wkt3eXZJcW4yLVNrUjVCWlFIMVRiYjZ6R292TlN6Q0VEeGp5RnhCOUx3VEhJR3NZTTVOTWptcEhHSWlmLU8tSGE4QThzbGRrWGRUeXp6WnJSUkhuWGFpOVc4MjAzZ1hzVG0xTDJPWHE3ZG9ubGNqQXFfUURtaVJxcjFETnRVRzJfUnVvN2g3QWc0N0dHQ2FETm1TSG8tYjZNeHhoWEhJSGUxVmo5dnVWdmdianExQXNzd2NacFVnb01pVmJrdWlSY2xrRWV3d1d4bkttdTdWYy1iOFNidVg0dFVBWVFpYWVjWkFDN0d2?oc=5)
+
+---
+
 ### [The Best Medicine For Joint Pain Probably Isn't What You Think, Experts Say](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
@@ -116,6 +186,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQV
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpuUnlNT0VyaVpjT0s4MjcwMXdkWnlMMEY5VFBNOUJXUVdaX2xVcEpCc3BCNm1GeTVDRTlKdmV2ei1Cc0EtUzdSekVraDlSYVY2b3BaMExieW1SMzFLeUlJX21TYUdnR0tCbXpyNXRrOFBDM25VRE5iRGlRMVN5aGpCY2J6WkpNSnNIVWpjMHRQcHV3SVVsNnA0Zm5YRzR3eVpiXw?oc=5)
+
+---
+
+### [Recurrent Prosthetic Aortic Valve Dehiscence and Suspected Inflammatory Aortopathy in Longstanding Ankylosing Spondylitis: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
 
 ---
 
@@ -209,9 +289,9 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3F
 
 ---
 
-### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+### [Inflammatory Arthritis Tied to Higher Risk for Venous Thromboembolism Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
 
-2026-12-22 <span class="news-indication-tag">arthritis</span>
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">venous thromboembolism</span>
 
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 

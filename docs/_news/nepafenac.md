@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nepafenac. 10 predicted indications."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nepafenac News
@@ -60,7 +60,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV
 
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
-Source: [Pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
+Source: [pharmaphorum](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGJYRkFILU5rNUg5LV9FY1BfQmFJY21iT2N1RVhMTEY4LUwwcHpSeEZtWF90anA2S0RsMHZyZjhPSk1iTHVOaEVTMFpxZ2RDeEtabXk4UFZIT0lraHRFUU9FQVItYWhNaklia3Z6WXpjdDBPd25oQkJwVDFKOWMtam12bFJGZDlWSUFQMlNB?oc=5)
 
 ---
 

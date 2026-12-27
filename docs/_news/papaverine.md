@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Inflammatory Arthritis Tied to Higher Risk for Venous Thromboembolism Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">venous thromboembolism</span>
+
+<span class="news-basis">Link: “venous thromboembolism” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
 
 ### [AnGes Begins Rolling BLA Submission for Gene Therapy to Treat Vascular Disease Limb Ischemia](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU1vdE1WWlVFbm9TNVo1RjdVNFFtQmNIeXFhcXdlaldCV19WamliZEI0N1h5SzItMXUzSkZNeGRKaTA0cC1DaUpERG5MR2FxZlItOXA2NGtZLUNVZVlGQmprd3VFallvMTd2eHJwVjdtSDNUeGVGSEZBalpycV84ZUkzNjBsWnk3cVN0VWR3dmxqTzk5dWYtRS1zNHkxLVVhYVU0?oc=5)
 

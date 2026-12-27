@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+---
 
 ### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
 

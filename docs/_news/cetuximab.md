@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
 
@@ -361,16 +361,6 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dx
 <span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlhV20zZjJaOVkxRTRXQmo5VEdPUlMzMG9TWlFrbEJ1VTF3NkhtTE00dDNER05VTV9NeTNoOU9VTnhrWDhoZTlacXh6Z0RsUzVFcEZIWkh1bjFRYzZIQWxLOGVOd0RNN2Flb0JzcV9TWXhpVmE3MXdYeS1IcmE0WW9abFcwSTB2YXhLOG9lNTYwZjdxcVBnWVVONkZENkw4b2szeDA3eXpYVVZ3VFBIaW5pY240c1Aw0gGUAUFVX3lxTE1XYlVla0pET09tM2FjMVBld3NMZVFtUVNJLUxxZlZPcnd2ZWhGYldWQW5WYnRLREZvZmxXWEtyNExGUDNaZUJFVDNLZzZDLTN0bkZFUjctbFJGVjIyem56MndnVV91R1IxcDk4U2FCZGxGNXlkWXlGVVdVcVBiaDB5MV92V0FhRTBxY1hreUlYTnl3SkY?oc=5)
-
----
-
-### [Doctors Say This 'Embarrassing' Symptom Could Be A Warning Sign Of Colorectal Cancer](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd1Z2LXloMDBjQW1MdkR1aGVxdmduRzlmeXdlSTM4amF1ZV9LR040aVhmVjA2bElVVXU0cXIySGloYUxWX2RlZW5KWEZST3V4UjVKWmdpX0N4LWRFZGJob0R0XzNQQ3FTd0NZQk92TEs0aWM2NlhYU0E5RnlCeFJIT1Z2bWMzdkN6c1NCZ3VoQy10aEk2dXFDWjhrV0ozQnhZVHdWMlhlTEpGbXZJWWY5b1RkbGNKSWU0TTBtaUJZbzFjcUhDMG1ZcDdTTmJfb0JMUkhoemtabFN6Z9IB3wFBVV95cUxQVHZSV2FPMmlqS2Ryd05CM3ZyZENjX1lfMFBzY00xdjRvQmQ1dU9NRXRMOXRvTWFPLWRyR1JqUzljdl9HLW1CX0xWZ0gweVEyUlBCa1UtUGUteDJfUXdsYkYyNDl2NTN3MTlwNmhIUzQzSDlfQ0F0Y18xdjBlSFRlTUFyUWdhUml5eWUyV2Vlc0lYZE1qcS1nbkUxLVlVWlN1bGhodWFJNVV5Q0MxcmplRjgwQTNldjloQ3lJck52aGQ1ZEdaQWtfUjlXWVgtblFRNS1EdG1PVHcxWTRLWVNZ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd1Z2LXloMDBjQW1MdkR1aGVxdmduRzlmeXdlSTM4amF1ZV9LR040aVhmVjA2bElVVXU0cXIySGloYUxWX2RlZW5KWEZST3V4UjVKWmdpX0N4LWRFZGJob0R0XzNQQ3FTd0NZQk92TEs0aWM2NlhYU0E5RnlCeFJIT1Z2bWMzdkN6c1NCZ3VoQy10aEk2dXFDWjhrV0ozQnhZVHdWMlhlTEpGbXZJWWY5b1RkbGNKSWU0TTBtaUJZbzFjcUhDMG1ZcDdTTmJfb0JMUkhoemtabFN6Z9IB3wFBVV95cUxQVHZSV2FPMmlqS2Ryd05CM3ZyZENjX1lfMFBzY00xdjRvQmQ1dU9NRXRMOXRvTWFPLWRyR1JqUzljdl9HLW1CX0xWZ0gweVEyUlBCa1UtUGUteDJfUXdsYkYyNDl2NTN3MTlwNmhIUzQzSDlfQ0F0Y18xdjBlSFRlTUFyUWdhUml5eWUyV2Vlc0lYZE1qcS1nbkUxLVlVWlN1bGhodWFJNVV5Q0MxcmplRjgwQTNldjloQ3lJck52aGQ1ZEdaQWtfUjlXWVgtblFRNS1EdG1PVHcxWTRLWVNZ?oc=5)
 
 ---
 

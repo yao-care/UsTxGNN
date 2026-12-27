@@ -3,9 +3,9 @@ layout: default
 title: "nervousness (anxiety) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nervousness (anxiety). 4 articles, 11 related drugs."
+description: "Health news about nervousness (anxiety). 5 articles, 11 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # nervousness (anxiety) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about nervousness (anxiety)?">
-<strong>nervousness (anxiety)</strong> currently has <strong>4 news articles</strong> and 11 related drugs.
+<strong>nervousness (anxiety)</strong> currently has <strong>5 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ This page brings together the latest health news about “nervousness” and lis
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
 
 ### [Acute Social Anxiety Disorder Market Set for Steady Growth Through 2036 as Awareness Rises - DelveInsight](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkFYUUo2XzZKVTlQcGxHN2JSN005Wng1SFFRb1ZuTlItejNEVVUxSVhtRnlkcXV3RTVwdS1nM2RraUhfd1ZiMC05ak5JaDdtWHcwUFdWalBObGJWNHZLYS0xUTF0Vk9JOExSZTREVDFrYWNqcXFrTFlDWlh0eWlXUDUyd2lZVnBnclM1YmJLZ2FVUnFiV3FWNnBR?oc=5)
 

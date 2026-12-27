@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Vilazodone News
@@ -40,6 +40,36 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
+
+### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+2026-12-26 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [5 Best Online Psychiatry Clinics for Anxiety and Depression](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [aboutboulder.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+---
 
 ### [New window into the human brain could unlock personalized treatments for depression - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGNWN21GQlBwQmNBLURqb3lKMllNdGUxUThuWE82Y1JHaVNaSEhoLXU1VlRIczl0U1puaUM5X2VSM204YW1XVFZNXzh3dVBlMU5RWlhxZjB5WHFCRTVnNWhKb2VudVo5NTdSMGlJYmFZY0pzdGxJWjNZcjlMVkJrdnVKVFRieTFYSnVxcUk3cw?oc=5)
 
@@ -78,6 +108,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVERqODZMMmxrdlJsTUV4em9wNC1xd0pPOHNaT2FUZ1czeVllMUI1Uy1jd1pRb1Z0V0lYNFl6cTRsRzdHUmpaWFRJVmJsWmxSVy1Kc01Vb0g0cV9CNTNRT3BzaS05N3RXVFdlQU1DTHNUSjluQ0t6NldocW1kYk1iUjFUQ3l1OWstWFl1UWlqX1JFV2xCOXpVcExmd051b2hyWjl3bXM2N1RZX2NtajBB?oc=5)
+
+---
+
+### [Higher triglyceride-glucose index linked to depression, anxiety in patients with lupus - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGdrbWdtYjQ0VEUyNVo2M0NrWHp5NjQxdWJIT2s4bzJFY3FqRHV5RDZtbXVkeUVwOEUwSm90R2tZU1pJSWlUaW92TVpjRmhlNHVPamM4TWZra1FrdnR4eWZaWVMwTEw4eFNZYVc5Sk11Z0FwZi1HdWNuUzR0SGFjYy1HajVjNW9KVTZFU2J6aVdOWndZNHRBaXFySHRIa2k0QVk1V2JMc2NjQ1VGYzUzSFdqYldHTzFyOEJoUzU1ZXNnZ3o5RnBRa3ZmRkR3bDQ1YndFTFJwSlE?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ Source: [Theprp.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXhmWF
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Consequence of Sound](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGNuYzBiTUttUmhiaW1PMGt2T2JYXzJCZU9vSHNpck5Ddl9oLUwtZGZta0hvaG5SY1RZNVR6THpCeHV3WTh2UXYzTEhLOWo3SnhmY1NadGZPYUpkakpNazc2MTU5RkpTTUt2NWNxVWlBdGxFYnk5UlVrVklQOU00ZVRRT0ZzT214Z005ZktCWE9jRk5k?oc=5)
-
----
-
-### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
----
-
-### [BrainsWay Announces FDA Clearance Expanding Deep TMS Indications to Treat Major Depression and Comorbid PTSD Symptoms - The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxNajRRajdSaXZDWHV0ZE5lNl9WZXhtYjY0WlRIa1V4RlF4SlR6TEptclF2VGZWOEplaVQ1WTV2cGY2clJVUTZsUXB3RjRvOTBQZjRpOXYzYUw2RnJrbDV1THQzaW5kaGRTQ0ktbnFWbVZwRENpaVpVUHpZVXRvUHJWeGRYZHVZNTE3UjdQamxhalZOV29FeEU4Vkx4c2lMVlR1MjJ3NlJaVkRPb3hVWS1oYUlmb29zU3pZOENRbDlxUUhKMWNDS0ZkT3M3WTlveldKRy1FQ0lDYWJfdzlVVFA2aC0wR3F0MjJMYkg3bi1oMGlZOEl5aHNDWHZHb1RvR29rNWNGLTR0LXJoRlVCbHE0dmxZamxOV2Y0Rlpj0gGgAkFVX3lxTE5yQm9IeWRTNkMyYlZTX214WktNRHBiWE92emRtakdTa1laaUFtOGszU3VBWUdyV1RHWGNEWG5lVmZIcWJldHNSSmRhOHM4aU1rdHc3Zkl2WFE5WlJSaFNXeEhKOHNUaWR4Rk5SSzRuSWt4YVMtNEFsU1V0dlQzaWtGYzVzSFRaQjM4cDJpRFZFSXNZX3hqLURnTXV3eDZveGZ4MjYzRUwycU9VT21qZS1CN2pPOHFnS1ltNEg5dG1YdmtmcUIxNHBQQzBHOWZ3T1laMkUwZVRyYUxLZlZTdk9oeThvaE5oRzVScjVGeDl1Mk1JOVdVUVphby12ZlMtekgyYzFsYmlXeUIwNjFZUUpGWHpiSlVkaFZRSDRJRnpSVQ?oc=5)
-
----
-
-### [Vocal, You Beautiful Neurosis Inducing Bastard](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Vocal](https://news.google.com/rss/articles/CBMifkFVX3lxTE14blotVGdUVERFTWF3WlRsQlhOTlQ3WWdKTjVuU0hsQ192dXBoWVB5dzZKOU1RaTdoeVl0R3JpamRGdktvT1FCbENJQUU4QWxSX0hSNTUxTE45U253aHhtTXplUi10cWdQYnBnVXNMQUUteU5LVmJaeWpyMzZIZw?oc=5)
-
----
-
-### [Concert Review: Neurosis Live at Showbox SODO Seattle 2026, A Powerful Return With An Undying Love For A Burning World - Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Rock DNA Magazine](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEdTNkQydEl3X2lNTEVEejdaSWZLbVg2dVdZTWFLbmVIWmFTdG9wQnZDeEVGOUFjREwtaWV1SVR0S2xCZThrb195Vmo3OFo0anRzRlZJNGc0am5ZandFVXlOUmNZOHRVbUhtSHpsSlNyaHctNXBJN1RBX0J1VWlRZE05Q2ducWoz?oc=5)
 
 ---
 

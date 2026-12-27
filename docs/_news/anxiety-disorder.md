@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 42 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 50 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>42 news articles</strong> and 6 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,125 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (42)
+## Related News (50)
+
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
+
+### [Dear Abby: Husband's major separation anxiety is ruining a retirement I should be enjoying](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmNCLUJLQ2RiXzNkRWlDbWpEN2RackdieWF2bl9hajhYSXY1cWtYczlBeUVpSFd3ZkpDdV91dFFpWWJpenJDU1dvREkwZnlMMTk3OFQ2Q2tSUUsxU2JtQmxQN2U5TFJTLU1HcTZpbzdOODl6czB6Ul9ndzNrMFZCaHVNWHJxbTJHQWwtNU1maFJCRDBab3ZtUkFtWVRmUGUyclZwRm9vaHhlYmFYanotbGV5Tmtma3VjdE1TRGs1TjRLVGtEZlZwZlVtOVZYZ9IB4gFBVV95cUxPUjlkdGpELXllVGZDRWRvZWdRblN1TzNrZjBqcTBSOGdQM2xRRGROeWFnYTRHbW04aHNMdW03UFZtdVJ1ZVZkckVFVlhqdml1WDlDblBPbjkyOU5GdlN0RlgwOUtrNldLYWdKSDZKZExrc3o2RkNneV9BdkJQWXp0UWNUQ3NabnBYdFdZMS1lMVVRVEFNQlBFdkNaZFFxNU4wdlg0cmE3Tm0xdFQxUllMUkpyRVdhd1FxcmtwNlpodFkwbW9rWkdRcDJCT21aTGJOamJiLXM2QzRYWXJjTGdQSXJR?oc=5)
+
+2026-12-27
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmNCLUJLQ2RiXzNkRWlDbWpEN2RackdieWF2bl9hajhYSXY1cWtYczlBeUVpSFd3ZkpDdV91dFFpWWJpenJDU1dvREkwZnlMMTk3OFQ2Q2tSUUsxU2JtQmxQN2U5TFJTLU1HcTZpbzdOODl6czB6Ul9ndzNrMFZCaHVNWHJxbTJHQWwtNU1maFJCRDBab3ZtUkFtWVRmUGUyclZwRm9vaHhlYmFYanotbGV5Tmtma3VjdE1TRGs1TjRLVGtEZlZwZlVtOVZYZ9IB4gFBVV95cUxPUjlkdGpELXllVGZDRWRvZWdRblN1TzNrZjBqcTBSOGdQM2xRRGROeWFnYTRHbW04aHNMdW03UFZtdVJ1ZVZkckVFVlhqdml1WDlDblBPbjkyOU5GdlN0RlgwOUtrNldLYWdKSDZKZExrc3o2RkNneV9BdkJQWXp0UWNUQ3NabnBYdFdZMS1lMVVRVEFNQlBFdkNaZFFxNU4wdlg0cmE3Tm0xdFQxUllMUkpyRVdhd1FxcmtwNlpodFkwbW9rWkdRcDJCT21aTGJOamJiLXM2QzRYWXJjTGdQSXJR?oc=5)
+
+---
+
+### [AI Anxiety Turns Existential: 24+ Workers, 4 Countries](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWs1bDhPVGhuX3Q2dHppWGRUanEybDBQaE5JYmw1TlprRGFFb3FueG9TUmlrVHZBV0RQX3ozaWtKVndWVVYxeVBjVzkyZXBfNFg0ZEFDanNuM2p6NnBBUEhlQnprY3NBb2M5SDRiZ2hFLXJVbmUtcXNWY1FjTHNMbDZnZWYwX0lCZzJaNElIblQyQ2tON3lhd3dUU0t3T1FuZjZr?oc=5)
+
+2026-12-27
+
+Source: [shattered.io](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWs1bDhPVGhuX3Q2dHppWGRUanEybDBQaE5JYmw1TlprRGFFb3FueG9TUmlrVHZBV0RQX3ozaWtKVndWVVYxeVBjVzkyZXBfNFg0ZEFDanNuM2p6NnBBUEhlQnprY3NBb2M5SDRiZ2hFLXJVbmUtcXNWY1FjTHNMbDZnZWYwX0lCZzJaNElIblQyQ2tON3lhd3dUU0t3T1FuZjZr?oc=5)
+
+---
+
+### [Easing Food Allergy Anxiety in the Clinic, With Jay Lieberman, MD - HCP Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOF9INTdRUWlOZHB1d1JXQ3ZUY0NrdHZFT0ctZzVVbHZudzBuQUV3MEtJenZOYVhmQWRiVnVSQWxleHptTldNeG5SZ3Baa18yOW9hYVI0dlJzdnNEb29QVzlMZUM3b08wZFlsSlo1LWVRMXl6YnpCaXZaVjFhY2tDYQ?oc=5)
+
+2026-12-26
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOF9INTdRUWlOZHB1d1JXQ3ZUY0NrdHZFT0ctZzVVbHZudzBuQUV3MEtJenZOYVhmQWRiVnVSQWxleHptTldNeG5SZ3Baa18yOW9hYVI0dlJzdnNEb29QVzlMZUM3b08wZFlsSlo1LWVRMXl6YnpCaXZaVjFhY2tDYQ?oc=5)
+
+---
+
+### [Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+2026-12-26
+
+Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+---
+
+### [EV Range Anxiety Falls From 70.1% to 27.5%, Survey Says](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYlNxa3RwTTRSNEVtNkp1MDNwUDNrWVhZS0pCd3NlTHdiSjlVSmlJMUx6ZnJuWVJub3Z3bVJieGhXOFJpQXM0VlhlbVhMM2lEazdQTUVHM3ZxWWtBb2tDcWo3dzVxS2t0aHFaVnJ0M0lUUks5ek54SURtNTA4OXB5TE4tb09WcUo2WlpUNkdyQzhIZw?oc=5)
+
+2026-12-26
+
+Source: [shattered.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYlNxa3RwTTRSNEVtNkp1MDNwUDNrWVhZS0pCd3NlTHdiSjlVSmlJMUx6ZnJuWVJub3Z3bVJieGhXOFJpQXM0VlhlbVhMM2lEazdQTUVHM3ZxWWtBb2tDcWo3dzVxS2t0aHFaVnJ0M0lUUks5ek54SURtNTA4OXB5TE4tb09WcUo2WlpUNkdyQzhIZw?oc=5)
+
+---
+
+### [Children Exposed to Superstorm Sandy Before Birth Showed More Anxiety—but the Study Does Not Prove the Storm Caused It - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUZPRmx4QXVQa1FrVF9tN2pieHN5LTFMX2dYVVdoMDV6SHN2UHo5MHgxT1ZCWjFMQnU5Qk1ia1Y2RkpTYkRJSVhaWUViNHlvQkg0b3BVOElPOWktb2ItYloxRzlObHFqTXV2M0xjZ0R4WGp4V0stelZROS1FY01ja3piZ2FiWFpuUjdJMjZKSQ?oc=5)
+
+2026-12-26
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUZPRmx4QXVQa1FrVF9tN2pieHN5LTFMX2dYVVdoMDV6SHN2UHo5MHgxT1ZCWjFMQnU5Qk1ia1Y2RkpTYkRJSVhaWUViNHlvQkg0b3BVOElPOWktb2ItYloxRzlObHFqTXV2M0xjZ0R4WGp4V0stelZROS1FY01ja3piZ2FiWFpuUjdJMjZKSQ?oc=5)
+
+---
+
+### [Nonprofit leader hikes 62 miles to expand anxiety treatment for young adults - Valley News](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XekpOaWctQndmTm0tY3hxM3plQ2hSeWJvaFlUcXJ0Sk5nRzVaYnVfWjh3VlFkUlVsWWpBbTBycEtZQW9HV2tENTloLVZjVHFLZTgyZldsN3pBdUdJcHRtWXUza2hXVnVSaER4QkJB?oc=5)
+
+2026-12-26
+
+Source: [Valley News](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XekpOaWctQndmTm0tY3hxM3plQ2hSeWJvaFlUcXJ0Sk5nRzVaYnVfWjh3VlFkUlVsWWpBbTBycEtZQW9HV2tENTloLVZjVHFLZTgyZldsN3pBdUdJcHRtWXUza2hXVnVSaER4QkJB?oc=5)
+
+---
+
+### [In an instant messaging world, a delayed response is anxiety inducing](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MYlU1T3d5eW5Za3MxVG9PUUpBMkIxTXlkYm90V3NrdHBUd3p0bnNNMUs0NVl3SElOakRxZzA5a0p2U0tfYi1ZSUcydThMdlNwQU1nQzVsRWpURFlFM3k1NnJqOVQ?oc=5)
+
+2026-12-26
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MYlU1T3d5eW5Za3MxVG9PUUpBMkIxTXlkYm90V3NrdHBUd3p0bnNNMUs0NVl3SElOakRxZzA5a0p2U0tfYi1ZSUcydThMdlNwQU1nQzVsRWpURFlFM3k1NnJqOVQ?oc=5)
+
+---
+
+### [Election Anxiety Prayer: Find Peace in Uncertain Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9ELUdNelBsNUNqeHRYQmlualV0MklkWXRXTk9wVVRrNXA2Uk1pdHlnU3hYd2dTb1Y5MG0xRUZLeE4wcFdCelM0MEN2OTBDQURlTU4xaHNNZGMtOTd3TlN6bmZZaURZUVFiTlJUN3llTlBXTnJPZVMtZE5qM0lQUDdkMUIyQ0l5ZkhzVlp4RGFaeklLUUc1cXNkR1JfLVZEbzlMb0lDYWxjM0xIUTc2Mw?oc=5)
+
+2026-12-26
+
+Source: [Crosswalk.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9ELUdNelBsNUNqeHRYQmlualV0MklkWXRXTk9wVVRrNXA2Uk1pdHlnU3hYd2dTb1Y5MG0xRUZLeE4wcFdCelM0MEN2OTBDQURlTU4xaHNNZGMtOTd3TlN6bmZZaURZUVFiTlJUN3llTlBXTnJPZVMtZE5qM0lQUDdkMUIyQ0l5ZkhzVlp4RGFaeklLUUc1cXNkR1JfLVZEbzlMb0lDYWxjM0xIUTc2Mw?oc=5)
+
+---
+
+### [How coffee, pistachios, supplements may influence sleep: 3 takeaways - Medical News Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtSMlFsa2lHcHItcWNJbV9jb2dJV1V4Uld5NXFONXIwcC16bkl3blRYRWJBNVZ4Y3pEXzNzT1pCZ1ZWZFJILWdiVkRtUzhtelg5Szl6NkZwSWppNTVQdWhidHdkT0RMZ1VDV3RRX0pyNGJJZjJyWExZVGs0NGpYcUM4cjlmX3k2Z0Y1SFR4Qjh0MVIyVWVPQ1pkdWFncnh1Y3pMWkxNM3BuZw?oc=5)
+
+2026-12-25
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtSMlFsa2lHcHItcWNJbV9jb2dJV1V4Uld5NXFONXIwcC16bkl3blRYRWJBNVZ4Y3pEXzNzT1pCZ1ZWZFJILWdiVkRtUzhtelg5Szl6NkZwSWppNTVQdWhidHdkT0RMZ1VDV3RRX0pyNGJJZjJyWExZVGs0NGpYcUM4cjlmX3k2Z0Y1SFR4Qjh0MVIyVWVPQ1pkdWFncnh1Y3pMWkxNM3BuZw?oc=5)
+
+---
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
+
+### [5 Best Online Psychiatry Clinics for Anxiety and Depression](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+2026-12-24
+
+Source: [aboutboulder.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+---
 
 ### [It’s Not Just in Your Head—New Research Suggests Anxiety Actually Starts Here - Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
 
 2026-12-24
 
 Source: [Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1R2aTdZWnRnTC1zNjB0VC1ja3RTcjgtREwtdE40YkhOaUl3QzRva0o0Mm5HWjE0TEprOXdINTRTVEE0R3J3WUMxZmVKMHpqd29oVGt3ZG5WMXdJZ3h1OU45VEYtTHhscFR6aU1KOTJSaWIwTGE0cw?oc=5)
+
+---
+
+### [Higher triglyceride-glucose index linked to depression, anxiety in patients with lupus - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5)
+
+2026-12-23
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGdrbWdtYjQ0VEUyNVo2M0NrWHp5NjQxdWJIT2s4bzJFY3FqRHV5RDZtbXVkeUVwOEUwSm90R2tZU1pJSWlUaW92TVpjRmhlNHVPamM4TWZra1FrdnR4eWZaWVMwTEw4eFNZYVc5Sk11Z0FwZi1HdWNuUzR0SGFjYy1HajVjNW9KVTZFU2J6aVdOWndZNHRBaXFySHRIa2k0QVk1V2JMc2NjQ1VGYzUzSFdqYldHTzFyOEJoUzU1ZXNnZ3o5RnBRa3ZmRkR3bDQ1YndFTFJwSlE?oc=5)
 
 ---
 
@@ -329,54 +441,6 @@ Source: [KTNV Las Vegas](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3
 2026-12-05
 
 Source: [Lancs Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJqS1A2aGlPUzhmWEk1WDU4c3JnUGJEeEEtUlhHMmZVazFWdTNndGNJVGl1WU5xeFdMRTBxTjFzWlhaMmtJT1F1TkZkdDkzSVFpUDRsQ2tyREF1UVY2Zk9ZLTVOVGdDdEJ2eW9XOVcyRUR4MVZicFlieklXcVlFVWdzbHh6Qm9vMWc1RVFwZzFJd9IBlwFBVV95cUxPVDNjSzNjcmVWck1ZdGY2OGlkR2x0NjB6V2RsaFdBcXRpR08yTzdjMHpqZS1yRTd3YnFUam5xaFJtYnh1dWRmR1d4cUFGS0JaNjBRelZFaUJXVVFoWWQxSUh4ZG93OXlDc1BXc2pvMjVKNnN3bHlhR0pESWtSVFFlUHl0a2dzLWRvUUZKaWw2OF9mdTFyX3VF?oc=5)
-
----
-
-### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
-2026-12-04
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
----
-
-### [Nebraska anxiety and sadness rates steady since 2020, but gaps persist by age and income](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
-2026-12-03
-
-Source: [KHGI](https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVFFSHU0T0pBUGg2a0dRS3d0YjZyU0VpekVCQ21SX3Z0S3A0djd1Z1Roamh4UVVFRWdPTGR6dTdUeXFSOXRra01qVW0zeGFWcVE5OV9zQnNvci15S3Ezb1REaWNEQ3lVZGlqak1FWjJsMUFrS3VaczVhNlJSc1RFcDlZdWNJcjBHbkZaQzNGUTMxS19tb3NuX21VRC1xNU5SM3dlMU04eHI3b01nWE9OeTFpSjNVRTVLQ3c?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Depression: Psilocybin, a mushroom psychedelic, could help anhedonia - Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
-
-2026-11-29
-
-Source: [Medical News Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUW1uNmZJSWpJalVjbzlMWkVUMkRDVDVLTTJpU2pSc0R3Yy00clkxYTFFbTZHdmQ5WTY1ajZBLV9JU1BtajdiQUx4cTgwQmt2TFhhZDFmeklScmRiQ3hGakVVTFptczYyU2VoUWw1REVRLUlqMGZXQ2JqRzNvcE11R19qNnd1VmFhZkdDbUl0M1k1cU9lRlMxbU5wdTZZY01LWHc0aXN3?oc=5)
-
----
-
-### [Feeling more anxious? Researchers may know what’s driving it : Short Wave](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
-
-2026-11-27
-
-Source: [NPR](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFdtckExYVctcTk4WHNKbFZFU2x4dWFSanpCTl9KYlFGRFRZbktFd2MzZTQzakgzNGhsbE1YN0RMOHJIc2E4QUJEeTZnNEFEbEdxSnJUOVdxbWpZVFc2N3phekRrS3p4ck5kbDg2b0lnWlhPOVdSTU02dE9OclhibDFLRFJWYjlKOXFZaEtaMmIyX1lHYjNJ?oc=5)
 
 ---
 

@@ -48,6 +48,30 @@ Source: [KTLA](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTlhTXo3MGZW
 
 ---
 
+### [Bruce Willis’ wife calls for US dementia registry](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+2026-12-26
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+---
+
+### [Bruce Willis’s wife urges US to create national dementia registry](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXZJMnJuLWxXYVEtbFdwNzV5czExbE11UGw3RjhXZnIzeDJWMi1mOWM4M05VRGh4VG9lUFdmOElkRlBIQnZtaUZjOWVNMUxvR1RXTW5sZnVsbk5pWHV2ZVRDbzU2Szgwb0N6UFgzR0xIRm02WWNGSHlReXdfSzJRY2ZCODZhczNTYlZVRTRjNTdBVVRDTHc?oc=5)
+
+2026-12-25
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXZJMnJuLWxXYVEtbFdwNzV5czExbE11UGw3RjhXZnIzeDJWMi1mOWM4M05VRGh4VG9lUFdmOElkRlBIQnZtaUZjOWVNMUxvR1RXTW5sZnVsbk5pWHV2ZVRDbzU2Szgwb0N6UFgzR0xIRm02WWNGSHlReXdfSzJRY2ZCODZhczNTYlZVRTRjNTdBVVRDTHc?oc=5)
+
+---
+
+### [Bruce Willis' wife Emma Heming Willis calls for US national dementia registry](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NUnowWWRIZnI1clNWQTk1VV8wVjZYd283cjhod3pIcFEyRTBBZVNDMnQ5RWJyRXJuWkYyMjFnTnJEM2NucmF5bDhKcHBKbGlrMEJEWWlLMzA2bjdxeWc?oc=5)
+
+2026-12-25
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NUnowWWRIZnI1clNWQTk1VV8wVjZYd283cjhod3pIcFEyRTBBZVNDMnQ5RWJyRXJuWkYyMjFnTnJEM2NucmF5bDhKcHBKbGlrMEJEWWlLMzA2bjdxeWc?oc=5)
+
+---
+
 ### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
 
 2026-12-25
@@ -69,6 +93,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUd
 2026-12-25
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGNRNExVM09vUUNPOW9QTjBaV3VRb2tVbVBlNHNadUNRTzVWZVhKYjdWUU93UWhPeVFQbW96VWdOZzlSNG1URDExd3F3NHpuNk9hZzJtNDFZVGpTd2pDc21jVXlIRWZCanVrR2xqUHg5cnpDLUlCWTdwd1doSGlpUjljSzNlT3ZGXzc4MDd1bF8xRzhY?oc=5)
+
+---
+
+### [Age-Related Muscle Loss Linked to 42% Higher Dementia Risk, Review Finds](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEJvTWNNNk5CZWZ4SWdPUUpRUk1MVW9wa0NCLWFrenhmRDZzRWtTbkpFTWJDU2xoR3ZhUnIxWS1xWlNid0ZtSnQ4elVOTVliclJfUUFyNi1tb2ZiZUV3bFlPTHVELWNQRG9VcktQOG9UY1lYa2t5b1c0bnU3RkZJZ3lJZWFvR3pORG5lMTVSWXhNZw?oc=5)
+
+2026-12-25
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEJvTWNNNk5CZWZ4SWdPUUpRUk1MVW9wa0NCLWFrenhmRDZzRWtTbkpFTWJDU2xoR3ZhUnIxWS1xWlNid0ZtSnQ4elVOTVliclJfUUFyNi1tb2ZiZUV3bFlPTHVELWNQRG9VcktQOG9UY1lYa2t5b1c0bnU3RkZJZ3lJZWFvR3pORG5lMTVSWXhNZw?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNO
 2026-12-14
 
 Source: [Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
-
----
-
-### [Higher risk of acute kidney injury both before and after dementia diagnosis - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
-
-2026-12-14
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW5uVXNzNEJvOF9rOV84cG9QQndDUFRtOTF2NmVwSkJDZVpVNzhsVjQ1WWwzVXVBV2ZNelRkcGk4dU03eTRiTlJVdlhaR1ZtZFdOaFRGOU92QjY4dzR2VFRTQWhGaThYTW95MVdXRWtMeWNzUXhYbFpHRzVCMmMzMnBoZ2Zrdw?oc=5)
-
----
-
-### [Eat This Many Cups of Berries a Week to Reduce Dementia Risk, Dietitian Says](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
-
-2026-12-14
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlJ2eno4Z0VadDBZOFNKV3JVRUVOTjBtYWI0TjRHekRSOF8ycFM3djVOUlVxWG83blBXbVktLVN6LUNoYWZhRnRiaXp4X1pTcEVOa3paLUZaalFGQnBNSVFBc1d1SU5VOHJScmwxVUZJNHM5R21BZElfYVlJdDBTSW1hclJnNjJveDQ5dDJDcm5kSGwtMUZacWZn?oc=5)
-
----
-
-### [Dementia fears fuel an $11B global market in unproven brain supplements](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NcG9OTThLRGFMY1pxNGlVYjZFUndjMEVldTBEQl8yaFhETDJWLVlqYS1HdjlHQlpGdVZoYlN5UnVHLVF1c2l6VWg5Z2ZSeC05dXdidUU3alNUUkpWLUM4N1o1cFBEZENMVUkzcFVxejNCc3NmNG5ocVZmbVd1dw?oc=5)
-
-2026-12-14
-
-Source: [CNN](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NcG9OTThLRGFMY1pxNGlVYjZFUndjMEVldTBEQl8yaFhETDJWLVlqYS1HdjlHQlpGdVZoYlN5UnVHLVF1c2l6VWg5Z2ZSeC05dXdidUU3alNUUkpWLUM4N1o1cFBEZENMVUkzcFVxejNCc3NmNG5ocVZmbVd1dw?oc=5)
-
----
-
-### [Major Trial Challenges Popular Approach to Reversing Cognitive Decline - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
-
-2026-12-14
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT3JEQWVoamE3WHpBVlVSWk1GSmFiVy1YSG8xcjgxTVBUYjRfQVVCQ1hXdW53N0lmVjBZT3ROOHpHOWtVcm05STNpMk9rQ1JDWWd2UzlnWENTSHhYTTY3TzBKSzR5bG5Eazl1ekJRX09URUNfNGE2RlN6SUdfOVNwVXpvdTQ4WENLSXBwWmtMdjg3VnlYN0UwVmpaUnhLZDhaR2tING5VNkVOdlIwVk9WdTJqZXVTa3RsQXlwaG96M2hYeW5PY1FsOUQ5S1R0Qk5sNmxYZHpVMA?oc=5)
 
 ---
 

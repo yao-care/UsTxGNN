@@ -90,16 +90,6 @@ Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiiwFBVV95cU
 
 ---
 
-### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0FISWpWZVMxdW5hOEdMLWJ3cDFjbDl1X3ZvcG5jcl9iMUM5d2hDVE9qYWh0VmctQ1ZVOWFYRndmWUl5U3FJdW5vVXp2RVhqbWFsb2ZIOTJEdDFId253MTd2dWl1bFozWWFyd1FxMUhCSEVycERMVy15U29xd3hQVmdrd0Q5UTBxNmQybjZSU1pIdw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0FISWpWZVMxdW5hOEdMLWJ3cDFjbDl1X3ZvcG5jcl9iMUM5d2hDVE9qYWh0VmctQ1ZVOWFYRndmWUl5U3FJdW5vVXp2RVhqbWFsb2ZIOTJEdDFId253MTd2dWl1bFozWWFyd1FxMUhCSEVycERMVy15U29xd3hQVmdrd0Q5UTBxNmQybjZSU1pIdw?oc=5)
-
----
-
 ### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled - Fox News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
@@ -537,6 +527,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkN
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNMV9KZU1GSWFOYzhod0NCZ21zalZvUGJfSnBjYW51TlN6S1lrZmd2cXI2MDItV0w2ZTFKbXZKZjZnZTZBakZ2NmdKOTd0NF9UdlFTTjNsUVdJSDNoNVZlcmVrd0sya2NYWnJYVW9XQ2Z3eklhV1EzbEM5TFJxLXpTZmtpY3J0Y3JQT0ZaWXQ4MGRPS0JqNFB2SEVJdmVHeEdraUctZ2FaXzI3UURkOHJRZEZpczYyVjlBNDBfS0lxeG5HMmpCcS1xSHU0NkZCcGpNNUE0eWhpXzJGeWx1WFREMWtWQVk4cjBqbkpzWWpWbkhDMGRWdW5fclVRV01JRWgxN3U1YTRPbmNXRk8tSFhsNHpySUh3RWtobHIxQ3cwSzduY2dwOHdFeVBIcldHUWI5NVdxdWFuUXFiTkZGNUpjc3p6V3NMTTk3bWxxSGUxNjlLSmg4c3FjLXUwTUNnZEdUZUllZHc4MlN1Q1dkV2g0NW90WdIB-AJBVV95cUxPXzJ5Z2drZWt1Sl91R093aXVWRDl4X1BqRVd6by1rdHdaUWRXanl5RmxxamFRb29NN3lWYlVoUzhMN0gzMzVGWENEcVJuVTBvQ1FtbDc3ZFBVMUgyRmNjdFJkRkFaRUFkRDlaamdKWVBDS2t4NXVabHcxVHBRSHJ3dmlBTE13dTlxSE1QNDE0X2xfRFJRWWM5SUI0UTdYMFlQbDhFd3NGV3VJWi1JLWhKOWJYMVdfU3ZBWUJpQlNZVzBZSXJPS0Izb0VsQnQwRWE0Q2pQZHZzMHU1M0RBVzM0N3JJb0VUWUNsdmY4RGdkZm5lV2hiZjlsYjdCN3cyYmE5d1VKMUUzT2ZzSHBwXzJRbmxHcmRFREw3d285NW1KU0xYUGlHcFV2UmxIdnA2M0hqdkNHRXlNRmt0TnNqUDRKWGZvMXk2R0R3ZFdJdkRILTg1dmFNTm1SZ3cweTZueHI2M3FmOVZ0dm95SllrUUo4Zzl3Qk1la2Za?oc=5)
+
+---
+
+### [Conquer Cancer Young Investigator Award in Mantle Cell Lymphoma 2027](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tcHZJdjRYOFlqaDQyX3lqcmdzS1Y2VER1R2ZPLVBpd01MVW9uNUwwWXpSQUZMQW5YTzk1MmJwRVJTd0ItOFVKcmxGSk54ZUQxSl9iZGx6RHA2RFBObGhodzliT2Nadw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tcHZJdjRYOFlqaDQyX3lqcmdzS1Y2VER1R2ZPLVBpd01MVW9uNUwwWXpSQUZMQW5YTzk1MmJwRVJTd0ItOFVKcmxGSk54ZUQxSl9iZGx6RHA2RFBObGhodzliT2Nadw?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+---
 
 ### [Discrepancies in Respiratory Infection Surveillance - Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOejhQQ3NGT0tMUkVjQ0F6bnJKWXJDZHVLNl9nc3JuR0lmSzJlTEVVVzJUNUxXeVkzOXhyalptNkFoMXRNTzNUczNZR1VIR0J2a1ZpWE9vckNkLUlTT2g5elppWE9qenFZS29kZU4xYmlOUUswRTJNR3hoUUhiRnZYRll3ZENIakx3NFdEMERPdS1Ccm8tbmFj0gGcAUFVX3lxTE5ORDFzN1NsbERpWDdNaTVPcW9PS3I5azdoRTFYelRINlEwUGhPQ0hqd3haV2h2Y3VMR3N5d1ItRFN4c0lfNzBaWE5jZmFqdFZOS2gtbVdhQ2ljTE9pN2dHcUVIZGpUYzY0X2E1QThOOHhNVG4zQVNETk80TVBiVUlJZ294WnBCSFJJaU5yY1dyZm1IdFhjQlRLcnRTbQ?oc=5)
 

@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Regorafenib with the latest 
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li>liposarcoma</li>
 <li>ovarian myxoid liposarcoma</li>
-<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 clear cell kidney cancer</span></li>
+<li>clear cell renal carcinoma</li>
 <li>unclassified renal cell carcinoma</li>
 <li>renal cell carcinoma associated with neuroblastoma</li>
 <li>renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions</li>
@@ -69,6 +69,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0Y
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
+
+---
+
+### [Xeljanz and Cancer: What You Need to Know - Top Class Actions](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUxlYVFXN2dZTTNTTUZYMU1FTzViVExDNnlUZmNIbGF6YTBmSVRCZEdZUlVBLXZmd0ItSlhmMURHUlVpUk5oLXA1cEt3N3UwVnVyQ1pacmN0QTI0ckctdnh5UGFTTldwN0FKQ08zSmJ5UThydDFxWWw3azNZUktUcU9ncjF6dE1kc3NjRDhQdXM0MmU1cXhoZjdtaDVsVmw5TGYxZ2J0eU4yeXRwUWdMUWpvREFGZlVhZktCYy1MREk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUxlYVFXN2dZTTNTTUZYMU1FTzViVExDNnlUZmNIbGF6YTBmSVRCZEdZUlVBLXZmd0ItSlhmMURHUlVpUk5oLXA1cEt3N3UwVnVyQ1pacmN0QTI0ckctdnh5UGFTTldwN0FKQ08zSmJ5UThydDFxWWw3azNZUktUcU9ncjF6dE1kc3NjRDhQdXM0MmU1cXhoZjdtaDVsVmw5TGYxZ2J0eU4yeXRwUWdMUWpvREFGZlVhZktCYy1MREk?oc=5)
 
 ---
 
@@ -159,6 +169,16 @@ Source: [Cambridge News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNUS
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
+
+---
+
+### [Male Infertility Linked to Higher Testicular Cancer Risk, Review Finds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ051Zm5sYzUtblYwTWlmNDdMYkNnNXVQcXYzVWd5ZkRjTlRTNEJLNWk5TVdpZW4tNVNQemE3TnlDRWF6b0ZKbGxOOUlwblhldm9ETmY0YUR0NDZiTlhjaUs5NHpmNzlibll1NVh3U0FVcnJUcXRpTEYxMklUaEZ3bzdLMDhXaHppSVRkaGs5dUlwRGJXdmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ051Zm5sYzUtblYwTWlmNDdMYkNnNXVQcXYzVWd5ZkRjTlRTNEJLNWk5TVdpZW4tNVNQemE3TnlDRWF6b0ZKbGxOOUlwblhldm9ETmY0YUR0NDZiTlhjaUs5NHpmNzlibll1NVh3U0FVcnJUcXRpTEYxMklUaEZ3bzdLMDhXaHppSVRkaGs5dUlwRGJXdmc?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NVZR
 <span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
 
 Source: [Göteborgs universitet](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhXU3NTSEx6cUk5UXRaZ0hOUFhEY2JCdzJQbVZmS0RBZWJJaDF1Q0xUeDV1ajhjWU9aQXdqSXQzRGlrenhrTFFWczhrblJ1T1owczhwTDZZbno0eENsZXJNUmp2cXozT2pBYk5PVzAzZFV4Z2xXbExnRlFONGQ0MFp0M3ZEejRo?oc=5)
-
----
-
-### [I struggle to eat since having cancer - Christmas is daunting](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc20tS0xnVkdwMXNnY050dXhKMm1sS3ZjWHV2MTJ5RTVteW5XYkl6dzVJakE2M0NxQmdic0FPa3hxTjV6d3JNYkwxbjdGQ1lJVlpxb2FzVVlaY0NPcDVwUjVCYndNRmhybXNUai15RVVZcXF3TVN0LXF1cDFEbF85Wg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2)</span>
-
-Source: [AOL.ca](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc20tS0xnVkdwMXNnY050dXhKMm1sS3ZjWHV2MTJ5RTVteW5XYkl6dzVJakE2M0NxQmdic0FPa3hxTjV6d3JNYkwxbjdGQ1lJVlpxb2FzVVlaY0NPcDVwUjVCYndNRmhybXNUai15RVVZcXF3TVN0LXF1cDFEbF85Wg?oc=5)
-
----
-
-### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">clear cell kidney cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “liposarcoma” (L2); “clear cell kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 
 ---
 

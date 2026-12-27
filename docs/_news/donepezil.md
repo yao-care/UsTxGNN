@@ -62,6 +62,36 @@ Source: [KTLA](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTlhTXo3MGZW
 
 ---
 
+### [Bruce Willis’ wife calls for US dementia registry](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMigwFBVV95cUxObzdMczlaT3NkZHpLWWxDYUZIbmFzRjNUUjVLcF9SNTdfVGJYaXRsZzRpcDBpemRaenJMN2VnYVFVOVBOdG8xdnE3UUZMUEpDLVRFODg2OFRLOHhaUGllZC15Y2gzYWc2a1M1VC1uZVkwNEQtTTg0aFZUa2NCaVR5U0xzdw?oc=5)
+
+---
+
+### [Bruce Willis’s wife urges US to create national dementia registry](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXZJMnJuLWxXYVEtbFdwNzV5czExbE11UGw3RjhXZnIzeDJWMi1mOWM4M05VRGh4VG9lUFdmOElkRlBIQnZtaUZjOWVNMUxvR1RXTW5sZnVsbk5pWHV2ZVRDbzU2Szgwb0N6UFgzR0xIRm02WWNGSHlReXdfSzJRY2ZCODZhczNTYlZVRTRjNTdBVVRDTHc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXZJMnJuLWxXYVEtbFdwNzV5czExbE11UGw3RjhXZnIzeDJWMi1mOWM4M05VRGh4VG9lUFdmOElkRlBIQnZtaUZjOWVNMUxvR1RXTW5sZnVsbk5pWHV2ZVRDbzU2Szgwb0N6UFgzR0xIRm02WWNGSHlReXdfSzJRY2ZCODZhczNTYlZVRTRjNTdBVVRDTHc?oc=5)
+
+---
+
+### [Bruce Willis' wife Emma Heming Willis calls for US national dementia registry](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NUnowWWRIZnI1clNWQTk1VV8wVjZYd283cjhod3pIcFEyRTBBZVNDMnQ5RWJyRXJuWkYyMjFnTnJEM2NucmF5bDhKcHBKbGlrMEJEWWlLMzA2bjdxeWc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NUnowWWRIZnI1clNWQTk1VV8wVjZYd283cjhod3pIcFEyRTBBZVNDMnQ5RWJyRXJuWkYyMjFnTnJEM2NucmF5bDhKcHBKbGlrMEJEWWlLMzA2bjdxeWc?oc=5)
+
+---
+
 ### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
 
 2026-12-25 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
@@ -92,9 +122,19 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGNRNE
 
 ---
 
+### [Age-Related Muscle Loss Linked to 42% Higher Dementia Risk, Review Finds](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEJvTWNNNk5CZWZ4SWdPUUpRUk1MVW9wa0NCLWFrenhmRDZzRWtTbkpFTWJDU2xoR3ZhUnIxWS1xWlNid0ZtSnQ4elVOTVliclJfUUFyNi1tb2ZiZUV3bFlPTHVELWNQRG9VcktQOG9UY1lYa2t5b1c0bnU3RkZJZ3lJZWFvR3pORG5lMTVSWXhNZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEJvTWNNNk5CZWZ4SWdPUUpRUk1MVW9wa0NCLWFrenhmRDZzRWtTbkpFTWJDU2xoR3ZhUnIxWS1xWlNid0ZtSnQ4elVOTVliclJfUUFyNi1tb2ZiZUV3bFlPTHVELWNQRG9VcktQOG9UY1lYa2t5b1c0bnU3RkZJZ3lJZWFvR3pORG5lMTVSWXhNZw?oc=5)
+
+---
+
 ### [Northern Michigan parents blindsided by 8-year-old daughter's dementia - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX2Z0bzlUdk1RemxXSWVsSElGNGliOGI3YVQ5c0Q5NUhYN3lCN05WNzNWYzhOOEtMa205QjVtbTIxS2tjdUNxTEV5UmZqcHIzWXU3ZDFRaXprUUZaN0RxTFYzN3JLeUJGRWtUX1U4VjNkcC02NklUUmRrREMtTFZ6SVpZVEdrNlRlQy1JTkM3b2dpZm94M0lWbDd2MHJ1SEtnZmIyYkg0WEluTWNuNy11WVZpX1BveXhwcTRRRXphMGZiNnBTUGpaMmRqOXZpQm16ZklaRjNvTWtkX0J4UGc?oc=5)
 
-2026-12-25 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+2026-12-25 <span class="news-indication-tag">dementia</span>
 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
@@ -499,46 +539,6 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaD
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
-
----
-
-### [The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
-
----
-
-### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
-
----
-
-### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">neuralgia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
-
----
-
-### [Low-Carb, High-Fat Diet Linked to Slower Cognitive Decline - Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Neuroscience News](https://news.google.com/rss/articles/CBMickFVX3lxTE5qUDFGYXppOE1wbHp5TXNyOVd5cENkRzBoLXd2S2lfNEFGMHVrZWdHdFJ1MVlqdEw5ZmpTYVEzbTJzTXpYSldtNUNUMzlMSXkzbXZoS1dVdHl2U181SWVJcTE3RUg0ZERVOTR1TmxZRkhIdw?oc=5)
 
 ---
 

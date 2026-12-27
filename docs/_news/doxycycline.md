@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 otitis externa</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (7)
 
 ### [Leg Abscess Due to Edwardsiella tarda After Freshwater Exposure, Progression Despite Doxycycline, and Operative Debridement: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxPOHNLLUpyc2dhcDZobnFXcGFfRWxXY1BVZzZWZktMTS1xdElTOUNhbWUzQ1hQaFNhT1lGanpSamlkaHZzNnhhS1pDaUdxbmhuREIzVUpHal9MRU5WeVpRSXpsSkk1V2dyNFV1Rk1BYWV1cmdQbXl3TUh1LU8zS1IyYnY5eFlvel9QajBJV193NWZLZ1hmdi1YOS1lVmQyQVpRc1hudmRkRlVYeEtta0hXYzRBRkJmc2w1dHdjaVVBUnJ0eFhMalRuSWRtNnV1T0pOU1liVElHV1ZhcERnVDlua0VpUHlWTlZBUnRaVnJOc3Q3S1dXcTUycEJFNjBJMzR0UlRLaA?oc=5)
 
@@ -111,36 +111,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
-
----
-
-### [Dad, 36, dies days after he was prescribed antibiotics for 'swimmer's ear' despite ambulance visiting home twice - The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWRPdDNzMnFvUWNDM210eXRPR0pxXzh0NHpiUW81d0laajI2QXlQV2RfMnFwT0tiU0hxbnFTSlpMWGZhVHNNOFhRdlZtem1HSTFhOGJKR2dMSGUtWHJkaTZpaVpUd1hKZVBua09yT1QwNGsycWVhSGhOSHBIQmpXMnFxWTUzWUpnTkh6R2xkRQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [The Sun](https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWRPdDNzMnFvUWNDM210eXRPR0pxXzh0NHpiUW81d0laajI2QXlQV2RfMnFwT0tiU0hxbnFTSlpMWGZhVHNNOFhRdlZtem1HSTFhOGJKR2dMSGUtWHJkaTZpaVpUd1hKZVBua09yT1QwNGsycWVhSGhOSHBIQmpXMnFxWTUzWUpnTkh6R2xkRQ?oc=5)
-
----
-
-### [Doctors told dad, 36, he had swimmer's ear - but he died days later - Wales Online](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVy02QU00UjEzbnppcHYxTXI2eTRPc240aDYyZDRuYW5ad3lYMXgzUXdBclptcVRBRzBPYzdfSVJOZEQ3R2QzbkN4Y25HSnVaNnkwcjlqZHpVdE1kNTduVVZNRW5YSzU3MlRFTlJ2T25Yc01ER00wWDB5QkhldkhYbFNWNmhsZ9IBiwFBVV95cUxOWWo5ZGdsV1h6LVhFUTF4a2FtdXg3MXF3WjlCczNoM0IzaXJNSHdUQlFETTFQbmFicXlyMkQ2RlNXRTFZNkx4Z2haMm1yVlJ4al91TGlNdW1yTC0xMUhpNTJJNmFXOUtIdVl2dVh4M1JiTXVpZTA0OVluSXgzSUxwRDJwcnFCZzVMTmtz?oc=5)
-
-2026-11-27 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMihgFBVV95cUxPVy02QU00UjEzbnppcHYxTXI2eTRPc240aDYyZDRuYW5ad3lYMXgzUXdBclptcVRBRzBPYzdfSVJOZEQ3R2QzbkN4Y25HSnVaNnkwcjlqZHpVdE1kNTduVVZNRW5YSzU3MlRFTlJ2T25Yc01ER00wWDB5QkhldkhYbFNWNmhsZ9IBiwFBVV95cUxOWWo5ZGdsV1h6LVhFUTF4a2FtdXg3MXF3WjlCczNoM0IzaXJNSHdUQlFETTFQbmFicXlyMkQ2RlNXRTFZNkx4Z2haMm1yVlJ4al91TGlNdW1yTC0xMUhpNTJJNmFXOUtIdVl2dVh4M1JiTXVpZTA0OVluSXgzSUxwRDJwcnFCZzVMTmtz?oc=5)
-
----
-
-### [Dad, 36, diagnosed with 'swimmer's ear' by medics - within days he had died - Yorkshire Live](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BeHVOUDE0VjRCVXVVTU5KZTdZWGUwX2g4b3d2N0RuQ2J0enlweVJUOTd5OGZld2xxSFFJMDdOVE1vQ0Y1Q29QemhmX2p4QzdwdGxQdTFYU3ZxVnFQQTVzVjltMkt3anZnaHp4WkY5OTdvWU1BR1RKaU9mb1lWZFnSAYQBQVVfeXFMT1VhN2dXRVR0UGFkZHd2TC1YVjNIbGEwUHNPM05EQzAtSUNPdC1jeGFVMXRLWTZJUDN1eGVjTXQ2TExURGFWS3pVY2tHNFRHNmlmNk1aRmx4LXlFT2VGemc0UWtmT1UxMk5OUFpreXFNYWVmQUF6WFY0aHAzZnJuUFk5Ynlv?oc=5)
-
-2026-11-27 <span class="news-indication-tag">swimmer's ear</span>
-
-<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
-
-Source: [Yorkshire Live](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BeHVOUDE0VjRCVXVVTU5KZTdZWGUwX2g4b3d2N0RuQ2J0enlweVJUOTd5OGZld2xxSFFJMDdOVE1vQ0Y1Q29QemhmX2p4QzdwdGxQdTFYU3ZxVnFQQTVzVjltMkt3anZnaHp4WkY5OTdvWU1BR1RKaU9mb1lWZFnSAYQBQVVfeXFMT1VhN2dXRVR0UGFkZHd2TC1YVjNIbGEwUHNPM05EQzAtSUNPdC1jeGFVMXRLWTZJUDN1eGVjTXQ2TExURGFWS3pVY2tHNFRHNmlmNk1aRmx4LXlFT2VGemc0UWtmT1UxMk5OUFpreXFNYWVmQUF6WFY0aHAzZnJuUFk5Ynlv?oc=5)
 
 ---
 

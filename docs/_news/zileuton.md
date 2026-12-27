@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zileuton. 7 predicted indications."
 permalink: /news/zileuton/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Zileuton News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Life expectancy in the US hits record high, new data shows](https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZaeEdkZTlSQjdtaXRmTVhhM04tOWJ0RUozRFdQLTd5WXNmQjcyMFF3Q0NFcEV3NG5iQlhmRUVtUWRtVjZoZUJ0bnV6WWdJQzdOWk5LbGJLOXB5d2ZDaVJYc2ZNeTJuQmg1dnlVMWxQQjY4NlFTazktdkxXRk43Z3VhY2hFZC1QSGQxMw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZaeEdkZTlSQjdtaXRmTVhhM04tOWJ0RUozRFdQLTd5WXNmQjcyMFF3Q0NFcEV3NG5iQlhmRUVtUWRtVjZoZUJ0bnV6WWdJQzdOWk5LbGJLOXB5d2ZDaVJYc2ZNeTJuQmg1dnlVMWxQQjY4NlFTazktdkxXRk43Z3VhY2hFZC1QSGQxMw?oc=5)
+
+---
+
+### [New heart disease guidelines change how doctors calculate risk — and how you can lower it](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa0oza2lxYkUzekpQblhZWFVuX1daNFpQZERWU3FidzlIN2VacDdqYXFOMkxiY1l3QmZhSkl6SHltT3o0dldraXQ2bm54dUlieEVRdnlwaE9SN1UtVWxKVk56akNnMTUxWWlQN21nTzFkVko5NV9Vdjd5QTN4bnVVZ3dVdDNzWWE0?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa0oza2lxYkUzekpQblhZWFVuX1daNFpQZERWU3FidzlIN2VacDdqYXFOMkxiY1l3QmZhSkl6SHltT3o0dldraXQ2bm54dUlieEVRdnlwaE9SN1UtVWxKVk56akNnMTUxWWlQN21nTzFkVko5NV9Vdjd5QTN4bnVVZ3dVdDNzWWE0?oc=5)
+
+---
 
 ### [New heart disease guidelines change how doctors calculate risk — and how you can lower it](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGVPNXd6OHN2WFY4bGk3YWxMcU16X2EtbGt2QVlVVEJKbUlnVzczc3VWV0JHcmtNdTJqZ1B3QWxPdGc1Q3RmaHNxem5uZ2pqUnBTY2RFUHJkS2s5QVd2a3ozUWc2X1l5Ymlqb3hXSVlTY25Jak8yeExrTTdRVmFtOHhFVQ?oc=5)
 
@@ -518,26 +538,6 @@ Source: [wwltv.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdkFKY3B
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0JVOGp3RHZzV0t0TEJnbE0xYi1fTEg2WXlYMUdSeUFIejFsWkFMU2F6dzJyUE9qenJXV2k1a0xKQ0ltaUtnWkFVZjgwWTNDbWNqTnF2QXBFRUcxS0FpTlhObGJWRzVfTHNrUF9MclBvaTFtRlN5UktOQ1BwNkxWQUlESHVPYU5aeHRTVWkyZi1mNXJVdG5hSS1ZQ0t5d2RRN045NWN4LWl2NE5BdEFNTGp3?oc=5)
-
----
-
-### [PewDiePie and Marzia have announced the death of their beloved dog Edgar, who was just two months away from turning 17. Marzia revealed that the family pet had been living with a heart condition and passed away on the way to th... - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilgNBVV95cUxNaTF3OTh0QXZZeTdQb2QwcHN5Tnp6S2Z5dmtqNDd4T0RUbEVLdF94TzRHZXFqbWFMUjA5djVKaDhZZzFuNHdmR2pGajNQODFfVFkxMUJrTHpYUXBtQ25kZ3pkaFNpVmhDd0k2OXdLZHBmekFULURNUmFsTU4zcjQyZ2FvYU1BUFJBckZtX1U4U21xYmEzZi1NNWQ2XzNZLUZta25GR094OXBiZ3lsV0tKdmtyV0lNbkVZMnN3Z2Q3elBWUkpEZHBiZG5jbnhJQTJUNU9ES0ZxSGdTYS1rYko1Z2ttVUM2VnRaTENUTmJ3UXR2SzIyNUZZX1RpdTdXLXR6QzRScEZrR3c2Z2prLXFzNmp2ajV5ZVQ2MXFQbzJYRGh1RXd3eW1DdEVsS1VQay1JdkUzRm5veXk5M0NfcnBJZlA5QUhIcXN4VnpOZktqUzlPWmo1ZlFOdVk1Qk1sV1p1azN0MW5meXhxTTdMSU5EMlFFM1FXVmVDbVpfUFNOdmpwWm51VzFaWUpaaHFBMVQwRVU1eTFB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart condition</span>
-
-<span class="news-basis">Link: “heart condition” → predicted indication “heart disease” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilgNBVV95cUxNaTF3OTh0QXZZeTdQb2QwcHN5Tnp6S2Z5dmtqNDd4T0RUbEVLdF94TzRHZXFqbWFMUjA5djVKaDhZZzFuNHdmR2pGajNQODFfVFkxMUJrTHpYUXBtQ25kZ3pkaFNpVmhDd0k2OXdLZHBmekFULURNUmFsTU4zcjQyZ2FvYU1BUFJBckZtX1U4U21xYmEzZi1NNWQ2XzNZLUZta25GR094OXBiZ3lsV0tKdmtyV0lNbkVZMnN3Z2Q3elBWUkpEZHBiZG5jbnhJQTJUNU9ES0ZxSGdTYS1rYko1Z2ttVUM2VnRaTENUTmJ3UXR2SzIyNUZZX1RpdTdXLXR6QzRScEZrR3c2Z2prLXFzNmp2ajV5ZVQ2MXFQbzJYRGh1RXd3eW1DdEVsS1VQay1JdkUzRm5veXk5M0NfcnBJZlA5QUhIcXN4VnpOZktqUzlPWmo1ZlFOdVk1Qk1sV1p1azN0MW5meXhxTTdMSU5EMlFFM1FXVmVDbVpfUFNOdmpwWm51VzFaWUpaaHFBMVQwRVU1eTFB?oc=5)
-
----
-
-### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cognitive decline</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
 
 ---
 

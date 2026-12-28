@@ -6129,6 +6129,17 @@
     "x": 0
    },
    {
+    "t": "Vortioxetine Hydrobromide",
+    "u": "/drugs/vortioxetine-hydrobromide/",
+    "l": "L5",
+    "i": "neurotic disorder",
+    "lt": 8,
+    "lv": 7,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report, so t\" replaced…",
+    "x": null
+   },
+   {
     "t": "Albendazole",
     "u": "/drugs/albendazole/",
     "l": "L5",
@@ -6611,17 +6622,6 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 1
-   },
-   {
-    "t": "Vortioxetine Hydrobromide",
-    "u": "/drugs/vortioxetine-hydrobromide/",
-    "l": "L5",
-    "i": "neurotic disorder",
-    "lt": 7,
-    "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report, so t\" replaced…",
-    "x": null
    },
    {
     "t": "Acarbose",

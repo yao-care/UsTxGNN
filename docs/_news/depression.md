@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "depression News"
+title: "depressive disorder (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 39 articles, 3 related drugs."
+description: "Health news about depressive disorder (depression). 42 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# depression News
+# depressive disorder (depression) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>39 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about depressive disorder (depression)?">
+<strong>depressive disorder (depression)</strong> currently has <strong>42 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “depression” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “depressive disorder” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (39)
+## Related News (42)
+
+### [The Territorial Recruitment Center mobilized a man with severe depressive disorder, but the repeated Military Medical Commission did not consider his diagnoses — the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGxzeDRQS1lxc1hqNzhXV0ZvWjBSRlQ4bEFWSUIwSXZYREZnQWxSXzRmMWU5UExFWUxJY2JWbVBiVi1wSVB1SzJIQWdXMnYzY0tPbVFLTVI2TThxNEFsMGNfWWgyWHZJd3lOSmVqazlVMDdvYWFDZnBMMDQ3ZU9FbG9aZWhkTjhnMFFDSTBxQXZWNVNENnpESWVSMDIzNXo0aDFyREVydGd5VjJPcjI1UU9EcWJrY3ZUR2hxS1R1dFJNNjQ4OXNRaFhqUVJjVTZxNi1ZYVFPSW82VWdQQllfeHVSTUt3dDRsNmg1ckpwUXREVHVm?oc=5)
+
+2026-12-28
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGxzeDRQS1lxc1hqNzhXV0ZvWjBSRlQ4bEFWSUIwSXZYREZnQWxSXzRmMWU5UExFWUxJY2JWbVBiVi1wSVB1SzJIQWdXMnYzY0tPbVFLTVI2TThxNEFsMGNfWWgyWHZJd3lOSmVqazlVMDdvYWFDZnBMMDQ3ZU9FbG9aZWhkTjhnMFFDSTBxQXZWNVNENnpESWVSMDIzNXo0aDFyREVydGd5VjJPcjI1UU9EcWJrY3ZUR2hxS1R1dFJNNjQ4OXNRaFhqUVJjVTZxNi1ZYVFPSW82VWdQQllfeHVSTUt3dDRsNmg1ckpwUXREVHVm?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+2026-12-27
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+---
 
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
@@ -47,6 +63,14 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbm
 2026-12-26
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
+
+2026-12-26
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Cyclosporine News
@@ -301,6 +301,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS
 
 ---
 
+### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
+
+Source: [PharmacyToday.co.nz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+---
+
 ### [Biologics improved arthritis responses in trials, but safety evidence remains limited](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkVmMzIxUkxWT1FVSjlwZFE1S3RxNzJHdkhEVTNsNkJ1eXEwUVJiWWJoTXVjSXNXQWo2OFo5VzM2dlktQzFIUzNKcGVTRE41VEdJVHF4M2RrNkZVNnRDakdLd0Q5UnNfSEdsVTlsRzg2RmtrWW1HVFBPUFVYTFdiUkQ2UUZXZk5EdlFvU0piVGNPajhickFRc3lja3U2SWo4VGpwTVRsMHlUOUpuQmc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">arthritis</span>
@@ -528,16 +538,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQS
 <span class="news-basis">Link: “dry eye” → original (approved) indication</span>
 
 Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
-
----
-
-### [Penelope Cruz reflects on brain aneurysm scare while filming La Bola Negra: ‘I was praying with the fear of dying’ - The Independent](https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVpNSzFWYUtnRjYzNldqMEctUDd5MkVzQUc3NlJiRk10OXdGZHRyMUxUMDdLSzZiZFZOZTh4X1dvbUhvSndZM29kSlB5UE53b0hYY1ZBcl9sUXU3X0wzcE9fa3k3QUpmNmU0cHgyMXdyVUx6ZTdiS0hHOWRLMjc2bDl4MnNTbnJGaUZxaUE2djJZcDZFcDhtTm9Ob08tZnFNUjhkVHlGQkZqbmdpX2lRR2wxV19YTWc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVpNSzFWYUtnRjYzNldqMEctUDd5MkVzQUc3NlJiRk10OXdGZHRyMUxUMDdLSzZiZFZOZTh4X1dvbUhvSndZM29kSlB5UE53b0hYY1ZBcl9sUXU3X0wzcE9fa3k3QUpmNmU0cHgyMXdyVUx6ZTdiS0hHOWRLMjc2bDl4MnNTbnJGaUZxaUE2djJZcDZFcDhtTm9Ob08tZnFNUjhkVHlGQkZqbmdpX2lRR2wxV19YTWc?oc=5)
 
 ---
 

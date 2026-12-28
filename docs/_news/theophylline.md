@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+---
 
 ### [Flurbiprofen Spray Eased Hoarseness but Not Sore Throat After Intubation](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3EtNkZjdURKODRJU29KdVFoSDB1Z3pfblM2em11a1RxaUluODBudzNNWi10YW13Q2NVS1FYanEwdDduY244bS1LUjJ4VXBTbUlZaTZ3MHBZMU5DZHZoZXp0SUN5TUp3b21zOTUyb1dJampsX2h1dEE3eHpfSjNHNGI3QjJSb2djN2J5TVZOUmRqRnp0Yk9YNG81c0h1Zw?oc=5)
 

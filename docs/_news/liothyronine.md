@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Liothyronine. 9 predicted indications."
 permalink: /news/liothyronine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-28
 ---
 
 # Liothyronine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Liothyronine?">
-<strong>Liothyronine</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Liothyronine</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Liothyronine with the latest
 <p><a href="{{ '/drugs/liothyronine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Deep Angiomyxoma of the Vulva Mimicking a Leiomyoma in a Postmenopausal Woman With End-Stage Renal Disease: A Case Report](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbmdJQXZONHRYaXA2Rnl1dFEweS1wdUl6S1lkdHlqM2RZUXY0SFFXdG1WMVZoTTNQU2hVaXNtWkpyTWNIdEltck9iNjBWN3VOaHl1RXdSbW1henNpQnVzY0ZnWkc1RGZYeGlFUnRsN3lLei0zNVh6Rjg2U1hxUFVzU042WExjbDJhTjhLNXpyN3hTSnpfX2NwSmpXLTdNdWF3ZE9Dbko1YlFETnBTc0p6WFlaMzh3ekJoSlYwaFhtdGVFNXJOdVFkazBSWmdZX1B0ZS1BYmphaGVRejJkNk1MVkFpcEVyc0RhdlEyeGhHUUg?oc=5)
 
@@ -70,16 +70,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU2tVaTVLeF
 <span class="news-basis">Link: “bilateral renal agenesis” → predicted indication “bilateral renal agenesis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMilAJBVV95cUxNeFVITjE0ejNoMi1NamxSVzlNejNyNEYxSDRJREJuWExZdFlqLVNTXzlMaFZHRC1KSHR5azR5TVFmYmhyajNYREVRdldvdnhTYTBzZndlQXRMU1NMR3pzTF9Hb2psYUNnYWY4WDZPMno4T1F4eW9oQlhaakhwR19Wa0dfRlAwWTFybWtEVGNJWDFqZzRMZmdyeUk5OHdkbWp4MmVEcWJuNlZEZ3VwTEJvMVZxbGFmMGt2OG1UMldZVlNRWTlQUy1wM2lMOGZvMFdoT2UydDNqLUhMbGVaMFZLaVhxQnR6RGk2ZHJHbEx4OVM3VldqYng2VVMxU3BHR2FTOTljd2xkOHZYMGVuSWxfMy1LdlE?oc=5)
-
----
-
-### [Giant Pelvic Solitary Fibrous Tumor With Doege-Potter Syndrome as a Surgical Challenge: A Case Report and Review of the Literature](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZTl0R0VtckJrNERHYTc4V3JQMzBhcDdja2dwdC1lWFVELWlRZFFUbW8xVTJvR0ROeGtoaFRBUlZaR0NfLV8xMjRxcWd1bTlIN1pHN2NZTFVHN0R3RTVfMldidFJiLU12VFFqVXFETDRpcHRmdjVEc0pxMzB4VGx5ZDZma1RyOFlTM1NRVGN0Z2FHRTJUT2IwcWJQZFBxUU5xckJhRnJOZGRfcFkydTIxMDAySUJfWjVJTFNzcVQ0U0dxbnUzLU11Z2Y2SXZZQUNJcEVwSzNKdUE4dnlyQTB4X1RHbHNpcnBmdGo0bFBLNkdQeXI3MmU5bkRuWUo?oc=5)
-
-2026-11-28 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">Potter syndrome</span>
-
-<span class="news-basis">Link: “Potter syndrome” → predicted indication “Potter sequence” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZTl0R0VtckJrNERHYTc4V3JQMzBhcDdja2dwdC1lWFVELWlRZFFUbW8xVTJvR0ROeGtoaFRBUlZaR0NfLV8xMjRxcWd1bTlIN1pHN2NZTFVHN0R3RTVfMldidFJiLU12VFFqVXFETDRpcHRmdjVEc0pxMzB4VGx5ZDZma1RyOFlTM1NRVGN0Z2FHRTJUT2IwcWJQZFBxUU5xckJhRnJOZGRfcFkydTIxMDAySUJfWjVJTFNzcVQ0U0dxbnUzLU11Z2Y2SXZZQUNJcEVwSzNKdUE4dnlyQTB4X1RHbHNpcnBmdGo0bFBLNkdQeXI3MmU5bkRuWUo?oc=5)
 
 ---
 

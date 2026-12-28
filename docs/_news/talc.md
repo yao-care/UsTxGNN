@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Talc. 10 predicted indications."
 permalink: /news/talc/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Talc News
@@ -61,6 +61,16 @@ Source: [Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cU
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [The Edinburgh Reporter](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHBoZ1J6aTdxUmVxRnRPUUc0S3EtVmxIZGJ5S002aUYxRXdBcXdQUnV4RGItZmhfS3QycTYxX01wdlZiSndUWF9BaXJtTnRGNkVKMVFyN2Y4WlVlaUVuc2ZlV2tkZzR3VmtiVWJRdUdPaUZQdHZLVkhxT01fSzlad1dYdlIyRWVqWTNUbTdGTmlEdGZSeHF1cHJNdzRld0huRldfeHVyMm90c0U?oc=5)
+
+---
+
+### [Aching All Over Each Morning? It May Be Fibromyalgia, Not a Winter Cold - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
 
 ---
 
@@ -281,6 +291,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFs
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
+### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [PharmacyToday.co.nz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [The Fermanagh Herald](https://news.google.com/rss/articles/CBMikwFBVV95
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxOamVSb21LTlpLNUJkNloyc0pTSEVpbU9WMnYwb2hiVXpOcTZOZW5yWHA0RmJldS1mdmZTSjJxUmcyNjdkNm1jSEdhTzBqMTE3MDV5OFoxMVBFZnl1YW1sdVBiR0dVR0swaU5pS29Dc3dWdDFVVXVJRmx2eDZNUHZwU1c5V3p3YUxaNmFQZFMxM1lDVjg?oc=5)
-
----
-
-### [Fibromyalgia, Nonrestorative Sleep, and Persistent Clinical Myths](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
-
-2026-12-09 <span class="news-indication-tag">fibromyalgia</span>
-
-<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWNacURmMkxmV0M5Rmt2MVJ4dXJkVDBXc0dfancwVDd1Sm5YR2J0TmtMZmN5YkEyV2FtY21NdWM2UVNwdEpSTlplbmRydWhZM0l4bmlmc1JuQ0ZNTEd5eG0zVENsc2JEOWx4LTFoWHBiaDU4R29vcGNpNmxNU1ZHbU9JSy1aNnRJaFZFMS14emhjWkU?oc=5)
-
----
-
-### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
-2026-12-06 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span> <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
 
 ---
 

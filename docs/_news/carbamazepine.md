@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbamazepine. 3 predicted indications."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Carbamazepine News
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 
 ### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
-2026-12-26 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+2026-12-26 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
 
 <span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
 

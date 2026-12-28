@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procainamide. 10 predicted indications."
 permalink: /news/procainamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Procainamide News
@@ -334,6 +334,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS
 
 ---
 
+### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [PharmacyToday.co.nz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+---
+
 ### [Biologics improved arthritis responses in trials, but safety evidence remains limited](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkVmMzIxUkxWT1FVSjlwZFE1S3RxNzJHdkhEVTNsNkJ1eXEwUVJiWWJoTXVjSXNXQWo2OFo5VzM2dlktQzFIUzNKcGVTRE41VEdJVHF4M2RrNkZVNnRDakdLd0Q5UnNfSEdsVTlsRzg2RmtrWW1HVFBPUFVYTFdiUkQ2UUZXZk5EdlFvU0piVGNPajhickFRc3lja3U2SWo4VGpwTVRsMHlUOUpuQmc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">arthritis</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJqNEdzck1sTjdkdUFRQjVQRG5nY1FQUFpDZnYzNHJCNzdScUY4LXRLNm5Ga3RpWHlLWUpSU3JaOXZqVGVhMnJ2Qlh1S2c5X2ZveDcyR3BPZndwUDdONVh1RHFTR09OZGpKMDNIdFJIQ0ZxRWtjeWYyaGM4dUF4Z3NZazU3WXNSLXcwUTBGYmVUTEtOM2c?oc=5)
-
----
-
-### [Front of the Class 2008 ‧ Drama⧸Comedy ‧ 1h 35m 📜 Storyline Diagnosed with Tourette syndrome at a young age, Brad Cohen faces a childhood filled wit [Dfb3SYPFBCv] - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYkljNmtFQVZDMFhVNE9RM19ubEFMZnBBQXBiNXVFa3h1eEhrc0FLdmp5aDZQWjBIVXdFRFpVYTJRb1RYTDhCbHpjcU5jektldlFBQ0pIMldHVXVkZlhvWnQ4cktIX0t3OUQ0MTM5Z3hXLXBCM1ZfelNXTHBmUFFqVDlhckxqWHVmd3c2WHUyMDl6WTNpemc5clhBZ3k0U2U4SGtyR0xwS0FCLWdRYXpmS2kzOGI2V0lWenB5SnNBa2FtNXNNeDhhdGkyd3ZkQ19yLUxHdUc4ZFMtSzlmYTFGOGJkX0VlT3ZnNXYtV1JsMGttUzlCY3htV2U5LXBlX1VReHVqMEFTM2pBcmpfa3hSN2NQVEtfS1pOclY2dmhkeUZjWlV1NVhuVG1YY2xMdGNYNUN2N2dmamEtZms?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYkljNmtFQVZDMFhVNE9RM19ubEFMZnBBQXBiNXVFa3h1eEhrc0FLdmp5aDZQWjBIVXdFRFpVYTJRb1RYTDhCbHpjcU5jektldlFBQ0pIMldHVXVkZlhvWnQ4cktIX0t3OUQ0MTM5Z3hXLXBCM1ZfelNXTHBmUFFqVDlhckxqWHVmd3c2WHUyMDl6WTNpemc5clhBZ3k0U2U4SGtyR0xwS0FCLWdRYXpmS2kzOGI2V0lWenB5SnNBa2FtNXNNeDhhdGkyd3ZkQ19yLUxHdUc4ZFMtSzlmYTFGOGJkX0VlT3ZnNXYtV1JsMGttUzlCY3htV2U5LXBlX1VReHVqMEFTM2pBcmpfa3hSN2NQVEtfS1pOclY2dmhkeUZjWlV1NVhuVG1YY2xMdGNYNUN2N2dmamEtZms?oc=5)
 
 ---
 

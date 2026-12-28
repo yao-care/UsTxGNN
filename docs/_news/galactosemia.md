@@ -3,9 +3,9 @@ layout: default
 title: "galactosemia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about galactosemia. 5 articles, 1 related drugs."
+description: "Health news about galactosemia. 6 articles, 1 related drugs."
 permalink: /news/galactosemia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # galactosemia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about galactosemia?">
-<strong>galactosemia</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>galactosemia</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “galactosemia” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Cameron's Story: Thriving with Galactosemia - Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+2026-12-28
+
+Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+---
 
 ### [Swiss Study Finds Peer and Quality-of-Life Challenges in Galactosemia](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWpMZ0Rvd0dpZkxYdkZiXzZ5XzhVcFVrdWJzdnNrZjF4bV9tTC1aYjhhMVQ4elFTeERmSE1VdGpobjlQT3FvcnI5RVNfek9JN3dtX2pYSnNkcUhQMkd1X1hJcmlFWVhTRjRhQjcwRm5fWXhNWW8xWFE0OXhxbndjLVlzQVVja2lQM2lZUm5rS2N6V1lQbVgzTVBB?oc=5)
 

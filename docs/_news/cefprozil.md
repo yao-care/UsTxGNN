@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15M
 <span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [HMRI](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+---
+
+### [Is There Really a Mystery Virus Going Around?](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWjBxR29fSnQ1SDJsQ1h1U1pITThHZXU4N180cDNwQlB1WlpieVAtUXZCQ0psYlh2eGV6M1p6S2E1QnowRm9yMkd0VUMwcmxvZzNkUC10NERia2pXR1NWUlllVFliczRkUFRoSWJqNmFFTm54MWJuOXZtSFNHLW1ObnE4b0NETUlGWGo0Qw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [AARP](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWjBxR29fSnQ1SDJsQ1h1U1pITThHZXU4N180cDNwQlB1WlpieVAtUXZCQ0psYlh2eGV6M1p6S2E1QnowRm9yMkd0VUMwcmxvZzNkUC10NERia2pXR1NWUlllVFliczRkUFRoSWJqNmFFTm54MWJuOXZtSFNHLW1ObnE4b0NETUlGWGo0Qw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabergoline. 4 predicted indications."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Cabergoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cabergoline?">
-<strong>Cabergoline</strong> currently has <strong>48 news articles</strong>, with 4 predicted indications.
+<strong>Cabergoline</strong> currently has <strong>50 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ This page combines the AI-predicted indications for Cabergoline with the latest 
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [10-2 Test Reserved Only for Specific Patients with Glaucoma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGdEQllmOHVJVldPcXdfMUJ6aGY5OWJnMVBsSmJ3bHVjdmhSV0FXdW04UlN3UXZ0SDk5WGI2Q2tnbUIwMERYTHA5QVZsbW53MGNZeWdmTlRNVTlIb2FyWml5Qjk2UVRWaEdNVUhWaXZxb216cFQyaHllWDlrUmx0THNaV0U5aXBpa05uTm1yUDJ1aUtPMW5tVGpBaU9WR3N2THpQVS1qZElQRW8?oc=5)
+
+2026-12-28 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGdEQllmOHVJVldPcXdfMUJ6aGY5OWJnMVBsSmJ3bHVjdmhSV0FXdW04UlN3UXZ0SDk5WGI2Q2tnbUIwMERYTHA5QVZsbW53MGNZeWdmTlRNVTlIb2FyWml5Qjk2UVRWaEdNVUhWaXZxb216cFQyaHllWDlrUmx0THNaV0U5aXBpa05uTm1yUDJ1aUtPMW5tVGpBaU9WR3N2THpQVS1qZElQRW8?oc=5)
+
+---
+
+### [Glaucoma: 94% Of Nigerians With Condition Undiagnosed – Experts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNU0ta1Z4V1NKeTg3WF9fSFBIQWNaclRiOWlKbzd1WmFZWUJVR0xzVEZqSTRGWHhucEN4RHZSOGtmWENZV0t1ajVONmtKa1lYZDk5SHkyZHhtYVZsVkwwR0YzWUNHWmhQd1p2RzhMOEdhem14MHEwZ0lQZ20yUXFZS0hnT2dncFRYOGc?oc=5)
+
+---
+
+### [Applanation Tonometry Devices Market Growth to 2035 Supported by Expanding Glaucoma Screening](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3BfZm82bEZtVUd2bFNwOEJEei1GTi1GUVJxMHhwOGNEb0tKaTdUTlBNMVpvWnR0VWk3ZTFCMGd0bVozOUxrRl81aTZLeUdWUnhHMDVlVGpCVExBQlRFWWs3b1VLRDBlYng3VTREang5S19PZnhpMWhVaFdyVzhwN0ZKTHBzQnJ0YTZVcF8yNVVVTzZMU1RodDQ2eTA1Vy1qSUllTm1ZLXdtc1RlTzZMZ2pKTlJCTjUzcTZtNnNrZVI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN3BfZm82bEZtVUd2bFNwOEJEei1GTi1GUVJxMHhwOGNEb0tKaTdUTlBNMVpvWnR0VWk3ZTFCMGd0bVozOUxrRl81aTZLeUdWUnhHMDVlVGpCVExBQlRFWWs3b1VLRDBlYng3VTREang5S19PZnhpMWhVaFdyVzhwN0ZKTHBzQnJ0YTZVcF8yNVVVTzZMU1RodDQ2eTA1Vy1qSUllTm1ZLXdtc1RlTzZMZ2pKTlJCTjUzcTZtNnNrZVI?oc=5)
+
+---
+
+### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+---
 
 ### [Glaucoma Severity Linked to Eye-Movement Pressure Changes](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
 
@@ -495,26 +535,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQ1kyblZ6Um9VVkFFRFZROU1fUVpHM2VaY19obmNQbWg5SnJyMENlRjZqZkE0cVp3ckZzZXd3VWFucnJOeHVkNkJKMDdKT01DeUlFbV8xUmxJUkdacnN3RHdEQlV2TXo0cFo2ZFZQaHZSMWc?oc=5)
-
----
-
-### [Ultrasound Biomicroscopy Identifies Ciliary Cleft Narrowing in Glaucoma-Predisposed Canine Eyes](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5)
-
----
-
-### [Glaucoma Therapeutics Market to Reach US$9.97 Billion by 2033 as](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzd4RWpfVHFadm1iMlBuamZ0UGdZMmdZRTlzNUhwZmFDdHFkd29PNVN5cjZsRTdWdG56emdHbWczOXRabzBqLTBCWC1ITGlVWXRRMEgyZUZJWnllbzgzX0NkT0pnLUZzRExQaTJ1QnVmM3dEUjc4REh0UzRyb0F0Yml1Y3BkMEl2TDVTeUFSaDhXWG94UmttV2owR2haZUdKSHc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzd4RWpfVHFadm1iMlBuamZ0UGdZMmdZRTlzNUhwZmFDdHFkd29PNVN5cjZsRTdWdG56emdHbWczOXRabzBqLTBCWC1ITGlVWXRRMEgyZUZJWnllbzgzX0NkT0pnLUZzRExQaTJ1QnVmM3dEUjc4REh0UzRyb0F0Yml1Y3BkMEl2TDVTeUFSaDhXWG94UmttV2owR2haZUdKSHc?oc=5)
 
 ---
 

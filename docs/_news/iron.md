@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [7 Foods With More Iron Than Red Meat](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LUDhjMzVsLXJHc3dUWkVOWTh0c1BxRm5ndTNlMGM0OHRDeDlxbGp0eENmQ3NRTW1YN3dycnFDZXFKQzZ5M1g3UWp0TlIzUlE4ZGxXV0VsWEt4OHJiSkJsbEF2dnVsaXdLTEQyRGVIRWltcVZt?oc=5)
 
@@ -216,16 +216,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0NfTTkzMGt3Q09zWWQ2V0w0Zy00eVNEbW9sY2ZibHV2bkZKNDF0LWFpNmVsaDlhVlVfZmZWSTJTNFNMRWlRSjRybVU3eE5OVjkxd0FqdllDb2lCMTQ5TGJrRnhFbm1hSU9qYXhHU3JBcTNKcXZuU2hZOGF6cUExS0drdHAxSU93ZGc?oc=5)
-
----
-
-### [Common vitamin linked to worse sleep, study finds - LiveNOW from FOX](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUFRVFJ0ZzgzaWhSbEZyV1JnMjFtRkJwSjJVQW8xemVHeVVmaUw1VmxEZHRhLUFScW9CeV82UTFBNUVvTGZ6aUF2b0lYMEo2b2dwSDdoVjZ2dG0zejhtNjdiTldpTkc0eUxFTmVCa0oxVUhVNE9XaDV0T0p3azIxMGdZOA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">vitamin deficiency</span>
-
-<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
-
-Source: [LiveNOW from FOX](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUFRVFJ0ZzgzaWhSbEZyV1JnMjFtRkJwSjJVQW8xemVHeVVmaUw1VmxEZHRhLUFScW9CeV82UTFBNUVvTGZ6aUF2b0lYMEo2b2dwSDdoVjZ2dG0zejhtNjdiTldpTkc0eUxFTmVCa0oxVUhVNE9XaDV0T0p3azIxMGdZOA?oc=5)
 
 ---
 

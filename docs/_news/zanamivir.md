@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 
 ## Related News (34)
 
+### [Popular flu drug linked to worse outcomes for certain severely ill patients, study finds - Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">influenza</span>
+
+<span class="news-basis">Link: “influenza” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5)
+
+---
+
 ### [Popular flu drug linked to worse outcomes for certain severely ill patients, study finds - Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5peg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">influenza</span>
@@ -363,16 +373,6 @@ Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.g
 <span class="news-basis">Link: “flu” → original (approved) indication</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzJQb1RtQjBnTDlJWUtPa1UzMEFLSVltNHlWQ19GOUhoVHg5WGhkblFPQ0x3dkhjRDJSbE45elA4MnduVThkemJjNFZ3bUV3MllLLXNiRkVCMkdORFJtdWRhd2dtdGlvc2VVS1hlSDNfUmlQdlVjMEs3WkVSN3BVUlM0YnZhWS0yUGVCNmdR?oc=5)
-
----
-
-### [Health officials urge flu shots, with cases up sharply](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVkZFTVBob1BXSG0tLWhFdjdIbUpFM3BWS2lSRHVqUi1PWnBleFZ3enJxSzIwSmk3NzV1blBmZGV1UmxIbmhDRjdFMXJfaVkwTWZHNWM0WXVoV2hfUVNvY2syOA?oc=5)
-
-2026-11-28 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [Newsday](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVkZFTVBob1BXSG0tLWhFdjdIbUpFM3BWS2lSRHVqUi1PWnBleFZ3enJxSzIwSmk3NzV1blBmZGV1UmxIbmhDRjdFMXJfaVkwTWZHNWM0WXVoV2hfUVNvY2syOA?oc=5)
 
 ---
 

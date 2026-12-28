@@ -3,9 +3,9 @@ layout: default
 title: "gout News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gout. 18 articles, 8 related drugs."
+description: "Health news about gout. 23 articles, 8 related drugs."
 permalink: /news/gout/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # gout News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about gout?">
-<strong>gout</strong> currently has <strong>18 news articles</strong> and 8 related drugs.
+<strong>gout</strong> currently has <strong>23 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,47 @@ This page brings together the latest health news about “gout” and lists the 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (23)
+
+### [Rinehart, Hird, Gout Gout: The 2026 sport dramas that broke the internet - CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
+
+2026-12-28
+
+Source: [CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
+
+---
+
+### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+2026-12-27
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+---
+
+### [Moments of 2026 – Gout’s record and time at home - Ipswich West Moreton Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHBWRmZrREwxVFphdVl2c1JWRlNGaEZIRDhkR3cxUVd2NzZsV2xGRG1Ub2xHM3E5eWVHd3NJdUsyYWRzRTVEdy1ib1FSUWFpemIzaWlhMW5wQUVmTkdwVHRHaXQ4RzlkSzYyLUlISjBxemF2M2pJXzFLNWZ5ZnVxM0hkZExCblROU1dNOHp3U2kxcmxtUFFiUHhERQ?oc=5)
+
+2026-12-27
+
+Source: [Ipswich West Moreton Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHBWRmZrREwxVFphdVl2c1JWRlNGaEZIRDhkR3cxUVd2NzZsV2xGRG1Ub2xHM3E5eWVHd3NJdUsyYWRzRTVEdy1ib1FSUWFpemIzaWlhMW5wQUVmTkdwVHRHaXQ4RzlkSzYyLUlISjBxemF2M2pJXzFLNWZ5ZnVxM0hkZExCblROU1dNOHp3U2kxcmxtUFFiUHhERQ?oc=5)
+
+---
+
+### [Chicken eggs in the diet of people with gout](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW9MVFJBaFBSbHVVLVNqbVJTMHVIbUg4c0RwNFQ3OUpLVDMtQVFWVFQ3cGk1d1BOdm5WaG40NVJXcnVNUFk5V09oaU04dWxsSjRhOWxmOTV4aVF6WnVoR2RjZVg2ZWhuVm5lOW9fYXBvTHpUeVBqRlFsRjgxT2JGaEFjMENkUnBvQXl5TFJRTTQ?oc=5)
+
+2026-12-27
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0JOQW9MVFJBaFBSbHVVLVNqbVJTMHVIbUg4c0RwNFQ3OUpLVDMtQVFWVFQ3cGk1d1BOdm5WaG40NVJXcnVNUFk5V09oaU04dWxsSjRhOWxmOTV4aVF6WnVoR2RjZVg2ZWhuVm5lOW9fYXBvTHpUeVBqRlFsRjgxT2JGaEFjMENkUnBvQXl5TFJRTTQ?oc=5)
+
+---
+
+### [Man transported for gout pain and swelling, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcm1YWUxpa0xNTi1oejZyZXB1ajlyU2tFUm5jUURIZUEwMktHYlgyd0VkY0t0bFhveUp5M2J1V1ZVVlBPU1dTODEtWnIyMmNIdm5fUVkxOHRWQlptcDdVV3Nib25KWnd2V0FnRnNNTXA1aThlWnRVVXhFOFluT2VhWTV2YUdJY1p6LV95N2VIWmxRMDJZVzdSY2d5U0pBbVJ3SFF4OGhZTEptQjR4U2dIZDdHZzVNTVp3dm0w?oc=5)
+
+---
 
 ### [Winkler staying busy despite recent battle with gout - Gulf Breeze News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1hmTm9DblB2Y1A1S1RlNnpSODhoS3JibjJaTlV3azJIRl82SEZxVURvb1RqZHIwTkxFNEluQXdXN09GUmRnY3lVLUVwUTFYVU5KanBTVWY4MUJmZnhucUVaLTI4ZXVwVlM1bkNNNE15V1FHdnBPeTd5NzNsNHF6dXkzZlZtSGczS1RESDI3T1ltT3ZuV1pJUGJR?oc=5)
 

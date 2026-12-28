@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Vilazodone News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 
 ## Related News (50)
 
+### [The Territorial Recruitment Center mobilized a man with severe depressive disorder, but the repeated Military Medical Commission did not consider his diagnoses — the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGxzeDRQS1lxc1hqNzhXV0ZvWjBSRlQ4bEFWSUIwSXZYREZnQWxSXzRmMWU5UExFWUxJY2JWbVBiVi1wSVB1SzJIQWdXMnYzY0tPbVFLTVI2TThxNEFsMGNfWWgyWHZJd3lOSmVqazlVMDdvYWFDZnBMMDQ3ZU9FbG9aZWhkTjhnMFFDSTBxQXZWNVNENnpESWVSMDIzNXo0aDFyREVydGd5VjJPcjI1UU9EcWJrY3ZUR2hxS1R1dFJNNjQ4OXNRaFhqUVJjVTZxNi1ZYVFPSW82VWdQQllfeHVSTUt3dDRsNmg1ckpwUXREVHVm?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depressive disorder</span>
+
+<span class="news-basis">Link: “depressive disorder” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGxzeDRQS1lxc1hqNzhXV0ZvWjBSRlQ4bEFWSUIwSXZYREZnQWxSXzRmMWU5UExFWUxJY2JWbVBiVi1wSVB1SzJIQWdXMnYzY0tPbVFLTVI2TThxNEFsMGNfWWgyWHZJd3lOSmVqazlVMDdvYWFDZnBMMDQ3ZU9FbG9aZWhkTjhnMFFDSTBxQXZWNVNENnpESWVSMDIzNXo0aDFyREVydGd5VjJPcjI1UU9EcWJrY3ZUR2hxS1R1dFJNNjQ4OXNRaFhqUVJjVTZxNi1ZYVFPSW82VWdQQllfeHVSTUt3dDRsNmg1ckpwUXREVHVm?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+---
+
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -58,6 +78,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbm
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRh
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
----
-
-### [NEUROSIS to support GODSPEED YOU! BLACK EMPEROR at Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFJhUjRRQUxoX2pLZk42TW1QWlpFWm9COEdEZkZWc3l2SlJSbjF4U1IxOXZQMjVSQ0JjOXRHbDRDLXJfVjNRbFdEOVdzQmRtTDR5ZmdfazVvYjdjZ0VfeDFzbnhUdl9NX3Z4WGpkV0RPbUlhVFYzcUdRbzFnbmplVTVXemtaMk52OXJVR3llNWFsdXhQc3lDeHcxWnVqYWtvQzNiYUJiRFk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Lambgoat](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFJhUjRRQUxoX2pLZk42TW1QWlpFWm9COEdEZkZWc3l2SlJSbjF4U1IxOXZQMjVSQ0JjOXRHbDRDLXJfVjNRbFdEOVdzQmRtTDR5ZmdfazVvYjdjZ0VfeDFzbnhUdl9NX3Z4WGpkV0RPbUlhVFYzcUdRbzFnbmplVTVXemtaMk52OXJVR3llNWFsdXhQc3lDeHcxWnVqYWtvQzNiYUJiRFk?oc=5)
-
----
-
-### [Neurosis Announce Red Rocks Show With Godspeed You! Black Emperor & Lankum](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXhmWFp0UnFzSGxQX0JVTjBiOWhZTUdDbUd4emVWdEZzdHBTbm1FVFpVcUd1Q2sxRWViREtOLXMzUGIyZFlyWnJYNU1kdjY0MmFfTFE0RVlzMHdFb0ZjdDJaN3BNZWpPTWRVd0MwZ3M1OHh3QzU3Nm8tblo2RXVfdDluOG41SUxEU01nZ1VTOG5wZm1PNnF2UlRXRmFEcHoxMXRRbkpfS3FRYlJfOHZwaQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Theprp.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXhmWFp0UnFzSGxQX0JVTjBiOWhZTUdDbUd4emVWdEZzdHBTbm1FVFpVcUd1Q2sxRWViREtOLXMzUGIyZFlyWnJYNU1kdjY0MmFfTFE0RVlzMHdFb0ZjdDJaN3BNZWpPTWRVd0MwZ3M1OHh3QzU3Nm8tblo2RXVfdDluOG41SUxEU01nZ1VTOG5wZm1PNnF2UlRXRmFEcHoxMXRRbkpfS3FRYlJfOHZwaQ?oc=5)
-
----
-
-### [Heavy Band of the Year Neurosis Had Metal's Most Surprising (and Best) Comeback of 2026 - Consequence of Sound](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGNuYzBiTUttUmhiaW1PMGt2T2JYXzJCZU9vSHNpck5Ddl9oLUwtZGZta0hvaG5SY1RZNVR6THpCeHV3WTh2UXYzTEhLOWo3SnhmY1NadGZPYUpkakpNazc2MTU5RkpTTUt2NWNxVWlBdGxFYnk5UlVrVklQOU00ZVRRT0ZzT214Z005ZktCWE9jRk5k?oc=5)
-
-2026-12-08 <span class="news-indication-tag">neurosis</span>
-
-<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
-
-Source: [Consequence of Sound](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGNuYzBiTUttUmhiaW1PMGt2T2JYXzJCZU9vSHNpck5Ddl9oLUwtZGZta0hvaG5SY1RZNVR6THpCeHV3WTh2UXYzTEhLOWo3SnhmY1NadGZPYUpkakpNazc2MTU5RkpTTUt2NWNxVWlBdGxFYnk5UlVrVklQOU00ZVRRT0ZzT214Z005ZktCWE9jRk5k?oc=5)
 
 ---
 

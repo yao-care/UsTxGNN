@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gemfibrozil. 9 predicted indications."
 permalink: /news/gemfibrozil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Gemfibrozil News
@@ -313,6 +313,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS
 
 ---
 
+### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [PharmacyToday.co.nz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
+
+---
+
 ### [Biologics improved arthritis responses in trials, but safety evidence remains limited](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkVmMzIxUkxWT1FVSjlwZFE1S3RxNzJHdkhEVTNsNkJ1eXEwUVJiWWJoTXVjSXNXQWo2OFo5VzM2dlktQzFIUzNKcGVTRE41VEdJVHF4M2RrNkZVNnRDakdLd0Q5UnNfSEdsVTlsRzg2RmtrWW1HVFBPUFVYTFdiUkQ2UUZXZk5EdlFvU0piVGNPajhickFRc3lja3U2SWo4VGpwTVRsMHlUOUpuQmc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">arthritis</span>
@@ -530,16 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndz
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
----
-
-### [Tremfya: Psoriatic Arthritis Back Pain Eased in New Trial](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLURHdHlZa1RuT3o0cUlqMENkUzE3VExocHc4dFMtbUJTTnlyOV9fNTJsMDNEQkc3U2dyMHE2Z2JrNkM3bUtlT1lzQUpFUGRScFhIclFFYUU5RWdzZjdYZkhtU3ZWai1GaVVyZ01VU0hkSWk1bHVzWUVQbUZfVmx6WkNGLXYwTEk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [NewBeauty](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLURHdHlZa1RuT3o0cUlqMENkUzE3VExocHc4dFMtbUJTTnlyOV9fNTJsMDNEQkc3U2dyMHE2Z2JrNkM3bUtlT1lzQUpFUGRScFhIclFFYUU5RWdzZjdYZkhtU3ZWai1GaVVyZ01VU0hkSWk1bHVzWUVQbUZfVmx6WkNGLXYwTEk?oc=5)
 
 ---
 

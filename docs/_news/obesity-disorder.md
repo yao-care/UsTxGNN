@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about obesity (obesity disorder). 50 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # obesity (obesity disorder) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “obesity” and lists t
 </div>
 
 ## Related News (50)
+
+### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+2026-12-27
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
 
 ### [Obesity pills, layoffs, hair loss and FDA top BioSpace’s stories of 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tNTVJyc0ZqemZYQ01wNjlJRzQ2NS1uTktjZUMwTmhRQ1JsTjZ5LUx3WjAzZ0RHQ09tck4tTUFjc0M3VEhaSGxnVi1GS0J2R2xWVms1Vi1VVm1WMk9ySE1SLXZYRTFHV25RajVEamc5UTNhZGt3WVVkQ000VmtYZzhtV0RoZWJ0bFlkbEZyQXExV1RCanM3ZThNMHE3LUdiWGM5SkZR?oc=5)
 
@@ -423,14 +431,6 @@ Source: [Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUx
 2026-12-04
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
-
----
-
-### [Viking Therapeutics Eyes 2027 Obesity Drug Results as It Prepares for Potential Launch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1ppNWFFM3EyR3E0LWRJdUlpdDdQNk15QS15UThYS2RsZG44bHpKQ2hHdkpfS2xWa3FoZ2hhWXhFLW50WXdqcmdlUFBsXzZvbHhzX1R6SEdaZjhHcUF5bXdOU01maFF4MDhvbEFvVDNKX2xXSVdGNlNVVkZJX0xBejZXTE9FSlFIVDZpZEo1UTc4U0FJUEtPR1gweEZ4dVZvRXJMbFdmSWxrWHpLVDk1bUl5OWlSdThIY29fS200ck1FU0N2ZWZuWkJGU2xrRk5QcjA4R1NNWUJXWVFfQmYtSw?oc=5)
-
-2026-12-04
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1ppNWFFM3EyR3E0LWRJdUlpdDdQNk15QS15UThYS2RsZG44bHpKQ2hHdkpfS2xWa3FoZ2hhWXhFLW50WXdqcmdlUFBsXzZvbHhzX1R6SEdaZjhHcUF5bXdOU01maFF4MDhvbEFvVDNKX2xXSVdGNlNVVkZJX0xBejZXTE9FSlFIVDZpZEo1UTc4U0FJUEtPR1gweEZ4dVZvRXJMbFdmSWxrWHpLVDk1bUl5OWlSdThIY29fS200ck1FU0N2ZWZuWkJGU2xrRk5QcjA4R1NNWUJXWVFfQmYtSw?oc=5)
 
 ---
 

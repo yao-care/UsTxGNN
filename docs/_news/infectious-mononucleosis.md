@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mononucleosis (infectious mononucleosis) News"
+title: "glandular fever (infectious mononucleosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mononucleosis (infectious mononucleosis). 13 articles, 1 related drugs."
+description: "Health news about glandular fever (infectious mononucleosis). 14 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
-# mononucleosis (infectious mononucleosis) News
+# glandular fever (infectious mononucleosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mononucleosis (infectious mononucleosis)?">
-<strong>mononucleosis (infectious mononucleosis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about glandular fever (infectious mononucleosis)?">
+<strong>glandular fever (infectious mononucleosis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mononucleosis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “glandular fever” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mononucleosis” and l
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [More Than a Kiss: The Hidden Risk Behind Glandular Fever - POLITIS - To the point](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5)
+
+2026-12-27
+
+Source: [POLITIS - To the point](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5)
+
+---
 
 ### [Girl, 16, dies of mononucleosis complications](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
 

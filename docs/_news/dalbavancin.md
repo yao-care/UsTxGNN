@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [More Than a Kiss: The Hidden Risk Behind Glandular Fever - POLITIS - To the point](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glandular fever</span>
+
+<span class="news-basis">Link: “glandular fever” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [POLITIS - To the point](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5)
+
+---
 
 ### [Girl, 16, dies of mononucleosis complications](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5)
 

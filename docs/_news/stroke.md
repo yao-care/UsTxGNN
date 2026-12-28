@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # stroke News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “stroke” and lists th
 </div>
 
 ## Related News (50)
+
+### [Dr. Roach: Statin is recommended after stroke to help prevent future ones - The Detroit News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQTNPc0VTZi1IOWdtRHhnX2ZtRUFKQndwUTNmUzY0b3ItM2d1ZWkxVTU2dDBkYWlMZmoyVWR4M2NReENIcWN0b3pVYjhPMmVRM2NQSW11VmwzUDc0ckM2cGkxdWpUMGxXblU0bGtrX05xaDhrVHJuZS02dkphZk56MUFvUkNDaUJVRml6OS10OE1nclRHYUk1SzRFRUU4blFCSHhyTWJVOENRTHJsd0pkSFllT2ZXRVdFbUJyRFNB?oc=5)
+
+2026-12-28
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQTNPc0VTZi1IOWdtRHhnX2ZtRUFKQndwUTNmUzY0b3ItM2d1ZWkxVTU2dDBkYWlMZmoyVWR4M2NReENIcWN0b3pVYjhPMmVRM2NQSW11VmwzUDc0ckM2cGkxdWpUMGxXblU0bGtrX05xaDhrVHJuZS02dkphZk56MUFvUkNDaUJVRml6OS10OE1nclRHYUk1SzRFRUU4blFCSHhyTWJVOENRTHJsd0pkSFllT2ZXRVdFbUJyRFNB?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+2026-12-27
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+---
 
 ### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Fox News](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5)
 
@@ -413,22 +429,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4
 2026-12-17
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
-
----
-
-### [Combining traditional and modern medicine in the treatment of gout and stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
-
-2026-12-17
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
-
----
-
-### [Digital Stroke Education Improved Literacy; Blood Pressure Gains Varied](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
-
-2026-12-17
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0x2ZF8tY1VJcGl3OXllN1FUSkh2cXdHekJGcDRqcWJ5YV90R0dtaTBMZEd6dmRPY3QtVWptZlYxVjRodWhBUXNVV3hxSU44OUtlYVFtSTBVaDhjX0VlbDI3ZGlxazZXZFBBQlFBNER5SHdvV2tJUm1GdjZiYnNnMlM0dVhZZGtFZ3JUZURlTzdJZERCN0tiaXVUOA?oc=5)
 
 ---
 

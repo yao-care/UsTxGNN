@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bismuth. 10 predicted indications."
 permalink: /news/bismuth/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Bismuth News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Bismuth?">
-<strong>Bismuth</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Bismuth</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bismuth with the latest heal
 <li>conjunctivitis</li>
 <li>relapsing fever</li>
 <li>acute contagious conjunctivitis</li>
-<li>gingivitis</li>
+<li class="indication-matched">gingivitis<span class="indication-tag">📰 gingivitis</span></li>
 <li>punctate epithelial keratoconjunctivitis</li>
 <li class="indication-matched">otitis externa<span class="indication-tag">📰 otitis externa</span></li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bismuth with the latest heal
 <p><a href="{{ '/drugs/bismuth/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
 
 ### [Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Bismuth with the latest heal
 <span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
+
+---
+
+### [How to Catch Early-Onset Gingivitis in Cats](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gingivitis</span>
+
+<span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
+
+---
+
+### [Immune and remodeling signatures in plaque-induced gingivitis and periodontitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gingivitis</span>
+
+<span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
 
 ---
 

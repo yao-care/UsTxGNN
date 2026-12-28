@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Trazodone News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 
 ## Related News (50)
 
+### [The Territorial Recruitment Center mobilized a man with severe depressive disorder, but the repeated Military Medical Commission did not consider his diagnoses — the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGxzeDRQS1lxc1hqNzhXV0ZvWjBSRlQ4bEFWSUIwSXZYREZnQWxSXzRmMWU5UExFWUxJY2JWbVBiVi1wSVB1SzJIQWdXMnYzY0tPbVFLTVI2TThxNEFsMGNfWWgyWHZJd3lOSmVqazlVMDdvYWFDZnBMMDQ3ZU9FbG9aZWhkTjhnMFFDSTBxQXZWNVNENnpESWVSMDIzNXo0aDFyREVydGd5VjJPcjI1UU9EcWJrY3ZUR2hxS1R1dFJNNjQ4OXNRaFhqUVJjVTZxNi1ZYVFPSW82VWdQQllfeHVSTUt3dDRsNmg1ckpwUXREVHVm?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depressive disorder</span>
+
+<span class="news-basis">Link: “depressive disorder” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGxzeDRQS1lxc1hqNzhXV0ZvWjBSRlQ4bEFWSUIwSXZYREZnQWxSXzRmMWU5UExFWUxJY2JWbVBiVi1wSVB1SzJIQWdXMnYzY0tPbVFLTVI2TThxNEFsMGNfWWgyWHZJd3lOSmVqazlVMDdvYWFDZnBMMDQ3ZU9FbG9aZWhkTjhnMFFDSTBxQXZWNVNENnpESWVSMDIzNXo0aDFyREVydGd5VjJPcjI1UU9EcWJrY3ZUR2hxS1R1dFJNNjQ4OXNRaFhqUVJjVTZxNi1ZYVFPSW82VWdQQllfeHVSTUt3dDRsNmg1ckpwUXREVHVm?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+---
+
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -60,6 +80,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbm
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
+
+---
+
+### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxN
 <span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [JNS](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Chinese brain cap boosts learning speed by 10% with painless electric currents - South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
-
----
-
-### [Multi-ancestry genome-wide association study of adolescent-onset depression](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHdTktd2MxdEdNejdXY1RZSGdjWTNSMzBKYVhKNmxRVGdHM3ltcE1Ba3hUV1Y4RnJQcDNjZ0pyZnFnWkg2dmpKZ3NibVVKNmJyMUlQVi00YU1nbWdWVkFV?oc=5)
 
 ---
 

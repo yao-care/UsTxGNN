@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <li>Ureaplasma urethritis</li>
 <li>chronic rhinosinusitis</li>
 <li>chronic ethmoidal sinusitis</li>
-<li>gingivitis</li>
+<li class="indication-matched">gingivitis<span class="indication-tag">📰 gingivitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li class="indication-matched">bacterial arthritis<span class="indication-tag">📰 septic arthritis</span></li>
 <li>conjunctivitis</li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [How to Catch Early-Onset Gingivitis in Cats](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gingivitis</span>
+
+<span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
+
+---
+
+### [Immune and remodeling signatures in plaque-induced gingivitis and periodontitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gingivitis</span>
+
+<span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
+
+---
 
 ### [Patrice Roy Extends Medical Leave After Laryngitis Diagnosis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
 

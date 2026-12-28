@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Zanubrutinib News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 
 ## Related News (50)
 
+### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+---
+
 ### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
 
 2026-12-25 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">uveitis</span>
@@ -67,6 +77,16 @@ Source: [Gizmodo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMyd
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbkYzSnRVYmMzRnc1aWlmS0ZWb291WkR2QlhGc0FRRk5OWkFGYlNVSGhzMFFlbjVOVXhwampFWXY3dWNTam1HbDZQZGY1YVpFdWFCa2dRaUx6U3ZJdV9DQmJBRl9JMUdLYmFEUy1TcGNvV3NSV1VTUjF2TXcybHRJVUJVS1h5VEluNzlZ?oc=5)
+
+---
+
+### [B-cell Lymphoma Market Size, Share & Forecast Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZm5JamZzRHhMRDl1M255akhkaUlFRi1nd1JLdGRHTF8wZUhIX0diQVU0U184UVA4bXQyczlYYWhnNlBhaWQzWmVhUjMxci1PSnRGZjQ1eXZYZW5pU0dlVDlxTGdhRGd5VjRibEtieWw?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDEtdHI
 <span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkNQR0hQalAzR1ZSeWZGR080V3Fnb2tNUXhGaFkwdGMteE1adGl6TTZXcHNvQ3VPcVdRSkpHeklRTl9DUkVlWVJzWmZSQW82UWN0RXNhckxsNEJYX0JodWdxeEViNG1QOVlBMV9FV1o4OGs?oc=5)
-
----
-
-### [Legend Biotech Presents Expanded LB2501 Data at ASH 2026 Showing Early Clinical Activity of CD19/CD20 Dual-Targeting In Vivo CAR-T in Relapsed or Refractory B-Cell Non-Hodgkin Lymphoma - The Manila Times](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNMV9KZU1GSWFOYzhod0NCZ21zalZvUGJfSnBjYW51TlN6S1lrZmd2cXI2MDItV0w2ZTFKbXZKZjZnZTZBakZ2NmdKOTd0NF9UdlFTTjNsUVdJSDNoNVZlcmVrd0sya2NYWnJYVW9XQ2Z3eklhV1EzbEM5TFJxLXpTZmtpY3J0Y3JQT0ZaWXQ4MGRPS0JqNFB2SEVJdmVHeEdraUctZ2FaXzI3UURkOHJRZEZpczYyVjlBNDBfS0lxeG5HMmpCcS1xSHU0NkZCcGpNNUE0eWhpXzJGeWx1WFREMWtWQVk4cjBqbkpzWWpWbkhDMGRWdW5fclVRV01JRWgxN3U1YTRPbmNXRk8tSFhsNHpySUh3RWtobHIxQ3cwSzduY2dwOHdFeVBIcldHUWI5NVdxdWFuUXFiTkZGNUpjc3p6V3NMTTk3bWxxSGUxNjlLSmg4c3FjLXUwTUNnZEdUZUllZHc4MlN1Q1dkV2g0NW90WdIB-AJBVV95cUxPXzJ5Z2drZWt1Sl91R093aXVWRDl4X1BqRVd6by1rdHdaUWRXanl5RmxxamFRb29NN3lWYlVoUzhMN0gzMzVGWENEcVJuVTBvQ1FtbDc3ZFBVMUgyRmNjdFJkRkFaRUFkRDlaamdKWVBDS2t4NXVabHcxVHBRSHJ3dmlBTE13dTlxSE1QNDE0X2xfRFJRWWM5SUI0UTdYMFlQbDhFd3NGV3VJWi1JLWhKOWJYMVdfU3ZBWUJpQlNZVzBZSXJPS0Izb0VsQnQwRWE0Q2pQZHZzMHU1M0RBVzM0N3JJb0VUWUNsdmY4RGdkZm5lV2hiZjlsYjdCN3cyYmE5d1VKMUUzT2ZzSHBwXzJRbmxHcmRFREw3d285NW1KU0xYUGlHcFV2UmxIdnA2M0hqdkNHRXlNRmt0TnNqUDRKWGZvMXk2R0R3ZFdJdkRILTg1dmFNTm1SZ3cweTZueHI2M3FmOVZ0dm95SllrUUo4Zzl3Qk1la2Za?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMi8wJBVV95cUxNMV9KZU1GSWFOYzhod0NCZ21zalZvUGJfSnBjYW51TlN6S1lrZmd2cXI2MDItV0w2ZTFKbXZKZjZnZTZBakZ2NmdKOTd0NF9UdlFTTjNsUVdJSDNoNVZlcmVrd0sya2NYWnJYVW9XQ2Z3eklhV1EzbEM5TFJxLXpTZmtpY3J0Y3JQT0ZaWXQ4MGRPS0JqNFB2SEVJdmVHeEdraUctZ2FaXzI3UURkOHJRZEZpczYyVjlBNDBfS0lxeG5HMmpCcS1xSHU0NkZCcGpNNUE0eWhpXzJGeWx1WFREMWtWQVk4cjBqbkpzWWpWbkhDMGRWdW5fclVRV01JRWgxN3U1YTRPbmNXRk8tSFhsNHpySUh3RWtobHIxQ3cwSzduY2dwOHdFeVBIcldHUWI5NVdxdWFuUXFiTkZGNUpjc3p6V3NMTTk3bWxxSGUxNjlLSmg4c3FjLXUwTUNnZEdUZUllZHc4MlN1Q1dkV2g0NW90WdIB-AJBVV95cUxPXzJ5Z2drZWt1Sl91R093aXVWRDl4X1BqRVd6by1rdHdaUWRXanl5RmxxamFRb29NN3lWYlVoUzhMN0gzMzVGWENEcVJuVTBvQ1FtbDc3ZFBVMUgyRmNjdFJkRkFaRUFkRDlaamdKWVBDS2t4NXVabHcxVHBRSHJ3dmlBTE13dTlxSE1QNDE0X2xfRFJRWWM5SUI0UTdYMFlQbDhFd3NGV3VJWi1JLWhKOWJYMVdfU3ZBWUJpQlNZVzBZSXJPS0Izb0VsQnQwRWE0Q2pQZHZzMHU1M0RBVzM0N3JJb0VUWUNsdmY4RGdkZm5lV2hiZjlsYjdCN3cyYmE5d1VKMUUzT2ZzSHBwXzJRbmxHcmRFREw3d285NW1KU0xYUGlHcFV2UmxIdnA2M0hqdkNHRXlNRmt0TnNqUDRKWGZvMXk2R0R3ZFdJdkRILTg1dmFNTm1SZ3cweTZueHI2M3FmOVZ0dm95SllrUUo4Zzl3Qk1la2Za?oc=5)
-
----
-
-### [Conquer Cancer Young Investigator Award in Mantle Cell Lymphoma 2027](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tcHZJdjRYOFlqaDQyX3lqcmdzS1Y2VER1R2ZPLVBpd01MVW9uNUwwWXpSQUZMQW5YTzk1MmJwRVJTd0ItOFVKcmxGSk54ZUQxSl9iZGx6RHA2RFBObGhodzliT2Nadw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tcHZJdjRYOFlqaDQyX3lqcmdzS1Y2VER1R2ZPLVBpd01MVW9uNUwwWXpSQUZMQW5YTzk1MmJwRVJTd0ItOFVKcmxGSk54ZUQxSl9iZGx6RHA2RFBObGhodzliT2Nadw?oc=5)
 
 ---
 

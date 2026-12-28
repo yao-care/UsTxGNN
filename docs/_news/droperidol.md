@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Droperidol News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Refractory Emergence Agitation Successfully Treated With Droperidol and Midazolam: Lessons From Emergency Medicine](https://news.google.com/rss/articles/CBMigAJBVV95cUxOVVQzMnk4RVd5ZURHV2dtNzI1R3Mya3FrUG9VejRSbmM0MFhpbGhTVURnZmkzb3NmS2t5TDk5Q1NaNzNicG0ta1ZSN1ZRZm9jWHluVi1XWkltNDJtU3RfeGlyNkgwVy14VEtBVjJzY3lBN1FveHZlWERvdzJNY1E2ZUJ3VVp6T09TcDgyUmUwOHN2TW9xRExaQzdyTWhTWUVJSWRJMHdLN1VmeVFBUGMyUWtTUW02Uy1vb2lnbWtPbEJ6dzZSV0hoQ3NUTVhRZFV0NlFTZUl4UHhfMjdKTjRXX3hJd2RjSlJiSWZLUGttZTBSTDVXVXFSRFVBZTVYa1Jk?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Droperidol</span> <span class="news-drug-tag">Midazolam</span>
+
+<span class="news-basis">Link: “droperidol” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxOVVQzMnk4RVd5ZURHV2dtNzI1R3Mya3FrUG9VejRSbmM0MFhpbGhTVURnZmkzb3NmS2t5TDk5Q1NaNzNicG0ta1ZSN1ZRZm9jWHluVi1XWkltNDJtU3RfeGlyNkgwVy14VEtBVjJzY3lBN1FveHZlWERvdzJNY1E2ZUJ3VVp6T09TcDgyUmUwOHN2TW9xRExaQzdyTWhTWUVJSWRJMHdLN1VmeVFBUGMyUWtTUW02Uy1vb2lnbWtPbEJ6dzZSV0hoQ3NUTVhRZFV0NlFTZUl4UHhfMjdKTjRXX3hJd2RjSlJiSWZLUGttZTBSTDVXVXFSRFVBZTVYa1Jk?oc=5)
+
+---
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HZWc
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMisAFBVV95cUxQS010YlpwRlRqNWxoWWVMMGhfR2dIdU5nS1VmYk9fNk0wcko2eE5vMHptS0ozcFZtMTlyTGVlYlBPTlQ4VFAzQjA1TUlxelRSRUcyVTUtYXM5cjF2U2tQcVV0MUNjYTNQSjQ2WkJLYXJGWVZvZVNvXy1CcWFyNVNQaFJHSTJEWm5ULVhJd1pON2pQXzFXNTZPZ0pDNWZNZ3Y0QmpSUEgzN3JvY0VTSmRjdg?oc=5)
-
----
-
-### [Chloe Kim Opens Up About Myles Garrett's Support As She Navigates ADHD Diagnosis - NDTV Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hYV2g3VHphQjRqQmZWRlJuaWNsbXdBeTl0U1YzaEl0elZsTXJSMVRNbTlRQXNmdHI3cjllTE1KTUdBVFppNTUtMk1qdk5NUVkwVGNOaUtqU2RHYTlaOTV4bldZbHV1TWJFZ3BjSEdrajZTa2QycTM2dHBVZ05NQ3BuYnRpdi1jN3VqX0hvUklhN0J3NEpwcFhTY1c1NEhjU181aTBiMGFtbWRxTlNYNzBReDVtTWYyTXFJ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hYV2g3VHphQjRqQmZWRlJuaWNsbXdBeTl0U1YzaEl0elZsTXJSMVRNbTlRQXNmdHI3cjllTE1KTUdBVFppNTUtMk1qdk5NUVkwVGNOaUtqU2RHYTlaOTV4bldZbHV1TWJFZ3BjSEdrajZTa2QycTM2dHBVZ05NQ3BuYnRpdi1jN3VqX0hvUklhN0J3NEpwcFhTY1c1NEhjU181aTBiMGFtbWRxTlNYNzBReDVtTWYyTXFJ?oc=5)
 
 ---
 

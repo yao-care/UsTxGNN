@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Benralizumab?">
-<strong>Benralizumab</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
+<strong>Benralizumab</strong> currently has <strong>41 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Benralizumab with the latest
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -106,6 +106,16 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+---
+
+### [Is There Really a Mystery Virus Going Around?](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWjBxR29fSnQ1SDJsQ1h1U1pITThHZXU4N180cDNwQlB1WlpieVAtUXZCQ0psYlh2eGV6M1p6S2E1QnowRm9yMkd0VUMwcmxvZzNkUC10NERia2pXR1NWUlllVFliczRkUFRoSWJqNmFFTm54MWJuOXZtSFNHLW1ObnE4b0NETUlGWGo0Qw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [AARP](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWjBxR29fSnQ1SDJsQ1h1U1pITThHZXU4N180cDNwQlB1WlpieVAtUXZCQ0psYlh2eGV6M1p6S2E1QnowRm9yMkd0VUMwcmxvZzNkUC10NERia2pXR1NWUlllVFliczRkUFRoSWJqNmFFTm54MWJuOXZtSFNHLW1ObnE4b0NETUlGWGo0Qw?oc=5)
 
 ---
 

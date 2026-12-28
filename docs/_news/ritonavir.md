@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ritonavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
+
+---
 
 ### [Increase in Hepatitis A cases in Tajikistan, especially in the Sughd region - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk5Nc25pQXBPQVNoX1FqTEpEVTBqX3ItMnE4U28xMjZRbHFhdGVPYTNfcUwxZm1Pb2RZU2JEcVNQUlhndFlCelRwcnoyNzlQSU1pbDRiN3FNZk44YnlQRmFDV0FqR2R1Rk5zUkhORXlQTUxNUXplWkZFUXZ3LUU1YnRjYXFKb0pUZUFzbmU2TXlNcW9KcjNGT2g1SWtTWVBmUjV1cU8xQnFvZw?oc=5)
 
@@ -104,6 +114,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2xoZHlWOVBJX
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmZKTmdZY0ZBbzdVNDlHZWEzaTBmTFV6bDZQTk5INURlNnVaQUgxX0VPRHJqVnVpLXlRYWpRc2h2OUxha1hiaHdTdjRuS3JxbXBCZUJSeU00eDM4UnFLMU1TVjJRZ0NRdHdrNDNNQW1nSW4xWU1rVElJeXF1RW1vNFBUTy1nMkgwZHU3NGdxVU51LUh0MlQzR0FtRkxOMWdiSjFJSGw2OTdkR2Nk?oc=5)
+
+---
+
+### [AIDS - HIV Origin, Retrovirus, Pandemic](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HWGFpQkxTeVExQ09aUzJqOFd2aUNNQmtHWnFmSDhPMjRZMUNRYVA3RmE5UzBSWUo2STRIUllBWUplNXR0OHRzbGlmbzlnLXRxdkNTSF9QbVFWWEZEZ2F2VGNwVlYtQ0ZZ?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNV
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
-
----
-
-### [Kili Trust bolsters ties with stakeholders in fight against HIV/ Aids - Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
-
----
-
-### [Global Delphi Survey Backs Advanced HIV Disease Term Without Dropping AIDS](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
 
 ---
 

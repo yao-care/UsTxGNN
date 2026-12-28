@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # dementia (alzheimer disease) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “dementia” and lists 
 
 ## Related News (50)
 
+### [Eat Fruit With This 1 Nutrient to Help Prevent Dementia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUmVtaDZmT3RERWNDa1NRNk5QQ2dVQnhjb1ZURVRsX1Fma2laYms0VkhIa3NxS0UwVC1YbU1NTUR0eVpwMjRoUVVHRHlCeW9TNWk0WjBWNHlHQmlGRTZyZmlKRzlQX1Z4TThNUURUajE2UktnTnJ3cUxBc2QyN2p4TTd0WGJ3eno0M282SnhGTUxKa2JvZURWUTAzSnk?oc=5)
+
+2026-12-28
+
+Source: [TODAY.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUmVtaDZmT3RERWNDa1NRNk5QQ2dVQnhjb1ZURVRsX1Fma2laYms0VkhIa3NxS0UwVC1YbU1NTUR0eVpwMjRoUVVHRHlCeW9TNWk0WjBWNHlHQmlGRTZyZmlKRzlQX1Z4TThNUURUajE2UktnTnJ3cUxBc2QyN2p4TTd0WGJ3eno0M282SnhGTUxKa2JvZURWUTAzSnk?oc=5)
+
+---
+
 ### [Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk - Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5)
 
 2026-12-27
@@ -40,11 +48,27 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5Y
 
 ---
 
+### [Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSEFXX3J4WG9TVlFwcWtrNGNHZ3FqYXJ5LU9YdEdNWnQ3aTc2RG5DS1gtMnpFTzl2Q1BhZHhoeTNDVVdxYk9JS2RrZDU1aTZxaGNEQlJyS2hnNG1ZVVNCcGVvYU9YRV90U1VYVDFOaWlqUnI5TUd5OXVpUjJfRUpHVENuMERSUnFDSkRtNzdaeExBTk5WSWVtWk1QMHJLQTBlalpIdGVuSGw?oc=5)
+
+2026-12-27
+
+Source: [NPR](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSEFXX3J4WG9TVlFwcWtrNGNHZ3FqYXJ5LU9YdEdNWnQ3aTc2RG5DS1gtMnpFTzl2Q1BhZHhoeTNDVVdxYk9JS2RrZDU1aTZxaGNEQlJyS2hnNG1ZVVNCcGVvYU9YRV90U1VYVDFOaWlqUnI5TUd5OXVpUjJfRUpHVENuMERSUnFDSkRtNzdaeExBTk5WSWVtWk1QMHJLQTBlalpIdGVuSGw?oc=5)
+
+---
+
 ### [Your brain may start slowing down decades before you expect it to](https://news.google.com/rss/articles/CBMiakFVX3lxTFBabE1wMU9zMkt6OGxOQjZ2aUV6OFFmQl9TYWJDdkJFNTYzZWJ3b01LV0hNVEt2NmRsSG1kTThzd3FlTnlCZDg2LUVuZEtEeW1nT243OC1VZUpqcVFlaVRjSEdmakM3Q04xMHc?oc=5)
 
 2026-12-27
 
 Source: [Ynetnews](https://news.google.com/rss/articles/CBMiakFVX3lxTFBabE1wMU9zMkt6OGxOQjZ2aUV6OFFmQl9TYWJDdkJFNTYzZWJ3b01LV0hNVEt2NmRsSG1kTThzd3FlTnlCZDg2LUVuZEtEeW1nT243OC1VZUpqcVFlaVRjSEdmakM3Q04xMHc?oc=5)
+
+---
+
+### [Cuba approves homegrown Alzheimer’s drug - Al Jazeera](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0ZrY29mLTI4aU9scUpzVUxPd1E3dF9FLUV2OWpNaW81dk5qZ0J0NVdxbDBSdlp3SXduY25jd1g5X0NKWFBDWFMwOWZNdkhDRDBRWnVrdUVqa3I4Qi1GZ3pwTkZPdllOdE1ET0hJaUNmTmdaWWdRbVY1N3drRDI0VFdvNlg0X1FO0gGOAUFVX3lxTE9HNE9uS2NYcEt0dGtsbVVKR2Q0eVVNenY3UHlvdnliNHRnUTcxY21UVmx3cWYxa2cwMV9FeHZ3WHNiLUpjdGJETlF4QWY0UWNCODVralBhNlh1d1p5cEc0YkdBdjY0Ul9hbzk4TmtKZkwxVDRlZWhGN1o5Tm0tZWJFMk4wLWxkX2t5S3BpQ2c?oc=5)
+
+2026-12-27
+
+Source: [Al Jazeera](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0ZrY29mLTI4aU9scUpzVUxPd1E3dF9FLUV2OWpNaW81dk5qZ0J0NVdxbDBSdlp3SXduY25jd1g5X0NKWFBDWFMwOWZNdkhDRDBRWnVrdUVqa3I4Qi1GZ3pwTkZPdllOdE1ET0hJaUNmTmdaWWdRbVY1N3drRDI0VFdvNlg0X1FO0gGOAUFVX3lxTE9HNE9uS2NYcEt0dGtsbVVKR2Q0eVVNenY3UHlvdnliNHRnUTcxY21UVmx3cWYxa2cwMV9FeHZ3WHNiLUpjdGJETlF4QWY0UWNCODVralBhNlh1d1p5cEc0YkdBdjY0Ul9hbzk4TmtKZkwxVDRlZWhGN1o5Tm0tZWJFMk4wLWxkX2t5S3BpQ2c?oc=5)
 
 ---
 
@@ -61,6 +85,14 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95c
 2026-12-26
 
 Source: [KTLA](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTlhTXo3MGZWTWh0M3RBcWI2OWZzZTZoNXl5X2o0Zm9UbVBySk5wWHY0c25wUXZNMGlsWXhrNXM5MmF6SU4zTVV5TWpwOU9SVE9uX3BvVENaWVNMS3BJbERKMXg2M3otdlRrMlAwalVxd0ROcnJRSWVyZmhDNUFlbVp6YUtTRTFQdEg4dkt6YTdzRV80WGfSAZsBQVVfeXFMTW5JbzduV0k5cV9hc183cTVlaWRyRFhPUFh1cjAtc3UtV082Zm52ek50MUlBZ0dJOEhnb0l1N0FBRjk3U0FlU3VmMFo3NDlHWWNScjVZMENNY3psamdUbHR5cm85QzJISHp4VWxjTXhJWWljN2lLUEVnQmlvTFFJamZKTWJiX2ltY0REcVFWVl80TGp6b0tZWW0zRDQ?oc=5)
+
+---
+
+### [Cooking linked to decreased dementia risk, study suggests - WANE 15](https://news.google.com/rss/articles/CBMilAFBVV95cUxORXI5SmpXN0phSmJDcTRnZllUcm5rdko0RkNQby1wakJ3T0o5X3BPM25CQTd3SGtab2hWc1dEbGdwNGlERVQwSV9UMHBlczVZMmJTbTBnUW1LbnNKa1p0ZzdlTHZ4cWI5dWhvTktxMHBVUzZNSUhHRlFCdXI4T2g0dm11dDc2QjY5Y3RtT0Q5ZldSZ21I0gGaAUFVX3lxTFAzTUpqUzR2MlpNN0xMN2ZKaXRaRVFqTFYyaDdqZGY2VE9uOEZveFlmRU5FM2V2LXRkZVlKUkJMMXR6OWdjZFBFLXJ6bzJGQkc1OTduQXdxZGhBVUFHOGhtNVBKYS1EdHJvM1pJM0JpVDBKYjkzWDUwNGFpSEJveUN5RDRaRmQya1paT290eU1pYUhHTzg0Uldkc3c?oc=5)
+
+2026-12-26
+
+Source: [WANE 15](https://news.google.com/rss/articles/CBMilAFBVV95cUxORXI5SmpXN0phSmJDcTRnZllUcm5rdko0RkNQby1wakJ3T0o5X3BPM25CQTd3SGtab2hWc1dEbGdwNGlERVQwSV9UMHBlczVZMmJTbTBnUW1LbnNKa1p0ZzdlTHZ4cWI5dWhvTktxMHBVUzZNSUhHRlFCdXI4T2g0dm11dDc2QjY5Y3RtT0Q5ZldSZ21I0gGaAUFVX3lxTFAzTUpqUzR2MlpNN0xMN2ZKaXRaRVFqTFYyaDdqZGY2VE9uOEZveFlmRU5FM2V2LXRkZVlKUkJMMXR6OWdjZFBFLXJ6bzJGQkc1OTduQXdxZGhBVUFHOGhtNVBKYS1EdHJvM1pJM0JpVDBKYjkzWDUwNGFpSEJveUN5RDRaRmQya1paT290eU1pYUhHTzg0Uldkc3c?oc=5)
 
 ---
 
@@ -397,38 +429,6 @@ Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YV
 2026-12-16
 
 Source: [Aidsmap](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWV3WjBnU2NNVjhQeGFienBKVHR0VkVENGN4RWRUNUhOZExVQW9adDVYRi1GaDlCX0F5SEpjXzZNQURkeTNteXprNHR3UXRKU2x5WWE0djRmZm0zMDBiZzR2cTR1bDdUWjBweDBubFlYdzVvRnFyTWVyV1N4UEZKQUFaTC1SRml1MGI1TkVjbkxrNnYyRmw5XzQ3blp4dXpTOUlj?oc=5)
-
----
-
-### [Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment - Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
-
-2026-12-16
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3pkaTB4VVpJUkllcmZPV29Xc0FzTHQxWXBySUI2LS1ISEc3RFNIT3E1bXlUVW5Rb2tTU2k5WTNZTENHNk1iLTN4Y2dybHdhY08wNGtEU2pndFI5ZjNWWDFCMUpFUFpoRXo2QmFpTnZNUTk4amQ3c19MVENrOG1wWm1YYUlaVzRpV2JZSDQwdlNXTnhaVFNFYWRuRFRqMEk?oc=5)
-
----
-
-### [Napping and Brain Health; Alzheimer's Blood Tests Rising; JAMA Expression of Concern - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
-
-2026-12-15
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE51WUxyWUY1LTZmSlptOWloLTgySnR1TnhJWnAxZXNWXzBqdmtELWJiUUFuamxtOUZUZEZEMGFLYkQ1VktTM2tmMkkzYlprR1VnRTRFUG9QajlwdjU3Yi1UVFEtNHRRaE54dmViOGdkbw?oc=5)
-
----
-
-### [The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
-
-2026-12-15
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXZLT1BKby0yX2M4TnhNaVZEdGl5TlEyQjJ2VHNjNXhnU3c1RU1UWFBlR2h4cGFWVUlFWkxCWmRvTkg4b2Iyc2NEcy1xUWtON1J5bFlTOGl3S20weDhlYko3RTVRWHR0UUtpbkRGSGJxb1FtOTA0blVYT29QaWhva3Z1aUdzRUg2OGdITzk4ZHN3U2dXOVpvTEFJaHZYa2VMMUZfaV95c2xUUmZFVXVYZjc2UnFDRGx3YkdZdnFxam0?oc=5)
-
----
-
-### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
-
-2026-12-15
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
 
 ---
 

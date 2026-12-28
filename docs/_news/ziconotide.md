@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ziconotide. 9 predicted indications."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Ziconotide News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 <li>cauda equina syndrome</li>
 <li class="indication-matched">obesity disorder<span class="indication-tag">📰 obesity</span></li>
 <li>transient ischemic attack (disease)</li>
-<li>open-angle glaucoma</li>
+<li class="indication-matched">open-angle glaucoma<span class="indication-tag">📰 open-angle glaucoma</span></li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>primary hereditary glaucoma</li>
 <li class="indication-matched">preeclampsia<span class="indication-tag">📰 pre-eclampsia</span></li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Ziconotide with the latest h
 </div>
 
 ## Related News (50)
+
+### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
+
+### [Optical Coherence Tomography-Based Comparison of Retinal Thickness Profile in Patients With Primary Open-Angle Glaucoma Versus Alzheimer’s Disease](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">open-angle glaucoma</span>
+
+<span class="news-basis">Link: “open-angle glaucoma” → predicted indication “open-angle glaucoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDZ0RGNRTVVGVEFzdFNHcWhkWWcyWG5vdUYtdi14dTVwUE9nbUhTWnhMNThPWmZLSWNoS0p0c2RzekFDaDVnV2I4aVB0RFd2bjJCSDRWTVM1MXZoaVVwVm9pRzM5NUN6OU81azdsRW9jUllhQ0h5cklvMmpCLUtBMHNfUHhYWlgwbWF3NmlCdmZpYmg0U1RZdHFYVE5WV2ljNnhrVTVEUEpKSFV2S3AyOUJnYVU3YnFUR2U1MDhJc0VrckNOOU9ENEl5bjdPRU1fZlNaQU5lRXVCdWljaExqR1ExclVwdXVjVlFpUTJ6Z3NNNFIzd3hIZ0wzODlPdGN6UERFcmg4RjN6MEJxeXhoOXJB?oc=5)
+
+---
 
 ### [Why Low-Calcium Pregnancies May Carry Hidden Preeclampsia Risk - Dr. Axe](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZURFXzZ3MENZYTlBQk5Ncnk1NlVvdkRFNVNIWDFNT20xXzBLMmJ6dnByNk1wOFJScnNxdEdrVU51RFNRS1p2Z2RkbWV2R1oya3R3OFQ1Y3RoYUxHSkhaM05uS0k5SUtrWXg5d1FuNDIwQ0pqSDZadVhmWHZ6dWRZNFNXZWlJNnRORnRkdmFyaTYtd0lZRzVJYlE2YlJhMVh5RWgzVDhESFVCQmhueGc?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Contract Pharma](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [PharmExec.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWpDMExFSW5uMG1PbUdudG1la0NYdVNxaFc0aGttNHdjVXEwQnVGTnM3UUxmTV9PNG8wSXRVNWRhM2pkdW9HdHZ4cVNjc3g2Rjg0bWV1X1BtODAxNW9KTUdhMFVFY2pWWklkMU5IaUhHZTBSZGxlN1l6QldUd2d3am85Q19XZFA1?oc=5)
-
----
-
-### [Beyond the Scales: Sarcopenic Obesity in the GLP-1 Era](https://news.google.com/rss/articles/CBMilwFBVV95cUxQanloclowZHUzWGRWVW1QLW5rTEdtS3M1cy1RY0VsRDd1Y0duRjRUZ1NhOTRsNHlTV3l6LUQ1NlFrZ0tKMkhhQzBGYlQ4T0w1cTFrM0oxR2N1dkhuOUJIaXhBcHhHM1kwcUhpbS1lNE16RTRtWlFFNTViVnpIVTA1bUFqR01acXJnMmx3VUlmaXpnR1VfN01R?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilwFBVV95cUxQanloclowZHUzWGRWVW1QLW5rTEdtS3M1cy1RY0VsRDd1Y0duRjRUZ1NhOTRsNHlTV3l6LUQ1NlFrZ0tKMkhhQzBGYlQ4T0w1cTFrM0oxR2N1dkhuOUJIaXhBcHhHM1kwcUhpbS1lNE16RTRtWlFFNTViVnpIVTA1bUFqR01acXJnMmx3VUlmaXpnR1VfN01R?oc=5)
-
----
-
-### [Pharmalittle: We're reading about U.S. biotech restrictions in China, a Lilly obesity pill, and more](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3JiSmRlMnM5MURJa2U1TTNnRFlNQVFtbVpDWm0zUVJ6X3VWQzV3WE1UREVDNURVYjlDTEJmbzdqRkhIYlliWXJjT3ZsOHBkUF80Um1TcUFoZXhCQTh3VjV6eEpKM2pHVHJianBlMWdYSGx0YThmamJELTg0b21jeG9PamwxeGs4dHVKQno4Q0xwRzBfQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [STAT](https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1MtcW5KX3JiSmRlMnM5MURJa2U1TTNnRFlNQVFtbVpDWm0zUVJ6X3VWQzV3WE1UREVDNURVYjlDTEJmbzdqRkhIYlliWXJjT3ZsOHBkUF80Um1TcUFoZXhCQTh3VjV6eEpKM2pHVHJianBlMWdYSGx0YThmamJELTg0b21jeG9PamwxeGs4dHVKQno4Q0xwRzBfQQ?oc=5)
 
 ---
 

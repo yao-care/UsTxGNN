@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ethambutol. 5 predicted indications."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Ethambutol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ethambutol?">
-<strong>Ethambutol</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
+<strong>Ethambutol</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ethambutol with the latest h
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Proactive prevention and control of the risk of meningococcal disease spread.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE9SeW1nNjFlNTBieHNfaDcxZHVNM1hQMmpJNTc3RWVvOXQ3VktBZEEtcktkVFVlaE0yNmhiaGZlUVUzaEJkaDR1SVZCTWxsWFVJajJScVRTVzhjUy0wY2xYNHp6c0R3RzdDWVJyTFhEWHFSTlpIYVhJbmp2VlBua2NOaDVEQUtBNExxOWo0bjA?oc=5)
 
@@ -126,16 +126,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTlJUX
 <span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2M1RlI3MzRUUURPZTVyVnJVVG5meVI2OW5sY2E2V3RRMmpHSi1sNW9WNzljZ0RZd1VPYjR4Y0xRRkxmYzk2SFhNOFdCd090QmR5RHphWHRJcTNxMzhqd184amE1aWFacWMwbHV0Uy1nZVVKX2hNTUZyQndVYkFMLThIZ0FINF9fN21fOXFQb1drbE9rNlp6Tg?oc=5)
-
----
-
-### [Two New Cases of Rare, Serious Bacterial Infection Reported in Maine - Newsradio WGAN |](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXJvaUQwOXc2VXZhNlJoZmR2QkZGZllHU1VoSXVfb2lrZzNyekZjaHVQU3Z3WXFzYTVobktfU3lzRHAwQjhfb3hSa3J4b1lRYTNlOEc4V2tPbGlBelMzMTV3Y2FiLTczZHloYThvR2R0MU1vTkJVZHlVcTluZFBYS3RqUGVNMi1mamZFdDJoem9iaW8xTWlYa1dvSkp0dw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">meningococcal disease</span>
-
-<span class="news-basis">Link: “meningococcal disease” → predicted indication “meningococcal infection” (L5)</span>
-
-Source: [Newsradio WGAN |](https://news.google.com/rss/articles/CBMingFBVV95cUxPMXJvaUQwOXc2VXZhNlJoZmR2QkZGZllHU1VoSXVfb2lrZzNyekZjaHVQU3Z3WXFzYTVobktfU3lzRHAwQjhfb3hSa3J4b1lRYTNlOEc4V2tPbGlBelMzMTV3Y2FiLTczZHloYThvR2R0MU1vTkJVZHlVcTluZFBYS3RqUGVNMi1mamZFdDJoem9iaW8xTWlYa1dvSkp0dw?oc=5)
 
 ---
 

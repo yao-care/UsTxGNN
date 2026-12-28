@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bremelanotide. 10 predicted indications."
 permalink: /news/bremelanotide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Bremelanotide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Bremelanotide?">
-<strong>Bremelanotide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Bremelanotide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bremelanotide with the lates
 <p><a href="{{ '/drugs/bremelanotide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
+
+2026-12-26 <span class="news-indication-tag">growth hormone deficiency</span>
+
+<span class="news-basis">Link: “growth hormone deficiency” → predicted indication “pituitary dwarfism” (L5)</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
+
+---
 
 ### [Psychoemotional Status and Quality of Life in Children and Adolescents With Growth Hormone Deficiency: A Narrative Review](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjE0bkM2WjBlcm0xektWSjByVzlvZ3dVNDI3VkhKanFiMWJxSTVMZ2FVQUQxamFfZUx3NkJjQXBGbHAxUWhjRmEwNDRaZkppeDZwdUFhOERnMHlDeUN2M1hJYjc2OUU1Umt4NzR5RmpnYnZQdTh3cDZKbVNocnMzbUlBTHRzVU9VekRTeUs4eVZqa0V4dFFONF9lVEhVanBwUkdlUU9lbTg4ZS1NaFNtTnVqcHlZeXNDdlhkUzJQODcwVzNFS0hYLVZBV2R0MWVxY2Q5SEJ3czNWcDRNWG1Na2dQRm9SVk94WWdRaktPUUE?oc=5)
 

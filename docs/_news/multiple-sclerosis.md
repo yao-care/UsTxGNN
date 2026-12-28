@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 32 articles, 3 related drugs."
+description: "Health news about multiple sclerosis. 31 articles, 3 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>32 news articles</strong> and 3 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>31 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [Study links MS relapses to immune activation beyond EBV cells - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxPV3JQanRNQXAxRjgwVFBabjh0VFZSY2c2eFpsSGlUeGZKaU1WWVhGVUV1QzlyV2R6SzBMOGdDRjBBLTg1Sk42ZEs4RzZiWFZ1bkMzd21Od1g5LXlpaWcySFhydlNLQ2dHejd0NUpmdVdYSzB6X3NuNHR6Q1dfendhbEZSS25IbW9MYTh6czRMX3FYam1HX3RCVzdkVkp1am4yX3lmcm1NWExPbUsyU292SzJQUW9lMVctOFE2aA?oc=5)
 
@@ -285,14 +285,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTRmei1Z
 2026-11-30
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkZXNklrR0xlV2FBMUxOVkM1TkhGclJubVh5bDBDV0ZfamxycjlrcTJBdlFfZ3dHS1FXaE1hVElUdWlJRFN3OHBNeWJfLXZ3TmJGdUZYWU5qTUhFaW1LSXNkRkZNd1RaVmg2UGh2d2NNaEMwWENjN2JHLTlJb2NYMkpLWWhSN1k3RGc?oc=5)
-
----
-
-### [Rethinking Processing Speed as the Hallmark Cognitive Deficit in Multiple Sclerosis](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkczblJjamdoVUdEd2FLM3AwcV91TjFkVkZiM0N3YmtjQnFhQk4wTTdCZUl4VUc5aklBc1p2MWNZTTFEWTRTX2x5bEI5eUpVdDFKQWRVRVpIWUpPcVJDb1E5MmNGRWZkNlFkWFk0eHY2RW1ielZFTWI2azZHM3BPNGl1aDlIaUtsbDhETEVQWS1XaVdoakNN?oc=5)
-
-2026-11-28
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkczblJjamdoVUdEd2FLM3AwcV91TjFkVkZiM0N3YmtjQnFhQk4wTTdCZUl4VUc5aklBc1p2MWNZTTFEWTRTX2x5bEI5eUpVdDFKQWRVRVpIWUpPcVJDb1E5MmNGRWZkNlFkWFk0eHY2RW1ielZFTWI2azZHM3BPNGl1aDlIaUtsbDhETEVQWS1XaVdoakNN?oc=5)
 
 ---
 

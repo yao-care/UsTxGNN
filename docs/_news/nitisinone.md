@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitisinone. 10 predicted indications."
 permalink: /news/nitisinone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Nitisinone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Nitisinone?">
-<strong>Nitisinone</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Nitisinone</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Nitisinone with the latest h
 <p><a href="{{ '/drugs/nitisinone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Cameron's Story: Thriving with Galactosemia - Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">galactosemia</span>
+
+<span class="news-basis">Link: “galactosemia” → predicted indication “galactosemia” (L5)</span>
+
+Source: [Children's Hospital of Philadelphia](https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdjBCT0ttYjBXekZPYnItZHQxb2ZrVnRHVnR6MVNFVi1TTE9PRVBBam9fSGV1SzlTNXVqaWFzTXB1YVI0VjZqeVd1VUExd1hoUThyUF9hNEdZTFZlU3lOU0M2Umx1eVJIRXVOVHJqUWRucGhVWERkZ2Vn?oc=5)
+
+---
 
 ### [Less Dark Urine Leaves Suspected Alkaptonuria Unconfirmed](https://news.google.com/rss/articles/CBMiigFBVV95cUxQeElac2tkTWVFSjJocTBOQTM5UzdLdzI0dEtfYXFhbm1xeU8wa3NldVBwMVdXNktQRHdiTnFxWUdmN0ZLYUJ3YUtzdE9Xb0owVVNIR0s2a2s0RXhaUkloTUNkcmNaZVNqUjNNdEtNeG5uRF9uSnZ4a0h1NS15NXI5RktoaVh3V1VwY2c?oc=5)
 

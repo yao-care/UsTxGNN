@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Arsenic. 10 predicted indications."
 permalink: /news/arsenic/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Arsenic News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Arsenic?">
-<strong>Arsenic</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Arsenic</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Arsenic with the latest heal
 <p><a href="{{ '/drugs/arsenic/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (14)
 
 ### [Health Officials Confirm Childhood Cancer Cluster in California Suburb](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
 
@@ -181,26 +181,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
-
----
-
-### [Myelodysplastic Syndrome: Marty's Story - BMT InfoNet](https://news.google.com/rss/articles/CBMidEFVX3lxTE5waWl4NUN0NXYxekxIYzZxZnJ1ZUtfOTV2emZRTFpQejZ1U2dKR2JDNWVYTWFhdm94dG9zZnJ3aGl0UEx3MDBtdzg2S045Zm1WdUtoWEwyU2dpREZmeTBZN3ZJWjRmeVctR29GaGd0S25RZzV0?oc=5)
-
-2026-11-28 <span class="news-indication-tag">myelodysplastic syndrome</span>
-
-<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
-
-Source: [BMT InfoNet](https://news.google.com/rss/articles/CBMidEFVX3lxTE5waWl4NUN0NXYxekxIYzZxZnJ1ZUtfOTV2emZRTFpQejZ1U2dKR2JDNWVYTWFhdm94dG9zZnJ3aGl0UEx3MDBtdzg2S045Zm1WdUtoWEwyU2dpREZmeTBZN3ZJWjRmeVctR29GaGd0S25RZzV0?oc=5)
-
----
-
-### [Higher Abdominal Adiposity on CT Linked to Longer Adult Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duvelisib. 7 predicted indications."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Duvelisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Duvelisib?">
-<strong>Duvelisib</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Duvelisib</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [Health Officials Confirm Childhood Cancer Cluster in California Suburb](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
 
@@ -278,16 +278,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
-
----
-
-### [Higher Abdominal Adiposity on CT Linked to Longer Adult Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUR2VXpHWllpWGcyMWpuRUJDUnVKdFJWWldnbEJtMkZDb0tWRkZqUGJuSUVfN2EyNkRvZlFYdVJOdXMtcTJsdlFtY3JzbWlSTTdvU2hCWTUwRUhYOVp3dDdYSW5aUklTV2k3eHNSWHFjd2hqVXNQMGpJTVBaMXpyTG9FSV9rSUNYZUxsNDlraVR6a0xIOHlqWnVIOGU0TWdTeGpYb1Rn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart condition (heart disease). 50 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # heart condition (heart disease) News
@@ -32,11 +32,27 @@ This page brings together the latest health news about “heart condition” and
 
 ## Related News (50)
 
+### [3 major takeaways about heart health from 2026 - The Washington Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGxlMmdIdVhIdVNUQkpzZTZJbWtobGxDUUgxT0dGUkVDSkotZGtIM3ZWcmJiZTZFbG4xc1FDM0xhMUVHNmhZbEIyX3dfSm9oMTVfbWkzVFR6RkJKeTR3SDJTS21QOTQ1NlFyS09oMW5zLW9JNDFtTm5fNFFad1hmVXJnemN6RFE2NC03OGJIYWxWSU1zTFk1Ng?oc=5)
+
+2026-12-28
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGxlMmdIdVhIdVNUQkpzZTZJbWtobGxDUUgxT0dGUkVDSkotZGtIM3ZWcmJiZTZFbG4xc1FDM0xhMUVHNmhZbEIyX3dfSm9oMTVfbWkzVFR6RkJKeTR3SDJTS21QOTQ1NlFyS09oMW5zLW9JNDFtTm5fNFFad1hmVXJnemN6RFE2NC03OGJIYWxWSU1zTFk1Ng?oc=5)
+
+---
+
 ### [Climbing Stairs Daily Can Reduce Heart Disease Death Risk by 39% - Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTZYUG1aSm1QT3NwdmpDY3YyLVpkR21qRHptaDJJSDRfUWhkeVZnTXJ3NFlXOXhhWnhTaHV4OGh4a1E0MHJtWFpwa2M5S19MQ0pGQmlQN0lZc09OX2d2VkotQ2xpbnRQTGplX0I0bXhuWWViRGlKSE5VYy1UTTVHbFoyYnlFS2oxYWhrbEpZSGRQZ3RMQTloQTdoQUlCQ3MyVVRnb3pvQm9zdENNX3c?oc=5)
 
 2026-12-27
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTZYUG1aSm1QT3NwdmpDY3YyLVpkR21qRHptaDJJSDRfUWhkeVZnTXJ3NFlXOXhhWnhTaHV4OGh4a1E0MHJtWFpwa2M5S19MQ0pGQmlQN0lZc09OX2d2VkotQ2xpbnRQTGplX0I0bXhuWWViRGlKSE5VYy1UTTVHbFoyYnlFS2oxYWhrbEpZSGRQZ3RMQTloQTdoQUlCQ3MyVVRnb3pvQm9zdENNX3c?oc=5)
+
+---
+
+### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
+
+2026-12-27
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNp
 2026-12-17
 
 Source: [USA Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQjNqSHBSNzBIWXlzV3lSWkJqamlobS1ObFdyZnJ2Z0xLTHBiZk9nRkQ5VTV6cTM2V1NjRnB5OHZnenVhRkdYWlM0dEJpUzZ5RTlsQzVPZm9rM180aWQ1T0NTYjQ5TnpMXzk4RUptRnc2cWlLN2ItWkh3a3BsVmRpcUdwNFBHZ1g5MUpCa0xxc21rb3ZCOUl3TS1XOXpvQ1hSdmlUMHZ1VUh6RE11cDZDdktYTWJ3dEg5X1JVamdiS0VEcEU3OWUyZA?oc=5)
-
----
-
-### [Mammograms May Reveal Clues About a Woman’s Heart Disease Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3otSk5KdUdUNVFSZ2FVS3diTU9zTkQyWlNDOXY0WVRZN3VMSER1NDZtNDVfRVE3UFZKampRanhYZEVDc3JmOWY1TTgwMDZPOUNfMVRmNWZITU9qUUNBU1ViYWUzMzBLdlI1d2cyS0lJWmRnYkZBTkJGbUZ2YXp2NGRwZ1E3djRzR0k5dzVzWUR2aF9Qb09LWTBuTnI3ck5Rc0JOWg?oc=5)
-
-2026-12-17
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3otSk5KdUdUNVFSZ2FVS3diTU9zTkQyWlNDOXY0WVRZN3VMSER1NDZtNDVfRVE3UFZKampRanhYZEVDc3JmOWY1TTgwMDZPOUNfMVRmNWZITU9qUUNBU1ViYWUzMzBLdlI1d2cyS0lJWmRnYkZBTkJGbUZ2YXp2NGRwZ1E3djRzR0k5dzVzWUR2aF9Qb09LWTBuTnI3ck5Rc0JOWg?oc=5)
-
----
-
-### [Daniel Naroditsky Cause of Death Explained — The Hidden Heart Condition Behind the Chess Grandmaster’s Sudden Death at 29 - The Union Star](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcWZocDg5emNCWGd4RmhKdU5UYzB1UWZJSUJyYzNFTGFHQlNIRGhEQlRORWE5SnAtSFlCU28xTmJkT3pJTm0tQ1QwcGdhNmpQeWVKSS00QUdmdV83TlZfQVhZS3RlMUJD?oc=5)
-
-2026-12-17
-
-Source: [The Union Star](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcWZocDg5emNCWGd4RmhKdU5UYzB1UWZJSUJyYzNFTGFHQlNIRGhEQlRORWE5SnAtSFlCU28xTmJkT3pJTm0tQ1QwcGdhNmpQeWVKSS00QUdmdV83TlZfQVhZS3RlMUJD?oc=5)
 
 ---
 

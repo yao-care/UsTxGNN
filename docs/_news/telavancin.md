@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Telavancin?">
-<strong>Telavancin</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
+<strong>Telavancin</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Telavancin with the latest h
 <p><a href="{{ '/drugs/telavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOejhQQ3
 <span class="news-basis">Link: “respiratory infection” → original (approved) indication</span>
 
 Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15M3pkSnVnWFhRNDBLU0V1SnJfQ3hEamlrUzJrNmRkLVpHeklDenlVNFBRc0RVbEhNbDJlSjVrYzdzOW14TXlNSkxTNmF3RU1EU3FSd29PV2RJbWs?oc=5) · [Yeni Safak English](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzRfeThtbm80Wkk4eWJsZ29zUmdTNHVTN3lQdGM2VmI1X1pNbzl6Rzd1SkYwdE84STU3V0w2eXNSZnRMaUpXeHNldmYydXQtQl9WTW53c1pjMWY4TVQxek5wY3Z4RUtIWS1mb1laMUVRcm9KY3dYSXYyQVp5MV81Y1pUVk8tVWhBclVCQ0k0WlFCeTI2RjRKLTNNMUplZ0k2Q0E?oc=5)
+
+---
+
+### [Is There Really a Mystery Virus Going Around?](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWjBxR29fSnQ1SDJsQ1h1U1pITThHZXU4N180cDNwQlB1WlpieVAtUXZCQ0psYlh2eGV6M1p6S2E1QnowRm9yMkd0VUMwcmxvZzNkUC10NERia2pXR1NWUlllVFliczRkUFRoSWJqNmFFTm54MWJuOXZtSFNHLW1ObnE4b0NETUlGWGo0Qw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [AARP](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWjBxR29fSnQ1SDJsQ1h1U1pITThHZXU4N180cDNwQlB1WlpieVAtUXZCQ0psYlh2eGV6M1p6S2E1QnowRm9yMkd0VUMwcmxvZzNkUC10NERia2pXR1NWUlllVFliczRkUFRoSWJqNmFFTm54MWJuOXZtSFNHLW1ObnE4b0NETUlGWGo0Qw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propofol. 5 predicted indications."
 permalink: /news/propofol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Propofol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Propofol?">
-<strong>Propofol</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
+<strong>Propofol</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Propofol with the latest hea
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (22)
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -256,36 +256,6 @@ Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9C
 <span class="news-basis">Link: “propofol” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0FkWUVvQ0RyNXdaYUk3cEVqR3JkS0l3NWp3dGt0ZjN3cEc1eC12dFVZMWhnSkcweTVEUXZEeEpnNkhvb3NhQkxSbEI5eTc0VGpOX0dodW1lRjdLUWZjZjRhZnJWYVgxTmtRaHhuRXRpQTV1Vms3XzRTcVhrX05kc1pHSXZsc3ZSOEd5elZ1UWJYbzJmNFliYUtQejc1ZVk4ZVZiTGlKUmVLX2hVS3Z3V2VHVWYxNTVfVWdwS09oRHNvZFpHUVZBN3lOWXFxUQ?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome interrupted by councillor during budget public hearing - Global News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L4)</span>
-
-Source: [Global News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5)
-
----
-
-### [Tourette Syndrome Patients Find Relief with New Device: ‘Absolutely Life-Changing’ Results](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTEZsNVdCNEY0MUZkanJvUUU3bDNyaG96d2x5c0xKdFhjU21ianJMVXRPOUN6eFVLN0dUM2hqN3RCT1lwUi1DUEZFYmZVLXdNN2lBdHUzMXVQNDN5QU5yc3l3UjlwS3AyU0ZwOFp0b2Jr?oc=5)
-
-2026-11-28 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L4)</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTEZsNVdCNEY0MUZkanJvUUU3bDNyaG96d2x5c0xKdFhjU21ianJMVXRPOUN6eFVLN0dUM2hqN3RCT1lwUi1DUEZFYmZVLXdNN2lBdHUzMXVQNDN5QU5yc3l3UjlwS3AyU0ZwOFp0b2Jr?oc=5)
-
----
-
-### [Budget hearing delayed as Calgary council debated accommodating speaker with Tourette's - LiveWire Calgary](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
-
-Source: [LiveWire Calgary](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5)
 
 ---
 

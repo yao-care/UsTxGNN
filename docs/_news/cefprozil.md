@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -371,16 +371,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQU
 <span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
 
 Source: [Philstar Life](https://news.google.com/rss/articles/CBMiggFBVV95cUxNeUpmN1N5b1N3V3hSeHlJLUhMQ2I1blpBUWdvM1JjZElmNnp0dnQ2dXhJTjY5QkUwMTNLWUFCQ2RxTlM2bkNlenEzbWZEOXFELXgtbFVqVEw4NHVZT2ZYUGJteUtJRVBjcl9XZndsMW84LVZxeXFJb2dQbXVKei1CcHhn?oc=5)
-
----
-
-### [North Texas doctors urge vigilance as flu, RSV cases climb - FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
-
-2026-11-28 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
-
-Source: [FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
 
 ---
 

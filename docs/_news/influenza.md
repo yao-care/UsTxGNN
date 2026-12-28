@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 26 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 25 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Popular flu drug linked to worse outcomes for certain severely ill patients, study finds - Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5peg?oc=5)
 
@@ -229,14 +229,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN
 2026-11-28
 
 Source: [Newsday](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVkZFTVBob1BXSG0tLWhFdjdIbUpFM3BWS2lSRHVqUi1PWnBleFZ3enJxSzIwSmk3NzV1blBmZGV1UmxIbmhDRjdFMXJfaVkwTWZHNWM0WXVoV2hfUVNvY2syOA?oc=5)
-
----
-
-### [North Texas doctors urge vigilance as flu, RSV cases climb - FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
-
-2026-11-28
-
-Source: [FOX 4 News Dallas-Fort Worth](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXFfNzJOWTJoTE5ITW1leERxZEJQOWRaM056NUZSR1BLTGhnNWVRa20xWVN3RTllVzlQb093SWJFMEpGWUk2Yzl1MGJUNEpoTS1ySFI2VUkycmY3Y1lST09XSDh4OUc1cG42X0dabGVJMWpjYkphdEpYekNSMmh6UkY3WVRBM1lxeEdKUg?oc=5)
 
 ---
 

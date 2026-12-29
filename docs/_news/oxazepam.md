@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxazepam. 1 predicted indications."
 permalink: /news/oxazepam/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Oxazepam News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Oxazepam with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
+
+---
+
+### [Joo Young-hoon Recalls Draft-Evasion Backlash, Panic Disorder After Co-Hosting With Shin Dong-yup](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0Z5TUdET29QbDVpOGN3RTZmVXNNT3FDbVBXdTJZakF6eUlSSHl0Sm12UlJiS3J4cnBCLUNJQV9pOW5BQnk0dVoxZ3RVQUV0S0EwdUtlamhoS0FZcy10aks5eFF6STZRNUlGYUYwREtzMG1nTVpJWW5IeGhkcDJBbld4RQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0Z5TUdET29QbDVpOGN3RTZmVXNNT3FDbVBXdTJZakF6eUlSSHl0Sm12UlJiS3J4cnBCLUNJQV9pOW5BQnk0dVoxZ3RVQUV0S0EwdUtlamhoS0FZcy10aks5eFF6STZRNUlGYUYwREtzMG1nTVpJWW5IeGhkcDJBbld4RQ?oc=5)
+
+---
 
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
@@ -102,6 +122,16 @@ Source: [shattered.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYlNx
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUZPRmx4QXVQa1FrVF9tN2pieHN5LTFMX2dYVVdoMDV6SHN2UHo5MHgxT1ZCWjFMQnU5Qk1ia1Y2RkpTYkRJSVhaWUViNHlvQkg0b3BVOElPOWktb2ItYloxRzlObHFqTXV2M0xjZ0R4WGp4V0stelZROS1FY01ja3piZ2FiWFpuUjdJMjZKSQ?oc=5)
+
+---
+
+### [Woman treated for possible panic disorder at Riverside, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0toSmx0MVJVd1B6V3paMS15Ny1PdlNySWZ4TDFLdEU3X3Jndy1Ob241SFdtNW5GZGVQRzU3WGNnX3c5N3ZlVGZNcVM1bURqSUp1aDZSUTBpb3p4ZUt1Ym15bHRNOFhLaE1MUVA3TUNEMGs4T2pxTG5PQnYxcENfMFRlSkpZTm1JVzNmTXFtdFBsVGhMdVg4QVhFTnVZb0VPM2QtaVdNaU13LXdQWnZCc3lXWHNPdXdSb3FPYXNrSC1nRUFIWmtLd2pjRQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0toSmx0MVJVd1B6V3paMS15Ny1PdlNySWZ4TDFLdEU3X3Jndy1Ob241SFdtNW5GZGVQRzU3WGNnX3c5N3ZlVGZNcVM1bURqSUp1aDZSUTBpb3p4ZUt1Ym15bHRNOFhLaE1MUVA3TUNEMGs4T2pxTG5PQnYxcENfMFRlSkpZTm1JVzNmTXFtdFBsVGhMdVg4QVhFTnVZb0VPM2QtaVdNaU13LXdQWnZCc3lXWHNPdXdSb3FPYXNrSC1nRUFIWmtLd2pjRQ?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUx
 <span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
----
-
-### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
----
-
-### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
----
-
-### [Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype - AP News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjZOWndmMzBDTXNnb2t1elNMZ1I0cVFvNXJUUkpsZWozbHNOSHdJQnl4Wm43VzBCTVB0WmZFMUZOZ1BmZmpFdWlTMENXRUhOUEh4bk9oOS1Qc1JXYkNhMEhLTzRuZTdNM3hUdm1IemJjTWZZei1MSGVQQ29GTUxaSGotbWR0RjJRY2t6RDh0TGp4SENpaFRaN0xNUDkyaHI4Z1dydENn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [AP News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjZOWndmMzBDTXNnb2t1elNMZ1I0cVFvNXJUUkpsZWozbHNOSHdJQnl4Wm43VzBCTVB0WmZFMUZOZ1BmZmpFdWlTMENXRUhOUEh4bk9oOS1Qc1JXYkNhMEhLTzRuZTdNM3hUdm1IemJjTWZZei1MSGVQQ29GTUxaSGotbWR0RjJRY2t6RDh0TGp4SENpaFRaN0xNUDkyaHI4Z1dydENn?oc=5)
 
 ---
 

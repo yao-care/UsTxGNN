@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vilazodone. 7 predicted indications."
 permalink: /news/vilazodone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Vilazodone News
@@ -40,6 +40,36 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Common evening habit could quietly worsen winter depression, wellness expert warns - Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
+
+---
+
+### [Composer Joo Young-hoon Says Online Comments Led to Depression](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUWhneTRoSUU3MHlYRnZ2R21YS29RNm1ZaXM1WEFtVDNTUm1MamRPbm01NXk1LWVVZlRRMmQ3R0J6TlZzVldlXzNoTkR0bHFscUFlUlNVV2hrOU9PU216NWkzLWpsV3dKTThvZWtyX3hXYXhKM3Rv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUWhneTRoSUU3MHlYRnZ2R21YS29RNm1ZaXM1WEFtVDNTUm1MamRPbm01NXk1LWVVZlRRMmQ3R0J6TlZzVldlXzNoTkR0bHFscUFlUlNVV2hrOU9PU216NWkzLWpsV3dKTThvZWtyX3hXYXhKM3Rv?oc=5)
+
+---
+
+### [Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
+
+---
 
 ### [The Territorial Recruitment Center mobilized a man with severe depressive disorder, but the repeated Military Medical Commission did not consider his diagnoses — the court intervened - Судово-юридична газета](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGxzeDRQS1lxc1hqNzhXV0ZvWjBSRlQ4bEFWSUIwSXZYREZnQWxSXzRmMWU5UExFWUxJY2JWbVBiVi1wSVB1SzJIQWdXMnYzY0tPbVFLTVI2TThxNEFsMGNfWWgyWHZJd3lOSmVqazlVMDdvYWFDZnBMMDQ3ZU9FbG9aZWhkTjhnMFFDSTBxQXZWNVNENnpESWVSMDIzNXo0aDFyREVydGd5VjJPcjI1UU9EcWJrY3ZUR2hxS1R1dFJNNjQ4OXNRaFhqUVJjVTZxNi1ZYVFPSW82VWdQQllfeHVSTUt3dDRsNmg1ckpwUXREVHVm?oc=5)
 
@@ -83,7 +113,7 @@ Source: [Українські Національні Новини (УНН)](http
 
 ### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
-2026-12-26 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+2026-12-26 <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
@@ -508,36 +538,6 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5) · [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
----
-
-### [Colin Burgess Stars in IN THE MOUTH, Cory Santilli's Black-and-White Agoraphobia Horror Film Now Available Digitally](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
----
-
-### [Gan Mi-yeon Opens Up About Panic Disorder and Depression](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
-2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
----
-
-### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
 
 ---
 

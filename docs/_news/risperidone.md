@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Risperidone. 4 predicted indications."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-29
 ---
 
 # Risperidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Risperidone?">
-<strong>Risperidone</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Risperidone</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Risperidone with the latest 
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Gene therapy shows promise for Phelan-McDermid syndrome](https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">phelan-mcdermid syndrome</span>
+
+<span class="news-basis">Link: “phelan-mcdermid syndrome” → predicted indication “Phelan-McDermid syndrome” (L5)</span>
+
+Source: [RegMedNet](https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5)
+
+---
 
 ### [Phelan-McDermid Syndrome: What Parents Should Know About Regression](https://news.google.com/rss/articles/CBMinAFBVV95cUxQemhMMm9DdzdvUEJkY0oxUEYzLVdyX29hODB3TWhPZTlxejNaU1ZwSFNvU0xQUG1GNlpFOUVWcDktb0FKaGlROUczZzJBMk9KRjJuUFViNmUyTThTOFJvSUViT0dnTUdXSUZNSzNFR1RBZHhnUTB2LWFodVBzejNJXzRCYXhuZ2RUWkJ1MFlJTXdZd2UxRGFCcEJyODc?oc=5)
 

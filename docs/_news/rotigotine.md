@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Rotigotine News
@@ -71,16 +71,6 @@ Source: [Around Prague](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVF
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3NSQVdyYUtaVkRVSHV4T25QekVJc2NROUtwQi15LXFYcWR6QmJRelIxQmFFTVdjTGo5VGYyRlRPdGs2YTIwMzhWUVBqSmxLenFMS3I5NEpQWkdDZm41Y19PQU1yaXo3MGVoQ3Bqa194MEdUV2tmTWE1VU8yRThHMXFRUFQwYXVzXzVHNWhtbkhYRDBYZmhVMzBveU5kT0U?oc=5)
-
----
-
-### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
-
-2026-12-26 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
 ---
 
@@ -541,6 +531,16 @@ Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUx
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [The Seattle Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcl9FVC1XalVzU29kRmxxUHNVZlRsMnlGbThFSlJCSTgya3VmM3dUbmRKTUhzWUJFUENfZWVTZXdOa01IM1hBRVlSekJXVUptTV84dWRMTEVWaklXdXJ3WkVyQkRadGJIUWJzYjZJU0Z5dXMyRjZUSGZIZEltRUlRZklMLU9xcU9kbTAwN2NPQml2OUE?oc=5)
+
+---
+
+### [Study Finds Stress Signs in Amygdala Nerve Cells in Parkinson's Patients](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXFkSXVseFRCVVZBRWtobEhIMlpGNklMdzE2Rzl3bWVzM2JuUHVJd09ObVk4b3dCdDhobEJWdGFmSXM1UUhrZTFuX0lsSXdCaXBHdDVzSDdSbHRGc3UwX2RxRUgyOTlwV0lzN2txWHY3M0hVQjB2SExhUmFNTUZiX2p1Mi04LUp0ekE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXFkSXVseFRCVVZBRWtobEhIMlpGNklMdzE2Rzl3bWVzM2JuUHVJd09ObVk4b3dCdDhobEJWdGFmSXM1UUhrZTFuX0lsSXdCaXBHdDVzSDdSbHRGc3UwX2RxRUgyOTlwV0lzN2txWHY3M0hVQjB2SExhUmFNTUZiX2p1Mi04LUp0ekE?oc=5)
 
 ---
 

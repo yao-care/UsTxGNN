@@ -3,9 +3,9 @@ layout: default
 title: "ulcerative colitis (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ulcerative colitis (inflammatory bowel disease). 4 articles, 3 related drugs."
+description: "Health news about ulcerative colitis (inflammatory bowel disease). 3 articles, 3 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # ulcerative colitis (inflammatory bowel disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ulcerative colitis (inflammatory bowel disease)?">
-<strong>ulcerative colitis (inflammatory bowel disease)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>ulcerative colitis (inflammatory bowel disease)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “ulcerative colitis” 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Idiopathic myointimal hyperplasia of mesenteric veins mimicking steroid-refractory ulcerative colitis: A case report - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTFBObXAzNUZLbFdDTEpVLXczRlpYXzdzODdwc1pJX2lsNklUVE1sYTJlWndUZ3hDZUdzUzRXM0FaZ3pXY1R5cTMybXZ1bHZYaFFRTkVDMElhNVdvSUtWXzZoalhEWVhHanRHWjkw?oc=5)
 
@@ -55,14 +55,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkNsS1
 2026-12-09
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOY1JsMUg3dUVpM3VkcEFqT2pvUVFCbXJCLXZ6T2ROUHZYcWRmZzBXaUZvOVUwMTlXSFdHdlowZHZFeFR3TVR1WGtDTE1acUV1dEJoMDE1MDNaWkRTclVrbzh0ZFVOMUV2aklDLVVvZw?oc=5)
-
----
-
-### [Popular Teenage Snacks Linked to 32% Higher Risk of Chronic Bowel Disease Later in Life](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
-
-2026-11-29
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzA4SUpYajlRRFR1R3BtVmhEWkhXalkxdTdVSnp2c09XVHl0M3Z1bndORHVYQzVwckNONlZpQk9jajk4Y3hWMWd1b2pRNmlva3Y0UVVCQTJjOWY3S05IMDZxS0lpY1JYTE5UNWNUNi10Mnd2a2FHUGtEZUF3bVpSS3RPRUtBUTNxcjF3dWVXR1pPQkVpSGFFVWtUV2poUVF0MEtrRnpRZ3l1RC1SSmM5Ni1R?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "schizophrenic (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 26 articles, 11 related drugs."
+description: "Health news about schizophrenic (schizophrenia). 25 articles, 11 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # schizophrenic (schizophrenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>26 news articles</strong> and 11 related drugs.
+<strong>schizophrenic (schizophrenia)</strong> currently has <strong>25 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ This page brings together the latest health news about “schizophrenic” and l
 </ul>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Man with schizophrenia transported for hallucinations and insomnia, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
 
@@ -68,14 +68,6 @@ Source: [Around Prague](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVF
 2026-12-26
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3NSQVdyYUtaVkRVSHV4T25QekVJc2NROUtwQi15LXFYcWR6QmJRelIxQmFFTVdjTGo5VGYyRlRPdGs2YTIwMzhWUVBqSmxLenFMS3I5NEpQWkdDZm41Y19PQU1yaXo3MGVoQ3Bqa194MEdUV2tmTWE1VU8yRThHMXFRUFQwYXVzXzVHNWhtbkhYRDBYZmhVMzBveU5kT0U?oc=5)
-
----
-
-### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
-
-2026-12-26
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
 ---
 

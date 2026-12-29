@@ -3,9 +3,9 @@ layout: default
 title: "pheochromocytoma (phaeochromocytoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pheochromocytoma (phaeochromocytoma). 2 articles, 2 related drugs."
+description: "Health news about pheochromocytoma (phaeochromocytoma). 3 articles, 2 related drugs."
 permalink: /news/phaeochromocytoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-29
 ---
 
 # pheochromocytoma (phaeochromocytoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about pheochromocytoma (phaeochromocytoma)?">
-<strong>pheochromocytoma (phaeochromocytoma)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>pheochromocytoma (phaeochromocytoma)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “pheochromocytoma” an
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [MRI Study Finds Atypical Features in 52% of Pheochromocytoma Lesions](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1JpYlJjdlY0c21RenRmaVRmZUxhTWVSa0tUNmhxUVdyNnZkM0ZadGpZREtRc3hNcGRyaHJPUUQ4cms2UEg1MFVFcG51bk96MzdvTXZIU0hnNGJHVFdxLTR1TWxoNXVHYzhJZ2tBQmxKZTRGcmdxN0pLYVR5dGd4dEI2LTlfYXUwNkpTRDZ6aU9Xdlc2djlr?oc=5)
+
+2026-12-27
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1JpYlJjdlY0c21RenRmaVRmZUxhTWVSa0tUNmhxUVdyNnZkM0ZadGpZREtRc3hNcGRyaHJPUUQ4cms2UEg1MFVFcG51bk96MzdvTXZIU0hnNGJHVFdxLTR1TWxoNXVHYzhJZ2tBQmxKZTRGcmdxN0pLYVR5dGd4dEI2LTlfYXUwNkpTRDZ6aU9Xdlc2djlr?oc=5)
+
+---
 
 ### [Growth of the Pheochromocytoma Market Driven by Technological Advancements and Industry Development](https://news.google.com/rss/articles/CBMingFBVV95cUxQYnc3R2ZXNnpTT1c2eUl6T05weG1Yd0duX2hSbGZDOGZhM3A2OUJRbmxmekN4VEsyakxjaUQ3eXFmY3dydGswdGVJVXhqVm9FdEY0RVFnNVhoX2J2R0JvVFN0WnpSU21iSkx0VHZua1hGX3E4UVFVVW5QQzgybzNBbF8tR3dJb1BQUGVOR202ZlVRX09IVjg0OVhtVG1lQQ?oc=5)
 

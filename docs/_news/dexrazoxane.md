@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>conjunctivitis</li>
 <li>epiglottitis</li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>urinary tract infection (disease)</li>
 <li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+---
 
 ### [Person bedridden with kidney infection at Pulaski St, Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHkwS1lUUExRNkF3eExOb0lNQV9La1dNb3B3bDdyZmJGSTh6aHFpb2NmcXRwcFVnZC1RUXBUdG1QSm1WRDNEcTE2SjlJX3I4TXl4SXA1VXBQOENCQ1cyd0JOamhFOFhmLWF6cVFlZjhWRzYtVWZVbEk0aTh3aGQxUUFNMDVUMmhuMWNKM2Zxb0ltdHM1eXptX256Sy1sVFdwclBrMWNXb25YZnZGTGFZS3JrWmhMTC1mVjMxRWhKMFV3djZ2?oc=5)
 

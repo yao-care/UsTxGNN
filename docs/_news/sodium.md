@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Scientists discover a strange form of magnetism that exists in just one dimension - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1rcFRZdU16ZXRhSlNPaExtai1rYWhkUTZvOGlEUWd5bk5xLVAyTTRuQU9GY09rdWJFcXlaUUpJOTI0eWVyZ2l4RDNBblRBbjFUT3Q3QzFZU1ZvRktmQVdmd1JST29LT0s5eGxWVEUxcw?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Sodium</span>
+
+<span class="news-basis">Link: “sodium” → the news mentions this drug</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1rcFRZdU16ZXRhSlNPaExtai1rYWhkUTZvOGlEUWd5bk5xLVAyTTRuQU9GY09rdWJFcXlaUUpJOTI0eWVyZ2l4RDNBblRBbjFUT3Q3QzFZU1ZvRktmQVdmd1JST29LT0s5eGxWVEUxcw?oc=5)
+
+---
 
 ### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
 

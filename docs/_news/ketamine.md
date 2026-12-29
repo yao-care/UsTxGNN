@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [A ’90s party drug could be the next long COVID treatment - New York Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkdiekZBNk5FZmxyYU9QT0lSNjdqZ2lPNy03NjBMSjVCYmdud0N4WHRINmZjYWlMa180cEdZZmdQaS04bHMtUmZiUVBGaUFZYmk4ZHhjdS1FMFBlMTlTUVhxbC15TzcwLVEwemJqMWlHUmZtamxPemU2MlVlUTJJNkJjeWJaWXBQbERnY01mMDdzRDJfak12Vw?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkdiekZBNk5FZmxyYU9QT0lSNjdqZ2lPNy03NjBMSjVCYmdud0N4WHRINmZjYWlMa180cEdZZmdQaS04bHMtUmZiUVBGaUFZYmk4ZHhjdS1FMFBlMTlTUVhxbC15TzcwLVEwemJqMWlHUmZtamxPemU2MlVlUTJJNkJjeWJaWXBQbERnY01mMDdzRDJfak12Vw?oc=5)
+
+---
 
 ### [Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkFVWTZ1VEFaa1dwSlZKeGNVT0JmZWxzazhnVzJSMDF0V2VjSFRDdldPWEowclJRNmhCT3NZQU5YZms5c0Z5bWRXaVFWQ3NOS1FvcEpBZXNhbGgtVG9mb0htMG9sY0tFczFQSlVvNnNUVWpHS1haTFJ6QmRncWdscWpTZDR1cUlqbXptNjA3WV8za0U4UUQtWUxOdkgzSXNHV2Y5UW1scTExWGlQSE51U3lB?oc=5)
 

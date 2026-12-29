@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Dorzolamide News
@@ -248,6 +248,16 @@ Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0VpNkxhazAzc0w4bWxvSnpwRWo4RHhWMzRIekhuOVROQkNwTDljVE5vRVBUdWt0VF9COENVY0s5MkoydE5LTlJQZ0dzMlB6S3g0V1hDakVNWHVHOHl2TmVzUzdzZFBSMVA1dTQybzNzMjZaWG9qMmdtOWlUWUVPbHo0RXQxOEtlVG9WakxvMXV2YXNocDJN?oc=5)
+
+---
+
+### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cardiovascular disease</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/article
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5) · [Limapagi](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PckdzejBHZlNSM2NYU1NoMDJmc1FIdC1Qc0lTWXM2a2VQalp4MmdtYzZDaDVvcFVYcGRKZG9aZW5hWktyZ3paRDZFM0MzU3B3Qlo0anloZlVQeUVjMXVmTzBB?oc=5) · [bsinews.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUVpRTDk0RHRsMkxQQTNDeW9zUUlPaHczSGJrcjdWZm44cnV5UDk2X01ib1ExWmtmR0IybU5Odkp1YkFxOTRiUFUzTW5WclBKV1pPcUd6VHdYN0NDT2xGNFpXMWJ0RmM?oc=5)
-
----
-
-### [Does Creatine Actually Cause Hair Loss? Here's What the Science Says - Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkNEb1RFczZvWEpVMmVLWThyVVJDZk9uUnJiSnVmZS1GY0RpeGhGZWRaWHBqakY4QlBVbDRZeHhUd21rNnNaZGFQMGVrRDhzdndVSzZrb29sTG01dERjbk9qcTFEU3IyR3lGVXVFU3BnR2Qtai1kOXRrblpLQ0dwalV2V0VrYlViMVE5TmFsb0l1TE5NeUNjTVBHcnBIQ214dGhoTThCSTQ5dkNQU0NtS1FsM2FVXzVoMnJYaGhPNWI0a25La1HSAdMBQVVfeXFMTjFGSVR4ZWZGZ2lHYVJNYnVlcEY2Z1NlTTk5VEZ6M3VVRWVoajdCVTBlYWdwb3lmTzBXeEdwQ0plWTRhZkhsVkQtMzAwVG9falkxOEJyZDFieG9NcjI2N0RLTWJGLXVWa29VM25wSFk3Y2hCdkVWaUljYk1LeVVzVldsWDFqWHdVNmZZU3Zpby1pMTI3cnc5V2RHREdZaEFVTTBiOFZCenVaQkRqcDNpWFg2emZteEV0ZEFXdlMtTFJUNUNHX1N4dkY3WE1oM0tUeWhKRQ?oc=5)
 
 ---
 

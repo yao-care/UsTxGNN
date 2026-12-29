@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Atenolol News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Americans more likely to die of heart attacks on 3 key dates — especially around the holidays - New York Post](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdm9RS3hiYllPdHNLOG52VVc5azM3RU90akFrVWRSSVg5bUM1ZjFwRnlNU3JGbHBIbVBCeXduNmRRcU1DSmJTSzJOb0ZaR3BiQzZfeXFLUnlxaTJXcXFjN09fcjF6QXZQSnVYRjNCRHBVUUdZNXJ2LTJpdnZsZVFnODVJVFF5NDVyQkExaGVESXBRXzhlaUxHNVBJT3QyMUI2QUJZRk5IcmtCb2Z4VVBUNWt6eUtadFRLckx2Z1p5dWllOUZ4dU1HZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdm9RS3hiYllPdHNLOG52VVc5azM3RU90akFrVWRSSVg5bUM1ZjFwRnlNU3JGbHBIbVBCeXduNmRRcU1DSmJTSzJOb0ZaR3BiQzZfeXFLUnlxaTJXcXFjN09fcjF6QXZQSnVYRjNCRHBVUUdZNXJ2LTJpdnZsZVFnODVJVFF5NDVyQkExaGVESXBRXzhlaUxHNVBJT3QyMUI2QUJZRk5IcmtCb2Z4VVBUNWt6eUtadFRLckx2Z1p5dWllOUZ4dU1HZw?oc=5)
+
+---
 
 ### [Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEdnYnFYNkZpdi0tdVh4TndTdkxVV3k3WkpvbkFMblBJaF9ZNVhwZkYwM0tXN05qSU5tbXZsUW95cG1fQ3JCT3kyWnFnVFY5X21KOWlTWmNudGt3Y3BPNUMyVVdoemdjQ3p4SVBIS0h5SVdNR2NzeWZqeUlwWVRoNTluaGs5OWhkMnFhb21LTm9UVzVZX3dlU21CMVRpMHF5aFhhRmpjN2s3U014NEVTQ0FEUUNpR2pHSTBqVkh6ek5NVXpMdTRZYUMzX2ZMbTV2?oc=5)
 
@@ -186,6 +196,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jLXRjb
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
+### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [CBC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsV
 <span class="news-basis">Link: “acute coronary syndrome” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3BmbkdZSEx6ZzFSZGcxNEtuM2ZsUWdQUWQwcDhBWjZoNHFTM1dhdFJVVjN5Y2hKSXh2OHNCR0tDZ1V6eEpMMmk0VUwyOU1SeFFsRFRRUkpDc0NNNmdDbkZGWGR5dV9kQWFXU3pXaVNJNXFDSFZBN25yQmltenhvUzdGdGl4TDZxYVNuTVVQaHBDSGIxTWVBcjR2ZXRma1dya2VLQ3QwZkU2R2lkQS1ZSm5ZN1NrZmtVNWpZaGZvcW1ZUmFWMzc3Q25jcTZIY1p3ZmdSaXVYSFZRdlhwdHc?oc=5)
-
----
-
-### [Exposure to Nighttime Light Increases Heart Attack and Stroke Risks, Study Finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTd2cG5naUxrQk9QVE5fX1V3ZXd6cFhETVFPYlBnZ1FUWVZlcnJGd1RHeFFUTjNWRk1aVEdmczFlSFAzclRndy1tc3VYbElVb2NtRXpaVWVDekhpNnYzbDZYbDBOWmpQbjVxRzNmRXVyeGRWdWhPSDlGdUNYY052LThBZHdLT1lrUlRWZg?oc=5)
-
----
-
-### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 

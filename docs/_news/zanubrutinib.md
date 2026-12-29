@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Zanubrutinib News
@@ -107,6 +107,16 @@ Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiXEFVX3lxTE
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0V1Q1FGNE54LXMxRzJBbmJhaENwbGVORnJ0LUN6dmdmcDdiS09xWXhiSGY2LVh3emh4d0txZDFVeElyQ1BvaFpjejVJUFdsR0pqWUpIYVU1SHNhRnlWclZkc01rMDBqbW5aNFNaekZBRFZGYkNTTVJTaE5yWGl2QzJWaGcxUVB2MEl30gGQAUFVX3lxTE9LRjdLMTN1N2FIbXR5ZXctZkdZVTQwTF95Y1N1N09Bd1FDSE9DalF3YmVCS2JTcFl3ejZ0blBQMzBMT3g4TFhpcC1rNXdWVkloX1pwYkQ2RnpqN3BrRklBR3FjWXg5NkZMZVoyUmNuVm0yTDlmNDNVcUxHel9CUlRzdFlUYnlNQ2JYbDZHTUMyYQ?oc=5)
+
+---
+
+### [Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0FISWpWZVMxdW5hOEdMLWJ3cDFjbDl1X3ZvcG5jcl9iMUM5d2hDVE9qYWh0VmctQ1ZVOWFYRndmWUl5U3FJdW5vVXp2RVhqbWFsb2ZIOTJEdDFId253MTd2dWl1bFozWWFyd1FxMUhCSEVycERMVy15U29xd3hQVmdrd0Q5UTBxNmQybjZSU1pIdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0FISWpWZVMxdW5hOEdMLWJ3cDFjbDl1X3ZvcG5jcl9iMUM5d2hDVE9qYWh0VmctQ1ZVOWFYRndmWUl5U3FJdW5vVXp2RVhqbWFsb2ZIOTJEdDFId253MTd2dWl1bFozWWFyd1FxMUhCSEVycERMVy15U29xd3hQVmdrd0Q5UTBxNmQybjZSU1pIdw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMinAFBVV95cUxQLW9
 <span class="news-basis">Link: “zanubrutinib” → the news mentions this drug; “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDEtdHIzNkk3VkZ1ZGRSa1JXYlBEdGo0TWt1cDdvVzFEemhIRWRpMldJVDZUT1VvSnVsaWpFV1QzV2hFMVVSMmRyTE9LSEp3VEJGX2JFbGxuaHp2X2VyRkdvYUZzOEUwLXZSSlEzajJRVmtsVHVCQXJiczZIMFJtVmc5bFY1S0FOQTRSbWVYQ0tsdw?oc=5)
-
----
-
-### [Chemo-Free Regimen Touted as 'New Global Standard' in Mantle Cell Lymphoma - MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkNQR0hQalAzR1ZSeWZGR080V3Fnb2tNUXhGaFkwdGMteE1adGl6TTZXcHNvQ3VPcVdRSkpHeklRTl9DUkVlWVJzWmZSQW82UWN0RXNhckxsNEJYX0JodWdxeEViNG1QOVlBMV9FV1o4OGs?oc=5)
-
-2026-12-13 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMkNQR0hQalAzR1ZSeWZGR080V3Fnb2tNUXhGaFkwdGMteE1adGl6TTZXcHNvQ3VPcVdRSkpHeklRTl9DUkVlWVJzWmZSQW82UWN0RXNhckxsNEJYX0JodWdxeEViNG1QOVlBMV9FV1o4OGs?oc=5)
 
 ---
 

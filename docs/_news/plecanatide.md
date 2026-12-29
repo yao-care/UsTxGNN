@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plecanatide. 10 predicted indications."
 permalink: /news/plecanatide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Plecanatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Plecanatide?">
-<strong>Plecanatide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Plecanatide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Plecanatide with the latest 
 <p><a href="{{ '/drugs/plecanatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [MRI Study Finds Atypical Features in 52% of Pheochromocytoma Lesions](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1JpYlJjdlY0c21RenRmaVRmZUxhTWVSa0tUNmhxUVdyNnZkM0ZadGpZREtRc3hNcGRyaHJPUUQ4cms2UEg1MFVFcG51bk96MzdvTXZIU0hnNGJHVFdxLTR1TWxoNXVHYzhJZ2tBQmxKZTRGcmdxN0pLYVR5dGd4dEI2LTlfYXUwNkpTRDZ6aU9Xdlc2djlr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1JpYlJjdlY0c21RenRmaVRmZUxhTWVSa0tUNmhxUVdyNnZkM0ZadGpZREtRc3hNcGRyaHJPUUQ4cms2UEg1MFVFcG51bk96MzdvTXZIU0hnNGJHVFdxLTR1TWxoNXVHYzhJZ2tBQmxKZTRGcmdxN0pLYVR5dGd4dEI2LTlfYXUwNkpTRDZ6aU9Xdlc2djlr?oc=5)
+
+---
 
 ### [Partners in the Arts: After impressive Broadway careers, Mike and Tiffany Evariste are molding SCAD’s next stars - ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
 

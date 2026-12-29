@@ -3,9 +3,9 @@ layout: default
 title: "phelan-mcdermid syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about phelan-mcdermid syndrome. 1 articles, 2 related drugs."
+description: "Health news about phelan-mcdermid syndrome. 2 articles, 2 related drugs."
 permalink: /news/phelan-mcdermid-syndrome/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-29
 ---
 
 # phelan-mcdermid syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about phelan-mcdermid syndrome?">
-<strong>phelan-mcdermid syndrome</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>phelan-mcdermid syndrome</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “phelan-mcdermid syndro
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Gene therapy shows promise for Phelan-McDermid syndrome](https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5)
+
+2026-12-24
+
+Source: [RegMedNet](https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5)
+
+---
 
 ### [Phelan-McDermid Syndrome: What Parents Should Know About Regression](https://news.google.com/rss/articles/CBMinAFBVV95cUxQemhMMm9DdzdvUEJkY0oxUEYzLVdyX29hODB3TWhPZTlxejNaU1ZwSFNvU0xQUG1GNlpFOUVWcDktb0FKaGlROUczZzJBMk9KRjJuUFViNmUyTThTOFJvSUViT0dnTUdXSUZNSzNFR1RBZHhnUTB2LWFodVBzejNJXzRCYXhuZ2RUWkJ1MFlJTXdZd2UxRGFCcEJyODc?oc=5)
 

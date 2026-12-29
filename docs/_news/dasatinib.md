@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dasatinib. 9 predicted indications."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dasatinib News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 </div>
 
 ## Related News (50)
+
+### [This Experimental Vaccine May Stop Stomach Cancer in Its Tracks](https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3kyZ280Nmd1ZC00V1hwMllZYTVnLUs5WVlDNk5zaUp6Nk1NN21ia0pkTFFYaWlEczZhbk1kcHlwRUREX2piSWp5bnVmU3lEbzBWZTJSQVNpWWxVMElETFpJOFZudjdFNnlhdzZIdFBQdWQyZ0VHclJSR0VIamVxdTdaQjJXZjg5UEdmeld3U0tXNGxqc253YzNB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMimgFBVV95cUxPT3kyZ280Nmd1ZC00V1hwMllZYTVnLUs5WVlDNk5zaUp6Nk1NN21ia0pkTFFYaWlEczZhbk1kcHlwRUREX2piSWp5bnVmU3lEbzBWZTJSQVNpWWxVMElETFpJOFZudjdFNnlhdzZIdFBQdWQyZ0VHclJSR0VIamVxdTdaQjJXZjg5UEdmeld3U0tXNGxqc253YzNB?oc=5)
+
+---
+
+### [Vitamin D could cut cancer deaths by 13%, but only for certain people - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5)
+
+---
 
 ### [Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027 - Fox News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0xxWHlYTE10ckI4Qi12QlRESUZxNE52X05Lb0tWU3dtN3BqVHRhNFFYd1p1ODljeGVvbGJyLVhGRS04c2dtU09SbHhUR2hKczdkSHh1U25jOXhuY0dOZ0lZeVJaeFRVWDRBOFZrcHJLNG50cnpfbVBEbElVRXBDM2dnTVVTYjRMQmhBbGdWTjBsWnBYNTJybdIBngFBVV95cUxPT29JNUFxZVdOR3p0RnRzczYxdUJRbHotc1l0cHBkRTNqZUhleTEzcng2UHoyMUVuN3NvRm5lMVRxa1FOYVVaa2xDY19meFp2bmNPaDhwbXVScmdFdGRtUkJFYXRXUmszWGJzOV9xWlhrT1NCVnBleGQtem41MW4zaEFVako5bXBtdU5Lblc4cVpoQVJQSmYweXJsa2lTZw?oc=5)
 
@@ -180,6 +200,16 @@ Source: [Axios](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjl
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
+
+---
+
+### [Blocking just one protein supercharges the immune system against cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDRGMUg
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2); “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Gizmodo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
-
----
-
-### [Easily missed liver cancer symptoms as Angie Best shares heartbreaking Christmas Eve update - Irish Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWNGZDNQN1dQc1l5eUdoYWE5NjF4V3dWeWJ1UEZZRXR1U1BsdjVqLUNPSlBISUxEVFBNT1JOTkI3NmU3Qlg2U2lnaDFUVUxveHpoQUF1V185MnlYTzdjc3VpLUczS1BuSkhKdlo5aC1aZjdmeXRVRFFacWw2TXdHei1pSDNKVEVuZ1FXZUVvN0J3UdIBlwFBVV95cUxNUXJqdG5yXzlCZDd0bWxqU19zTVhvbjFocUpBejBNZTA1VFo0Z0ZFZ3FVeUJvQjFyTHRtN0N0SEFRY2xXZjl0SkFxdWJVNzBBemt5Y3ZjZEc3aXpDdDR3ZGVtSXpiWFBvOHNFaTNTekw4d1MyU2p0RnFORm56UnJya0MwNXBaM213UklWWWVWQTNZSFNNZEhn?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Irish Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWNGZDNQN1dQc1l5eUdoYWE5NjF4V3dWeWJ1UEZZRXR1U1BsdjVqLUNPSlBISUxEVFBNT1JOTkI3NmU3Qlg2U2lnaDFUVUxveHpoQUF1V185MnlYTzdjc3VpLUczS1BuSkhKdlo5aC1aZjdmeXRVRFFacWw2TXdHei1pSDNKVEVuZ1FXZUVvN0J3UdIBlwFBVV95cUxNUXJqdG5yXzlCZDd0bWxqU19zTVhvbjFocUpBejBNZTA1VFo0Z0ZFZ3FVeUJvQjFyTHRtN0N0SEFRY2xXZjl0SkFxdWJVNzBBemt5Y3ZjZEc3aXpDdDR3ZGVtSXpiWFBvOHNFaTNTekw4d1MyU2p0RnFORm56UnJya0MwNXBaM213UklWWWVWQTNZSFNNZEhn?oc=5)
-
----
-
-### [Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
-
----
-
-### [The Top Breast Cancer News of 2026 - Targeted Oncology](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wWlhXVnBfYkVYLWxaQXB1RDlqNWl3dW9rOTFpSnB0VWRZMjlZVGU0SEJHaFFLUjFpWmd3YUVER1AyWFc3ZERMU2h0a01YS09tTmViZWYyQ0lVR0EySVo0RjBSeXJTVWtDRURGNw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wWlhXVnBfYkVYLWxaQXB1RDlqNWl3dW9rOTFpSnB0VWRZMjlZVGU0SEJHaFFLUjFpWmd3YUVER1AyWFc3ZERMU2h0a01YS09tTmViZWYyQ0lVR0EySVo0RjBSeXJTVWtDRURGNw?oc=5)
 
 ---
 

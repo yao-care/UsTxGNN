@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 13 articles, 3 related drugs."
+description: "Health news about pancreatitis. 20 articles, 3 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>pancreatitis</strong> currently has <strong>20 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (13)
+## Related News (20)
+
+### [Spontaneous Subcapsular Splenic Hematoma With Hemoperitoneum Complicating Acute Necrotizing Pancreatitis: A Rare Complication Managed Conservatively](https://news.google.com/rss/articles/CBMirgJBVV95cUxQVG41bDhZb1dRRDAwTkFMdzVPZjkzb0NQNUp3Qkotb0k0WmZ2b2o0bTJQY195bEk0WXV2anc1R2Y5TW1pbDVwQmNud2J1S21oS2xtQnNGb3VXVDJlN1R4Mi14WjZLUTh5TndXVDVfYzRNanhFX0NLWkxwMWhnUGd4bVM5NGZNbzhuamlRMmtjZjdvMUkwTVIyMGR6RjQtRWZLbXdWbEZWYzZrT256blNJamUxNGpWTGdocUhxWmxNZUExemQ3dTFxVmVuR0lIZU9Hb0Q0b3lkYlkwYVFHb3BoSkI3N3VJT2NGeTM1VnB6RnJ4OVhkLWpZeUpybjNkdmt4VU5KQURxaEtqaHhYVS1ReHJYTnpsNnVadE9FZlRoV210ZVh6c1NnbzZOV1ZzZw?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirgJBVV95cUxQVG41bDhZb1dRRDAwTkFMdzVPZjkzb0NQNUp3Qkotb0k0WmZ2b2o0bTJQY195bEk0WXV2anc1R2Y5TW1pbDVwQmNud2J1S21oS2xtQnNGb3VXVDJlN1R4Mi14WjZLUTh5TndXVDVfYzRNanhFX0NLWkxwMWhnUGd4bVM5NGZNbzhuamlRMmtjZjdvMUkwTVIyMGR6RjQtRWZLbXdWbEZWYzZrT256blNJamUxNGpWTGdocUhxWmxNZUExemQ3dTFxVmVuR0lIZU9Hb0Q0b3lkYlkwYVFHb3BoSkI3N3VJT2NGeTM1VnB6RnJ4OVhkLWpZeUpybjNkdmt4VU5KQURxaEtqaHhYVS1ReHJYTnpsNnVadE9FZlRoV210ZVh6c1NnbzZOV1ZzZw?oc=5)
+
+---
+
+### [Father died 17 days after stabbing pain in stomach turned out to be pancreatitis - Yorkshire Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdzJjdGpHdGo3ZVJKbmF0VzhSV19FN1locWxoZFhUc1VlYVdQZkJtWjNOVm1zMG9RY052YmgtRmR4ZXJ2dUk2V3o2ZXJEMDdJTjNQSnZZam5FU1UySjZGcVhycl9oc3BJWXZ2YUVXWmd1OXF1VTFNU0hEZGRBOHZSb2tzNGJVbVhMMHVHZ2JZSmVDQ2RhaExYWTdjZFh2VHF3VjJKS3BLODRtMTE1S3NwUGdkdTUtQmZHcEk3aWJFM3E4QUVENVE?oc=5)
+
+2026-12-28
+
+Source: [Yorkshire Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxNdzJjdGpHdGo3ZVJKbmF0VzhSV19FN1locWxoZFhUc1VlYVdQZkJtWjNOVm1zMG9RY052YmgtRmR4ZXJ2dUk2V3o2ZXJEMDdJTjNQSnZZam5FU1UySjZGcVhycl9oc3BJWXZ2YUVXWmd1OXF1VTFNU0hEZGRBOHZSb2tzNGJVbVhMMHVHZ2JZSmVDQ2RhaExYWTdjZFh2VHF3VjJKS3BLODRtMTE1S3NwUGdkdTUtQmZHcEk3aWJFM3E4QUVENVE?oc=5)
+
+---
+
+### [Review Estimates Lower Post-ERCP Pancreatitis Odds With Two Drugs](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzFfaW53VDYwWkNrdl8zYzdKYzlfSmw4SENkZFgyY2twWmZkVkQzY3VSN1M2b0lMRnZZUVFWOGVJbW1ZcnR4cDd2aXpKaEhJRWdXdEtaUEdEOUtOZGhlcUszSzg4NWY3c2p0Z3VhMkkzczV2NmR2ZWlhcHZ3SFBvcGFSWHpzWWRETEhhbDFRMkRUVFpI?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzFfaW53VDYwWkNrdl8zYzdKYzlfSmw4SENkZFgyY2twWmZkVkQzY3VSN1M2b0lMRnZZUVFWOGVJbW1ZcnR4cDd2aXpKaEhJRWdXdEtaUEdEOUtOZGhlcUszSzg4NWY3c2p0Z3VhMkkzczV2NmR2ZWlhcHZ3SFBvcGFSWHpzWWRETEhhbDFRMkRUVFpI?oc=5)
+
+---
+
+### [Man with abdominal pain and pancreatitis at Spokane shelter, Spokane WA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1c5VjRUeGtLaWlSd3dsd3ItNnFPVzNVQlRhSWl4Zm84bm9QazktQkt5bW0tTmhhQ2R4Y3NwLVNRdkVjS1FoYm5EU3dESnpUWGplVzF2YUZEaWRUWTZORGtPMlBodVozdk9Vc0xjWDhpQWxiZ2Q4cFJIb21jTmRSTDRIM1RGdE9EdkVTY3dTNXk5MnlJUURyNU42UmZTZXFhcVoxaGZnUFZENDNZZzNXaDVRZi14UVhwMGhnNVlyVGdWOVRUR3lF?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1c5VjRUeGtLaWlSd3dsd3ItNnFPVzNVQlRhSWl4Zm84bm9QazktQkt5bW0tTmhhQ2R4Y3NwLVNRdkVjS1FoYm5EU3dESnpUWGplVzF2YUZEaWRUWTZORGtPMlBodVozdk9Vc0xjWDhpQWxiZ2Q4cFJIb21jTmRSTDRIM1RGdE9EdkVTY3dTNXk5MnlJUURyNU42UmZTZXFhcVoxaGZnUFZENDNZZzNXaDVRZi14UVhwMGhnNVlyVGdWOVRUR3lF?oc=5)
+
+---
+
+### [A 61-Year-Old Woman Ate Mahi-Mahi, Was Sent Home With an Allergy Diagnosis, and Was Later Admitted With Pancreatitis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxQcXE5Nncwdk5UaXhBY0pLYXJ3QXh4U1VTSjN3WTFQc2phMFBHV3FtOHItT0wyaEVLR015TFFTelRab0RjQ2lWU1RnVF9zUkNqQVdJdHFzNzNVUHNFSGRtanpJWWxoZVpCSGtzeTA2QTcxeGNNUHRNNWpWSWN5MzREcVNSVWcxUC0xNlZQLVB2V3h1MTBhSHRDZy1Bby1QVnA0U3VIOURlZWNLQ0pxaFMzUElxRnVWTUNOaTRabENOMFNBaGN0aS1CNWdlcjJkRElvSG0xRTk5ODZxUzRULUIyYTJMSTE5UV9EY1otUlRTc2hHZE5sXzlzVGRXcV94M3lmSHBDWkMxZEdEVkxX?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMijAJBVV95cUxQcXE5Nncwdk5UaXhBY0pLYXJ3QXh4U1VTSjN3WTFQc2phMFBHV3FtOHItT0wyaEVLR015TFFTelRab0RjQ2lWU1RnVF9zUkNqQVdJdHFzNzNVUHNFSGRtanpJWWxoZVpCSGtzeTA2QTcxeGNNUHRNNWpWSWN5MzREcVNSVWcxUC0xNlZQLVB2V3h1MTBhSHRDZy1Bby1QVnA0U3VIOURlZWNLQ0pxaFMzUElxRnVWTUNOaTRabENOMFNBaGN0aS1CNWdlcjJkRElvSG0xRTk5ODZxUzRULUIyYTJMSTE5UV9EY1otUlRTc2hHZE5sXzlzVGRXcV94M3lmSHBDWkMxZEdEVkxX?oc=5)
+
+---
+
+### [Dad, 53, died 17 days after 'sharp stabbing pain' in stomach turned out to be pancreatitis - Birmingham Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajVZQWpfVVE1WHhKOHpyRkJ5QTdMemVtTkhxM0VRT29MWV9FbV9ja1ItUS11N2g4VUhOeVU1UFQ5RF9Tc1ZzRkdfS3VBZkd6ZHRrV2FiS01qYXpWdWZNYVR1TDNHY2FIMU0zcXprNkFJMW9pN2JpSFVSQndpdURtODJXMzR2TW_SAYwBQVVfeXFMT3N6OGdlbW13aWRWNHpfZXJmd0tGU3YteVBGbUUzSWdRWk5uenYtM01aMEpJNERWN09ScVR4SUZuem4tYVVxMzNLQzJVRWZBNEtoNzZDYXVVOVlneS1qQlFEX3h3TDg1Qng3WHNSRmVhcG0yTG0xUFAtMnlzMzJtVlhyQWZVVmh6NmhuU2o?oc=5)
+
+2026-12-27
+
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajVZQWpfVVE1WHhKOHpyRkJ5QTdMemVtTkhxM0VRT29MWV9FbV9ja1ItUS11N2g4VUhOeVU1UFQ5RF9Tc1ZzRkdfS3VBZkd6ZHRrV2FiS01qYXpWdWZNYVR1TDNHY2FIMU0zcXprNkFJMW9pN2JpSFVSQndpdURtODJXMzR2TW_SAYwBQVVfeXFMT3N6OGdlbW13aWRWNHpfZXJmd0tGU3YteVBGbUUzSWdRWk5uenYtM01aMEpJNERWN09ScVR4SUZuem4tYVVxMzNLQzJVRWZBNEtoNzZDYXVVOVlneS1qQlFEX3h3TDg1Qng3WHNSRmVhcG0yTG0xUFAtMnlzMzJtVlhyQWZVVmh6NmhuU2o?oc=5)
+
+---
+
+### [Twin-Pregnancy Chemotherapy Case Mimicked Pancreatitis, Report Finds](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
+
+---
 
 ### [This is Debbie, 39, and her 13-year old daughter Ella. Tragically, Debbie has been given days to live just before Christmas 💔
 

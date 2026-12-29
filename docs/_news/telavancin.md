@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telavancin. 9 predicted indications."
 permalink: /news/telavancin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Telavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Telavancin?">
-<strong>Telavancin</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Telavancin</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Telavancin with the latest h
 <p><a href="{{ '/drugs/telavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOejhQQ3
 <span class="news-basis">Link: “respiratory infection” → original (approved) indication</span>
 
 Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15M3pkSnVnWFhRNDBLU0V1SnJfQ3hEamlrUzJrNmRkLVpHeklDenlVNFBRc0RVbEhNbDJlSjVrYzdzOW14TXlNSkxTNmF3RU1EU3FSd29PV2RJbWs?oc=5) · [Yeni Safak English](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzRfeThtbm80Wkk4eWJsZ29zUmdTNHVTN3lQdGM2VmI1X1pNbzl6Rzd1SkYwdE84STU3V0w2eXNSZnRMaUpXeHNldmYydXQtQl9WTW53c1pjMWY4TVQxek5wY3Z4RUtIWS1mb1laMUVRcm9KY3dYSXYyQVp5MV81Y1pUVk8tVWhBclVCQ0k0WlFCeTI2RjRKLTNNMUplZ0k2Q0E?oc=5)
+
+---
+
+### [Have you had this winter’s ‘mystery virus?’ Here’s what to know. - The Boston Globe](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzhRQUgybDZ5VTZKbHE3ZUZ5ZW9zOEhTU3dxMWpXQ0VLVzl3ajhJNldJaldrcFpuTkhqX2hpRlFLOXVaMGpLZzdmY1MzaExwVkZYSEJoS05QdlZEMmJvbW9JV0JtMUNrVlVoaVBZckt1ZHVFd09wbWpMcG9zRWVkcTg5VVU5YmRtcUlF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzhRQUgybDZ5VTZKbHE3ZUZ5ZW9zOEhTU3dxMWpXQ0VLVzl3ajhJNldJaldrcFpuTkhqX2hpRlFLOXVaMGpLZzdmY1MzaExwVkZYSEJoS05QdlZEMmJvbW9JV0JtMUNrVlVoaVBZckt1ZHVFd09wbWpMcG9zRWVkcTg5VVU5YmRtcUlF?oc=5)
 
 ---
 

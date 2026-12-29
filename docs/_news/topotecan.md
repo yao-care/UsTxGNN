@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topotecan. 2 predicted indications."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Topotecan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Topotecan?">
-<strong>Topotecan</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Topotecan</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Topotecan with the latest he
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
+
+---
 
 ### [UNCW Freshman Guard Jazlyn Bowman Opens Up About Stage 3 Ovarian Cancer Battle](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdDQVB3cW9PMERDdlBfVkdXSkhNbHQ0YzVsaFZ6SHR4a0txaUJSRUpUX21NZlVyWUVmY3h6UW5NTHpzQ1R1ZkNWZkhRby0taXkySVMydE5HOVAzR09HNk5vRF82X1NxSU42RTJGR1djTmlmZEM0LWYyMEJUbjdLbk9ZQzBCZzZqbHYxR1VWZy1VbEtwMElJTjNjeFdESDBiU19pdG9wQ3BLUW9tZFllUHNUQXVDRVNjbXVuNFJXOWpqU3h2U3MxRGJkdkRXUUJuUGNFSFBjVmcwdw?oc=5)
 

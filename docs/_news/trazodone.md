@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 
 ## Related News (50)
 
+### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+---
+
 ### [Common evening habit could quietly worsen winter depression, wellness expert warns - Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
 
 2026-12-29 <span class="news-indication-tag">depression</span>
@@ -530,16 +540,6 @@ Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTF
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [The Gazette](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5)
-
----
-
-### [Lily-Rose Depp Explains Her Cheese Phobia, Chopping Wood for WERWULF](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGJfX2hBTk9TOVZhWEZoaGF4VjRfYnFLY0RlUVUyUEhUbmV0TE9IeHJ5WUsxckY4OXgzdms3cEthZUtrekZ2QTdKRUl5eEdiVi16dXZGd3FDeEhoRGhuVXFfYzhpNE0wVWt6bm9kdDhGYkphM1RxcG5DUEtxcUlCX0pNV0JvS25VWGltT25OTl9JTUpGeWY4T2Myd0h6YVFjMmM4YzZsODhDMjI1RXZfRXNtSnFnWTdNTnlXVQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGJfX2hBTk9TOVZhWEZoaGF4VjRfYnFLY0RlUVUyUEhUbmV0TE9IeHJ5WUsxckY4OXgzdms3cEthZUtrekZ2QTdKRUl5eEdiVi16dXZGd3FDeEhoRGhuVXFfYzhpNE0wVWt6bm9kdDhGYkphM1RxcG5DUEtxcUlCX0pNV0JvS25VWGltT25OTl9JTUpGeWY4T2Myd0h6YVFjMmM4YzZsODhDMjI1RXZfRXNtSnFnWTdNTnlXVQ?oc=5)
 
 ---
 

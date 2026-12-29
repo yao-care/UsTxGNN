@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Guanfacine. 7 predicted indications."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Guanfacine News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Guanfacine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
+### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
+
+---
 
 ### [Ocular Hypertension Followed Silicone-Oil Vitrectomy in 60% of Patients With High Myopia and Retinal Detachment](https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEdnYnFYNkZpdi0tdVh4TndTdkxVV3k3WkpvbkFMblBJaF9ZNVhwZkYwM0tXN05qSU5tbXZsUW95cG1fQ3JCT3kyWnFnVFY5X21KOWlTWmNudGt3Y3BPNUMyVVdoemdjQ3p4SVBIS0h5SVdNR2NzeWZqeUlwWVRoNTluaGs5OWhkMnFhb21LTm9UVzVZX3dlU21CMVRpMHF5aFhhRmpjN2s3U014NEVTQ0FEUUNpR2pHSTBqVkh6ek5NVXpMdTRZYUMzX2ZMbTV2?oc=5)
 
@@ -518,26 +538,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMir
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [CBC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
-
----
-
-### [Front of the Class 2008 ‧ Drama⧸Comedy ‧ 1h 35m 📜 Storyline Diagnosed with Tourette syndrome at a young age, Brad Cohen faces a childhood filled wit [Dfb3SYPFBCv] - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYkljNmtFQVZDMFhVNE9RM19ubEFMZnBBQXBiNXVFa3h1eEhrc0FLdmp5aDZQWjBIVXdFRFpVYTJRb1RYTDhCbHpjcU5jektldlFBQ0pIMldHVXVkZlhvWnQ4cktIX0t3OUQ0MTM5Z3hXLXBCM1ZfelNXTHBmUFFqVDlhckxqWHVmd3c2WHUyMDl6WTNpemc5clhBZ3k0U2U4SGtyR0xwS0FCLWdRYXpmS2kzOGI2V0lWenB5SnNBa2FtNXNNeDhhdGkyd3ZkQ19yLUxHdUc4ZFMtSzlmYTFGOGJkX0VlT3ZnNXYtV1JsMGttUzlCY3htV2U5LXBlX1VReHVqMEFTM2pBcmpfa3hSN2NQVEtfS1pOclY2dmhkeUZjWlV1NVhuVG1YY2xMdGNYNUN2N2dmamEtZms?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYkljNmtFQVZDMFhVNE9RM19ubEFMZnBBQXBiNXVFa3h1eEhrc0FLdmp5aDZQWjBIVXdFRFpVYTJRb1RYTDhCbHpjcU5jektldlFBQ0pIMldHVXVkZlhvWnQ4cktIX0t3OUQ0MTM5Z3hXLXBCM1ZfelNXTHBmUFFqVDlhckxqWHVmd3c2WHUyMDl6WTNpemc5clhBZ3k0U2U4SGtyR0xwS0FCLWdRYXpmS2kzOGI2V0lWenB5SnNBa2FtNXNNeDhhdGkyd3ZkQ19yLUxHdUc4ZFMtSzlmYTFGOGJkX0VlT3ZnNXYtV1JsMGttUzlCY3htV2U5LXBlX1VReHVqMEFTM2pBcmpfa3hSN2NQVEtfS1pOclY2dmhkeUZjWlV1NVhuVG1YY2xMdGNYNUN2N2dmamEtZms?oc=5)
-
----
-
-### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
 
 ---
 

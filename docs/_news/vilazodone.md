@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Vilazodone with the latest h
 
 ## Related News (50)
 
+### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+---
+
 ### [Common evening habit could quietly worsen winter depression, wellness expert warns - Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
 
 2026-12-29 <span class="news-indication-tag">depression</span>
@@ -528,16 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
-
----
-
-### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5) · [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
 
 ---
 

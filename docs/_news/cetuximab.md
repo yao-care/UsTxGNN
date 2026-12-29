@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Cetuximab News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 </div>
 
 ## Related News (32)
+
+### [Avoiding Overtreatment: Darier Disease Mimicking Squamous Cell Carcinoma During Mohs Surgery](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
+
+---
 
 ### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
 
@@ -351,16 +361,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOW
 <span class="news-basis">Link: “precancerous growth” → predicted indication “pre-malignant neoplasm” (L5)</span>
 
 Source: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dxVjlzQldzdi03cVVzQ3pyWG5EUFd2aF9FMEFFeHMwNVhyZFNRTWI0SzlwZW1wcmpTVWQtM1h4ZjBndGVZZE1IUGtnekJmVXIxSXd3?oc=5)
-
----
-
-### [‘I Would Have Never Guessed It Was Cancer’: 31-Year-Old Woman Shared The Subtle Signs That She Had Colon Cancer](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlhV20zZjJaOVkxRTRXQmo5VEdPUlMzMG9TWlFrbEJ1VTF3NkhtTE00dDNER05VTV9NeTNoOU9VTnhrWDhoZTlacXh6Z0RsUzVFcEZIWkh1bjFRYzZIQWxLOGVOd0RNN2Flb0JzcV9TWXhpVmE3MXdYeS1IcmE0WW9abFcwSTB2YXhLOG9lNTYwZjdxcVBnWVVONkZENkw4b2szeDA3eXpYVVZ3VFBIaW5pY240c1Aw0gGUAUFVX3lxTE1XYlVla0pET09tM2FjMVBld3NMZVFtUVNJLUxxZlZPcnd2ZWhGYldWQW5WYnRLREZvZmxXWEtyNExGUDNaZUJFVDNLZzZDLTN0bkZFUjctbFJGVjIyem56MndnVV91R1IxcDk4U2FCZGxGNXlkWXlGVVdVcVBiaDB5MV92V0FhRTBxY1hreUlYTnl3SkY?oc=5)
-
-2026-11-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “colon cancer” → original (approved) indication</span>
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1pQZFlhV20zZjJaOVkxRTRXQmo5VEdPUlMzMG9TWlFrbEJ1VTF3NkhtTE00dDNER05VTV9NeTNoOU9VTnhrWDhoZTlacXh6Z0RsUzVFcEZIWkh1bjFRYzZIQWxLOGVOd0RNN2Flb0JzcV9TWXhpVmE3MXdYeS1IcmE0WW9abFcwSTB2YXhLOG9lNTYwZjdxcVBnWVVONkZENkw4b2szeDA3eXpYVVZ3VFBIaW5pY240c1Aw0gGUAUFVX3lxTE1XYlVla0pET09tM2FjMVBld3NMZVFtUVNJLUxxZlZPcnd2ZWhGYldWQW5WYnRLREZvZmxXWEtyNExGUDNaZUJFVDNLZzZDLTN0bkZFUjctbFJGVjIyem56MndnVV91R1IxcDk4U2FCZGxGNXlkWXlGVVdVcVBiaDB5MV92V0FhRTBxY1hreUlYTnl3SkY?oc=5)
 
 ---
 

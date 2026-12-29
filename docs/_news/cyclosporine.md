@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Cyclosporine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 </div>
 
 ## Related News (50)
+
+### [Trump's Hunt for Dirt on Ilhan Omar Goes Off the Rails as Feds Hound Woman With a Brain Aneurysm, Then Come Back for More - Atlanta Black Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEMxUnBhTHhUNmRkTFRPV2RldEp3aTZlcWtaOXZwT3p5aUxHbHBpdS1aQVVwX1UzWjBQMnFnOUNpLXc2QkctaFR0SUZfTGFFVVYtMENqc0p4T2ZKWjhvZHFadVVQWlRqRjlPel9Jek1OYVdlMFcxdFN0dWVYQ3FjRG1XTUd2a2tlZmdVaGJmZEpkNlRMNEx4S1NR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Atlanta Black Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEMxUnBhTHhUNmRkTFRPV2RldEp3aTZlcWtaOXZwT3p5aUxHbHBpdS1aQVVwX1UzWjBQMnFnOUNpLXc2QkctaFR0SUZfTGFFVVYtMENqc0p4T2ZKWjhvZHFadVVQWlRqRjlPel9Jek1OYVdlMFcxdFN0dWVYQ3FjRG1XTUd2a2tlZmdVaGJmZEpkNlRMNEx4S1NR?oc=5)
+
+---
 
 ### [FPJ Exclusive | My Mother Never Gave Up: Sangram Singh Recalls Battling Rheumatoid Arthritis, Opens Up On - Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cUxNanNDRlV2Q3p0cnVZVEd3eEtoOWdydGVrYkVvUDhLMXVmbWMtVTZPaVdTa1hTTWs2blNpTHRTOXJVbERNMXg1eS1DS01OT2VONHQzOVpfemp1V1BwclpEclZCd0VjZXZHVmI3em02X0Q4N0dWWGpRd1dSOElSVE5FbzN5QXpraUwxRGhSY2JjR3ZKdXRCT2xITkpfU2pTa2ZEZEN0a08wNDk2YkZTMnlSR2FLSUlobGN5YWxZcjQwNXJHMkJPOG41VGFUejRtTEk2NTNWTXJBUFVUeDJTYzBjNWhpLTdEWVV6VUtjUzB5d0NRNzlsQmNDNTdkdUkyVUJ1UkhV0gGIAkFVX3lxTE5KMFE2NGJfRGFMY3EwcGdYby1NZ3l5WTJENFRNcXcyQmk5SU42N1JDUzVVVmhpejRWaGRwMzZpcmtMRFphbjJCODZyZmwtdWdDLWEzMW1RMlZ5am94R25BdlJUalNKSlVwcmV1ejRUcmZHR3NJREt0WVpEUEtZY21ValBRNUhGelpNbWJwcFlRWDZwbXRyb3ZRRXJVSTVPV2FtZHIwTFZ4eG1IeWx5d1BWSDU1bmdGTUU5U3A4YXoyaFVuT292SF90aHFPbU9SQk5YdWdQTmFhY2JzZ214ZjhTTEhrM1NYQy1VRXE5NWhlZTBFbzBZeTVURUJPWmg0cW5vS1M1czZ2SA?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Zoom TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1RXZW9qZ
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSDcxRkRsVGFLYU8zaTNpeHNIcERmSTFUSUFXdUUyTW9IR0RKTEpJRlF1UlBCMmY1MlhGWF9YRXQyZTdiWFB2UjlMbXVNYk5IVzBtTVZEX1V0bFdHdlFTb2hmQjRvNzhtcnZCcTB5R2JDYUZJbTU5bTNLcW9HT2Itb0NUWEpDUzI2SXVDd0FFcTNNdUdYV1NFN25mVWFhWU9zME5mZ014UzBuaXpCbWk2aUs5Tnp4VXlGSXdTMDdRcUdvWVpTN1ZOekhnMHUtVWVUVkRnVFU1Q05MQ0o3T2ZDNlBQTFlrZzBWQWlhSHRsaVRFQzRpQ0swSTFNMFY5TVJtMmVZMjVGNnRYNFdGUWJEdEZLV3JCUWpDTzN4MXlzcGdhY3IzOWRQTVE3SVJhMVlWbjFheVZlcF9QWlk?oc=5)
-
----
-
-### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 
 ---
 

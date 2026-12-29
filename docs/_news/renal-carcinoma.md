@@ -3,9 +3,9 @@ layout: default
 title: "kidney cancer (renal carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney cancer (renal carcinoma). 20 articles, 1 related drugs."
+description: "Health news about kidney cancer (renal carcinoma). 22 articles, 1 related drugs."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # kidney cancer (renal carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about kidney cancer (renal carcinoma)?">
-<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>kidney cancer (renal carcinoma)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “kidney cancer” and l
 </ul>
 </div>
 
-## Related News (20)
+## Related News (22)
+
+### [Top 5 Kidney Cancer Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+2026-12-29
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5) · [Cure Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBieWNXMGFqT28xYzlCbkZBYnFKSVRQRW84YlNwNl9nRnRncWszb19QR3RnZjRudHU2U25wakhTYnptdHhuNlVtVDhxZnlKdVdfc1NzODdsVExMSlBNTG5JcC1UVzN6TDhfU0xQMEkxaUhkMWc?oc=5)
+
+---
+
+### [2026 kidney cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+2026-12-28
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+---
 
 ### [Reflecting on the Importance of Federal Funding for Kidney Cancer Research – KidneyCAN](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IM1FTQl9qQ3lrMG1yRVREbDlETzM0M0hzNmpwT1pwV3hqNGp1X2ZCWHBGTHF1UW5nV0VvY0hEbnA5ZHBzdUpKNjNWUDVScEtMNUlkTk8xNHA1M3RkdzBqTHhsdDc4b2lBaDRV?oc=5)
 

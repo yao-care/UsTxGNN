@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 39 articles, 6 related drugs."
+description: "Health news about blood cancer (leukemia). 40 articles, 6 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # blood cancer (leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>39 news articles</strong> and 6 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>40 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Expanding CAR-T therapy to a rare, slow-growing blood cancer - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
+
+2026-12-29
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
+
+---
 
 ### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
 

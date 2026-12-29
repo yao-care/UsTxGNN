@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about obesity (obesity disorder). 50 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # obesity (obesity disorder) News
@@ -33,6 +33,30 @@ This page brings together the latest health news about “obesity” and lists t
 </div>
 
 ## Related News (50)
+
+### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
+
+---
+
+### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
+
+### [Weight-loss drugs linked to rare health risk. What a new study reveals](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)
+
+2026-12-28
+
+Source: [Lehighvalleylive.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)
+
+---
 
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
@@ -407,30 +431,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTRZdVEy
 2026-12-04
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2xTakdCMGNkeTBuay1vNTFnOHN4ZU1OUjRjTUJQa3l1Ty16LUtrSnRsWjhWNVpKa2NpZHNLYjhwaGlES2tsYzhFblZTLWhDeHBNU1FNb0dHdG9pcnBzZFlYVy1tZDE1VTFrUlF6U0N5dFBaaUpta0pENWEzRnltZHBjOElLSmZZeWVncXc2Mk9mQUxKTnB0RVl1bVFEX1VQSDNXTVR1Z1NfMzUyY1VZ?oc=5)
-
----
-
-### [Novo Nordisk partner moves new obesity drug into first human trial](https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ?oc=5)
-
-2026-12-04
-
-Source: [MedWatch](https://news.google.com/rss/articles/CBMib0FVX3lxTE91NnY5VFQwRXpJTmFMS2pvcU5hNG1VTG82S2VfYXpabFE3cEMtOFZqMGFoLXA0YV9Wc1NscW1CQ1B6SGd4SFA5c0FpQ05rZjkxVGVXNkJmQ3laSm5lRGJFS185WW5mbVJYWmNPVnVKWQ?oc=5)
-
----
-
-### [Deaths due to obesity, 2023 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENKbTVvV3NoSHU0WHRZTTdqdFhlNnFIZjFaejdZRDJhc2RrZmVyaWV0RWR0TmhrUFVrdXV6VHVJWlNoQkhzSFNjNmZUZWlUMzlsZk84cUZtNkxESDdYUVRwVm9JVG5VSF9GblhHRGN0TDc2SzhZbmhQbHlyX1ROTVROZU5vSW5QZDdKa2FxS2h5b2JHdEdLQXNRVzRwY2JwT3Z1U29pY2VtbHExQnFTNHQtUFp4UVhNQmhXUmFYWGR1T3k2WXc?oc=5)
-
-2026-12-04
-
-Source: [Our World in Data](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZENKbTVvV3NoSHU0WHRZTTdqdFhlNnFIZjFaejdZRDJhc2RrZmVyaWV0RWR0TmhrUFVrdXV6VHVJWlNoQkhzSFNjNmZUZWlUMzlsZk84cUZtNkxESDdYUVRwVm9JVG5VSF9GblhHRGN0TDc2SzhZbmhQbHlyX1ROTVROZU5vSW5QZDdKa2FxS2h5b2JHdEdLQXNRVzRwY2JwT3Z1U29pY2VtbHExQnFTNHQtUFp4UVhNQmhXUmFYWGR1T3k2WXc?oc=5)
-
----
-
-### [TD Cowen names under-the-radar biotech a top pick for 2027 on obesity drug](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
-
-2026-12-04
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWtpVnE2b1pGUGQwQzZSX0RGeUpLaG9MVDVMNkZfaGxyaDU3TGlfWF94SUxEMVE4UVQzakxMLVFfdHBqeWJVTnJoOTRyWExhSVVCZzlSZmg0UXd1Nkpnb2xQcXZVVGhFRWg0aXFCdjRzN00xU3dUeG1vSDQxaEE4VlFhVGJzc1hZNmJyVERBN05qd1M5MDVvU1lhQ0Z4WFpRRUxmZ2RMX1dhUVNIWFl1YWdLVzRZVXhvSzZqM19tTWI4UEl1SWdFcA?oc=5)
 
 ---
 

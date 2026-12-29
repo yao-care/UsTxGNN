@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 10 articles, 2 related drugs."
+description: "Health news about asthma. 12 articles, 2 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>asthma</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+2026-12-29
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+---
+
+### [Man with asthma and bronchitis has trouble breathing, Union City GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVRwTGFkYVotLS1tNWl4RVJMMXIyQ2pWLWMyRkczclBfVHBSRFlDYVNTRkdIeEJiU3doNklRXzVNaVBIYUZGYnhhTHlRU1QtdGRxTWF3NmlJOVJpTU0xNFNzM19Ra21lbVVYR3Q1Zm9TTkI4ZWdycnI0a1piVjBfOEVIZGxaX25IVkpqdnhDb3FhT1RvNWdveVZFb0tmNjRJMlBadDVVbUptanZIcGEzWnVRbXdxQm5YZEtwYTZVX2c4WlNKV2VVOA?oc=5)
+
+---
 
 ### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
 

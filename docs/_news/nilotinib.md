@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nilotinib. 1 predicted indications."
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nilotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>39 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>40 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Expanding CAR-T therapy to a rare, slow-growing blood cancer - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
+
+---
 
 ### [Celltrion Receives Japanese Marketing Approval for Blood Cancer Drug Truxima](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80OXVSeS10ZjJ4NjZhbjFGc3B0YkU1VUJHXzU1dEMwUXlfZzU1RGNJekJTbFNwMy01djRaNmk2QUlfRlJfcmU2Z1VHcDc4Q0NHQlRoODh3?oc=5)
 

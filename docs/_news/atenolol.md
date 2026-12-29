@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [New AI tool spots heart inflammation years before it can cause heart attack - The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
+
+---
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
+### [Caring for your Heart in Winters: Recognizing Early Warning Signs of a Heart Attack and the Importance of Timely Action](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Cityairnews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
+
+---
+
 ### [Americans more likely to die of heart attacks on 3 key dates — especially around the holidays - New York Post](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdm9RS3hiYllPdHNLOG52VVc5azM3RU90akFrVWRSSVg5bUM1ZjFwRnlNU3JGbHBIbVBCeXduNmRRcU1DSmJTSzJOb0ZaR3BiQzZfeXFLUnlxaTJXcXFjN09fcjF6QXZQSnVYRjNCRHBVUUdZNXJ2LTJpdnZsZVFnODVJVFF5NDVyQkExaGVESXBRXzhlaUxHNVBJT3QyMUI2QUJZRk5IcmtCb2Z4VVBUNWt6eUtadFRLckx2Z1p5dWllOUZ4dU1HZw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">heart attack</span>
@@ -189,6 +219,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jLXRjb
 
 ---
 
+### [83-year-old male with heart attack symptoms in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+---
+
 ### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -206,6 +246,16 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMil
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
+
+---
+
+### [Doctors warn of ‘holiday heart’ threat from Christmas drinking](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGdEeWZCX0tQOVJZVEdkMlQwSlF6MDY3SzEtV201WTVCM1BvUkpWTmtESktKOVBnVU9wZkNnaEtudVdFUXUtTjJHZDU5RGRXd0J6NVZLa19lSER0XzlFRk1VMVJ3RWg1UGowaDlmZGdLcjI0TnRlMUt3QXA5NjRHOGZ0NA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGdEeWZCX0tQOVJZVEdkMlQwSlF6MDY3SzEtV201WTVCM1BvUkpWTmtESktKOVBnVU9wZkNnaEtudVdFUXUtTjJHZDU5RGRXd0J6NVZLa19lSER0XzlFRk1VMVJ3RWg1UGowaDlmZGdLcjI0TnRlMUt3QXA5NjRHOGZ0NA?oc=5)
 
 ---
 
@@ -486,56 +536,6 @@ Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcW
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
-
----
-
-### [Harsh: “Nvidia Is a Heart Attack,” per Josh Brown. Is the Damage Priced In?](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRU5jY2lkQWVjcHFWS3liODB6U204TmdSaGxGZWhXMlNLVlJWNVZqMV9JaUk5TEZEeEtSMERVdU1ZRTZGcnZFcDk2RnNNU0lmOWllVFc5aHA2ZXd5cFRXUFRzZ2VEY2xNX2o1clpSRC0tZU1kRFRVUldxdzM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [TIKR.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRU5jY2lkQWVjcHFWS3liODB6U204TmdSaGxGZWhXMlNLVlJWNVZqMV9JaUk5TEZEeEtSMERVdU1ZRTZGcnZFcDk2RnNNU0lmOWllVFc5aHA2ZXd5cFRXUFRzZ2VEY2xNX2o1clpSRC0tZU1kRFRVUldxdzM?oc=5)
-
----
-
-### [Needing Extra Pillows at Night? It Could Signal Heart Failure, Say Cardiologists](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUlJbWltZVk2SVBoU3E4WkVtSXdHbU1icURKMXNMRjc5b3BqY0E2N19uaU1EaG1XZDdheU9Lc3VCUjl1Tk1oZElJUkMtVDFyYnlKdjJHYkMzYmFRWU5FaENpcXBvc2x0d1pqN1dqY3JaX25WQ0tUNTlxM201WXdvZE42TQ?oc=5)
-
----
-
-### [Short exercise test may help predict pulmonary hypertension progression - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUlVejR2b3FnUTF4VVBUeXJkdVByakRtcUdNSmZXUnpfMDU3X0dwOUVfcXBpMWY5TFp1XzV2OFB1c0VjaFVOb193LWxMM0xEN3JLSGtoNEc0c1JaSVlOT0hEUS14V3lmWUlENjUwZV9mdFd1RnBzdk0zbDd4SnZheldub0VyQnNOTG1BYnBPOEhIUm5JNVN5eVJJZW9zRHJOd1pXQnRnb3hpbDZXckE?oc=5)
-
----
-
-### [Children's motor skills may be affected by high blood pressure in pregnancy: study](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
-
-2026-12-13 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMG5jS2lWcllsVnN2RmV4bHhfeWVzbVg0U1lOakV1MWpDZWE1V21uY2EtVXd0bEpCRXdTNFRFRF9mUENjc05MdUsyU2FmcF9hdUVNdHlmV1BMd0N3VzZacE5obDZVWENidDFkTEJMblYzNDc0Sy1pV2RmcG1jYVhFQXdGc05WRFVWRTJMOXhRTTB2dHp5MWxv?oc=5)
-
----
-
-### [Negative U Wave as a Concealed Marker of Acute Coronary Syndrome Requiring Coronary Artery Bypass Grafting](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3BmbkdZSEx6ZzFSZGcxNEtuM2ZsUWdQUWQwcDhBWjZoNHFTM1dhdFJVVjN5Y2hKSXh2OHNCR0tDZ1V6eEpMMmk0VUwyOU1SeFFsRFRRUkpDc0NNNmdDbkZGWGR5dV9kQWFXU3pXaVNJNXFDSFZBN25yQmltenhvUzdGdGl4TDZxYVNuTVVQaHBDSGIxTWVBcjR2ZXRma1dya2VLQ3QwZkU2R2lkQS1ZSm5ZN1NrZmtVNWpZaGZvcW1ZUmFWMzc3Q25jcTZIY1p3ZmdSaXVYSFZRdlhwdHc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">acute coronary syndrome</span>
-
-<span class="news-basis">Link: “acute coronary syndrome” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ3BmbkdZSEx6ZzFSZGcxNEtuM2ZsUWdQUWQwcDhBWjZoNHFTM1dhdFJVVjN5Y2hKSXh2OHNCR0tDZ1V6eEpMMmk0VUwyOU1SeFFsRFRRUkpDc0NNNmdDbkZGWGR5dV9kQWFXU3pXaVNJNXFDSFZBN25yQmltenhvUzdGdGl4TDZxYVNuTVVQaHBDSGIxTWVBcjR2ZXRma1dya2VLQ3QwZkU2R2lkQS1ZSm5ZN1NrZmtVNWpZaGZvcW1ZUmFWMzc3Q25jcTZIY1p3ZmdSaXVYSFZRdlhwdHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Acarbose News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
+### [Do SGLT2 Inhibitors Lower the Risk of Ventricular Arrhythmias? - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+---
+
+### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+---
 
 ### [One common snack may slash diabetes risk, while another popular favorite falls short - New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTNDd3pDem1MODBBUjg2TjNXVHdiRG9DNXY3cEFJblZkTmF5aTFUdEUxd2xIMDBFNnNTQ1hqLUs3c0NxSVBjOER3NkJsZmUyWDFFX0dpN2IxNjBBRDh6d3BGRUItS3FUTkNOUzFzNW45WlRWRkpnaTlVTjh5cmllVEhNQXFOVkNvNUdVN3pIb3J6Q1ZDZkx5WHFYU3BpNWMzTGcwVTZ6ck8wVWZILUs3UlF3?oc=5)
 
@@ -510,36 +540,6 @@ Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6Vz
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
-
----
-
-### [Mental Disorders Linked to Higher Mortality and Hospitalization Risk in People With Diabetes: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5)
-
----
-
-### [Harvard says risks from ultra-processed foods have been overcooked - The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
-
----
-
-### [Walkathon held in Chennai to raise awareness on diabetic retinopathy - The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
 
 ---
 

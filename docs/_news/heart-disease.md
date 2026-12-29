@@ -32,11 +32,83 @@ This page brings together the latest health news about “heart condition” and
 
 ## Related News (50)
 
+### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+2026-12-29
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+---
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
+### [With the cold weather over, will people with cardiovascular disease finally have a thing to worry about?](https://news.google.com/rss/articles/CBMid0FVX3lxTFBJWU5tanJpYzZwVEVRTWVhQXhNWmJZYjRwUFJ5SmI5Qk5jajBqbzU2ODJmcHFYSXlSaDAtNm5fOEVxMy1IdDV5dG1UdkVTdThGSGdBUFpVdmR0elExUEM1TnBGTDlMT3gzMVhTQW5ZVkpnMmJBZTU4?oc=5)
+
+2026-12-29
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFBJWU5tanJpYzZwVEVRTWVhQXhNWmJZYjRwUFJ5SmI5Qk5jajBqbzU2ODJmcHFYSXlSaDAtNm5fOEVxMy1IdDV5dG1UdkVTdThGSGdBUFpVdmR0elExUEM1TnBGTDlMT3gzMVhTQW5ZVkpnMmJBZTU4?oc=5)
+
+---
+
+### [Cardiovascular Disease and Risk Factors in Kidney Transplant Recipients Compared With Hemodialysis Patients: A Single-Center Study](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb0Y2T25iTlU5N3JnUVdzcXg4Yy1ZNTFFU09scEJNdW5JOVlPTlJpUUhZZndtWTlMVDVuRUo2Y0d6Sl9xY3lfelRTM1VnblhYcXh1X1NjRVJUUlZDQm9hdE5rVVdieHZwNTBWMWQ2Y2hTRWp1ZHNuZ2tSdlEzR1gtWnlSSmlYOENtdlZPSTROeFNqelgtUEZ6TFV0eGtyTWg4SFBLaVlYYXdsUzRjTjJ3OGRuYzFwS000ZWtxOWlWTElPVkNDUWk2WjZOa3p1NjdhUVl6cE1NOHdoVHpkM3BQZENNRzFkUXVJeGVra09DaU13OTZsR0RJQ1Zhclg?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb0Y2T25iTlU5N3JnUVdzcXg4Yy1ZNTFFU09scEJNdW5JOVlPTlJpUUhZZndtWTlMVDVuRUo2Y0d6Sl9xY3lfelRTM1VnblhYcXh1X1NjRVJUUlZDQm9hdE5rVVdieHZwNTBWMWQ2Y2hTRWp1ZHNuZ2tSdlEzR1gtWnlSSmlYOENtdlZPSTROeFNqelgtUEZ6TFV0eGtyTWg4SFBLaVlYYXdsUzRjTjJ3OGRuYzFwS000ZWtxOWlWTElPVkNDUWk2WjZOa3p1NjdhUVl6cE1NOHdoVHpkM3BQZENNRzFkUXVJeGVra09DaU13OTZsR0RJQ1Zhclg?oc=5)
+
+---
+
+### [Responding to Loneliness in Cardiovascular Disease](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5)
+
+---
+
+### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+2026-12-29
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [Heart disease begins in childhood: US updated prevention guidelines - ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+2026-12-28
+
+Source: [ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWV3RVZSUUNjTEZoYlM2NmhiNkNCX2tISHhXMFZXM0VRRFB3blVPWE52V3VZMDdxWG1MY09KeEFTZWJMQ1VDazV0bUJRdVJGc2tEbWt4RUQ2U0NlWTBoUW9LSHVMSWNEN0NtaTJOcGtVTFctOXViUWluYS1KQnRlcDFTMHdkMTRTRlpQQnVLQnNUa1hUYkJXWnY4TU5TZ205TWo1cUxoUDY?oc=5)
+
+---
+
 ### [3 major takeaways about heart health from 2026 - The Washington Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGxlMmdIdVhIdVNUQkpzZTZJbWtobGxDUUgxT0dGUkVDSkotZGtIM3ZWcmJiZTZFbG4xc1FDM0xhMUVHNmhZbEIyX3dfSm9oMTVfbWkzVFR6RkJKeTR3SDJTS21QOTQ1NlFyS09oMW5zLW9JNDFtTm5fNFFad1hmVXJnemN6RFE2NC03OGJIYWxWSU1zTFk1Ng?oc=5)
 
 2026-12-28
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGxlMmdIdVhIdVNUQkpzZTZJbWtobGxDUUgxT0dGUkVDSkotZGtIM3ZWcmJiZTZFbG4xc1FDM0xhMUVHNmhZbEIyX3dfSm9oMTVfbWkzVFR6RkJKeTR3SDJTS21QOTQ1NlFyS09oMW5zLW9JNDFtTm5fNFFad1hmVXJnemN6RFE2NC03OGJIYWxWSU1zTFk1Ng?oc=5)
+
+---
+
+### [New pacemaker device helps 17-year-old with rare heart condition - The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVY3a25XUU9NWC1IakU0UG95RkZaT1gxVTg4LU5aTkREbWVDRXdjT01wV2tDSDBaN0FJcEhBNEJxQkhFa3ROSVZPRjFxSzFQcXM4cm4xdUFNTzZwQ1lIQUJSSTRydW5ieV9rVjR6MFY3ZUNqS2s4bXg4Si1QcllGOF9za2p0UXcxNkY4UVZXaE9iakhxQmVIZ0M1SjV4ZGlQTy0tUTh3cw?oc=5)
+
+2026-12-28
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVY3a25XUU9NWC1IakU0UG95RkZaT1gxVTg4LU5aTkREbWVDRXdjT01wV2tDSDBaN0FJcEhBNEJxQkhFa3ROSVZPRjFxSzFQcXM4cm4xdUFNTzZwQ1lIQUJSSTRydW5ieV9rVjR6MFY3ZUNqS2s4bXg4Si1QcllGOF9za2p0UXcxNkY4UVZXaE9iakhxQmVIZ0M1SjV4ZGlQTy0tUTh3cw?oc=5)
+
+---
+
+### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
 
 ---
 
@@ -357,78 +429,6 @@ Source: [MassLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9X
 2026-12-19
 
 Source: [Coronado Eagle & Journal](https://news.google.com/rss/articles/CBMigAJBVV95cUxNZHVMWE9qRXlZUGFITERTb3EzbHg5VDZuZ25GMGFDaU0tWDFaQVh3TGF3M2dsNFFfODluNHJhX1RPNnhDOVNCa1NLekRTSG9YU0JGRHhmSlZXdUN3SVZfNUJhWEtaOGJqLUVWdVhpOHNBdl93MEtoYm9MY3MxZURlSlhieU10bmo1czhCdm9QMTBRMTJNWWFyczdlNkZkc1RjVVVrbGR2NkFSQnhFQnlCek1Nb04tLVhZN0pCUkVkcXhtNkVmM1pHa2JidkZ0LWFXRTVlN295VjMtenpsdDRTeVZNVzUwRl8yazMzbUVsY0U4NjBJR2VQZUFhQWtkVmt3?oc=5)
-
----
-
-### [Cut four foods out of your diet or risk 'silent killer' later in life - Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSkdWR1k0Mk1aTjlsRG5UeGttYkpONnlxT1NSR0w4Zzd6emI4empscTZENk8zS2FISXNZa2diMjF3TkZGN3NJZGlhNU4tSHZacmcyN0ZqTEJFcDVITEEtQ3Y1Rk1USW1ZX1Y5TktCekpwUnZ0d2dCSVZMLUVGcTF2a2loMVNQSlpXdFBtNXBFZjh5OXBk0gGaAUFVX3lxTE90dm5QeEVZNXlVYzZ2SkFvVGpQRFRZRy1mRDZOOHBjelVlcUNkcnlhaURBaEdCdWQtOTVwZjBGZTg2R0FWVHdYWWN4cGZ1MGZLOXBrcnRKaHMxR0pfTnZyWmRpYWpneHBUX0dqdWNrN2I3QlBFY0ZUU1plV0tlOVpPSHAycmpqVy1yVE0xMXpXSGU2MlE2SjUxVVE?oc=5)
-
-2026-12-19
-
-Source: [Daily Express](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSkdWR1k0Mk1aTjlsRG5UeGttYkpONnlxT1NSR0w4Zzd6emI4empscTZENk8zS2FISXNZa2diMjF3TkZGN3NJZGlhNU4tSHZacmcyN0ZqTEJFcDVITEEtQ3Y1Rk1USW1ZX1Y5TktCekpwUnZ0d2dCSVZMLUVGcTF2a2loMVNQSlpXdFBtNXBFZjh5OXBk0gGaAUFVX3lxTE90dm5QeEVZNXlVYzZ2SkFvVGpQRFRZRy1mRDZOOHBjelVlcUNkcnlhaURBaEdCdWQtOTVwZjBGZTg2R0FWVHdYWWN4cGZ1MGZLOXBrcnRKaHMxR0pfTnZyWmRpYWpneHBUX0dqdWNrN2I3QlBFY0ZUU1plV0tlOVpPSHAycmpqVy1yVE0xMXpXSGU2MlE2SjUxVVE?oc=5)
-
----
-
-### [The Common Heart Condition Cardiologists Say Raises Stroke Risk - Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDRhdktXSGx4c3gzbm94QWJzcEQ3V2lOTFEwa3ROUGhBLW5ERGFDOHNJcG1uQzBDaGFoZk9wZlloZTFGWXBUTDlQa25hV2tOd1hVMV9vVm1sWDc5bXJtd3lncFlocEszRXlyeThxR0hpZENUVldKay1zWUxEWUluZ1RuSDZHelpQQWZEc2xLR24?oc=5)
-
-2026-12-18
-
-Source: [Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDRhdktXSGx4c3gzbm94QWJzcEQ3V2lOTFEwa3ROUGhBLW5ERGFDOHNJcG1uQzBDaGFoZk9wZlloZTFGWXBUTDlQa25hV2tOd1hVMV9vVm1sWDc5bXJtd3lncFlocEszRXlyeThxR0hpZENUVldKay1zWUxEWUluZ1RuSDZHelpQQWZEc2xLR24?oc=5)
-
----
-
-### [GENinCode Shares Jump 14% as Heart Disease Risk Test Submitted to US FDA - Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
-
-2026-12-18
-
-Source: [Share Talk](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ0U5bWEwWVQ3RXNLQzBxT0ZrV3ZNNTNidUU2a0hxZTB4dkVrZ2ZGT3FLNVJ4SFB0LXA3V3BWMDRLaF9mQndCdUZXU1ljV3FGbkZFQ1VwaHkwY292Znh2d0JnTmw3NU9uazRBcHNoQXJuQ3Q3QTRNY1VMbVduMU5MQzdBX016cXZMNURtQWlSQnpJZ09RdGN1Q1J6SXhUeFRU?oc=5)
-
----
-
-### [GENinCode jumps 14% as heart disease risk test goes to FDA - Proactive financial news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmJrNkREOXNPakV0b0pBSkN3dldiT29rWnRKN1FucjRpdldRU3FGT2NWcjB5bnRnTl9jejRmTE5ZbkF1VEhkUEUtcHNjWmk3UFQwUll0NkkxLXhjVlVsRnJsZUluTkxzUTVwX1JTcFNiMVktNmx2N2JRd2ZlS0Q5aEp3SHB3VEtEWHUxVjJvLTVXZ0hKakEtaHdzallZSFBId013WTctTVlPUW13d0VJSnhxZ2VJUlg2d0F1NnlVNWE2LUVqSUhN?oc=5)
-
-2026-12-18
-
-Source: [Proactive financial news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUmJrNkREOXNPakV0b0pBSkN3dldiT29rWnRKN1FucjRpdldRU3FGT2NWcjB5bnRnTl9jejRmTE5ZbkF1VEhkUEUtcHNjWmk3UFQwUll0NkkxLXhjVlVsRnJsZUluTkxzUTVwX1JTcFNiMVktNmx2N2JRd2ZlS0Q5aEp3SHB3VEtEWHUxVjJvLTVXZ0hKakEtaHdzallZSFBId013WTctTVlPUW13d0VJSnhxZ2VJUlg2d0F1NnlVNWE2LUVqSUhN?oc=5)
-
----
-
-### [The heart condition that even healthy people are at risk of this Christmas - The Independent](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRW9leFdCNHFmMWZacUdkRk1Md2RrTlFjbFYxaVpLLXB5NldraTJ4MGZVZmo4Z2prV2p1ek82SWI0RHhONXEyQWdmdVoxM2g3cjh2WGgwLUFFR2dIRGQ1d3F3VkhVbXhjaTJBU0hnLWQtc3ZzZlZCN01Nb3AzdHFoZmxubWdQS2tkb25OcDFLX0JrdzNMSS05V3FoenFDaE8yblBjVkdremZPREpHYWFSeldDbGVoMDdDTXRPSVNHdVZRS3c5dXRfTV84Qk5HOGtm?oc=5)
-
-2026-12-18
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRW9leFdCNHFmMWZacUdkRk1Md2RrTlFjbFYxaVpLLXB5NldraTJ4MGZVZmo4Z2prV2p1ek82SWI0RHhONXEyQWdmdVoxM2g3cjh2WGgwLUFFR2dIRGQ1d3F3VkhVbXhjaTJBU0hnLWQtc3ZzZlZCN01Nb3AzdHFoZmxubWdQS2tkb25OcDFLX0JrdzNMSS05V3FoenFDaE8yblBjVkdremZPREpHYWFSeldDbGVoMDdDTXRPSVNHdVZRS3c5dXRfTV84Qk5HOGtm?oc=5)
-
----
-
-### [Heart Disease Facts - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiekFVX3lxTE9qUTAxbV9zOTBWbDQ1dUdMN3Npenp5WDA2eEZUZ2RMWWdMOGxZTThrZUVjQUNLUXpReTd3ZmFqbHBYZ2JDYXNxeTgtVzZubDl0bHc2QmV4ZldiNHZZeVAtTGR6bm1LY3dyR25NTDJpbnI0cS1zeDJHRHpn?oc=5)
-
-2026-12-18
-
-Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiekFVX3lxTE9qUTAxbV9zOTBWbDQ1dUdMN3Npenp5WDA2eEZUZ2RMWWdMOGxZTThrZUVjQUNLUXpReTd3ZmFqbHBYZ2JDYXNxeTgtVzZubDl0bHc2QmV4ZldiNHZZeVAtTGR6bm1LY3dyR25NTDJpbnI0cS1zeDJHRHpn?oc=5)
-
----
-
-### [Kaohsiung Medical University Team Develops AI Sublingual Vein Analysis Tool to Screen Coronary Heart Disease Risk in Seven to 20 Seconds｜Institute for Biotechnology and Medicine Industry│IBMI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
-
-2026-12-18
-
-Source: [全球醫療採購網](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFJFS2ZBRVowUEtGRENuZHhTZ0c1dTVUNFJ6SkFPUDhtUFlkQlAtMy0zZlB3bm11aFk0ZHJZY2dMM1RVQnNnSVZSU1Z0cW1sUzNiVnJrZmJlaXZ5UjA4b3RESXF1eFp5REZSSnFCcnFmUmhRRUtjakI1MTJYWG5zSVl0bXdYamNOdjVvYzV6aXFlaGdXOGFTN3U4T3FVcG1oNV9obUU0SXNHUlls?oc=5)
-
----
-
-### [New heart disease guidelines change how doctors calculate risk – and how you can lower it - The Conversation](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJyZ09DRElTa1dpNFhwLXl6SHIxMWVLR3VyNS1NVjR6TlYxOGVmY09namVLd0lhb3lZMGFuM1NOTkpEV0oyNzl2Z1BBamdYZlZPc1c0blhENDJfUkdqbW1ReWVadDZoVTJ1ZnVIXzZGaFc0QngyNHhwTS11MlhZcjJiSEltR2pCRlpRMjdJbnVNM212YW4xQkF2bHNTWXFzd015TXVNbWtXX0FGMG9BcWZzQWx6S0tfR0xzMHpKSQ?oc=5)
-
-2026-12-17
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJyZ09DRElTa1dpNFhwLXl6SHIxMWVLR3VyNS1NVjR6TlYxOGVmY09namVLd0lhb3lZMGFuM1NOTkpEV0oyNzl2Z1BBamdYZlZPc1c0blhENDJfUkdqbW1ReWVadDZoVTJ1ZnVIXzZGaFc0QngyNHhwTS11MlhZcjJiSEltR2pCRlpRMjdJbnVNM212YW4xQkF2bHNTWXFzd015TXVNbWtXX0FGMG9BcWZzQWx6S0tfR0xzMHpKSQ?oc=5)
-
----
-
-### [New heart disease guidelines change how doctors calculate risk – and how you can lower it - Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
-
-2026-12-17
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0FTSzEwZnJOYnZFbkpxYlI4aWc0UTZFNEZYWXRXa2RxVjRYUmRXNThvcFkybHpENUVXUUNYQVc2Q0FValhKdHF1Zl9Mb0duQWdCM1MzbGxDeVdIZklWbGpqcFp0YmhWLTRuZTZfcXZ0SmdxZE1YZkZob2ZXZUoxcV84U1VfYlBJMC1LY1M1Z25NVXhvTENiWFZCbUZSZ0NWaGlNWVhyRzlqd0hUakxuckZ6M2U?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # diabetes (diabetes mellitus) News
@@ -32,6 +32,30 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
+### [Do SGLT2 Inhibitors Lower the Risk of Ventricular Arrhythmias? - Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+2026-12-28
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXpQNEptSW44eEk0Ml9MRTZFZ2dsaHhDVVMxdVVCcHA1LWdoSkJZcUhBQzFhbW5aYk1PWThiWnoyVXFTMzBXU2UtVzBmdi1UcHVDVHhiOU8tWmg1bGc3SkhZYWNCNUIwS0RDYU9oZkN5Nmc3NWREVUMyY3lMRWYtSQ?oc=5)
+
+---
+
+### [Review Maps Exercise Evidence on Ferroptosis in Diabetic Heart Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+---
 
 ### [One common snack may slash diabetes risk, while another popular favorite falls short - New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdTNDd3pDem1MODBBUjg2TjNXVHdiRG9DNXY3cEFJblZkTmF5aTFUdEUxd2xIMDBFNnNTQ1hqLUs3c0NxSVBjOER3NkJsZmUyWDFFX0dpN2IxNjBBRDh6d3BGRUItS3FUTkNOUzFzNW45WlRWRkpnaTlVTjh5cmllVEhNQXFOVkNvNUdVN3pIb3J6Q1ZDZkx5WHFYU3BpNWMzTGcwVTZ6ck8wVWZILUs3UlF3?oc=5)
 
@@ -406,30 +430,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUx
 2026-12-13
 
 Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
-
----
-
-### [Walkathon held in Chennai to raise awareness on diabetic retinopathy - The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
-
-2026-12-13
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
-
----
-
-### [Metabolic disease - Diabetes, Glycogen Storage, Hypoglycemia](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
-2026-12-13
-
-Source: [Britannica](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVZNd3NhZmtEWXRPcjJFanRWVE5nR1lGUGJRTlN4MTRFblIydl9yMmhUdDYta2lIeE5VdXVsUGh4RlNyc0UtMEduUzdmVWhZcE9uS3BrYl9oRENwRGtRcVlodG9iamtQV1RiM2J5X1g5UnBTeVVCd1l2S3VHaVJPeWZ5YXp4MWd2RnNGNmVXNTBaVEk?oc=5)
-
----
-
-### [UT San Antonio faculty help shape international recommendations for diabetes-related nerve damage - UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
-
-2026-12-11
-
-Source: [UT Health San Antonio](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTlzUVdSa3JaRTBFOXIyTmZPNTNuVktQWFdoWTZZbUlQZVVISzVBa2VGcjEtdkMtUGhDTHNzU3pMNTlqcXJDcndta1BvTEp3eE0yYkUyV3NhYlVrc1VkaVNibmVhRUJhX2RrTDZRLVUwdElvSGxrN1IzalN0S2VoNDlsdXJDUE1kM0VfbkFRZEx6QTVfam1LS0ZjNV9YN2FhSV9lNmNUR2NTWFhIQ2Y0SzRHenNpSmg3SjhUTkgtbjE?oc=5)
 
 ---
 

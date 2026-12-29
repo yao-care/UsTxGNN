@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vandetanib. 10 predicted indications."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Vandetanib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Vandetanib?">
-<strong>Vandetanib</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Vandetanib</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Vandetanib with the latest h
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
+
+### [Top 5 Kidney Cancer Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE0xc1dUcF9JaV9fZVhQdl83alZUU3dyOHRnaHRxaktwc0NuX2ltRFNaVWZtdkJ3NkZmTGhXSjVoQWpjVEJ2SkpwVlNSSFdsVjFiOE1Wb3QwWXo3Ykw4bzJ6enlDdFhiN2FYZWR6cXRoN0dFcUtMLUE?oc=5) · [Cure Today](https://news.google.com/rss/articles/CBMic0FVX3lxTFBieWNXMGFqT28xYzlCbkZBYnFKSVRQRW84YlNwNl9nRnRncWszb19QR3RnZjRudHU2U25wakhTYnptdHhuNlVtVDhxZnlKdVdfc1NzODdsVExMSlBNTG5JcC1UVzN6TDhfU0xQMEkxaUhkMWc?oc=5)
+
+---
+
+### [2026 kidney cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzFJeGN5SE1YbFhGckViMUg3bWs3ZVJSSm1Zb2staVRaUWhUSGhTbVlRclFSYnhCT0tpT2ZOOE82UTdrNWlFWE4wSTFmVkRIWXBQRVI2OVNYblFkTHU1eVRKd21VZXlzU3JGUEE2S2VQb29PeVNGcTZfZzIxVzhOdTR2aGZ6UmUyMnNya0w4SExBZw?oc=5)
+
+---
 
 ### [Reflecting on the Importance of Federal Funding for Kidney Cancer Research – KidneyCAN](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IM1FTQl9qQ3lrMG1yRVREbDlETzM0M0hzNmpwT1pwV3hqNGp1X2ZCWHBGTHF1UW5nV0VvY0hEbnA5ZHBzdUpKNjNWUDVScEtMNUlkTk8xNHA1M3RkdzBqTHhsdDc4b2lBaDRV?oc=5)
 
@@ -81,6 +101,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “kidney cancer” → predicted indication “renal carcinoma” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDJ0bkNhZUNWWjBBajIySGk1bXJTalFXcFMtT1JFU1ZBQ2Q4RjVWYmdzLUUwak0xVGdiQnlvNG5UTXVOTVZ2NEh3cWRRMFhWRjExN3VwVS1STTBlXzE5UmVDLWw2dWE5RWZvaTdGMlhWazl3d21QOE9RQTB5VWFkdGVtUjIwV3dEY25URUZyX2lJWTdxbFhXRGtHeUVnb0tMYmxod1ZaT3psd3d3T2ZMTGZBVWd2eFpGeVBTcllCMXZWUQ?oc=5)
+
+---
+
+### [Andrea Necchi: Rethinking First-Line Treatment Strategies in Advanced ccRCC](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ccRCC</span>
+
+<span class="news-basis">Link: “ccRCC” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUUmhpNE5vcVNmeFBBWUJwbjJXbHZZYWwyQThRUGNoU3JXMFE4bTc4bVl3Q0FBZzVzVjk1bnF1WlpjWmlaODQ0dVFzaWZrNFJWMERvMHM0bEhNUjZOTWU0VGhaaWFIRzJwVHd0bmRB?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 32 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 36 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>36 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (32)
+## Related News (36)
+
+### [New AI tool spots heart inflammation years before it can cause heart attack - The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
+
+2026-12-29
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
+
+---
+
+### [Caring for your Heart in Winters: Recognizing Early Warning Signs of a Heart Attack and the Importance of Timely Action](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
+
+2026-12-27
+
+Source: [Cityairnews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T3ExRUhFTUQ2OEhoMG5kNUZUYTc3U1RwNWJzZDBlSjJ0UFdRd01iTVVoRGRhWjNLU0dhSUZGdVdRR1VUdHZMNUN2WHJvU2pDOUhEdTlmdXE4dERpN1B5M0JSOElsQUgzR2RpVm9wNmNIVndQQTJsNzdkUDdLNUpESUVJdjkxMm1nLXNzNjg2cVR1ZkIyOVRyU3k0eHVTMGg1T1BKOVZKdDZyLWltQVBhX09ITG1nSGg3ODZ0OFpJZkhGREpaWjBOamhpUEZoVXE4STBfU2tjcllSVGdoSXpoYnN5OVNRSGc?oc=5)
+
+---
 
 ### [Americans more likely to die of heart attacks on 3 key dates — especially around the holidays - New York Post](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdm9RS3hiYllPdHNLOG52VVc5azM3RU90akFrVWRSSVg5bUM1ZjFwRnlNU3JGbHBIbVBCeXduNmRRcU1DSmJTSzJOb0ZaR3BiQzZfeXFLUnlxaTJXcXFjN09fcjF6QXZQSnVYRjNCRHBVUUdZNXJ2LTJpdnZsZVFnODVJVFF5NDVyQkExaGVESXBRXzhlaUxHNVBJT3QyMUI2QUJZRk5IcmtCb2Z4VVBUNWt6eUtadFRLckx2Z1p5dWllOUZ4dU1HZw?oc=5)
 
@@ -56,11 +72,27 @@ Source: [TwistedSifter](https://news.google.com/rss/articles/CBMikAJBVV95cUxQWTJ
 
 ---
 
+### [83-year-old male with heart attack symptoms in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+---
+
 ### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
 
 2026-12-23
 
 Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
+
+---
+
+### [Doctors warn of ‘holiday heart’ threat from Christmas drinking](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGdEeWZCX0tQOVJZVEdkMlQwSlF6MDY3SzEtV201WTVCM1BvUkpWTmtESktKOVBnVU9wZkNnaEtudVdFUXUtTjJHZDU5RGRXd0J6NVZLa19lSER0XzlFRk1VMVJ3RWg1UGowaDlmZGdLcjI0TnRlMUt3QXA5NjRHOGZ0NA?oc=5)
+
+2026-12-23
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGdEeWZCX0tQOVJZVEdkMlQwSlF6MDY3SzEtV201WTVCM1BvUkpWTmtESktKOVBnVU9wZkNnaEtudVdFUXUtTjJHZDU5RGRXd0J6NVZLa19lSER0XzlFRk1VMVJ3RWg1UGowaDlmZGdLcjI0TnRlMUt3QXA5NjRHOGZ0NA?oc=5)
 
 ---
 

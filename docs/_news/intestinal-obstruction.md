@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 6 articles, 1 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 14 articles, 1 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (6)
+## Related News (14)
+
+### [Transport of elderly woman with possible bowel obstruction, Oconomowoc WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2UzOUxFbHB5X0ZsYVRTQm1uZUlWNEVXQlJKN1Eydm5wN21LV2FQM3ZlX2RaYnlab09fcmRPQkNINkM5X2FxYTlBYzdhbENCYWdneG9tX2tGV0NOVW92QkRUYkpDNkRsb0ZUNHJJcEd0WjFZUWdHOFQxR2paZ2ItelV0a1BaNTR3ODdWMkExOURWbHliUVBnN2R1TDc4VFZlWUtzOFVIbDRfVFNKUUJDbk9kWU5kdm1LdzNlMkJ0MVk0eFJNY0lDYTRn?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNb2UzOUxFbHB5X0ZsYVRTQm1uZUlWNEVXQlJKN1Eydm5wN21LV2FQM3ZlX2RaYnlab09fcmRPQkNINkM5X2FxYTlBYzdhbENCYWdneG9tX2tGV0NOVW92QkRUYkpDNkRsb0ZUNHJJcEd0WjFZUWdHOFQxR2paZ2ItelV0a1BaNTR3ODdWMkExOURWbHliUVBnN2R1TDc4VFZlWUtzOFVIbDRfVFNKUUJDbk9kWU5kdm1LdzNlMkJ0MVk0eFJNY0lDYTRn?oc=5)
+
+---
+
+### [Woman vomiting with possible bowel obstruction in Atlanta, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlyWE1uMTFiZlNHMnF4dVBnTG02VzlZblFLa19ETGVoS2dEbHpMbUdaeXV1V1pueHY4WTl4N1BsSDZqVVJqM1BUaF84bmVZZGJ5dHV2bjB6b3l0azZkbFJkQkNRRGtLcnNmc2NNa1pQTnljeXktYldyUk13eDVYR091Q0JVRVo1ZDh0NEtqeFBVZW8tUzNRZkRGTUE4UThTa0plV1RqWV9RaV9DcndSbVV2MHZmak5rT25kajlSVVVPSFYtMzZfbjhjVQ?oc=5)
+
+---
+
+### [78-year-old female with bowel obstruction symptoms, Oconomowoc WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaU1Vb0MwUktSZTQ2Mll2VDRYMnphTElodWEzaXNCTm5NUUMycTlrNjFpemZKSG8zczdQa0RpM0ZneWNhRlZKbWNGbFhZY1VmcDJ5NHZBNk9LZDctQkJveHR2V0YwU1B6V0I3dlRjSzJBOXlnTzMtQ1RUTXFxcld4X00zd0hlcUU0eWRXSTZXM0VRUlZHZGlBSlZ0QWJ6NlhxLXplZXhkQ3ZvQW9ObTJWa2t6d2dqVHJ0R3JsZ2VlUQ?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaU1Vb0MwUktSZTQ2Mll2VDRYMnphTElodWEzaXNCTm5NUUMycTlrNjFpemZKSG8zczdQa0RpM0ZneWNhRlZKbWNGbFhZY1VmcDJ5NHZBNk9LZDctQkJveHR2V0YwU1B6V0I3dlRjSzJBOXlnTzMtQ1RUTXFxcld4X00zd0hlcUU0eWRXSTZXM0VRUlZHZGlBSlZ0QWJ6NlhxLXplZXhkQ3ZvQW9ObTJWa2t6d2dqVHJ0R3JsZ2VlUQ?oc=5)
+
+---
+
+### [Patient with small bowel obstruction transferred to hospital, Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUU8zVEdsRUxQZFN3LTJ4QlBsNHBINl9UelYxeXBMMmRNU1Rma2k2a2dwbUpxcFk1cHJMTGJybWJSSzdfVV8wb0tuaXJMVm4tQ3FqY3VYOUJpWHF0cDVSc2Y4bXU3UHV1M3dNNEF1WkgwRDVxRnY1eVFqV0lieWpOb2JZd0g5clZFT3l1WVY4UVRIelcwVlNWR3c3Ull1RzFYeWw5ZG1yREVGdjlkR0o2eWpCNmZ2djQ1MTFTY3JUNXVrbXMyRFRvOGFKR2psSDg?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUU8zVEdsRUxQZFN3LTJ4QlBsNHBINl9UelYxeXBMMmRNU1Rma2k2a2dwbUpxcFk1cHJMTGJybWJSSzdfVV8wb0tuaXJMVm4tQ3FqY3VYOUJpWHF0cDVSc2Y4bXU3UHV1M3dNNEF1WkgwRDVxRnY1eVFqV0lieWpOb2JZd0g5clZFT3l1WVY4UVRIelcwVlNWR3c3Ull1RzFYeWw5ZG1yREVGdjlkR0o2eWpCNmZ2djQ1MTFTY3JUNXVrbXMyRFRvOGFKR2psSDg?oc=5)
+
+---
+
+### [Seventy-year-old woman treated for small bowel obstruction, Orem UT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTN3OEg3blFHR1NOSDdRWEhCeC1lSE5scGtBUXFZN2ZqLVFaVkM1SGxFNERLVUxadGwwYzZvM1kzOTE2SjNWY2QxOU9vYUtzMEdHdU43T21pTVQzTWhLbkxKMFR0bmcySXBwV3JlVXhOcjdSZWpscHUteU1uaVl3c2FmZ2ZPdlBXVDBjVFdPODZZbE5DVFJnR3RnY1ZlYzdGdDd4RnNGcUhDZ3VZWUEtZE00NFZlemlPejFweXNmdFVQdw?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTN3OEg3blFHR1NOSDdRWEhCeC1lSE5scGtBUXFZN2ZqLVFaVkM1SGxFNERLVUxadGwwYzZvM1kzOTE2SjNWY2QxOU9vYUtzMEdHdU43T21pTVQzTWhLbkxKMFR0bmcySXBwV3JlVXhOcjdSZWpscHUteU1uaVl3c2FmZ2ZPdlBXVDBjVFdPODZZbE5DVFJnR3RnY1ZlYzdGdDd4RnNGcUhDZ3VZWUEtZE00NFZlemlPejFweXNmdFVQdw?oc=5)
+
+---
+
+### [Woman with possible bowel obstruction and urinary retention, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVdvakc0Rjk4Zm9PXzNmZ3F2UG56VFVWeXBmLURCVUM2YnhVV0l3Wmxha1JxXzVTSVp1QmpVeG5ERHB6ZHBfYXpxZzA2R3NqRktzQmFSSnZySEk0YVBFQ20yV3ppLUp4UUlzbXZMclFKZlJUQUdvcHBGUmlKTVZURnB3M092WWJVaWxFVXJIeXIyODN2SVh0TmlmaE5ldWpiR1ZONHNZY21KQTloMXhOdGtiU29pQzBtZUN5UmQzcGozTHVocEpncjZpM1JzYkh6X3c?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVdvakc0Rjk4Zm9PXzNmZ3F2UG56VFVWeXBmLURCVUM2YnhVV0l3Wmxha1JxXzVTSVp1QmpVeG5ERHB6ZHBfYXpxZzA2R3NqRktzQmFSSnZySEk0YVBFQ20yV3ppLUp4UUlzbXZMclFKZlJUQUdvcHBGUmlKTVZURnB3M092WWJVaWxFVXJIeXIyODN2SVh0TmlmaE5ldWpiR1ZONHNZY21KQTloMXhOdGtiU29pQzBtZUN5UmQzcGozTHVocEpncjZpM1JzYkh6X3c?oc=5)
+
+---
+
+### [88-year-old transported for small bowel obstruction, Petoskey MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQalRiTXNkMHo4VDQ0RWNVbTg5N09GWm9LMzY5NGlpZi1zZUZLeEFxVjZPaTBTNTdnZDNwcWtBMEM0UURobTJLc0UyNUdIR2pwdlEyQ1Z4c0FmTXRJRF9jd3A0SnY1aTNSUkFRaWVoelJzVUtadkZISUl3OTQxU0t1cFBMdFRkYkF0MmduN0xjOElUVnA0N3pmMFNvNEd4emhJTlhJMi1MZm40S2lxUGc5d0NlRkRlVGY3dnZ1ZmVB?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQalRiTXNkMHo4VDQ0RWNVbTg5N09GWm9LMzY5NGlpZi1zZUZLeEFxVjZPaTBTNTdnZDNwcWtBMEM0UURobTJLc0UyNUdIR2pwdlEyQ1Z4c0FmTXRJRF9jd3A0SnY1aTNSUkFRaWVoelJzVUtadkZISUl3OTQxU0t1cFBMdFRkYkF0MmduN0xjOElUVnA0N3pmMFNvNEd4emhJTlhJMi1MZm40S2lxUGc5d0NlRkRlVGY3dnZ1ZmVB?oc=5)
+
+---
+
+### [Elderly man with possible bowel obstruction in Boonville, Boonville MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlPOHB5RV9Od094a3VBSERBdGZ4RHhFaXhBNW1Dd0J1TDMzQW9kS1JEdTU1R1BPY1hoSzZGLTQyTkRkZTZ4dmwzbVh5QTBpZXRDVjNqWllaWkdnWFBxdHo4R3dLWnpYdjZucTFiUFUyRTJBMnlTaWdEYWgwT3UxRnVqVm45eHFzWlVRR1MwNkE0Y2g0bmhDVllTckpiVUNPNm1KMG5laWgtbEE5bHl2Q1FvdEJWT1hJVzUyZWNJZC01RlhLZ1E?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlPOHB5RV9Od094a3VBSERBdGZ4RHhFaXhBNW1Dd0J1TDMzQW9kS1JEdTU1R1BPY1hoSzZGLTQyTkRkZTZ4dmwzbVh5QTBpZXRDVjNqWllaWkdnWFBxdHo4R3dLWnpYdjZucTFiUFUyRTJBMnlTaWdEYWgwT3UxRnVqVm45eHFzWlVRR1MwNkE0Y2g0bmhDVllTckpiVUNPNm1KMG5laWgtbEE5bHl2Q1FvdEJWT1hJVzUyZWNJZC01RlhLZ1E?oc=5)
+
+---
 
 ### [Gastroduodenal and Jejunal Trichobezoars Presenting With Intestinal Obstruction in a 13-Year-Old Girl](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ1h2SFpaYmFwS2RLSGc4a0kxWTF5bGJJSUhnZXVNT1gybC0zU2VjLWN0WkRaNHM5VnExbkNjYW41YWpjcnFkMmdiNjZaNGZYVHp3dHpmRk4ySldrLVpHdkRWZUVsRFA4QVBtRTV1YjJCM2Fua1Z5VkRneEt1ZmU1NVdKSGp4clFxM25MMnNrM2F5dWM5Q2VQaFJDbENMeWlqRFhSdGZaeTN2UjlwSEJyRVJORTVqa2RwS05QdVkzTmlVVFJQNHZtNE5qWVZrZ1NoQ01SX3hCUQ?oc=5)
 

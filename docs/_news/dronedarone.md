@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Dronedarone News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <li>stroke disorder</li>
 <li>ABri amyloidosis</li>
 <li>cerebrovascular disorder</li>
-<li>brain stem infarction</li>
+<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>sick sinus syndrome 2, autosomal dominant</li>
 <li>duodenal obstruction</li>
 <li>cerebral artery occlusion</li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 </div>
 
 ## Related News (50)
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
+### [Weight-loss drugs linked to rare health risk. What a new study reveals](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [Lehighvalleylive.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)
+
+---
 
 ### [Dr. Roach: Statin is recommended after stroke to help prevent future ones - The Detroit News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQQTNPc0VTZi1IOWdtRHhnX2ZtRUFKQndwUTNmUzY0b3ItM2d1ZWkxVTU2dDBkYWlMZmoyVWR4M2NReENIcWN0b3pVYjhPMmVRM2NQSW11VmwzUDc0ckM2cGkxdWpUMGxXblU0bGtrX05xaDhrVHJuZS02dkphZk56MUFvUkNDaUJVRml6OS10OE1nclRHYUk1SzRFRUU4blFCSHhyTWJVOENRTHJsd0pkSFllT2ZXRVdFbUJyRFNB?oc=5)
 
@@ -220,6 +240,16 @@ Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1ZCS3dVU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Marietta Daily Journal](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVE1PdHBWZmx0cWI5QWoyWFpQQXJvd3VDc19uWFVjamZHZlVFUFZlMHA3R2hpcHlycUhNbllyUWE2YjdJOUdhREtYVWdsckNFS1pXNjFwUVdGUDB4dEU5R194MnhnU25OVmdhSmNaeEFDdlJibURCdlRNRkRhRTBMY0g5M0pQQVRWM08wUkNIYkNZVGgyWml4SHh1ZlFVVnR2NTVjd25PNUw2c0RBancxXzFNaEZwQ19tSlYxOEpyY2oxeTlYNFE4UURHM3VrMnh6NU9sUks4aTNqdndfUnFHekswSklIdVp4N3l1b29nZGxjNmFMMTdMNWlzUHI2SGRZMF95ZzAtTmk?oc=5)
+
+---
+
+### [71-year-old woman having a stroke on Leffler Hill Rd, Flemington NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFhaOENwalY5SXZtS1ZjcUdQSGU3UkJFSks0cThhSDZuenF3cHVXU19Hamk3TC1IemIyd0djVER0ZVhYLVZNVmI1YWQtTF9rSE9rcUptQUZNSHlpUDZjZ1o1ZjdGV2d0VkE5NG14aXdrRnRwNVZ4MUZBZU54RU9BQS1WMDdSX184eUhaYmo5bVJkMS14MDJOX0s3QVl5TjYtVUlDNkF1bllVbFhRTjE0Q2NmTlJpMU5sMVFZN3liQjhDZw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cU
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVURLVDdDcVlsWkw2WWpMQml5bklZOHJOWktTbnYwZjQxMUQ2WmVicnNCanBSYlZDbHlCRFhrdWtHX2xuQXdmRTJnd3BGdXdLRDRLUkVWb2ZRQTRUYzhWeGRDc2Rrbk1FWUNZUjM3cmE4RHdEYXFzbS1PUmQ0WXhXZGk1YkxLald4QjNKM0RuOGRrYndY?oc=5)
-
----
-
-### [How to deal with depression after a heart attack or stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
-
----
-
-### [New stroke guidelines urge faster hospital response for intracerebral hemorrhage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4VFM4TEV5Z193TU5hWjJuR2tBd3lzM2xFblh6SjcxZmZHMWQ5T2JXWUYtSlRwX0ZUdjFVR191VTN3M0RfQ05GV0hRMldMZlI5WmVOdDZHaEpuUFBqVmp6ZXNJQXNVcXVEQk5lc1lGcFZvbFlCeVZLdmxKS0xMRktmUFAzeU4zak5lWXBvTnNpWmw0bkRnU1hSMmpfbTREUlVZS0pPdEtROWRwbk1XZGZIVG54cVZINjZhOVJMZUhsSmpjVE0w?oc=5)
-
----
-
-### [Stroke Preceded Fatal Hemorrhage in a Thrombosed Basilar Aneurysm](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkFRcUFHOFZHSnlodUh1b2s3UDE0NkJRX3Nra08wcmpqVXItOFgxQ0xnZTk2bHdObmpjM3dSU2ZSNGdVNEk4NUQzRnVta2NKYjliU081MUFQV3p1c3hJSVFNVWFTdlQ5UmdYY1g2cW9nNUV0MnVzQUtMeFBhcU94X1B1NXRLUWRtVnAtRHVTdzdLWmlk?oc=5)
 
 ---
 

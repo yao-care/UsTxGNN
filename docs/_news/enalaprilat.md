@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Enalaprilat. 1 predicted indications."
 permalink: /news/enalaprilat/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Enalaprilat News
@@ -34,6 +34,36 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 </div>
 
 ## Related News (50)
+
+### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
+
+---
+
+### [30-Year Study Challenges What We Thought About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lxUWVKb3Nmbm1qdHZfc1VlWHNUT05pMXdaaEtCWWNaT3RrMGJObVpadnV6Y3hPeXU0dllXcTlxUk9HeEdzU1pnQVBoRUVJbXlTVUllRTZQYWFianFaR2VKa2E3RWR5OWlDczRCVnd3ZERUQkhOUm1sUXU1d3U2emFOWW9xTk9rS0MtS2RMZVZmMU11Qi1WdUY2cm1kNWFHNmFsdWpJM0h0SGtJM2g1cm5sZk4?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lxUWVKb3Nmbm1qdHZfc1VlWHNUT05pMXdaaEtCWWNaT3RrMGJObVpadnV6Y3hPeXU0dllXcTlxUk9HeEdzU1pnQVBoRUVJbXlTVUllRTZQYWFianFaR2VKa2E3RWR5OWlDczRCVnd3ZERUQkhOUm1sUXU1d3U2emFOWW9xTk9rS0MtS2RMZVZmMU11Qi1WdUY2cm1kNWFHNmFsdWpJM0h0SGtJM2g1cm5sZk4?oc=5)
+
+---
+
+### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
 
 ### [Mubarak Hospital’s Heart Failure Unit wins 2026 Safety Star Award - Kuwait Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXZLUXVLNXFzV1JDT1JqTlJ1MXNhMkxtN3Q4Z1NFZTdMRUJGakFHUUxHczJsc1Q3ckhLTnQ5czhzRktzZUw3WUZqcGJjQU9JVlhTaVRrMG1XTS1rb2F3ZDZ1Vkl4Q2JhLUtteXE2OU15ZFo1UDlBUWxUalRvSUJXbHhPUnJ1aXUzV0l5TDBVYW5DVDBkQUVLMEdleF9SVGE4dTZ4cFlRbVF2YmdZcDVtUks0Zl8yZGtGcmFQSnBn0gHCAUFVX3lxTE9IU2FETXNLQjJ1cklxTXFnXzdPZ054X2RLZkQyTkFLb3NndUxidnN4YVdleDNrLWZPV1VJWHZKdTM1U2Nfc2g0aUNyZDhRcUU4RDNtU1VWdF9BSjM2blJtd1IxejA1OVVPdlhhTFlFQVBrQWprd2VEc29fZHNNZ0VLZ2dUQThITTJzYXZmZ0tCejBLVGhKM2VxTlZOckdCcnF4RnhzdkZhYzY3UGNiblo2RlFkNV9XM3VrbTR3T25OZ2VB?oc=5)
 
@@ -502,36 +532,6 @@ Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
-
----
-
-### [Scientists develop technology for monitoring heart failure at home using a smartphone](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVRwYURjVkNHcFRCQ0ZEOGZueDdSTWdTTHp6VGx6TEpRaWM4TktlSGhUOXZHLWItSUhIcnBxVWdaMGYxWFl1NHJKcXRFUEd5ZElzdnR4TnUwVFNSY1Ffb1Z6VUhVWGU2OFYyU2hMQkFDRkxRbHRXVkRhY2duVHk3YWVJVGRiNHczbmc2amhTR1BsN3kxM0tab1gzTXlXQW1FWEV5S0hMemJRLW82MDdQTGlUQ3ZHMEd6LUE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [BGNES](https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVRwYURjVkNHcFRCQ0ZEOGZueDdSTWdTTHp6VGx6TEpRaWM4TktlSGhUOXZHLWItSUhIcnBxVWdaMGYxWFl1NHJKcXRFUEd5ZElzdnR4TnUwVFNSY1Ffb1Z6VUhVWGU2OFYyU2hMQkFDRkxRbHRXVkRhY2duVHk3YWVJVGRiNHczbmc2amhTR1BsN3kxM0tab1gzTXlXQW1FWEV5S0hMemJRLW82MDdQTGlUQ3ZHMEd6LUE?oc=5)
-
----
-
-### [Eating more ultra-processed foods linked to higher heart failure risk, study finds - Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Tech Explorist](https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVNaeE5uaUVSd2k5RFlCM1UtNnIyQUtnVHI5cm9NN2llWC15a0w1VGl0ZTZUbkVkX1VSSHFXYWtxYVRRTEJkWjFZZHczQ3JCaVBHQ2hBQWdiUng5aDVXVy1fWnJHb1FSaW9QZ0d4b2NNWkFTSGJ5VWl2MWJPT1U3c1pxV3ZDeDd5SWR6RzAtMTNuc3ZSYVlVTWdNZV9ma1Uz?oc=5)
-
----
-
-### [New robotic heart can mimics one of the most common and least understood forms of heart failure - Live Science](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWE5ERWRiODJxd3E5NEJWcDVoVklxSzNwVnYtQmpqSWVQWDQzVVNxWlZqWlBlaWpsUFRHSmcwU0VCRGtLOUNlSDZ3TVAxZmdNWnNTaWlHd1JzRzlzQWZxclhFbjYyR1M5bXRPbWRYSVhJbXNJRjU4TFExM2NJSDhybjVqWGFHWkw5UkJjZHQwVTd5NHVtY2NkeWkxblVkcEJ4QjhwSWJfZFhmSkVIMmNfRXVHLURfTGQ1VmZvMlgtUVp1WVBFWXZudm5NN2xsWUl3aGx5SEFnRGRSN2U1TGJYZG5R?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Live Science](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWE5ERWRiODJxd3E5NEJWcDVoVklxSzNwVnYtQmpqSWVQWDQzVVNxWlZqWlBlaWpsUFRHSmcwU0VCRGtLOUNlSDZ3TVAxZmdNWnNTaWlHd1JzRzlzQWZxclhFbjYyR1M5bXRPbWRYSVhJbXNJRjU4TFExM2NJSDhybjVqWGFHWkw5UkJjZHQwVTd5NHVtY2NkeWkxblVkcEJ4QjhwSWJfZFhmSkVIMmNfRXVHLURfTGQ1VmZvMlgtUVp1WVBFWXZudm5NN2xsWUl3aGx5SEFnRGRSN2U1TGJYZG5R?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbWt6QTAtWkRXbi1lUHVDVE5fVll6NUFrbUNGV1pUaHFyVU5aWTZYMmtvUjVRZzVqcTZLMGZ0VWdfTF83LWJJb2x6S1RQU28teG4zaWtxVnp2elZDaERtbU9vT1JITXk3ZTZfYjZnbzFOMVUwbGlsZFZPZkFhOTFLZXNpNHhaZDNERDVlcUN3UTU1UQ?oc=5)
 
 ---
 

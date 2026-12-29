@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 48 articles, 2 related drugs."
+description: "Health news about heart failure. 50 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>48 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [30-Year Study Challenges What We Thought About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lxUWVKb3Nmbm1qdHZfc1VlWHNUT05pMXdaaEtCWWNaT3RrMGJObVpadnV6Y3hPeXU0dllXcTlxUk9HeEdzU1pnQVBoRUVJbXlTVUllRTZQYWFianFaR2VKa2E3RWR5OWlDczRCVnd3ZERUQkhOUm1sUXU1d3U2emFOWW9xTk9rS0MtS2RMZVZmMU11Qi1WdUY2cm1kNWFHNmFsdWpJM0h0SGtJM2g1cm5sZk4?oc=5)
+
+2026-12-29
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lxUWVKb3Nmbm1qdHZfc1VlWHNUT05pMXdaaEtCWWNaT3RrMGJObVpadnV6Y3hPeXU0dllXcTlxUk9HeEdzU1pnQVBoRUVJbXlTVUllRTZQYWFianFaR2VKa2E3RWR5OWlDczRCVnd3ZERUQkhOUm1sUXU1d3U2emFOWW9xTk9rS0MtS2RMZVZmMU11Qi1WdUY2cm1kNWFHNmFsdWpJM0h0SGtJM2g1cm5sZk4?oc=5)
+
+---
+
+### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
+
+---
 
 ### [Mubarak Hospital’s Heart Failure Unit wins 2026 Safety Star Award - Kuwait Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXZLUXVLNXFzV1JDT1JqTlJ1MXNhMkxtN3Q4Z1NFZTdMRUJGakFHUUxHczJsc1Q3ckhLTnQ5czhzRktzZUw3WUZqcGJjQU9JVlhTaVRrMG1XTS1rb2F3ZDZ1Vkl4Q2JhLUtteXE2OU15ZFo1UDlBUWxUalRvSUJXbHhPUnJ1aXUzV0l5TDBVYW5DVDBkQUVLMEdleF9SVGE4dTZ4cFlRbVF2YmdZcDVtUks0Zl8yZGtGcmFQSnBn0gHCAUFVX3lxTE9IU2FETXNLQjJ1cklxTXFnXzdPZ054X2RLZkQyTkFLb3NndUxidnN4YVdleDNrLWZPV1VJWHZKdTM1U2Nfc2g0aUNyZDhRcUU4RDNtU1VWdF9BSjM2blJtd1IxejA1OVVPdlhhTFlFQVBrQWprd2VEc29fZHNNZ0VLZ2dUQThITTJzYXZmZ0tCejBLVGhKM2VxTlZOckdCcnF4RnhzdkZhYzY3UGNiblo2RlFkNV9XM3VrbTR3T25OZ2VB?oc=5)
 

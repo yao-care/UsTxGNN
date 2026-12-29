@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [The subtle personality change that could be an early sign of Alzheimer’s - New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
+
+---
+
+### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [JAMA](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
+
+---
+
 ### [Eat Fruit With This 1 Nutrient to Help Prevent Dementia](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUmVtaDZmT3RERWNDa1NRNk5QQ2dVQnhjb1ZURVRsX1Fma2laYms0VkhIa3NxS0UwVC1YbU1NTUR0eVpwMjRoUVVHRHlCeW9TNWk0WjBWNHlHQmlGRTZyZmlKRzlQX1Z4TThNUURUajE2UktnTnJ3cUxBc2QyN2p4TTd0WGJ3eno0M282SnhGTUxKa2JvZURWUTAzSnk?oc=5)
 
 2026-12-28 <span class="news-indication-tag">dementia</span>
@@ -52,11 +72,21 @@ Source: [TODAY.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUmVtaDZ
 
 ---
 
+### [Elderly woman with dementia falls from wheelchair, Sandwich IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0FwSldwbXFGTjlLek8yekM0aEkta2c0ZXlnMGZPUFZuUUJjZmxNRjViTU5SQTQzbkp4NzQzNW1fNkdTb0prVnc2d3dfX25RdnFUa3hEZ1NjRTYzNl9od1NnOUJKWnFncnhTRHN4UnVkakUzUU5vUFN6SWRiLTJFeVRIaWdGeG9WcmhQU1dTa3JOZjk1QmhjWkMxZ25RdENvUWNZMDZkdURvaGFJY2s2T3ZyOTNEaUdJcEdDb2pfbw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0FwSldwbXFGTjlLek8yekM0aEkta2c0ZXlnMGZPUFZuUUJjZmxNRjViTU5SQTQzbkp4NzQzNW1fNkdTb0prVnc2d3dfX25RdnFUa3hEZ1NjRTYzNl9od1NnOUJKWnFncnhTRHN4UnVkakUzUU5vUFN6SWRiLTJFeVRIaWdGeG9WcmhQU1dTa3JOZjk1QmhjWkMxZ25RdENvUWNZMDZkdURvaGFJY2s2T3ZyOTNEaUdJcEdDb2pfbw?oc=5)
+
+---
+
 ### [Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk - Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5)
 
-2026-12-27 <span class="news-indication-tag">Alzheimer's</span>
+2026-12-27 <span class="news-indication-tag">dementia</span>
 
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2lfUm5YVW16Y1FkMzRVa0NCbVNaV0lNUDVJNW1IeUlQaFhIVHl6azdKeENoWVo3VklkTXpPRWFUV0Fja0xJZ1FsV3d1ZEg1S3REZ0kwdmNOaVlnMnBtbFlvSFIwR0RfdjRNWC0zaXRFcVg4dHFMRWVHckFJQ2MwaGxXdS1ET09UckpJNWphejhCMTM1aXpwZlpqV3ZBR21xS3IxODRzdWp2akp4OFc1Vk9CNy3SAboBQVVfeXFMUDlCTjdGOUVVSHZNVVg2VDgzd096M2dpSjNFZGlPSlVrZjNyYmpTTXhLdjhVS0NTUUx1LWh2YUt6VTJyb2FsSWVUNG1oUXNNNUt1dXNsbzF2LXFPbDlVZ0xkNmc1d0xjRHJzM3d3aFFBRHp5c2YteHFnSkFXWnhQU2N5TmQtRGhfeWx5amZ3MDZVLUtRZFl2ZTNMUGpRMlppMmgxYlVIT29CYkFBclpuY1F2YnJTaFNDRWRR?oc=5)
 
@@ -509,36 +539,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1B
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
-
----
-
-### [Dementia Was Underlying Cause in 5.1% of Lithuanian Decedents With Dementia](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
-
-2026-12-17 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0llaWkxS3V6cmZGOUdFUHNuejJRMTRieVpjbWVKdzgwdWRmMWhXWndiOGpzOXlQbzN5b0RPdnFhZG8xUEx3bk5NSWFjODFCekpFalZaMGQ2STJpMXRXWnRVaXlMaExTN015cDIxVG1DcWVjanhTRTV4UHZqbU1MZ2lpM3hwdnhVS01KT2RCZUxETFYxcjAyNTA4bGN4LUsy?oc=5)
-
----
-
-### [Early Alzheimer’s signs differ between men and women, new study finds - Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZMemQ0dl9nRl9TYmpCZGEzNUtDaTZ0SVBnWTIzSlgtcWlOdXFKTjhoenkzSWpabHRDZ1o0WFNnbl9KWkZ3UFotUjYtbkJ2REVQSV85eFBKLXBHUGQxUkNZSTRCVkVQbkl5M0tWNk1VVDhBTDVqR2JCSEYtUnBZUVZUYWJLeERvVmxMRXp6S0ZyaWE5WVBB0gGfAUFVX3lxTE55QjE4OFNLQm1RV18xN2tFN3dudVZUZktqRV9nQWdHWXkwRFhFV0tVU0dDWk9OQ2tzZWJ0OGVVMmQ2bzRaZTdYRkh6OEoySHBIV3N3SXpxeG5zZ3VYRTNINmNTVTJUT3R1aDgwaVg0VF9lSVR4dnZBbHNfY2Ixa0YtYzB5UWVYUldJaFBLUW1hbnRPTG1qOS1ITms2Z2x4MA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMimgFBVV95cUxORzRreUZMemQ0dl9nRl9TYmpCZGEzNUtDaTZ0SVBnWTIzSlgtcWlOdXFKTjhoenkzSWpabHRDZ1o0WFNnbl9KWkZ3UFotUjYtbkJ2REVQSV85eFBKLXBHUGQxUkNZSTRCVkVQbkl5M0tWNk1VVDhBTDVqR2JCSEYtUnBZUVZUYWJLeERvVmxMRXp6S0ZyaWE5WVBB0gGfAUFVX3lxTE55QjE4OFNLQm1RV18xN2tFN3dudVZUZktqRV9nQWdHWXkwRFhFV0tVU0dDWk9OQ2tzZWJ0OGVVMmQ2bzRaZTdYRkh6OEoySHBIV3N3SXpxeG5zZ3VYRTNINmNTVTJUT3R1aDgwaVg0VF9lSVR4dnZBbHNfY2Ixa0YtYzB5UWVYUldJaFBLUW1hbnRPTG1qOS1ITms2Z2x4MA?oc=5)
-
----
-
-### [Heart disease risk factors also promote cognitive decline in people with HIV](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart disease</span> <span class="news-indication-tag">cognitive decline</span>
-
-<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
-
-Source: [Aidsmap](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FTMG9YVFpXNHlFYkc5YTZpWnU4UzZWZlpLTm9ZeFFmUlFvRXUxMGJjZU5rQmUxQnZpNWV1RG5MOEJGa3BKeEt4Qy0wWEtPeFZKR2tJOFpNTXJwZTRmOUJBN1U0aEUxZ0xUQkpoMm84cE8wbTF3OGxVeVM0OWlfTThHVEVJYWVaSThtR0xXNXJLM2JfTnVmWnBScUlTbDlUcUdwYw?oc=5)
 
 ---
 

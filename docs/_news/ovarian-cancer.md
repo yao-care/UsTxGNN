@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 11 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 12 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
+
+2026-12-29
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
+
+---
 
 ### [UNCW Freshman Guard Jazlyn Bowman Opens Up About Stage 3 Ovarian Cancer Battle](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdDQVB3cW9PMERDdlBfVkdXSkhNbHQ0YzVsaFZ6SHR4a0txaUJSRUpUX21NZlVyWUVmY3h6UW5NTHpzQ1R1ZkNWZkhRby0taXkySVMydE5HOVAzR09HNk5vRF82X1NxSU42RTJGR1djTmlmZEM0LWYyMEJUbjdLbk9ZQzBCZzZqbHYxR1VWZy1VbEtwMElJTjNjeFdESDBiU19pdG9wQ3BLUW9tZFllUHNUQXVDRVNjbXVuNFJXOWpqU3h2U3MxRGJkdkRXUUJuUGNFSFBjVmcwdw?oc=5)
 

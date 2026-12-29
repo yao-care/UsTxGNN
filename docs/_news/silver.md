@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Silver. 1 predicted indications."
 permalink: /news/silver/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Silver News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Silver?">
-<strong>Silver</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Silver</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Silver with the latest healt
 <p><a href="{{ '/drugs/silver/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Dry Silver Pomfret Recall: Botulism Risk, Full Refund](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGxRbS1BY3JoNHB0bzljdURKRGhXMHJteWRHX2NINlIxQVBXWnlheTY1dGRaNkdXVmpEMkpzMTRSNjU1YkFoV2dIWFVtVEhsbmNVNGNoUGItT1ZsVC1jTU1GNm43NmhvX2ZrTjE0akhSakZ0VE8tbWNMdFQzNEZDaUdPSVVaYTR1Tm80?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Silver</span> <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “silver” → the news mentions this drug</span>
+
+Source: [openclassactions.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGxRbS1BY3JoNHB0bzljdURKRGhXMHJteWRHX2NINlIxQVBXWnlheTY1dGRaNkdXVmpEMkpzMTRSNjU1YkFoV2dIWFVtVEhsbmNVNGNoUGItT1ZsVC1jTU1GNm43NmhvX2ZrTjE0akhSakZ0VE8tbWNMdFQzNEZDaUdPSVVaYTR1Tm80?oc=5)
+
+---
 
 ### [Missing Silver Pots Of Chittoor Sreekrishna Swami Temple Under State Board A Matter Of Grave Concern:...](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX01OUzVxS3pZeHg3TURmMlliTEJLTVJBemEtWjVRUTM3aVRYclpRRUhNRG1xUlcwUTNyS2pUeEdRMXZxVkx3VFdRYmtnS2ZwVDYtS01GUFpKakZTdlR2X09ZbkFhUjl0U2dpZ3o2M0dhSXE0VUhjLU9OY1lySWU5NzVFbDB6TlhfREx5ak1VbDFLMTRlNFdVNGx2eGt6el9YRVNpTnNrY9IBrAFBVV95cUxPaTVKUmpyaElJWmdpRU9Wamx2VExQMExQQm91cFZDMDRPeVZ0cDdwRTBoeFlXTUpVTzQzMkF6d3NlTEdHZEZNYmJMbTRvd2Y0VWJMN3RfMFpPWmlrbHlMQkZfYXU0NWEyWjNOQ3hnaWF5dUhoOUFjLWZxdUE2VWNLbnN0YzU0Y0FVcDQ5MHNZSXlncHUtNXVfTXpMZEYzdU1yLWp6dm5CdFpseTNP?oc=5)
 

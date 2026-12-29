@@ -3,9 +3,9 @@ layout: default
 title: "echinococcosis (echinococcus granulosus infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about echinococcosis (echinococcus granulosus infectious disease). 3 articles, 4 related drugs."
+description: "Health news about echinococcosis (echinococcus granulosus infectious disease). 2 articles, 4 related drugs."
 permalink: /news/echinococcus-granulosus-infectious-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-29
 ---
 
 # echinococcosis (echinococcus granulosus infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about echinococcosis (echinococcus granulosus infectious disease)?">
-<strong>echinococcosis (echinococcus granulosus infectious disease)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>echinococcosis (echinococcus granulosus infectious disease)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “echinococcosis” and 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Probiotic Therapies Show Promise as Adjunctive Interventions for Hepatic Echinococcosis in Animals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5)
 
@@ -47,14 +47,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb
 2026-11-30
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5)
-
----
-
-### [Cystic Echinococcosis Prevalence Highlights Livestock Infection Risks](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPem5PQkZWeF9aV1VZOE1OSzhjNi05VUpqTm1EWXJxMEVDTHNoeGxhN3VSOWlLZUhCUzNrRi1lU0wtcUJkUTQzYkFpWUw5ZGpMdF9UYzZqd3VvdHp6dkF6Vl9wOWZzWVZSUHNad29mc1NONE9STnZIRnVnTVFWbU1OR3k3R1Y0dW9lcFJILWh4amk3ZmU5anhXS1FGdkZkSmctY2oza1hINFI3TFIzd1QzeGpoeGllUThCZWkzQXE5TDk2eEFzdWlBTFNZb1I5Ynhr?oc=5)
-
-2026-11-29
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPem5PQkZWeF9aV1VZOE1OSzhjNi05VUpqTm1EWXJxMEVDTHNoeGxhN3VSOWlLZUhCUzNrRi1lU0wtcUJkUTQzYkFpWUw5ZGpMdF9UYzZqd3VvdHp6dkF6Vl9wOWZzWVZSUHNad29mc1NONE9STnZIRnVnTVFWbU1OR3k3R1Y0dW9lcFJILWh4amk3ZmU5anhXS1FGdkZkSmctY2oza1hINFI3TFIzd1QzeGpoeGllUThCZWkzQXE5TDk2eEFzdWlBTFNZb1I5Ynhr?oc=5)
 
 ---
 

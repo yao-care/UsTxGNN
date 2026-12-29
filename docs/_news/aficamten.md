@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aficamten. 10 predicted indications."
 permalink: /news/aficamten/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Aficamten News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Aficamten?">
-<strong>Aficamten</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Aficamten</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Aficamten with the latest he
 <p><a href="{{ '/drugs/aficamten/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Avoiding Overtreatment: Darier Disease Mimicking Squamous Cell Carcinoma During Mohs Surgery](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
+
+<span class="news-basis">Link: “squamous cell carcinoma” → predicted indication “Squamous cell carcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
+
+---
 
 ### [Temporary Aficamten Interruption Shows No Distinct Rebound Effect](https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWRoT21FM0xxUHZzX09mZWdpeVZXOTV5YkZjTjctUGx2QTFjUWZkUTFlODQ2LV8xcHpDMUUybGNBREpnME9fNk9oQTFQRVRTeTQyczB3a3E4cE5TVEdSbkF3czJXTjVjQTFUX3U3RENybnhNVUtFNGh6T09BOThES3pXbGNDajVnaU1wTURoYkQtVjR2QWVMLTdvbG5LZVQzblYzTUY2M0UzcTFjYnc?oc=5)
 

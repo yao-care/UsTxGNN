@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Selenium. 1 predicted indications."
 permalink: /news/selenium/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Selenium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Selenium?">
-<strong>Selenium</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
+<strong>Selenium</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Selenium with the latest hea
 <p><a href="{{ '/drugs/selenium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [A common mineral may hold the key to shutting down gut inflammation - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5maEdKRDhKUERFX082MFR4Z2JFWURPUXFRWnpzODNEeTJkV3pDREMzLXNEa2d6eVNBYTFQd2p2OXpLN3lGLXFwYmhETGk4RGRCdUF6d0NneVpjcTUyd2RZcVR6bE9QZWYtZk5YcnRpMA?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Selenium</span>
+
+<span class="news-basis">Link: “selenium” → the news mentions this drug</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5maEdKRDhKUERFX082MFR4Z2JFWURPUXFRWnpzODNEeTJkV3pDREMzLXNEa2d6eVNBYTFQd2p2OXpLN3lGLXFwYmhETGk4RGRCdUF6d0NneVpjcTUyd2RZcVR6bE9QZWYtZk5YcnRpMA?oc=5)
+
+---
 
 ### [What is primary sclerosing cholangitis, the liver disease Russell Hoult had?](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzJvZE01NUtTeG5laFkxeTRKLS1ZT0lKU0FpRnZQV3ZteEY2dzVKUTNCUUF5cXZ2Q0ZDbXdUM3ZWbnZuSUsyXzN1ODBsOWxNcUg1S3ZJenVTXzk0OTdIb2pTbFNScjc1R1dST1NRMTVxQmtCMnNaMXdRU2FMNnJKLTdEbmw2Yi1ZWXNZVUdGUHZlZDNyWHBhQk9PWGNMX3JOeU9Ld2ZxWQ?oc=5)
 

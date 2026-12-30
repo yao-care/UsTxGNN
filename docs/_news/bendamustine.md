@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 
 ## Related News (50)
 
+### [Patients of high-performing endoscopists have lower colorectal cancer risk - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcndoZ0R0WXBDZUpSaWpZTTBOX3E4V3JqdW9ONlRVZnkzN21qQWFGYXF6SXprQm1aMkFyamt2ZzJrOXd1UlhoVGgwejZMQVJtcVlMY29JSG9NbVEybE5SOXpYbVA3bnRkcmM4dWczNjhDamFOeENfWl84anF2N3BIakZVREY3cVBZd0RLdjhWU1JUZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcndoZ0R0WXBDZUpSaWpZTTBOX3E4V3JqdW9ONlRVZnkzN21qQWFGYXF6SXprQm1aMkFyamt2ZzJrOXd1UlhoVGgwejZMQVJtcVlMY29JSG9NbVEybE5SOXpYbVA3bnRkcmM4dWczNjhDamFOeENfWl84anF2N3BIakZVREY3cVBZd0RLdjhWU1JUZw?oc=5)
+
+---
+
+### [Why Endoscopist ADR Drives 10-Year Colorectal Cancer Risk - OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxPREN2ZjVEMm1MQmlpcm9GT0lVSkVlbXVRNjExQmtrU3FFeFhXbVZubmRTSGZkY09HTmdWYXpkNTdORUF6U1hUU2tVODNtNXR2YlJXUDNpYVFKX3Z6UjFNSXFtQVM1SWlqOW93RzRBWHh1RXUtdTZfZURpVmh4OHllbFV3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxPREN2ZjVEMm1MQmlpcm9GT0lVSkVlbXVRNjExQmtrU3FFeFhXbVZubmRTSGZkY09HTmdWYXpkNTdORUF6U1hUU2tVODNtNXR2YlJXUDNpYVFKX3Z6UjFNSXFtQVM1SWlqOW93RzRBWHh1RXUtdTZfZURpVmh4OHllbFV3?oc=5)
+
+---
+
+### [A doctor's adenoma detection rate may matter: Patients of higher-detecting colonoscopists had about half the 10-year colorectal cancer risk after a negative exam - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">adenoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+---
+
 ### [Childhood Cancer Survivors’ Second Cancers Show Different Timelines](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVVPdXNTVUhxbUhiYjVWeTd4VW44Ti1IUm8tblVRVlpObkwzLWotTkIyOTI1cGdueWFWZ2VveFViaEd1TThpdzF0TkNNY0xodmJNRTk1cWRrVkF2Mjc0V2ZtcHpFazY3MUh6TVFwb3ZtSXdablQyY0U1Qjl1OG9vOThiWThTVnZkbjJIbU9kc2RoMlREZEE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -54,6 +84,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOW
 
 ---
 
+### [Higher endoscopist adenoma detection rate may be associated with lower colorectal cancer incidence across colonoscopy findings - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">adenoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+---
+
 ### [J&J Blood Cancer Drug Shows Strong Early Trial Results - Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -61,6 +101,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOW
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+---
+
+### [Three Trials Refine Colorectal Cancer Prevention and Recurrence Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Inquirer.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
-
----
-
-### [Integrated Planning Linked to Better Outcomes in CPA Tumor Surgery](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
-
----
-
-### [Oral Health Linked to Higher Risk of Pancreatic Cancer, Say Oncologists](https://news.google.com/rss/articles/CBMif0FVX3lxTE1oa2JGTkFwMXpvMTVsdWlZbFMyYzNBbk44ajhvSlJ5RlVJY2Z4TGwzc0plbUh4UjJPVFRPaG5tb1JiUG1WSUE3eEM0RlpWSnVFcGFhZzRnMnZWQUs1U1FPbjRmam9acThITEYxc3Y2b1g3R096cS1LbDlMNkdYQms?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE1oa2JGTkFwMXpvMTVsdWlZbFMyYzNBbk44ajhvSlJ5RlVJY2Z4TGwzc0plbUh4UjJPVFRPaG5tb1JiUG1WSUE3eEM0RlpWSnVFcGFhZzRnMnZWQUs1U1FPbjRmam9acThITEYxc3Y2b1g3R096cS1LbDlMNkdYQms?oc=5)
-
----
-
-### [2026 bladder cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
-
----
-
-### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
-
----
-
-### [Unwanted colon cancer tests are showing up on doorsteps. Who is profiting? - Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
@@ -241,16 +241,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQW
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
----
-
-### [Early Cardiac Surgery appears safe in patients of Infective Endocarditis complicated by Ischemic Stroke:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">ischemic stroke</span> <span class="news-indication-tag">endocarditis</span>
-
-<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
 
 ---
 

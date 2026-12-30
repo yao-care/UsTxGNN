@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 24 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 22 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (24)
+## Related News (22)
 
 ### [Popular flu drug linked to worse outcomes for certain severely ill patients, study finds - Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5)
 
@@ -205,22 +205,6 @@ Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.g
 2026-11-30
 
 Source: [NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElfTi1qUGZhYklPbUdiTVVZTTFEd2tGN0E3OGVmSVZUenFkS2lpbC02SmprTjdqX0sxSUxDSWRla1JVUzVGTTk2ekhtWFNLVW9ucjZLZTJydGwzWENUSnVhd2JCYUJCSnFaZjRrRnhYaVhQTmYxamFUTjJhdHMwM21MdTgxV00wR193?oc=5)
-
----
-
-### [Brown Health issues mask requirement at hospitals as flu activity rises](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDBabmtvNVB4OXNVNUx4SUZKMWF0NUtoZFZkLW9VTE5OdUp3UVBFUTg2djlFb1lJdVlZMmNvOVFFVTZMNkdPdEs1aTFNTWUxdTA4clpBMDVMVXFnSV8yZDhlOGhTOUhEd3BFN2xSYzJwN2tEcnJfWWxldFQxeXhzNVoxMUpyYklMRFZmYjB5RmxIOEw0MDFERERFR3lwcDVOVkHSAacBQVVfeXFMUEVDVjJWZzBFOHBka0wweDFkcE1aSWk3RTVSdHZ2Z0JFZUxnZXoxOUk3dTZIaEt2RDRIc2hkRFZhbk92SlN4UW1ZSFpoSTRFbG5GSF9zVVBPejJ4QzZEVmttVWtEOVlxeXoyWHQ2VGE3VDJTTndvSGp3bklYU0ZvR2FrZGR1SG1oeDhqeTAzeWpUU2FTLXJOcnJpb3ktWnp3d2VjX0FWa2c?oc=5)
-
-2026-11-30
-
-Source: [WPRI.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDBabmtvNVB4OXNVNUx4SUZKMWF0NUtoZFZkLW9VTE5OdUp3UVBFUTg2djlFb1lJdVlZMmNvOVFFVTZMNkdPdEs1aTFNTWUxdTA4clpBMDVMVXFnSV8yZDhlOGhTOUhEd3BFN2xSYzJwN2tEcnJfWWxldFQxeXhzNVoxMUpyYklMRFZmYjB5RmxIOEw0MDFERERFR3lwcDVOVkHSAacBQVVfeXFMUEVDVjJWZzBFOHBka0wweDFkcE1aSWk3RTVSdHZ2Z0JFZUxnZXoxOUk3dTZIaEt2RDRIc2hkRFZhbk92SlN4UW1ZSFpoSTRFbG5GSF9zVVBPejJ4QzZEVmttVWtEOVlxeXoyWHQ2VGE3VDJTTndvSGp3bklYU0ZvR2FrZGR1SG1oeDhqeTAzeWpUU2FTLXJOcnJpb3ktWnp3d2VjX0FWa2c?oc=5)
-
----
-
-### [Weekly US Influenza Surveillance Report: Key Updates for Week 46, ending November 21, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kN3dYOEJ5aDRnOFFzdFFWQWhBX1NTa2diaW13WHZaamZxdVE5cDNPV2hMbkZFV3VOdGhYZ2w0elE4NFp3ZWVEWWNIekNRY2FGZWhGQ09qS2RoeFUzNW50dTFXbmxNZUNKVGc?oc=5)
-
-2026-11-30
-
-Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kN3dYOEJ5aDRnOFFzdFFWQWhBX1NTa2diaW13WHZaamZxdVE5cDNPV2hMbkZFV3VOdGhYZ2w0elE4NFp3ZWVEWWNIekNRY2FGZWhGQ09qS2RoeFUzNW50dTFXbmxNZUNKVGc?oc=5)
 
 ---
 

@@ -101,6 +101,16 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 
 ---
 
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+---
+
 ### [Common medications could quietly trigger a stroke-causing heart condition, experts warn - Yahoo Health](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1pJTUNzLWV4SDNDWkpJRGJNdnNJNXd3OGdIdGhWTVJaNG5UQmZ1ZEJ3SEduLVBZTVBCSFhhLUlNVTJkbTE1T2x1N3JYbTZDSDVkRHpfdjhhR2V6V2RLeEVGbklmYlhhODdTaG5VTTRQTU9xYUw5VkExbm9idEg5WkxwLVJYcGYxN1c5NTkyNVM0dWE2QXpPbVA5dU9LT3paUjJrTHdzSE9BUHlBMGVnVDRNV3dWV0NSWDVIZlBtc0VwODdSUHNGVlhCRF9zeFZf?oc=5)
 
 2026-12-27 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">depression</span>
@@ -128,16 +138,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbm
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
-
----
-
-### [Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
-
-2026-12-26 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)
 
 ---
 

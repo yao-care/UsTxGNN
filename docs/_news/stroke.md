@@ -32,6 +32,22 @@ This page brings together the latest health news about “stroke” and lists th
 
 ## Related News (50)
 
+### [Worried about GLP-1 blindness? People with little-known eye trait are 4,600% more likely to develop the condition - New York Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5)
+
+2026-12-30
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5)
+
+---
+
+### [Popular sugar substitute linked to brain cell damage and increased stroke risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+2026-12-29
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2ZYMlQyU3hoYjJQdTNsUE9HWUhaU09RTS1LNEh3ZHNGOVBkVC1NNTJvcENtSDE5ZTZOMXJ4YkJrX2ZpbEJrWUpHcUJZM2dYMC1KT1ZjblRSM0JQSlRNS1JtWFFmd290Q2FDTlYzVQ?oc=5)
+
+---
+
 ### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 
 2026-12-29
@@ -413,22 +429,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 2026-12-18
 
 Source: [Radiology Business](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUGpTc2lPaEVCVGJBYV9vRXFYTmtmU1JlYVVWLW8xTWNUeV9mYmoydXk2ZmJFWlVTYnAyanZUYmdkcDdfR1diVmQ3azYwdlhWT29YUUE2dVV0ZmFWNEZocGVtZkFBQmJyOFNDNFdVWC1VU28xRDNUNEZpTU5zQ0NlS0JTZzdybE9Qc2Z1cTJrcnQzaFlnM21qZjB4OEZ2eXpyMHF5dDFXdHJad3pfRGxFSWt6cV9tazMzSk4xV0xYd1NrRktpdEVjU3hPNXJXdC1LSTVLNnFjS0tfdjR6dFl0Mm1mTDJ0bHJfeWxNREJ3?oc=5)
-
----
-
-### [Asundexian Approved for Secondary Stroke Risk Reduction - Pharmacy Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVURLVDdDcVlsWkw2WWpMQml5bklZOHJOWktTbnYwZjQxMUQ2WmVicnNCanBSYlZDbHlCRFhrdWtHX2xuQXdmRTJnd3BGdXdLRDRLUkVWb2ZRQTRUYzhWeGRDc2Rrbk1FWUNZUjM3cmE4RHdEYXFzbS1PUmQ0WXhXZGk1YkxLald4QjNKM0RuOGRrYndY?oc=5)
-
-2026-12-17
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxOVURLVDdDcVlsWkw2WWpMQml5bklZOHJOWktTbnYwZjQxMUQ2WmVicnNCanBSYlZDbHlCRFhrdWtHX2xuQXdmRTJnd3BGdXdLRDRLUkVWb2ZRQTRUYzhWeGRDc2Rrbk1FWUNZUjM3cmE4RHdEYXFzbS1PUmQ0WXhXZGk1YkxLald4QjNKM0RuOGRrYndY?oc=5)
-
----
-
-### [How to deal with depression after a heart attack or stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
-
-2026-12-17
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
 
 ---
 

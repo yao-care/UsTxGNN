@@ -3,9 +3,9 @@ layout: default
 title: "ectopic pregnancy (tubal pregnancy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ectopic pregnancy (tubal pregnancy). 6 articles, 1 related drugs."
+description: "Health news about ectopic pregnancy (tubal pregnancy). 5 articles, 1 related drugs."
 permalink: /news/tubal-pregnancy/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-30
 ---
 
 # ectopic pregnancy (tubal pregnancy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about ectopic pregnancy (tubal pregnancy)?">
-<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “ectopic pregnancy” a
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
 
@@ -69,14 +69,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtEUX
 2026-12-01
 
 Source: [Wisconsin Examiner](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1BueWNNa2lRQVNjcGtWWVQ1TzFMXzJjMXRXN3R0UVEyZENsSXdGb25rZF9mOFc1eTM5TGR1bU5PeVB5NWE1UUNTWmdsN3RiSVlUdV96d0dJQndseklhRG1GVUVNY3hTODZkUVJGa3A1YlJGZG1veXB1TnhJNE9DQzl2Uk1qUkM1bzkzdE4xX3h4bkdfTl9fYzgyVk9TZmlBUW1fNndLdlJNOHVMTGJ3SEVpem1WRk9GTEw1Wnlvb2RHUlVFQmszb0M1SjhpUC12anlIMjFYd192QQ?oc=5)
-
----
-
-### [Keralam: Woman survives cardiac arrest, massive bleeding from ectopic pregnancy after timely surgery](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1doOExtbnl2MlA5cWtLdmU2cGNoRnNhQml4TzdPMEpuR2NqcVFyRVpvbUV3TDdpUG9ZQlBKY2h5ZjN1QUVYR08zMlZBcmh2Sm10Q0VjMTRhR0o1bF9GVDZOSkR4aUNlUWdGUm12WEZfMW04UFhUMG5vWXo2U0doall0cjZvQjg0b2RFN0c4UC1VeHI0aFdqdU1SS2ppOUdsaGJzZ2l4UjZINHVOR0ZRNzllNnA5TjVzSTBzMU9HVTk2WWlycXBUT0F3U3JfUdIB0wFBVV95cUxNdWowNXRQNk9TSGxvcE01dGR5eDg1dEMzVmNKNWxVWEZ6VElaNllJZlA0Y0oxZndVSHBBSWlITVFxLUNDcHYzOUFuelk3MVRJWG1wZTdxX0FwSC0zUWxkb21Lc1dYUThxTHpOcXU5ZmxMRDJPQkxtRXIwaWpHSUF0ZjBoZTJKSDJtWlIyNnRNRHRmWFZ0OU1fY1RGTWRoV1dVd1o0SUdmU3cxUXFYU0RrZWhFMUhxYUttVkgxWkNwMnZHdHNrb0ZEaWNaWHFqYzcwa0FF?oc=5)
-
-2026-11-30
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1doOExtbnl2MlA5cWtLdmU2cGNoRnNhQml4TzdPMEpuR2NqcVFyRVpvbUV3TDdpUG9ZQlBKY2h5ZjN1QUVYR08zMlZBcmh2Sm10Q0VjMTRhR0o1bF9GVDZOSkR4aUNlUWdGUm12WEZfMW04UFhUMG5vWXo2U0doall0cjZvQjg0b2RFN0c4UC1VeHI0aFdqdU1SS2ppOUdsaGJzZ2l4UjZINHVOR0ZRNzllNnA5TjVzSTBzMU9HVTk2WWlycXBUT0F3U3JfUdIB0wFBVV95cUxNdWowNXRQNk9TSGxvcE01dGR5eDg1dEMzVmNKNWxVWEZ6VElaNllJZlA0Y0oxZndVSHBBSWlITVFxLUNDcHYzOUFuelk3MVRJWG1wZTdxX0FwSC0zUWxkb21Lc1dYUThxTHpOcXU5ZmxMRDJPQkxtRXIwaWpHSUF0ZjBoZTJKSDJtWlIyNnRNRHRmWFZ0OU1fY1RGTWRoV1dVd1o0SUdmU3cxUXFYU0RrZWhFMUhxYUttVkgxWkNwMnZHdHNrb0ZEaWNaWHFqYzcwa0FF?oc=5)
 
 ---
 

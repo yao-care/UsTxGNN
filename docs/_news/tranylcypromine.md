@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tranylcypromine?">
-<strong>Tranylcypromine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
+<strong>Tranylcypromine</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Tranylcypromine with the lat
 <p><a href="{{ '/drugs/tranylcypromine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+---
 
 ### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
 

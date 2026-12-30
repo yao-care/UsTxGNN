@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Alzheimer's (alzheimer disease) News"
+title: "dementia (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-30
 ---
 
-# Alzheimer's (alzheimer disease) News
+# dementia (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
-<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
+<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Alzheimer's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </div>
 
 ## Related News (50)
+
+### [New dementia study shows women’s resilience to brain aging could be delaying diagnosis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
+
+2026-12-30
+
+Source: [CNN](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
+
+---
+
+### [The Little-Known Nutrient Linked To Slower Ageing And Lower Dementia Risk - HuffPost UK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXpBZjc1OU0wa3ZCOFptaks5YWJ6Nmh0N0hpUVRHZmhNY0pndTk4NWsyX3M5OUNpUzc3NmdzQi04OWQ3VTJIVFc2cnNjZExoTXpvd3ZEdWw2X0RLdjJwQWlaSE5vLUwyamcxVjVjUzF2eEdpRFVwS3VFNnVvckFFYmxBT0NuNUR0dmd6a3ctQ09SV05WcTc0ZGdteHo0Z2c?oc=5)
+
+2026-12-30
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXpBZjc1OU0wa3ZCOFptaks5YWJ6Nmh0N0hpUVRHZmhNY0pndTk4NWsyX3M5OUNpUzc3NmdzQi04OWQ3VTJIVFc2cnNjZExoTXpvd3ZEdWw2X0RLdjJwQWlaSE5vLUwyamcxVjVjUzF2eEdpRFVwS3VFNnVvckFFYmxBT0NuNUR0dmd6a3ctQ09SV05WcTc0ZGdteHo0Z2c?oc=5)
+
+---
 
 ### [Six early signs of Alzheimer's that can be noticed during family gatherings - Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUc0VnJhUHhISW1hekowUTJPWnNoWTRIWnUxQ3ZHZnctWV9FdE85cUwzNnNsR3FET0xtOEprTGZpZGR0Uk52ZUFLWGQ1TWtWUE1iTjFNWkdJajFpOXB1TFFsTGx1ZnVHN2ZjV0ZhN3o0cmFMWDZ2LTlQc3M0eWw5U0E5MEY1OVRPajNycGxWendGRktHZ0Zid1JadzZkcmRWeDlSOTZlUk9JdTFScjlFZg?oc=5)
 
@@ -45,6 +61,14 @@ Source: [Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU
 2026-12-29
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
+
+---
+
+### [Scientists restored activity in dead human brains. Now they're using them to test Alzheimer's drugs - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZoQUlBSWVqREllUC16ckpQSFFhcVRPbFk3WlVwYXlMcUtMTm96WVh0ZUF1VWNMdG9VaDlsb3JCNF9lZjJ6V2dINEVNb3dyWlNqVEdCNXNYUVhqZnZCQ3IyLTFKM1hJLXUtMm5pbHMwSFhFVGlKM3VJb212Qjd3cmxDMHJIbFZNSldjVGw2Um01Q1gyY2JoYzVGM0t6anozTGc?oc=5)
+
+2026-12-29
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZoQUlBSWVqREllUC16ckpQSFFhcVRPbFk3WlVwYXlMcUtMTm96WVh0ZUF1VWNMdG9VaDlsb3JCNF9lZjJ6V2dINEVNb3dyWlNqVEdCNXNYUVhqZnZCQ3IyLTFKM1hJLXUtMm5pbHMwSFhFVGlKM3VJb212Qjd3cmxDMHJIbFZNSldjVGw2Um01Q1gyY2JoYzVGM0t6anozTGc?oc=5)
 
 ---
 
@@ -405,30 +429,6 @@ Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF
 2026-12-18
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
-
----
-
-### [AI could spot early signs of Alzheimer’s in under a minute - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
-
-2026-12-18
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
-
----
-
-### [Newly designed Alzheimer's drug restores memory and learning in mice](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5)
-
-2026-12-18
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1BWmo3ZTFnc0JvbnprakQxY1Z4VDFlWWhGamNBT0RpLWdSa2ZCSHlCYzRPXzhLV09uM21ILWlRN2FIbEJkZ0Z3emVEZGx2SFZWbWZ5aV9RREtNcmtqY1F6VVNqeGdycDdmU2JrSjZyVFQtNjNPNzd5bmVkUE1aU2tzVkI5X1hPVHViRHJHT181anRTWHgzckF2eDdadW85Sk5rN01TM3BJemNKd1JpcXJWekJNdw?oc=5)
-
----
-
-### [Early Alzheimer’s warning signs may differ between men and women: study - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
-
-2026-12-17
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnRLY1pUYjhjSTczZ0NraGNlRFlHcFU2Si05TFJaMWtEV1pudm1MTU5BLVhvdzl3RFlWVHlYMk9fTGJJQnVxMVZadmFaWlM3N3lhbVdMclI0LU85MlFlUkh6QTZTdTZNRWZFRnZsNWR2TUNYOE4yY2Q1TnpseUlsem42aENLZV9kaEJ4WWNOVGE3LUJuNVphQWhWYzNCSE03RlJoazRrbUt5NG8?oc=5)
 
 ---
 

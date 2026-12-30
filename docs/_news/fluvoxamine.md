@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <li>schizotypal personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
-<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 panic disorder</span></li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
@@ -90,6 +90,16 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBz
 <span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0Z5TUdET29QbDVpOGN3RTZmVXNNT3FDbVBXdTJZakF6eUlSSHl0Sm12UlJiS3J4cnBCLUNJQV9pOW5BQnk0dVoxZ3RVQUV0S0EwdUtlamhoS0FZcy10aks5eFF6STZRNUlGYUYwREtzMG1nTVpJWW5IeGhkcDJBbld4RQ?oc=5)
+
+---
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/r
 <span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDE1aXBzUUpUZkhhNTRfcWRSRG0zWlQ1SkR0LVZ4Qi10eV9LSWozUXZ3OVJ5d0ZZRVJwUHhwVkRDUTExX1FDWXdfNWtNNENKQTNGQUxranltOUVvYUEzUkRBelZtYnI2eXZQTGpqQVVPVWdjUnRXcE5Oc2ZNajR4ejA3RmVsWFd5VTk2NzFSdVM3a1I5ZTUwOXFWcGw?oc=5)
-
----
-
-### [Magnesium for Sleep? It May Just Produce 'Expensive Urine'](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Newser](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
 
 ---
 

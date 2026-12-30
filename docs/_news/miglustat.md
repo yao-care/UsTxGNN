@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [CESD La Djiri](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUmd3bGFyMzNFcG1pckJFbGI0VURsYWhuUUl1TDQ0QXlDOU9WUjBmZXRZX3pvSmVKU3VrN2d0WTlsZ3VJYUV6eVVldllDQ0oydjk4WEtPa0drQ2NwNFlvbl9GclZsTnJzMWNQV0tya3VqOEZB?oc=5)
 
@@ -101,16 +101,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZUpNU
 <span class="news-basis">Link: “krabbe disease” → predicted indication “Krabbe disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGJHMHd5ZWUzVDVheGlhZnBpLUplQ1AzYTd1VENSVTNsSFhBWDJoaHA5bERFdlFzWVhXZ3dhOVp5SC1pNHY5SjhQYlc4OWtkSzdoekgzMXJPdG53a1ktOFEzclZaMS1yYmJWU2ZyUmNteldhdkZKdFJQR3pfdW5oVjM5Zm96SjFTWHItTXVoeF9kUktsenc?oc=5)
-
----
-
-### [X-linked Ichthyosis: Cutaneous Manifestations and Diagnostic Considerations](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFpNUHpMaDZ2bFpMT3ZUc0lWODk2RGZpemFkWkxPOU5iYjQyTlJXWU5nUUMxSHFuM1NyRVN3aXdaZVNYWXlWczJMdWczOUdsQzJNWUxoRko4ZEFWUnZoU2RQMmVYM2J3RElNdWJyLVBMMlpkMFFZTWpBYk5iWDRHQUtjVnVUSnAxVUZWY2lLTWJDUC1vb0l5QUNVNnN6ZEZlZnpQQWpuQmlvOHUtUEZhdnJENA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">X-linked ichthyosis</span>
-
-<span class="news-basis">Link: “X-linked ichthyosis” → predicted indication “recessive X-linked ichthyosis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFpNUHpMaDZ2bFpMT3ZUc0lWODk2RGZpemFkWkxPOU5iYjQyTlJXWU5nUUMxSHFuM1NyRVN3aXdaZVNYWXlWczJMdWczOUdsQzJNWUxoRko4ZEFWUnZoU2RQMmVYM2J3RElNdWJyLVBMMlpkMFFZTWpBYk5iWDRHQUtjVnVUSnAxVUZWY2lLTWJDUC1vb0l5QUNVNnN6ZEZlZnpQQWpuQmlvOHUtUEZhdnJENA?oc=5)
 
 ---
 

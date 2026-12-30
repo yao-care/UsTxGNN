@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 
 ## Related News (50)
 
+### [Juventas CAR T-Cell Leukemia Therapy Garners Approval in Saudi Arabia](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5)
+
+2026-12-30 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5)
+
+---
+
+### [Patients of high-performing endoscopists have lower colorectal cancer risk - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcndoZ0R0WXBDZUpSaWpZTTBOX3E4V3JqdW9ONlRVZnkzN21qQWFGYXF6SXprQm1aMkFyamt2ZzJrOXd1UlhoVGgwejZMQVJtcVlMY29JSG9NbVEybE5SOXpYbVA3bnRkcmM4dWczNjhDamFOeENfWl84anF2N3BIakZVREY3cVBZd0RLdjhWU1JUZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcndoZ0R0WXBDZUpSaWpZTTBOX3E4V3JqdW9ONlRVZnkzN21qQWFGYXF6SXprQm1aMkFyamt2ZzJrOXd1UlhoVGgwejZMQVJtcVlMY29JSG9NbVEybE5SOXpYbVA3bnRkcmM4dWczNjhDamFOeENfWl84anF2N3BIakZVREY3cVBZd0RLdjhWU1JUZw?oc=5)
+
+---
+
+### [Why Endoscopist ADR Drives 10-Year Colorectal Cancer Risk - OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxPREN2ZjVEMm1MQmlpcm9GT0lVSkVlbXVRNjExQmtrU3FFeFhXbVZubmRTSGZkY09HTmdWYXpkNTdORUF6U1hUU2tVODNtNXR2YlJXUDNpYVFKX3Z6UjFNSXFtQVM1SWlqOW93RzRBWHh1RXUtdTZfZURpVmh4OHllbFV3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxPREN2ZjVEMm1MQmlpcm9GT0lVSkVlbXVRNjExQmtrU3FFeFhXbVZubmRTSGZkY09HTmdWYXpkNTdORUF6U1hUU2tVODNtNXR2YlJXUDNpYVFKX3Z6UjFNSXFtQVM1SWlqOW93RzRBWHh1RXUtdTZfZURpVmh4OHllbFV3?oc=5)
+
+---
+
+### [A doctor's adenoma detection rate may matter: Patients of higher-detecting colonoscopists had about half the 10-year colorectal cancer risk after a negative exam - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">adenoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+---
+
 ### [Childhood Cancer Survivors’ Second Cancers Show Different Timelines](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVVPdXNTVUhxbUhiYjVWeTd4VW44Ti1IUm8tblVRVlpObkwzLWotTkIyOTI1cGdueWFWZ2VveFViaEd1TThpdzF0TkNNY0xodmJNRTk1cWRrVkF2Mjc0V2ZtcHpFazY3MUh6TVFwb3ZtSXdablQyY0U1Qjl1OG9vOThiWThTVnZkbjJIbU9kc2RoMlREZEE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -50,6 +90,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVVPdXNTVUhxbUhiYjVWeTd4VW44Ti1IUm8tblVRVlpObkwzLWotTkIyOTI1cGdueWFWZ2VveFViaEd1TThpdzF0TkNNY0xodmJNRTk1cWRrVkF2Mjc0V2ZtcHpFazY3MUh6TVFwb3ZtSXdablQyY0U1Qjl1OG9vOThiWThTVnZkbjJIbU9kc2RoMlREZEE?oc=5)
+
+---
+
+### [Higher endoscopist adenoma detection rate may be associated with lower colorectal cancer incidence across colonoscopy findings - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">adenoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
 
 ---
 
@@ -100,6 +150,16 @@ Source: [Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cU
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [GiveSendGo](https://news.google.com/rss/articles/CBMidkFVX3lxTE5YQWtIMnp3SGlmclNSWkpyU2gwS2RwSTlzeTM5VnVRQ2ZfTDdqZm1FVmhDOW9KbDlxZEZvaWlUTkFvVmtLRms5T0RXOWU0RUhIWVU5SEF5azVIWm1nWTFVTTR0V254bGJkemZMdzgyc210X0wzSEE?oc=5)
+
+---
+
+### [Three Trials Refine Colorectal Cancer Prevention and Recurrence Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
 
 ---
 
@@ -403,6 +463,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RT
 
 ---
 
+### [Childhood Leukemia in Mexico: How Healthcare Access Shapes Survival](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [TecScience](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
+
+---
+
 ### [German Study Finds Uneven Follow-Up After Childhood Cancer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ08zbzV5LURtNHp5aDJxenBBcE9KVnpQMEh3MGN4WlFkVHZ4eFhJelNWY25qN3BfMmZNVXBvZExCd01mQk9yTVBPTElsVHg0MDF0ckY5SzdIUm5RdlgtOXZYQlNZU1pVYjJuT3U2MVpIMGFEMnpsdVkyUHh3Z0N6cnhtY21keGgxRlRB?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cancer</span>
@@ -470,76 +540,6 @@ Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE1GR2x
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2); “blood cancer” → original (approved) indication</span>
 
 Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5)
-
----
-
-### [Celltrion wins Japanese approval for blood cancer drug Truxima, rounding out oncology lineup](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2); “blood cancer” → original (approved) indication</span>
-
-Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QcUtaR2VwVXNiVUdiTTh1eklVZGFIN2pjVjdjT2FlWHo1RkZIdlJFQTlTNXlpLV9fYm02NFF0UXhRZ3hXcnAxNDlPZHNLaXlGdEN5aXJLQQ?oc=5)
-
----
-
-### [Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2); “blood cancer” → original (approved) indication</span>
-
-Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5)
-
----
-
-### [NUS finds way to strip cancer of its invisibility cloak, allowing immune system to attack tumours - The Straits Times](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1B5a2xTdkZDb1FrOUdPVV9fcTVhekN5b3oxWEZlSnRUUXQzSXdxeW9wNTJQUlRSV0tpaUZaY2NqV2IxcHBpaTJna2NDYk9KbzMwUUFWeF9uYVFLTXFIamNLUU5xS1Z4TXFaNFkyWTJJMkVPS3NOTTdpT2pVcGtqcTlSbW9QMTBkazNHb2Z5YzBpT18tS19vdi15aHBtbGZkejdMUk56YUlRMWJMVkxncXQ2eEdlX0dZZWlGaWRONzZ2bEpkaUNCazhwWWYzSUhoVDZYdm5Sc09sQQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [The Straits Times](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1B5a2xTdkZDb1FrOUdPVV9fcTVhekN5b3oxWEZlSnRUUXQzSXdxeW9wNTJQUlRSV0tpaUZaY2NqV2IxcHBpaTJna2NDYk9KbzMwUUFWeF9uYVFLTXFIamNLUU5xS1Z4TXFaNFkyWTJJMkVPS3NOTTdpT2pVcGtqcTlSbW9QMTBkazNHb2Z5YzBpT18tS19vdi15aHBtbGZkejdMUk56YUlRMWJMVkxncXQ2eEdlX0dZZWlGaWRONzZ2bEpkaUNCazhwWWYzSUhoVDZYdm5Sc09sQQ?oc=5)
-
----
-
-### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
-
-2026-12-27 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
-
----
-
-### [Cancer treatments leapt forward in 2026](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjlrNEJjZjl5d21yd3lFbVdEeDhtSFZicUFLajNjZ2xtOFkxTGcxQWk5WXhhMU5HZkNkUE9yMDlwTTdydWppZEpjeW83dzFDeHR4Wkw3NVVJVnVXTQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Axios](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjlrNEJjZjl5d21yd3lFbVdEeDhtSFZicUFLajNjZ2xtOFkxTGcxQWk5WXhhMU5HZkNkUE9yMDlwTTdydWppZEpjeW83dzFDeHR4Wkw3NVVJVnVXTQ?oc=5)
-
----
-
-### [Tokyo BCG Strain Matches Standard Treatment for Bladder Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
-
----
-
-### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Gizmodo](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
+
+---
+
+### [Amgen and AstraZeneca advance new TSLP antibody into first-in-human asthma trial](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
 
 ---
 

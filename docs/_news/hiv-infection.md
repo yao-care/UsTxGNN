@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about AIDS (HIV infection). 50 articles, 8 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # AIDS (HIV infection) News
@@ -38,6 +38,46 @@ This page brings together the latest health news about “AIDS” and lists the 
 </div>
 
 ## Related News (50)
+
+### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
+
+2026-12-30
+
+Source: [The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
+
+---
+
+### [Samsung Galaxy Buds4 Pro and Buds3 Pro can now officially be used as hearing aids in the US](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemRnZzA3NDh6WXpnN050eEpzTFNVcWhCTklhLUhDcFUteFZCZjJTNVM4Mm9mOHJhUkhXdHV6X0I4MUQzMjVkNkZzQTJ4THd2WGhXUGp3bm5KUHU4WVlhRFNyZUxmLTBrSTJ3TXkwakN1SFh0U0pBVThuZ3o4bGNRY1EzM182ZWluUWMwWGlERnJLcWxyNDBuU1JKTUNCWmNYblZXQkNYNm50T0NNMmJOb1FJbjE1QTIxY3dQNE9CeVlNRW1QVFByVExpWWxTREZCdlE?oc=5)
+
+2026-12-30
+
+Source: [Notebookcheck](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemRnZzA3NDh6WXpnN050eEpzTFNVcWhCTklhLUhDcFUteFZCZjJTNVM4Mm9mOHJhUkhXdHV6X0I4MUQzMjVkNkZzQTJ4THd2WGhXUGp3bm5KUHU4WVlhRFNyZUxmLTBrSTJ3TXkwakN1SFh0U0pBVThuZ3o4bGNRY1EzM182ZWluUWMwWGlERnJLcWxyNDBuU1JKTUNCWmNYblZXQkNYNm50T0NNMmJOb1FJbjE1QTIxY3dQNE9CeVlNRW1QVFByVExpWWxTREZCdlE?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-30
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+2026-12-30
+
+Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+---
+
+### [HIV/AIDS And Nigeria’s Burden Of Unequal Access - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE1IMzRqQ1M2cGJmZ0dwRFB5S0Jyckx2WFhkdXNFbXFNY0FaemVVaGFtUWpiTTBGcVJ4UkV1R2diQ2IzVEJFNUpVWW9pUWUxeWJqTkNqUkFHVEVvY25teU8xSXlRUGxwYWN4alo0SkJQSUZhYmZSR0JBdQ?oc=5)
+
+2026-12-29
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE1IMzRqQ1M2cGJmZ0dwRFB5S0Jyckx2WFhkdXNFbXFNY0FaemVVaGFtUWpiTTBGcVJ4UkV1R2diQ2IzVEJFNUpVWW9pUWUxeWJqTkNqUkFHVEVvY25teU8xSXlRUGxwYWN4alo0SkJQSUZhYmZSR0JBdQ?oc=5)
+
+---
 
 ### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
 
@@ -396,46 +436,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3
 2026-12-01
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
-
----
-
-### [Recognising Early Signs of HIV on World AIDS Day 2026 - The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
-
-2026-12-01
-
-Source: [The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
-
----
-
-### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
-2026-12-01
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
----
-
-### [Kansas City man is 1 of 13 known in long-term HIV remission after transplant](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxqM1k3aU8zNzlDai1jTzE3M0xkb1FncWhoOWhaa2g0cUtZSEdmdHJWOWo2UlItakJnSFdYMWZtQVNOb25vT1R2WHBuY25KOV9YaWlRcXlIZmZvcV9vM1h2eVB2Njd1X3hvUFRHNTkyZkM1d2ptMGdhcVExVkFPejZ4QkJoUjh0MTZoeTNtdGJlaFNBcTZHMHhLSGdUaHcwbkY1UEhKOA?oc=5)
-
-2026-12-01
-
-Source: [KCTV](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxqM1k3aU8zNzlDai1jTzE3M0xkb1FncWhoOWhaa2g0cUtZSEdmdHJWOWo2UlItakJnSFdYMWZtQVNOb25vT1R2WHBuY25KOV9YaWlRcXlIZmZvcV9vM1h2eVB2Njd1X3hvUFRHNTkyZkM1d2ptMGdhcVExVkFPejZ4QkJoUjh0MTZoeTNtdGJlaFNBcTZHMHhLSGdUaHcwbkY1UEhKOA?oc=5)
-
----
-
-### [Biomedical Prevention of HIV and Sexually Transmitted Infections: IAS-USA Recommendations](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFnSTNGWi1IcWgwTVZzSmVweFNEb2xWWWlxWGVLZGJ2bmJiU0lxaEFZZER1YjlSMGExNGNXLXRScHM3LTVzeTkyWVdQakhOS0JXbjdzU1dHdG0zQWZodjRw?oc=5)
-
-2026-12-01
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFnSTNGWi1IcWgwTVZzSmVweFNEb2xWWWlxWGVLZGJ2bmJiU0lxaEFZZER1YjlSMGExNGNXLXRScHM3LTVzeTkyWVdQakhOS0JXbjdzU1dHdG0zQWZodjRw?oc=5)
-
----
-
-### [HIV infections rise in several countries as prevention funding falls - Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
-
-2026-12-01
-
-Source: [Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
 
 ---
 

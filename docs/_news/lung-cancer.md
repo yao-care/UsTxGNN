@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (lung cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (lung cancer). 18 articles, 4 related drugs."
+description: "Health news about NSCLC (lung cancer). 17 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # NSCLC (lung cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (lung cancer)?">
-<strong>NSCLC (lung cancer)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
+<strong>NSCLC (lung cancer)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Navigating TROP2-Directed ADCs in EGFR-Mutated NSCLC and Metastatic TNBC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
 
@@ -168,14 +168,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZ
 2026-12-01
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CSDdvb25RdWp1TnhMQjRBR1NScmxoc29PRHVWRDY3THE4MVRfUVAtTmVwQlQwUEZ6YTdkc19lQzBNQWRmLXJBUDJNYWYwbW1qaGJ3WTNlMnhtNVhKY21zTTBoZHhlandhQWpvNTZHTDBJV25YaW9Z?oc=5)
-
----
-
-### [College Student Diagnosed With Lung Cancer at 20 Recalls First Symptoms: ‘The Last Thing We Were Expecting’](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWThmM3hrLURPb2tuVUZqZ3lpTjBEel9GWnZxTXVnWlFTaFk2ekU0dkVwSDFjZUJEaGVxbC1QYlU2ZXpiaUJPRHNuMVlZN1BvVHF0cExJQ0hUS1VYOUw2OWFac2xUZWJUOEMtTVJuNXNwNW1lU3JyVUlUWTdMeGQ2SUNLQWx4SEE?oc=5)
-
-2026-11-30
-
-Source: [TODAY.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZFFjWThmM3hrLURPb2tuVUZqZ3lpTjBEel9GWnZxTXVnWlFTaFk2ekU0dkVwSDFjZUJEaGVxbC1QYlU2ZXpiaUJPRHNuMVlZN1BvVHF0cExJQ0hUS1VYOUw2OWFac2xUZWJUOEMtTVJuNXNwNW1lU3JyVUlUWTdMeGQ2SUNLQWx4SEE?oc=5)
 
 ---
 

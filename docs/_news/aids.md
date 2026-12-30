@@ -3,7 +3,7 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 45 articles, 9 related drugs."
+description: "Health news about aids. 49 articles, 9 related drugs."
 permalink: /news/aids/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>45 news articles</strong> and 9 related drugs.
+<strong>aids</strong> currently has <strong>49 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,47 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (45)
+## Related News (49)
+
+### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
+
+2026-12-30
+
+Source: [The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
+
+---
+
+### [Samsung Galaxy Buds4 Pro and Buds3 Pro can now officially be used as hearing aids in the US](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemRnZzA3NDh6WXpnN050eEpzTFNVcWhCTklhLUhDcFUteFZCZjJTNVM4Mm9mOHJhUkhXdHV6X0I4MUQzMjVkNkZzQTJ4THd2WGhXUGp3bm5KUHU4WVlhRFNyZUxmLTBrSTJ3TXkwakN1SFh0U0pBVThuZ3o4bGNRY1EzM182ZWluUWMwWGlERnJLcWxyNDBuU1JKTUNCWmNYblZXQkNYNm50T0NNMmJOb1FJbjE1QTIxY3dQNE9CeVlNRW1QVFByVExpWWxTREZCdlE?oc=5)
+
+2026-12-30
+
+Source: [Notebookcheck](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemRnZzA3NDh6WXpnN050eEpzTFNVcWhCTklhLUhDcFUteFZCZjJTNVM4Mm9mOHJhUkhXdHV6X0I4MUQzMjVkNkZzQTJ4THd2WGhXUGp3bm5KUHU4WVlhRFNyZUxmLTBrSTJ3TXkwakN1SFh0U0pBVThuZ3o4bGNRY1EzM182ZWluUWMwWGlERnJLcWxyNDBuU1JKTUNCWmNYblZXQkNYNm50T0NNMmJOb1FJbjE1QTIxY3dQNE9CeVlNRW1QVFByVExpWWxTREZCdlE?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-30
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+2026-12-30
+
+Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+---
+
+### [HIV/AIDS And Nigeria’s Burden Of Unequal Access - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE1IMzRqQ1M2cGJmZ0dwRFB5S0Jyckx2WFhkdXNFbXFNY0FaemVVaGFtUWpiTTBGcVJ4UkV1R2diQ2IzVEJFNUpVWW9pUWUxeWJqTkNqUkFHVEVvY25teU8xSXlRUGxwYWN4alo0SkJQSUZhYmZSR0JBdQ?oc=5)
+
+2026-12-29
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE1IMzRqQ1M2cGJmZ0dwRFB5S0Jyckx2WFhkdXNFbXFNY0FaemVVaGFtUWpiTTBGcVJ4UkV1R2diQ2IzVEJFNUpVWW9pUWUxeWJqTkNqUkFHVEVvY25teU8xSXlRUGxwYWN4alo0SkJQSUZhYmZSR0JBdQ?oc=5)
+
+---
 
 ### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
 
@@ -396,14 +436,6 @@ Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFV
 2026-11-30
 
 Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
-
----
-
-### [World AIDS Day: Progress Isn’t Enough Without Access for All - Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3RQeTY3RnJtZm5qVUIxRkdnNGI0enM4azgzMGRmOTZKU0hJa3hNTzBkbkI3QXhMdExnRnlzQ1NZeGtLbTBoaVFydUhaSjBvSXMxWEVoUmlhS2tENlp5c1hXY2FyenRQdzJVV3R6THE3S2h6Q1hsRzd5Umx1M0FzT3dCd2R3X2ZxcVBfdGFNQ3VUOHc2ZzBoLUtyZDBlS1ds?oc=5)
-
-2026-11-30
-
-Source: [Good Morning Kashmir](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3RQeTY3RnJtZm5qVUIxRkdnNGI0enM4azgzMGRmOTZKU0hJa3hNTzBkbkI3QXhMdExnRnlzQ1NZeGtLbTBoaVFydUhaSjBvSXMxWEVoUmlhS2tENlp5c1hXY2FyenRQdzJVV3R6THE3S2h6Q1hsRzd5Umx1M0FzT3dCd2R3X2ZxcVBfdGFNQ3VUOHc2ZzBoLUtyZDBlS1ds?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>50 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>49 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (49)
 
 ### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
 
@@ -523,16 +523,6 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzF2aVpP
 <span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
 
 Source: [Bantu Gazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxOakJ1WXJ0RUpqYU9VVDdDQjF6YndTX3E2VVJ2UGhad2pIZ2hfS0pxcEx5ejNTeDlIOXBJMFdKSXg0NUFYUU9DNmdUX2FXazNGRmVyUy1xWHBpUEVWNDRPQkN6Tjh3Zm42THE4eHZ5ZnFaZXdHRmVaZnNOX3l6Z0xWTG13Q1A3X1hUY3l2ODF2RGRfeEZCa05EY0ZUWEdXR2dkX2c?oc=5)
-
----
-
-### [Letter: Protect our youth from nicotine addiction](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUM1U1BqNjhaUGdpR1IyQlNIUENRLUdrM2VoS21KMF9fYVBKQWpyNWd2TFZiQnVZdEhhMUpfbmRIeXdlZlNOd2JfNFZ4MTdMT3JMMGRIZi1GU2pDNzFvUG5qYmtTcnlad0trTnlNV1k3Y0MzbFVYaElyVjdCYWNZWFQ4VVVVNVA2YWFtdHFaMWpYUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">nicotine addiction</span>
-
-<span class="news-basis">Link: “nicotine addiction” → predicted indication “nicotine dependence” (L5)</span>
-
-Source: [InForum](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUM1U1BqNjhaUGdpR1IyQlNIUENRLUdrM2VoS21KMF9fYVBKQWpyNWd2TFZiQnVZdEhhMUpfbmRIeXdlZlNOd2JfNFZ4MTdMT3JMMGRIZi1GU2pDNzFvUG5qYmtTcnlad0trTnlNV1k3Y0MzbFVYaElyVjdCYWNZWFQ4VVVVNVA2YWFtdHFaMWpYUQ?oc=5)
 
 ---
 

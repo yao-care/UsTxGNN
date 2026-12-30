@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <li>von Hippel anomaly</li>
 <li>mcpherson robertson cammarano syndrome</li>
 <li>vulvar inverted follicular keratosis</li>
-<li class="indication-matched">lagophthalmos<span class="indication-tag">📰 lagophthalmos</span></li>
+<li>lagophthalmos</li>
 <li>microblepharon-ablephara syndrome</li>
 <li>seborrheic keratosis</li>
 <li>conjunctival degeneration</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -201,16 +201,6 @@ Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95c
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDJSRTZvSHBpa1ZlZzJlYldRMGEtR1lOMG96a0xfak5VVHFMX1hiajIxNkFtUzdISjRZZ3duYWVoanRndHZGVDdORDRlRHVJRFU0WEh0eWpBeG13OW01WXpXUERIV2NVbGU4MjQ0TlBYNXRvekFtblJLWGpsV2Y4THhram5BdGYtNW5oVXpFUW13N2FCbW5qOFVSaGNZNy10VUtmUFgwWTJFZngwUTM4cUtUY3R4OVJKVzRYaGhHQlh3VmNpR09BQVZOS0U?oc=5) · [Investing.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmdMWTlkbUlmQU1kRVAzZ1pfV056emt5TTJENWdEb09BQjZacXpLalpiQ0E4cU43V3dEUThVQkFQZ0g3a2hUelFXWW5CbGhKcm9wd0EzXzkwSFhCUXdraGRqZWNUbGJZMndlYmIxaDkwN3ZmVFlGQlhDTHBnd0JNR3ZwNFl3QnZmRWJCT2JKMnBScWdUcmsyWXNzLW91cjNSZFBfMjY4RGl1REo4VEQxcmtoRnc2SmJOaXdGNEZLSG9PSzQ?oc=5)
-
----
-
-### [Dynamic muscle stimulation for incomplete blinking and lagophthalmos in younger patients - Optometry Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNG9pWmppSVc3eE1ISHhZMzB4RzdhLWFHYWJobEliWk5lZTh4dVFxT1NzUmhTeng4NmQ2WWRDd0I0XzZiMXpmc3FJWlRjMl9MU2tqRjBoOXRyUlpXaF94c0NUaDMzQlNibG1IYmdxZ2IyaUVnUzdNdjh6aHdqYkJaVlFVMWRrN0xYdEZhQTFuNzhpTGZlMzRZMWJRaUhyRHpNTEJMY0RKQ0pjVUpaeXcyTDN3RV9MWVE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">lagophthalmos</span>
-
-<span class="news-basis">Link: “lagophthalmos” → predicted indication “lagophthalmos” (L5)</span>
-
-Source: [Optometry Times](https://news.google.com/rss/articles/CBMitwFBVV95cUxPNG9pWmppSVc3eE1ISHhZMzB4RzdhLWFHYWJobEliWk5lZTh4dVFxT1NzUmhTeng4NmQ2WWRDd0I0XzZiMXpmc3FJWlRjMl9MU2tqRjBoOXRyUlpXaF94c0NUaDMzQlNibG1IYmdxZ2IyaUVnUzdNdjh6aHdqYkJaVlFVMWRrN0xYdEZhQTFuNzhpTGZlMzRZMWJRaUhyRHpNTEJMY0RKQ0pjVUpaeXcyTDN3RV9MWVE?oc=5)
 
 ---
 

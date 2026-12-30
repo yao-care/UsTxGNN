@@ -37,6 +37,36 @@ This page combines the AI-predicted indications for Belinostat with the latest h
 
 ## Related News (50)
 
+### [Patients of high-performing endoscopists have lower colorectal cancer risk - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcndoZ0R0WXBDZUpSaWpZTTBOX3E4V3JqdW9ONlRVZnkzN21qQWFGYXF6SXprQm1aMkFyamt2ZzJrOXd1UlhoVGgwejZMQVJtcVlMY29JSG9NbVEybE5SOXpYbVA3bnRkcmM4dWczNjhDamFOeENfWl84anF2N3BIakZVREY3cVBZd0RLdjhWU1JUZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcndoZ0R0WXBDZUpSaWpZTTBOX3E4V3JqdW9ONlRVZnkzN21qQWFGYXF6SXprQm1aMkFyamt2ZzJrOXd1UlhoVGgwejZMQVJtcVlMY29JSG9NbVEybE5SOXpYbVA3bnRkcmM4dWczNjhDamFOeENfWl84anF2N3BIakZVREY3cVBZd0RLdjhWU1JUZw?oc=5)
+
+---
+
+### [Why Endoscopist ADR Drives 10-Year Colorectal Cancer Risk - OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxPREN2ZjVEMm1MQmlpcm9GT0lVSkVlbXVRNjExQmtrU3FFeFhXbVZubmRTSGZkY09HTmdWYXpkNTdORUF6U1hUU2tVODNtNXR2YlJXUDNpYVFKX3Z6UjFNSXFtQVM1SWlqOW93RzRBWHh1RXUtdTZfZURpVmh4OHllbFV3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [OC Academy](https://news.google.com/rss/articles/CBMiggFBVV95cUxPREN2ZjVEMm1MQmlpcm9GT0lVSkVlbXVRNjExQmtrU3FFeFhXbVZubmRTSGZkY09HTmdWYXpkNTdORUF6U1hUU2tVODNtNXR2YlJXUDNpYVFKX3Z6UjFNSXFtQVM1SWlqOW93RzRBWHh1RXUtdTZfZURpVmh4OHllbFV3?oc=5)
+
+---
+
+### [A doctor's adenoma detection rate may matter: Patients of higher-detecting colonoscopists had about half the 10-year colorectal cancer risk after a negative exam - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">adenoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUVRdkYtVWRhaDNhWTlZMTdfX2pLN2s2YUJmZE13N19uNVRwWWduQ2VxeXoyY19ESkQtTHNOWjdjREpjQm1PRENOalptUGQxcEFkZ29ldmhrbWFkWU9raHNQaUtRbUwtNG9zMEdneGJORklNVng0dW1GNXZGT2FrSzZIQTJSN2V3Mng4X0xjOXhoYkRWRUJWYw?oc=5)
+
+---
+
 ### [Childhood Cancer Survivors’ Second Cancers Show Different Timelines](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVVPdXNTVUhxbUhiYjVWeTd4VW44Ti1IUm8tblVRVlpObkwzLWotTkIyOTI1cGdueWFWZ2VveFViaEd1TThpdzF0TkNNY0xodmJNRTk1cWRrVkF2Mjc0V2ZtcHpFazY3MUh6TVFwb3ZtSXdablQyY0U1Qjl1OG9vOThiWThTVnZkbjJIbU9kc2RoMlREZEE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -44,6 +74,16 @@ This page combines the AI-predicted indications for Belinostat with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVVPdXNTVUhxbUhiYjVWeTd4VW44Ti1IUm8tblVRVlpObkwzLWotTkIyOTI1cGdueWFWZ2VveFViaEd1TThpdzF0TkNNY0xodmJNRTk1cWRrVkF2Mjc0V2ZtcHpFazY3MUh6TVFwb3ZtSXdablQyY0U1Qjl1OG9vOThiWThTVnZkbjJIbU9kc2RoMlREZEE?oc=5)
+
+---
+
+### [Higher endoscopist adenoma detection rate may be associated with lower colorectal cancer incidence across colonoscopy findings - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span> <span class="news-indication-tag">adenoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE5jZHhoSHlEcUtVWHdWcUxoSlNaZHBNTm5TVkJqcXFXSjJmYW95ZVBvVlhRdDFWR3ZIYUN1RUVDb3BNbTBUd2trWXo2SzBJWHJHdzRBTS1PaWU3ZmlIeEgwV0NFTjNSNzd1TTU2ZS1qdnZjdTVTd29jbkpna3BsY2ZSYXR1Q3JCd05US0NZZVBRRUZsdG90Qkc1VmdjUmtvWWFaNFhFS0ZJZlh1OF9oQ0o3UE1GYng0LWxXWlNpT004bU95R3dtSTlQV285TXd1dGV3dFVvOHJVWEJvanhiaGJxSFhrV1FEZlVmLXhpOVM?oc=5)
 
 ---
 
@@ -64,6 +104,16 @@ Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95c
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+---
+
+### [Three Trials Refine Colorectal Cancer Prevention and Recurrence Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFZOXBJY2R5ejdKdHpvQjRCZDZfYzdfYy14NkMxM3BCTlAtNGFMMF9yVkdTVHZmc3IxclV6NlVSUlNaTW9uTmNWNjBBRy15dHAzOHNqMTJadTkxNlVrTTM3VHdIN2g1WFhuTVFFVFdDQkpidHozNDFhbFF0aTBkcXdBQWp3YjJqY1MxRXJNOFk1SU9FeXF5UA?oc=5)
 
 ---
 
@@ -484,56 +534,6 @@ Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUx
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [The Straits Times](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1B5a2xTdkZDb1FrOUdPVV9fcTVhekN5b3oxWEZlSnRUUXQzSXdxeW9wNTJQUlRSV0tpaUZaY2NqV2IxcHBpaTJna2NDYk9KbzMwUUFWeF9uYVFLTXFIamNLUU5xS1Z4TXFaNFkyWTJJMkVPS3NOTTdpT2pVcGtqcTlSbW9QMTBkazNHb2Z5YzBpT18tS19vdi15aHBtbGZkejdMUk56YUlRMWJMVkxncXQ2eEdlX0dZZWlGaWRONzZ2bEpkaUNCazhwWWYzSUhoVDZYdm5Sc09sQQ?oc=5)
-
----
-
-### [Cancer treatments leapt forward in 2026](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjlrNEJjZjl5d21yd3lFbVdEeDhtSFZicUFLajNjZ2xtOFkxTGcxQWk5WXhhMU5HZkNkUE9yMDlwTTdydWppZEpjeW83dzFDeHR4Wkw3NVVJVnVXTQ?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Axios](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjlrNEJjZjl5d21yd3lFbVdEeDhtSFZicUFLajNjZ2xtOFkxTGcxQWk5WXhhMU5HZkNkUE9yMDlwTTdydWppZEpjeW83dzFDeHR4Wkw3NVVJVnVXTQ?oc=5)
-
----
-
-### [Tokyo BCG Strain Matches Standard Treatment for Bladder Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
-
----
-
-### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
-
----
-
-### [Non-ICANS Neurotoxicity Is Rare but Severe After Ide-Cel in Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L5)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
-
----
-
-### [Blocking just one protein supercharges the immune system against cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
 
 ---
 

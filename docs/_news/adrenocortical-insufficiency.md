@@ -3,9 +3,9 @@ layout: default
 title: "adrenal insufficiency (adrenocortical insufficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about adrenal insufficiency (adrenocortical insufficiency). 5 articles, 1 related drugs."
+description: "Health news about adrenal insufficiency (adrenocortical insufficiency). 6 articles, 1 related drugs."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-30
 ---
 
 # adrenal insufficiency (adrenocortical insufficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about adrenal insufficiency (adrenocortical insufficiency)?">
-<strong>adrenal insufficiency (adrenocortical insufficiency)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>adrenal insufficiency (adrenocortical insufficiency)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œadrenal insufficiencyâ
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [A girl developed acute adrenal insufficiency after abusing beauty products with unknown ingredients.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWJYckhKYzZENDVIVHZONkZfd3JWOEI0N2otYWd6bG5PRWJTRzFzSXhSd29YQ2VSbHdjQm5hSFh0MG1uT05JUWdwOVFaTjI2ZFNPOGJ3UUMwOWJxUWV2enpXWk11YWJtSUtfOGlIRFdOMFNQYk1Fck1wYTNtdXJseHZGWTcwam10QkpMVVo3Y3N6X1NNcmMyTWJkR3kzVFJ6S01aYm5RNA?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWJYckhKYzZENDVIVHZONkZfd3JWOEI0N2otYWd6bG5PRWJTRzFzSXhSd29YQ2VSbHdjQm5hSFh0MG1uT05JUWdwOVFaTjI2ZFNPOGJ3UUMwOWJxUWV2enpXWk11YWJtSUtfOGlIRFdOMFNQYk1Fck1wYTNtdXJseHZGWTcwam10QkpMVVo3Y3N6X1NNcmMyTWJkR3kzVFJ6S01aYm5RNA?oc=5)
+
+---
 
 ### [Patients with gout develop joint deformities and adrenal insufficiency due to the use of unregulated medications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnlKRHhFUXlZR3VMTWZrMy1xb210RkpTVVBVX3h4T0h0MkVkTTVHLVhxUzBqeUZEM3BONm5WNm1tVjRWcEFScG1GaHVFRmdiZHBPbTR5LW90bU1rRWlEdlpfYmxTRmlQb3hsRFlPNW9vbXl4cDJBOGRxOTlUZjVxWmRhUXFEUVFuZkVjSEZSMTB6Nzg?oc=5)
 

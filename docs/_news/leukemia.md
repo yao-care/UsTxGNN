@@ -3,7 +3,7 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 48 articles, 6 related drugs."
+description: "Health news about blood cancer (leukemia). 49 articles, 6 related drugs."
 permalink: /news/leukemia/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>48 news articles</strong> and 6 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>49 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Juventas CAR T-Cell Leukemia Therapy Garners Approval in Saudi Arabia](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5)
+
+2026-12-30
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5)
+
+---
 
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
@@ -98,6 +106,14 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 2026-12-29
 
 Source: [Gotrade](https://news.google.com/rss/articles/CBMif0FVX3lxTE00V0dpNFp2NHk4dTJSN2hDOGl6cHZiNlNDRmxNaGhwT1JJQjJVTnFSMnF0ZGJrU0g0TndLazVOMzRHd3VWaVpJTFNvR1JjTDhIQ0RJRjZtTjA2RndISHc2MlozLTZnNmYzUG1yYjVwZ1RLQ0U5eEhtN29TcFZ6S3c?oc=5)
+
+---
+
+### [Childhood Leukemia in Mexico: How Healthcare Access Shapes Survival](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
+
+2026-12-28
+
+Source: [TecScience](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
 
 ---
 
@@ -410,14 +426,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VW
 2026-12-04
 
 Source: [Stocktwits](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5)
-
----
-
-### [Natalia Baran: ASH26 Workshop to Explore Mitochondria and Metabolism in Blood Cancer](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
-
-2026-11-30
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NWXFDekNBOHRENG1QWkRzRXpHN2x4OEdvcTBDekMyWXBGYWhhc0o4SnZNRDgxeVV1VExDdUpLckZfcFl5MEZuWVcyUHRPekpfSU5hZEZWdTlybnJRaEt5dUUxUQ?oc=5)
 
 ---
 

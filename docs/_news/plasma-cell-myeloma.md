@@ -3,7 +3,7 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 47 articles, 4 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 46 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>47 news articles</strong> and 4 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>46 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (47)
+## Related News (46)
 
 ### [RNF7 Linked to Myeloma Growth and Bortezomib Resistance](https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3JEUGI0MjVqNDFrVHdRendHSS01WG5TWEYtZXJuX0NUQ0UyX0M4Mll4N2pMQXlmRFB4TnhMX3NiQ3h5eGhabTdXV1RhNmJKWGwtWjJZTEQ5LWpLZjVXdkl4UFdqb1AydFpqMG16MG5LSUZYV2xpOFJVZkVDanBmUnlWVzE5MWs?oc=5)
 
@@ -407,14 +407,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5
 2026-12-04
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1JTa21CQTlURGNVRjdTMDNUb3htVnJEZ3ZoT2NEdExPM2lVM2RSLWs5MVZjeDMwZ0pmbnlJV2Y3V2M1OEZRcnozTFZnZmN4SU52bklGQ0UySW1xQWs5UFAxeFNPVk81Yms1aHpMak0zSTZyZUFjOGUyWGZsWXh3NElodFItbzZTWmZDN2VSTzQ4RXpsNDNuLXFnNXV0clE?oc=5)
-
----
-
-### [Myeloma Paper of the Day, November 30th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
-
-2026-11-30
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVDRFUWZ5bDlBaWo5bEctS1Mxc0VxM0VDTnV2c3ZncTFMbjdMSGY3Zk45SkN1WEcxU1pSNkkyZ0V0djZZcEY2dXhyWTJ1TWlJMlJvMm5meHQ2N000Wm5GdEJteDk5MEhfUFVVMGZn?oc=5)
 
 ---
 

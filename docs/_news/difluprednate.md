@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [A girl developed acute adrenal insufficiency after abusing beauty products with unknown ingredients.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWJYckhKYzZENDVIVHZONkZfd3JWOEI0N2otYWd6bG5PRWJTRzFzSXhSd29YQ2VSbHdjQm5hSFh0MG1uT05JUWdwOVFaTjI2ZFNPOGJ3UUMwOWJxUWV2enpXWk11YWJtSUtfOGlIRFdOMFNQYk1Fck1wYTNtdXJseHZGWTcwam10QkpMVVo3Y3N6X1NNcmMyTWJkR3kzVFJ6S01aYm5RNA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">adrenal insufficiency</span>
+
+<span class="news-basis">Link: “adrenal insufficiency” → predicted indication “adrenocortical insufficiency” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWJYckhKYzZENDVIVHZONkZfd3JWOEI0N2otYWd6bG5PRWJTRzFzSXhSd29YQ2VSbHdjQm5hSFh0MG1uT05JUWdwOVFaTjI2ZFNPOGJ3UUMwOWJxUWV2enpXWk11YWJtSUtfOGlIRFdOMFNQYk1Fck1wYTNtdXJseHZGWTcwam10QkpMVVo3Y3N6X1NNcmMyTWJkR3kzVFJ6S01aYm5RNA?oc=5)
+
+---
 
 ### [How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
 

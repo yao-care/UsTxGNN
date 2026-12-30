@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mycophenolate. 10 predicted indications."
 permalink: /news/mycophenolate/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Mycophenolate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Mycophenolate?">
-<strong>Mycophenolate</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Mycophenolate</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Mycophenolate with the lates
 <p><a href="{{ '/drugs/mycophenolate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (35)
 
 ### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
 
@@ -391,16 +391,6 @@ Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTRmei1ZX1U3cDFpRDgwTVZRa2h4a3gyU01OM3llVWVsQ3VzdWZMdGVBNkgzV3NIM3hsZDgwaF9aM0dWdlRhQmZFVXZGVmRsZkkxTnFJNjZ4NVY3UDNQd0NBaEdGLXluM3hiQThhV0MyU0VOaVUxSmpxb2JReTZhRkFPU1UybWVuaEdGVDQwR25odW9HUzVvUDFtaTgtSnM?oc=5)
-
----
-
-### [Health Canada approves Ocrevus® SC, a twice-yearly subcutaneous injection, for treating adult relapsing-remitting and primary progressive multiple sclerosis - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkZXNklrR0xlV2FBMUxOVkM1TkhGclJubVh5bDBDV0ZfamxycjlrcTJBdlFfZ3dHS1FXaE1hVElUdWlJRFN3OHBNeWJfLXZ3TmJGdUZYWU5qTUhFaW1LSXNkRkZNd1RaVmg2UGh2d2NNaEMwWENjN2JHLTlJb2NYMkpLWWhSN1k3RGc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkZXNklrR0xlV2FBMUxOVkM1TkhGclJubVh5bDBDV0ZfamxycjlrcTJBdlFfZ3dHS1FXaE1hVElUdWlJRFN3OHBNeWJfLXZ3TmJGdUZYWU5qTUhFaW1LSXNkRkZNd1RaVmg2UGh2d2NNaEMwWENjN2JHLTlJb2NYMkpLWWhSN1k3RGc?oc=5)
 
 ---
 

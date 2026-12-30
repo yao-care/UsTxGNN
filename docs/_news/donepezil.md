@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [New dementia study shows women’s resilience to brain aging could be delaying diagnosis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
+
+---
+
+### [The Little-Known Nutrient Linked To Slower Ageing And Lower Dementia Risk - HuffPost UK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXpBZjc1OU0wa3ZCOFptaks5YWJ6Nmh0N0hpUVRHZmhNY0pndTk4NWsyX3M5OUNpUzc3NmdzQi04OWQ3VTJIVFc2cnNjZExoTXpvd3ZEdWw2X0RLdjJwQWlaSE5vLUwyamcxVjVjUzF2eEdpRFVwS3VFNnVvckFFYmxBT0NuNUR0dmd6a3ctQ09SV05WcTc0ZGdteHo0Z2c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXpBZjc1OU0wa3ZCOFptaks5YWJ6Nmh0N0hpUVRHZmhNY0pndTk4NWsyX3M5OUNpUzc3NmdzQi04OWQ3VTJIVFc2cnNjZExoTXpvd3ZEdWw2X0RLdjJwQWlaSE5vLUwyamcxVjVjUzF2eEdpRFVwS3VFNnVvckFFYmxBT0NuNUR0dmd6a3ctQ09SV05WcTc0ZGdteHo0Z2c?oc=5)
+
+---
+
 ### [Six early signs of Alzheimer's that can be noticed during family gatherings - Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUc0VnJhUHhISW1hekowUTJPWnNoWTRIWnUxQ3ZHZnctWV9FdE85cUwzNnNsR3FET0xtOEprTGZpZGR0Uk52ZUFLWGQ1TWtWUE1iTjFNWkdJajFpOXB1TFFsTGx1ZnVHN2ZjV0ZhN3o0cmFMWDZ2LTlQc3M0eWw5U0E5MEY1OVRPajNycGxWendGRktHZ0Zid1JadzZkcmRWeDlSOTZlUk9JdTFScjlFZg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">Alzheimer's</span>
@@ -59,6 +79,16 @@ Source: [Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
+
+---
+
+### [Scientists restored activity in dead human brains. Now they're using them to test Alzheimer's drugs - BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZoQUlBSWVqREllUC16ckpQSFFhcVRPbFk3WlVwYXlMcUtMTm96WVh0ZUF1VWNMdG9VaDlsb3JCNF9lZjJ6V2dINEVNb3dyWlNqVEdCNXNYUVhqZnZCQ3IyLTFKM1hJLXUtMm5pbHMwSFhFVGlKM3VJb212Qjd3cmxDMHJIbFZNSldjVGw2Um01Q1gyY2JoYzVGM0t6anozTGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZoQUlBSWVqREllUC16ckpQSFFhcVRPbFk3WlVwYXlMcUtMTm96WVh0ZUF1VWNMdG9VaDlsb3JCNF9lZjJ6V2dINEVNb3dyWlNqVEdCNXNYUVhqZnZCQ3IyLTFKM1hJLXUtMm5pbHMwSFhFVGlKM3VJb212Qjd3cmxDMHJIbFZNSldjVGw2Um01Q1gyY2JoYzVGM0t6anozTGc?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1q
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Prevention](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYmFxM2JlX3huazByRzJEVzJoTDc5SWVSVmpUUkJyRW5TYXYwWFdLMGZURWVJOU5XaktKU1hSSFB6bzA1SjcwZFdQZnEwY1VWTVVMRGthUTZqNzhtOWt3VFloUWlRdm1EQmkxQWVKemtkZV9JNHdjdEpNRWxnRWJkUWEtemlLR1RBc3VsSFFDdVZITTlF?oc=5)
-
----
-
-### [Early Warning Signs of Alzheimer’s May Be Easier to Miss in Women](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
-
----
-
-### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
-
----
-
-### [AI could spot early signs of Alzheimer’s in under a minute - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)
 
 ---
 

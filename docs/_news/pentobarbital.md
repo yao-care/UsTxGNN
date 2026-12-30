@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pentobarbital with the lates
 
 ## Related News (50)
 
+### [Worried about GLP-1 blindness? People with little-known eye trait are 4,600% more likely to develop the condition - New York Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5)
+
+---
+
 ### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">obesity</span>
@@ -530,16 +540,6 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1o
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Newsweek](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2dQSmJUMGNJOERLT0I1SHluSUhjcXdSMG1VMEVpLWg1dU8wSTdhT2h5QW1IX2h3X0pOU0t2SGJtSjkxdklZN1FHRGpSYUMyWFBtZ3R1U3pBT3FhVkVlYVVjMTB2WUVDSXdLY3MyTkZFczQ2blVmZlE4Wno1dm9jaHdYSmZia2FkakxUMmNLTmFZN1RZcTBnbV9GNkl2QUZs?oc=5)
-
----
-
-### [Maternal pre-pregnancy obesity is associated with altered placental transfer of toxic metal/metalloids](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYkdWVzdBNlhYRkw5VEpwVnJ3d1A5S2ctYzItU005NkxldFFCMlVqMFY3RjNEMFpIdUVLY2ZKOXBaQTdZaXFwXzV6cjdLVzIyY2hlSjJUOXJZ?oc=5)
 
 ---
 

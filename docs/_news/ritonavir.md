@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Ritonavir News
@@ -36,6 +36,56 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
+
+---
+
+### [Samsung Galaxy Buds4 Pro and Buds3 Pro can now officially be used as hearing aids in the US](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemRnZzA3NDh6WXpnN050eEpzTFNVcWhCTklhLUhDcFUteFZCZjJTNVM4Mm9mOHJhUkhXdHV6X0I4MUQzMjVkNkZzQTJ4THd2WGhXUGp3bm5KUHU4WVlhRFNyZUxmLTBrSTJ3TXkwakN1SFh0U0pBVThuZ3o4bGNRY1EzM182ZWluUWMwWGlERnJLcWxyNDBuU1JKTUNCWmNYblZXQkNYNm50T0NNMmJOb1FJbjE1QTIxY3dQNE9CeVlNRW1QVFByVExpWWxTREZCdlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [Notebookcheck](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemRnZzA3NDh6WXpnN050eEpzTFNVcWhCTklhLUhDcFUteFZCZjJTNVM4Mm9mOHJhUkhXdHV6X0I4MUQzMjVkNkZzQTJ4THd2WGhXUGp3bm5KUHU4WVlhRFNyZUxmLTBrSTJ3TXkwakN1SFh0U0pBVThuZ3o4bGNRY1EzM182ZWluUWMwWGlERnJLcWxyNDBuU1JKTUNCWmNYblZXQkNYNm50T0NNMmJOb1FJbjE1QTIxY3dQNE9CeVlNRW1QVFByVExpWWxTREZCdlE?oc=5)
+
+---
+
+### [World AIDS Day: Sustaining Nigeria’s HIV Response Beyond Donor Funding - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDNoWlctbnlKdDRCQWoxTnNLNWZJRnFQTTU5MVhkMUdHSEdHQURYaGZRZTk0QVNtMDJ5V1k3dlZoTzFER1RDRWlFRWVoZUhtYUxiSTdPTGxfSy1tcWNXNWV3UTVIc1piZnJhUGRMUmd1NThFRWV6cS1zeUhtVHVuQ3YwUTR0SThEcU5JeFpIQUkwR3NXRUE?oc=5)
+
+---
+
+### [Altered video misrepresents World AIDS Day event at Pakistan university - AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [AFP Fact Check](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QNVo0U2NwTXdsa2VBdm5hdlU5OXdmMXR1QWZCN3VHaTNKZEFjS1lvdm10VmdSVVhVeXZGVlRFaVh3eGdrTFByRTBfby1mY1FMSlZMS0JuNW8?oc=5)
+
+---
+
+### [HIV/AIDS And Nigeria’s Burden Of Unequal Access - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE1IMzRqQ1M2cGJmZ0dwRFB5S0Jyckx2WFhkdXNFbXFNY0FaemVVaGFtUWpiTTBGcVJ4UkV1R2diQ2IzVEJFNUpVWW9pUWUxeWJqTkNqUkFHVEVvY25teU8xSXlRUGxwYWN4alo0SkJQSUZhYmZSR0JBdQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMieEFVX3lxTE1IMzRqQ1M2cGJmZ0dwRFB5S0Jyckx2WFhkdXNFbXFNY0FaemVVaGFtUWpiTTBGcVJ4UkV1R2diQ2IzVEJFNUpVWW9pUWUxeWJqTkNqUkFHVEVvY25teU8xSXlRUGxwYWN4alo0SkJQSUZhYmZSR0JBdQ?oc=5)
+
+---
 
 ### [How the world’s longest-running AIDS study went from heartbreaking to hopeful - Los Angeles Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzRrc0Q2S3dWTG9ZM1FHSUx3VUpZWVV5WTRWM0twSWl3Y3FULW51aEoyT3J0LXM3Qlc5dGpNVkc2NjR0RkdhVWlIRDZrUkFJaEhJR1kzc2Fhc05xRVpYc2F4dWpNUUFPclBfZ2FDOWZqT3JPVnZPTm9tamN6V01TVnZBdjdvTnlVdzd0T2lLbVA2bmVBVFhXQ1RDSFBWTk1lUVE3ZzRfWGExR2ZCUl9uMzFoTEptQkUyOExGYlF3?oc=5)
 
@@ -484,56 +534,6 @@ Source: [Worcester Magazine](https://news.google.com/rss/articles/CBMi3gFBVV95cU
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [The Bowdoin Orient](https://news.google.com/rss/articles/CBMijgFBVV95cUxPc09iYm5WWndmUzVROFJsZGNleGl3NHl5c2NaUU45ZzZtdHpfaGVrWU50TGR6Y0lmTTc1cjBJd01UNVRybnhfZzlNVnVKSUdvcFNXZjJPc1FuRTc5N2t5aEdWZTlha0pqOU9TRjlRaXMzV3gwUkJIYjNaUWlsQjlOZnlzdlYtbnRXLTlMNVZR?oc=5)
-
----
-
-### [AIDS battle being won but the deadline is upon us - Jamaica Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRldYb2ZDTTlrRjZqM3o3OE1zVGJWRTBTd2JlRU5VSHpsT0dsS1dKUU5Dc01Jb2o1eF8tTFFsMmR2SDlmOTB4bmRORlR2c2FkcjZkLU0tek4tXzh6RnUwNnRUc055cE9lNUZmYWdMNHUwb2s4S3BBbTJGOExubFl3OXFB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Jamaica Observer](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRldYb2ZDTTlrRjZqM3o3OE1zVGJWRTBTd2JlRU5VSHpsT0dsS1dKUU5Dc01Jb2o1eF8tTFFsMmR2SDlmOTB4bmRORlR2c2FkcjZkLU0tek4tXzh6RnUwNnRUc055cE9lNUZmYWdMNHUwb2s4S3BBbTJGOExubFl3OXFB?oc=5)
-
----
-
-### [MCB ‘Surakshit’ distt in HIV+ve, AIDS control - The Hitavada](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVBiOE1YT3ZPSk1sajdzVDl6QlBBNlJ0YlBiRGJsdnF4aDJoNjNjaGItN0hmY0pUTVBkUXNidHJqM09vazd0QlhhMG9QSnhtNElQX1BuTUFFT3pZRjhiRHF1ckFoNmItSzNnRlBmWTFVc2UxUmNpVlBUall1YmdKeVFxSV9zVjNuTVl6R09tbmRzOUxF?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [The Hitavada](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVBiOE1YT3ZPSk1sajdzVDl6QlBBNlJ0YlBiRGJsdnF4aDJoNjNjaGItN0hmY0pUTVBkUXNidHJqM09vazd0QlhhMG9QSnhtNElQX1BuTUFFT3pZRjhiRHF1ckFoNmItSzNnRlBmWTFVc2UxUmNpVlBUall1YmdKeVFxSV9zVjNuTVl6R09tbmRzOUxF?oc=5)
-
----
-
-### [HIV and AIDS: What to know about testing, prevention, treatment and care](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
-
----
-
-### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [HIV/AIDS Awareness Month: What to Know About Prevention, Testing, and Local Care - Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
 
 ---
 

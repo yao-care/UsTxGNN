@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desoximetasone. 10 predicted indications."
 permalink: /news/desoximetasone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Desoximetasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Desoximetasone?">
-<strong>Desoximetasone</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Desoximetasone</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Desoximetasone with the late
 <p><a href="{{ '/drugs/desoximetasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [What’s Next for Alopecia Areata Care Beyond the Severe Adult Consensus - HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmd5QzJmdlpucEZqd2RlRzhZTjRSUkU4c3F1Q0dRQlNqRkRtS291MlVQMzMtNUhEa0ZfN3otVzh6X1pFT1d1WUFlVWtURm5jZV9HUk1rWVlLWVFhZDhxcEJxajNYSVZ0SzhrUy1zY1JyaF9icE40TzE0eXVGZVk1X3dVMFBNSXVJQlZvWjI2YkRra0xSWjFCVzlKLWdBalFi?oc=5)
+
+2026-12-29 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L3)</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmd5QzJmdlpucEZqd2RlRzhZTjRSUkU4c3F1Q0dRQlNqRkRtS291MlVQMzMtNUhEa0ZfN3otVzh6X1pFT1d1WUFlVWtURm5jZV9HUk1rWVlLWVFhZDhxcEJxajNYSVZ0SzhrUy1zY1JyaF9icE40TzE0eXVGZVk1X3dVMFBNSXVJQlZvWjI2YkRra0xSWjFCVzlKLWdBalFi?oc=5)
+
+---
+
+### [HSPA2 Ubiquitination by IFN-γ/AKT/mTOR Signalling Suppresses Hair Follicle Cell Proliferation in Alopecia Areata - Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tVzNBOVlSTG5JSDJLam1JaV96M0FiRm9JRGFSRkIzVVlaOVBGcWNkZEZyaXVYRjhRM3gxTm53eF9tVGdUeXAwekI3aVFpck1OVnFBMnZUSzFOc0d4NERYQnZNNFZxUTI0c1E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L3)</span>
+
+Source: [Wiley Online Library](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tVzNBOVlSTG5JSDJLam1JaV96M0FiRm9JRGFSRkIzVVlaOVBGcWNkZEZyaXVYRjhRM3gxTm53eF9tVGdUeXAwekI3aVFpck1OVnFBMnZUSzFOc0d4NERYQnZNNFZxUTI0c1E?oc=5)
+
+---
 
 ### [Factors Associated With Clinical Response to Janus Kinase (JAK) Inhibitors in Adults With Alopecia Areata: A Retrospective Cohort Study](https://news.google.com/rss/articles/CBMigAJBVV95cUxOOGNrcGpEQTJXU3V0OVRITndNWnhqZFd3UUU5ZE9PeE14aVAyTFo3UlFBRU5IcWNFYkVmdGJwQWoyUkpnNjJ6b2JtcUU1S0oxMHBaY1d0YUIxMXFLRDlWTGI2VURPSDZnZjJwVDBhbG5MWHVseHVqU2lkU2pPZ0hjOEVSdXgzYzhaYnZtczViRUplZElRaU1NcElxMnZNSFVsSTNyOGFfQnBPdkYxTzBwX0JfMXBhZk9jOWtwNWE2ZXprR1F6blRqLVdmeFE0YUtYeUZLWDkyYmk0Y0lEQjdnVEVjX3F2ejl4Y2NzdVFNQS1aMjRDS3B3VENNTjFpOFZ0?oc=5)
 

@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 
 ## Related News (50)
 
+### [Juventas CAR T-Cell Leukemia Therapy Garners Approval in Saudi Arabia](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5)
+
+2026-12-30 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5)
+
+---
+
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
@@ -121,6 +131,16 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Gotrade](https://news.google.com/rss/articles/CBMif0FVX3lxTE00V0dpNFp2NHk4dTJSN2hDOGl6cHZiNlNDRmxNaGhwT1JJQjJVTnFSMnF0ZGJrU0g0TndLazVOMzRHd3VWaVpJTFNvR1JjTDhIQ0RJRjZtTjA2RndISHc2MlozLTZnNmYzUG1yYjVwZ1RLQ0U5eEhtN29TcFZ6S3c?oc=5)
+
+---
+
+### [Childhood Leukemia in Mexico: How Healthcare Access Shapes Survival](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [TecScience](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmk
 <span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
 
 Source: [Periskopi](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
-
----
-
-### [How common is leukemia at 23? Rare. Here is what it means when leukemia resists treatment](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVI3TVpQWW9TNFRld2lIaTVqYWVfMFVWZ0ViS1pqcnNsd2hkNjdEUDBYY2cxb0Jzc2JySVFlRWhKYWx4UWFmdVMwMVMzVmxHeloydXlwY3U2VnM3TVQ0RjdMdm5EcGhjNktiNnR1bXkzRHB6SEk5THh3d1BJZUs2MjcxSy1MVjJrZGNBVkJ3ZkhnUWVWZTNHYlpyeDBaZG5IRjY3QVp2WEpsUTlXemx4LVJ0ZnNRMG8?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVI3TVpQWW9TNFRld2lIaTVqYWVfMFVWZ0ViS1pqcnNsd2hkNjdEUDBYY2cxb0Jzc2JySVFlRWhKYWx4UWFmdVMwMVMzVmxHeloydXlwY3U2VnM3TVQ0RjdMdm5EcGhjNktiNnR1bXkzRHB6SEk5THh3d1BJZUs2MjcxSy1MVjJrZGNBVkJ3ZkhnUWVWZTNHYlpyeDBaZG5IRjY3QVp2WEpsUTlXemx4LVJ0ZnNRMG8?oc=5)
-
----
-
-### [Can bubble tea cause leukemia? What is known after Dan Thy's death](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHl2aEI1YXh3Vzh0TDhCeGNxTkNWVlRnRkZ3R05kMVp6WFdfSXpsYW9JMHhUTUNvR0hOb2pTdFlrZkFsTjFYRkVqTWdLemtQNF9DNHgxRDZsUlpYZWJQQlZ3R1A3RDlHSjdWanloUDVWOE02Z2FtMXMtZndrbnd6bXB6WXFOdWFXNzN4cUtJTGVUZXRjdzRN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHl2aEI1YXh3Vzh0TDhCeGNxTkNWVlRnRkZ3R05kMVp6WFdfSXpsYW9JMHhUTUNvR0hOb2pTdFlrZkFsTjFYRkVqTWdLemtQNF9DNHgxRDZsUlpYZWJQQlZ3R1A3RDlHSjdWanloUDVWOE02Z2FtMXMtZndrbnd6bXB6WXFOdWFXNzN4cUtJTGVUZXRjdzRN?oc=5)
 
 ---
 

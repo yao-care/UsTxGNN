@@ -3,9 +3,9 @@ layout: default
 title: "ischemic stroke (cerebral infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ischemic stroke (cerebral infarction). 7 articles, 4 related drugs."
+description: "Health news about ischemic stroke (cerebral infarction). 6 articles, 4 related drugs."
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # ischemic stroke (cerebral infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ischemic stroke (cerebral infarction)?">
-<strong>ischemic stroke (cerebral infarction)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>ischemic stroke (cerebral infarction)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “ischemic stroke” and
 </ul>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Identification of microbiota-host genes associated with prognosis of ischemic stroke patients with overweight](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTm1DMHdSOGxYcjN1WjA1NmY3U3NYb1B0QU0yVmNnUTlIWEVjZVlnMzUtNzhNdVU5cGtLSnhLM29pN0dpbkY3RTU1eVRwS0lnU2J0QV80MURvRFgzaU04ZHYxMmN5THotVXZYamd5YUwzc291a2VDMWpWTFBWYnhibkJEWElXUWhQSnRKaGIwUTNKVHFmQjFXRXc4T1VURHRKbmo3VjRpMHhPQQ?oc=5)
 
@@ -78,14 +78,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOY2xyVmZZaH
 2026-12-08
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
----
-
-### [Early Cardiac Surgery appears safe in patients of Infective Endocarditis complicated by Ischemic Stroke:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
-
-2026-11-30
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeHd0SUVNS2t0N1hTRkZJYU5CeWMtc0ZwUG9yX3BfMlRlbzd0eDVmUUZaY3hCNTJmeDFQc1RfYllDVzltZDA0TTJxU1V5dDFvZ21keFRRZmxKbFl0eUY0RFlUZU1RVmNlU1ZRRXd2WTNwR1FZV2JSOHdCTTcyanM5dE9mNHhMTU5UcGxkRzEtQWJ6bHhwVERfLUVkVGp3OEZmWER6cndYMlhLQkZ4dzYtMVhGSUNXZWFSOWd1T0lXbExWSnhqRFZLSDF1UTFOM3RxRE1mcThzUUpUM3o3NFJ0N2xiMndRbEFTMFdSa0xlOUFVR2fSAfMBQVVfeXFMT3h3dElFTUtrdDdYU0ZGSWFOQnljLXNGcFBvcl9wXzJUZW83dHg1ZlFGWmN4QjUyZngxUHNUX2JZQ1c5bWQwNE0ycVNVeXQxb2dtZHhUUWZsSmxZdHlGNERZVGVNUVZjZVNWUUV3dlkzcEdRWVdiUjh3Qk03MmpzOXRPZjR4TE1OVHBsZEcxLUFiemx4cFREXy1FZFRqdzhGZlhEenJ3WDJYS0JGeHc2LTFYRklDV2VhUjlndU9JV2xMVkp4akRWS0gxdVExTjN0cURNZnE4c1FKVDN6NzRSdDdsYjJ3UWxBUzBXUmtMZTlBVUdn?oc=5)
 
 ---
 

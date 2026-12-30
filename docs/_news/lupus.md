@@ -3,7 +3,7 @@ layout: default
 title: "autoimmune disease (lupus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune disease (lupus). 28 articles, 2 related drugs."
+description: "Health news about autoimmune disease (lupus). 27 articles, 2 related drugs."
 permalink: /news/lupus/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune disease (lupus)?">
-<strong>autoimmune disease (lupus)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
+<strong>autoimmune disease (lupus)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “autoimmune disease” 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [The CAR-T cell revolution: Remodeling immunity to conquer autoimmune disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtbUJIZXNsQkdrTGpaQjVYenZWOTJHM19lNUlVRHFYaGxRU1dLMWpIUHRfeldraUQ5dzc2bnU1R21CcS1leGl4WTM2US03aHBlYm9HcFZkaGdaRXFO?oc=5)
 
@@ -246,14 +246,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTByS19aS
 2026-12-04
 
 Source: [Mugglehead Investment Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkVLcjBoaWZQdHJ0cG5veUNnUl9WNkg5bWxUUjNMNnd0OW1fOTdzQXgwU0g4YzFrZTE1WThuREZPRGhhN1g1dVBVWWVyWWt1bVdDRG5nSG1uMXhCZkwwalRRbEFMckxmS3RGM1NEVktjU0trRkhuSGs4d2ktNlE1Z29BZnc?oc=5)
-
----
-
-### [Lupus Nephritis Linked to Higher Heart Risks](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVZFRDdEemFsT0lXTzVpaGZCaDlpcjBQcU1MZEQxcDVmWWFvQ3lLVE96NlZjeTNKT1V6RENQWGdwcm1mMEVLeHhhRzFVT3hYV1Ayek13TE9LN3ktSTBsc1lqRy1KNk5Ya0VmcUhvTUJ2WF9NeVpSQ3dxZDBWRjd1X1dvcko?oc=5)
-
-2026-11-30
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVZFRDdEemFsT0lXTzVpaGZCaDlpcjBQcU1MZEQxcDVmWWFvQ3lLVE96NlZjeTNKT1V6RENQWGdwcm1mMEVLeHhhRzFVT3hYV1Ayek13TE9LN3ktSTBsc1lqRy1KNk5Ya0VmcUhvTUJ2WF9NeVpSQ3dxZDBWRjd1X1dvcko?oc=5)
 
 ---
 

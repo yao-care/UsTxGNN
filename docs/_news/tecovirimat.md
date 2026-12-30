@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Tecovirimat News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 </div>
 
 ## Related News (26)
+
+### [Masks mandatory in areas of Greek hospitals due to coronavirus, flu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
+
+2026-12-29 <span class="news-indication-tag">co-infection</span>
+
+<span class="news-basis">Link: “co-infection” → predicted indication “coinfection” (L5)</span>
+
+Source: [Euronews.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
+
+---
 
 ### [Technology should take on more work so you have to do less: Utsav Malhotra on NOMA and the IntelliFlow air purifier launch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
 
@@ -289,16 +299,6 @@ Source: [The Architect’s Newspaper](https://news.google.com/rss/articles/CBMic
 <span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODRRQWUtN3F3TGNPaW84NlNPUzdBenN2UE1CZnA2VEc5bGJKbk1JUm5nMzBlLUFDX3ZmSTJsemROSldBUVpsQm9kNHBycElhSVE4VFhqazh4N2lwZmRxZXk3U2Rnb3dOc0w2VzM2dk4zNzRpTktBRUxtLXFITURyMk9hOXRDY2ZjTVdMTnlFbGZIZGtwMy1BVEhqWVcxN2Vfcmpad2tmYUNUR3N1c2wxcXlRbnRwWG1SakNCeUtUN2wxZ3k1eXVYXw?oc=5)
-
----
-
-### [Noma Security | When authorized AI agents go off task](https://news.google.com/rss/articles/CBMibEFVX3lxTE1nUWtJZjA1dHczYUxkX2pkN1hXZlYxZ3FLZF91dVZJaWZVZGMyR0l4Z0E4WGpkQVlHbDlwWC1zZ2MzTktQWGVwSlpPR2pVUlZLa0dOU2xTTV9hY3NlZWRoYnlpazI2YUJCRzVuVw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [Ynetnews](https://news.google.com/rss/articles/CBMibEFVX3lxTE1nUWtJZjA1dHczYUxkX2pkN1hXZlYxZ3FLZF91dVZJaWZVZGMyR0l4Z0E4WGpkQVlHbDlwWC1zZ2MzTktQWGVwSlpPR2pVUlZLa0dOU2xTTV9hY3NlZWRoYnlpazI2YUJCRzVuVw?oc=5)
 
 ---
 

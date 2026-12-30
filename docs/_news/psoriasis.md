@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about skin condition (psoriasis). 39 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # skin condition (psoriasis) News
@@ -40,6 +40,14 @@ This page brings together the latest health news about “skin condition” and 
 </div>
 
 ## Related News (39)
+
+### [Psoriasis is mistaken for a rare disease, warning of complications due to seeking help from all directions.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
+
+2026-12-30
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
+
+---
 
 ### [Placental Transfer and Pregnancy Outcomes With Psoriasis and Atopic Dermatitis Biologics - Dermatology Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3RWN1FfZVl4cWZTaWRvZDdrWVdseDBMeHBwLVQxRG9aVFFoWnJvR3RMTTJIN3J4dzAxazc1YzNvQk5yaGFyXzVLMFhhTHBSNDZoVjJ3UGVJRkJyMTlMZnZMN29pLUg2c2w2aURKSGYxUDBZb29TSnZyeDVsQnYxeFFHeHVzWmdYZFZDNWFtc2tMMUxobl9LcU1MaTdsTDZ2TTZkb0x5aFIyZWFkQV80RkhCLXoyZXNCcDJUZHNweUlKRjJM?oc=5)
 
@@ -342,14 +350,6 @@ Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTW
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
-
----
-
-### [Individualizing Biologic Selection in Psoriatic Disease - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZHgtUjEyVkZEVnk4N1VvaWYxVFZqMjlhZGNkNjRVdGwzSWxkZ1lESGl6ME4yMTg0WW1TRjhVekJ5MmFQZDM5MVdJUFh4Z0hLYk55UE5iVGlSa1dOVjJSZ2lybUVGbWhkTFFfVlFLdG9LQkpXNHFrUGRGOE1SQk8tbGZkaVRURHl2REE1NjZ1c1BmWTZZajFVZw?oc=5)
-
-2026-11-30
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZHgtUjEyVkZEVnk4N1VvaWYxVFZqMjlhZGNkNjRVdGwzSWxkZ1lESGl6ME4yMTg0WW1TRjhVekJ5MmFQZDM5MVdJUFh4Z0hLYk55UE5iVGlSa1dOVjJSZ2lybUVGbWhkTFFfVlFLdG9LQkpXNHFrUGRGOE1SQk8tbGZkaVRURHl2REE1NjZ1c1BmWTZZajFVZw?oc=5)
 
 ---
 

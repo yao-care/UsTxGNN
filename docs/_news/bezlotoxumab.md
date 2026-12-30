@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bezlotoxumab. 10 predicted indications."
 permalink: /news/bezlotoxumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Bezlotoxumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Open Surgical Approach for Nutcracker Syndrome and Pelvic Congestion Syndrome in a Patient With Allergy to Iodinated Contrast Medium](https://news.google.com/rss/articles/CBMigAJBVV95cUxQM3pSWm12VzhmVzd6VHZUWlZzX0txUWoySGlPa1REdHJfMG5zM1FjNXJMLXVTSGRPNGxxdldpNjRKMUhWZW5Vd1gtNkNwRTFWTjBhb3k5VkNVM2Zua05BeUNLTTFJSXE4RGE0M2JpVzJqUHNGZ0N3Q3NQZnVUTk5sbHJadzdVNGlNT2o0eHRGQTNGeVhzQlFLTjEwUktZd2hESVpFSzdUVnZtMEdqbFh1cG1lcWp2a0o3bUgxaDRuX3hQeTJQUkRFa3hIX0xtU0dIQ0F2S3V0VU1wMVZMcEhjUkRrNEFGWmtpLUZXNkZDT3hxRGlaa1g2MGI3eXZKenM4?oc=5)
 
@@ -111,16 +111,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtEUX
 <span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
 
 Source: [Wisconsin Examiner](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1BueWNNa2lRQVNjcGtWWVQ1TzFMXzJjMXRXN3R0UVEyZENsSXdGb25rZF9mOFc1eTM5TGR1bU5PeVB5NWE1UUNTWmdsN3RiSVlUdV96d0dJQndseklhRG1GVUVNY3hTODZkUVJGa3A1YlJGZG1veXB1TnhJNE9DQzl2Uk1qUkM1bzkzdE4xX3h4bkdfTl9fYzgyVk9TZmlBUW1fNndLdlJNOHVMTGJ3SEVpem1WRk9GTEw1Wnlvb2RHUlVFQmszb0M1SjhpUC12anlIMjFYd192QQ?oc=5)
-
----
-
-### [Keralam: Woman survives cardiac arrest, massive bleeding from ectopic pregnancy after timely surgery](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1doOExtbnl2MlA5cWtLdmU2cGNoRnNhQml4TzdPMEpuR2NqcVFyRVpvbUV3TDdpUG9ZQlBKY2h5ZjN1QUVYR08zMlZBcmh2Sm10Q0VjMTRhR0o1bF9GVDZOSkR4aUNlUWdGUm12WEZfMW04UFhUMG5vWXo2U0doall0cjZvQjg0b2RFN0c4UC1VeHI0aFdqdU1SS2ppOUdsaGJzZ2l4UjZINHVOR0ZRNzllNnA5TjVzSTBzMU9HVTk2WWlycXBUT0F3U3JfUdIB0wFBVV95cUxNdWowNXRQNk9TSGxvcE01dGR5eDg1dEMzVmNKNWxVWEZ6VElaNllJZlA0Y0oxZndVSHBBSWlITVFxLUNDcHYzOUFuelk3MVRJWG1wZTdxX0FwSC0zUWxkb21Lc1dYUThxTHpOcXU5ZmxMRDJPQkxtRXIwaWpHSUF0ZjBoZTJKSDJtWlIyNnRNRHRmWFZ0OU1fY1RGTWRoV1dVd1o0SUdmU3cxUXFYU0RrZWhFMUhxYUttVkgxWkNwMnZHdHNrb0ZEaWNaWHFqYzcwa0FF?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ectopic pregnancy</span>
-
-<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM1doOExtbnl2MlA5cWtLdmU2cGNoRnNhQml4TzdPMEpuR2NqcVFyRVpvbUV3TDdpUG9ZQlBKY2h5ZjN1QUVYR08zMlZBcmh2Sm10Q0VjMTRhR0o1bF9GVDZOSkR4aUNlUWdGUm12WEZfMW04UFhUMG5vWXo2U0doall0cjZvQjg0b2RFN0c4UC1VeHI0aFdqdU1SS2ppOUdsaGJzZ2l4UjZINHVOR0ZRNzllNnA5TjVzSTBzMU9HVTk2WWlycXBUT0F3U3JfUdIB0wFBVV95cUxNdWowNXRQNk9TSGxvcE01dGR5eDg1dEMzVmNKNWxVWEZ6VElaNllJZlA0Y0oxZndVSHBBSWlITVFxLUNDcHYzOUFuelk3MVRJWG1wZTdxX0FwSC0zUWxkb21Lc1dYUThxTHpOcXU5ZmxMRDJPQkxtRXIwaWpHSUF0ZjBoZTJKSDJtWlIyNnRNRHRmWFZ0OU1fY1RGTWRoV1dVd1o0SUdmU3cxUXFYU0RrZWhFMUhxYUttVkgxWkNwMnZHdHNrb0ZEaWNaWHFqYzcwa0FF?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "autoimmune disease (lupus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about autoimmune disease (lupus). 26 articles, 2 related drugs."
+description: "Health news about autoimmune disease (lupus). 28 articles, 2 related drugs."
 permalink: /news/lupus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # autoimmune disease (lupus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about autoimmune disease (lupus)?">
-<strong>autoimmune disease (lupus)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
+<strong>autoimmune disease (lupus)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “autoimmune disease” 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [The CAR-T cell revolution: Remodeling immunity to conquer autoimmune disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtbUJIZXNsQkdrTGpaQjVYenZWOTJHM19lNUlVRHFYaGxRU1dLMWpIUHRfeldraUQ5dzc2bnU1R21CcS1leGl4WTM2US03aHBlYm9HcFZkaGdaRXFO?oc=5)
+
+2026-12-28
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtbUJIZXNsQkdrTGpaQjVYenZWOTJHM19lNUlVRHFYaGxRU1dLMWpIUHRfeldraUQ5dzc2bnU1R21CcS1leGl4WTM2US03aHBlYm9HcFZkaGdaRXFO?oc=5)
+
+---
+
+### [Severe Palmoplantar Hyperkeratosis in Erythema Elevatum Diutinum With Lupus-Spectrum Serologic Abnormalities and Clinical Improvement During JAK Inhibition: A Case Report](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeFRvS3hrZnMzM1gzR1dwZS1BS01ra0JxblNEMkJoVjVrTGxDMlJlYzlLcVdyQ3VQN3B2MU9Kd2ZFSzMzOGY3MkpCdGl5S2RXTHJyc2dGeTVaOTZmSkNWRnpyeGdwR0F2YkxaNFFmUjh6UG5KS01VMTNWRlBCR3ZNLUw1NkpOZk56d21zUjhvYS1waTVsT1czUkI3eFNyUTdOcTdIekQ2aUVMeG1lUUs0a2xaWTNJdUFCSnVqQ3dIX05GMzdaZm9QSE85S2FvUEJGdjNONWtwdm5JeGpXWXJvTElZTmNyOHpOWklhRklPRU1SSE9Bc3F6YXV3cmcxQUNUNTd4aWJKOUFwaEwzaUFkTzl2UG50cmhiLVFGYU12Qy1CczEtdDkzbkhLZVg2X010OGc?oc=5)
+
+2026-12-28
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisgJBVV95cUxQeFRvS3hrZnMzM1gzR1dwZS1BS01ra0JxblNEMkJoVjVrTGxDMlJlYzlLcVdyQ3VQN3B2MU9Kd2ZFSzMzOGY3MkpCdGl5S2RXTHJyc2dGeTVaOTZmSkNWRnpyeGdwR0F2YkxaNFFmUjh6UG5KS01VMTNWRlBCR3ZNLUw1NkpOZk56d21zUjhvYS1waTVsT1czUkI3eFNyUTdOcTdIekQ2aUVMeG1lUUs0a2xaWTNJdUFCSnVqQ3dIX05GMzdaZm9QSE85S2FvUEJGdjNONWtwdm5JeGpXWXJvTElZTmNyOHpOWklhRklPRU1SSE9Bc3F6YXV3cmcxQUNUNTd4aWJKOUFwaEwzaUFkTzl2UG50cmhiLVFGYU12Qy1CczEtdDkzbkhLZVg2X010OGc?oc=5)
+
+---
 
 ### [Viral Infections Linked to Higher Autoimmune Disease Risk - Voice of Healthcare](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2ZqOXR2VUpueFhrYXJoaDU0V2M0eFlGT1p6TFlGVFdlZF91TTVPME1SMkk2YklYaURpamNTVE5ySlpRd0NwU0puYl9ManRVTEtCMWpPSWdua3lPdjBrd1ZmSVEzM3ZXcW5xajZLVmZaanRXY2VIcDZGTnBodFZkOGxVWkZFeEV1?oc=5)
 

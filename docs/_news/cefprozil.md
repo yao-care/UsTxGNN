@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Russia Reports More Than 11 Lakh Respiratory Infection Cases In A Week: Is Covid To Blame?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDh4RTRDSW1wakdlcVN5N2Y1SWhvajlqTHNuZ20wNnhDMnU5RDFWNzBnZUZ6UjJUZEZLc3BtYXJMNk1yWTZtVzJtTURxSDVUUXhKa29BQ3pUSUFGNzF6LWVCQ003RndIT3Z0eGFENjRrLUwtbG1FNEd3TEdoSlpPRmZCaDVJcDdRN2VSZVQtNWlJZVo0ejNMbm1qSkJIR2FPLWM1ZjhNT29iZTFuX0pvZVFkZjdjVGRNVll3N0Q3eTJzN21xSVZtSXZCcnkxX01oMVhwZW85Zw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">respiratory infection</span>
+
+<span class="news-basis">Link: “respiratory infection” → predicted indication “pneumonia” (L5)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDh4RTRDSW1wakdlcVN5N2Y1SWhvajlqTHNuZ20wNnhDMnU5RDFWNzBnZUZ6UjJUZEZLc3BtYXJMNk1yWTZtVzJtTURxSDVUUXhKa29BQ3pUSUFGNzF6LWVCQ003RndIT3Z0eGFENjRrLUwtbG1FNEd3TEdoSlpPRmZCaDVJcDdRN2VSZVQtNWlJZVo0ejNMbm1qSkJIR2FPLWM1ZjhNT29iZTFuX0pvZVFkZjdjVGRNVll3N0Q3eTJzN21xSVZtSXZCcnkxX01oMVhwZW85Zw?oc=5)
+
+---
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 

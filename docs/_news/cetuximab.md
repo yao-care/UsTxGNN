@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cetuximab. 10 predicted indications."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Cetuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Cetuximab?">
-<strong>Cetuximab</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Cetuximab</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Cetuximab with the latest he
 <li>thyroglossal duct cyst</li>
 <li class="indication-matched">cystic neoplasm<span class="indication-tag">📰 cystic neoplasm</span></li>
 <li>epiglottis neoplasm</li>
-<li class="indication-matched">pre-malignant neoplasm<span class="indication-tag">📰 precancerous growth</span></li>
+<li>pre-malignant neoplasm</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (31)
 
 ### [Avoiding Overtreatment: Darier Disease Mimicking Squamous Cell Carcinoma During Mohs Surgery](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
 
@@ -351,16 +351,6 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS
 <span class="news-basis">Link: “cetuximab” → the news mentions this drug; “colorectal cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
-
----
-
-### [Poppin' Hyun Joon Looks Much Thinner, Credits Wife for Catching Precancerous Growth](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dxVjlzQldzdi03cVVzQ3pyWG5EUFd2aF9FMEFFeHMwNVhyZFNRTWI0SzlwZW1wcmpTVWQtM1h4ZjBndGVZZE1IUGtnekJmVXIxSXd3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">precancerous growth</span>
-
-<span class="news-basis">Link: “precancerous growth” → predicted indication “pre-malignant neoplasm” (L5)</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FY2dxVjlzQldzdi03cVVzQ3pyWG5EUFd2aF9FMEFFeHMwNVhyZFNRTWI0SzlwZW1wcmpTVWQtM1h4ZjBndGVZZE1IUGtnekJmVXIxSXd3?oc=5)
 
 ---
 

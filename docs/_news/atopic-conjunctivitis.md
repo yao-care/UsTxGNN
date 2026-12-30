@@ -3,9 +3,9 @@ layout: default
 title: "atopic keratoconjunctivitis (atopic conjunctivitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic keratoconjunctivitis (atopic conjunctivitis). 2 articles, 5 related drugs."
+description: "Health news about atopic keratoconjunctivitis (atopic conjunctivitis). 3 articles, 5 related drugs."
 permalink: /news/atopic-conjunctivitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-30
 ---
 
 # atopic keratoconjunctivitis (atopic conjunctivitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about atopic keratoconjunctivitis (atopic conjunctivitis)?">
-<strong>atopic keratoconjunctivitis (atopic conjunctivitis)</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>atopic keratoconjunctivitis (atopic conjunctivitis)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “atopic keratoconjuncti
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [FDA Grants Breakthrough Therapy Designation to Isociclosporin for Atopic Keratoconjunctivitis - Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUotXzkyZUxZaFhNMnc4MXpLNGQ1RWc3RTlpUGRCbkdtR3p2OVVyLVZLUm93SFZBbHZpaFNPY0dEV1hrRm5Gc0VBZ1FaQlpPSHZrRkpNaXRKY1ExN3NUcVhTNTdGRzBHdURoZVRZZGNmbEFzMzNfVGtmT0w0ZHo0c2FnRElWck54bktocEVaNWd1M3JQVEY5TllOS1NkZXp1OEl0OWFJOW5sX2hBNnZlQTZkXzhHNk81amVPYkllUVI4OGVRVkxDcnAtWXY0OEotMTdtUkpfX3VhTWo4a1IyaNIB5gFBVV95cUxQZm92LUk3WG52NXd5TUJGX2Rrb2pEQ3QwdkhHcXplbVBpV2lQOEtnYklUWXVfS0pBdUgzbUl5U25nYWNtZGlqMlpWeUlxVGlXMzRUOXpQMnRQaEdFdVJ6bGR3QWk1aU8yaFIzOWt2QzFIc01pRjVCNnh1S0lpWmJmTjl1cWFHNU1uZ2FRckt0am9IRGUwcldSeFRJeVFNMnExZmpvTFg3LVNSVC03emY3LXE5N2ptUlY2enpaNnFxTEYwQVdmM0xpUDNKQ2xVU2dYeS1rb0l1SmNDSEZVZC1JODZGVHBkdw?oc=5)
+
+2026-12-26
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUotXzkyZUxZaFhNMnc4MXpLNGQ1RWc3RTlpUGRCbkdtR3p2OVVyLVZLUm93SFZBbHZpaFNPY0dEV1hrRm5Gc0VBZ1FaQlpPSHZrRkpNaXRKY1ExN3NUcVhTNTdGRzBHdURoZVRZZGNmbEFzMzNfVGtmT0w0ZHo0c2FnRElWck54bktocEVaNWd1M3JQVEY5TllOS1NkZXp1OEl0OWFJOW5sX2hBNnZlQTZkXzhHNk81amVPYkllUVI4OGVRVkxDcnAtWXY0OEotMTdtUkpfX3VhTWo4a1IyaNIB5gFBVV95cUxQZm92LUk3WG52NXd5TUJGX2Rrb2pEQ3QwdkhHcXplbVBpV2lQOEtnYklUWXVfS0pBdUgzbUl5U25nYWNtZGlqMlpWeUlxVGlXMzRUOXpQMnRQaEdFdVJ6bGR3QWk1aU8yaFIzOWt2QzFIc01pRjVCNnh1S0lpWmJmTjl1cWFHNU1uZ2FRckt0am9IRGUwcldSeFRJeVFNMnExZmpvTFg3LVNSVC03emY3LXE5N2ptUlY2enpaNnFxTEYwQVdmM0xpUDNKQ2xVU2dYeS1rb0l1SmNDSEZVZC1JODZGVHBkdw?oc=5)
+
+---
 
 ### [Atopic Keratoconjunctivitis Market Outlook 2026-2036: FDA](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkhyUzVRZWFSWU1ha3BOb2ttUmx0bDdRa0ZQcjlXdDJzT2hHR2Jsb1I0MEJyWjBxaEtFX0NvYVdhRmthN19qa0xhZGdLZFk4YnVyMVBBR1NLYk5hTkdjeVVUdmNjOWg0UkgxdTU5T2l6eWxwVVBhV3VJcXY4OXdYc29KS1hmeGFmU0E4NVZYZEx0Njh2Y0Rj?oc=5)
 

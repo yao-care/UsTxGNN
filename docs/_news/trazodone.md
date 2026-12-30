@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Trazodone News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <li>histrionic personality disorder (disease)</li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
-<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobia</span></li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobias</span></li>
 <li>Ohdo syndrome and variants</li>
 </ul></li>
 </ul>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 </div>
 
 ## Related News (50)
+
+### [During December’s short days, here’s a reason to be hopeful - The Washington Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmtnWDF1T2U3QVlsUWpBTDJFMk1mdE05OF81ZVZTNkppRmc4Mzg5T2VwTUtzNFUtd3pJazVlZVVHTV9TZHF0YlFxdHBqUERuUnV5ODV0X1dDazJFR0ppeVpSRWJlVWZGNlRjSzJKM01iSmNLWUlBT3VJLVBQbVNrSk00ODU3VWRqMk5uVHNPbUc0WG9LVGJHbS01dUQtWjlQQlE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmtnWDF1T2U3QVlsUWpBTDJFMk1mdE05OF81ZVZTNkppRmc4Mzg5T2VwTUtzNFUtd3pJazVlZVVHTV9TZHF0YlFxdHBqUERuUnV5ODV0X1dDazJFR0ppeVpSRWJlVWZGNlRjSzJKM01iSmNLWUlBT3VJLVBQbVNrSk00ODU3VWRqMk5uVHNPbUc0WG9LVGJHbS01dUQtWjlQQlE?oc=5)
+
+---
 
 ### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
 
@@ -190,6 +200,16 @@ Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFk
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
+### [Brain scans uncover striking age difference between people with depression and those without - UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L3)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5) · [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
-
----
-
-### [Colin Burgess Stars in IN THE MOUTH, Cory Santilli's Black-and-White Agoraphobia Horror Film Now Available Digitally](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L3)</span>
-
-Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
----
-
-### [Opinion: Judges buy into the state’s Krampus-phobia - The Gazette](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5)
-
-2026-12-09 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [The Gazette](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5)
 
 ---
 

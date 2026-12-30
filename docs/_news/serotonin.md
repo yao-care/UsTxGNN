@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Serotonin. 9 predicted indications."
 permalink: /news/serotonin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Serotonin News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Serotonin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
+
+### [Cubans tell of anxiety and fears over what could follow US strikes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+---
 
 ### [Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
 
@@ -520,26 +540,6 @@ Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FV
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
-
----
-
-### [Man in manic episode at Denny's on Wade Hampton Blvd, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNi1FX1h1ckFlUEoxc3ZVWjFfRXdGQ3J5VXJ6dk5TMG9Qel9nblRaektCX3JUdFhVUFM5T2F1MWVYVkhkc3NVdEE2VndsY3JYUWg5RHA3ZWJ4UjZTSFd2NTFLU2c5ekRPSGl2VmRwbi1HRnlEZFBKaWhCZzN4bFlDdmlqekZfeURIQjg4TW5JeW4xZ09tS1V5R2hnMG9Vcmw3NTRmT3JieFpoU1pKVW1nRXFRTVM4VWxFaU9PdFY4bnZmZw?oc=5)
-
----
-
-### [Cold weather, dry air, poor sleep: Why migraines get worse in Winter - India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [India Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOckhZR3JRdU9ZU1pQaE83QnN3bnRNdjladDl1VHlvbWltemRpbTVqbGtxeWItazNUVDF0NVFjZkZyZmxibkVKcUo1UkstNVdXR1lpVUw2VEp6dmFGMndQYjRGakZHNzc0RElhMGhycmZ2MmgwNjhCZEhhSGM0b1cyaEtWa3B6NnFidzdERmVELW9ycnJqTkM3eXU3bEpVSmZYMzllYjdFaDhTdVVmU2V6YjFxU0ZpTG5md2c3MUlDMXfSAcYBQVVfeXFMUFlnNFBmbzhGNUlQSE1jVTN0UUw0VjhuU3dlRmhUcThkMmd0RElOSXF2MFRTN3RZWDVWcy05czF4MzV2WjZfSFBFUzIxN1ZrajlhRV9PSEJZU3BEbDk2TExfYzJEWDloNjhjU0I5a3Y4YkFtU3pvcHEtY3UtT09MM2VzSWZmQm1pSHBJRXNJdjBHTkdsYVBhQVZIZVNXMTNBYjRZOG1nTmJBd0ZySk1fVkRXay1WTFZjcjZNQ1JZLW42TFd4Z3ZB?oc=5)
 
 ---
 

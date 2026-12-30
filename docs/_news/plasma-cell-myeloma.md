@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "multiple myeloma (plasma cell myeloma) News"
+title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple myeloma (plasma cell myeloma). 39 articles, 4 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 47 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
-# multiple myeloma (plasma cell myeloma) News
+# myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
-<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>47 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “multiple myeloma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “myeloma” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,71 @@ This page brings together the latest health news about “multiple myeloma” an
 </ul>
 </div>
 
-## Related News (39)
+## Related News (47)
+
+### [RNF7 Linked to Myeloma Growth and Bortezomib Resistance](https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3JEUGI0MjVqNDFrVHdRendHSS01WG5TWEYtZXJuX0NUQ0UyX0M4Mll4N2pMQXlmRFB4TnhMX3NiQ3h5eGhabTdXV1RhNmJKWGwtWjJZTEQ5LWpLZjVXdkl4UFdqb1AydFpqMG16MG5LSUZYV2xpOFJVZkVDanBmUnlWVzE5MWs?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3JEUGI0MjVqNDFrVHdRendHSS01WG5TWEYtZXJuX0NUQ0UyX0M4Mll4N2pMQXlmRFB4TnhMX3NiQ3h5eGhabTdXV1RhNmJKWGwtWjJZTEQ5LWpLZjVXdkl4UFdqb1AydFpqMG16MG5LSUZYV2xpOFJVZkVDanBmUnlWVzE5MWs?oc=5)
+
+---
+
+### [How Will Mezigdomide and CELMoDs Impact The Future of R/R Multiple Myeloma?](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQllIa3RDbXIwR1VyRS1CRk1SUVB4SDlNdjNWT1NyV1VKeDRsNWR4SV9IamtwLXBWbFM0OWRZbkVDZU1HaXhSVjBONk1kejJGRE84RUJWMmpMaURCUmN5Y3hHRVhZbi0tQ0wza1UtTThxd1Z1TmNlRktUdzJZOWMxVUZKb25zaTZjUU5rWGZYSUNWMkVvRndQZHBMb1JUY2lKX1NkMV9tTUZrY3hCbDBB?oc=5)
+
+2026-12-29
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQllIa3RDbXIwR1VyRS1CRk1SUVB4SDlNdjNWT1NyV1VKeDRsNWR4SV9IamtwLXBWbFM0OWRZbkVDZU1HaXhSVjBONk1kejJGRE84RUJWMmpMaURCUmN5Y3hHRVhZbi0tQ0wza1UtTThxd1Z1TmNlRktUdzJZOWMxVUZKb25zaTZjUU5rWGZYSUNWMkVvRndQZHBMb1JUY2lKX1NkMV9tTUZrY3hCbDBB?oc=5)
+
+---
+
+### [Balancing Treatment Efficacy and Quality of Life in Multiple Myeloma](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEhMNTVVaHhjbzA2ajkxakxIWXNSTERMXzNYUG1ucnlfNFkxaGVaRTkxMmxBQnJnVWotOVNpdFB5aFREd0luZGJmV2pGcDRlTXpua0xzcWJsazVxSzEyR09vZlA5WjNyVjRRMjJRNVhrY1N2U3VyZ01hZzU3dHJuT210UVY0bHZGVVZHSURSdDVWTFZlLWNZc3lLWEJfOGJ0dDlvZElB?oc=5)
+
+2026-12-29
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEhMNTVVaHhjbzA2ajkxakxIWXNSTERMXzNYUG1ucnlfNFkxaGVaRTkxMmxBQnJnVWotOVNpdFB5aFREd0luZGJmV2pGcDRlTXpua0xzcWJsazVxSzEyR09vZlA5WjNyVjRRMjJRNVhrY1N2U3VyZ01hZzU3dHJuT210UVY0bHZGVVZHSURSdDVWTFZlLWNZc3lLWEJfOGJ0dDlvZElB?oc=5)
+
+---
+
+### [Clinical Scenario: Treatment Selection After BCMA-Directed Therapy in Multiple Myeloma](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1ctakZNNWVUMkdsYXBOb25zTkF1TUVvMUJXYm9JdkhfbU9WR2Y4Nzh2R0ZWQV9QR2k1ZmFIZ3NSOWxBLU10NjBWQVprVW1rZ0c3S2UwcnBaY1M4SFV6bmVYZG4wd2t6dlNDVGJ6NXJyV3V5TWVnWFJLRXRvTTNpQ1ZSNkZpb3JVRU1qd3NCLUZNQjdiNktkcWdFeFVPczlkcmZUdVhpd1JaSGQ0NjZBSHZhUTBtZWF2d0MtNg?oc=5)
+
+2026-12-29
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1ctakZNNWVUMkdsYXBOb25zTkF1TUVvMUJXYm9JdkhfbU9WR2Y4Nzh2R0ZWQV9QR2k1ZmFIZ3NSOWxBLU10NjBWQVprVW1rZ0c3S2UwcnBaY1M4SFV6bmVYZG4wd2t6dlNDVGJ6NXJyV3V5TWVnWFJLRXRvTTNpQ1ZSNkZpb3JVRU1qd3NCLUZNQjdiNktkcWdFeFVPczlkcmZUdVhpd1JaSGQ0NjZBSHZhUTBtZWF2d0MtNg?oc=5)
+
+---
+
+### [What Myeloma's Definition of Cure Means for Oncology Nurses - Oncology Nursing News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5)
+
+2026-12-29
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5)
+
+---
+
+### [Saudi Arabia approves China's IASO Bio BCMA-targeted CAR-T for multiple myeloma](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2ZUd3cyU2NVYVZRSEVOUWFGclZJMmlVZzZIR2pEbHBIZ1ZJbThIMkExVUd0dzhvYWkwcXN1MTZGSTBzOTczVENTcDc2blZIOE45ZzZ1RWNobHlZZEd4YnFJR041WGJBbXBIY2pBWXk0Y3d2MWJ2SW92TnctZ0phRFZzZTI?oc=5)
+
+2026-12-29
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2ZUd3cyU2NVYVZRSEVOUWFGclZJMmlVZzZIR2pEbHBIZ1ZJbThIMkExVUd0dzhvYWkwcXN1MTZGSTBzOTczVENTcDc2blZIOE45ZzZ1RWNobHlZZEd4YnFJR041WGJBbXBIY2pBWXk0Y3d2MWJ2SW92TnctZ0phRFZzZTI?oc=5)
+
+---
+
+### [Al-Ola Abdallah: CAR-T Expands Rapidly While ASCT Remains Central to Myeloma Care](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVGVyYmJhWHlYSnMweDlkWC1HSlExQXQzMEo0X3BOOUw4X3V5SjE3ZE1qdWpmd2xjMk5fTlpPZ3loNk5kMmdHcnJmRlU3eElVWmZNNnhLUE1BVEhrenJkZ1Q3cUVJM3c4d2tqVQ?oc=5)
+
+2026-12-29
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVGVyYmJhWHlYSnMweDlkWC1HSlExQXQzMEo0X3BOOUw4X3V5SjE3ZE1qdWpmd2xjMk5fTlpPZ3loNk5kMmdHcnJmRlU3eElVWmZNNnhLUE1BVEhrenJkZ1Q3cUVJM3c4d2tqVQ?oc=5)
+
+---
+
+### [Non-ICANS Neurotoxicity Is Rare but Severe After Ide-Cel in Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+2026-12-27
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+---
 
 ### [Elranatamab Improves Progression-Free Survival in Multiple Myeloma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXZDU0ZZOWVKQ1BwYmgtRUZGUUhKWWZ2NnAtekQ2dEI1MXUxdmwtSm0yOVoycGl0a0E4dzFUQnY0MWthTVFCdFhZSjEySHk4MVRKSHQyQmVvN3FwZFUwelB0N0MzQWg3TjlTSG5EMkJzbmRJTHNIcXF3MUtvYlVnOUd3OWNfNWhvZ3hSR1hWQkFvcElSRUhhSUpfODQ0ZHE0REIyTkVhREw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "panic disorder (anxiety disorder) News"
+title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about panic disorder (anxiety disorder). 50 articles, 6 related drugs."
+description: "Health news about anxiety (anxiety disorder). 50 articles, 6 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
-# panic disorder (anxiety disorder) News
+# anxiety (anxiety disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about panic disorder (anxiety disorder)?">
-<strong>panic disorder (anxiety disorder)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>50 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “panic disorder” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anxiety” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -43,6 +43,22 @@ This page brings together the latest health news about “panic disorder” and 
 </div>
 
 ## Related News (50)
+
+### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+2026-12-30
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
+
+### [Cubans tell of anxiety and fears over what could follow US strikes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+2026-12-30
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+---
 
 ### [Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
 
@@ -425,22 +441,6 @@ Source: [Chosunbiz](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUx
 2026-12-09
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
----
-
-### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
-2026-12-08
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
----
-
-### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
-2026-12-08
-
-Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
 
 ---
 

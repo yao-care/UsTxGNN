@@ -3,9 +3,9 @@ layout: default
 title: "bladder infection (cystitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder infection (cystitis). 6 articles, 2 related drugs."
+description: "Health news about bladder infection (cystitis). 5 articles, 2 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # bladder infection (cystitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about bladder infection (cystitis)?">
-<strong>bladder infection (cystitis)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>bladder infection (cystitis)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bladder infection” a
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Can Bladder Infection Cause Erectile Dysfunction? - View pI6kpiLPI](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJDU2t6RTh5eThQLVpDYk5uMFhiM0VWMTdlYjczeDJQa1pVV2UtTEREQnU3SURxSEhyVlBjOGFRNUNzV3ZuaF8tLVgwak9QMDR6S2dmbXl5OEp2ZFdLSmhQYlllMkRTRDlKRDR0UUdSaXl6VEZIUVo2YkhmWjdiN1UzTDNtUnZFV3lEd3Npanl4VlkzWE5F?oc=5)
 
@@ -69,14 +69,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG
 2026-12-01
 
 Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbmNpcEZCQzlUTnV4VVhjZjd0d2piYU90dS1XOHRPZjY3NURfenFjQUVKb3FMTWI3Y1RKLVNQcUljVWdhbjlIb2ZLVDZHUHFRQy1lUnQyQ2xoaUNGdlVNZkFwZGhMclY0UEd1MmU0UmVLV2RVZzBrQVBDWQ?oc=5)
-
----
-
-### [Lucas Bio's cystitis drug candidate receives orphan drug designation in Korea](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZOMUNqT0NCeUlSdDlvMktMMWhPVmUtaEVsSjZkZ2RaczVzNXlnRlMxUE1sTTd6cFRVd05XUXB1YTdxUmhsR3dGT0tFMGZZVTdvOEIxM1RNd091TjhFWEFTWVBody1zc3BpV0RsWlNERjZRT0VzcHJQdXhpYWlPWNIBlAFBVV95cUxOWW1UUDZwNS14cVVjVjhLWi1Lelh2V2stcTJEamVmVEwxem5YQzFMbVhtOUk5aEdIUmlHSmN3YmJ4dlpmUVJER09tM3pGQVlpMGJULXJrSko4VlJVWU13akFXUHZXM0FZQVlUQnphWHNUT3V4S2Q5WjFjX0RRVF8tUXRyb19LanZuZ2Z0d1ZEY3FOeTU5?oc=5)
-
-2026-11-30
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZOMUNqT0NCeUlSdDlvMktMMWhPVmUtaEVsSjZkZ2RaczVzNXlnRlMxUE1sTTd6cFRVd05XUXB1YTdxUmhsR3dGT0tFMGZZVTdvOEIxM1RNd091TjhFWEFTWVBody1zc3BpV0RsWlNERjZRT0VzcHJQdXhpYWlPWNIBlAFBVV95cUxOWW1UUDZwNS14cVVjVjhLWi1Lelh2V2stcTJEamVmVEwxem5YQzFMbVhtOUk5aEdIUmlHSmN3YmJ4dlpmUVJER09tM3pGQVlpMGJULXJrSko4VlJVWU13akFXUHZXM0FZQVlUQnphWHNUT3V4S2Q5WjFjX0RRVF8tUXRyb19LanZuZ2Z0d1ZEY3FOeTU5?oc=5)
 
 ---
 

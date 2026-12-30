@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plerixafor. 6 predicted indications."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Plerixafor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Plerixafor?">
-<strong>Plerixafor</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
+<strong>Plerixafor</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Plerixafor with the latest h
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 

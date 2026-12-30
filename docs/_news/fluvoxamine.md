@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Fluvoxamine News
@@ -35,13 +35,43 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
-<li>narcissistic personality disorder</li>
+<li class="indication-matched">narcissistic personality disorder<span class="indication-tag">📰 narcissistic personality disorder</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
+
+### [Cubans tell of anxiety and fears over what could follow US strikes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+---
+
+### [Father of 12 Nick Cannon makes honest admission about narcissistic personality disorder diagnosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
+
+---
 
 ### [Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
 
@@ -173,6 +203,16 @@ Source: [Crosswalk.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9
 
 ---
 
+### [Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+
+2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+
+---
+
 ### [How coffee, pistachios, supplements may influence sleep: 3 takeaways - Medical News Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtSMlFsa2lHcHItcWNJbV9jb2dJV1V4Uld5NXFONXIwcC16bkl3blRYRWJBNVZ4Y3pEXzNzT1pCZ1ZWZFJILWdiVkRtUzhtelg5Szl6NkZwSWppNTVQdWhidHdkT0RMZ1VDV3RRX0pyNGJJZjJyWExZVGs0NGpYcUM4cjlmX3k2Z0Y1SFR4Qjh0MVIyVWVPQ1pkdWFncnh1Y3pMWkxNM3BuZw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">anxiety</span>
@@ -180,6 +220,16 @@ Source: [Crosswalk.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [Medical News Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtSMlFsa2lHcHItcWNJbV9jb2dJV1V4Uld5NXFONXIwcC16bkl3blRYRWJBNVZ4Y3pEXzNzT1pCZ1ZWZFJILWdiVkRtUzhtelg5Szl6NkZwSWppNTVQdWhidHdkT0RMZ1VDV3RRX0pyNGJJZjJyWExZVGs0NGpYcUM4cjlmX3k2Z0Y1SFR4Qjh0MVIyVWVPQ1pkdWFncnh1Y3pMWkxNM3BuZw?oc=5)
+
+---
+
+### [Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [Newser](https://news.google.com/rss/articles/CBMinAFBVV95cUxNME94cE0wSVhEcjJEMnFtOVNraTBJSkJSd1R6Ym9WZmVqVUtGbHdUQzN0YlZOSEI5Z2NJYUxmajVEcWdZN3hNdEo5SUxBUHBldzM0a1gzd0pJeWtfeTJGMVBRUGpKQlcwMjdENkVrUGl6S29CMlJub0daamFaeWhPTWZ0MGQ5T1hRN3g4bFhQYnA5bFZEN1JHNTJKdVU?oc=5)
-
----
-
-### [The strange recovery in teenage mental health - Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Fraser Nelson's notebook](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTHZYT0tTSHJJTC1KTFBTTGUtOVN3UG1NVXBKTTlfNHNvMFdXYU5PX1Fya1JWMk1INjVwUlI0alNDVThmZ2dyOG43S3VYM0xZdER4czk2M1dGRHhmTlR5ZXo5QTVyMm1lQ3loUlBHakp0OVd4aGJmaGozek1kWk0?oc=5)
-
----
-
-### [Woman with anxiety and shortness of breath after funeral, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlVjb1JBUlo0YkJ2cVVQT3VEdlA0T29ZSUE1dVF3emlQYmlwclhNblhYLWlUNVA4M1AxX1Vycy1yRzhjcF9WU0stZkxxS01Pa0JQOVZ6NTFGQjZJd00wYWFOd21TZDA1N3p4N1JjZUpwWTVwQ1NSZG56U0hZUWN3bTNObExuSG52XzlmdUl1ZmljTkZySlZGZmdFU3pYVXlBYkJ1dWtuZXAxMVN1RVlrUVJ0RUh1dHduU1F6eGpGc1RUWk5XUVdpdlpRSVZ0UQ?oc=5)
-
----
-
-### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
-
----
-
-### [Wayne State study could change how we think about and treat anxiety - WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
-
----
-
-### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
 
 ---
 

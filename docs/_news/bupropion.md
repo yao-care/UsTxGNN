@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Bupropion News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 </div>
 
 ## Related News (50)
+
+### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
+
+### [Cubans tell of anxiety and fears over what could follow US strikes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFoenBBTXNyWWttUlFhNEl6emszdlVwX29CVk03SVJZQjNFM1VBSC1oU09Ld3kxTWVjTXZhLXQ2SDdBaDI5ZkMzMGRhcWlRUmQteDZBWS0yWGVxc1d5cXdyb01ZUWxNaXBzZ3Z0N3ZXSW1xaURlVndkMTFlU3R1ei1uVjlyM3VjcVdZUTMwUWdKLVVyb0p5TFowTQ?oc=5)
+
+---
+
+### [During December’s short days, here’s a reason to be hopeful - The Washington Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmtnWDF1T2U3QVlsUWpBTDJFMk1mdE05OF81ZVZTNkppRmc4Mzg5T2VwTUtzNFUtd3pJazVlZVVHTV9TZHF0YlFxdHBqUERuUnV5ODV0X1dDazJFR0ppeVpSRWJlVWZGNlRjSzJKM01iSmNLWUlBT3VJLVBQbVNrSk00ODU3VWRqMk5uVHNPbUc0WG9LVGJHbS01dUQtWjlQQlE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmtnWDF1T2U3QVlsUWpBTDJFMk1mdE05OF81ZVZTNkppRmc4Mzg5T2VwTUtzNFUtd3pJazVlZVVHTV9TZHF0YlFxdHBqUERuUnV5ODV0X1dDazJFR0ppeVpSRWJlVWZGNlRjSzJKM01iSmNLWUlBT3VJLVBQbVNrSk00ODU3VWRqMk5uVHNPbUc0WG9LVGJHbS01dUQtWjlQQlE?oc=5)
+
+---
 
 ### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
 
@@ -334,6 +364,16 @@ Source: [Women's Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBRM1
 
 ---
 
+### [Brain scans uncover striking age difference between people with depression and those without - UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
+
+---
+
 ### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">ADHD</span>
@@ -501,46 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQc
 <span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
-
----
-
-### [Depression and Anxiety Formed Distinct Communities in Interns’ Survey Responses](https://news.google.com/rss/articles/CBMipgFBVV95cUxObVZSUXhJXzYwZkh3Y1FsRXNXN2NDQ2dtbmdHMy15X1R2MUFEUjEzaEFGbmJWelAwTmFaenBCZmJ5cHQzb1FjNGtCNWxpSnFTZ3hkRGk4WE5pUXFQeExGZVh0MndRT3B3c0IxdW1QQ1lleWgwTDJaZTZrcVZEN1pXTVlDNWJTbDlDMmVkRzhGdmxmTkFiVmRRMjZRUVFmaVZwcVQ3VWZ3?oc=5)
-
-2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxObVZSUXhJXzYwZkh3Y1FsRXNXN2NDQ2dtbmdHMy15X1R2MUFEUjEzaEFGbmJWelAwTmFaenBCZmJ5cHQzb1FjNGtCNWxpSnFTZ3hkRGk4WE5pUXFQeExGZVh0MndRT3B3c0IxdW1QQ1lleWgwTDJaZTZrcVZEN1pXTVlDNWJTbDlDMmVkRzhGdmxmTkFiVmRRMjZRUVFmaVZwcVQ3VWZ3?oc=5)
-
----
-
-### [MEF to Host Parent Webinar on Navigating ADHD](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWTdFTXpldVpBa0ZvbkhMQWtnSWVQSGw4MS01Nm5lMkRNc1VkTDl6S2Q4bXltZk5kZzk3TkpLWnBZWjd1UGw5TmI4ZWw0LXEzRC1LbUhhUDU1cGN0OHJkdEpfaGtZTXdwaTJtTGhPU1Z0Ympt?oc=5)
-
-2026-12-21 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [COLlive](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwWTdFTXpldVpBa0ZvbkhMQWtnSWVQSGw4MS01Nm5lMkRNc1VkTDl6S2Q4bXltZk5kZzk3TkpLWnBZWjd1UGw5TmI4ZWw0LXEzRC1LbUhhUDU1cGN0OHJkdEpfaGtZTXdwaTJtTGhPU1Z0Ympt?oc=5)
-
----
-
-### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
-
----
-
-### [Andy Burnham’s ADHD politics](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcjdyQUhxN19SbGkxN05rRWNUNjJVbl9GQkhjaUthZFdaWFVZTE5NRjNCMEpzWW1ic3AwY1FLTjdwWWgxcnlza29INTl5YTN2Z2xqbl9OOUxYSzZ3OU5jN0ZWSkc2S2Q2YUdwNzBBR1JWRzhFb2E3b28zakZpTU0?oc=5)
-
-2026-12-21 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
-
-Source: [NewsCord](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcjdyQUhxN19SbGkxN05rRWNUNjJVbl9GQkhjaUthZFdaWFVZTE5NRjNCMEpzWW1ic3AwY1FLTjdwWWgxcnlza29INTl5YTN2Z2xqbl9OOUxYSzZ3OU5jN0ZWSkc2S2Q2YUdwNzBBR1JWRzhFb2E3b28zakZpTU0?oc=5)
 
 ---
 

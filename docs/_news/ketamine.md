@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Could a popular 1990s party drug help treat long COVID? What researchers are exploring](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVlVSEQ5UjNSdk1RQXA0NFc1NmRqa0xHbWpLN3VLX0ZpN2RQZHRoM3N0cUdTTDQ5elpvcHliaU9zNjlPT0VoMENtTndTMXh2YnppZDhCQWlBckhSNlpoaHVHRWdRYVdiel82SjVIQ0RfeXNwOVJRMld3ejUzSXZBU3ZBRktOTGIwQm5mV19qdzNBMk4tZ0hyVzdtSThlQzVxSDVmWGNIZmg0d0hkcVNxY1lkZDlaMmJrcjE2bktwdGRpR1hTVHhjQdIB3AFBVV95cUxQUkJiOGRlMjRsQ3ROVHZoZURlVEsxaUk4b0owMlBuOFZsN1BIVW04SmtaM1Zod0RzZ0FHQkwzZUxpY2Nsc201djdESHdnMFlNREp3TnN1VUthdVFKaGxjSFExZ2ZBSnNDYl9odDRKclNRM2FTWnpGVXhjTVRxNVFwVktpc3lDNU55NFlGdnR5OVA5emdLSmdTLTdmT0xqWEVLZERxZzZ2bFpSVXVOMkJwMFJpdTg0Q1NjTUt2ZXBRem85bDRqT19jeHhNaDFhWkw1OUsyeTR6cDJKVFJV?oc=5)
 
@@ -52,6 +52,16 @@ Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVl
 <span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkdiekZBNk5FZmxyYU9QT0lSNjdqZ2lPNy03NjBMSjVCYmdud0N4WHRINmZjYWlMa180cEdZZmdQaS04bHMtUmZiUVBGaUFZYmk4ZHhjdS1FMFBlMTlTUVhxbC15TzcwLVEwemJqMWlHUmZtamxPemU2MlVlUTJJNkJjeWJaWXBQbERnY01mMDdzRDJfak12Vw?oc=5)
+
+---
+
+### [Ketamine Shows Promise in Pilot Trial for Long COVID Symptoms](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnIyT1FPUkptOWdhU21MclZXZmFPaTZ0clRVeFZab3pLRDJYbHhKbk9LUmtDTlNBZHBBMkVyMEwyMzJSNjF5cldvZlcyU0JDbGRVRFh6S0dVVnVIMXdYc3FNOGlFNmRXZW5odlByNVNNOGNRcHVKOHpRY0F6TjZuekprV2ZXTUUzQ2h6WUx0VmNtUQ?oc=5)
 
 ---
 

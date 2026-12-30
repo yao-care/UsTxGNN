@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Lenalidomide News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>myeloid leukemia</li>
+<li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>refractory cytopenia of childhood</li>
 <li>aregenerative anemia</li>
 <li>severe congenital hypochromic anemia with ringed sideroblasts</li>
@@ -37,6 +37,56 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 </div>
 
 ## Related News (50)
+
+### [RNF7 Linked to Myeloma Growth and Bortezomib Resistance](https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3JEUGI0MjVqNDFrVHdRendHSS01WG5TWEYtZXJuX0NUQ0UyX0M4Mll4N2pMQXlmRFB4TnhMX3NiQ3h5eGhabTdXV1RhNmJKWGwtWjJZTEQ5LWpLZjVXdkl4UFdqb1AydFpqMG16MG5LSUZYV2xpOFJVZkVDanBmUnlWVzE5MWs?oc=5)
+
+2026-12-30 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3JEUGI0MjVqNDFrVHdRendHSS01WG5TWEYtZXJuX0NUQ0UyX0M4Mll4N2pMQXlmRFB4TnhMX3NiQ3h5eGhabTdXV1RhNmJKWGwtWjJZTEQ5LWpLZjVXdkl4UFdqb1AydFpqMG16MG5LSUZYV2xpOFJVZkVDanBmUnlWVzE5MWs?oc=5)
+
+---
+
+### [Childhood Cancer Survivors’ Second Cancers Show Different Timelines](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVVPdXNTVUhxbUhiYjVWeTd4VW44Ti1IUm8tblVRVlpObkwzLWotTkIyOTI1cGdueWFWZ2VveFViaEd1TThpdzF0TkNNY0xodmJNRTk1cWRrVkF2Mjc0V2ZtcHpFazY3MUh6TVFwb3ZtSXdablQyY0U1Qjl1OG9vOThiWThTVnZkbjJIbU9kc2RoMlREZEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVVPdXNTVUhxbUhiYjVWeTd4VW44Ti1IUm8tblVRVlpObkwzLWotTkIyOTI1cGdueWFWZ2VveFViaEd1TThpdzF0TkNNY0xodmJNRTk1cWRrVkF2Mjc0V2ZtcHpFazY3MUh6TVFwb3ZtSXdablQyY0U1Qjl1OG9vOThiWThTVnZkbjJIbU9kc2RoMlREZEE?oc=5)
+
+---
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
+
+### [J&J Blood Cancer Drug Shows Strong Early Trial Results - Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+---
+
+### [How Will Mezigdomide and CELMoDs Impact The Future of R/R Multiple Myeloma?](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQllIa3RDbXIwR1VyRS1CRk1SUVB4SDlNdjNWT1NyV1VKeDRsNWR4SV9IamtwLXBWbFM0OWRZbkVDZU1HaXhSVjBONk1kejJGRE84RUJWMmpMaURCUmN5Y3hHRVhZbi0tQ0wza1UtTThxd1Z1TmNlRktUdzJZOWMxVUZKb25zaTZjUU5rWGZYSUNWMkVvRndQZHBMb1JUY2lKX1NkMV9tTUZrY3hCbDBB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQllIa3RDbXIwR1VyRS1CRk1SUVB4SDlNdjNWT1NyV1VKeDRsNWR4SV9IamtwLXBWbFM0OWRZbkVDZU1HaXhSVjBONk1kejJGRE84RUJWMmpMaURCUmN5Y3hHRVhZbi0tQ0wza1UtTThxd1Z1TmNlRktUdzJZOWMxVUZKb25zaTZjUU5rWGZYSUNWMkVvRndQZHBMb1JUY2lKX1NkMV9tTUZrY3hCbDBB?oc=5)
+
+---
 
 ### [Four Synchronous Colon Tumors of Distinct Histology, Including Large Cell Neuroendocrine Carcinoma: A Case Report](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdGFyLW9VeTZOTWU0MmRjYmw5ejZzZGw0anY3Q2FYS3h2X2l0c0tCR0VjTzBtSGM5UUNNYjBNeUdCYmZZbG16ZjBRV0NzMkVNaHhnVjJoTW5rWE8wSDJvV1BsNkt5UHhlQlJBSk5oRGQ2SzFxNVItTUtzWlhDMVFoaExRUE9KYy1aaWVMczdlUDJnc2s4SWZ0S1d0OG1FZFJ3bDNnQnI2TDNfZU9GQkZUOHNvdW83X1FoeTFFYXpQZlE3T1MyeWtUempKRFlzQktwQmwxelNFdklwT2FFTEJNN1BUdV8?oc=5)
 
@@ -138,6 +188,16 @@ Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMipwFBVV95
 
 ---
 
+### [Correcting Vitamin D Deficiency Could Cut Cancer Deaths By 13%](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [NDTV](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
+
+---
+
 ### [2026 in Review: Breast Cancer's Biggest Approvals, Trials, and Voices](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
@@ -145,6 +205,46 @@ Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMipwFBVV95
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
+
+---
+
+### [Balancing Treatment Efficacy and Quality of Life in Multiple Myeloma](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEhMNTVVaHhjbzA2ajkxakxIWXNSTERMXzNYUG1ucnlfNFkxaGVaRTkxMmxBQnJnVWotOVNpdFB5aFREd0luZGJmV2pGcDRlTXpua0xzcWJsazVxSzEyR09vZlA5WjNyVjRRMjJRNVhrY1N2U3VyZ01hZzU3dHJuT210UVY0bHZGVVZHSURSdDVWTFZlLWNZc3lLWEJfOGJ0dDlvZElB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEhMNTVVaHhjbzA2ajkxakxIWXNSTERMXzNYUG1ucnlfNFkxaGVaRTkxMmxBQnJnVWotOVNpdFB5aFREd0luZGJmV2pGcDRlTXpua0xzcWJsazVxSzEyR09vZlA5WjNyVjRRMjJRNVhrY1N2U3VyZ01hZzU3dHJuT210UVY0bHZGVVZHSURSdDVWTFZlLWNZc3lLWEJfOGJ0dDlvZElB?oc=5)
+
+---
+
+### [Clinical Scenario: Treatment Selection After BCMA-Directed Therapy in Multiple Myeloma](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1ctakZNNWVUMkdsYXBOb25zTkF1TUVvMUJXYm9JdkhfbU9WR2Y4Nzh2R0ZWQV9QR2k1ZmFIZ3NSOWxBLU10NjBWQVprVW1rZ0c3S2UwcnBaY1M4SFV6bmVYZG4wd2t6dlNDVGJ6NXJyV3V5TWVnWFJLRXRvTTNpQ1ZSNkZpb3JVRU1qd3NCLUZNQjdiNktkcWdFeFVPczlkcmZUdVhpd1JaSGQ0NjZBSHZhUTBtZWF2d0MtNg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1ctakZNNWVUMkdsYXBOb25zTkF1TUVvMUJXYm9JdkhfbU9WR2Y4Nzh2R0ZWQV9QR2k1ZmFIZ3NSOWxBLU10NjBWQVprVW1rZ0c3S2UwcnBaY1M4SFV6bmVYZG4wd2t6dlNDVGJ6NXJyV3V5TWVnWFJLRXRvTTNpQ1ZSNkZpb3JVRU1qd3NCLUZNQjdiNktkcWdFeFVPczlkcmZUdVhpd1JaSGQ0NjZBSHZhUTBtZWF2d0MtNg?oc=5)
+
+---
+
+### [What Myeloma's Definition of Cure Means for Oncology Nurses - Oncology Nursing News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2); “myeloma” → original (approved) indication</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5)
+
+---
+
+### [Saudi Arabia approves China's IASO Bio BCMA-targeted CAR-T for multiple myeloma](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2ZUd3cyU2NVYVZRSEVOUWFGclZJMmlVZzZIR2pEbHBIZ1ZJbThIMkExVUd0dzhvYWkwcXN1MTZGSTBzOTczVENTcDc2blZIOE45ZzZ1RWNobHlZZEd4YnFJR041WGJBbXBIY2pBWXk0Y3d2MWJ2SW92TnctZ0phRFZzZTI?oc=5)
+
+2026-12-29 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2ZUd3cyU2NVYVZRSEVOUWFGclZJMmlVZzZIR2pEbHBIZ1ZJbThIMkExVUd0dzhvYWkwcXN1MTZGSTBzOTczVENTcDc2blZIOE45ZzZ1RWNobHlZZEd4YnFJR041WGJBbXBIY2pBWXk0Y3d2MWJ2SW92TnctZ0phRFZzZTI?oc=5)
 
 ---
 
@@ -188,6 +288,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUD
 
 ---
 
+### [Al-Ola Abdallah: CAR-T Expands Rapidly While ASCT Remains Central to Myeloma Care](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVGVyYmJhWHlYSnMweDlkWC1HSlExQXQzMEo0X3BOOUw4X3V5SjE3ZE1qdWpmd2xjMk5fTlpPZ3loNk5kMmdHcnJmRlU3eElVWmZNNnhLUE1BVEhrenJkZ1Q3cUVJM3c4d2tqVQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVGVyYmJhWHlYSnMweDlkWC1HSlExQXQzMEo0X3BOOUw4X3V5SjE3ZE1qdWpmd2xjMk5fTlpPZ3loNk5kMmdHcnJmRlU3eElVWmZNNnhLUE1BVEhrenJkZ1Q3cUVJM3c4d2tqVQ?oc=5)
+
+---
+
+### [Can Racura Oncology (ASX:RAC) keep its three RC220 trials on schedule into 2027?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
+
+---
+
 ### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
@@ -195,6 +315,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUD
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
+
+---
+
+### [Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027 - New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5)
 
 ---
 
@@ -275,6 +405,16 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1KZEh
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RTRVZWRZS25ZUTN2RWF4c1NXMjVpQTZUWlAzYW94U0RORldwekpvUjJWTFNEMnYxUzRuTnFJUWVkMG5wUHY5dWJOZ2hmV1hrYzEtYTFHVFRZMXFOYnJYU2dWdjlTb1Rxb2YxZmhMNzEtb19lSHJUUFpLYW1QaE5rWTVXM3RRZm56RkVCRFRoV3VoMWdhNV8tdnVzUmw0TW9n?oc=5)
+
+---
+
+### [German Study Finds Uneven Follow-Up After Childhood Cancer](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ08zbzV5LURtNHp5aDJxenBBcE9KVnpQMEh3MGN4WlFkVHZ4eFhJelNWY25qN3BfMmZNVXBvZExCd01mQk9yTVBPTElsVHg0MDF0ckY5SzdIUm5RdlgtOXZYQlNZU1pVYjJuT3U2MVpIMGFEMnpsdVkyUHh3Z0N6cnhtY21keGgxRlRB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ08zbzV5LURtNHp5aDJxenBBcE9KVnpQMEh3MGN4WlFkVHZ4eFhJelNWY25qN3BfMmZNVXBvZExCd01mQk9yTVBPTElsVHg0MDF0ckY5SzdIUm5RdlgtOXZYQlNZU1pVYjJuT3U2MVpIMGFEMnpsdVkyUHh3Z0N6cnhtY21keGgxRlRB?oc=5)
 
 ---
 
@@ -378,6 +518,16 @@ Source: [Axios](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjl
 
 ---
 
+### [Tokyo BCG Strain Matches Standard Treatment for Bladder Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
+
+---
+
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
@@ -385,156 +535,6 @@ Source: [Axios](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPTnFMRXZVNjl
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
-
----
-
-### [Blocking just one protein supercharges the immune system against cancer - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE54LW5rRm4xenl6Q3labnQ3ajMzdlNvTTExMk1zUG9GZUtiZENQQ0U3N1JCazdMUkJiMTE3WUdkcXA1S0RyLUZTNDFrbTVtTnhsdGwtNWo0NnF5eUoyY2gzVWtFTmpuRXVEemhJZG1WZw?oc=5)
-
----
-
-### [CHOP and Penn opened new research institutes with major gifts in 2026, from brain cancer to heart disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Inquirer.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmI3VXc3dDVYY3dNY2NCcHVxeDY4OXVKYUR1bGszVHlZXzRpNnJWM3d3T3dsWlVSM21LVGp0N1BkR3ZSclU3aWpJY2ljdVBJTE5XOHFJaVUtRWlYWWREZmU4cWUxcWZxSlJ5b1Yxajh1NTQ4bmNTQUx5SmdkVmZTNDNVSXJmejdJUEh1OXVRNFZZRkFxSUtkZlgxWkR0R1lFdnpJU0hn?oc=5)
-
----
-
-### [Integrated Planning Linked to Better Outcomes in CPA Tumor Surgery](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
-
-2026-12-26 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
-
----
-
-### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
-
-2026-12-26 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
-
----
-
-### [Oral Health Linked to Higher Risk of Pancreatic Cancer, Say Oncologists](https://news.google.com/rss/articles/CBMif0FVX3lxTE1oa2JGTkFwMXpvMTVsdWlZbFMyYzNBbk44ajhvSlJ5RlVJY2Z4TGwzc0plbUh4UjJPVFRPaG5tb1JiUG1WSUE3eEM0RlpWSnVFcGFhZzRnMnZWQUs1U1FPbjRmam9acThITEYxc3Y2b1g3R096cS1LbDlMNkdYQms?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE1oa2JGTkFwMXpvMTVsdWlZbFMyYzNBbk44ajhvSlJ5RlVJY2Z4TGwzc0plbUh4UjJPVFRPaG5tb1JiUG1WSUE3eEM0RlpWSnVFcGFhZzRnMnZWQUs1U1FPbjRmam9acThITEYxc3Y2b1g3R096cS1LbDlMNkdYQms?oc=5)
-
----
-
-### [No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE8xQ0YwcWlPNWFwanRxekNZcDY2TXVqdTNUeGc5U2N0dE1nVncyUjdkYWdjXzkxcERxQkhhVVJUZDZ1UDltRkNYbWlzbDd4bndyWjVVcUs4Y1JWU004R0xPdDFBem5fOFNMaHNodkRPZw?oc=5)
-
----
-
-### [Unwanted colon cancer tests are showing up on doorsteps. Who is profiting? - Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Los Angeles Times](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa242Vjh3RjYxOUt5NERKUnFRMzFiSlo3bGlXR1pjYllmbTZsSV9PQ1lMZXJMQ0pqOElDeVFic3JWODdMYjY1dzFrSm9ucFNadFRDblViYXlpb1JRbFNNa3lSWmE0SnpDMFVQclNfY1BjU1lVb2dWR1pfLUtxVVlCcjdfOVo1dXNkZXRHQ3RBSXViZjJ1T2dTQTRSd2ptXzl2YkZONmFGSVVsZzFUb2hVZUxsRkk?oc=5)
-
----
-
-### [Xeljanz and Cancer: What You Need to Know - Top Class Actions](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUxlYVFXN2dZTTNTTUZYMU1FTzViVExDNnlUZmNIbGF6YTBmSVRCZEdZUlVBLXZmd0ItSlhmMURHUlVpUk5oLXA1cEt3N3UwVnVyQ1pacmN0QTI0ckctdnh5UGFTTldwN0FKQ08zSmJ5UThydDFxWWw3azNZUktUcU9ncjF6dE1kc3NjRDhQdXM0MmU1cXhoZjdtaDVsVmw5TGYxZ2J0eU4yeXRwUWdMUWpvREFGZlVhZktCYy1MREk?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Top Class Actions](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUxlYVFXN2dZTTNTTUZYMU1FTzViVExDNnlUZmNIbGF6YTBmSVRCZEdZUlVBLXZmd0ItSlhmMURHUlVpUk5oLXA1cEt3N3UwVnVyQ1pacmN0QTI0ckctdnh5UGFTTldwN0FKQ08zSmJ5UThydDFxWWw3azNZUktUcU9ncjF6dE1kc3NjRDhQdXM0MmU1cXhoZjdtaDVsVmw5TGYxZ2J0eU4yeXRwUWdMUWpvREFGZlVhZktCYy1MREk?oc=5)
-
----
-
-### [FDA Investigating Serious Malignancy Risk Linked to Gene Therapy - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNTlaN3BBMDQwbFlnc0NfYk9IVU5WVzMyY01JRWFZWGMwdVUtQ1RLTWk4NkJmcm1UdWRneGFCUEVlX0trYTZtRV9uemliSHphYzlsMXJTb3NBTU01YVNoeER6NzBUdHVpQkNYUjBGTEJGLWt3eWVxMDRHSTlDVmxvSDNBaGVyazA5WnRZZXN4bW9kTFlzOFVLUFYzVjRlSWp0eEhRbm1CWWVtRTl2bTJsMWtjN29HTUJVNE5MZm52c0lRY19PRWt3?oc=5)
-
-2026-12-26 <span class="news-indication-tag">malignancy</span>
-
-<span class="news-basis">Link: “malignancy” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNTlaN3BBMDQwbFlnc0NfYk9IVU5WVzMyY01JRWFZWGMwdVUtQ1RLTWk4NkJmcm1UdWRneGFCUEVlX0trYTZtRV9uemliSHphYzlsMXJTb3NBTU01YVNoeER6NzBUdHVpQkNYUjBGTEJGLWt3eWVxMDRHSTlDVmxvSDNBaGVyazA5WnRZZXN4bW9kTFlzOFVLUFYzVjRlSWp0eEhRbm1CWWVtRTl2bTJsMWtjN29HTUJVNE5MZm52c0lRY19PRWt3?oc=5)
-
----
-
-### [Barrow wife’s campaign for better help after husband's rare cancer diagnosis - NW Mail](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW03dkdxXzRHUHR1ckwwM2ZDVmM0dndmMF9rbmVMRGw4aGlwZ2J1S3QtcGFwMFAyS0ZoUC1aTW10Y0QzTURQdmt0QmtiLWh4MGpkUFZmOVZFNFoxU3pEZEVOY2kyaFlvdDBtVm04WVBHSm9DT2xiM0t5SjVUZGo0NFZHMkVyamd3WDV2Q0R2LWUtWmY3SGc?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [NW Mail](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNW03dkdxXzRHUHR1ckwwM2ZDVmM0dndmMF9rbmVMRGw4aGlwZ2J1S3QtcGFwMFAyS0ZoUC1aTW10Y0QzTURQdmt0QmtiLWh4MGpkUFZmOVZFNFoxU3pEZEVOY2kyaFlvdDBtVm04WVBHSm9DT2xiM0t5SjVUZGo0NFZHMkVyamd3WDV2Q0R2LWUtWmY3SGc?oc=5)
-
----
-
-### [Study suggests sunlight health benefits beyond Vitamin D | ITV News](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2pZOUlHdkpXN0Y3YVJ1SmZFb3FoTVpaWHZ5RGpIZHR5T1hmaUZNSkxudVhXejl2dkxvNDhEWDNfelZnRTdxODNzaU45Y0w1VGNmWTFjU0RDMmozVFlXbkk3dEtBWVZncEVETnMxZUp6RGZZZUUzU09pY0QxMlV2YzRTNlowUTBuY2ZOcXdYYnIxRV9mVW1r?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [ITVX](https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2pZOUlHdkpXN0Y3YVJ1SmZFb3FoTVpaWHZ5RGpIZHR5T1hmaUZNSkxudVhXejl2dkxvNDhEWDNfelZnRTdxODNzaU45Y0w1VGNmWTFjU0RDMmozVFlXbkk3dEtBWVZncEVETnMxZUp6RGZZZUUzU09pY0QxMlV2YzRTNlowUTBuY2ZOcXdYYnIxRV9mVW1r?oc=5)
-
----
-
-### [South girls basketball: Coach Chris Taglieri gets his Christmas miracle, beats pancreatic cancer](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3BLNEdIYUpHU3VMeDc1ZTh1R3NhaDZES3NCM1VrZWk2ejRXUXZPaHB4ZGFCSzQyTXVWQUdja0RIbUoxemtEYmFZeW0yc2lldVl4bkZING1XamRxRXpqbG5PODZJbTNoRDh1TURsWmY1a29yYnVUSlI4UEVMYkt5Wks5NXpUY25DT3ZVS0IxWkZlVW5wQ1p4cGR6bnRGRUgwNEtxWlJqUGMtZHRPV0hQRVlkUU5qYnktVXBPVHpOODBJb0xycnVfUi1Ob3NPbFk?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [News-Herald](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3BLNEdIYUpHU3VMeDc1ZTh1R3NhaDZES3NCM1VrZWk2ejRXUXZPaHB4ZGFCSzQyTXVWQUdja0RIbUoxemtEYmFZeW0yc2lldVl4bkZING1XamRxRXpqbG5PODZJbTNoRDh1TURsWmY1a29yYnVUSlI4UEVMYkt5Wks5NXpUY25DT3ZVS0IxWkZlVW5wQ1p4cGR6bnRGRUgwNEtxWlJqUGMtZHRPV0hQRVlkUU5qYnktVXBPVHpOODBJb0xycnVfUi1Ob3NPbFk?oc=5)
-
----
-
-### [Young-Onset Colon Cancer: 39-Year-Old Woman Dies Two Months After Diagnosis Following Years of Back Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">colon cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWRqNUpjNS1QNDhleXltZWprSEtUVkQ4LW9CQkpOLTNIVFQ4T0Zya0ZDYTFFSDdOdE42VUEyRU5uYVBNR0ZPSmQtbFl3YTkwMHdjZGdTWW0wU3RORXQ2TjBWV3lETUdNWXFJczBXX3VvUXIxanFuNUxLMVVOT00yWVNxWUlfX09iNFE?oc=5)
-
----
-
-### [Reflecting on the Importance of Federal Funding for Kidney Cancer Research – KidneyCAN](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IM1FTQl9qQ3lrMG1yRVREbDlETzM0M0hzNmpwT1pwV3hqNGp1X2ZCWHBGTHF1UW5nV0VvY0hEbnA5ZHBzdUpKNjNWUDVScEtMNUlkTk8xNHA1M3RkdzBqTHhsdDc4b2lBaDRV?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">kidney cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IM1FTQl9qQ3lrMG1yRVREbDlETzM0M0hzNmpwT1pwV3hqNGp1X2ZCWHBGTHF1UW5nV0VvY0hEbnA5ZHBzdUpKNjNWUDVScEtMNUlkTk8xNHA1M3RkdzBqTHhsdDc4b2lBaDRV?oc=5)
-
----
-
-### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
-
-2026-12-25 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">uveitis</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
 
 ---
 

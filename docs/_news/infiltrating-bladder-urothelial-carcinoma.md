@@ -3,9 +3,9 @@ layout: default
 title: "muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma). 8 articles, 2 related drugs."
+description: "Health news about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma). 9 articles, 2 related drugs."
 permalink: /news/infiltrating-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)?">
-<strong>muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “muscle-invasive bladde
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Shahrokh Shariat։ Discussing Phase III SunRISe-2 Trial Results on Bladder Preservation in Muscle-Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE1VdmNUdVR0cVQ3WjJQVGJQMm9EaUxjbkRORXJQeHc3ZWpmVFVqWG41TkJvcVNxZXdXNy1VWkVGbXZnNUpMREN1RmF2b3lIbXM0SnhjNEdjYlVvUHVFOV9IV3RQd1pqbGZtMWY4RGl6VEdqMHBhcnZF?oc=5)
 
 2026-12-24
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1VdmNUdVR0cVQ3WjJQVGJQMm9EaUxjbkRORXJQeHc3ZWpmVFVqWG41TkJvcVNxZXdXNy1VWkVGbXZnNUpMREN1RmF2b3lIbXM0SnhjNEdjYlVvUHVFOV9IV3RQd1pqbGZtMWY4RGl6VEdqMHBhcnZF?oc=5)
+
+---
+
+### [Relmada Therapeutics Submits Ind For Ndv-01 To Initiate Phase 3 Spectrum Program In Non-Muscle Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMilwJBVV95cUxQeWVrRWJUMWZTSU5vNVROblVITlo0Tmg3c2pSbllzOXVVRlZ4TUFHcWdLdFRvS3Y2SjIzMVhHaDVLQTVfM1NZb2JMc2oyVnpaMkZma0hZcUMzREM2b2ZDTHBZbUJZaHZyNlFVS3p0bVFkQWFFU1J3WThUVlptNnM0STZfSTBIaTdFemdKRG1JaEFUOUsya09fbDVkdkxxRjJ4SkxDMkJNQzFxcW85RENaMUxvNEJCWmhUdkp5Z0d1eU52VlRGRkZSdXRkck9zbFJtaGtva3BSVUxHbUxlNGc5RGRoUjVNX3k0RFJYQmtNVUgwRmRFOGNpLWhEdlVRNlExdnVUVnJmOUpRTDNvQXBrZVphR3IwQzQ?oc=5)
+
+2026-12-23
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMilwJBVV95cUxQeWVrRWJUMWZTSU5vNVROblVITlo0Tmg3c2pSbllzOXVVRlZ4TUFHcWdLdFRvS3Y2SjIzMVhHaDVLQTVfM1NZb2JMc2oyVnpaMkZma0hZcUMzREM2b2ZDTHBZbUJZaHZyNlFVS3p0bVFkQWFFU1J3WThUVlptNnM0STZfSTBIaTdFemdKRG1JaEFUOUsya09fbDVkdkxxRjJ4SkxDMkJNQzFxcW85RENaMUxvNEJCWmhUdkp5Z0d1eU52VlRGRkZSdXRkck9zbFJtaGtva3BSVUxHbUxlNGc5RGRoUjVNX3k0RFJYQmtNVUgwRmRFOGNpLWhEdlVRNlExdnVUVnJmOUpRTDNvQXBrZVphR3IwQzQ?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxNcS1rWjBhbmU2a1FWNlZlM1Nudi1EM2xGMmdnVC1RQTZmaGdtaWZaNVRxMFZQbjFRSnIyMkFNUGh3d1o3amxjTzRjZ2ZUQ1Z4REdKTHNGMUF3OWM3ZHJVNUgyNGlXQjNBaHc5Rmp1N3N6bzhKaGlmdThLWFVETkQ1ZGJETW9YN3VBUERrbjBCSFI0ZlhRM2V0cEZ0VlEtZw?oc=5)
 
 ---
 

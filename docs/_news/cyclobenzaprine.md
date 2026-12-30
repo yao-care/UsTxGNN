@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclobenzaprine. 3 predicted indications."
 permalink: /news/cyclobenzaprine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Cyclobenzaprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclobenzaprine?">
-<strong>Cyclobenzaprine</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
+<strong>Cyclobenzaprine</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Cyclobenzaprine with the lat
 <p><a href="{{ '/drugs/cyclobenzaprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
+### [How Will MIRA's Phase 2a Trial Test Ketamir-2 in Chemotherapy Nerve Pain?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+2026-12-29 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+---
+
+### [28-year-old woman treated for sciatic nerve pain, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGJUNFJPR3RmUm5nLU5tNXRvRFN3ZUFDV21oNU1YVzNWeWdUX0V1UlJzT2pVU0hiSl9VME1kaS0ya2tmS0d3OWFZbldMc1lxWUVUa3JnWlgwWkdqQm5VeGF1NUE0N2JBSFFDS0R1b1pJckxySmpDYUZ6UmRXcFd2R0t5T3JhbG82MTA5TXExSDhOX0hJUzVVZ3M2T0NmUTFsOGR1aVVmaDhmajFaZzRJZzJnakVVTk8xMEQ4M3hUbEJya2M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGJUNFJPR3RmUm5nLU5tNXRvRFN3ZUFDV21oNU1YVzNWeWdUX0V1UlJzT2pVU0hiSl9VME1kaS0ya2tmS0d3OWFZbldMc1lxWUVUa3JnWlgwWkdqQm5VeGF1NUE0N2JBSFFDS0R1b1pJckxySmpDYUZ6UmRXcFd2R0t5T3JhbG82MTA5TXExSDhOX0hJUzVVZ3M2T0NmUTFsOGR1aVVmaDhmajFaZzRJZzJnakVVTk8xMEQ4M3hUbEJya2M?oc=5)
+
+---
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
 

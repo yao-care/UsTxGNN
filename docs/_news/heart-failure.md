@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about heart failure. 50 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # heart failure News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “heart failure” and l
 </div>
 
 ## Related News (50)
+
+### [Not all ultra-processed foods are equal: which are linked to faster aging?](https://news.google.com/rss/articles/CBMia0FVX3lxTFBwUW9YUWlrMkJhSVBsZ09nVmhkZ0pjZ3cxU19WdzBIWllBeEx6MVc1SHdDUHNXVXlRdUxsYlNPU2tyOEdibnNfUFgtVVdVclhIYkFvT2JFQTFfOG1MYzIyT0NTOUpPYUtQTTNB?oc=5)
+
+2026-12-29
+
+Source: [Ynetnews](https://news.google.com/rss/articles/CBMia0FVX3lxTFBwUW9YUWlrMkJhSVBsZ09nVmhkZ0pjZ3cxU19WdzBIWllBeEx6MVc1SHdDUHNXVXlRdUxsYlNPU2tyOEdibnNfUFgtVVdVclhIYkFvT2JFQTFfOG1MYzIyT0NTOUpPYUtQTTNB?oc=5)
+
+---
 
 ### [30-Year Study Challenges What We Thought About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lxUWVKb3Nmbm1qdHZfc1VlWHNUT05pMXdaaEtCWWNaT3RrMGJObVpadnV6Y3hPeXU0dllXcTlxUk9HeEdzU1pnQVBoRUVJbXlTVUllRTZQYWFianFaR2VKa2E3RWR5OWlDczRCVnd3ZERUQkhOUm1sUXU1d3U2emFOWW9xTk9rS0MtS2RMZVZmMU11Qi1WdUY2cm1kNWFHNmFsdWpJM0h0SGtJM2g1cm5sZk4?oc=5)
 
@@ -422,14 +430,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzbkZRQm1sRk
 2026-12-04
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
----
-
-### [From Waistline to Heart: GLP-1s for Heart Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
-
-2026-12-04
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
 
 ---
 

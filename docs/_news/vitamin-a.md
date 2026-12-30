@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin A. 10 predicted indications."
 permalink: /news/vitamin-a/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Vitamin A News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin A?">
-<strong>Vitamin A</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Vitamin A</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Vitamin A with the latest he
 
 </div>
 
-## Related News (8)
+## Related News (13)
+
+### [Vitamin A crucial to boost immune system: RpCC Administrator - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sOVNldFoxWXI3bVdfSUMwbWp6djAyYV9DT3Yxak1OQ0VLSm5TeFlGdTBOYmg1OXRmaldrYjlRUF9ZaDA0aXpEQldSa2JqNXk1?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sOVNldFoxWXI3bVdfSUMwbWp6djAyYV9DT3Yxak1OQ0VLSm5TeFlGdTBOYmg1OXRmaldrYjlRUF9ZaDA0aXpEQldSa2JqNXk1?oc=5)
+
+---
+
+### [Vitamin A Plus Campaign underway targeting 2.27cr children - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hVHhfLTNWYmlCaXVqSzc2OWVCRDQyX21aR3NrWmdFbGs4RWRaQTZkX0dCLURnbEpZM0pvZGNxeFhwdk96VzZaQ2o2VmdyVmdRZUNR?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hVHhfLTNWYmlCaXVqSzc2OWVCRDQyX21aR3NrWmdFbGs4RWRaQTZkX0dCLURnbEpZM0pvZGNxeFhwdk96VzZaQ2o2VmdyVmdRZUNR?oc=5) · [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rdGlGeFhTZU5nbEF4dWJ3ajV0QkM2ekZ4eGZIRkFaZGhfd05YZDlPZkhRc0x4OE00ZEcxeThYVWV0d09PZ0tLeWN1aw?oc=5)
+
+---
+
+### [KCC to administer Vitamin A capsules to over 109,000 children Tuesday - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52anVleXNsSXZTZ1ZCWTF1TjlrRzRrWVF6WlVPa0hid1JsaGlCc09nd1MyU3k2WE4tM1Zaa0NvWkxMeXJYeDhMcU52SlZmMzU4?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTE52anVleXNsSXZTZ1ZCWTF1TjlrRzRrWVF6WlVPa0hid1JsaGlCc09nd1MyU3k2WE4tM1Zaa0NvWkxMeXJYeDhMcU52SlZmMzU4?oc=5)
+
+---
+
+### [Over 13 lakh children to receive vitamin A capsules in Barishal - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYZ3lZRU1YaHd5d2VIUUlrc3Vfak5FcTYzaXBpWWlVZ1Q4Mmo2NEpyQzk4SlZOYU04RmY4eUlJd010dlk0UnlIcWFNQ1ZxYWJ4?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYZ3lZRU1YaHd5d2VIUUlrc3Vfak5FcTYzaXBpWWlVZ1Q4Mmo2NEpyQzk4SlZOYU04RmY4eUlJd010dlk0UnlIcWFNQ1ZxYWJ4?oc=5)
+
+---
+
+### [Over 5.7 lakh children to receive vitamin A capsules in Noakhali - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTE16M2x4bXl1Tko4U3J1SHo3MzkxVFlIRXJRNlpHRlN6R0VqZF9fdlpEYzRPVUFFS0xvUjkzeEw1UjZoWmwtWlR1SXBobzFDTUli?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Vitamin A</span>
+
+<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
+
+Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTE16M2x4bXl1Tko4U3J1SHo3MzkxVFlIRXJRNlpHRlN6R0VqZF9fdlpEYzRPVUFFS0xvUjkzeEw1UjZoWmwtWlR1SXBobzFDTUli?oc=5)
+
+---
 
 ### [Bangladesh to Give Vitamin A to 22.7 Million Children on Dec. 29 - International Business Times](https://news.google.com/rss/articles/CBMickFVX3lxTE9EOGRyQ19Ib0hWclFfWmMzT2FlMU9rUi1xYVA1Rl9vWTFtNkNDNFQxb0VZNXBRSlUwb0ZwUDhCem5WSGx3WFR3RThsY1NjRkZ5UXVET0ZJQ2ZkRzVCeE45MFFCbHJkYTVmZDIzdHZsNGFmZw?oc=5)
 

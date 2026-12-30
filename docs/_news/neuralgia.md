@@ -3,9 +3,9 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 10 articles, 3 related drugs."
+description: "Health news about nerve pain (neuralgia). 13 articles, 3 related drugs."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # nerve pain (neuralgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ This page brings together the latest health news about “nerve pain” and list
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
+### [How Will MIRA's Phase 2a Trial Test Ketamir-2 in Chemotherapy Nerve Pain?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+2026-12-29
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+---
+
+### [28-year-old woman treated for sciatic nerve pain, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGJUNFJPR3RmUm5nLU5tNXRvRFN3ZUFDV21oNU1YVzNWeWdUX0V1UlJzT2pVU0hiSl9VME1kaS0ya2tmS0d3OWFZbldMc1lxWUVUa3JnWlgwWkdqQm5VeGF1NUE0N2JBSFFDS0R1b1pJckxySmpDYUZ6UmRXcFd2R0t5T3JhbG82MTA5TXExSDhOX0hJUzVVZ3M2T0NmUTFsOGR1aVVmaDhmajFaZzRJZzJnakVVTk8xMEQ4M3hUbEJya2M?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGJUNFJPR3RmUm5nLU5tNXRvRFN3ZUFDV21oNU1YVzNWeWdUX0V1UlJzT2pVU0hiSl9VME1kaS0ya2tmS0d3OWFZbldMc1lxWUVUa3JnWlgwWkdqQm5VeGF1NUE0N2JBSFFDS0R1b1pJckxySmpDYUZ6UmRXcFd2R0t5T3JhbG82MTA5TXExSDhOX0hJUzVVZ3M2T0NmUTFsOGR1aVVmaDhmajFaZzRJZzJnakVVTk8xMEQ4M3hUbEJya2M?oc=5)
+
+---
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
 

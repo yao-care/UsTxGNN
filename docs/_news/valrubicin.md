@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valrubicin. 10 predicted indications."
 permalink: /news/valrubicin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Valrubicin News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Valrubicin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Tokyo BCG Strain Matches Standard Treatment for Bladder Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
+
+---
+
+### [2026 bladder cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
+
+---
 
 ### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
 
@@ -121,6 +141,36 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wTmZ
 <span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
 
 Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDRGMUg4enVERGdWcE9DaWtueFNaSFU3ZW4yMTFKMWp0bFZEQ0wwbjlyb0tmUWpqRUFOTVZRSDR2VUNMSXRCcTU1NHBsNVFfNEtQSzVOWEd0RnNiSXVQZkJlZjFHU3ZOMmhUdFE4aXNJbS1HMzB5eUx1aHdCQkt0bVJpWi0yLVJaOFZVRGFETEhOajlSRi1HRFFwZldKalZqUmNONEt0bjJ2VlZ2MHpXVjZOYnRIMi1GRk9wUjBn?oc=5)
+
+---
+
+### [Relmada Therapeutics Gains Regulatory Momentum With Key FDA Bladder Cancer Filing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ2QyOWtMN2hfY3NYUFBOblhLbVRIVFVVSktIeFZDOEVFRVFiWGdCMXgweHBOZ2FxdGxaU3gzRkFGT3pKYmI4Y0xlaHFHTWFyY3c4TnZjd2REVjlGd1dSS0M5bEdnbFdEWHhkOWlSQ001VlplTG9wV0E0YTFEbU9ZTzJPUTljakZ2cjZfejJMdDZacUhrUkdBVlpWUDhCNS1qcFlfckM0VEdfLU02RkF6b1M3QVFFLW8zUFFIWXNqbUNfcGk1MzN5cVNjQlRIZ05KZTIwWldRTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ2QyOWtMN2hfY3NYUFBOblhLbVRIVFVVSktIeFZDOEVFRVFiWGdCMXgweHBOZ2FxdGxaU3gzRkFGT3pKYmI4Y0xlaHFHTWFyY3c4TnZjd2REVjlGd1dSS0M5bEdnbFdEWHhkOWlSQ001VlplTG9wV0E0YTFEbU9ZTzJPUTljakZ2cjZfejJMdDZacUhrUkdBVlpWUDhCNS1qcFlfckM0VEdfLU02RkF6b1M3QVFFLW8zUFFIWXNqbUNfcGk1MzN5cVNjQlRIZ05KZTIwWldRTQ?oc=5)
+
+---
+
+### [Relmada Files IND for NDV-01 in BCG-Unresponsive Bladder Cancer - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjlaS3ZwbDRVVmF1Ty1PVDVBaFdMYmdhYjVwbUdIdklpaFRkbU44TDloa1dPRzlidTlSdmxhNnNlMnp5SVVsTzlCUl9nY1MwNU95NzFlUlRxNEVVQnBrWktpaGltM0I4ZTJzRnNxak5ZNGZfcjdqZ2J5R3BHWXVrcWFuRHhNRVZMcmx3OHJUMGRhV25BakVWQUlNSm5uT3BWaHRTeUc2OExja3M?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjlaS3ZwbDRVVmF1Ty1PVDVBaFdMYmdhYjVwbUdIdklpaFRkbU44TDloa1dPRzlidTlSdmxhNnNlMnp5SVVsTzlCUl9nY1MwNU95NzFlUlRxNEVVQnBrWktpaGltM0I4ZTJzRnNxak5ZNGZfcjdqZ2J5R3BHWXVrcWFuRHhNRVZMcmx3OHJUMGRhV25BakVWQUlNSm5uT3BWaHRTeUc2OExja3M?oc=5)
+
+---
+
+### [Relmada Therapeutics Submits Ind For Ndv-01 To Initiate Phase 3 Spectrum Program In Non-Muscle Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMilwJBVV95cUxQeWVrRWJUMWZTSU5vNVROblVITlo0Tmg3c2pSbllzOXVVRlZ4TUFHcWdLdFRvS3Y2SjIzMVhHaDVLQTVfM1NZb2JMc2oyVnpaMkZma0hZcUMzREM2b2ZDTHBZbUJZaHZyNlFVS3p0bVFkQWFFU1J3WThUVlptNnM0STZfSTBIaTdFemdKRG1JaEFUOUsya09fbDVkdkxxRjJ4SkxDMkJNQzFxcW85RENaMUxvNEJCWmhUdkp5Z0d1eU52VlRGRkZSdXRkck9zbFJtaGtva3BSVUxHbUxlNGc5RGRoUjVNX3k0RFJYQmtNVUgwRmRFOGNpLWhEdlVRNlExdnVUVnJmOUpRTDNvQXBrZVphR3IwQzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span> <span class="news-indication-tag">invasive bladder cancer</span> <span class="news-indication-tag">non-muscle invasive bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMilwJBVV95cUxQeWVrRWJUMWZTSU5vNVROblVITlo0Tmg3c2pSbllzOXVVRlZ4TUFHcWdLdFRvS3Y2SjIzMVhHaDVLQTVfM1NZb2JMc2oyVnpaMkZma0hZcUMzREM2b2ZDTHBZbUJZaHZyNlFVS3p0bVFkQWFFU1J3WThUVlptNnM0STZfSTBIaTdFemdKRG1JaEFUOUsya09fbDVkdkxxRjJ4SkxDMkJNQzFxcW85RENaMUxvNEJCWmhUdkp5Z0d1eU52VlRGRkZSdXRkck9zbFJtaGtva3BSVUxHbUxlNGc5RGRoUjVNX3k0RFJYQmtNVUgwRmRFOGNpLWhEdlVRNlExdnVUVnJmOUpRTDNvQXBrZVphR3IwQzQ?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxNcS1rWjBhbmU2a1FWNlZlM1Nudi1EM2xGMmdnVC1RQTZmaGdtaWZaNVRxMFZQbjFRSnIyMkFNUGh3d1o3amxjTzRjZ2ZUQ1Z4REdKTHNGMUF3OWM3ZHJVNUgyNGlXQjNBaHc5Rmp1N3N6bzhKaGlmdThLWFVETkQ1ZGJETW9YN3VBUERrbjBCSFI0ZlhRM2V0cEZ0VlEtZw?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [pharmaphorum](https://news.google.com/rss/articles/CBMihgFBVV95cUxNazNx
 <span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTGx0U29ZRDhWNTRLSUI0VFZXTVdwVzNndktIeVJJZTBmYk1mMFREME9zSUFHT3N3VktKM2M0STVMMy1mbW5tbWZ6UXpGQVh4NW9DYTREeC03SlZoTEtZ?oc=5)
-
----
-
-### [Silencing Importin-9 Boosts Cisplatin Sensitivity in Bladder Cancer Cells and Mice](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX25tWWwyckJLTXVmM050Qm5ZS3A5UFBXZERqUzM1aE9TNzZFcGdRQnVnaWVJVG0xWk96MHFZaVVDTEJIQ09JalQ1ZUp3OTJlQkM0bWpiZWk1eHFRNm9wWUsxVnRsRDUwRFFRLVYzNFFoTWNDckV6Wi03Y05ORFBxQS1NRThHYzhGWE94V1pPNnJoeENMQWFPRTNyam1jaTJucndUSFl2RzRIVUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX25tWWwyckJLTXVmM050Qm5ZS3A5UFBXZERqUzM1aE9TNzZFcGdRQnVnaWVJVG0xWk96MHFZaVVDTEJIQ09JalQ1ZUp3OTJlQkM0bWpiZWk1eHFRNm9wWUsxVnRsRDUwRFFRLVYzNFFoTWNDckV6Wi03Y05ORFBxQS1NRThHYzhGWE94V1pPNnJoeENMQWFPRTNyam1jaTJucndUSFl2RzRIVUE?oc=5)
-
----
-
-### [Oncolytic Virus Reduces Recurrences in Intermediate-Risk Bladder Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RlZYcHg4NmRJSlg2UXpkSkhjd1EzMUgxQ1BnVGI3bHlNYXlyMC13NlNnZVlUZG9PQ01nYlNrZ1Y2WElmdTd5LU9jelhnMmtWNld4UUpyTlBtZWM5UUN5cHo3TEh4Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5RlZYcHg4NmRJSlg2UXpkSkhjd1EzMUgxQ1BnVGI3bHlNYXlyMC13NlNnZVlUZG9PQ01nYlNrZ1Y2WElmdTd5LU9jelhnMmtWNld4UUpyTlBtZWM5UUN5cHo3TEh4Zw?oc=5)
-
----
-
-### [J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial - Fierce Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5)
-
----
-
-### [Gemcitabine Intravesical System Shows Durable Disease Control in Bladder Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3lkZXpMdEpqRXZMU0xoeDZCS0tuQ2xMZ2oyQ1AtbmZZUm96U3pLX1gxMkFnYnlGTXJlZjl6N245MndGdS1uZ2tieHhidTh2SzVFMDJtLTc1WFFWOWxuV3JpXzdxQQ?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Gemcitabine</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY3lkZXpMdEpqRXZMU0xoeDZCS0tuQ2xMZ2oyQ1AtbmZZUm96U3pLX1gxMkFnYnlGTXJlZjl6N245MndGdS1uZ2tieHhidTh2SzVFMDJtLTc1WFFWOWxuV3JpXzdxQQ?oc=5)
-
----
-
-### [J&J’s treatment delays bladder cancer return in late-stage trial](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWN2bmxsbjNpemNqcjFGejY5ckRwU05tTzVsX3RHY3JTTUk4ZjBraG9oTVBGWHJBN1R4OTl5dUFaVThTdmpjdE5fWGVEMFF5RmIySlZLbTZza0xkdTBMZ0RhSDQzaWF4aW1jbzJBaEFNS1pERHBOSURtSlM0LUNMWEFTbXJVSV9fOHE1OEZoY3BqZWI2VVNSS3E3MXZkMEhoaG5OS3ktVGo0R2M?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → original (approved) indication</span>
-
-Source: [KELO-AM](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWN2bmxsbjNpemNqcjFGejY5ckRwU05tTzVsX3RHY3JTTUk4ZjBraG9oTVBGWHJBN1R4OTl5dUFaVThTdmpjdE5fWGVEMFF5RmIySlZLbTZza0xkdTBMZ0RhSDQzaWF4aW1jbzJBaEFNS1pERHBOSURtSlM0LUNMWEFTbXJVSV9fOHE1OEZoY3BqZWI2VVNSS3E3MXZkMEhoaG5OS3ktVGo0R2M?oc=5)
 
 ---
 

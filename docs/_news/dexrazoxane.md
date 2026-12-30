@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 
@@ -271,16 +271,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG
 <span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
 
 Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbmNpcEZCQzlUTnV4VVhjZjd0d2piYU90dS1XOHRPZjY3NURfenFjQUVKb3FMTWI3Y1RKLVNQcUljVWdhbjlIb2ZLVDZHUHFRQy1lUnQyQ2xoaUNGdlVNZkFwZGhMclY0UEd1MmU0UmVLV2RVZzBrQVBDWQ?oc=5)
-
----
-
-### [Lucas Bio's cystitis drug candidate receives orphan drug designation in Korea](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZOMUNqT0NCeUlSdDlvMktMMWhPVmUtaEVsSjZkZ2RaczVzNXlnRlMxUE1sTTd6cFRVd05XUXB1YTdxUmhsR3dGT0tFMGZZVTdvOEIxM1RNd091TjhFWEFTWVBody1zc3BpV0RsWlNERjZRT0VzcHJQdXhpYWlPWNIBlAFBVV95cUxOWW1UUDZwNS14cVVjVjhLWi1Lelh2V2stcTJEamVmVEwxem5YQzFMbVhtOUk5aEdIUmlHSmN3YmJ4dlpmUVJER09tM3pGQVlpMGJULXJrSko4VlJVWU13akFXUHZXM0FZQVlUQnphWHNUT3V4S2Q5WjFjX0RRVF8tUXRyb19LanZuZ2Z0d1ZEY3FOeTU5?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cystitis</span>
-
-<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZOMUNqT0NCeUlSdDlvMktMMWhPVmUtaEVsSjZkZ2RaczVzNXlnRlMxUE1sTTd6cFRVd05XUXB1YTdxUmhsR3dGT0tFMGZZVTdvOEIxM1RNd091TjhFWEFTWVBody1zc3BpV0RsWlNERjZRT0VzcHJQdXhpYWlPWNIBlAFBVV95cUxOWW1UUDZwNS14cVVjVjhLWi1Lelh2V2stcTJEamVmVEwxem5YQzFMbVhtOUk5aEdIUmlHSmN3YmJ4dlpmUVJER09tM3pGQVlpMGJULXJrSko4VlJVWU13akFXUHZXM0FZQVlUQnphWHNUT3V4S2Q5WjFjX0RRVF8tUXRyb19LanZuZ2Z0d1ZEY3FOeTU5?oc=5)
 
 ---
 

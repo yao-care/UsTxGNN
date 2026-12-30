@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 40 articles, 6 related drugs."
+description: "Health news about blood cancer (leukemia). 48 articles, 6 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # blood cancer (leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>40 news articles</strong> and 6 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>48 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,69 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (40)
+## Related News (48)
+
+### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+2026-12-29
+
+Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
+
+### [Y13 Inhibits K562 Leukemia Cells in Laboratory Assays](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlV5cEo5UzF5SFk2aTkxcHNOWFlJbmFwQ29kVXFmeTRISFpNRmxyYkpvUWxDOV9XZ3Y0SGNnemRES0hiUE9pejg2aGZiQ19OT2lmNGl6dk5lYnAwYnBJVXp3aTlCdUh6YnJ0dlAwRndhazZNT2cxSDZOeXdzTno2a2Z1emQ?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlV5cEo5UzF5SFk2aTkxcHNOWFlJbmFwQ29kVXFmeTRISFpNRmxyYkpvUWxDOV9XZ3Y0SGNnemRES0hiUE9pejg2aGZiQ19OT2lmNGl6dk5lYnAwYnBJVXp3aTlCdUh6YnJ0dlAwRndhazZNT2cxSDZOeXdzTno2a2Z1emQ?oc=5)
+
+---
+
+### [Emily in Paris Star Ashley Park and Leukemia: An Inspiring Story of Survival](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHl3TVJzZEVMWkpzOVQ4TTQ4UzRBWDBvRVJnQWFvVFlEcjhzY2hESVlNTXpBdDZvVEtCV2NwVWtEVjZHM2ZpYm02SjVMNVRUZHlfcWdvMFNhbW1TR3Fma1JKX0tZME1ua3N5TW1PSUJZclNy?oc=5)
+
+2026-12-29
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHl3TVJzZEVMWkpzOVQ4TTQ4UzRBWDBvRVJnQWFvVFlEcjhzY2hESVlNTXpBdDZvVEtCV2NwVWtEVjZHM2ZpYm02SjVMNVRUZHlfcWdvMFNhbW1TR3Fma1JKX0tZME1ua3N5TW1PSUJZclNy?oc=5)
+
+---
+
+### [J&J Blood Cancer Drug Shows Strong Early Trial Results - Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+2026-12-29
+
+Source: [Business explainer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajNUWW5pTTBaTk1LU2c0bmgwMHJhTjRlamFqM1hwQ3FoODh6M2dBVWFaczBFV0JzcndPMzhrcEFLeEFIMFpwSkcwVHBNTm9jVFhCemJqU2FKZzJaZS1vNTEtSmJ0N3VZTXJHTlhGZ0NkeW5vS2RhM056NWxZYTM3TzZEOFdyUEw1dmM2QVZTenhNdXE1Tjl6T3lmQXpFdmpmc0J1ZUQ0VkpiaFE?oc=5)
+
+---
+
+### [Madison's Fight Against Leukemia – Together](https://news.google.com/rss/articles/CBMidkFVX3lxTE5YQWtIMnp3SGlmclNSWkpyU2gwS2RwSTlzeTM5VnVRQ2ZfTDdqZm1FVmhDOW9KbDlxZEZvaWlUTkFvVmtLRms5T0RXOWU0RUhIWVU5SEF5azVIWm1nWTFVTTR0V254bGJkemZMdzgyc210X0wzSEE?oc=5)
+
+2026-12-29
+
+Source: [GiveSendGo](https://news.google.com/rss/articles/CBMidkFVX3lxTE5YQWtIMnp3SGlmclNSWkpyU2gwS2RwSTlzeTM5VnVRQ2ZfTDdqZm1FVmhDOW9KbDlxZEZvaWlUTkFvVmtLRms5T0RXOWU0RUhIWVU5SEF5azVIWm1nWTFVTTR0V254bGJkemZMdzgyc210X0wzSEE?oc=5)
+
+---
 
 ### [Expanding CAR-T therapy to a rare, slow-growing blood cancer - Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
 
 2026-12-29
 
 Source: [Fred Hutchinson Cancer Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE8weG5Qam00X2dEOEZQWURFT0U0NVpLUkJiNTQ4RFVNMGk5UWRyQ21Tb1o1Q1JMZ0hyams2Z1RnSzVvaWMzYnJLQXNEbkJIRVotcjY4MFpKYzFkeGFzMHFZV2dacElXbS1jNjF3bG1iSDNkb2h2aGx1NVJZUGRpWDQ?oc=5)
+
+---
+
+### [Enzomenib meets primary endpoint in Phase II leukemia study - The Pharma Letter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2l1X0RZR1dldWVLRHhUNjdpTktPeHMxbldjeHcyMkhHQ1RmNzdVcG1zbjRJS3lEZGl4c1lqRmgwQjFJOHZLV01EYUtiTWZQV2hfbTBCWkpxX0JmSDV1VVlWY3pZOWxYTWVqdWlxRFFXZzBmVk0zR0U0cWhQZWVxaWJucHdzclFVTlVLNW5keWhhLTNKQUxhWU5uMlU0UUhCOUFUbUF0WQ?oc=5)
+
+2026-12-29
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2l1X0RZR1dldWVLRHhUNjdpTktPeHMxbldjeHcyMkhHQ1RmNzdVcG1zbjRJS3lEZGl4c1lqRmgwQjFJOHZLV01EYUtiTWZQV2hfbTBCWkpxX0JmSDV1VVlWY3pZOWxYTWVqdWlxRFFXZzBmVk0zR0U0cWhQZWVxaWJucHdzclFVTlVLNW5keWhhLTNKQUxhWU5uMlU0UUhCOUFUbUF0WQ?oc=5)
+
+---
+
+### [SELLAS Unveils 2027 Goals Including Leukemia Drug Filing](https://news.google.com/rss/articles/CBMif0FVX3lxTE00V0dpNFp2NHk4dTJSN2hDOGl6cHZiNlNDRmxNaGhwT1JJQjJVTnFSMnF0ZGJrU0g0TndLazVOMzRHd3VWaVpJTFNvR1JjTDhIQ0RJRjZtTjA2RndISHc2MlozLTZnNmYzUG1yYjVwZ1RLQ0U5eEhtN29TcFZ6S3c?oc=5)
+
+2026-12-29
+
+Source: [Gotrade](https://news.google.com/rss/articles/CBMif0FVX3lxTE00V0dpNFp2NHk4dTJSN2hDOGl6cHZiNlNDRmxNaGhwT1JJQjJVTnFSMnF0ZGJrU0g0TndLazVOMzRHd3VWaVpJTFNvR1JjTDhIQ0RJRjZtTjA2RndISHc2MlozLTZnNmYzUG1yYjVwZ1RLQ0U5eEhtN29TcFZ6S3c?oc=5)
 
 ---
 
@@ -90,6 +146,14 @@ Source: [CEO Insights Asia](https://news.google.com/rss/articles/CBMisgFBVV95cUx
 2026-12-27
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+---
+
+### [Sandy Springs boy finds Christmas joy with Elf on the Shelf during leukemia treatment](https://news.google.com/rss/articles/CBMihgJBVV95cUxNTjc1NVJ5M3FyNUJHemZaMEpEa1hnTm1yYUh0VkxHNDJCUjRDNm1MVl9zbENFQ21nc0UxWjBScDdnOUFnWVJsWmNpZmRVUlF2b0l6U0N2VGt4NVQ2SU54bTRZdXQ3SmgtSDZ4bTlBNlBhMDkwV2l2aURxbDhfQ2FtLWFiU2hLNmc0TGc2dDhJYXBIRFYwWWxnMUxqVFVyUXZ5Sk9uM3pwT1NHcm9RZV9PLS1KSHpneFhhN29CQkh2RU5nV19qMVdmQVpRdVNjcGV3SnhxcWtYS21BdVpieE8wX1N3aXFmcHlydjJIQ3BISUM0cHNEY0ExVDdPcXlfeWVIYkZVdFhR?oc=5)
+
+2026-12-23
+
+Source: [11Alive.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxNTjc1NVJ5M3FyNUJHemZaMEpEa1hnTm1yYUh0VkxHNDJCUjRDNm1MVl9zbENFQ21nc0UxWjBScDdnOUFnWVJsWmNpZmRVUlF2b0l6U0N2VGt4NVQ2SU54bTRZdXQ3SmgtSDZ4bTlBNlBhMDkwV2l2aURxbDhfQ2FtLWFiU2hLNmc0TGc2dDhJYXBIRFYwWWxnMUxqVFVyUXZ5Sk9uM3pwT1NHcm9RZV9PLS1KSHpneFhhN29CQkh2RU5nV19qMVdmQVpRdVNjcGV3SnhxcWtYS21BdVpieE8wX1N3aXFmcHlydjJIQ3BISUM0cHNEY0ExVDdPcXlfeWVIYkZVdFhR?oc=5)
 
 ---
 

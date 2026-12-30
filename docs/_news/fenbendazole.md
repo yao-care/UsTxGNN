@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenbendazole. 10 predicted indications."
 permalink: /news/fenbendazole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Fenbendazole News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Fenbendazole with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">urinary bladder carcinoma<span class="indication-tag">📰 bladder cancer</span></li>
-<li class="indication-matched">urinary bladder neoplasm<span class="indication-tag">📰 bladder tumor</span></li>
+<li>urinary bladder neoplasm</li>
 <li class="indication-matched">infiltrating bladder urothelial carcinoma<span class="indication-tag">📰 invasive bladder cancer</span></li>
 <li class="indication-matched">non-invasive bladder urothelial carcinoma<span class="indication-tag">📰 NMIBC</span></li>
 <li>bladder urachal urothelial carcinoma</li>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Fenbendazole with the latest
 </div>
 
 ## Related News (50)
+
+### [Tokyo BCG Strain Matches Standard Treatment for Bladder Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1d1Z05rOW5uc2h2c09rMFFrX21HdWlxZW10NWUyYkxVNmpUU3JiS2dqOFVGUTI0YmVVUEZGR0s0R2RzZ0p3Nk9hcDBNUGR0aEt4VF91YTlRSktqNlpiSTlFWXpXdnZoZnpVYk04eVlKeTlyUG4zbzZHMlFHemxWU0hINW5oQlRSc2hwcTNIUGpJLWg4d1lFaVBaSUJnNDIxdndid05n?oc=5)
+
+---
+
+### [2026 bladder cancer highlights: Top 10 most-read stories - Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnI5dDBSQ2dPdkMyenFNa1FRak8tVmRHWFN0ZW5TVU5HUzZsRC1qNkRZTTZHT3hDbnRFS2VKaEZkcFF0bk5aN3pkZDBDWVlYUnJFNDlIb2w1aGxkbTNpM2ptM1VmUHMza2loM0V6SnVYRXRKQldvZWxWcUFUN0x1Sk9ubERxaGVvbVFSRm1qelYwaHM?oc=5)
+
+---
 
 ### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
 
@@ -121,6 +141,36 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8wTmZ
 <span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
 
 Source: [GuruFocus](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDRGMUg4enVERGdWcE9DaWtueFNaSFU3ZW4yMTFKMWp0bFZEQ0wwbjlyb0tmUWpqRUFOTVZRSDR2VUNMSXRCcTU1NHBsNVFfNEtQSzVOWEd0RnNiSXVQZkJlZjFHU3ZOMmhUdFE4aXNJbS1HMzB5eUx1aHdCQkt0bVJpWi0yLVJaOFZVRGFETEhOajlSRi1HRFFwZldKalZqUmNONEt0bjJ2VlZ2MHpXVjZOYnRIMi1GRk9wUjBn?oc=5)
+
+---
+
+### [Relmada Therapeutics Gains Regulatory Momentum With Key FDA Bladder Cancer Filing](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ2QyOWtMN2hfY3NYUFBOblhLbVRIVFVVSktIeFZDOEVFRVFiWGdCMXgweHBOZ2FxdGxaU3gzRkFGT3pKYmI4Y0xlaHFHTWFyY3c4TnZjd2REVjlGd1dSS0M5bEdnbFdEWHhkOWlSQ001VlplTG9wV0E0YTFEbU9ZTzJPUTljakZ2cjZfejJMdDZacUhrUkdBVlpWUDhCNS1qcFlfckM0VEdfLU02RkF6b1M3QVFFLW8zUFFIWXNqbUNfcGk1MzN5cVNjQlRIZ05KZTIwWldRTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ2QyOWtMN2hfY3NYUFBOblhLbVRIVFVVSktIeFZDOEVFRVFiWGdCMXgweHBOZ2FxdGxaU3gzRkFGT3pKYmI4Y0xlaHFHTWFyY3c4TnZjd2REVjlGd1dSS0M5bEdnbFdEWHhkOWlSQ001VlplTG9wV0E0YTFEbU9ZTzJPUTljakZ2cjZfejJMdDZacUhrUkdBVlpWUDhCNS1qcFlfckM0VEdfLU02RkF6b1M3QVFFLW8zUFFIWXNqbUNfcGk1MzN5cVNjQlRIZ05KZTIwWldRTQ?oc=5)
+
+---
+
+### [Relmada Files IND for NDV-01 in BCG-Unresponsive Bladder Cancer - The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjlaS3ZwbDRVVmF1Ty1PVDVBaFdMYmdhYjVwbUdIdklpaFRkbU44TDloa1dPRzlidTlSdmxhNnNlMnp5SVVsTzlCUl9nY1MwNU95NzFlUlRxNEVVQnBrWktpaGltM0I4ZTJzRnNxak5ZNGZfcjdqZ2J5R3BHWXVrcWFuRHhNRVZMcmx3OHJUMGRhV25BakVWQUlNSm5uT3BWaHRTeUc2OExja3M?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
+
+Source: [The Clinical Trial Vanguard](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjlaS3ZwbDRVVmF1Ty1PVDVBaFdMYmdhYjVwbUdIdklpaFRkbU44TDloa1dPRzlidTlSdmxhNnNlMnp5SVVsTzlCUl9nY1MwNU95NzFlUlRxNEVVQnBrWktpaGltM0I4ZTJzRnNxak5ZNGZfcjdqZ2J5R3BHWXVrcWFuRHhNRVZMcmx3OHJUMGRhV25BakVWQUlNSm5uT3BWaHRTeUc2OExja3M?oc=5)
+
+---
+
+### [Relmada Therapeutics Submits Ind For Ndv-01 To Initiate Phase 3 Spectrum Program In Non-Muscle Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMilwJBVV95cUxQeWVrRWJUMWZTSU5vNVROblVITlo0Tmg3c2pSbllzOXVVRlZ4TUFHcWdLdFRvS3Y2SjIzMVhHaDVLQTVfM1NZb2JMc2oyVnpaMkZma0hZcUMzREM2b2ZDTHBZbUJZaHZyNlFVS3p0bVFkQWFFU1J3WThUVlptNnM0STZfSTBIaTdFemdKRG1JaEFUOUsya09fbDVkdkxxRjJ4SkxDMkJNQzFxcW85RENaMUxvNEJCWmhUdkp5Z0d1eU52VlRGRkZSdXRkck9zbFJtaGtva3BSVUxHbUxlNGc5RGRoUjVNX3k0RFJYQmtNVUgwRmRFOGNpLWhEdlVRNlExdnVUVnJmOUpRTDNvQXBrZVphR3IwQzQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span> <span class="news-indication-tag">invasive bladder cancer</span> <span class="news-indication-tag">non-muscle invasive bladder cancer</span>
+
+<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5); “invasive bladder cancer” → predicted indication “infiltrating bladder urothelial carcinoma” (L5); “non-muscle invasive bladder cancer” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMilwJBVV95cUxQeWVrRWJUMWZTSU5vNVROblVITlo0Tmg3c2pSbllzOXVVRlZ4TUFHcWdLdFRvS3Y2SjIzMVhHaDVLQTVfM1NZb2JMc2oyVnpaMkZma0hZcUMzREM2b2ZDTHBZbUJZaHZyNlFVS3p0bVFkQWFFU1J3WThUVlptNnM0STZfSTBIaTdFemdKRG1JaEFUOUsya09fbDVkdkxxRjJ4SkxDMkJNQzFxcW85RENaMUxvNEJCWmhUdkp5Z0d1eU52VlRGRkZSdXRkck9zbFJtaGtva3BSVUxHbUxlNGc5RGRoUjVNX3k0RFJYQmtNVUgwRmRFOGNpLWhEdlVRNlExdnVUVnJmOUpRTDNvQXBrZVphR3IwQzQ?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMingFBVV95cUxNcS1rWjBhbmU2a1FWNlZlM1Nudi1EM2xGMmdnVC1RQTZmaGdtaWZaNVRxMFZQbjFRSnIyMkFNUGh3d1o3amxjTzRjZ2ZUQ1Z4REdKTHNGMUF3OWM3ZHJVNUgyNGlXQjNBaHc5Rmp1N3N6bzhKaGlmdThLWFVETkQ1ZGJETW9YN3VBUERrbjBCSFI0ZlhRM2V0cEZ0VlEtZw?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjRp
 <span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFNlFfNDBsdlhqOE1WT1Rzd0RReTRnRjRjSGVGT0hxelg3ZXlSM1AwWWRLUmNZcUJxdVB6RnlvbWtjME9Vd2dCN2RNVlUwYzBkUGtzbkhuanR3a3J3?oc=5)
-
----
-
-### [Selective FGFR3 inhibition emerges as a promising approach in NMIBC - Urology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmRsS0dRdjFta2VUSWFoVGhYX1FtOW9UY0QzRGpkNkdESC1uVEFpWWxpN3FpQkd6UU1BSkZoekdKYWVjLXowY0xsZG11Vy1sSHZhZzJPSXlLb0ZpbDcxSldGdlJLZHhmWTJiSUdJSksxWkVhOUI1ZnFMcDJ0UE9GbWIzTVRLc0hHaWt0Tm1qTmM1b2hQR2d1SUp3QTgyckNldWxn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">NMIBC</span>
-
-<span class="news-basis">Link: “NMIBC” → predicted indication “non-invasive bladder urothelial carcinoma” (L5)</span>
-
-Source: [Urology Times](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmRsS0dRdjFta2VUSWFoVGhYX1FtOW9UY0QzRGpkNkdESC1uVEFpWWxpN3FpQkd6UU1BSkZoekdKYWVjLXowY0xsZG11Vy1sSHZhZzJPSXlLb0ZpbDcxSldGdlJLZHhmWTJiSUdJSksxWkVhOUI1ZnFMcDJ0UE9GbWIzTVRLc0hHaWt0Tm1qTmM1b2hQR2d1SUp3QTgyckNldWxn?oc=5)
-
----
-
-### [CystoSmart™, the AI Software for Bladder Cancer Detection, Expands Distribution in Latin America and the Caribbean Via New Partnership - The Manila Times](https://news.google.com/rss/articles/CBMirgJBVV95cUxQQUhHMzBJOEZfSDBBcHFiRmRNN2VsaUhFRlJhMU9FX2Q1QzY3TFdNSExpRVJma2x0bjNJdC1uRGhrUFFRZVF2MTdhbmpvRllCUE5tcGU0cFVtTlBfdDRVZktpZ1laNTBaVDYtYVpCNFMwYnF6ek5iSU9jbEN2VGIxYjRyYnVCUExoNXpWZjhXTk4tVmctQ0Q2c0h5Q2FNbXpwN08xZDk3TWdnRFRYYl80cElFLVVORkpMY3pWa0RibzNMbEllMEEtOHAwSE1TMXllcWhLVG9IQlJTWWdFLW9PMGoxdG9MbmtRTExRR1dlYnY0ZzRnMzhZYVJjekdUbFYwNTQwdlN3dFNQbG9KNVJ4MnJ0V0U5dERiQzNXeWRzOVBTdTJDaVpHZFN3WkpVd9IBswJBVV95cUxNQldpdG0tX3RaZzFlajhSTTZRd1NSajdTSVoxXzlYNDQxSVBSS1dHY2VFVEtjRWY2TmpkSDNERFZmMHplX1FJcVU0OWF6SnlLdjhRc2U5emItODMwMTI3cVVwOXp0aXdtM0t4dkpPS05hTThYSjFaUnNzazM3NlVWTDVwcEk2ZjRueFJtdkNLUzFPSWtVajlVM0JlN3NQZkRzTWpsaUtfZlQzY1JMRVk1Smg4SVlMQjFYSjdDa09JVzJCX0xVTU81dkdTZDhSYk5YQW8tN3Q5QU1Mc055WlBXay1qVW40Y1ZUek56a08xSmxCTW14Rk9QV0lrSHM0bm1IX3VmdThINV82UUNyM2lraGE5eGowSmx4dTk5R2ZGcXNLeTRFMDQ2Zzg5WExreUVwR0Jz?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMirgJBVV95cUxQQUhHMzBJOEZfSDBBcHFiRmRNN2VsaUhFRlJhMU9FX2Q1QzY3TFdNSExpRVJma2x0bjNJdC1uRGhrUFFRZVF2MTdhbmpvRllCUE5tcGU0cFVtTlBfdDRVZktpZ1laNTBaVDYtYVpCNFMwYnF6ek5iSU9jbEN2VGIxYjRyYnVCUExoNXpWZjhXTk4tVmctQ0Q2c0h5Q2FNbXpwN08xZDk3TWdnRFRYYl80cElFLVVORkpMY3pWa0RibzNMbEllMEEtOHAwSE1TMXllcWhLVG9IQlJTWWdFLW9PMGoxdG9MbmtRTExRR1dlYnY0ZzRnMzhZYVJjekdUbFYwNTQwdlN3dFNQbG9KNVJ4MnJ0V0U5dERiQzNXeWRzOVBTdTJDaVpHZFN3WkpVd9IBswJBVV95cUxNQldpdG0tX3RaZzFlajhSTTZRd1NSajdTSVoxXzlYNDQxSVBSS1dHY2VFVEtjRWY2TmpkSDNERFZmMHplX1FJcVU0OWF6SnlLdjhRc2U5emItODMwMTI3cVVwOXp0aXdtM0t4dkpPS05hTThYSjFaUnNzazM3NlVWTDVwcEk2ZjRueFJtdkNLUzFPSWtVajlVM0JlN3NQZkRzTWpsaUtfZlQzY1JMRVk1Smg4SVlMQjFYSjdDa09JVzJCX0xVTU81dkdTZDhSYk5YQW8tN3Q5QU1Mc055WlBXay1qVW40Y1ZUek56a08xSmxCTW14Rk9QV0lrSHM0bm1IX3VmdThINV82UUNyM2lraGE5eGowSmx4dTk5R2ZGcXNLeTRFMDQ2Zzg5WExreUVwR0Jz?oc=5)
-
----
-
-### [Bladder Cancer Subtypes Still Lack Evidence for Guiding Treatment](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXpPUlRSOVFMLXhjaGJBMlQ4dHdhdTRqUFpJMVZ2WTJIRVpUN2VMTlNVcjBSMGxPZUtQRGtfUTljWUk5aUs4RDRpRnlkalktS1RXSlB3ZDItVDFrVTRYSWZJNmxuYURYbEZlZmd1Znl0VGRISGU3RmFhR0phUVlIQ1FDcTUtdHRjVGg5NEJQSWhicWxK?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXpPUlRSOVFMLXhjaGJBMlQ4dHdhdTRqUFpJMVZ2WTJIRVpUN2VMTlNVcjBSMGxPZUtQRGtfUTljWUk5aUs4RDRpRnlkalktS1RXSlB3ZDItVDFrVTRYSWZJNmxuYURYbEZlZmd1Znl0VGRISGU3RmFhR0phUVlIQ1FDcTUtdHRjVGg5NEJQSWhicWxK?oc=5)
-
----
-
-### [Investigational Pill Shows Activity in FGFR3-Altered Bladder Cancer - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxObTNaRGJTRFBSeGlBV1liSkpOMXNHQlNJRS1peVNINmF0V21vLU84Z1M0OHFNSkNLM3pZQzRtUEltZmlpTnc1aUprVExGbWwtSnc0aUFmMGJuMGM3Y1B3WkVFYzJCT3RTWGlEeHd5dThIVnRpX3hWMDcxbzdycnhaNXJPYzZ6cVJPRkg5OTYzU0lRd3pvUUd4bUVOV2RrY1RrQ1EwQ0dDS2pWOHVBOFZwUDlPQW9zWWJoa3E3dmNrNDZLNXNoMmtKOXUyQQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">bladder cancer</span>
-
-<span class="news-basis">Link: “bladder cancer” → predicted indication “urinary bladder carcinoma” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxObTNaRGJTRFBSeGlBV1liSkpOMXNHQlNJRS1peVNINmF0V21vLU84Z1M0OHFNSkNLM3pZQzRtUEltZmlpTnc1aUprVExGbWwtSnc0aUFmMGJuMGM3Y1B3WkVFYzJCT3RTWGlEeHd5dThIVnRpX3hWMDcxbzdycnhaNXJPYzZ6cVJPRkg5OTYzU0lRd3pvUUd4bUVOV2RrY1RrQ1EwQ0dDS2pWOHVBOFZwUDlPQW9zWWJoa3E3dmNrNDZLNXNoMmtKOXUyQQ?oc=5)
-
----
-
-### [Man discovers bladder tumor after urinating blood without pain.](https://news.google.com/rss/articles/CBMilwFBVV95cUxORkFNTGgxdnk5SUh0dno3ODRaS01TSVoyZ0JZeHRwZXBkWmotaFB1ejJKQXR5MC02bmNoQk90UWdsXzczVlN2X3FuMXhiSkpHV24xMFBtRFA1QUpGLUFsMzRnRDlWVXhlX1RMeTRwbjRrcWQ0blo5Znp2djVrbkpvZkVJMlVPRGxqSHRFSENuUXMxcDdVOVJV?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">bladder tumor</span>
-
-<span class="news-basis">Link: “bladder tumor” → predicted indication “urinary bladder neoplasm” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxORkFNTGgxdnk5SUh0dno3ODRaS01TSVoyZ0JZeHRwZXBkWmotaFB1ejJKQXR5MC02bmNoQk90UWdsXzczVlN2X3FuMXhiSkpHV24xMFBtRFA1QUpGLUFsMzRnRDlWVXhlX1RMeTRwbjRrcWQ0blo5Znp2djVrbkpvZkVJMlVPRGxqSHRFSENuUXMxcDdVOVJV?oc=5)
 
 ---
 

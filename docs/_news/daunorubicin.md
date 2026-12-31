@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Daunorubicin News
@@ -54,6 +54,16 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0N
 
 ---
 
+### [India approves third CAR-T therapy for blood cancer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+---
+
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
@@ -81,6 +91,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxNY
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHl3TVJzZEVMWkpzOVQ4TTQ4UzRBWDBvRVJnQWFvVFlEcjhzY2hESVlNTXpBdDZvVEtCV2NwVWtEVjZHM2ZpYm02SjVMNVRUZHlfcWdvMFNhbW1TR3Fma1JKX0tZME1ua3N5TW1PSUJZclNy?oc=5)
+
+---
+
+### [BDR Pharmaceuticals launches generic Ibrutinib for blood cancer indications - ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNjJRdmpWeW1ZVG9Hekw5eFRrc1hhNTNYN3I4cUp1R3pFQzcwNHQ0Q1BVYXJnMmttMGhNOUYxVkx6OU1ha0Z6UXVDVHRnWGwtSHEyal80M0NsMURrR0t4NzBubE5TY2NHbFdGeF8xRGZreXZSUXhiVGJTTWNtaWlqYjh1cDd6RldTT1J3?oc=5)
-
----
-
-### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
-
----
-
-### [Experimental mRNA vaccine shrinks neuroblastoma tumors by 70% in preclinical tests](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
-
-<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
-
-Source: [Periskopi](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTBiMTZCbnJLZ05mRlJfZnVtanllZUdNZnZpazJYSl9sX3k5cmEzYUNMN1VyTjFPVm5GbEl6NDR4a1p5TldrLV8xNzJNVEVONnp1WVB1Z2FYMGd0a3Z0Z1VRQjFCNmVUQ3BIcjliMDFxbFN4SkZDTjR5MVZRbGJYT0dtaUNkODVFdEduSGtTOE5yb3JiVGdSMC00dXpZMFI0VGtTOEdBVFVLUmZYN3hmZXNaNnF0M1dYU09QaA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dobutamine. 10 predicted indications."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dobutamine News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Dobutamine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -111,6 +111,16 @@ Source: [Essence](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4Z
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5)
+
+---
+
+### [Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Esquire India](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkN
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
-
----
-
-### [WWE legend John Cena reveals how fans mocking his bald spot pushed him to fight hair loss - The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
 
 ---
 

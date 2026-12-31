@@ -3,9 +3,9 @@ layout: default
 title: "skin disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin disease. 5 articles, 2 related drugs."
+description: "Health news about skin disease. 7 articles, 2 related drugs."
 permalink: /news/skin-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # skin disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about skin disease?">
-<strong>skin disease</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>skin disease</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “skin disease” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Over 19.25 Lakh Cattle Vaccinated Against Lumpy Skin Disease in Jammu Kashmir: Centre - Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
+
+2026-12-29
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
+
+---
+
+### [Delhi sees sevenfold rise in lumpy skin disease vaccinations - The Patriot](https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2lDSkhENXJRam14UmQ4aTg3YWVJZzZwMlBCWXdHclkwZlhrUHhuTDBtaFU4dzhkdklSZ1N2d3dkU3gxQkU1bUdoclg4TFJvRTFGVG54bWJhZGJqc21HZ0J2aHR6Y3dHR3FUWmRjLUxvZm8wOUVuSUV3X1otV3NkYzNZdTV4OXJPcFA0OVRPaVgxWmQwZlVMLTlUMkNVY0ozYk9vVGZtRzVNa184cWdMby11Y3hXQdIBuwFBVV95cUxNQ21hZW1UNEtodzVRYzdfblhzOUhIcHRIZ3J0MmR2OHE5NkFKb3ZVWTNRLWF4b1g5QTFWY3hTa3dJR09zMGlzVmcyVmNXTVBhWTlYMFpEMXB4ZlFVOEJ2LWZ1dFIyaUVYNV9xZER6R1R5THVReHFqSlJwVElqX3l0ejlOQU1QdEtqQTNLX3RMUUZMV3ZVNmdpcWxsZVZrLU1qZW52Q2VETktSbW5RMVhIcnBHN1Z5djNGbi1V?oc=5)
+
+2026-12-29
+
+Source: [The Patriot](https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2lDSkhENXJRam14UmQ4aTg3YWVJZzZwMlBCWXdHclkwZlhrUHhuTDBtaFU4dzhkdklSZ1N2d3dkU3gxQkU1bUdoclg4TFJvRTFGVG54bWJhZGJqc21HZ0J2aHR6Y3dHR3FUWmRjLUxvZm8wOUVuSUV3X1otV3NkYzNZdTV4OXJPcFA0OVRPaVgxWmQwZlVMLTlUMkNVY0ozYk9vVGZtRzVNa184cWdMby11Y3hXQdIBuwFBVV95cUxNQ21hZW1UNEtodzVRYzdfblhzOUhIcHRIZ3J0MmR2OHE5NkFKb3ZVWTNRLWF4b1g5QTFWY3hTa3dJR09zMGlzVmcyVmNXTVBhWTlYMFpEMXB4ZlFVOEJ2LWZ1dFIyaUVYNV9xZER6R1R5THVReHFqSlJwVElqX3l0ejlOQU1QdEtqQTNLX3RMUUZMV3ZVNmdpcWxsZVZrLU1qZW52Q2VETktSbW5RMVhIcnBHN1Z5djNGbi1V?oc=5)
+
+---
 
 ### [AstraZeneca’s Saphnelo succeeds in lupus skin disease trial; volrustomig dropped](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFpBVGsxbEEtdFpMTklsd3VtM1VsLVhyN2pab1N5blVzSVNwOHRTd3hUTGdNTXdEbTVmNWFIcDdNSXhkS2liZHlrQ09tWGdaODBaWEpnOC0wWWNsc3I0ZjFCX1hjNHplUVN1WUVwUEVLZzVCaFdXU01FWVJsY3JuRV94RkE1VDZ1UWc?oc=5)
 

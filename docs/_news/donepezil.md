@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Donepezil News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [An Early Signal of Alzheimer's May Be Hidden in The Way You Speak](https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJkSXFDUUNTOUZNY0I3VmJKSXZNVld3SUVheEJiWlhzeHF0bDhsLWtWVjFUb1M0bUJIVHprRTc5RWE4bm9IVk51R0piZTRmbExJM2lMZ0xMTFE0Vks1UUhoMzFVQWNUWURMSkJwbUlUQ3hVNnRYOTFUTVNuZXpTRkI0RkdXcGxNVktnN2FDcTB3Y0U4RDBrbg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJkSXFDUUNTOUZNY0I3VmJKSXZNVld3SUVheEJiWlhzeHF0bDhsLWtWVjFUb1M0bUJIVHprRTc5RWE4bm9IVk51R0piZTRmbExJM2lMZ0xMTFE0Vks1UUhoMzFVQWNUWURMSkJwbUlUQ3hVNnRYOTFUTVNuZXpTRkI0RkdXcGxNVktnN2FDcTB3Y0U4RDBrbg?oc=5)
+
+---
+
 ### [New dementia study shows women’s resilience to brain aging could be delaying diagnosis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">dementia</span>
@@ -62,6 +72,16 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXpBZ
 
 ---
 
+### [New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests - Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
+
+---
+
 ### [Six early signs of Alzheimer's that can be noticed during family gatherings - Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUc0VnJhUHhISW1hekowUTJPWnNoWTRIWnUxQ3ZHZnctWV9FdE85cUwzNnNsR3FET0xtOEprTGZpZGR0Uk52ZUFLWGQ1TWtWUE1iTjFNWkdJajFpOXB1TFFsTGx1ZnVHN2ZjV0ZhN3o0cmFMWDZ2LTlQc3M0eWw5U0E5MEY1OVRPajNycGxWendGRktHZ0Zid1JadzZkcmRWeDlSOTZlUk9JdTFScjlFZg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">Alzheimer's</span>
@@ -69,16 +89,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXpBZ
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUc0VnJhUHhISW1hekowUTJPWnNoWTRIWnUxQ3ZHZnctWV9FdE85cUwzNnNsR3FET0xtOEprTGZpZGR0Uk52ZUFLWGQ1TWtWUE1iTjFNWkdJajFpOXB1TFFsTGx1ZnVHN2ZjV0ZhN3o0cmFMWDZ2LTlQc3M0eWw5U0E5MEY1OVRPajNycGxWendGRktHZ0Zid1JadzZkcmRWeDlSOTZlUk9JdTFScjlFZg?oc=5)
-
----
-
-### [The subtle personality change that could be an early sign of Alzheimer’s - New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
-
-2026-12-29 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGp
 <span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
 
 Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
-
----
-
-### [Scientists Say the Amount of Exercise You Need to Lower Your Dementia Risk Is Less Than You Think](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYmFxM2JlX3huazByRzJEVzJoTDc5SWVSVmpUUkJyRW5TYXYwWFdLMGZURWVJOU5XaktKU1hSSFB6bzA1SjcwZFdQZnEwY1VWTVVMRGthUTZqNzhtOWt3VFloUWlRdm1EQmkxQWVKemtkZV9JNHdjdEpNRWxnRWJkUWEtemlLR1RBc3VsSFFDdVZITTlF?oc=5)
-
-2026-12-19 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Prevention](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYmFxM2JlX3huazByRzJEVzJoTDc5SWVSVmpUUkJyRW5TYXYwWFdLMGZURWVJOU5XaktKU1hSSFB6bzA1SjcwZFdQZnEwY1VWTVVMRGthUTZqNzhtOWt3VFloUWlRdm1EQmkxQWVKemtkZV9JNHdjdEpNRWxnRWJkUWEtemlLR1RBc3VsSFFDdVZITTlF?oc=5)
 
 ---
 

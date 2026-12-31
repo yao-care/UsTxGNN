@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Decitabine. 1 predicted indications."
 permalink: /news/decitabine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Decitabine News
@@ -45,6 +45,16 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0N
 
 ---
 
+### [India approves third CAR-T therapy for blood cancer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+---
+
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
 2026-12-29 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
@@ -72,6 +82,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihAFBVV95cUxNY
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTFBvOHl3TVJzZEVMWkpzOVQ4TTQ4UzRBWDBvRVJnQWFvVFlEcjhzY2hESVlNTXpBdDZvVEtCV2NwVWtEVjZHM2ZpYm02SjVMNVRUZHlfcWdvMFNhbW1TR3Fma1JKX0tZME1ua3N5TW1PSUJZclNy?oc=5)
+
+---
+
+### [BDR Pharmaceuticals launches generic Ibrutinib for blood cancer indications - ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXQ0S2otRjM3T2VCUVdoMU00N3lGdjFqMXR6TmF4RzVxcmpBVzc1SGJhMVZSUXpaU0VtTjdBLWN3V2FDQ1o5TjBvOUk3S1NOeGJiYm5Eb1BmaXpNckRYaXZxWEZpRGo2MVJiWDRfV0xxbG1rNkpJYmtOUmd0RVp0c3hXNklCb1R4ZllzRmN1UEFldDlDWUh4dEx2X0JqUm52SW5sMHpoN1M0dE44dDFuNmJHem95dHpPUElVeFB5LVdCdjhmLS1KLVl5ejBNZ1NDYVhIM0lpOTJWMDd3bk9ua29OWnEwb0dZRmJF0gHwAUFVX3lxTE9xZ1FGMFllVElGMS1yQzBjeEFoVE9Lb1JsS2Z5TnNNbUJQQXQ0aTRVckZUVHowbW5OUmpYX09FVHl6cl84VEYyajRwRnNzcHRPVkFodnplbGR5cEw2ZHdRYWVSZXlSRDdGRUNLOGFsS0xXQ1ZZZXU0WGp0bTVudjdNa2xILUg2VFd0UzFJdDBJUHF4VDlQWDJGTXZXYmtyck1lU3JRczN1Q3lyQ0E4N1hVRWZuaU5JckZWeEJ0UmlZTzkxd0p1Y2ZtUGhzZnQ2dUFvVEg2WTVJVjBEbFBBa1hFYzJaekoyaktSSVZWSnl2Sg?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VEdSY19xUT
 <span class="news-basis">Link: “leukemia” → original (approved) indication; “myeloid leukemia” → original (approved) indication</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
-
----
-
-### [NICE Recommends New At-Home Treatment Option for Acute Myeloid Leukaemia Patients - National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">myeloid leukaemia</span>
-
-<span class="news-basis">Link: “myeloid leukaemia” → original (approved) indication</span>
-
-Source: [National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
-
----
-
-### [SLS Stock Pops Big After Hours On Imminent Leukemia Trial Data Readout Optimism](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Stocktwits](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5)
 
 ---
 

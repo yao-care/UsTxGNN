@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-31
 ---
 
 # Propafenone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5) · [inkl](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5)
+
+---
+
+### [Woman having manic episode becomes aggressive at home, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 

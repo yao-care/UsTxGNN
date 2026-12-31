@@ -3,9 +3,9 @@ layout: default
 title: "depressive disorder (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depressive disorder (depression). 45 articles, 3 related drugs."
+description: "Health news about depressive disorder (depression). 44 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # depressive disorder (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about depressive disorder (depression)?">
-<strong>depressive disorder (depression)</strong> currently has <strong>45 news articles</strong> and 3 related drugs.
+<strong>depressive disorder (depression)</strong> currently has <strong>44 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “depressive disorder”
 </ul>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [During December’s short days, here’s a reason to be hopeful - The Washington Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmtnWDF1T2U3QVlsUWpBTDJFMk1mdE05OF81ZVZTNkppRmc4Mzg5T2VwTUtzNFUtd3pJazVlZVVHTV9TZHF0YlFxdHBqUERuUnV5ODV0X1dDazJFR0ppeVpSRWJlVWZGNlRjSzJKM01iSmNLWUlBT3VJLVBQbVNrSk00ODU3VWRqMk5uVHNPbUc0WG9LVGJHbS01dUQtWjlQQlE?oc=5)
 
@@ -50,11 +50,11 @@ Source: [Gizmodo](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU
 
 ---
 
-### [Common evening habit could quietly worsen winter depression, wellness expert warns - Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
+### [Common evening habit could quietly worsen winter depression, wellness expert warns - FOX 5 New York](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmZWb1lYbGxXN1FnX2pBb1dxbUlsZVBETmI1VDYyZjJzWE9yZlV5Tmo4Rm50UUtSVWR1a0Z6MG1pYU1PQlF0TkFHS3JoUktBRzFqYXczMlN5QmlzUHA5YnoxbWk2ak9DalBuNXFURFMyNUpjT3ZSSmJxT1BzZ0p2MU5ucW9aXzZ6Ny1yYjZKWjBaODZybGktS3hDTWtwODdCNGYxRWpUQXpyUi1PREHSAbMBQVVfeXFMUEc5bWdKRVlkM1d3M3g0ZjBHQkRoWlhJbUcyVXY5a0YxcWhXd3JmZl9zU1dzZXN1YnhzQmJUTThQVnBCU0dPM2lobWhyUnU3b0xKelNfUk9tbU1qVUJJTjdhSlJaLUZFdGdnYkpKSllHUlJvbU10b3Q0cDlKUjJMU2tRWHdVNDhmZllkY1kzVmVQaktueUxWOU9iUmdwUW1lNTRXTzFzSzI3WEZKOG5ZaUtkTGc?oc=5)
 
 2026-12-29
 
-Source: [Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmZWb1lYbGxXN1FnX2pBb1dxbUlsZVBETmI1VDYyZjJzWE9yZlV5Tmo4Rm50UUtSVWR1a0Z6MG1pYU1PQlF0TkFHS3JoUktBRzFqYXczMlN5QmlzUHA5YnoxbWk2ak9DalBuNXFURFMyNUpjT3ZSSmJxT1BzZ0p2MU5ucW9aXzZ6Ny1yYjZKWjBaODZybGktS3hDTWtwODdCNGYxRWpUQXpyUi1PREHSAbMBQVVfeXFMUEc5bWdKRVlkM1d3M3g0ZjBHQkRoWlhJbUcyVXY5a0YxcWhXd3JmZl9zU1dzZXN1YnhzQmJUTThQVnBCU0dPM2lobWhyUnU3b0xKelNfUk9tbU1qVUJJTjdhSlJaLUZFdGdnYkpKSllHUlJvbU10b3Q0cDlKUjJMU2tRWHdVNDhmZllkY1kzVmVQaktueUxWOU9iUmdwUW1lNTRXTzFzSzI3WEZKOG5ZaUtkTGc?oc=5) · [Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
 
 ---
 
@@ -383,14 +383,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMimwJBVV95cUxN
 2026-12-02
 
 Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Chinese brain cap boosts learning speed by 10% with painless electric currents - South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
-
-2026-12-01
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0FGSW5HaHlid0wya004VVlaQTN2dF8wV0M4b1FDeGNvcVVVcThkSnFwMV8yblU5cWZra0hGdFk1Yy1NQkhBbE9UWFBla0I0MEd1VmFEV3RZS2UtNks3clBOT0JhRDJra1FzV3BGQnJYR3VORkFkMXVVM2swVlJxSlRId0hyZGJidmdCMWJCNmdOTlEwMkc5eklzQ1FHVVVpMnpGVl9IQjdRa0I1ellfRktRdzkxQ1pBWE5GM1VSdVBZWUnSAcMBQVVfeXFMTWhsMS1oZG5KZ1dndk9aTllpSUt0dE5nOXVlQW5SVk9DSlRiU1JrV2EtUnlQampXQmVnS1hiUlJUcS1RT2YwOXJTcmNMNWFHQ3RRRW5XSlBQZ1dyNy1Hc3BSTXE2TWs0S0JnQVNRMk0yWTZSVUdnbGFXcHBTb2NRNmdHbnpjY0J5bFZzdGxlcDhWODZZZXFSeHktdXdhTkVGamdnbUc3WFF5SE44SmdRaTY1QUxNekNlbEY0bk44cFFHQ1hv?oc=5)
 
 ---
 

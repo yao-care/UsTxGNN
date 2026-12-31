@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miltefosine. 3 predicted indications."
 permalink: /news/miltefosine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Miltefosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Miltefosine?">
-<strong>Miltefosine</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Miltefosine</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Miltefosine with the latest 
 <p><a href="{{ '/drugs/miltefosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [Probiotic Therapies Show Promise as Adjunctive Interventions for Hepatic Echinococcosis in Animals](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5)
 
@@ -44,16 +44,6 @@ This page combines the AI-predicted indications for Miltefosine with the latest 
 <span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5)
-
----
-
-### [Clinicians Document Rare Dual Echinococcosis Involving Liver and Lung Infections](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">echinococcosis</span>
-
-<span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5)
 
 ---
 

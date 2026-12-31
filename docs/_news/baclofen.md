@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Baclofen. 2 predicted indications."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Baclofen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Baclofen?">
-<strong>Baclofen</strong> currently has <strong>49 news articles</strong>, with 2 predicted indications.
+<strong>Baclofen</strong> currently has <strong>50 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Baclofen with the latest hea
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Brain Scans Suggest Children With ADHD Actually Fall Into 2 Opposite Neurological Profiles](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+---
 
 ### [Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5)
 

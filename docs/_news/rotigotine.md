@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Rotigotine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Brain Scans Suggest Children With ADHD Actually Fall Into 2 Opposite Neurological Profiles](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+---
 
 ### [Man with schizophrenia transported for hallucinations and insomnia, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZUwwQlkzTXJUYURfa0tOWVpDM1ZBcWhuZXc2RndzWTdPQ1lSS0FaWEt4VWlXOGVmeFMwdXNMU2ttdDB3alNNd2w3aWN2Y2YwQWtrbFZYR0l3NFhiOGV6MlBnUzBXLWFrZVlRZllOZ01XVmw5eC1EOU5tSmRLbnVtUDNzUXltaTlmaVVZX1FaUGlZYnQ3RG5icEsteTVjMzgwZlVqenZOdmYyQ2ZuRWpwNTY4TFRZWHZkNG85RmprempycmdLajd3SUJNZmFWZjN3aHRmZGJSX2o2djA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Pharmacy Magazine](https://news.google.com/rss/articles/CBMitAFBVV95cUx
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [The Seattle Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcl9FVC1XalVzU29kRmxxUHNVZlRsMnlGbThFSlJCSTgya3VmM3dUbmRKTUhzWUJFUENfZWVTZXdOa01IM1hBRVlSekJXVUptTV84dWRMTEVWaklXdXJ3WkVyQkRadGJIUWJzYjZJU0Z5dXMyRjZUSGZIZEltRUlRZklMLU9xcU9kbTAwN2NPQml2OUE?oc=5)
-
----
-
-### [Study Finds Stress Signs in Amygdala Nerve Cells in Parkinson's Patients](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXFkSXVseFRCVVZBRWtobEhIMlpGNklMdzE2Rzl3bWVzM2JuUHVJd09ObVk4b3dCdDhobEJWdGFmSXM1UUhrZTFuX0lsSXdCaXBHdDVzSDdSbHRGc3UwX2RxRUgyOTlwV0lzN2txWHY3M0hVQjB2SExhUmFNTUZiX2p1Mi04LUp0ekE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYXFkSXVseFRCVVZBRWtobEhIMlpGNklMdzE2Rzl3bWVzM2JuUHVJd09ObVk4b3dCdDhobEJWdGFmSXM1UUhrZTFuX0lsSXdCaXBHdDVzSDdSbHRGc3UwX2RxRUgyOTlwV0lzN2txWHY3M0hVQjB2SExhUmFNTUZiX2p1Mi04LUp0ekE?oc=5)
 
 ---
 

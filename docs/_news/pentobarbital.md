@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pentobarbital. 9 predicted indications."
 permalink: /news/pentobarbital/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Pentobarbital News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pentobarbital with the lates
 
 ## Related News (50)
 
+### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5) · [inkl](https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dFT29SYTJWSGJ1VFF5TkxlR21SdnRLMlRoeDE2SGs1cnFlUDNfdm5Cci0wM1VwTXVIREE1TjFyc2ZtVmMxQnQtWEc3LWx5eTZWVHVUb1RmRWV2aWRMNWtEOUFxb2tXdU1hQ25SdmdoWlJPLUpzU1JmLWNWSWo2QlNENHlucHZEYzh1SE0zeXFLdFZibVdFeGRMaVhkYkJyc1VIYjNDdHE5QUJya25MZ3pDa2NvdXNudFhOb0h3RmIyS0lBcUIwTElrWQ?oc=5)
+
+---
+
 ### [Worried about GLP-1 blindness? People with little-known eye trait are 4,600% more likely to develop the condition - New York Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5)
 
 2026-12-30 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">obesity</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Pentobarbital with the lates
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5)
+
+---
+
+### [Woman having manic episode becomes aggressive at home, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Endpoints News](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxPbFd1a1cxcy1vT09ndndaM3JLQmNHa2x0RlMtbkxSMVkwd0std1dCMnJmTlE2dXRRNXRYaWVQMUo1MHJvZ0NMbmp1cTEzR2tncV95X1RuWjNFM3A1WjlhZGUwU0U0SVNBTjhJRV9xaUpzUHkxYW05dlgtMnJpTFNvVkFELTI1YWQ5MXpndExKdUJ5QUZJb0oyLXhBNmlvRjF6RVRSdlk4MEsxRlZqeklTWXg2MTlNbm14b05yYjQxSDdYQWZhbEw4YzFHdUtmbkYwb3lyZGJ2ek5FYVJPUDh3VnFhVjh5R1hrOVpZZVJhc3QwVTlzNEhQQWp1elIyNEFUd0hUN0hyV0hxSzQtbjBOM212R0hqbU5hSnFvcTFRMXFjQW1hcUxTeDAwQzZ3bWtQYkVhcTJ0a0ZkeHozSnE1T1pST29zOE9oaGV5VQ?oc=5)
-
----
-
-### [Obesity, High Blood Pressure And Other Factors May Be Driving Heart Failure In Young Adults - Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
----
-
-### [Breast cancer survivors with obesity took GLP-1s. One finding stood out](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2dQSmJUMGNJOERLT0I1SHluSUhjcXdSMG1VMEVpLWg1dU8wSTdhT2h5QW1IX2h3X0pOU0t2SGJtSjkxdklZN1FHRGpSYUMyWFBtZ3R1U3pBT3FhVkVlYVVjMTB2WUVDSXdLY3MyTkZFczQ2blVmZlE4Wno1dm9jaHdYSmZia2FkakxUMmNLTmFZN1RZcTBnbV9GNkl2QUZs?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
-
-Source: [Newsweek](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2dQSmJUMGNJOERLT0I1SHluSUhjcXdSMG1VMEVpLWg1dU8wSTdhT2h5QW1IX2h3X0pOU0t2SGJtSjkxdklZN1FHRGpSYUMyWFBtZ3R1U3pBT3FhVkVlYVVjMTB2WUVDSXdLY3MyTkZFczQ2blVmZlE4Wno1dm9jaHdYSmZia2FkakxUMmNLTmFZN1RZcTBnbV9GNkl2QUZs?oc=5)
 
 ---
 

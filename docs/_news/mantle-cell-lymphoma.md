@@ -3,9 +3,9 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 9 articles, 6 related drugs."
+description: "Health news about mantle cell lymphoma. 11 articles, 6 related drugs."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # mantle cell lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>9 news articles</strong> and 6 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>11 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ This page brings together the latest health news about â€œmantle cell lymphomaâ€
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [PharmaJet Ankang-B Jumps Over 9% in Early Trading as TT-01488 Completes First Patient Dosing in Phase II Mantle Cell Lymphoma Trial - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81dVRub3p4c0tYdFQyUzdMYlpIZ1JNU0hxeXFzdVNpSGZEX3gwVXhUUTBXZWRiU3RtUGctR1gxTFdDWkEwRC1JRElxcXE3Zmh6aGw5R0FEcUJPYldHQ0dvZXdZbWQxN01LZkRCeWRzT2NNUmIwM2c?oc=5)
+
+2026-12-29
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81dVRub3p4c0tYdFQyUzdMYlpIZ1JNU0hxeXFzdVNpSGZEX3gwVXhUUTBXZWRiU3RtUGctR1gxTFdDWkEwRC1JRElxcXE3Zmh6aGw5R0FEcUJPYldHQ0dvZXdZbWQxN01LZkRCeWRzT2NNUmIwM2c?oc=5)
+
+---
+
+### [TRANSTHERA-B (02617.HK) Completes First Patient Dosing in China Clinical Trial of TT-01488 Combination Therapy for Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
+
+2026-12-29
+
+Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
+
+---
 
 ### [Can You Drink Alcohol With Mantle Cell Lymphoma? - Everyday Health](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1ZpZ2pVbVpudDh3b2ZQSWFmd2xVYTNaYjVDdGlJby11bU43QVBNZ1Y0anlMSUt0cml2SF9GYzNGdU91Y0lJQWZwaEY2RTZVUzdNTExtS2c3VEIzeFpUM0lndUZiN0tNTTNRMmJRRllWc2MyZ0hPLVRsSDltVnlVcjRKRjhQRjkwLS0xa1ZsOEU3MmQxVVMxRDJ3?oc=5)
 

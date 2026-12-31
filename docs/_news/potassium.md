@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Potassium. 5 predicted indications."
 permalink: /news/potassium/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Potassium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Potassium?">
-<strong>Potassium</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+<strong>Potassium</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Potassium with the latest he
 <p><a href="{{ '/drugs/potassium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [6 Sneaky Signs You’re Not Getting Enough Potassium That Dietitians Want You to Know](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUEzRnFUQ0dDUW1JSWZ1bzBuSW5VSi1vMnN4eU5LVVRLRmZ1MzBqUkJSRnZiVjhoUU0xa2NIeTdzVEMyREllUjl0S19SUnRaUm15aDV0SVFubGRWRjJRM0FVb0RHdlltUXZrcXotNVNFcUxoaFl6Q1kxTkk3QW0zZTJpd1daQThMbWc?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Potassium</span>
+
+<span class="news-basis">Link: “potassium” → the news mentions this drug</span>
+
+Source: [Prevention](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUEzRnFUQ0dDUW1JSWZ1bzBuSW5VSi1vMnN4eU5LVVRLRmZ1MzBqUkJSRnZiVjhoUU0xa2NIeTdzVEMyREllUjl0S19SUnRaUm15aDV0SVFubGRWRjJRM0FVb0RHdlltUXZrcXotNVNFcUxoaFl6Q1kxTkk3QW0zZTJpd1daQThMbWc?oc=5)
+
+---
 
 ### [Emergency guidance details empiric calcium and potassium management for severe hyperkalemia](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZllkNW1WQ0ZFVlJvUkhoelhicWpndVJ4OEg0Ym45TE56M205cDlwVTExajJMX2ZFdTBCTTZ5SHBIcGZQeUF1cy1kZl9VYk5uS25IRUFYRUxpMnVYTkc0bVRKbkhuSW50TjBLN05MdTFrVTRmeHBUdlZzTGFia2FaeDZNVlNVbjJadHpKRGFQQll1OUhuWFNEVzFFVExFMjRLZEx0YkZzVkFlTnlLYnpxRnN1VHZyakE?oc=5)
 

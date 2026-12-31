@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bexarotene. 2 predicted indications."
 permalink: /news/bexarotene/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Bexarotene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Bexarotene?">
-<strong>Bexarotene</strong> currently has <strong>43 news articles</strong>, with 2 predicted indications.
+<strong>Bexarotene</strong> currently has <strong>47 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Bexarotene with the latest h
 <p><a href="{{ '/drugs/bexarotene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (47)
+
+### [UTSW team identify mitochondrial protein FAM210A as drug target in B-cell lymphoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
+
+---
+
+### [ASH 2026 | Congress coverage: Indolent and mantle cell NHL - Lymphoma Hub](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTFMTXQ1UlQwc2pvUVp2eGNzR2txZV8zVzltemFBN184U1FQTXB4QUY3Xzg0cTJSOXk5N0pULWNuLVBXcm1MWG4zNzVKRkcyMWlQYW82OFVEUjdfMko3SFpqbXA2dEtSd2tmNmkyYlVuNEs4V2JlRHVzOV9nRnVMYUdIT3N4amVzQ1ZfQklMTWdjUDVxMWtGbzFaMkE0eEp5?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTFMTXQ1UlQwc2pvUVp2eGNzR2txZV8zVzltemFBN184U1FQTXB4QUY3Xzg0cTJSOXk5N0pULWNuLVBXcm1MWG4zNzVKRkcyMWlQYW82OFVEUjdfMko3SFpqbXA2dEtSd2tmNmkyYlVuNEs4V2JlRHVzOV9nRnVMYUdIT3N4amVzQ1ZfQklMTWdjUDVxMWtGbzFaMkE0eEp5?oc=5)
+
+---
+
+### [PharmaJet Ankang-B Jumps Over 9% in Early Trading as TT-01488 Completes First Patient Dosing in Phase II Mantle Cell Lymphoma Trial - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81dVRub3p4c0tYdFQyUzdMYlpIZ1JNU0hxeXFzdVNpSGZEX3gwVXhUUTBXZWRiU3RtUGctR1gxTFdDWkEwRC1JRElxcXE3Zmh6aGw5R0FEcUJPYldHQ0dvZXdZbWQxN01LZkRCeWRzT2NNUmIwM2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81dVRub3p4c0tYdFQyUzdMYlpIZ1JNU0hxeXFzdVNpSGZEX3gwVXhUUTBXZWRiU3RtUGctR1gxTFdDWkEwRC1JRElxcXE3Zmh6aGw5R0FEcUJPYldHQ0dvZXdZbWQxN01LZkRCeWRzT2NNUmIwM2c?oc=5)
+
+---
+
+### [TRANSTHERA-B (02617.HK) Completes First Patient Dosing in China Clinical Trial of TT-01488 Combination Therapy for Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
+
+---
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 

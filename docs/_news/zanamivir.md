@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanamivir. 2 predicted indications."
 permalink: /news/zanamivir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Zanamivir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Zanamivir?">
-<strong>Zanamivir</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
+<strong>Zanamivir</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Zanamivir with the latest he
 <p><a href="{{ '/drugs/zanamivir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Popular flu drug linked to worse outcomes for certain severely ill patients, study finds - Fox News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5)
 
@@ -333,16 +333,6 @@ Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.g
 <span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
-
----
-
-### [Flu is rising fast across the country - NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElfTi1qUGZhYklPbUdiTVVZTTFEd2tGN0E3OGVmSVZUenFkS2lpbC02SmprTjdqX0sxSUxDSWRla1JVUzVGTTk2ekhtWFNLVW9ucjZLZTJydGwzWENUSnVhd2JCYUJCSnFaZjRrRnhYaVhQTmYxamFUTjJhdHMwM21MdTgxV00wR193?oc=5)
-
-2026-11-30 <span class="news-indication-tag">flu</span>
-
-<span class="news-basis">Link: “flu” → original (approved) indication</span>
-
-Source: [NBC News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTBHaElfTi1qUGZhYklPbUdiTVVZTTFEd2tGN0E3OGVmSVZUenFkS2lpbC02SmprTjdqX0sxSUxDSWRla1JVUzVGTTk2ekhtWFNLVW9ucjZLZTJydGwzWENUSnVhd2JCYUJCSnFaZjRrRnhYaVhQTmYxamFUTjJhdHMwM21MdTgxV00wR193?oc=5)
 
 ---
 

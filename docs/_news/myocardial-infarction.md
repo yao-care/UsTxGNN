@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 38 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 40 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (38)
+## Related News (40)
+
+### [How low should your blood pressure go? Researchers make the case for going lower - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+2026-12-30
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+---
 
 ### [New AI tool spots heart inflammation years before it can cause heart attack - The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
 
@@ -61,6 +69,14 @@ Source: [Cityairnews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmg1T
 2026-12-26
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdm9RS3hiYllPdHNLOG52VVc5azM3RU90akFrVWRSSVg5bUM1ZjFwRnlNU3JGbHBIbVBCeXduNmRRcU1DSmJTSzJOb0ZaR3BiQzZfeXFLUnlxaTJXcXFjN09fcjF6QXZQSnVYRjNCRHBVUUdZNXJ2LTJpdnZsZVFnODVJVFF5NDVyQkExaGVESXBRXzhlaUxHNVBJT3QyMUI2QUJZRk5IcmtCb2Z4VVBUNWt6eUtadFRLckx2Z1p5dWllOUZ4dU1HZw?oc=5)
+
+---
+
+### [More Americans die of heart attacks on these 3 holiday dates, research shows](https://news.google.com/rss/articles/CBMiggFBVV95cUxNU2NPenlqVm5QZmtibUJqQ3h2TjcyNG9GUENjQ1ladXQ2OFM4TU0tLXZJLUtWMVYzMTROaFFTYXJjR01iMUVTV0RkYnp5cjN1bGVuSHhtVzgybHdEdnNNSkU3ZEp4Zk8ySk9kMjZQdlk0TklfZ2xzLWxuOWF5RW9qTjRB?oc=5)
+
+2026-12-26
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxNU2NPenlqVm5QZmtibUJqQ3h2TjcyNG9GUENjQ1ladXQ2OFM4TU0tLXZJLUtWMVYzMTROaFFTYXJjR01iMUVTV0RkYnp5cjN1bGVuSHhtVzgybHdEdnNNSkU3ZEp4Zk8ySk9kMjZQdlk0TklfZ2xzLWxuOWF5RW9qTjRB?oc=5)
 
 ---
 

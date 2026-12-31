@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Bupropion News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 </div>
 
 ## Related News (50)
+
+### [Brain Scans Suggest Children With ADHD Actually Fall Into 2 Opposite Neurological Profiles](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L1)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+---
 
 ### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
 
@@ -84,13 +94,13 @@ Source: [Gizmodo](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU
 
 ---
 
-### [Common evening habit could quietly worsen winter depression, wellness expert warns - Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
+### [Common evening habit could quietly worsen winter depression, wellness expert warns - FOX 5 New York](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmZWb1lYbGxXN1FnX2pBb1dxbUlsZVBETmI1VDYyZjJzWE9yZlV5Tmo4Rm50UUtSVWR1a0Z6MG1pYU1PQlF0TkFHS3JoUktBRzFqYXczMlN5QmlzUHA5YnoxbWk2ak9DalBuNXFURFMyNUpjT3ZSSmJxT1BzZ0p2MU5ucW9aXzZ6Ny1yYjZKWjBaODZybGktS3hDTWtwODdCNGYxRWpUQXpyUi1PREHSAbMBQVVfeXFMUEc5bWdKRVlkM1d3M3g0ZjBHQkRoWlhJbUcyVXY5a0YxcWhXd3JmZl9zU1dzZXN1YnhzQmJUTThQVnBCU0dPM2lobWhyUnU3b0xKelNfUk9tbU1qVUJJTjdhSlJaLUZFdGdnYkpKSllHUlJvbU10b3Q0cDlKUjJMU2tRWHdVNDhmZllkY1kzVmVQaktueUxWOU9iUmdwUW1lNTRXTzFzSzI3WEZKOG5ZaUtkTGc?oc=5)
 
 2026-12-29 <span class="news-indication-tag">depression</span>
 
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
-Source: [Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
+Source: [FOX 5 New York](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmZWb1lYbGxXN1FnX2pBb1dxbUlsZVBETmI1VDYyZjJzWE9yZlV5Tmo4Rm50UUtSVWR1a0Z6MG1pYU1PQlF0TkFHS3JoUktBRzFqYXczMlN5QmlzUHA5YnoxbWk2ak9DalBuNXFURFMyNUpjT3ZSSmJxT1BzZ0p2MU5ucW9aXzZ6Ny1yYjZKWjBaODZybGktS3hDTWtwODdCNGYxRWpUQXpyUi1PREHSAbMBQVVfeXFMUEc5bWdKRVlkM1d3M3g0ZjBHQkRoWlhJbUcyVXY5a0YxcWhXd3JmZl9zU1dzZXN1YnhzQmJUTThQVnBCU0dPM2lobWhyUnU3b0xKelNfUk9tbU1qVUJJTjdhSlJaLUZFdGdnYkpKSllHUlJvbU10b3Q0cDlKUjJMU2tRWHdVNDhmZllkY1kzVmVQaktueUxWOU9iUmdwUW1lNTRXTzFzSzI3WEZKOG5ZaUtkTGc?oc=5) · [Fox News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUZneFQ2YmRmZnRoUGhzeUZLMmlqb2NGcml0NVc5TTRMOTJLWFhEWDJ0OHBKY1Jva1ZUME9Rb1VvdFBMTDRDUUFSUWl2WVBHbGpRY2NMcjdWd1E1UUx2RFRWM2pQdFlxRmlBbTRxMWYtdFVwNmxWUTlvLVhvT3I2YjRQMmhQNTI0cEZKckNHVXFKaXM5SU5kMGFtcnpZNUxPXzUwSU9pNWNYZ9IBrwFBVV95cUxPNEhyRlZCYnp1ZmpKZ1RqSHUyNnJFOFNXbktmeHdiVzlLVExVaktSYnpXODZsT002VWFkcDZCZzVyU21tLVFtVFBBQTFvTzQtUFhtWlNIMDVPckJqMUVXWXk4Z1VOMzBuWDJVVnJSck5MN3U0enktbXFYVTFXNEZiazVHTW9zQjBBdkVxcVZGY1pYYjRlQXdTUG0yRnBpQ2J0NzBGUlc0Rm5nbnZPbEV3?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQc
 <span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWpEQ2ZzWkdaenpGSjYySmFJbjIxU0QwQnhvTjFzWG1pTzNVSDU2WE55TURyYVN2SXRyMGcyNG1Tb0I4eGs2b3VoYnZ2OGNBdmt6ZjZmcEtsUzhVQlBHUVZJWVNBWFYxRU5OOEs0WEJCTFF3WmJxZDZKTXpPN1J1eWVWTFd0dElJSGR1bGlPUy1NQVhsWndCWVBMMV9rR2F5ejdPQndHdktGam9iT0tLMw?oc=5)
-
----
-
-### [Depression and Anxiety Formed Distinct Communities in Interns’ Survey Responses](https://news.google.com/rss/articles/CBMipgFBVV95cUxObVZSUXhJXzYwZkh3Y1FsRXNXN2NDQ2dtbmdHMy15X1R2MUFEUjEzaEFGbmJWelAwTmFaenBCZmJ5cHQzb1FjNGtCNWxpSnFTZ3hkRGk4WE5pUXFQeExGZVh0MndRT3B3c0IxdW1QQ1lleWgwTDJaZTZrcVZEN1pXTVlDNWJTbDlDMmVkRzhGdmxmTkFiVmRRMjZRUVFmaVZwcVQ3VWZ3?oc=5)
-
-2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxObVZSUXhJXzYwZkh3Y1FsRXNXN2NDQ2dtbmdHMy15X1R2MUFEUjEzaEFGbmJWelAwTmFaenBCZmJ5cHQzb1FjNGtCNWxpSnFTZ3hkRGk4WE5pUXFQeExGZVh0MndRT3B3c0IxdW1QQ1lleWgwTDJaZTZrcVZEN1pXTVlDNWJTbDlDMmVkRzhGdmxmTkFiVmRRMjZRUVFmaVZwcVQ3VWZ3?oc=5)
 
 ---
 

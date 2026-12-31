@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tinidazole. 10 predicted indications."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tinidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (48)
 
 ### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
 
@@ -521,26 +521,6 @@ Source: [Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWW
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
-
----
-
-### [We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2fSAYwBQVVfeXFMTTlwYjF5VXJMbXBxQ3NuelY2MUlVUWd5YnlQVS1hTWhxUUZPX1dUUmFSbk81ZFRrOXVPVld5SDZ4MDN3bVNRc3R0T2dHMEpkNm92c3JrOUFXaDZhbzNVN0pQbDN3UUtDbjNXT29SbzVtX2xObHhtWUQxN1otdG5XeExuS1NmQXBIU2JLREI?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2fSAYwBQVVfeXFMTTlwYjF5VXJMbXBxQ3NuelY2MUlVUWd5YnlQVS1hTWhxUUZPX1dUUmFSbk81ZFRrOXVPVld5SDZ4MDN3bVNRc3R0T2dHMEpkNm92c3JrOUFXaDZhbzNVN0pQbDN3UUtDbjNXT29SbzVtX2xObHhtWUQxN1otdG5XeExuS1NmQXBIU2JLREI?oc=5)
-
----
-
-### [We Were So Close To Ending The HIV Epidemic. Then Trump Started Cutting Funding.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
-
-2026-11-30 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOV20ydEFVWlhsYjhIUkswZmlpSzZFdFlPYVlwMUU0TDc3TDBWNS1wYmtpOFF5VnZmQ3BSOU91QUZPMVBkWVVkNnVTZHREWE4yWFE0SEVwTFR6Y0dPbzY5clFZVDdqOFB1VjZfTnBkVl90QldRWk1Qc01sU0FIcDJHSWlod1ljR2c?oc=5)
 
 ---
 

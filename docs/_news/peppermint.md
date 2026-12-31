@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Peppermint. 10 predicted indications."
 permalink: /news/peppermint/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Peppermint News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Peppermint?">
-<strong>Peppermint</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Peppermint</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Peppermint with the latest h
 <p><a href="{{ '/drugs/peppermint/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
@@ -251,16 +251,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQk
 <span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUE2azdNTjV4eUkxUHpveXdZbHB4MDM4UG5KVUdIMXFjQkNHM3JMalFxamR1dXlSbzg2MmRfMTJUdV9DRVNfS1hTX1BXWHd1d3kzTmxLSXZoamlUZWpTWTVNU1hRSVEzT2tBWDZFc0FJaXNNOGYwOXU0T2NCdnJQQ09fMVJXZ29hZklvZ0NudnVDdWNrQTJ3eF9hOXh3NGVPbXhseGFkNEItR1BBYlNVQmwtejNYbWVwLTFibWtFS2g?oc=5)
-
----
-
-### [Clinicians Document Rare Dual Echinococcosis Involving Liver and Lung Infections](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">echinococcosis</span>
-
-<span class="news-basis">Link: “echinococcosis” → predicted indication “echinococcus granulosus infectious disease” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb05rNFZ1Y0lCYm04cWlidU5TSEJaTEFMY091UXdIR1dTOU4zTWlEeHdxNzVxRF9MUHFFazUxdmJmeWd5dXF0Yy1BdFVFNUw4VFBOa2Jlc3B3QVdnNzBiODRfX2F2UklGbzNTYW1aVG5hSW1NY2MxLURFZW1WU1k1WFJvRHRSc1YyQlZlVTJGbEVYbjFJa05WUXNiYlhYMDZ3TmRVTElVWlM?oc=5)
 
 ---
 

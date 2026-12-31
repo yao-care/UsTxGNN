@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (lung cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (lung cancer). 17 articles, 4 related drugs."
+description: "Health news about NSCLC (lung cancer). 18 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # NSCLC (lung cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (lung cancer)?">
-<strong>NSCLC (lung cancer)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
+<strong>NSCLC (lung cancer)</strong> currently has <strong>18 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [RAF1-Fusion Sarcoma Emerged Years After Lung Cancer Surgery](https://news.google.com/rss/articles/CBMijAFBVV95cUxOS3pQMktxUHlod2RHQlBZN2dWNTF0THRHMERSMkVZNTlqekU1bHJjcy1UcnozblE2M3Z0M0UwbVZPaVlDN1N5ZkdPbEdGYmpZOG1xZFB1bEhWM0lEQ2E4ZmdySTJOUFlzb1lET0tMbmxnVnlPLWxnT2liQklEa1hZM0diTVJlcGFrdnNrOQ?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxOS3pQMktxUHlod2RHQlBZN2dWNTF0THRHMERSMkVZNTlqekU1bHJjcy1UcnozblE2M3Z0M0UwbVZPaVlDN1N5ZkdPbEdGYmpZOG1xZFB1bEhWM0lEQ2E4ZmdySTJOUFlzb1lET0tMbmxnVnlPLWxnT2liQklEa1hZM0diTVJlcGFrdnNrOQ?oc=5)
+
+---
 
 ### [Navigating TROP2-Directed ADCs in EGFR-Mutated NSCLC and Metastatic TNBC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
 

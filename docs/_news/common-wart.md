@@ -3,9 +3,9 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 8 articles, 2 related drugs."
+description: "Health news about wart (common wart). 7 articles, 2 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # wart (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Dutch Authorities Ban Potato Cultivation on Five Plots for at Least 20 Years After Potato Wart Finds](https://news.google.com/rss/articles/CBMivAFBVV95cUxOLU9YMDQ5bEFsS3FBd3dUc28tZ1JGWV8zc1RFRllnR2NHeHBXQXoxZFkyNlk3TU9WNldXZmV5ZThvekZTcHdGbWNTWUQtUW80dm5lMUlScWJYNnoxQUVDelA4OGpxSWJMcVVpbzBhX0F4YkM0R1lqdFZPSTE3T1Qyc1dxbTlkMGFkU1RqbW1iOU5FUHNNVUFSVUlqUGVibmktRTBKanY2ZUtrbXU4U0RkSEtNdm9LbkpqUVFyaw?oc=5)
 
@@ -86,14 +86,6 @@ Source: [Kalkine](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMXNSSFJMd
 2026-12-03
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
----
-
-### [Y&R Spoilers December 1: The Wart Man Fills In the Blanks About Matt Clark - Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
-
-2026-11-30
-
-Source: [Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
 
 ---
 

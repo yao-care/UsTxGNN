@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dementia (alzheimer disease) News"
+title: "Alzheimer's (alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (alzheimer disease). 50 articles, 1 related drugs."
+description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# dementia (alzheimer disease) News
+# Alzheimer's (alzheimer disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dementia (alzheimer disease)?">
-<strong>dementia (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about Alzheimer's (alzheimer disease)?">
+<strong>Alzheimer's (alzheimer disease)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dementia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Alzheimer's” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ This page brings together the latest health news about “dementia” and lists 
 </div>
 
 ## Related News (50)
+
+### [An Early Signal of Alzheimer's May Be Hidden in The Way You Speak](https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJkSXFDUUNTOUZNY0I3VmJKSXZNVld3SUVheEJiWlhzeHF0bDhsLWtWVjFUb1M0bUJIVHprRTc5RWE4bm9IVk51R0piZTRmbExJM2lMZ0xMTFE0Vks1UUhoMzFVQWNUWURMSkJwbUlUQ3hVNnRYOTFUTVNuZXpTRkI0RkdXcGxNVktnN2FDcTB3Y0U4RDBrbg?oc=5)
+
+2026-12-30
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJkSXFDUUNTOUZNY0I3VmJKSXZNVld3SUVheEJiWlhzeHF0bDhsLWtWVjFUb1M0bUJIVHprRTc5RWE4bm9IVk51R0piZTRmbExJM2lMZ0xMTFE0Vks1UUhoMzFVQWNUWURMSkJwbUlUQ3hVNnRYOTFUTVNuZXpTRkI0RkdXcGxNVktnN2FDcTB3Y0U4RDBrbg?oc=5)
+
+---
 
 ### [New dementia study shows women’s resilience to brain aging could be delaying diagnosis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
 
@@ -48,19 +56,19 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXpBZ
 
 ---
 
+### [New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests - Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
+
+2026-12-29
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
+
+---
+
 ### [Six early signs of Alzheimer's that can be noticed during family gatherings - Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUc0VnJhUHhISW1hekowUTJPWnNoWTRIWnUxQ3ZHZnctWV9FdE85cUwzNnNsR3FET0xtOEprTGZpZGR0Uk52ZUFLWGQ1TWtWUE1iTjFNWkdJajFpOXB1TFFsTGx1ZnVHN2ZjV0ZhN3o0cmFMWDZ2LTlQc3M0eWw5U0E5MEY1OVRPajNycGxWendGRktHZ0Zid1JadzZkcmRWeDlSOTZlUk9JdTFScjlFZg?oc=5)
 
 2026-12-29
 
 Source: [Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUc0VnJhUHhISW1hekowUTJPWnNoWTRIWnUxQ3ZHZnctWV9FdE85cUwzNnNsR3FET0xtOEprTGZpZGR0Uk52ZUFLWGQ1TWtWUE1iTjFNWkdJajFpOXB1TFFsTGx1ZnVHN2ZjV0ZhN3o0cmFMWDZ2LTlQc3M0eWw5U0E5MEY1OVRPajNycGxWendGRktHZ0Zid1JadzZkcmRWeDlSOTZlUk9JdTFScjlFZg?oc=5)
-
----
-
-### [The subtle personality change that could be an early sign of Alzheimer’s - New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
-
-2026-12-29
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2VQTThOUlQzdTBHcTJLQzN6VERXbzVIV0xWTS1kRDU0QkExNmNERUJHNzcydFQ2NXh5TGpDQ3oxbC0xaDBXQTFreFFTakhoUEtuczA0SF9IbXltTHZEZUZvdnVydXluQzZsOXFsUnBmdkVvYjRla3BYRTV3RlhwV3RjMnB0X3k2ZnVuRTRJei1BVlllRER5SjVueUZGcVFtdENBTVFn?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Prevention](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYm
 2026-12-18
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
-
----
-
-### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
-
-2026-12-18
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
 ---
 

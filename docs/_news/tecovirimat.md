@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Over 19.25 Lakh Cattle Vaccinated Against Lumpy Skin Disease in Jammu Kashmir: Centre - Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">skin disease</span> <span class="news-indication-tag">lumpy skin disease</span>
+
+<span class="news-basis">Link: “lumpy skin disease” → predicted indication “lumpy skin disease” (L5)</span>
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
+
+---
+
+### [Delhi sees sevenfold rise in lumpy skin disease vaccinations - The Patriot](https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2lDSkhENXJRam14UmQ4aTg3YWVJZzZwMlBCWXdHclkwZlhrUHhuTDBtaFU4dzhkdklSZ1N2d3dkU3gxQkU1bUdoclg4TFJvRTFGVG54bWJhZGJqc21HZ0J2aHR6Y3dHR3FUWmRjLUxvZm8wOUVuSUV3X1otV3NkYzNZdTV4OXJPcFA0OVRPaVgxWmQwZlVMLTlUMkNVY0ozYk9vVGZtRzVNa184cWdMby11Y3hXQdIBuwFBVV95cUxNQ21hZW1UNEtodzVRYzdfblhzOUhIcHRIZ3J0MmR2OHE5NkFKb3ZVWTNRLWF4b1g5QTFWY3hTa3dJR09zMGlzVmcyVmNXTVBhWTlYMFpEMXB4ZlFVOEJ2LWZ1dFIyaUVYNV9xZER6R1R5THVReHFqSlJwVElqX3l0ejlOQU1QdEtqQTNLX3RMUUZMV3ZVNmdpcWxsZVZrLU1qZW52Q2VETktSbW5RMVhIcnBHN1Z5djNGbi1V?oc=5)
+
+2026-12-29 <span class="news-indication-tag">skin disease</span> <span class="news-indication-tag">lumpy skin disease</span>
+
+<span class="news-basis">Link: “lumpy skin disease” → predicted indication “lumpy skin disease” (L5)</span>
+
+Source: [The Patriot](https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2lDSkhENXJRam14UmQ4aTg3YWVJZzZwMlBCWXdHclkwZlhrUHhuTDBtaFU4dzhkdklSZ1N2d3dkU3gxQkU1bUdoclg4TFJvRTFGVG54bWJhZGJqc21HZ0J2aHR6Y3dHR3FUWmRjLUxvZm8wOUVuSUV3X1otV3NkYzNZdTV4OXJPcFA0OVRPaVgxWmQwZlVMLTlUMkNVY0ozYk9vVGZtRzVNa184cWdMby11Y3hXQdIBuwFBVV95cUxNQ21hZW1UNEtodzVRYzdfblhzOUhIcHRIZ3J0MmR2OHE5NkFKb3ZVWTNRLWF4b1g5QTFWY3hTa3dJR09zMGlzVmcyVmNXTVBhWTlYMFpEMXB4ZlFVOEJ2LWZ1dFIyaUVYNV9xZER6R1R5THVReHFqSlJwVElqX3l0ejlOQU1QdEtqQTNLX3RMUUZMV3ZVNmdpcWxsZVZrLU1qZW52Q2VETktSbW5RMVhIcnBHN1Z5djNGbi1V?oc=5)
+
+---
 
 ### [Masks mandatory in areas of Greek hospitals due to coronavirus, flu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTFoNkNNWXNJNGt4dDR4T3dwZWtubVZvbTBDdlNobmd2UW9FcS1aRnV2RXNXRUNBTUVBOE5qSUo5bmdiSzU3Skp1Yk1qNmluTEw0RlpjZDJ5MzllUTBObUJESHdhT1ZnYmxyVF9FOHdxTC04TU9Db21uUDdYQWlDcEtXSFhQZm16WnUxWE4xSlBvc051RnhsNkhSYTNBaWZkYnVnNTVWYk5lRDNqY0l6UU5zeG9YSFhi?oc=5)
 

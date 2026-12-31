@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Penciclovir. 1 predicted indications."
 permalink: /news/penciclovir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-31
 ---
 
 # Penciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Penciclovir?">
-<strong>Penciclovir</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Penciclovir</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Penciclovir with the latest 
 <p><a href="{{ '/drugs/penciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [The woman's preference for eating raw food led to her contracting liver fluke infection.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzdmcDJHSEl3V1U2S3ZQYmoxZDl5ZTdsTzNpc0xZMWxHSGFMZ184Tnk0bDJDTWRoc3lId25HNFpibFh0dmU1WndxbkZzQURRc0ZGdjlmdkNqbjAzTVdUSkxwUEpyMjJhX04tendJVGRnYUZicGY3Y2t3TFdaMk5ZcU8xNU9JWG02OENR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">liver fluke</span>
+
+<span class="news-basis">Link: “liver fluke” → predicted indication “fascioliasis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzdmcDJHSEl3V1U2S3ZQYmoxZDl5ZTdsTzNpc0xZMWxHSGFMZ184Tnk0bDJDTWRoc3lId25HNFpibFh0dmU1WndxbkZzQURRc0ZGdjlmdkNqbjAzTVdUSkxwUEpyMjJhX04tendJVGRnYUZicGY3Y2t3TFdaMk5ZcU8xNU9JWG02OENR?oc=5)
+
+---
 
 ### [HBV and Liver Fluke Coinfection Linked to Higher Liver Cancer Odds](https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXFyQ3pKUFM0VmxScHhzUldlNVdVNTFFOVVOV1BNbjVZeVc5anl1T2NxNGV5cHBaamdnR3drSnBST0doUF9VdVpLcnA2MWZGOExNSGxzSWJVZ2llbXNvcjFTZXZBcF81NkVhQU5vd2U0eUZGUHlBTVR3QnQtYW9VQjRSRGhtZ0tCaWx0ZzRJUHJQS0VoLXc?oc=5)
 

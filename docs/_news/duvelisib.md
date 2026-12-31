@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duvelisib. 7 predicted indications."
 permalink: /news/duvelisib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Duvelisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Duvelisib?">
-<strong>Duvelisib</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
+<strong>Duvelisib</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <p><a href="{{ '/drugs/duvelisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
@@ -48,6 +48,26 @@ This page combines the AI-predicted indications for Duvelisib with the latest he
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
+
+---
+
+### [PharmaJet Ankang-B Jumps Over 9% in Early Trading as TT-01488 Completes First Patient Dosing in Phase II Mantle Cell Lymphoma Trial - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81dVRub3p4c0tYdFQyUzdMYlpIZ1JNU0hxeXFzdVNpSGZEX3gwVXhUUTBXZWRiU3RtUGctR1gxTFdDWkEwRC1JRElxcXE3Zmh6aGw5R0FEcUJPYldHQ0dvZXdZbWQxN01LZkRCeWRzT2NNUmIwM2c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81dVRub3p4c0tYdFQyUzdMYlpIZ1JNU0hxeXFzdVNpSGZEX3gwVXhUUTBXZWRiU3RtUGctR1gxTFdDWkEwRC1JRElxcXE3Zmh6aGw5R0FEcUJPYldHQ0dvZXdZbWQxN01LZkRCeWRzT2NNUmIwM2c?oc=5)
+
+---
+
+### [TRANSTHERA-B (02617.HK) Completes First Patient Dosing in China Clinical Trial of TT-01488 Combination Therapy for Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L5)</span>
+
+Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
 
 ---
 
@@ -278,16 +298,6 @@ Source: [National Health Executive](https://news.google.com/rss/articles/CBMiwAF
 <span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
-
----
-
-### [She had to suspend her studies and give up her job. 20-year-old Oliwia is fighting Ewing sarcoma with metastases to the lungs - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
-
-2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGU2l1QlREVWw1MHAySGcyTTc0UlNVR2l1VzNrWThzOEJEc1hMb3pRSVIwZkRvN0ctQ25jQ2JqdGU0QjAyMDMySzZrUUs4QjIxZnZscnZLQzBuU0lOQUY4TGlPQllTTG4tUVhOQzhn?oc=5)
 
 ---
 

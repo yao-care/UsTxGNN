@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "respiratory infection (pneumonia) News"
+title: "lung infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory infection (pneumonia). 28 articles, 4 related drugs."
+description: "Health news about lung infection (pneumonia). 29 articles, 4 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# respiratory infection (pneumonia) News
+# lung infection (pneumonia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about respiratory infection (pneumonia)?">
-<strong>respiratory infection (pneumonia)</strong> currently has <strong>28 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about lung infection (pneumonia)?">
+<strong>lung infection (pneumonia)</strong> currently has <strong>29 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “respiratory infection” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “lung infection” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,23 @@ This page brings together the latest health news about “respiratory infection�
 </ul>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Multifocal Pneumonia Contributes to Death of Well-Known Broadcaster](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzh6SjUwb2JNN3JoVGNEc3NZS3hEamg3SWNpU1pCVmpUR28xRlY4ZjVMZzJMWkVLMlpGR3FYRnBVZ0NvUFpjMTFvVUExYTRQemp5SHlhSmNKNTVNTUM0dWdEX0o1WGtkczRkNkExTXZGR2hsOHhDUEJxNndnaDhjRjFLZld3MmRFNGVrLXk4NVdSOTFlNUZTNEdZemN6NmtQaHpzc0RGUHpBeXNZM2loZDdhdmhYb1JZ?oc=5)
+
+2026-12-30
+
+Source: [RiverBender.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzh6SjUwb2JNN3JoVGNEc3NZS3hEamg3SWNpU1pCVmpUR28xRlY4ZjVMZzJMWkVLMlpGR3FYRnBVZ0NvUFpjMTFvVUExYTRQemp5SHlhSmNKNTVNTUM0dWdEX0o1WGtkczRkNkExTXZGR2hsOHhDUEJxNndnaDhjRjFLZld3MmRFNGVrLXk4NVdSOTFlNUZTNEdZemN6NmtQaHpzc0RGUHpBeXNZM2loZDdhdmhYb1JZ?oc=5)
+
+---
+
+### [Man with suspected lung infection not making sense at US Pantry, Racine WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcElTdDlzWGNsN3NGTC13QTU2OFd2UW1QSHBMUXZJZXJCWVdXRzc2TlRpVmkxcm9jZ3VUbUhEVV8xd29RTVN3TV9OQW1pOUJub0I4ekhTazNhYUZaUnBVUTJsN3dtbkNEakxNQkdIVlR1aWtIY1VQYXVjX3c2dnZ1RjlSM2VKZ2doWFpDTlZONXdJZTBWejIyX2VJckpqZnhhUjhxSW1pcGVpS0t1MlRpMjlTdlAyTV9KOUNhQk8ySTBPWnNkS1dXaDNZbw?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcElTdDlzWGNsN3NGTC13QTU2OFd2UW1QSHBMUXZJZXJCWVdXRzc2TlRpVmkxcm9jZ3VUbUhEVV8xd29RTVN3TV9OQW1pOUJub0I4ekhTazNhYUZaUnBVUTJsN3dtbkNEakxNQkdIVlR1aWtIY1VQYXVjX3c2dnZ1RjlSM2VKZ2doWFpDTlZONXdJZTBWejIyX2VJckpqZnhhUjhxSW1pcGVpS0t1MlRpMjlTdlAyTV9KOUNhQk8ySTBPWnNkS1dXaDNZbw?oc=5)
+
+---
 
 ### [Russia Reports More Than 11 Lakh Respiratory Infection Cases In A Week: Is Covid To Blame?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDh4RTRDSW1wakdlcVN5N2Y1SWhvajlqTHNuZ20wNnhDMnU5RDFWNzBnZUZ6UjJUZEZLc3BtYXJMNk1yWTZtVzJtTURxSDVUUXhKa29BQ3pUSUFGNzF6LWVCQ003RndIT3Z0eGFENjRrLUwtbG1FNEd3TEdoSlpPRmZCaDVJcDdRN2VSZVQtNWlJZVo0ejNMbm1qSkJIR2FPLWM1ZjhNT29iZTFuX0pvZVFkZjdjVGRNVll3N0Q3eTJzN21xSVZtSXZCcnkxX01oMVhwZW85Zw?oc=5)
 
@@ -255,14 +271,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QW
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
-
----
-
-### [Pneumonia prevention starts closer to home - Philstar Life](https://news.google.com/rss/articles/CBMiggFBVV95cUxNeUpmN1N5b1N3V3hSeHlJLUhMQ2I1blpBUWdvM1JjZElmNnp0dnQ2dXhJTjY5QkUwMTNLWUFCQ2RxTlM2bkNlenEzbWZEOXFELXgtbFVqVEw4NHVZT2ZYUGJteUtJRVBjcl9XZndsMW84LVZxeXFJb2dQbXVKei1CcHhn?oc=5)
-
-2026-12-01
-
-Source: [Philstar Life](https://news.google.com/rss/articles/CBMiggFBVV95cUxNeUpmN1N5b1N3V3hSeHlJLUhMQ2I1blpBUWdvM1JjZElmNnp0dnQ2dXhJTjY5QkUwMTNLWUFCQ2RxTlM2bkNlenEzbWZEOXFELXgtbFVqVEw4NHVZT2ZYUGJteUtJRVBjcl9XZndsMW84LVZxeXFJb2dQbXVKei1CcHhn?oc=5)
 
 ---
 

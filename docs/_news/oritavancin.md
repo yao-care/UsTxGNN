@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oritavancin. 3 predicted indications."
 permalink: /news/oritavancin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # Oritavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Oritavancin?">
-<strong>Oritavancin</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Oritavancin</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Oritavancin with the latest 
 <p><a href="{{ '/drugs/oritavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Over 19.25 Lakh Cattle Vaccinated Against Lumpy Skin Disease in Jammu Kashmir: Centre - Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">skin disease</span> <span class="news-indication-tag">lumpy skin disease</span>
+
+<span class="news-basis">Link: “skin disease” → original (approved) indication</span>
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
+
+---
+
+### [Delhi sees sevenfold rise in lumpy skin disease vaccinations - The Patriot](https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2lDSkhENXJRam14UmQ4aTg3YWVJZzZwMlBCWXdHclkwZlhrUHhuTDBtaFU4dzhkdklSZ1N2d3dkU3gxQkU1bUdoclg4TFJvRTFGVG54bWJhZGJqc21HZ0J2aHR6Y3dHR3FUWmRjLUxvZm8wOUVuSUV3X1otV3NkYzNZdTV4OXJPcFA0OVRPaVgxWmQwZlVMLTlUMkNVY0ozYk9vVGZtRzVNa184cWdMby11Y3hXQdIBuwFBVV95cUxNQ21hZW1UNEtodzVRYzdfblhzOUhIcHRIZ3J0MmR2OHE5NkFKb3ZVWTNRLWF4b1g5QTFWY3hTa3dJR09zMGlzVmcyVmNXTVBhWTlYMFpEMXB4ZlFVOEJ2LWZ1dFIyaUVYNV9xZER6R1R5THVReHFqSlJwVElqX3l0ejlOQU1QdEtqQTNLX3RMUUZMV3ZVNmdpcWxsZVZrLU1qZW52Q2VETktSbW5RMVhIcnBHN1Z5djNGbi1V?oc=5)
+
+2026-12-29 <span class="news-indication-tag">skin disease</span> <span class="news-indication-tag">lumpy skin disease</span>
+
+<span class="news-basis">Link: “skin disease” → original (approved) indication</span>
+
+Source: [The Patriot](https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2lDSkhENXJRam14UmQ4aTg3YWVJZzZwMlBCWXdHclkwZlhrUHhuTDBtaFU4dzhkdklSZ1N2d3dkU3gxQkU1bUdoclg4TFJvRTFGVG54bWJhZGJqc21HZ0J2aHR6Y3dHR3FUWmRjLUxvZm8wOUVuSUV3X1otV3NkYzNZdTV4OXJPcFA0OVRPaVgxWmQwZlVMLTlUMkNVY0ozYk9vVGZtRzVNa184cWdMby11Y3hXQdIBuwFBVV95cUxNQ21hZW1UNEtodzVRYzdfblhzOUhIcHRIZ3J0MmR2OHE5NkFKb3ZVWTNRLWF4b1g5QTFWY3hTa3dJR09zMGlzVmcyVmNXTVBhWTlYMFpEMXB4ZlFVOEJ2LWZ1dFIyaUVYNV9xZER6R1R5THVReHFqSlJwVElqX3l0ejlOQU1QdEtqQTNLX3RMUUZMV3ZVNmdpcWxsZVZrLU1qZW52Q2VETktSbW5RMVhIcnBHN1Z5djNGbi1V?oc=5)
+
+---
 
 ### [AstraZeneca’s Saphnelo succeeds in lupus skin disease trial; volrustomig dropped](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFpBVGsxbEEtdFpMTklsd3VtM1VsLVhyN2pab1N5blVzSVNwOHRTd3hUTGdNTXdEbTVmNWFIcDdNSXhkS2liZHlrQ09tWGdaODBaWEpnOC0wWWNsc3I0ZjFCX1hjNHplUVN1WUVwUEVLZzVCaFdXU01FWVJsY3JuRV94RkE1VDZ1UWc?oc=5)
 

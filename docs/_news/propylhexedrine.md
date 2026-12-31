@@ -53,16 +53,6 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9T
 
 ---
 
-### [New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests - Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
-
-2026-12-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
-
----
-
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
@@ -540,6 +530,16 @@ Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hYV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
+
+---
+
+### [Juan D. Oms, MD, FAPA, on Diagnosing and Treating Adult ADHD in 2026 - Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5)
 
 ---
 

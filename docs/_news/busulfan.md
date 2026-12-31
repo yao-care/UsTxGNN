@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Busulfan. 10 predicted indications."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Busulfan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L1</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 myelodysplastic syndrome</span></li>
+<li>myelodysplastic syndrome</li>
 <li>refractory cytopenia of childhood</li>
 <li>unclassified myelodysplastic syndrome</li>
 <li>partial deletion of the long arm of chromosome 5</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
 
@@ -91,16 +91,6 @@ Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpK
 <span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0c3UFJvTkpocThjSFdSXzBqU0RkZ3l0cERSU2hSdXk2UVp3TldwQkpoUHh4bDNXdlFaaDBfX254X3ZwVms3WmdUX18ydDU4U19wbi1UTG9wQl8zQXd3NHViS21LT29MT2NQS01KTloxTGdvQ25NMDRrOTF5WDhoUmZ4QWxXTVgt?oc=5)
-
----
-
-### [FDA Grants Orphan Drug Designation to Lisaftoclax for Myelodysplastic Syndrome](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">myelodysplastic syndrome</span>
-
-<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L1)</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlNLWFVQd0g5T0JxekNRLWpnaW5fZTNRTjFXM3ZVUHNBdHo2cUU2WERuNDdzRUxNUFVpMmJWWkdLSE4wX2V2WkVVdjRRdk1pZGNSem1aNTVKMUlFbks4MDl5TkdaWFZ4WmVxd1A4RnpDM0xtN2owZ1UwbFpTNC1EQjIzUVAxNXhiTFZmcTdSWU1Lbnlfam44RDlDemUwOWlLVWFnTHRXT3VvRWM?oc=5)
 
 ---
 

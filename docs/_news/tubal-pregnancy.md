@@ -3,9 +3,9 @@ layout: default
 title: "ectopic pregnancy (tubal pregnancy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ectopic pregnancy (tubal pregnancy). 5 articles, 1 related drugs."
+description: "Health news about ectopic pregnancy (tubal pregnancy). 4 articles, 1 related drugs."
 permalink: /news/tubal-pregnancy/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ectopic pregnancy (tubal pregnancy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about ectopic pregnancy (tubal pregnancy)?">
-<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>ectopic pregnancy (tubal pregnancy)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “ectopic pregnancy” a
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Primary Abdominal Ectopic Pregnancy Presenting with Acute Abdomen, Uri | IMCRJ - Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWpzWnJnQXh2bzgyVlFPZEw3WGJISXZDU1N5bWdMUzdxYzRJRDczY3c4TTRPMDNSZHBDWEx6LXpHNU1QbUJHb1h3TTZKMXJVWDk1MHNSMGxORDl2dXA1cU9fcXJYMGExZ2JMNF92a1hDcTc2UUFRWnhKcEg3MkY5UDdPYjE0X3lTeTJZalVqSUJDcTFOVm5SajdHTEhRNXpjVGk5SHJTc1NuTnJZS09uV2I1Q0dZSjNOeThWY0F5WlZRUVloS0c4VmJDRG1wQQ?oc=5)
 
@@ -61,14 +61,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE
 2026-12-01
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtEUXRtODhTbGdYNndablQ5UzZ2QmlBSG5qMmlIM0RBclZWRGx1ajQxZEhNWDRaakg0SFBzbXg0NlJLR3c5OUhHN0UtSkp4T1owUmVsbzZ5c01DUm9qTVpJRVJKLVV4MEtVM056OGttOFZOcllxSjZyWDh2ZjhGOHc1M2FpaDg1UnlDT0ZYSS1vbl9lVHdWc01OWDAxMkl2dldJb3ZPYlA3dlJLR1RuYU5OM3hEYloyWllvVERBY05jaVEzeXV3WkxFSFoyUmVX0gHWAUFVX3lxTE1Hd1A0dU5WQzh0QzR5RDJXWXhhemRUc21VcHFSSVNlNDBldWJwRU9NT2NVWHdoMDRWVExEcUJuaWU0RUk4VEkxQzhjNjE5cWN3bWF6dmFJVGlBS3FQYVB2alVwWlZoMmExTk1uQS1LMF96cHYxLTFhRU92YXJlbFFvRjJUZ1FIa3ZwQTVzMlVER3UzWjRBTUZrUTZYRXU2TXNHNWtBcnQ5M1dKNzFzTklHMmhTeHJZeElEUUJ3bzZiSGUyN2p1clIwbjVxU0FCdjk3aDBJNkE?oc=5)
-
----
-
-### [Evers orders agencies to investigate crisis pregnancy center that allegedly missed ectopic pregnancy - Wisconsin Examiner](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1BueWNNa2lRQVNjcGtWWVQ1TzFMXzJjMXRXN3R0UVEyZENsSXdGb25rZF9mOFc1eTM5TGR1bU5PeVB5NWE1UUNTWmdsN3RiSVlUdV96d0dJQndseklhRG1GVUVNY3hTODZkUVJGa3A1YlJGZG1veXB1TnhJNE9DQzl2Uk1qUkM1bzkzdE4xX3h4bkdfTl9fYzgyVk9TZmlBUW1fNndLdlJNOHVMTGJ3SEVpem1WRk9GTEw1Wnlvb2RHUlVFQmszb0M1SjhpUC12anlIMjFYd192QQ?oc=5)
-
-2026-12-01
-
-Source: [Wisconsin Examiner](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1BueWNNa2lRQVNjcGtWWVQ1TzFMXzJjMXRXN3R0UVEyZENsSXdGb25rZF9mOFc1eTM5TGR1bU5PeVB5NWE1UUNTWmdsN3RiSVlUdV96d0dJQndseklhRG1GVUVNY3hTODZkUVJGa3A1YlJGZG1veXB1TnhJNE9DQzl2Uk1qUkM1bzkzdE4xX3h4bkdfTl9fYzgyVk9TZmlBUW1fNndLdlJNOHVMTGJ3SEVpem1WRk9GTEw1Wnlvb2RHUlVFQmszb0M1SjhpUC12anlIMjFYd192QQ?oc=5)
 
 ---
 

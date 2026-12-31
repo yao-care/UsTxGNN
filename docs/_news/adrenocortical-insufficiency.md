@@ -3,9 +3,9 @@ layout: default
 title: "adrenal insufficiency (adrenocortical insufficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about adrenal insufficiency (adrenocortical insufficiency). 6 articles, 1 related drugs."
+description: "Health news about adrenal insufficiency (adrenocortical insufficiency). 5 articles, 1 related drugs."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # adrenal insufficiency (adrenocortical insufficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about adrenal insufficiency (adrenocortical insufficiency)?">
-<strong>adrenal insufficiency (adrenocortical insufficiency)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>adrenal insufficiency (adrenocortical insufficiency)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about â€œadrenal insufficiencyâ
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [A girl developed acute adrenal insufficiency after abusing beauty products with unknown ingredients.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWJYckhKYzZENDVIVHZONkZfd3JWOEI0N2otYWd6bG5PRWJTRzFzSXhSd29YQ2VSbHdjQm5hSFh0MG1uT05JUWdwOVFaTjI2ZFNPOGJ3UUMwOWJxUWV2enpXWk11YWJtSUtfOGlIRFdOMFNQYk1Fck1wYTNtdXJseHZGWTcwam10QkpMVVo3Y3N6X1NNcmMyTWJkR3kzVFJ6S01aYm5RNA?oc=5)
 
@@ -69,14 +69,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTm5
 2026-12-08
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmFUUUIyeHZKNDlLdWpjMkRkTUhNYW03b25DeGhJOUpYb1FlQXBBT2hVcXVZVDBsanpFeHU0MlZEWlRYSWt0WVRROXdULTIzbmV3OTBuSUxnNVh0WHRiVU9DZ2NqV1ZlYWMtM0F6UFJQS2VxazFOa05wMzZmbUxGMTUwaWUxYVhRbXZZeUV2ak1wdFZoYW5EYnVUWFExU0JBX2ZkRjh0VkFNVVhRbHMxTlIyaXBfSXc?oc=5)
-
----
-
-### [The Addison's Disease Market Is Projected to Grow to $3.53 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
-
-2026-12-01
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
 
 ---
 

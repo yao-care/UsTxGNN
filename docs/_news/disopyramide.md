@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Disopyramide with the latest
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>Tourette syndrome</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
-<li>trichotillomania</li>
+<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li>faciodigitogenital syndrome</li>
 <li>specific developmental disorder</li>
@@ -51,16 +51,6 @@ This page combines the AI-predicted indications for Disopyramide with the latest
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
-
----
-
-### [New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests - Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
-
-2026-12-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
 
 ---
 
@@ -541,6 +531,16 @@ Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/art
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
+
+---
+
+### [Trichotillomania Linked to Higher Hospital Use](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
 
 ---
 

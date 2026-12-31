@@ -74,16 +74,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
-### [New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests - Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
-
-2026-12-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L2)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
-
----
-
 ### [Obesity-Linked Cardiomyopathy Shows Complex Mitochondrial Quality-Control Changes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">obesity</span>
@@ -541,6 +531,16 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [MedCity News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHRfUHZHNGQxdHdnU0dqc0pRTHd2dUI0U1RlYU1WeDNZUHRjSDFwN3ZjMElaMHVUSEpUNDJFUkttNGMybW1UT3lvdUFHdGJ2VDdleVVxQ0k0RVRkYVJidjktM1NyMnMydFNTUGFxMkN0RmlGeHZlREZGV1IwUUdhYzY2d0dxTXFPc3FfWDMwOUs5OXRndGFzdVVLQURfdjc4bTJHWHJaOFotSnlEMnJiREE0MA?oc=5)
+
+---
+
+### [Novo’s Glemway Becomes First Obesity Drug With A Physical Function Claim - Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
 
 ---
 

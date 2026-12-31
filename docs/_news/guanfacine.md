@@ -61,16 +61,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
-### [New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests - Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
-
-2026-12-29 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMirgFBVV95cUxNczliSTdQc1RDSGp4Ykg4d1AtTWZObk00Wk01REViLThpcV9EVWtjUkdoUm5ZQWNzaml6b180Nkx6eEpyWFRFVUhkbU5zcHJMODNpREdjMlRRWVo5bmFycGpnT1daZ2lSeEF5elNXdXVSTU8tV3h5a05RRmNGNnI5QmtyZ21LTDJXbWdiempuYlFUbVh2d3NGc0JiU2xZeEFpVmsxVFoxNXdWNHlrT3fSAbMBQVVfeXFMUHBtLUpiM200MmM3ajJJdDN1M3l4NEhocTUya1RPQzNGMmcxc2hVd2xWMGpBR3JSOUtZWENhVFNFZWlEdzJaeTNrLURlaXRwQzdDODA1U1hOSkEtY0JWU3ZJdl93Q2hWS1AtWkhqWnlSbHFEWWoyZVp4NDl3NHZPM24xNzgtRkotUVRpaF9aTnJsejd5R2V6aFlvb1hNZklndFBEYXdpYS1NRUdwLXhFQzgxQlk?oc=5)
-
----
-
 ### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
 
 2026-12-29 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">heart disease</span>
@@ -538,6 +528,16 @@ Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2sz
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [The Hill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1pXdWNUbGpxc0l3WVQzMUVDaS03S0pVOUV4Q2Zlc3JmNENHNFJ4aGpmYmo3UmVFcXowWkF1Y1ZicHlsanMtYnA2U2hPcUd4RkdKVGxmV25WTktGYkxPQWUtQms0UkVYUm93RWwtdVA3elgzZEhWNlY2R3V3eUJxMHMzY2NXbG8wSERMeDhjU1pZd2h40gGaAUFVX3lxTE9NR2pkYlJPSUpUT3JEdTVYWU9za2Q4eWpOcklBX0V6WVkxdXNBUHpCWWNYb0JlNXN5WHlGdE1FdXktQ2k2MS05SnpfeURmQ0dYblp2Rm9vV1REQVVBb29JUlRxNnltV3h5Z0Fsa0NvTXExNUJEWFl0SHp5aXlNVGEwMGRqV0xvdDRSREdGS3o4QVE5TTQ4OVFSS1E?oc=5)
+
+---
+
+### [Forecast Predicts Tourette Syndrome Treatment Market to Grow at a 6.4% CAGR Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxQX244ZmFoR3V0NV93ZW1FdFNwTE1BTWQxM1JabVdiLXhnZk9qMFp1X0FJRGtJbW5zbEdPVU5sbXZHU0xvRGpscnpKU1U2TEdGYV9kTFNoVzJBQjhvMGQwcGhkQVRJbkdQc1ROajJWdnJHSlZsVkljRW90cUJUcHoyWDhQQTA2em5KZ2MtZXBSOTZPdmZKaHZ6TDdDNWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQX244ZmFoR3V0NV93ZW1FdFNwTE1BTWQxM1JabVdiLXhnZk9qMFp1X0FJRGtJbW5zbEdPVU5sbXZHU0xvRGpscnpKU1U2TEdGYV9kTFNoVzJBQjhvMGQwcGhkQVRJbkdQc1ROajJWdnJHSlZsVkljRW90cUJUcHoyWDhQQTA2em5KZ2MtZXBSOTZPdmZKaHZ6TDdDNWc?oc=5)
 
 ---
 

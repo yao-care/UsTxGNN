@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amoxicillin. 8 predicted indications."
 permalink: /news/amoxicillin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # Amoxicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Amoxicillin?">
-<strong>Amoxicillin</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
+<strong>Amoxicillin</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Amoxicillin with the latest 
 <p><a href="{{ '/drugs/amoxicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
 
@@ -109,16 +109,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ear infection” → original (approved) indication</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbG9UaXBJRFg4RDl4MmRfX05aZmE0R2pTZE1VaERJV0Q0bUI2VHJnRlpDeGVQajhWMTFQM3ZQZ3g4VkVQYUlUM1pwS0p1UkZnMlpwSDRRcUJDQTM0enFlUDVrek4yTFhJdTR2MlJVTkswdVphUW1PRWZ5TlFFNGcxeURMNHlHb0tweHZvb0tsUlZkb295dDl2c294b1E3X3BlaW9FSWdLTllUVkN0UTd0WXN0X3pMQjNkSjgw?oc=5)
-
----
-
-### [Inquest into death of dentist after meningitis missed and he was treated for an ear infection](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnhHWXFZX3J0QTVuVmVFMjBXcC0wdWhOX1Itc05qMlFmQzhMT3FlQV9udmFNcVRoN0ZHUG9YaGd1MnNKMGlpMFc0SHNpY1lWMHp5MHFMTlhWWWx3NEJPd2FnQ1BMeUpDbHluZTAyRUJVWVoxaS1sdEhpQ0xnMjItWTZvMUNXYXFGNjFpVHVvZUhYNXNSZGpYUkQyMnVhR0VhcjBMYnVKUkxySlkzdThkV0FKT1JWNUFUT0F3Z3R1NGpuWkRXd1ZHb0pTR28?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ear infection</span>
-
-<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
-
-Source: [ITVX](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnhHWXFZX3J0QTVuVmVFMjBXcC0wdWhOX1Itc05qMlFmQzhMT3FlQV9udmFNcVRoN0ZHUG9YaGd1MnNKMGlpMFc0SHNpY1lWMHp5MHFMTlhWWWx3NEJPd2FnQ1BMeUpDbHluZTAyRUJVWVoxaS1sdEhpQ0xnMjItWTZvMUNXYXFGNjFpVHVvZUhYNXNSZGpYUkQyMnVhR0VhcjBMYnVKUkxySlkzdThkV0FKT1JWNUFUT0F3Z3R1NGpuWkRXd1ZHb0pTR28?oc=5)
 
 ---
 

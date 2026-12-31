@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>26 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (26)
 
 ### [Over 19.25 Lakh Cattle Vaccinated Against Lumpy Skin Disease in Jammu Kashmir: Centre - Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
 
@@ -299,26 +299,6 @@ Source: [Architect and Interiors India](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
 
 Source: [SlikourOnLife](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkNxcnEyUGZ6anFWekRuekVKUXgxaUtIY0xLajVyRndnQjZfaW8zS0hjRXNrM253LWRUZ0xMOVFMZEJpeUM5TER5ejlkV09LcTBiNnBwWXJQQkwzV0RKSjBLbFVITVZEdGhndGRYMTJKT2hQdDhSQnpkRktRR0ljYTRGN1RHQWZ3LWl4NGEzSmR3a01Xc2lrTDY0UEpKRWE5eUloSkFn?oc=5)
-
----
-
-### [Twenty years of NOMA’s Project Pipeline showcases our shared responsibility to shape the next generation of architects - The Architect’s Newspaper](https://news.google.com/rss/articles/CBMickFVX3lxTE8xT3laNWEwbDUzMGZmT2lwd0cyOWJtUUdkazFaTWVMU3ZIWWNGalVyU1c0WDlYS09mREJBUVRxTDcyeEhqckt2NU91V29IQ3Z6VFRMcGgwTTVyVkNnNEZhUTVINmRyWW5NRk9FaTVvV01aUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [The Architect’s Newspaper](https://news.google.com/rss/articles/CBMickFVX3lxTE8xT3laNWEwbDUzMGZmT2lwd0cyOWJtUUdkazFaTWVMU3ZIWWNGalVyU1c0WDlYS09mREJBUVRxTDcyeEhqckt2NU91V29IQ3Z6VFRMcGgwTTVyVkNnNEZhUTVINmRyWW5NRk9FaTVvV01aUQ?oc=5)
-
----
-
-### [Nomadar Corp. (NOMA) Establishes Costa Rica Subsidiary as Regional Hub](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODRRQWUtN3F3TGNPaW84NlNPUzdBenN2UE1CZnA2VEc5bGJKbk1JUm5nMzBlLUFDX3ZmSTJsemROSldBUVpsQm9kNHBycElhSVE4VFhqazh4N2lwZmRxZXk3U2Rnb3dOc0w2VzM2dk4zNzRpTktBRUxtLXFITURyMk9hOXRDY2ZjTVdMTnlFbGZIZGtwMy1BVEhqWVcxN2Vfcmpad2tmYUNUR3N1c2wxcXlRbnRwWG1SakNCeUtUN2wxZ3k1eXVYXw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODRRQWUtN3F3TGNPaW84NlNPUzdBenN2UE1CZnA2VEc5bGJKbk1JUm5nMzBlLUFDX3ZmSTJsemROSldBUVpsQm9kNHBycElhSVE4VFhqazh4N2lwZmRxZXk3U2Rnb3dOc0w2VzM2dk4zNzRpTktBRUxtLXFITURyMk9hOXRDY2ZjTVdMTnlFbGZIZGtwMy1BVEhqWVcxN2Vfcmpad2tmYUNUR3N1c2wxcXlRbnRwWG1SakNCeUtUN2wxZ3k1eXVYXw?oc=5)
 
 ---
 

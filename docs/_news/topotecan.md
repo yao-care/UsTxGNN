@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topotecan. 2 predicted indications."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Topotecan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Topotecan?">
-<strong>Topotecan</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Topotecan</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Topotecan with the latest he
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
 
@@ -143,16 +143,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2d
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
-
----
-
-### [AI Model Reads Tumor Slides to Predict Ovarian Cancer Drug Response](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjBHdGUwQnR5WjBpekU5NzZkLVVTTDJ6bEFKbzJzamRuUnZsdDVRbFpLcVlpMVd0V1AtZDQ2RHVmUUZEZFhJWnpsbklneHl2eG5BVGc0amh3b0Q0QzRRME5LaU1nRkxYT0xWZ05rNmxGRUg4Qm9ZbGk5WUMwTXdtMG5FLVBLcnhmdWVydXkxQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjBHdGUwQnR5WjBpekU5NzZkLVVTTDJ6bEFKbzJzamRuUnZsdDVRbFpLcVlpMVd0V1AtZDQ2RHVmUUZEZFhJWnpsbklneHl2eG5BVGc0amh3b0Q0QzRRME5LaU1nRkxYT0xWZ05rNmxGRUg4Qm9ZbGk5WUMwTXdtMG5FLVBLcnhmdWVydXkxQQ?oc=5)
 
 ---
 

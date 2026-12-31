@@ -3,9 +3,9 @@ layout: default
 title: "ear infection (infectious otitis media) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ear infection (infectious otitis media). 6 articles, 7 related drugs."
+description: "Health news about ear infection (infectious otitis media). 5 articles, 7 related drugs."
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # ear infection (infectious otitis media) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about ear infection (infectious otitis media)?">
-<strong>ear infection (infectious otitis media)</strong> currently has <strong>6 news articles</strong> and 7 related drugs.
+<strong>ear infection (infectious otitis media)</strong> currently has <strong>5 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ This page brings together the latest health news about “ear infection” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Teen with ear infection acting aggressively toward family, Greenville SC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnBaeV9vLUl5MW01bkFtc3Q0MTdIbm1Dby14bFpLWk5aN3dQM3Y3N00zUjFKZF85Ml9JTTljOTJYUmlJM2NYZ3R4ZGdudVJKR0NSYXowWXRVb2s2X3U4QWJZbV9Ma08tSk9ING9PUVJ1dnhqczBCbkxCeUtYcVZhc3d3SGRkN09zanI5cXM2a3NROUd2enRtd2RUSDNiSDBQZHpZOXZhSmRRWUZVLVZpUTQ0dnJZdUZxeHNDb2hTalN4ZzVWMnFfM1lRS1dxS2s?oc=5)
 
@@ -82,14 +82,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-02
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbG9UaXBJRFg4RDl4MmRfX05aZmE0R2pTZE1VaERJV0Q0bUI2VHJnRlpDeGVQajhWMTFQM3ZQZ3g4VkVQYUlUM1pwS0p1UkZnMlpwSDRRcUJDQTM0enFlUDVrek4yTFhJdTR2MlJVTkswdVphUW1PRWZ5TlFFNGcxeURMNHlHb0tweHZvb0tsUlZkb295dDl2c294b1E3X3BlaW9FSWdLTllUVkN0UTd0WXN0X3pMQjNkSjgw?oc=5)
-
----
-
-### [Inquest into death of dentist after meningitis missed and he was treated for an ear infection](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnhHWXFZX3J0QTVuVmVFMjBXcC0wdWhOX1Itc05qMlFmQzhMT3FlQV9udmFNcVRoN0ZHUG9YaGd1MnNKMGlpMFc0SHNpY1lWMHp5MHFMTlhWWWx3NEJPd2FnQ1BMeUpDbHluZTAyRUJVWVoxaS1sdEhpQ0xnMjItWTZvMUNXYXFGNjFpVHVvZUhYNXNSZGpYUkQyMnVhR0VhcjBMYnVKUkxySlkzdThkV0FKT1JWNUFUT0F3Z3R1NGpuWkRXd1ZHb0pTR28?oc=5)
-
-2026-12-01
-
-Source: [ITVX](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnhHWXFZX3J0QTVuVmVFMjBXcC0wdWhOX1Itc05qMlFmQzhMT3FlQV9udmFNcVRoN0ZHUG9YaGd1MnNKMGlpMFc0SHNpY1lWMHp5MHFMTlhWWWx3NEJPd2FnQ1BMeUpDbHluZTAyRUJVWVoxaS1sdEhpQ0xnMjItWTZvMUNXYXFGNjFpVHVvZUhYNXNSZGpYUkQyMnVhR0VhcjBMYnVKUkxySlkzdThkV0FKT1JWNUFUT0F3Z3R1NGpuWkRXd1ZHb0pTR28?oc=5)
 
 ---
 

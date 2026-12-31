@@ -3,9 +3,9 @@ layout: default
 title: "noma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about noma. 19 articles, 1 related drugs."
+description: "Health news about noma. 17 articles, 1 related drugs."
 permalink: /news/noma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # noma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about noma?">
-<strong>noma</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>noma</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “noma” and lists the 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (17)
 
 ### [Technology should take on more work so you have to do less: Utsav Malhotra on NOMA and the IntelliFlow air purifier launch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
 
@@ -165,22 +165,6 @@ Source: [Architect and Interiors India](https://news.google.com/rss/articles/CBM
 2026-12-02
 
 Source: [SlikourOnLife](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkNxcnEyUGZ6anFWekRuekVKUXgxaUtIY0xLajVyRndnQjZfaW8zS0hjRXNrM253LWRUZ0xMOVFMZEJpeUM5TER5ejlkV09LcTBiNnBwWXJQQkwzV0RKSjBLbFVITVZEdGhndGRYMTJKT2hQdDhSQnpkRktRR0ljYTRGN1RHQWZ3LWl4NGEzSmR3a01Xc2lrTDY0UEpKRWE5eUloSkFn?oc=5)
-
----
-
-### [Twenty years of NOMA’s Project Pipeline showcases our shared responsibility to shape the next generation of architects - The Architect’s Newspaper](https://news.google.com/rss/articles/CBMickFVX3lxTE8xT3laNWEwbDUzMGZmT2lwd0cyOWJtUUdkazFaTWVMU3ZIWWNGalVyU1c0WDlYS09mREJBUVRxTDcyeEhqckt2NU91V29IQ3Z6VFRMcGgwTTVyVkNnNEZhUTVINmRyWW5NRk9FaTVvV01aUQ?oc=5)
-
-2026-12-01
-
-Source: [The Architect’s Newspaper](https://news.google.com/rss/articles/CBMickFVX3lxTE8xT3laNWEwbDUzMGZmT2lwd0cyOWJtUUdkazFaTWVMU3ZIWWNGalVyU1c0WDlYS09mREJBUVRxTDcyeEhqckt2NU91V29IQ3Z6VFRMcGgwTTVyVkNnNEZhUTVINmRyWW5NRk9FaTVvV01aUQ?oc=5)
-
----
-
-### [Nomadar Corp. (NOMA) Establishes Costa Rica Subsidiary as Regional Hub](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODRRQWUtN3F3TGNPaW84NlNPUzdBenN2UE1CZnA2VEc5bGJKbk1JUm5nMzBlLUFDX3ZmSTJsemROSldBUVpsQm9kNHBycElhSVE4VFhqazh4N2lwZmRxZXk3U2Rnb3dOc0w2VzM2dk4zNzRpTktBRUxtLXFITURyMk9hOXRDY2ZjTVdMTnlFbGZIZGtwMy1BVEhqWVcxN2Vfcmpad2tmYUNUR3N1c2wxcXlRbnRwWG1SakNCeUtUN2wxZ3k1eXVYXw?oc=5)
-
-2026-12-01
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODRRQWUtN3F3TGNPaW84NlNPUzdBenN2UE1CZnA2VEc5bGJKbk1JUm5nMzBlLUFDX3ZmSTJsemROSldBUVpsQm9kNHBycElhSVE4VFhqazh4N2lwZmRxZXk3U2Rnb3dOc0w2VzM2dk4zNzRpTktBRUxtLXFITURyMk9hOXRDY2ZjTVdMTnlFbGZIZGtwMy1BVEhqWVcxN2Vfcmpad2tmYUNUR3N1c2wxcXlRbnRwWG1SakNCeUtUN2wxZ3k1eXVYXw?oc=5)
 
 ---
 

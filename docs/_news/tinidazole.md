@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (42)
 
 ### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
 
@@ -461,66 +461,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
-
----
-
-### [Recognising Early Signs of HIV on World AIDS Day 2026 - The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [The CSR Journal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaW1aZjVURlM5NFZoaVRtbnE2S0tsVzljbXM1VGNPd0V5ZXdPS2pOYU4tcnZaaHRkV3pVVl9lZGZRaW12STdNUUhEd2owMmZTeFp4T2ZscDNKNHNMdWdOSUhpcS14QzNUTENZeUpWWlpqdnA0Z1FPTnJqY01NSjAzME5CSmNXV3EzZW9CT3ptVWZFTlU3c0V6cU9iVmc2T04yeHNxWXZuOGdjNGFibUQ2NjN0aGlPVkNwNV9jUHM2aGdlcm5IU1lQUTJjbVJaMkl4N2lQd29FZG0zQVJRSDNfSWgyYWVvbHJPbWc?oc=5)
-
----
-
-### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
----
-
-### [Kansas City man is 1 of 13 known in long-term HIV remission after transplant](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxqM1k3aU8zNzlDai1jTzE3M0xkb1FncWhoOWhaa2g0cUtZSEdmdHJWOWo2UlItakJnSFdYMWZtQVNOb25vT1R2WHBuY25KOV9YaWlRcXlIZmZvcV9vM1h2eVB2Njd1X3hvUFRHNTkyZkM1d2ptMGdhcVExVkFPejZ4QkJoUjh0MTZoeTNtdGJlaFNBcTZHMHhLSGdUaHcwbkY1UEhKOA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [KCTV](https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxqM1k3aU8zNzlDai1jTzE3M0xkb1FncWhoOWhaa2g0cUtZSEdmdHJWOWo2UlItakJnSFdYMWZtQVNOb25vT1R2WHBuY25KOV9YaWlRcXlIZmZvcV9vM1h2eVB2Njd1X3hvUFRHNTkyZkM1d2ptMGdhcVExVkFPejZ4QkJoUjh0MTZoeTNtdGJlaFNBcTZHMHhLSGdUaHcwbkY1UEhKOA?oc=5)
-
----
-
-### [Biomedical Prevention of HIV and Sexually Transmitted Infections: IAS-USA Recommendations](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFnSTNGWi1IcWgwTVZzSmVweFNEb2xWWWlxWGVLZGJ2bmJiU0lxaEFZZER1YjlSMGExNGNXLXRScHM3LTVzeTkyWVdQakhOS0JXbjdzU1dHdG0zQWZodjRw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHdV9rRzdMSDFnSTNGWi1IcWgwTVZzSmVweFNEb2xWWWlxWGVLZGJ2bmJiU0lxaEFZZER1YjlSMGExNGNXLXRScHM3LTVzeTkyWVdQakhOS0JXbjdzU1dHdG0zQWZodjRw?oc=5)
-
----
-
-### [HIV infections rise in several countries as prevention funding falls - Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)
-
----
-
-### [World AIDS Day 2026: Doctor shares when to test for HIV if you experience frequent night sweats and recurring infections | Health - Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMilwJBVV95cUxOZUsxdmlBSlh3V29XNXkzZHV0czNXc05EU1pZOFFrNjN0a1Ezdkp0YXFJWXREemxKTGVGRVF5MTdMR1ZkM2NSdU5aN05UWDh6bHRqajhEZHNFb0ZaWm1BNjN6OWUxVkNWTFo2bjk5NHQta21sYmNVZzgzNUp4TklwZXFUNXYyaWlJZUZGX0hRUXA3Z0xXVFhnLUZXM28yMjVqN1NpTVVXbjZvQWt3djdvRWVzMllyekxIRHVkV1Uwd1lGWnhpMHR1NmRZUnlPOGNBdmhkUkpRSFhjbDMwNlBJdTRBYW5Sck91cVRLNlRjNTZWT1lhdFlYV215bG9ucTd2Q1VtOWRCRlotd3FUYUtmbWFlWUZDRG_SAZwCQVVfeXFMUDh3U2QzQXM5V016TUxMT25rcEQ0OTlyTzkwYWlhTXRlN0Nob04wV0pGa095azVxQzJTSGlQMlZ3UGVMZTRIY2p0ZW9aQUJQd3c1YkN4a0pwY1I5NGJ5aTdhWnkycXNWTm1XS3FTN2pSa2c1WFdFU2VXRW5MNk5tcDJSMExhZkdfQ0dLUC1Oc3FPRmkwY1lOdXJDWGNUX3A2WlhtcXdSeUF4UzFJQzhhUFhOcklwQnJULTVaMXUzejFZdFRfQXdzQ1htZ1otWGRVUkVVOGlRWGJQYVVITDlwRDU4M292a3RCU1B1elEycEpDRm8xVUk3WnRzblZ2SHZhZktBb1JtN0ZKNkkwYzAwSUY0eU1NRmp4OUFjWFU?oc=5)
 
 ---
 

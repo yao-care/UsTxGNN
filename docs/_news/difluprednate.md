@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <li>seborrheic keratosis</li>
 <li>PAGOD syndrome</li>
 <li>vulvar inverted follicular keratosis</li>
-<li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 Addison's disease</span></li>
+<li class="indication-matched">adrenocortical insufficiency<span class="indication-tag">📰 adrenal insufficiency</span></li>
 <li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>46,XY disorder of sex development</li>
 <li>necrobiosis lipoidica</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [A girl developed acute adrenal insufficiency after abusing beauty products with unknown ingredients.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWJYckhKYzZENDVIVHZONkZfd3JWOEI0N2otYWd6bG5PRWJTRzFzSXhSd29YQ2VSbHdjQm5hSFh0MG1uT05JUWdwOVFaTjI2ZFNPOGJ3UUMwOWJxUWV2enpXWk11YWJtSUtfOGlIRFdOMFNQYk1Fck1wYTNtdXJseHZGWTcwam10QkpMVVo3Y3N6X1NNcmMyTWJkR3kzVFJ6S01aYm5RNA?oc=5)
 
@@ -201,16 +201,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMioAFBVV95cUx
 <span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L5)</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2ZYNUtfVHRGNHJlQmpNUmF1Q0hoeFlsdUJaaE1va2RsdU1lTTVLbThZMTNGcTJ0T25PWFVMT2RyY2dOcmpQR0hHckdNSWtkNVd5bHAxUlMxdV9FTGJtcmRPT3lhelBNSEl0U053SVpqSy1Sd2doU244N0hqNGI5QnoyM2J1c3ZkdzUyZm54M0RGRTVTNmxuZkR0cm1wQXQ5WTU4QlF3?oc=5)
-
----
-
-### [The Addison's Disease Market Is Projected to Grow to $3.53 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Addison's disease</span>
-
-<span class="news-basis">Link: “Addison's disease” → predicted indication “adrenocortical insufficiency” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmQ0bTFLS011WUYtSngzQ2hOYnJQcEJXaEd4VWZEMzR2T3Y5VGZpUjZDN3ZKdzJMcVZyNUVNYzhyOW5vRHZiZmZIWjNLRU5Mck1QU25OSUEwMWFjWmxRSGFoVVBORFJMcDhoak1VWnNfbWRBMXQ2aHF5QWtDNkt1TDFjeS1tdVRrSm96c3gzS1R5Q2cwM1dOYg?oc=5)
 
 ---
 

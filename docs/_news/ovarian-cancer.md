@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 12 articles, 2 related drugs."
+description: "Health news about ovarian cancer. 11 articles, 2 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
 
@@ -125,14 +125,6 @@ Source: [Business Wire](https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2d
 2026-12-07
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
-
----
-
-### [AI Model Reads Tumor Slides to Predict Ovarian Cancer Drug Response](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjBHdGUwQnR5WjBpekU5NzZkLVVTTDJ6bEFKbzJzamRuUnZsdDVRbFpLcVlpMVd0V1AtZDQ2RHVmUUZEZFhJWnpsbklneHl2eG5BVGc0amh3b0Q0QzRRME5LaU1nRkxYT0xWZ05rNmxGRUg4Qm9ZbGk5WUMwTXdtMG5FLVBLcnhmdWVydXkxQQ?oc=5)
-
-2026-12-01
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjBHdGUwQnR5WjBpekU5NzZkLVVTTDJ6bEFKbzJzamRuUnZsdDVRbFpLcVlpMVd0V1AtZDQ2RHVmUUZEZFhJWnpsbklneHl2eG5BVGc0amh3b0Q0QzRRME5LaU1nRkxYT0xWZ05rNmxGRUg4Qm9ZbGk5WUMwTXdtMG5FLVBLcnhmdWVydXkxQQ?oc=5)
 
 ---
 

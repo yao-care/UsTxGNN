@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Povidone. 1 predicted indications."
 permalink: /news/povidone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Povidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Povidone?">
-<strong>Povidone</strong> currently has <strong>19 news articles</strong>, with 1 predicted indications.
+<strong>Povidone</strong> currently has <strong>18 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Povidone with the latest hea
 <p><a href="{{ '/drugs/povidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
@@ -212,16 +212,6 @@ Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSN
 <span class="news-basis">Link: “dry eye” → original (approved) indication</span>
 
 Source: [PR Newswire UK](https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDVYNklMTktub01ickVhSHlET1VxVTFTNDhUNFd1TldLVU1UWEFMdTJKNFBYMVdBMDNhNjk1ZVJaLW1QVldyLU5hYUFhcnd4R3pucGlmV3RWRDhTMkFPVEljdU5Yam12dDRDV2pPczUyOHN0LTBldWk3ZzdJQmQyWldsYV9zSGxrbnp3bGs5VENrU19KMkJEQ3E0R29zWVNUODJjT2QtNlRBSF9iM3pBc3p2amhreWI3TFRGX2VlNFJKZ2gtczVORHBKUUhTM3B4aE9JMTltQkhMSmlIZGluWXF3ZzE4R0R1TkRXRTk5ZFc1eXJoZW9vZGVXUDBfRFh5ZjUzeTk3MzVydVRlanlvbXdPaXJGaEkwdXJKaGdESGZfdw?oc=5)
-
----
-
-### [Low-Concentration Povidone-Iodine Keeps Antimicrobial Power](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVJMdW1fdzNqTHpXeDM2MjM2VmJiZ3JhSkZSbm9OUjF3eDZRdllZMFFJNTlDTkFuNU0xbVNVLWhEVEhYakF0aXdMU3lQcHV2NTUtZmlmNHo3ajU4QXNtcnNySU1JdmItUEdCS3c3RjlEUkhLV2NxLTBlZmd1eDdNdFUtazduQWJrRXNIMEhhRnl1MkVvTF8tWlVsNWhaSFhR?oc=5)
-
-2026-12-01 <span class="news-drug-tag">Povidone</span>
-
-<span class="news-basis">Link: “povidone” → the news mentions this drug</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVJMdW1fdzNqTHpXeDM2MjM2VmJiZ3JhSkZSbm9OUjF3eDZRdllZMFFJNTlDTkFuNU0xbVNVLWhEVEhYakF0aXdMU3lQcHV2NTUtZmlmNHo3ajU4QXNtcnNySU1JdmItUEdCS3c3RjlEUkhLV2NxLTBlZmd1eDdNdFUtazduQWJrRXNIMEhhRnl1MkVvTF8tWlVsNWhaSFhR?oc=5)
 
 ---
 

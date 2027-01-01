@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Methadone?">
-<strong>Methadone</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
+<strong>Methadone</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Methadone with the latest he
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Olathe child dies after apparent severe reaction to common cold virus](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5)
 
@@ -68,16 +68,6 @@ Source: [International Business Times UK](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
-
----
-
-### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
-
-2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
 ---
 

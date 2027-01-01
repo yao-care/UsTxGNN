@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 39 articles, 4 related drugs."
+description: "Health news about skin condition (psoriasis). 38 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>39 news articles</strong> and 4 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>38 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Psoriasis is mistaken for a rare disease, warning of complications due to seeking help from all directions.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
 
@@ -342,14 +342,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHNqdEo
 2026-12-04
 
 Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
-
----
-
-### [Bimekizumab Sustains Psoriasis Clearance Over Four Years Across Phase 3 Extensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTA1VXhvalBaY2R5YVVNb2YzQTZzTHJmV2lUenM5TzVFTzZrUHlfbVJZRGljRGRpSTVxdmVDclRVNWE4M2RETFU0REVFWXZ4dkJ4T2xQaDFoZTlTVWI0dGRWdWc0dnBFWVdfbVNpNWpJMkNiYXU2X0tpRldwYkl1Y3hNQ3Y1anRRV1VxNE9Wd1FsdXFYMXdCNlRCMHR0d0ZTN3V0UnYxb2xOVzA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
 
@@ -331,16 +331,6 @@ Source: [eachnight](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUt
 <span class="news-basis">Link: “bipolar mania” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

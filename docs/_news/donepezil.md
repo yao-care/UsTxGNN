@@ -122,9 +122,19 @@ Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiog
 
 ---
 
+### [Alzheimer’s Blood Test Boosts Diagnostic Accuracy to 93% - Neuroscience News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1prel90R2phTHRUMU1mMzM5UTJZV0k3Zkw5SXc2Xy1fcUNRUjJURWNQSFRhVkJKMlFRSmZFRjNHVFVKWF82eHhJdmFPcXhaQVQtZGhlYU84T0RaaEw5ZXZrVjBBdngzbk9jcnlFVVE2MHVtaVptdW0zVHg2UkdfYXpn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1prel90R2phTHRUMU1mMzM5UTJZV0k3Zkw5SXc2Xy1fcUNRUjJURWNQSFRhVkJKMlFRSmZFRjNHVFVKWF82eHhJdmFPcXhaQVQtZGhlYU84T0RaaEw5ZXZrVjBBdngzbk9jcnlFVVE2MHVtaVptdW0zVHg2UkdfYXpn?oc=5)
+
+---
+
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
-2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
+2026-12-28 <span class="news-indication-tag">dementia</span>
 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
@@ -529,16 +539,6 @@ Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXF
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlbSAaIBQVVfeXFMT0tTRlNNUjZhY2djaS01a1FaX0RXbzdVU1VJcjJzalVTVU90cnZJcjZuOWFGSUViaWNwdGt2djdkcXl5enkyNG9fSTZZQUktWlNZUV9ZbHgteTBMdFdYRmtZV1dlWEUxSjBaNEJtNTFsemFmQ1gyTVBfREd3RjlSdjJSYndoVE0tU29NbS1laDRYd1lUbU5nRmVrdE44eFhuajJ3?oc=5)
-
----
-
-### [One simple weekly habit could cut dementia risk by up to 67%, study finds - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
-
-2026-12-20 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
 
 ---
 

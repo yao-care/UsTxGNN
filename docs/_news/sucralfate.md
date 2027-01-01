@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sucralfate. 2 predicted indications."
 permalink: /news/sucralfate/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Sucralfate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sucralfate?">
-<strong>Sucralfate</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Sucralfate</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Sucralfate with the latest h
 <p><a href="{{ '/drugs/sucralfate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Ildong Pharmaceutical seeks approval for new peptic ulcer drug Curazan, moves toward commercialization](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSHlQbVpMUjk1cThmMDVJc2JtRjVYZTZuVHYwRW5xMXk1WjhzWExvVFpOOXc5TlhUdENpd0xsOVA1TXNmVGJ6TVJ4clRqVTd6NXVmMlQ2WG1vUl9oUjMtOVo0TnFYYjdUUEJxSEZn?oc=5)
 
@@ -123,16 +123,6 @@ Source: [BusinessLine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzY5
 <span class="news-basis">Link: “sucralfate” → the news mentions this drug</span>
 
 Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE9GZWFiaWR3RC12T21fbXdCbk1GUERGWG91M1FJYkRVSEJrSkNocWlNcWJmTUJnZklUT2FlTHBYMFJRVjhVSHpqUTQzZ1FaZ29ZTXdPeHdZSmFhUF8yLU5hbDhjZmNVWUVlMHVwRzZ3Mnc0S2xHYm5QOW1R?oc=5) · [Wisevoter](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWmtaWEQ3OERJaHhlZS0zTlpJZG9COE9tQzdCX3pJY0xOV21CalZPLUZXckp5TWFBVjRFU0VuMFVpZURKMlFNUkRMYWNzbHBidTB5dkdzMERBQkNFZGFyZjFHRThpT2tYa1RXVVZfcDZTNm9ydkpVTFhKV0Z1X2ZJYk90Rm8weFBiZ0wxTUdUdHY?oc=5)
-
----
-
-### [Duodenal Ulcer Treatment Market Report Focuses on Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">duodenal ulcer</span>
-
-<span class="news-basis">Link: “duodenal ulcer” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWkyU2dGN2k5RXJsRDJPMHRpenVabTJzZzIyaWdxa09pT29mMXpIOG1Ud3NGNFdNSHMyMmxaaW5hUWZUQzBHOFFyNEVPZVYxd21sbjZvZ3pzOVkxUlFRNEg4MzlSSktjU0QtamhBZlNpYUxuVnMwVHdPU1ppTFFKajh2TW5xbnpnRU9IQ1poclFSTzY1bkJKOGpoWVRQeXFrVHo5czdqTmZtaklHbmRxMXNONnhQVU5WSG13ZFFLMHNkOThDNlFaOTFNbFBIbWZEemVVMTlGazZvX195V2Jiak1keGVJeGlmdXlr?oc=5)
 
 ---
 

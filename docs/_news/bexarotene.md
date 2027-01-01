@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bexarotene. 2 predicted indications."
 permalink: /news/bexarotene/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Bexarotene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Bexarotene?">
-<strong>Bexarotene</strong> currently has <strong>46 news articles</strong>, with 2 predicted indications.
+<strong>Bexarotene</strong> currently has <strong>44 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Bexarotene with the latest h
 <p><a href="{{ '/drugs/bexarotene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (44)
 
 ### [UTSW team identify mitochondrial protein FAM210A as drug target in B-cell lymphoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
 
@@ -473,26 +473,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUy1JOFk
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
-
----
-
-### [Growth of the Burkitt Lymphoma Therapeutics Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
----
-
-### [Case report describes indolent gastrointestinal T-cell lymphoma involving marrow and CNS](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1FROVpTQmdlZ3hGU3RBckhuSlUtdERmVVByNHBMQVRWNUFyX2l5RGpXUXJEd08zUHNQenlwTmZKOGpyU2Y4UnVZQ05MOGVvamE4SnI5SThnTXN2V0U2cTJ0SXNKUmhzV0EwT3FkcnRjZWl0c0xtVm1KS1JrSEc2eUw0SzI5WXRPTjh5ZWVrT2lYTjFZYnU5TGN6X2hKNDlRam96dkgzakZsRTdoazJYcEltMA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1FROVpTQmdlZ3hGU3RBckhuSlUtdERmVVByNHBMQVRWNUFyX2l5RGpXUXJEd08zUHNQenlwTmZKOGpyU2Y4UnVZQ05MOGVvamE4SnI5SThnTXN2V0U2cTJ0SXNKUmhzV0EwT3FkcnRjZWl0c0xtVm1KS1JrSEc2eUw0SzI5WXRPTjh5ZWVrT2lYTjFZYnU5TGN6X2hKNDlRam96dkgzakZsRTdoazJYcEltMA?oc=5)
 
 ---
 

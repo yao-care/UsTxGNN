@@ -37,6 +37,36 @@ This page combines the AI-predicted indications for Belinostat with the latest h
 
 ## Related News (50)
 
+### [Oak Creek family tries to stay positive in face of cancer diagnosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [SteamboatToday.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
+
+---
+
+### [CNN Exclusive: He runs one of the country’s top cancer centers, but he almost missed his own diagnosis](https://news.google.com/rss/articles/CBMiekFVX3lxTE9zZnRVb3FqOERyeEVUNlpudUx1bWIxbEs4U0RDajFXclRnWlhTcEdPNUo0SG5XSXhHallKaUpiTVRCTU5LSzF4SnFkMm5qVjMxODRPSzczei0wY2NYM2VoRmlIeVFtN2w2SnNaTGkwdXZFZV9VRzhuaFZB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [CNN](https://news.google.com/rss/articles/CBMiekFVX3lxTE9zZnRVb3FqOERyeEVUNlpudUx1bWIxbEs4U0RDajFXclRnWlhTcEdPNUo0SG5XSXhHallKaUpiTVRCTU5LSzF4SnFkMm5qVjMxODRPSzczei0wY2NYM2VoRmlIeVFtN2w2SnNaTGkwdXZFZV9VRzhuaFZB?oc=5)
+
+---
+
+### [Veteran with cancer given ibuprofen for blood clots explained - The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Ibuprofen</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [The Mary Sue](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQy1NaGtjOVIwc1NtZ2JiV3NxOVFXV3pEVDdyYWtUX2xRblFmXzA2U05uVmVEa3loR3VMSWFDSVRCSVBKT1hJNDNfc3l5VEhyVWJudktVekhndmstcXY4VVVCR2REQWFwSHFBQTRQT3ZRWDQxQlRJRlZNT3VOaGVYVHVwanc4b1N3UW02UlB0dGQzTmlmS2o1VGU3VUJnOFl1T1RZcHprVXNSLVo1cnZBWHZnNy1hQ2dvVWMzTXFXNWtGTVdKV3Y1WEFEbXF6VXR1WmMxSzVVWHBWYWsxRC1SQnBnUTAxdXh4N0dnbHNKWHZVMERPdUNLVw?oc=5)
+
+---
+
 ### [Surgeon warns 'never' blame 'just Christmas' for these 5 cancer symptoms - Wales Online](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBoaklzRzdoUFVmd05tMlhpaUU0VllJc1c0N0RDeGJYMUxIdlJTVURLdm1fS2IwNnRxN2owemZidm14U2dmeTJObTg0REg2cXJ0Sk5fMmI1ZF9GaUtBY1kzQzdjOU5tck4zdEpFTUNLYi1QX2lVNVhiZXowUVB6RERwMHFKaXV00gGOAUFVX3lxTE9UbWstaG5CXy1iY0JSNU9paXpDVHFNa3NwWWpXZ243dVF4T1lGam9XUm1iYy1vQ2xDOXh5WGVQZUlWYVI3MkRBekhIY3pESG1Nb1huNGtwR1NZdVZmeVBzVHVwWThjOW1WTmNSd0pkYUVnVzFldHhlU3VraUduMWtMRUJSV2tZUVp2STdTNXc?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span>
@@ -104,6 +134,16 @@ Source: [UNILAD](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRXhHWEtONm
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOR25qM1Fmb1I5OEhmWlMxRTlHQl9ObEFicXhsUWJXbHFXNGlvMlhOMjdmVUw0SHRHalNWY2RycmhpekJOYjczeFdNZUNOekJxa3RITVVxelpHMXpPQkdOWjd3MHZ2TTZ2b1l6VUFRelZiVEVLYzJyLUhfMHJlWkZ0dTBLNUctODktVXhLXzRoMNIBlAFBVV95cUxOT0FDV0d1RExXbFlmbzBTWElqNVFGTHJ4RG04X2ZuZTNxbFhpVXh0djhKdTNmQ2U0MWY0azlLd3lONE1xLTU5MEFDSjZDSWVmcEs3ZU13Y09adW15SExjSWQ3a0xIa3lTWVMxb3JnXzE1OW9ZZXZPTmpDbWlpNDdqYlN6dUZ5Q2JONDBDX1p6cVBzaWEt?oc=5)
+
+---
+
+### [A man noticed unusual symptoms in his genital area and went for a check-up, discovering he had cancer.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3lIcXRWYnRjOVNZWjhWeXlMYnhvNlhyYllpaDVNV0hpalBfZF83OENBOEs4WFpYaTItMldoUFUtSVNjNlplcy1DWmp0Q1ZXMmJMYnNDSzA3RzBINEF3UWtWeHFxejNxeVZ2OWdWX1hNb1NscVFBWDN5Y2FLWkNValFwRzBVQ0trNVV5RGpPSTgyQ0VueVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3lIcXRWYnRjOVNZWjhWeXlMYnhvNlhyYllpaDVNV0hpalBfZF83OENBOEs4WFpYaTItMldoUFUtSVNjNlplcy1DWmp0Q1ZXMmJMYnNDSzA3RzBINEF3UWtWeHFxejNxeVZ2OWdWX1hNb1NscVFBWDN5Y2FLWkNValFwRzBVQ0trNVV5RGpPSTgyQ0VueVE?oc=5)
 
 ---
 
@@ -487,53 +527,13 @@ Source: [BusinessLine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2w2
 
 ---
 
-### [Key facts: ONCY sets 1-for-40 split; expects colorectal data, plans Q1 anal cancer study](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGYxWFQtZ1lrbk9nTVg3ZVNwdlllajB0Q3Z6ZEFsSjR6Zml1eWxqVHE2a0Y2ZUlhLTdtbDNWcHM5UmlReDdJM3MtTjFqVlg3WWFPQTdYRzBpc0picUlpTWZ3ZlRVbTNiUnFTcmZkbHRXNzN6dEhNTzlld3Q0WUhCWG1kMEtUMHlaT1g0R0ZDTFpaOUV6NUdRQkpiVzl5QUFUR1hybHo4TzhabFZIS3h0b0V5MDI1UUtIUnc3OTU0ZkVsckxhVGI2SlNRQ1lTQTNDNlJzQmVSeDJQaEl6RjJlag?oc=5)
+### [From a small, painless bump, the man discovered he had penile cancer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cancer</span>
 
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGYxWFQtZ1lrbk9nTVg3ZVNwdlllajB0Q3Z6ZEFsSjR6Zml1eWxqVHE2a0Y2ZUlhLTdtbDNWcHM5UmlReDdJM3MtTjFqVlg3WWFPQTdYRzBpc0picUlpTWZ3ZlRVbTNiUnFTcmZkbHRXNzN6dEhNTzlld3Q0WUhCWG1kMEtUMHlaT1g0R0ZDTFpaOUV6NUdRQkpiVzl5QUFUR1hybHo4TzhabFZIS3h0b0V5MDI1UUtIUnc3OTU0ZkVsckxhVGI2SlNRQ1lTQTNDNlJzQmVSeDJQaEl6RjJlag?oc=5)
-
----
-
-### [Avoiding Overtreatment: Darier Disease Mimicking Squamous Cell Carcinoma During Mohs Surgery](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
-
-2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
-
----
-
-### [Can Racura Oncology (ASX:RAC) keep its three RC220 trials on schedule into 2027?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
-
----
-
-### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
-
----
-
-### [Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027 - New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5)
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
 
 ---
 

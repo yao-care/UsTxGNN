@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metreleptin. 10 predicted indications."
 permalink: /news/metreleptin/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Metreleptin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Metreleptin?">
-<strong>Metreleptin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Metreleptin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Metreleptin with the latest 
 <p><a href="{{ '/drugs/metreleptin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [MRI Series Describes Radiation Effects in Eight Children With ATRT or ETMR](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ATRT</span>
+
+<span class="news-basis">Link: “ATRT” → predicted indication “rhabdoid tumor” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+---
 
 ### [UK Registry Finds Vestibular Schwannoma Incidence Peaked in 2016](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2dpU1JXd3U4T3VSU3dkd0h1cm82dEdwRi1EQ1pib0V5VlN3Y0NJenNyeFFwNEgteDdoWXlLX1VuX2ZOX3FMVVZ5a3dCeG4zeVpUNVFMcG9BeFdnRkpxZ2F6VTB3Tm83ZTdUdTJTeXpBT2lBZDdiekVESW11RjJHX3dQWXpYWUhSN0VsZmM1ZnVpWjQ?oc=5)
 

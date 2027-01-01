@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lutetium. 10 predicted indications."
 permalink: /news/lutetium/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Lutetium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Lutetium?">
-<strong>Lutetium</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Lutetium</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lutetium with the latest hea
 <p><a href="{{ '/drugs/lutetium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [MRI Series Describes Radiation Effects in Eight Children With ATRT or ETMR](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ATRT</span>
+
+<span class="news-basis">Link: “ATRT” → predicted indication “rhabdoid tumor” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+---
 
 ### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
 

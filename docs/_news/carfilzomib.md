@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Carfilzomib News
@@ -116,6 +116,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVGVyYmJ
 <span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 26th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaU14UUF1OS04NWJKeXZtb2hKR21WMnlPVFdYZDhoQTFGQVdlTnZSTzBiYkdYc0hOTnpQaWZBaXhDbm1hemlfWkUzWHpFeElUdHZocDVvbTJNYXJwTEVtck44aTlzTUNKeDVsS2NB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaU14UUF1OS04NWJKeXZtb2hKR21WMnlPVFdYZDhoQTFGQVdlTnZSTzBiYkdYc0hOTnpQaWZBaXhDbm1hemlfWkUzWHpFeElUdHZocDVvbTJNYXJwTEVtck44aTlzTUNKeDVsS2NB?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaX
 <span class="news-basis">Link: “myeloma” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVFtam9aY1RCZFB4RHNXUWgtek1nVV9iSlp6MEFoWGF6QzlBVlczSTJxMm03WEZlbG9YUFVQc0pNUjRhUWtFYmdXT3haS0tZdmFnRWtjbmc4U2lHbWxxSGxha3BURmpvZVlQOWdYTTUxZjVueVpwRWl4d1FibDZHbnpDVGF0WE9OaU1qdnpaYmNFZ3ZLQlBiUkVEMEhfcXhUdUQ3bVBwc1ZHR1lB?oc=5)
-
----
-
-### [International Myeloma Working Group Criteria: Diagnostic, Staging, and Response Standards](https://news.google.com/rss/articles/CBMiekFVX3lxTFA5R1A3eDh6TEJMLW5YMzU0Z05yQm84cm54aUFRSnh0aEJkZlpGSnNpQk9YN2tCcW1uNDM5bkVuMTlTN211TlFTV3pqajJqR0xEVjlKeWlFX0E1cU9jLVR4cFRKQ0llVUw4VjFveXhDc2ZoejVibHI2eENn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “myeloma” → original (approved) indication</span>
-
-Source: [CASRAI](https://news.google.com/rss/articles/CBMiekFVX3lxTFA5R1A3eDh6TEJMLW5YMzU0Z05yQm84cm54aUFRSnh0aEJkZlpGSnNpQk9YN2tCcW1uNDM5bkVuMTlTN211TlFTV3pqajJqR0xEVjlKeWlFX0E1cU9jLVR4cFRKQ0llVUw4VjFveXhDc2ZoejVibHI2eENn?oc=5)
 
 ---
 

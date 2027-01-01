@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lubiprostone. 10 predicted indications."
 permalink: /news/lubiprostone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Lubiprostone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Lubiprostone with the latest
 </div>
 
 ## Related News (50)
+
+### [Could “Werewolf Syndrome” Hold The Secret To Preventing Hair Loss? What Hypertrichosis Has Revealed About Growing Our Unruly Locks](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQekI4TjFpWWxTSk1HXzl0ZlJHUjJjMXhyckhzbzFWQjloWXF0RWFzeHFNY19acFBTbE8xLVlEQ2VQS010bE9LWkZ4T0tDa19uMXYyRkJ4eWd0VDROSzJpSEwxcjNnbXZXYUV1VVVnYk1Za1ZsWWk4MldZMHBTSy1WUi1DSnhYSERMNFl6LTJvbWRnVkxaOWZEaWdmR2E2UkR1b25pUjZFRjFqMGdMb2VheTlwQ2ZTMUxuM3VGT3o2VDRDWHNGclZsSmhQbHBwYTdvQ0NEeHcyQjh5R0IwZXdNVnY0NWF2ajVOT2QwSExVV19PUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">werewolf syndrome</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [IFLScience](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQekI4TjFpWWxTSk1HXzl0ZlJHUjJjMXhyckhzbzFWQjloWXF0RWFzeHFNY19acFBTbE8xLVlEQ2VQS010bE9LWkZ4T0tDa19uMXYyRkJ4eWd0VDROSzJpSEwxcjNnbXZXYUV1VVVnYk1Za1ZsWWk4MldZMHBTSy1WUi1DSnhYSERMNFl6LTJvbWRnVkxaOWZEaWdmR2E2UkR1b25pUjZFRjFqMGdMb2VheTlwQ2ZTMUxuM3VGT3o2VDRDWHNGclZsSmhQbHBwYTdvQ0NEeHcyQjh5R0IwZXdNVnY0NWF2ajVOT2QwSExVV19PUQ?oc=5)
+
+---
 
 ### [Lizzo opens up about her battle with traction alopecia which led to hair transplant - The Mirror US - News, Sports, Celebrities and Showbiz](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNuT2R5OGI0YjhMcG1tdXRIUE1YeVlvOFBOVVpBMTBwbk9JUlN3QXJ1c2EzekNGc3B0b293V3JVT2cxbWlkXzA4M3o1WEc2Uk5UMm1URGpab09JZm8yZEpob2hsOUFxS1hjeEx4a056Mm9UZmFielZkSEpWSGd1NE1rcVpmLWJfMmVFOWNkUTJMemY2YWhVVdIBngFBVV95cUxNaU1LY0htWXBNSjNTR1JEdXFIenR1dllFNTFnMzR6VXIxNTJhZE1VVGlIaE8tci1QdnBCSUVIUlRhV2I2MDhSZWUtd1VjclFobW9OZDlSLWVKb0J5bWszSDgzUjlORlkyQ0RWVGEwTmM2U3hIeENQTkh0VkpWeXhzZHhnVzJyV2F0aUhmdDM5c0JOcFdjWUxJQmpwREREdw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRW4
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
-
----
-
-### [Nektar Starts Phase 3 Rezpegaldesleukin Trial in Alopecia Areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
 
 ---
 

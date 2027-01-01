@@ -124,16 +124,6 @@ Source: [LehighValleyLive.com](https://news.google.com/rss/articles/CBMivAFBVV95
 
 ---
 
-### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
-
-2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L2)</span>
-
-Source: [JAMA](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
-
----
-
 ### [30-Year Study Challenges What We Know About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmVHZ0FWZm4tb1UybTJBV3ExdU9YSjJiNnVjdjB2ZFg5WndFQ0RNaDc5RDBxQlg4enhBNUd3cDlGT1lwcTljWHNKWTNiaTFQbGt4Z3VnUHZ0SDUxMmR3Wm43THdJeTgyUWFQd3VTVWVDSDR0X291MF9qdkxWRnlwZmg0d1VRMVFOMm9PcS1ZdEVUeHIzWlE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">obesity</span>
@@ -541,6 +531,16 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [MedCity News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHRfUHZHNGQxdHdnU0dqc0pRTHd2dUI0U1RlYU1WeDNZUHRjSDFwN3ZjMElaMHVUSEpUNDJFUkttNGMybW1UT3lvdUFHdGJ2VDdleVVxQ0k0RVRkYVJidjktM1NyMnMydFNTUGFxMkN0RmlGeHZlREZGV1IwUUdhYzY2d0dxTXFPc3FfWDMwOUs5OXRndGFzdVVLQURfdjc4bTJHWHJaOFotSnlEMnJiREE0MA?oc=5)
+
+---
+
+### [Novo’s Glemway Becomes First Obesity Drug With A Physical Function Claim - Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
 
 ---
 

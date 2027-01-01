@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenobarbital. 3 predicted indications."
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-01
 ---
 
 # Phenobarbital News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Phenobarbital?">
-<strong>Phenobarbital</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Phenobarbital</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,14 +28,14 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
 <li>trigeminal nerve neoplasm</li>
-<li class="indication-matched">trigeminal neuralgia<span class="indication-tag">📰 trigeminal neuralgia</span></li>
+<li class="indication-matched">trigeminal neuralgia<span class="indication-tag">📰 suicide disease</span></li>
 <li>beta-ketothiolase deficiency</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMizgJBVV95cUxNZmF4NHpSVVpDc05PaVFEenVnQWQ1eGJZWk5uejllcFptaHJGbElyd0xlVGJfcVIxT2ItMVh4VVc5Y2c0d0h4U096SjdPUVhUZE9uVGxlZnBBSTB1SHd4WlBvS2p4ZmRYd09MWVJOODJIZHpOSUVsbnlSMXowQU96LTExYllHcm92Rnp3VHFTWERyMmVHSURhd3JpTVhxOUdlXzVLLW01b2hGY3J0TGhuX1BTN3E5WEE0ZHFySks4akJTQkdYYTdTVTVrMjAyeTItVHF1TWRWVDJCc29GY0xNMWtJaTl1UzgwOG1zTXVlUjJfQ0V2TVhtbzd1akpWU0NuOWh0alR2UXZkZENxeEJZMGgybUttXzVPRXZqdkZVUUk2UU9aYUE3TEtsSGQ5VnZZWVprWTN3dUpjay1QTmFwT3lIdmNmMWRIZVJneUVB?oc=5)
 
@@ -84,16 +84,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
 
 Source: [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZFdpVXlkNlZhT0VhOUFpV0pwN2U3LTFvd2wwSWdPSlp1ZkVlZ3BGTFZqZzJqWDhUdUNWUEYxWjk5cU1VSzhHWVhqZnIyVEt6aU0xZ1pDSEthekh0VlMwbzhFTWFaRUtnNmJQVGRUaWFLYzZZb0NGNVYtblVHMVBRQmZhLXdQRVlURGc?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
-
-<span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
 
 ---
 

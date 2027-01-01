@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # diabetes (diabetes mellitus) News
@@ -54,6 +54,14 @@ Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95c
 2026-12-28
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+---
+
+### [65-year-old man has diabetic seizure at workplace restroom, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRE9MS1F3UDAxcURnVTdYeWptNFRrTXlMLTRrN0tYdUFlbFI2dG5RNXV6TF8xV2QyR2tNVU14clY1cVd0azB4SDRYb1paZDdLVkF3dWVqTXVjQzh0SmFqRS12YjN4Z0tfWmlVSTdpVEc4Ym1UVlJDaE05NjNWTVo0V29uTHRScFVOcUN0N3ZhMVFOZndPUjNiOVZGR29lVFhzcEJsUjE1N1JwSk9rekJlZU1ZVWZEZjg3RHpGY25zbjhTWUpya0stZ3NoUUhESzA0WmY2dw?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRE9MS1F3UDAxcURnVTdYeWptNFRrTXlMLTRrN0tYdUFlbFI2dG5RNXV6TF8xV2QyR2tNVU14clY1cVd0azB4SDRYb1paZDdLVkF3dWVqTXVjQzh0SmFqRS12YjN4Z0tfWmlVSTdpVEc4Ym1UVlJDaE05NjNWTVo0V29uTHRScFVOcUN0N3ZhMVFOZndPUjNiOVZGR29lVFhzcEJsUjE1N1JwSk9rekJlZU1ZVWZEZjg3RHpGY25zbjhTWUpya0stZ3NoUUhESzA0WmY2dw?oc=5)
 
 ---
 
@@ -422,14 +430,6 @@ Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPY
 2026-12-14
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5)
-
----
-
-### [Harvard says risks from ultra-processed foods have been overcooked - The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
-
-2026-12-13
-
-Source: [The Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHdFaE5RQUxKMXlNb2dacXJCekRJajdsQUFMQjctLVdGWGJEN1p4Vk16OFhtaHI0Y1F6c01CV2JadTdpOERXUUJKSHJ3TDFTbVN5ZE81M3VhdEdpZ0FuWC1sZk5oRk5PQzFrZmlENUJPYTRKMnVwXzFqOS03WXpRR3VtQXJzU2ZMS1E4OEZB?oc=5)
 
 ---
 

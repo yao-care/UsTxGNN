@@ -3,9 +3,9 @@ layout: default
 title: "ATRT (rhabdoid tumor) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ATRT (rhabdoid tumor). 2 articles, 4 related drugs."
+description: "Health news about ATRT (rhabdoid tumor). 3 articles, 4 related drugs."
 permalink: /news/rhabdoid-tumor/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # ATRT (rhabdoid tumor) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about ATRT (rhabdoid tumor)?">
-<strong>ATRT (rhabdoid tumor)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>ATRT (rhabdoid tumor)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “ATRT” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [MRI Series Describes Radiation Effects in Eight Children With ATRT or ETMR](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+---
 
 ### [Stage, Age, Germline Status Predict Localized Rhabdoid Tumor Survival - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
 

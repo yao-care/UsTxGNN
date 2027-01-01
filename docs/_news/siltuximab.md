@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>48 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>49 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [The ‘ADHD Tax’: Five January Money Traps Worth Watching - Sustain Health Magazine](https://news.google.com/rss/articles/CBMic0FVX3lxTE9GYjI2UlZBdjQ3UTFISzBma05MYlpJUUdVSFp3M0t2eFJORFRzZzhMbE1WRm14cTVlT0lNNDZLdV8tN2g0NmRGZ0ZZX0kxX3VBS2ZKOHpid2hkMnFuM3JRbDJSRUJpQzlyaTNZN1gxVDF6dGs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ADHD</span> <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMic0FVX3lxTE9GYjI2UlZBdjQ3UTFISzBma05MYlpJUUdVSFp3M0t2eFJORFRzZzhMbE1WRm14cTVlT0lNNDZLdV8tN2g0NmRGZ0ZZX0kxX3VBS2ZKOHpid2hkMnFuM3JRbDJSRUJpQzlyaTNZN1gxVDF6dGs?oc=5)
+
+---
 
 ### [Neutrophil extracellular traps contribute to endothelial dysfunction and glycocalyx degradation in brain arteriovenous malformat](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNekVVd3dzR1k5SmI0MUY0c2RtNXhBWVBMRXFNb2lKSUdLUjJoUzlZQUNReUtRQ202eGctMHY5ZHBLeDhfZmdhVng1R0Q0enJlM0I3a0RuZ013MDUtS2FLWnFkeWFuMnNSb0pWRV84Y2lEU2JKYXg3cENZX19YSWlNX3pXd1dCV3ZtS1BJY0p6VkluUGhrOFExRmMtN3B1dkEtZWdvS2lXT0Z6MGgyblhmbFowYlBkU0QzVzBBR2NFTzZucHRaUXJjdF8xME5JckhFRnJDTUVaS1JyZ2NuM1ZPLVZNWVZYdGFfanJsQXln?oc=5)
 

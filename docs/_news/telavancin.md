@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telavancin. 9 predicted indications."
 permalink: /news/telavancin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Telavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Telavancin?">
-<strong>Telavancin</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Telavancin</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Telavancin with the latest h
 <p><a href="{{ '/drugs/telavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [4 cases of walking pneumonia detected in Philippines: DOH](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3A4MkFXM29OWmlKQ3pjUC0zcEFIR2VFNmFqUHNETHlkMzB3UHBmcXlXQVNIbjYxM3R1Nk1LNTNOMmZPbWwxSmdRUzRXaG9POG5oWlhMWEdFMUxnTllUbXRSQWtjVDhoaDVfTkZ6WkxnbnMwRzdva1RmeDRhLU53LTJvREpWZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">walking pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [ABS-CBN](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3A4MkFXM29OWmlKQ3pjUC0zcEFIR2VFNmFqUHNETHlkMzB3UHBmcXlXQVNIbjYxM3R1Nk1LNTNOMmZPbWwxSmdRUzRXaG9POG5oWlhMWEdFMUxnTllUbXRSQWtjVDhoaDVfTkZ6WkxnbnMwRzdva1RmeDRhLU53LTJvREpWZw?oc=5)
+
+---
 
 ### [Multifocal Pneumonia Contributes to Death of Well-Known Broadcaster](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzh6SjUwb2JNN3JoVGNEc3NZS3hEamg3SWNpU1pCVmpUR28xRlY4ZjVMZzJMWkVLMlpGR3FYRnBVZ0NvUFpjMTFvVUExYTRQemp5SHlhSmNKNTVNTUM0dWdEX0o1WGtkczRkNkExTXZGR2hsOHhDUEJxNndnaDhjRjFLZld3MmRFNGVrLXk4NVdSOTFlNUZTNEdZemN6NmtQaHpzc0RGUHpBeXNZM2loZDdhdmhYb1JZ?oc=5)
 
@@ -63,6 +73,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Killer Kross Sets Condition For TV Return With Scarlett, Talks Wyatt Sicks, Wrestling With Pneumonia, And More - Wrestling Headlines](https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWFZXzZzQWRrWVlBanVSdU5GSlF2NldtblRELTFVcGZpVm9ZUnMwZ1JkTmlEdTZmQWhjaU5vMlE4VExVdU5pUUFjRVVNdW5kblNjT3VGbXV2TFoxUGpsc2NvSWdDb1RFekticjlSSEJ1NG9CTGFfMW1ZT1dOTjY4TtIBhgFBVV95cUxQXzBDWC1fTGVxMmhQa1NLU2RlamZMOFNTUEFGLUtjTVVaYjhabmlLWVNmekNkd0lqc200eE9aSXlwb2lKcHJfN294S1Zsd1hUUHFnYkFLMm9sMmNQekUzNWZHNGxUNkRZMFBWNnhoVzZ5SlhudURaX0FRQzVHMVZ5UmZpM2dEUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWFZXzZzQWRrWVlBanVSdU5GSlF2NldtblRELTFVcGZpVm9ZUnMwZ1JkTmlEdTZmQWhjaU5vMlE4VExVdU5pUUFjRVVNdW5kblNjT3VGbXV2TFoxUGpsc2NvSWdDb1RFekticjlSSEJ1NG9CTGFfMW1ZT1dOTjY4TtIBhgFBVV95cUxQXzBDWC1fTGVxMmhQa1NLU2RlamZMOFNTUEFGLUtjTVVaYjhabmlLWVNmekNkd0lqc200eE9aSXlwb2lKcHJfN294S1Zsd1hUUHFnYkFLMm9sMmNQekUzNWZHNGxUNkRZMFBWNnhoVzZ5SlhudURaX0FRQzVHMVZ5UmZpM2dEUQ?oc=5)
+
+---
+
 ### [Russia Reports More Than 11 Lakh Respiratory Infection Cases In A Week: Is Covid To Blame?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDh4RTRDSW1wakdlcVN5N2Y1SWhvajlqTHNuZ20wNnhDMnU5RDFWNzBnZUZ6UjJUZEZLc3BtYXJMNk1yWTZtVzJtTURxSDVUUXhKa29BQ3pUSUFGNzF6LWVCQ003RndIT3Z0eGFENjRrLUwtbG1FNEd3TEdoSlpPRmZCaDVJcDdRN2VSZVQtNWlJZVo0ejNMbm1qSkJIR2FPLWM1ZjhNT29iZTFuX0pvZVFkZjdjVGRNVll3N0Q3eTJzN21xSVZtSXZCcnkxX01oMVhwZW85Zw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">respiratory infection</span>
@@ -70,6 +90,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “respiratory infection” → original (approved) indication</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUDh4RTRDSW1wakdlcVN5N2Y1SWhvajlqTHNuZ20wNnhDMnU5RDFWNzBnZUZ6UjJUZEZLc3BtYXJMNk1yWTZtVzJtTURxSDVUUXhKa29BQ3pUSUFGNzF6LWVCQ003RndIT3Z0eGFENjRrLUwtbG1FNEd3TEdoSlpPRmZCaDVJcDdRN2VSZVQtNWlJZVo0ejNMbm1qSkJIR2FPLWM1ZjhNT29iZTFuX0pvZVFkZjdjVGRNVll3N0Q3eTJzN21xSVZtSXZCcnkxX01oMVhwZW85Zw?oc=5)
+
+---
+
+### [62-year-old female with pneumonia treated for chest pain, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlhSbF9XcVRweng2aW1FeHlETnk2bU9PV244VmJiSGF6T3NDTk0tWDlJRTRTSEhYbms3YnRlb2JqYnE2QW9WYmRKUnZiUWR0ZTZqaGwxY1hqLWY3QW1nRzRITG9xZDNlaHBHd3RMcFkzem1wSGRzRWhTeUs1ZWVUSlREMlo3d1phR3hzYnZwYnpCQThWbTZHN2NkWE5zbzNRZ0xEVVN1RG14ZU9DTUNpbHJ2ZVN1VWEyX3pjWlBxeGd5SmlTYmVxN3FkMjBOWDlGM3c?oc=5)
 
 ---
 
@@ -340,16 +370,6 @@ Source: [Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxO
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5) · [CIDRAP](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3lOUjdWT3JGWVotNmd4TnhzaFJybXdubnhZdmFiRGw5MkZHN1BRZlVvSjBwUko5UExLRVdoZWc2eXNqU1ZzbkszWW00QnctM3JZRTBrZWtONkY2UUptVGxKU2xhaWFtVDdzU2FyOFJoWXhWQ01VSU1LUnljVHQ2VDY3dXNjMzNEbUZWV1B0VEZRYjhnUENQZkhaVjFucDdfb0RyTGphZF9Bd0lZdnJ4WXJwQkczY2dN?oc=5)
-
----
-
-### [Fujian Study Finds Lower Severe Pediatric Mycoplasma Pneumonia Risk in 2023](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">mycoplasma pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
 
 ---
 

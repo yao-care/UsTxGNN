@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fedratinib. 10 predicted indications."
 permalink: /news/fedratinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Fedratinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Fedratinib?">
-<strong>Fedratinib</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Fedratinib</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Fedratinib with the latest h
 <p><a href="{{ '/drugs/fedratinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [MRI Series Describes Radiation Effects in Eight Children With ATRT or ETMR](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ATRT</span>
+
+<span class="news-basis">Link: “ATRT” → predicted indication “rhabdoid tumor” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG1xVWRlbE1SSFlTdFRKbm5wZm4zazNoaWtfNkw2UVhUWkkwS2ZPQ201TGllbzJHLVpNYkZCRTFFSjNpN0RHOXJrV01GS21HVHFYVUdpT1U3V2RYeE9fc3BIVDlSbmxKZVBMRWlTVTNHNWJkTUJzOW1xMV9vNUNvb3JqVWpTUzkzcEt6OWtWZkdTZmY5TmtfVjZUZE83bUJ2?oc=5)
+
+---
 
 ### [Stage, Age, Germline Status Predict Localized Rhabdoid Tumor Survival - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG9vcWg0NWJGZmZTZTZMam1JNWtPY1ZHeGlkTEl6OFN4aWZ6ajB4dEZBVU5vYkxKSUdMeU5ZN1R3Vzh0NnlYazRmYmVwVTREbkxZLV9fcnhzaHJ3aG1obGNKVDZEdTVpSVhMdjhfSkZlY0hNM2d5bzZ3azdpS2FqblU0MHppMVdyaFFaeTFhRVlYZ1FZbmpBLQ?oc=5)
 

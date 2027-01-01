@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dutasteride. 10 predicted indications."
 permalink: /news/dutasteride/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-01
 ---
 
 # Dutasteride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Dutasteride?">
-<strong>Dutasteride</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Dutasteride</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dutasteride with the latest 
 <p><a href="{{ '/drugs/dutasteride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Could “Werewolf Syndrome” Hold The Secret To Preventing Hair Loss? What Hypertrichosis Has Revealed About Growing Our Unruly Locks](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQekI4TjFpWWxTSk1HXzl0ZlJHUjJjMXhyckhzbzFWQjloWXF0RWFzeHFNY19acFBTbE8xLVlEQ2VQS010bE9LWkZ4T0tDa19uMXYyRkJ4eWd0VDROSzJpSEwxcjNnbXZXYUV1VVVnYk1Za1ZsWWk4MldZMHBTSy1WUi1DSnhYSERMNFl6LTJvbWRnVkxaOWZEaWdmR2E2UkR1b25pUjZFRjFqMGdMb2VheTlwQ2ZTMUxuM3VGT3o2VDRDWHNGclZsSmhQbHBwYTdvQ0NEeHcyQjh5R0IwZXdNVnY0NWF2ajVOT2QwSExVV19PUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">werewolf syndrome</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
+
+Source: [IFLScience](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQekI4TjFpWWxTSk1HXzl0ZlJHUjJjMXhyckhzbzFWQjloWXF0RWFzeHFNY19acFBTbE8xLVlEQ2VQS010bE9LWkZ4T0tDa19uMXYyRkJ4eWd0VDROSzJpSEwxcjNnbXZXYUV1VVVnYk1Za1ZsWWk4MldZMHBTSy1WUi1DSnhYSERMNFl6LTJvbWRnVkxaOWZEaWdmR2E2UkR1b25pUjZFRjFqMGdMb2VheTlwQ2ZTMUxuM3VGT3o2VDRDWHNGclZsSmhQbHBwYTdvQ0NEeHcyQjh5R0IwZXdNVnY0NWF2ajVOT2QwSExVV19PUQ?oc=5)
+
+---
 
 ### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
 

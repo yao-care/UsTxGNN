@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aprepitant. 10 predicted indications."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Aprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Aprepitant?">
-<strong>Aprepitant</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>Aprepitant</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Aprepitant with the latest h
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Could “Werewolf Syndrome” Hold The Secret To Preventing Hair Loss? What Hypertrichosis Has Revealed About Growing Our Unruly Locks](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQekI4TjFpWWxTSk1HXzl0ZlJHUjJjMXhyckhzbzFWQjloWXF0RWFzeHFNY19acFBTbE8xLVlEQ2VQS010bE9LWkZ4T0tDa19uMXYyRkJ4eWd0VDROSzJpSEwxcjNnbXZXYUV1VVVnYk1Za1ZsWWk4MldZMHBTSy1WUi1DSnhYSERMNFl6LTJvbWRnVkxaOWZEaWdmR2E2UkR1b25pUjZFRjFqMGdMb2VheTlwQ2ZTMUxuM3VGT3o2VDRDWHNGclZsSmhQbHBwYTdvQ0NEeHcyQjh5R0IwZXdNVnY0NWF2ajVOT2QwSExVV19PUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">werewolf syndrome</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
+
+Source: [IFLScience](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQekI4TjFpWWxTSk1HXzl0ZlJHUjJjMXhyckhzbzFWQjloWXF0RWFzeHFNY19acFBTbE8xLVlEQ2VQS010bE9LWkZ4T0tDa19uMXYyRkJ4eWd0VDROSzJpSEwxcjNnbXZXYUV1VVVnYk1Za1ZsWWk4MldZMHBTSy1WUi1DSnhYSERMNFl6LTJvbWRnVkxaOWZEaWdmR2E2UkR1b25pUjZFRjFqMGdMb2VheTlwQ2ZTMUxuM3VGT3o2VDRDWHNGclZsSmhQbHBwYTdvQ0NEeHcyQjh5R0IwZXdNVnY0NWF2ajVOT2QwSExVV19PUQ?oc=5)
+
+---
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atropine. 2 predicted indications."
 permalink: /news/atropine/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-01
 ---
 
 # Atropine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Atropine?">
-<strong>Atropine</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Atropine</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Atropine with the latest hea
 <p><a href="{{ '/drugs/atropine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
 
@@ -73,16 +73,6 @@ Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi0gFBVV95c
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [eachnight](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUkNZWUtEdWVTR08zWlRwRE9Kc2dnbW4wNzYzekhpT0Q0Vmx6NDZwaGVnMFh1QXpwdzltNUE5NHVpdE1yRFBGaklfeWpFTy1mRkx3emFBNUduMVFHZHlvMFV5d3hXeTNRNV9oOUMwbVNzSXVH?oc=5)
-
----
-
-### [Bedtime Atropine Test Helped Three Patients Avoid Pacemakers in Case Series](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzk0RUZ4ZnkxNmc2RVlkWnk3TWRYUnJEWXE2RDJHaXBvbVg5MFBLTV9ockZ1TE1DOXd2VHBiQllyNXFPdkFFbHlyNnlCX2NveWJieF9wVHI4QURCVy03NnpsZ3NzY1hEUXlqV1BZRE1yekwtd0pQTDdqM1VRNE5NNi02WnFvemJoMVJWMGNCZjlNVi1pd1NKVk9pM2R1RjROSGc?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Atropine</span>
-
-<span class="news-basis">Link: “atropine” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzk0RUZ4ZnkxNmc2RVlkWnk3TWRYUnJEWXE2RDJHaXBvbVg5MFBLTV9ockZ1TE1DOXd2VHBiQllyNXFPdkFFbHlyNnlCX2NveWJieF9wVHI4QURCVy03NnpsZ3NzY1hEUXlqV1BZRE1yekwtd0pQTDdqM1VRNE5NNi02WnFvemJoMVJWMGNCZjlNVi1pd1NKVk9pM2R1RjROSGc?oc=5)
 
 ---
 

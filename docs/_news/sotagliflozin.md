@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotagliflozin. 9 predicted indications."
 permalink: /news/sotagliflozin/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Sotagliflozin News
@@ -70,6 +70,16 @@ Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMigAFBVV95c
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzMwV19qbDJqS0EzX0lFYjRIS2p1bGlScDYxUHpqQ0NQZVludEZ3MGpxMThfdHdVaDdoX2x6RTcwcnJucVVYX1BIclRGR2lMUGxfSjlRVWt4ek5kSWluazhUVF9veXBYTTZJamVQa3ZoSzNZVmNWRUJ4RGFtWXUxN1JtbzY4OUlhNlRzeXlPZkJlbTUtYnRBZXdTNA?oc=5)
+
+---
+
+### [65-year-old man has diabetic seizure at workplace restroom, Overland Park KS - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRE9MS1F3UDAxcURnVTdYeWptNFRrTXlMLTRrN0tYdUFlbFI2dG5RNXV6TF8xV2QyR2tNVU14clY1cVd0azB4SDRYb1paZDdLVkF3dWVqTXVjQzh0SmFqRS12YjN4Z0tfWmlVSTdpVEc4Ym1UVlJDaE05NjNWTVo0V29uTHRScFVOcUN0N3ZhMVFOZndPUjNiOVZGR29lVFhzcEJsUjE1N1JwSk9rekJlZU1ZVWZEZjg3RHpGY25zbjhTWUpya0stZ3NoUUhESzA0WmY2dw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRE9MS1F3UDAxcURnVTdYeWptNFRrTXlMLTRrN0tYdUFlbFI2dG5RNXV6TF8xV2QyR2tNVU14clY1cVd0azB4SDRYb1paZDdLVkF3dWVqTXVjQzh0SmFqRS12YjN4Z0tfWmlVSTdpVEc4Ym1UVlJDaE05NjNWTVo0V29uTHRScFVOcUN0N3ZhMVFOZndPUjNiOVZGR29lVFhzcEJsUjE1N1JwSk9rekJlZU1ZVWZEZjg3RHpGY25zbjhTWUpya0stZ3NoUUhESzA0WmY2dw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95c
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
-
----
-
-### [Plant-based diets with different food processing levels and cardiovascular disease, type 2 diabetes, and death - Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cardiovascular disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
 
 ---
 

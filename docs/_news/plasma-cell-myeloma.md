@@ -3,9 +3,9 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 46 articles, 4 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 47 articles, 4 related drugs."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # myeloma (plasma cell myeloma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>46 news articles</strong> and 4 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>47 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (46)
+## Related News (47)
 
 ### [RNF7 Linked to Myeloma Growth and Bortezomib Resistance](https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3JEUGI0MjVqNDFrVHdRendHSS01WG5TWEYtZXJuX0NUQ0UyX0M4Mll4N2pMQXlmRFB4TnhMX3NiQ3h5eGhabTdXV1RhNmJKWGwtWjJZTEQ5LWpLZjVXdkl4UFdqb1AydFpqMG16MG5LSUZYV2xpOFJVZkVDanBmUnlWVzE5MWs?oc=5)
 
@@ -103,6 +103,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE9lVGVyYmJ
 2026-12-27
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 26th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaU14UUF1OS04NWJKeXZtb2hKR21WMnlPVFdYZDhoQTFGQVdlTnZSTzBiYkdYc0hOTnpQaWZBaXhDbm1hemlfWkUzWHpFeElUdHZocDVvbTJNYXJwTEVtck44aTlzTUNKeDVsS2NB?oc=5)
+
+2026-12-26
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaU14UUF1OS04NWJKeXZtb2hKR21WMnlPVFdYZDhoQTFGQVdlTnZSTzBiYkdYc0hOTnpQaWZBaXhDbm1hemlfWkUzWHpFeElUdHZocDVvbTJNYXJwTEVtck44aTlzTUNKeDVsS2NB?oc=5)
 
 ---
 

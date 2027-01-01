@@ -351,6 +351,16 @@ Source: [Irish Mirror](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0ZX
 
 ---
 
+### [New heart disease guidelines change how doctors calculate risk — and how you can lower it - Yahoo News Singapore](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDN4UG9WUFJSN3J4a2JoNDkzZTdfTFBiNk5EaFJnWUYtcFZPN3llY3AtME1YNndWUUYtbktKMzlGc2loVXlnZ0NDRktMLUo2bEhKQnA3SENqbkttMUQxWGJ2Y0R1b1FFMjdJT3ZZQkExRGhlejBJOFRFdUR3dGlSNFFyUjZFV1E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDN4UG9WUFJSN3J4a2JoNDkzZTdfTFBiNk5EaFJnWUYtcFZPN3llY3AtME1YNndWUUYtbktKMzlGc2loVXlnZ0NDRktMLUo2bEhKQnA3SENqbkttMUQxWGJ2Y0R1b1FFMjdJT3ZZQkExRGhlejBJOFRFdUR3dGlSNFFyUjZFV1E?oc=5)
+
+---
+
 ### [New heart disease guidelines change how doctors calculate risk — and how you can lower it](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGVPNXd6OHN2WFY4bGk3YWxMcU16X2EtbGt2QVlVVEJKbUlnVzczc3VWV0JHcmtNdTJqZ1B3QWxPdGc1Q3RmaHNxem5uZ2pqUnBTY2RFUHJkS2s5QVd2a3ozUWc2X1l5Ymlqb3hXSVlTY25Jak8yeExrTTdRVmFtOHhFVQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">heart disease</span>
@@ -528,16 +538,6 @@ Source: [StudyFinds](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqOHR3aX
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMingFBVV95cUxQUl96YV91MUYxRWM1bmVUOC1zRnJaQ1JZa2RJZ1Z2NlhqVDQ1QUp1SzFnOVZKUVczM2Y3UEQyYkhyV2pvbXB1ZUpGWnY4akQ1UG5yMUZMQjgzaHVXZFdBcU5BSTlaaFNRa0R6a01pQkxWenNCQWQ5RENBQ2FQMmNIbzViNFJoejdpSkY2Mnd5U3NQQ2ZuOGtRX28xMmNmUQ?oc=5)
-
----
-
-### [This Overlooked Fitness Metric May Predict Your Heart Disease Risk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
 
 ---
 

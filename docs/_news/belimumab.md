@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Belimumab. 6 predicted indications."
 permalink: /news/belimumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Belimumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Belimumab?">
-<strong>Belimumab</strong> currently has <strong>27 news articles</strong>, with 6 predicted indications.
+<strong>Belimumab</strong> currently has <strong>28 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Belimumab with the latest he
 <p><a href="{{ '/drugs/belimumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Autolus CARLYSLE data show significant lupus score improvements](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzhwWDV2VGtUOUNZd3JIYV82cHdyTmlsZFJTaXY5cTdZYkc4T3gtZmJYajA5aGxMOC1KWGtrM0lrLUFrcHl4a3UxVzBLS0xMY3pRZWFyVEFuRHVIcmNXS3NsVmFYbHVzVlRReXpLemp2bFZTQVc3Nk9pQVhNZHk4dTJHTkg0THpJNFRNN2JwMEZfYVZBMl9fMDRPSUg1WVR6MU9zSHpHc29lRUZfT0t1TGlhZlpSQlR0a3NfWQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">lupus</span>
+
+<span class="news-basis">Link: “lupus” → original (approved) indication</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzhwWDV2VGtUOUNZd3JIYV82cHdyTmlsZFJTaXY5cTdZYkc4T3gtZmJYajA5aGxMOC1KWGtrM0lrLUFrcHl4a3UxVzBLS0xMY3pRZWFyVEFuRHVIcmNXS3NsVmFYbHVzVlRReXpLemp2bFZTQVc3Nk9pQVhNZHk4dTJHTkg0THpJNFRNN2JwMEZfYVZBMl9fMDRPSUg1WVR6MU9zSHpHc29lRUZfT0t1TGlhZlpSQlR0a3NfWQ?oc=5)
+
+---
 
 ### [The CAR-T cell revolution: Remodeling immunity to conquer autoimmune disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtbUJIZXNsQkdrTGpaQjVYenZWOTJHM19lNUlVRHFYaGxRU1dLMWpIUHRfeldraUQ5dzc2bnU1R21CcS1leGl4WTM2US03aHBlYm9HcFZkaGdaRXFO?oc=5)
 

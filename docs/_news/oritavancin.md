@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oritavancin. 3 predicted indications."
 permalink: /news/oritavancin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Oritavancin News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Oritavancin with the latest 
 </div>
 
 ## Related News (8)
+
+### [4 cases of walking pneumonia detected in Philippines: DOH](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3A4MkFXM29OWmlKQ3pjUC0zcEFIR2VFNmFqUHNETHlkMzB3UHBmcXlXQVNIbjYxM3R1Nk1LNTNOMmZPbWwxSmdRUzRXaG9POG5oWlhMWEdFMUxnTllUbXRSQWtjVDhoaDVfTkZ6WkxnbnMwRzdva1RmeDRhLU53LTJvREpWZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">walking pneumonia</span>
+
+<span class="news-basis">Link: “walking pneumonia” → predicted indication “Mycoplasma pneumoniae pneumonia” (L5)</span>
+
+Source: [ABS-CBN](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3A4MkFXM29OWmlKQ3pjUC0zcEFIR2VFNmFqUHNETHlkMzB3UHBmcXlXQVNIbjYxM3R1Nk1LNTNOMmZPbWwxSmdRUzRXaG9POG5oWlhMWEdFMUxnTllUbXRSQWtjVDhoaDVfTkZ6WkxnbnMwRzdva1RmeDRhLU53LTJvREpWZw?oc=5)
+
+---
 
 ### [Over 19.25 Lakh Cattle Vaccinated Against Lumpy Skin Disease in Jammu Kashmir: Centre - Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
 
@@ -104,16 +114,6 @@ Source: [Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNWRWVFlvR
 <span class="news-basis">Link: “skin disease” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUg1YzRjTkV2bmdWUVBZLVNTV0xTelF0R0RVOGI5V3JxUVRhaDRMQ2xlNlRoWWJienFENHJoWVlYcjl5Qk0wajFEZVFob0U0WGpXSG5ndUNJbGt6QUxZWjROcUl5ZTVXdGlfV0NaV0lQN0d3QXJTNzFpY2Y1dFZ4YjNIY0thZnl4R2c4eVVGLTA3cFhmLUM5WTdB?oc=5)
-
----
-
-### [Fujian Study Finds Lower Severe Pediatric Mycoplasma Pneumonia Risk in 2023](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">mycoplasma pneumonia</span>
-
-<span class="news-basis">Link: “mycoplasma pneumonia” → predicted indication “Mycoplasma pneumoniae pneumonia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
 
 ---
 

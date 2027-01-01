@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [The 'mono' virus — a key trigger for MS — may push immune cells into overdrive - Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
+
+2026-12-31 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “mono” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
+
+---
 
 ### [Elastography Tracks Liver and Lymph Node Changes in Children With EBV Mononucleosis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ25DZjJBVjRNT0NuZ2VJdjc1cFZwalpqY1FXeERGemNxY0hDbVhtTmVueWJnd0ZxWWREdXA2ZTc1X3dZRE05TUo1LWMwZERqVldZR0p1ZnlQcGhPMXg2bVUyMjNLbnJXc2Uxb21XTGc3ZlV5eHFuWTRQUXpNYTRHNmlaR2t1bWNxMm1XM1UxUl9iRGlVcTBON3VSdXZVeldQdFRreFAyanhKNENW?oc=5)
 

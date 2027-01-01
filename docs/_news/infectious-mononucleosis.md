@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mononucleosis (infectious mononucleosis) News"
+title: "mono (infectious mononucleosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mononucleosis (infectious mononucleosis). 16 articles, 1 related drugs."
+description: "Health news about mono (infectious mononucleosis). 17 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
 last_modified_at: 2027-01-01
 ---
 
-# mononucleosis (infectious mononucleosis) News
+# mono (infectious mononucleosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mononucleosis (infectious mononucleosis)?">
-<strong>mononucleosis (infectious mononucleosis)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
+<strong>mono (infectious mononucleosis)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mononucleosis” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “mono” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mononucleosis” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [The 'mono' virus — a key trigger for MS — may push immune cells into overdrive - Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
+
+2026-12-31
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
+
+---
 
 ### [Elastography Tracks Liver and Lymph Node Changes in Children With EBV Mononucleosis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ25DZjJBVjRNT0NuZ2VJdjc1cFZwalpqY1FXeERGemNxY0hDbVhtTmVueWJnd0ZxWWREdXA2ZTc1X3dZRE05TUo1LWMwZERqVldZR0p1ZnlQcGhPMXg2bVUyMjNLbnJXc2Uxb21XTGc3ZlV5eHFuWTRQUXpNYTRHNmlaR2t1bWNxMm1XM1UxUl9iRGlVcTBON3VSdXZVeldQdFRreFAyanhKNENW?oc=5)
 

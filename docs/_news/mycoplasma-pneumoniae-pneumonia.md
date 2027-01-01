@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mycoplasma pneumonia (mycoplasma pneumoniae pneumonia) News"
+title: "walking pneumonia (mycoplasma pneumoniae pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mycoplasma pneumonia (mycoplasma pneumoniae pneumonia). 1 articles, 2 related drugs."
+description: "Health news about walking pneumonia (mycoplasma pneumoniae pneumonia). 1 articles, 2 related drugs."
 permalink: /news/mycoplasma-pneumoniae-pneumonia/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-01
 ---
 
-# mycoplasma pneumonia (mycoplasma pneumoniae pneumonia) News
+# walking pneumonia (mycoplasma pneumoniae pneumonia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mycoplasma pneumonia (mycoplasma pneumoniae pneumonia)?">
-<strong>mycoplasma pneumonia (mycoplasma pneumoniae pneumonia)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about walking pneumonia (mycoplasma pneumoniae pneumonia)?">
+<strong>walking pneumonia (mycoplasma pneumoniae pneumonia)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mycoplasma pneumonia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “walking pneumonia” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,11 @@ This page brings together the latest health news about “mycoplasma pneumonia�
 
 ## Related News (1)
 
-### [Fujian Study Finds Lower Severe Pediatric Mycoplasma Pneumonia Risk in 2023](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
+### [4 cases of walking pneumonia detected in Philippines: DOH](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3A4MkFXM29OWmlKQ3pjUC0zcEFIR2VFNmFqUHNETHlkMzB3UHBmcXlXQVNIbjYxM3R1Nk1LNTNOMmZPbWwxSmdRUzRXaG9POG5oWlhMWEdFMUxnTllUbXRSQWtjVDhoaDVfTkZ6WkxnbnMwRzdva1RmeDRhLU53LTJvREpWZw?oc=5)
 
-2026-12-02
+2026-12-31
 
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWpFSDdzeFlBRzZoa3JlVV9BaXRoaXRpSWM2bGxCSGVMM21aa2Q5Z3NiTzhpOEpvc05GVnNINzF2cEFCdU5FaGdRV0pxYm53UWJSYy1keHlkSEtXOVFMcVd4Q25wcVB6Z2hVUExvZ0R2a3UzY2ZYcWxKRS1GZklDdXAyNFA2aktqTTQ4dEpPM05YZldUc3ZLeVNoODVMNEROR2c?oc=5)
+Source: [ABS-CBN](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3A4MkFXM29OWmlKQ3pjUC0zcEFIR2VFNmFqUHNETHlkMzB3UHBmcXlXQVNIbjYxM3R1Nk1LNTNOMmZPbWwxSmdRUzRXaG9POG5oWlhMWEdFMUxnTllUbXRSQWtjVDhoaDVfTkZ6WkxnbnMwRzdva1RmeDRhLU53LTJvREpWZw?oc=5)
 
 ---
 

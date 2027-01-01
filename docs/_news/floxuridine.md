@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Floxuridine. 10 predicted indications."
 permalink: /news/floxuridine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Floxuridine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Floxuridine?">
-<strong>Floxuridine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Floxuridine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Floxuridine with the latest 
 <p><a href="{{ '/drugs/floxuridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
@@ -341,16 +341,6 @@ Source: [National Health Executive](https://news.google.com/rss/articles/CBMiwAF
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [Vox](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
-
----
-
-### [Beware skin cancer screening apps, doctors warn — can have ‘life-threatening consequences’ - New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnA0N3BEekFId3pRMjQ2R0ZXeUNzVEh1MzZjODkycXlXN2RPQm1ET0IxLTRZOXprTnZOTlpOOThoNkNDWnozQ1dIR3JmWERsZDR0UWVhYm9FRUVITEszUkVqcVZmeEdVSkZrS3NEWXUzSHlSSnp0clNUclBKbTEwQk1paGxGU25DR281OUp5TG1CTUozTDk0LWpTN0lDM2hvcGVR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnA0N3BEekFId3pRMjQ2R0ZXeUNzVEh1MzZjODkycXlXN2RPQm1ET0IxLTRZOXprTnZOTlpOOThoNkNDWnozQ1dIR3JmWERsZDR0UWVhYm9FRUVITEszUkVqcVZmeEdVSkZrS3NEWXUzSHlSSnp0clNUclBKbTEwQk1paGxGU25DR281OUp5TG1CTUozTDk0LWpTN0lDM2hvcGVR?oc=5)
 
 ---
 

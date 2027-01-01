@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (11)
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -151,56 +151,6 @@ Source: [Insight News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGdT
 <span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
 
 Source: [Outlook India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxORHlYdlBkMTVZRlZ5bW5VRHFrX0ZxNmIySVV5ZjJqazV0MU41bUZtdG1uWHZWcWRMU0NTNGpPUXZnUFRfYnNSa3FYMGNjUlRQTENKU0c1cHdESHB4S090QlRyM1hnclJDdEkzLXZkMlUwTUhUNW04OHZWdGJETXRIQkhnTENXTFFncS1EY0ZScnpuVVR6a3ljVjJGbkF0WnhFbVZWUTdveWFsbWpiUUViTlFZcnpDUUVETTAwOHlid0w2S043ZWRtenN3eHJqVFNpRFpOei1KZXFRUQ?oc=5)
-
----
-
-### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
-
----
-
-### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire UK](https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDVYNklMTktub01ickVhSHlET1VxVTFTNDhUNFd1TldLVU1UWEFMdTJKNFBYMVdBMDNhNjk1ZVJaLW1QVldyLU5hYUFhcnd4R3pucGlmV3RWRDhTMkFPVEljdU5Yam12dDRDV2pPczUyOHN0LTBldWk3ZzdJQmQyWldsYV9zSGxrbnp3bGs5VENrU19KMkJEQ3E0R29zWVNUODJjT2QtNlRBSF9iM3pBc3p2amhreWI3TFRGX2VlNFJKZ2gtczVORHBKUUhTM3B4aE9JMTltQkhMSmlIZGluWXF3ZzE4R0R1TkRXRTk5ZFc1eXJoZW9vZGVXUDBfRFh5ZjUzeTk3MzVydVRlanlvbXdPaXJGaEkwdXJKaGdESGZfdw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
-
-Source: [PR Newswire UK](https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDVYNklMTktub01ickVhSHlET1VxVTFTNDhUNFd1TldLVU1UWEFMdTJKNFBYMVdBMDNhNjk1ZVJaLW1QVldyLU5hYUFhcnd4R3pucGlmV3RWRDhTMkFPVEljdU5Yam12dDRDV2pPczUyOHN0LTBldWk3ZzdJQmQyWldsYV9zSGxrbnp3bGs5VENrU19KMkJEQ3E0R29zWVNUODJjT2QtNlRBSF9iM3pBc3p2amhreWI3TFRGX2VlNFJKZ2gtczVORHBKUUhTM3B4aE9JMTltQkhMSmlIZGluWXF3ZzE4R0R1TkRXRTk5ZFc1eXJoZW9vZGVXUDBfRFh5ZjUzeTk3MzVydVRlanlvbXdPaXJGaEkwdXJKaGdESGZfdw?oc=5)
-
----
-
-### [Choroidal Neovascularization Market: Progress in Eye Disease](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGQyeGxzdWV0ZHk3ZGZVUjVudEdUcjl5UmRfQ2UxcHB2SEtGLWJ3VUh1M1E3ckV1X2t6ZGxJRWhWYlg2SFVUM09Hd3BPRkVnQWpLM1ZzbHdZYWk3X3JZS3doZjBtNkxJeXBqTGF0TkFjU3BMRUh0LUlzckNTamJYSi1POE0wWUFvVUVld1RmclhqREp1d1hEVFQ3bw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGQyeGxzdWV0ZHk3ZGZVUjVudEdUcjl5UmRfQ2UxcHB2SEtGLWJ3VUh1M1E3ckV1X2t6ZGxJRWhWYlg2SFVUM09Hd3BPRkVnQWpLM1ZzbHdZYWk3X3JZS3doZjBtNkxJeXBqTGF0TkFjU3BMRUh0LUlzckNTamJYSi1POE0wWUFvVUVld1RmclhqREp1d1hEVFQ3bw?oc=5)
-
----
-
-### [MeiraGTx files EU marketing application for eye disease gene therapy By Investing.com - Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2tvdWs3STU0NE5aTjRYcTNkMWNjblNLRXRCa3ZmR2RIaEx3MVlUYWhJbWZnZXNyRWNQRk1DZ1pZMFVIUmQwaGlyUTBJQUQxS2FreW5zT1NYR3JLbnY4SlViSV9WbXFfeDdaWlcwTEgzM0ZrYVAyNnlPSWlqaG1xci1ncWJUUVJwa0xGRnpuSVdUVFJRREVyZVExTlZMbU9VMUpuZjJubUpxZWpjSFZCcjNtTmN0VjlPSm9ZM0dxVjhrYS1US3NuUw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
-
-Source: [Investing.com India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2tvdWs3STU0NE5aTjRYcTNkMWNjblNLRXRCa3ZmR2RIaEx3MVlUYWhJbWZnZXNyRWNQRk1DZ1pZMFVIUmQwaGlyUTBJQUQxS2FreW5zT1NYR3JLbnY4SlViSV9WbXFfeDdaWlcwTEgzM0ZrYVAyNnlPSWlqaG1xci1ncWJUUVJwa0xGRnpuSVdUVFJRREVyZVExTlZMbU9VMUpuZjJubUpxZWpjSFZCcjNtTmN0VjlPSm9ZM0dxVjhrYS1US3NuUw?oc=5)
-
----
-
-### [MeiraGTx stock rises after EU marketing application for eye disease therapy](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDJSRTZvSHBpa1ZlZzJlYldRMGEtR1lOMG96a0xfak5VVHFMX1hiajIxNkFtUzdISjRZZ3duYWVoanRndHZGVDdORDRlRHVJRFU0WEh0eWpBeG13OW01WXpXUERIV2NVbGU4MjQ0TlBYNXRvekFtblJLWGpsV2Y4THhram5BdGYtNW5oVXpFUW13N2FCbW5qOFVSaGNZNy10VUtmUFgwWTJFZngwUTM4cUtUY3R4OVJKVzRYaGhHQlh3VmNpR09BQVZOS0U?oc=5)
-
-2026-12-02 <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDJSRTZvSHBpa1ZlZzJlYldRMGEtR1lOMG96a0xfak5VVHFMX1hiajIxNkFtUzdISjRZZ3duYWVoanRndHZGVDdORDRlRHVJRFU0WEh0eWpBeG13OW01WXpXUERIV2NVbGU4MjQ0TlBYNXRvekFtblJLWGpsV2Y4THhram5BdGYtNW5oVXpFUW13N2FCbW5qOFVSaGNZNy10VUtmUFgwWTJFZngwUTM4cUtUY3R4OVJKVzRYaGhHQlh3VmNpR09BQVZOS0U?oc=5) · [Investing.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmdMWTlkbUlmQU1kRVAzZ1pfV056emt5TTJENWdEb09BQjZacXpLalpiQ0E4cU43V3dEUThVQkFQZ0g3a2hUelFXWW5CbGhKcm9wd0EzXzkwSFhCUXdraGRqZWNUbGJZMndlYmIxaDkwN3ZmVFlGQlhDTHBnd0JNR3ZwNFl3QnZmRWJCT2JKMnBScWdUcmsyWXNzLW91cjNSZFBfMjY4RGl1REo4VEQxcmtoRnc2SmJOaXdGNEZLSG9PSzQ?oc=5)
 
 ---
 

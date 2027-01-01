@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 49 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 48 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (49)
+## Related News (48)
 
 ### [Three Days of The Year Stand Out For Heart-Related Deaths in The US, Experts Warn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkVyaTlibVFmSmtTSXFBTTE0bXU2bEI1N0t1VXM2ZDJTV2dxSmVENzdMWG1RdXlpalN2VG5XUHU1LWQ2YU1HQVF2a0hmakRhUGhQMkNuRHhEM3F0U0VoSlpUalRUb0pIVGppSDdGem1MME5LVUtmZ1JmM0RuZExMTjJnMVZpTDhKUUQwbWVuS0NSZXBaOWhtdWxScU1xNTZ3VEhpMzQ2Nzl3TUd6Qmc?oc=5)
 
@@ -413,14 +413,6 @@ Source: [SelectScience](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTN
 2026-12-03
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
-
----
-
-### [Cardio Diagnostics Awarded Japan Patent, Advancing Global Expansion of AI-Driven Heart Attack Risk Test - Business Wire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUWxpY00xNW5xZ1o5bnhTTEdKZ05kVHpzdmFFLVllQzVXNVVteC1HdXBhMmNLMHJHUHZ4WTB5UGRodWFNVjJleEZVak9UOTJ5R0EzMmFxNFFuTDBUSm9lY2M3QWN4bkY5S19rSllMZWx3QS14d21PRFZQLTkxOVJ2SVZwUVh5SFo4N0dPdTNRdzRuUXVyMkl0MGdnMEZvZU8zcldZTFBIVmpYQi01NnFPNGNCSVpoQXJ4M0MwX2Y5WGc2VGt5UnFXUGM2SE5acnFCdkRQN3ZlcVNiZHhLUjZWRC1LLUp3djFhSGoyZFVyTWo?oc=5)
-
-2026-12-02
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUWxpY00xNW5xZ1o5bnhTTEdKZ05kVHpzdmFFLVllQzVXNVVteC1HdXBhMmNLMHJHUHZ4WTB5UGRodWFNVjJleEZVak9UOTJ5R0EzMmFxNFFuTDBUSm9lY2M3QWN4bkY5S19rSllMZWx3QS14d21PRFZQLTkxOVJ2SVZwUVh5SFo4N0dPdTNRdzRuUXVyMkl0MGdnMEZvZU8zcldZTFBIVmpYQi01NnFPNGNCSVpoQXJ4M0MwX2Y5WGc2VGt5UnFXUGM2SE5acnFCdkRQN3ZlcVNiZHhLUjZWRC1LLUp3djFhSGoyZFVyTWo?oc=5)
 
 ---
 

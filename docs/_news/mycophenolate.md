@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Mycophenolate?">
-<strong>Mycophenolate</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
+<strong>Mycophenolate</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Mycophenolate with the lates
 <p><a href="{{ '/drugs/mycophenolate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (34)
+
+### [The 'mono' virus — a key trigger for MS — may push immune cells into overdrive - Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
+
+2026-12-31 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">mono</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
+
+Source: [Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
+
+---
 
 ### [Yale Researchers Link Epstein-Barr Virus to Root Cause of Multiple Sclerosis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3VFaVhWTkRqOHhNLWxPQUN6SU1jRlVXRU50dGx3NDNCZWZiTjZHVzVxZTcxNmxaUXRzZGRxZTB3bnpkalNKTHNEeDV3S1BSS1N3R1VPQ3RfcW9VVmlPbUE3MFJKaUowWXdNSWxFVl9ULTYxWTRfdXpfeE12VFNDQm1KVklZQzRjZzNkNGZlWjduR29qaGtadkROcWgydjlHcFp0WW96bTkxVnAzRHg5bVc3MHlYN0s20gG-AUFVX3lxTE1UVVczdmxJZzZlemFZbjViQUF1cFY0dG9Fd0hVWGxVNXl1cFNTZ3hKNjNOcDN0MDF2UGpIdUlubnVlakR5NFFqRW05WjQ0dDRsaVQzdGxjamxsU1NxSjRlU1BOcTBzQnRORlNpaWNsVXdkODkyNDA1b21qd0RlZVBSbWtNMFNOVnhaa0pucmNnMHN5RWZFUFhxUEJVYTVpN0htSHFlZ01RU1p5X0pKamlXWVJtS2pORlJwLXpfOUE?oc=5)
 
@@ -371,36 +381,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qRVA1R
 <span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
-
----
-
-### [Long-term data back safety of experimental nasal spray for MS - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0hhU0dfbEdJVFN4aFVvNUVZOF9kdnhHSjZuc1pGc3lUUFJGNUEwZDBuc1JXS3l0LTYyRUZ2SUdrX1BRZ2doU01RZ0E4Tm1zV1lkRExybm92c0c3MVNtQXdqSS14cWM5UVRMV05hSk1SQ0kzQ0VnOXJ3b3p0R2cwUWYzZk5Lcmo2SzZBamQ1QnN0V0VwLTBONDY1M0ZPOHdwanBqWmlKNUJEbC1od3JMVjdTTjVHbFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0hhU0dfbEdJVFN4aFVvNUVZOF9kdnhHSjZuc1pGc3lUUFJGNUEwZDBuc1JXS3l0LTYyRUZ2SUdrX1BRZ2doU01RZ0E4Tm1zV1lkRExybm92c0c3MVNtQXdqSS14cWM5UVRMV05hSk1SQ0kzQ0VnOXJ3b3p0R2cwUWYzZk5Lcmo2SzZBamQ1QnN0V0VwLTBONDY1M0ZPOHdwanBqWmlKNUJEbC1od3JMVjdTTjVHbFE?oc=5)
-
----
-
-### [Canada approves under-the-skin injection for some MS types - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlN4Tk1hNG56OGtJZnRHSzMzNkRsVVdyeWFJSTlpWnZjWHZKN2xiT3BRcGlVc0xzdE1pRUpmUTF3dm9MZHVJQ1ZBajlUOUJRaWhiZW50YzNJb3R1dXFucnBkbUs4dEpTUjJDcTBLQkROTVRieUY0RTY0TmlOM1JDWURMZ05nUkpMNUtlMTlhVEJKWksyb25FR19LYm5OaFFiN3RIemJRR3laNkU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
-
-Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlN4Tk1hNG56OGtJZnRHSzMzNkRsVVdyeWFJSTlpWnZjWHZKN2xiT3BRcGlVc0xzdE1pRUpmUTF3dm9MZHVJQ1ZBajlUOUJRaWhiZW50YzNJb3R1dXFucnBkbUs4dEpTUjJDcTBLQkROTVRieUY0RTY0TmlOM1JDWURMZ05nUkpMNUtlMTlhVEJKWksyb25FR19LYm5OaFFiN3RIemJRR3laNkU?oc=5)
-
----
-
-### [Updates in Relapsing Multiple Sclerosis From MS Toronto 2026](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTRmei1ZX1U3cDFpRDgwTVZRa2h4a3gyU01OM3llVWVsQ3VzdWZMdGVBNkgzV3NIM3hsZDgwaF9aM0dWdlRhQmZFVXZGVmRsZkkxTnFJNjZ4NVY3UDNQd0NBaEdGLXluM3hiQThhV0MyU0VOaVUxSmpxb2JReTZhRkFPU1UybWVuaEdGVDQwR25odW9HUzVvUDFtaTgtSnM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “multiple sclerosis” → predicted indication “multiple sclerosis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTRmei1ZX1U3cDFpRDgwTVZRa2h4a3gyU01OM3llVWVsQ3VzdWZMdGVBNkgzV3NIM3hsZDgwaF9aM0dWdlRhQmZFVXZGVmRsZkkxTnFJNjZ4NVY3UDNQd0NBaEdGLXluM3hiQThhV0MyU0VOaVUxSmpxb2JReTZhRkFPU1UybWVuaEdGVDQwR25odW9HUzVvUDFtaTgtSnM?oc=5)
 
 ---
 

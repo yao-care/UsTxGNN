@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Bezlotoxumab?">
-<strong>Bezlotoxumab</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Bezlotoxumab</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Bezlotoxumab with the latest
 <p><a href="{{ '/drugs/bezlotoxumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (3)
 
 ### [Open Surgical Approach for Nutcracker Syndrome and Pelvic Congestion Syndrome in a Patient With Allergy to Iodinated Contrast Medium](https://news.google.com/rss/articles/CBMigAJBVV95cUxQM3pSWm12VzhmVzd6VHZUWlZzX0txUWoySGlPa1REdHJfMG5zM1FjNXJMLXVTSGRPNGxxdldpNjRKMUhWZW5Vd1gtNkNwRTFWTjBhb3k5VkNVM2Zua05BeUNLTTFJSXE4RGE0M2JpVzJqUHNGZ0N3Q3NQZnVUTk5sbHJadzdVNGlNT2o0eHRGQTNGeVhzQlFLTjEwUktZd2hESVpFSzdUVnZtMEdqbFh1cG1lcWp2a0o3bUgxaDRuX3hQeTJQUkRFa3hIX0xtU0dIQ0F2S3V0VU1wMVZMcEhjUkRrNEFGWmtpLUZXNkZDT3hxRGlaa1g2MGI3eXZKenM4?oc=5)
 
@@ -71,26 +71,6 @@ Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizgFBVV95cU
 <span class="news-basis">Link: “median arcuate ligament syndrome” → predicted indication “celiac trunk compression syndrome” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHJKWGFGbFBfSEZqdEJKb1lzc1otVHMtWVdkQ1JMNXdEcklNZzFOSXFmakhteUU0LWV2NmdoeVB0c2J3RExFYjczQ3BLbHJGQ3BGa1lyOVhzcFNMR1ZNc1pxT3Q1MUsyX18wV3RleGRFT0JfbGJuRWdSamQyakhuVnR3bi1NYWVnZTVWZzNLVmFEWUFuOUE4el8xV1VZT2VNZ2xCSkJ2N3VDSFBlVWxJZjFoR0dnR0UySDFxdjJuRWNqN2cxd2s1Vkl2bw?oc=5)
-
----
-
-### [The Ectopic Pregnancy Market is projected to expand at a 5.5% CAGR, reaching a value of $11.31 billion by 2030. - EIN Presswire](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWktRQVpaQTJ3NmNHa3FJWkFVS21WTmxKMHAyZEVvMVVjclh4MmFFbXhQU25QdlpxeTR4dFRibmxwOGYtakNIa1ZpLVBWSjJYUXJNSVJwVUlTWl9IQkZkWlBwTWRNVTBWa216Z2dIcldVbG9MbG5sS1NKdFUyR1g2aFZ4bVhSMkVOVmN6ZXJKSVl5WHdYSm5kdkhrNDlXUjRqTjBSU1lyR1V4UWZVM3IyM2FTTm80QjFpTHdYLVdST2FGd2xxOU1JcTVuaUtNYVJjaV9LZkIyeWMyS3NNVTVwMzdiN2J2bGVFdlE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ectopic pregnancy</span>
-
-<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWktRQVpaQTJ3NmNHa3FJWkFVS21WTmxKMHAyZEVvMVVjclh4MmFFbXhQU25QdlpxeTR4dFRibmxwOGYtakNIa1ZpLVBWSjJYUXJNSVJwVUlTWl9IQkZkWlBwTWRNVTBWa216Z2dIcldVbG9MbG5sS1NKdFUyR1g2aFZ4bVhSMkVOVmN6ZXJKSVl5WHdYSm5kdkhrNDlXUjRqTjBSU1lyR1V4UWZVM3IyM2FTTm80QjFpTHdYLVdST2FGd2xxOU1JcTVuaUtNYVJjaV9LZkIyeWMyS3NNVTVwMzdiN2J2bGVFdlE?oc=5)
-
----
-
-### [After living with a tumor for 9 years due to fear of surgery, the woman unexpectedly discovered she had an ectopic pregnancy.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE03b2taZjY4U1lRMm55N055QUR5TWlKN3lZRkxKQUxBN2hnYy03c2dDaUNwRW51YXRWbTlLRnhFb3hwZk5yMVBySjZVd3pvM0JqQUI3eFd2OVlkZ3dDbDFlV2VxUnVRMVpWWVp6ZUdIY3EtSTluVXRucWlXSTEyYWM3ejRJWGdnNFV0b1VmRmZXNzdOYm9iNXVpVGdjdEcxMnU3THI?oc=5)
-
-2026-12-02 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">ectopic pregnancy</span>
-
-<span class="news-basis">Link: “ectopic pregnancy” → predicted indication “tubal pregnancy” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmw2ZE03b2taZjY4U1lRMm55N055QUR5TWlKN3lZRkxKQUxBN2hnYy03c2dDaUNwRW51YXRWbTlLRnhFb3hwZk5yMVBySjZVd3pvM0JqQUI3eFd2OVlkZ3dDbDFlV2VxUnVRMVpWWVp6ZUdIY3EtSTluVXRucWlXSTEyYWM3ejRJWGdnNFV0b1VmRmZXNzdOYm9iNXVpVGdjdEcxMnU3THI?oc=5)
 
 ---
 

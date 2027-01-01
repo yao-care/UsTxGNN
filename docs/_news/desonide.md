@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Review Finds AI Improved Adenoma Detection in One Colonoscopy Trial](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdGRVYVJUNEw0Tlh3ZE82cU1YRTBoWUZJY29qWW5vOHRqXzlyNlVEbDNURUpnLXJQNFRXYXZSN1c1N1Vvc1NiMG1PYW9Jc2NHT1V3N21zYUtKelRiSTdOUXM5T0tpNzVfeFE3ajBXUHNlbmhzZTh5ZzYtZzU2RVBxdjZTR0Nlc05aSGZ0cnA5MlhnSnRrT2xr?oc=5)
 
@@ -81,6 +81,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi8AFBVV95cUx
 <span class="news-basis">Link: “adenoma” → predicted indication “neoplastic polyp” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMidEFVX3lxTE05dGJyRFNQcEUtTlQxYUdfXzd0LTBfWVlJTEhjOFlMeUw1c2JWTHBaNjZpcXRTdEtJb2Vhem1JUktsRWg2eG5NTjZBS1VWMUFGbVdTUHJiSWYzNTFESmcyd2xNSjhYaVRwNzZUcExoM2dZdkJy?oc=5)
+
+---
+
+### [Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">skin tag</span>
+
+<span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5)
 
 ---
 

@@ -96,6 +96,14 @@ Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiog
 
 ---
 
+### [Alzheimer’s Blood Test Boosts Diagnostic Accuracy to 93% - Neuroscience News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1prel90R2phTHRUMU1mMzM5UTJZV0k3Zkw5SXc2Xy1fcUNRUjJURWNQSFRhVkJKMlFRSmZFRjNHVFVKWF82eHhJdmFPcXhaQVQtZGhlYU84T0RaaEw5ZXZrVjBBdngzbk9jcnlFVVE2MHVtaVptdW0zVHg2UkdfYXpn?oc=5)
+
+2026-12-28
+
+Source: [Neuroscience News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1prel90R2phTHRUMU1mMzM5UTJZV0k3Zkw5SXc2Xy1fcUNRUjJURWNQSFRhVkJKMlFRSmZFRjNHVFVKWF82eHhJdmFPcXhaQVQtZGhlYU84T0RaaEw5ZXZrVjBBdngzbk9jcnlFVVE2MHVtaVptdW0zVHg2UkdfYXpn?oc=5)
+
+---
+
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
 2026-12-28
@@ -421,14 +429,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RI
 2026-12-20
 
 Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5)
-
----
-
-### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
-
-2026-12-20
-
-Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
 ---
 

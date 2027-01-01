@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valacyclovir. 10 predicted indications."
 permalink: /news/valacyclovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Valacyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Valacyclovir?">
-<strong>Valacyclovir</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Valacyclovir</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Valacyclovir with the latest
 <p><a href="{{ '/drugs/valacyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (15)
+
+### [Guangzhou Xinhongda Trading Service Updates DailyMed Documentation for Gemachlich Zuhause Wart Remover](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0dhQlZtMWI5ZWFaR21PZkZ1WGZjdVUtZEZHdXk2VzAtLTdpT0ZtMWdteS1Db0l3TmV6WjdsdVVnQzFvS25rZG41RnJXbTdqM0ozV1RURlpFTVhIbnVWRkZ1WWI1S2tyVU9KcWRhazQ1blJ2Wlg3aGNRdDJnbGZrOTUyeEg5WDJhUzh2REUxVWRjU3FocmVvUk9hcUJ5UnFuaWRsNi1XdGtDNWlGNVQxSUFFRExjRFFHQUdIQkxuY2xLdzU1UTB2SlZn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0dhQlZtMWI5ZWFaR21PZkZ1WGZjdVUtZEZHdXk2VzAtLTdpT0ZtMWdteS1Db0l3TmV6WjdsdVVnQzFvS25rZG41RnJXbTdqM0ozV1RURlpFTVhIbnVWRkZ1WWI1S2tyVU9KcWRhazQ1blJ2Wlg3aGNRdDJnbGZrOTUyeEg5WDJhUzh2REUxVWRjU3FocmVvUk9hcUJ5UnFuaWRsNi1XdGtDNWlGNVQxSUFFRExjRFFHQUdIQkxuY2xLdzU1UTB2SlZn?oc=5)
+
+---
+
+### [Why It’s Important to Stay Vigilant When Dealing With Potato Wart - Growing Produce](https://news.google.com/rss/articles/CBMitwFBVV95cUxORkRSNTlWWTRKLUhUVTlWYWJmbEkwSE5FdDdyZ3g3YjV3YTNpMVJHcHluZWNLQkZzRllQaFZxWjRMU2pmRTBac3dITndKY1Npdll6N3h5dFJQYXFpYWNMTmdpZUtTTzhJWl91X2xUV1FqcTdnM2Yyc2x1RkFVYm4wYjlMbjcxTjUyYko2TjFGUW53em5YMTg4SFNuNHBlc3lhcGhSakpsUFVKZXFINjJobFhjQ1M0QmM?oc=5)
+
+2026-12-31 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Growing Produce](https://news.google.com/rss/articles/CBMitwFBVV95cUxORkRSNTlWWTRKLUhUVTlWYWJmbEkwSE5FdDdyZ3g3YjV3YTNpMVJHcHluZWNLQkZzRllQaFZxWjRMU2pmRTBac3dITndKY1Npdll6N3h5dFJQYXFpYWNMTmdpZUtTTzhJWl91X2xUV1FqcTdnM2Yyc2x1RkFVYm4wYjlMbjcxTjUyYko2TjFGUW53em5YMTg4SFNuNHBlc3lhcGhSakpsUFVKZXFINjJobFhjQ1M0QmM?oc=5)
+
+---
+
+### [Hubei Minxin Pharmaceutical Updates Documentation for 40% Salicylic Acid Wart Remover Patches](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEtSenctQ2dyTlBiTWNOanhwMGI4WFdXR3kzMU10R0pzbHBkMVhUQzNyaTU0eUFvd2NuejhITmRfVk9oSUFMY0x2eXhyVFdBdHJpZUg4eWM0ODZMaFM2RWtVcHU2b05XaFZoM0VNM1lISi1RLU4tYTFsV1NIZHBXVWY2VVNoNDVRSHlXQ3VnUDRRV00zWEpSWFNQanlIcG11ZmhzMTkwUXh0YUpRTFFKZjY5ZURyTFdlel9BMw?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Salicylic Acid</span> <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEtSenctQ2dyTlBiTWNOanhwMGI4WFdXR3kzMU10R0pzbHBkMVhUQzNyaTU0eUFvd2NuejhITmRfVk9oSUFMY0x2eXhyVFdBdHJpZUg4eWM0ODZMaFM2RWtVcHU2b05XaFZoM0VNM1lISi1RLU4tYTFsV1NIZHBXVWY2VVNoNDVRSHlXQ3VnUDRRV00zWEpSWFNQanlIcG11ZmhzMTkwUXh0YUpRTFFKZjY5ZURyTFdlel9BMw?oc=5)
+
+---
+
+### [Could Beneficial Soil Microorganisms Help Canadian Potato Growers Manage Potato Wart?](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHpqUFY0Tmhtc0E5bUY0UUp1c19GVWJWQTU2MnZPejFOQTdKWm9LMTJQZnN0Q1NEOW9aM180Y3RyUVkyck5MRUp1NWdZbEZ2cXVlRjNrSmRnd2NSbkFQSWp4WDdacGI1eEJsV0hKUTBiUE5Qd0Jxc3FieUxtcEVfZHJwQi1iN0UxX1JGNDFERUtWcW4yRnIzNGV6NFpkdEM3bWxLNlFBZkhEOWZyOHRJazFwRnpXTjYtbzY5Qg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHpqUFY0Tmhtc0E5bUY0UUp1c19GVWJWQTU2MnZPejFOQTdKWm9LMTJQZnN0Q1NEOW9aM180Y3RyUVkyck5MRUp1NWdZbEZ2cXVlRjNrSmRnd2NSbkFQSWp4WDdacGI1eEJsV0hKUTBiUE5Qd0Jxc3FieUxtcEVfZHJwQi1iN0UxX1JGNDFERUtWcW4yRnIzNGV6NFpkdEM3bWxLNlFBZkhEOWZyOHRJazFwRnpXTjYtbzY5Qg?oc=5)
+
+---
+
+### [Against the odds: The warts and all life of an Aussie actor - The New Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXNyTFJDVms1UExlZzFCeEs2WlAtOURQelJZYmR3azUzbjI5QzNGRWdseHNnQk5XRmRtOTBkTzBLdGVBT0xsU0diQk5LRy12YldzaFNiZ3cwZGR2Y1RPZ3JBcFdkLTBPLVBmTUZfaVNxYzQ5SmNSUGVXWlI4WFF0cHpwTmczSGpUbk1SeXBVMF8xQWZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [The New Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXNyTFJDVms1UExlZzFCeEs2WlAtOURQelJZYmR3azUzbjI5QzNGRWdseHNnQk5XRmRtOTBkTzBLdGVBT0xsU0diQk5LRy12YldzaFNiZ3cwZGR2Y1RPZ3JBcFdkLTBPLVBmTUZfaVNxYzQ5SmNSUGVXWlI4WFF0cHpwTmczSGpUbk1SeXBVMF8xQWZY?oc=5)
+
+---
+
+### [College football has its warts, but the playoff gets one thing right - New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5)
+
+---
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">wart</span> <span class="news-indication-tag">aids</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
 

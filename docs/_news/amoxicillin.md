@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amoxicillin. 8 predicted indications."
 permalink: /news/amoxicillin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Amoxicillin News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Amoxicillin with the latest 
 </div>
 
 ## Related News (7)
+
+### [Little girl, 2, dies suddenly just hours after suffering ear infection - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXBmb3hSVkx2dmNnYnR2U0o3c19QYnZYNDRkY2ROZjZCU2Rqb3FMdWV6c0JhZGdjcjlUdGlGSVBRSTlmYVNnZV9zT29TMlNKY01MNTF5VjN0OU9wY1dqNDJ5VzZrQk5WN2Q0blhwcldfd1NCblVYMHFEaG9CcnZlTVREdXpkVFAtamxHdHdEcWtoVnhwcUpJMUtkT002cmttdTR0d0lSS0lMLUU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ear infection</span>
+
+<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXBmb3hSVkx2dmNnYnR2U0o3c19QYnZYNDRkY2ROZjZCU2Rqb3FMdWV6c0JhZGdjcjlUdGlGSVBRSTlmYVNnZV9zT29TMlNKY01MNTF5VjN0OU9wY1dqNDJ5VzZrQk5WN2Q0blhwcldfd1NCblVYMHFEaG9CcnZlTVREdXpkVFAtamxHdHdEcWtoVnhwcUpJMUtkT002cmttdTR0d0lSS0lMLUU?oc=5)
+
+---
 
 ### [MGUS on Your Blood Test: 3 Questions to Ask Your Doctor](https://news.google.com/rss/articles/CBMiQkFVX3lxTE04Z3g5eUM1elFySnNvYkdaS3lrVS1idTY3N2hpMGx3a1dQSE16SzJRdExfbUtuOGRrV2poVEYwTFNVUQ?oc=5)
 
@@ -99,16 +109,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ear infection” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiswNBVV95cUxNd2kzeXJlSXY4UVN3YkRFOEJBdHpGRm9YUGowZTg5dXFIM3g5VEk1RC1qb29vRDdkdHhEN09DYzUwdHk0by1wSGZzRV85amlLb0hVbDFwd1o2aU83NnlZRmtRX1RIRGxmaFFRYkV2WnJZSlE3aVRWNW5lTzNSWlpBemdpT3dlaVZPeERhZXFNeXRWNFVnTlVUMGhUWnZ6LXFvYU9zSlp0VUlUTWxtY3hoS08xRk01WkVGZFN3Q2R3MERyX0ZJOUtHUUtMWndTdjBtX1BnSEI4OTY1ZDZ4ZUJkdWtoeU16NVh1QWpiUFpsZmwtbXVncWtpaUgyWmZnb1pBbFdIZTNULTBPVk9UUU1fTzBiN096V092R2R0THQxSWt0SjJsRjNmWWUxZ2tjVE5wano5MXozTnNHRTdQVHpaOXhWbG5Rd1FYSHJrQWlseFl6bU9JUTZpZmhZd2VTLTZNMlpwVTRRVTZHOGduSmltT0drOWxuT2VyTG91dmpYTnZ2bWNJdFNmU2xaamRLa2czWmdsMHVlcG1BSkxEZHRRMnpMWjZicVZ6c3ppRFRFbnMzMEE?oc=5)
-
----
-
-### [Ear Infection Market Poised for Significant Growth at a 7.1% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbG9UaXBJRFg4RDl4MmRfX05aZmE0R2pTZE1VaERJV0Q0bUI2VHJnRlpDeGVQajhWMTFQM3ZQZ3g4VkVQYUlUM1pwS0p1UkZnMlpwSDRRcUJDQTM0enFlUDVrek4yTFhJdTR2MlJVTkswdVphUW1PRWZ5TlFFNGcxeURMNHlHb0tweHZvb0tsUlZkb295dDl2c294b1E3X3BlaW9FSWdLTllUVkN0UTd0WXN0X3pMQjNkSjgw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ear infection</span>
-
-<span class="news-basis">Link: “ear infection” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbG9UaXBJRFg4RDl4MmRfX05aZmE0R2pTZE1VaERJV0Q0bUI2VHJnRlpDeGVQajhWMTFQM3ZQZ3g4VkVQYUlUM1pwS0p1UkZnMlpwSDRRcUJDQTM0enFlUDVrek4yTFhJdTR2MlJVTkswdVphUW1PRWZ5TlFFNGcxeURMNHlHb0tweHZvb0tsUlZkb295dDl2c294b1E3X3BlaW9FSWdLTllUVkN0UTd0WXN0X3pMQjNkSjgw?oc=5)
 
 ---
 

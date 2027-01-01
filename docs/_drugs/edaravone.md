@@ -90,7 +90,7 @@ Currently no related literature available.
 | ANDA218349 | EDARAVONE | ZYDUS PHARMS | Solution; intravenous | Valid |
 | NDA215446 | RADICAVA ORS | SHIONOGI | Suspension; oral | Valid |
 
-Showing 5 of 10 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 9 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

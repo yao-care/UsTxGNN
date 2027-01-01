@@ -120,7 +120,7 @@ The table shows five of the main ones.
 | ANDA077574 | PACLITAXEL | FRESENIUS KABI USA | Injectable; injection | Valid |
 | ANDA090130 | PACLITAXEL | ACTAVIS TOTOWA | Injectable; injection | Valid |
 
-Showing 5 of 25 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 24 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

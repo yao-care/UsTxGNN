@@ -634,7 +634,7 @@
     "i": "migraine disorder",
     "lt": 32,
     "lv": 24,
-    "r": 3,
+    "r": 4,
     "rs": "“Tizanidine is a centrally acting alpha-2 adrenergic agonist that is ma…” → pointer to the Quick Overview /…",
     "x": 0
    },
@@ -733,7 +733,7 @@
     "i": "migraine disorder",
     "lt": 66,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
    },
@@ -1467,10 +1467,10 @@
     "t": "Miconazole",
     "u": "/drugs/miconazole/",
     "l": "L4",
-    "i": "痤瘡",
+    "i": "acne (disease)",
     "lt": 33,
     "lv": 21,
-    "r": 2,
+    "r": 5,
     "rs": "“Miconazole is marketed in the US in several topical and vaginal forms …” → pointer to the Quick Overview /…",
     "x": 0
    },
@@ -3693,7 +3693,7 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 43,
     "lv": 18,
-    "r": 1,
+    "r": 2,
     "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
     "x": null
    },
@@ -5692,10 +5692,10 @@
     "t": "Modafinil",
     "u": "/drugs/modafinil/",
     "l": "L5",
-    "i": "失眠",
+    "i": "insomnia (disease)",
     "lt": 11,
     "lv": 8,
-    "r": 2,
+    "r": 5,
     "rs": "Removed: \"The list may be partial; 7 valid single-ingredient licences are recorded, all for oral tablets\"",
     "x": 0
    },
@@ -6817,7 +6817,7 @@
     "i": "primary pulmonary lymphoma",
     "lt": 15,
     "lv": 5,
-    "r": 1,
+    "r": 2,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
@@ -8445,7 +8445,7 @@
     "i": "rheumatoid arthritis",
     "lt": 5,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
    },
@@ -8687,7 +8687,7 @@
     "i": "bronchitis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
@@ -9072,7 +9072,7 @@
     "i": "brain stem infarction",
     "lt": 2,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": null
    },

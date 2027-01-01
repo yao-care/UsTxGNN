@@ -104,7 +104,7 @@ Approved indication text was not available.
 | ANDA074712 | LACTULOSE | APOTEX | For solution; oral | Valid |
 | ANDA075911 | LACTULOSE | PHARMOBEDIENT | Solution; oral | Valid |
 
-Showing 5 of 39 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 38 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

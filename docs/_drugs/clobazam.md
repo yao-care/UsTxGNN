@@ -93,7 +93,7 @@ Currently no related clinical trials registered.
 | ANDA209718 | CLOBAZAM | AMNEAL PHARMS CO | Tablet; oral | Valid |
 | ANDA209795 | CLOBAZAM | HETERO LABS LTD III | Tablet; oral | Valid |
 
-Showing 5 of 35 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 34 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

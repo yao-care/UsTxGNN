@@ -85,7 +85,7 @@ The licence records compiled for this report (64 in total; 45 single-ingredient 
 | ANDA205563 | ESOMEPRAZOLE MAGNESIUM | LANNETT CO INC | Capsule, delayed rel pellets; oral | Valid |
 | ANDA205606 | ESOMEPRAZOLE MAGNESIUM | AUROBINDO PHARMA LTD | Capsule, delayed rel pellets; oral | Valid |
 
-Showing 5 of 65 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 64 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

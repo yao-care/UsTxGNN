@@ -112,7 +112,7 @@ The five below are representative.
 | ANDA204380 | DAPSONE | ACTAVIS LLC | Tablet; oral | Valid |
 | ANDA206505 | DAPSONE | NOVITIUM PHARMA | Tablet; oral | Valid |
 
-Showing 5 of 30 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 29 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

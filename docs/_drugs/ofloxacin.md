@@ -114,7 +114,7 @@ The drug has been marketed in the US (current status: see the Quick Overview and
 | ANDA076407 | OFLOXACIN | SENTISS | Solution/drops; ophthalmic | Valid |
 | ANDA076513 | OFLOXACIN | APOTEX INC | Solution/drops; ophthalmic | Valid |
 
-Showing 5 of 35 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 34 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

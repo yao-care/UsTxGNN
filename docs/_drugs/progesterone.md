@@ -104,7 +104,7 @@ Currently no related clinical trials registered.
 | ANDA200900 | PROGESTERONE | BIONPHARMA | Capsule; oral | Valid |
 | ANDA205229 | PROGESTERONE | XIROMED | Capsule; oral | Valid |
 
-Showing 5 of 73 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 72 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

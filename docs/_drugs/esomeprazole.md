@@ -90,7 +90,7 @@ Currently no related clinical trials registered.
 | ANDA203349 | ESOMEPRAZOLE SODIUM | GLAND | Injectable; intravenous | Valid |
 | ANDA205563 | ESOMEPRAZOLE MAGNESIUM | LANNETT CO INC | Capsule, delayed rel pellets; oral | Valid |
 
-Showing 5 of 74 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 73 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

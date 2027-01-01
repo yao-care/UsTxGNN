@@ -89,7 +89,7 @@ The main ones are below; approved indication text was not available for them.
 | ANDA076330 | OCTREOTIDE ACETATE | WEST-WARD PHARMS INT | Injectable; injection | Valid |
 | ANDA077450 | OCTREOTIDE ACETATE | FRESENIUS KABI USA | Injectable; injection | Valid |
 
-Showing 5 of 28 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 27 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

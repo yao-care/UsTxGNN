@@ -83,10 +83,10 @@ Currently no related literature available.
 | ANDA211097 | TERIPARATIDE | APOTEX | Solution; subcutaneous | Valid |
 | ANDA213641 | TERIPARATIDE | AMPHASTAR PHARMS INC | Solution; subcutaneous | Valid |
 | ANDA214412 | TERIPARATIDE | DR REDDYS | Solution; subcutaneous | Valid |
-| ANDA215844 | TERIPARATIDE | ORBICULAR | Solution; subcutaneous | Valid |
 | NDA021318 | FORTEO | LILLY | Solution; subcutaneous | Valid |
+| NDA211939 | BONSITY | ALVOGEN | Solution; subcutaneous | Valid |
 
-Showing 6 of 9 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 6 of 8 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

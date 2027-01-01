@@ -95,7 +95,7 @@ The current status of the US biologics licenses for pegfilgrastim is shown in th
 | BLA761075 | FULPHILA | MYLAN GMBH | Injectable; injection | Valid |
 | BLA761084 | FYLNETRA | KASHIV BIOSCIENCES LLC | Injectable; injection | Valid |
 
-Showing 5 of 10 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 9 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

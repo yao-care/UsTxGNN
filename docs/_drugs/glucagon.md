@@ -101,9 +101,9 @@ This link is indirect. The clinical and literature evidence concerns GLP-1 recep
 | ANDA208086 | GLUCAGON | AMPHASTAR PHARMS INC | Injectable; injection | Valid |
 | ANDA214457 | GLUCAGON | LUPIN | Injectable; injection | Valid |
 | ANDA218813 | GLUCAGON | CIPLA | Injectable; injection | Valid |
-| ANDA218955 | GLUCAGON | NANJING KING FRIEND | Powder; intramuscular, intravenous | Valid |
+| NDA201849 | GLUCAGON | FRESENIUS KABI USA | Powder; intramuscular, intravenous, subcutaneous | Valid |
 
-Showing 5 of 16 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 15 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

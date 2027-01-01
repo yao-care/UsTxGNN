@@ -82,7 +82,7 @@ Currently no related literature available.
 | ANDA090808 | HEPARIN SODIUM | SAGENT PHARMS | Injectable; injection | Valid |
 | ANDA090809 | HEPARIN SODIUM | SAGENT PHARMS | Injectable; injection | Valid |
 
-Showing 5 of 90 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
+Showing 5 of 89 entries (FDA applications first, active before discontinued; NDC listings without an FDA application last).
 
 <!-- licenses:end -->
 

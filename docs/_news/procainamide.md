@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procainamide. 10 predicted indications."
 permalink: /news/procainamide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Procainamide News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Procainamide with the latest
 
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
-2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
 
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 

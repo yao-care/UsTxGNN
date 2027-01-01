@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>30 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Yale Researchers Link Epstein-Barr Virus to Root Cause of Multiple Sclerosis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3VFaVhWTkRqOHhNLWxPQUN6SU1jRlVXRU50dGx3NDNCZWZiTjZHVzVxZTcxNmxaUXRzZGRxZTB3bnpkalNKTHNEeDV3S1BSS1N3R1VPQ3RfcW9VVmlPbUE3MFJKaUowWXdNSWxFVl9ULTYxWTRfdXpfeE12VFNDQm1KVklZQzRjZzNkNGZlWjduR29qaGtadkROcWgydjlHcFp0WW96bTkxVnAzRHg5bVc3MHlYN0s20gG-AUFVX3lxTE1UVVczdmxJZzZlemFZbjViQUF1cFY0dG9Fd0hVWGxVNXl1cFNTZ3hKNjNOcDN0MDF2UGpIdUlubnVlakR5NFFqRW05WjQ0dDRsaVQzdGxjamxsU1NxSjRlU1BOcTBzQnRORlNpaWNsVXdkODkyNDA1b21qd0RlZVBSbWtNMFNOVnhaa0pucmNnMHN5RWZFUFhxUEJVYTVpN0htSHFlZ01RU1p5X0pKamlXWVJtS2pORlJwLXpfOUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [Inkorr](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3VFaVhWTkRqOHhNLWxPQUN6SU1jRlVXRU50dGx3NDNCZWZiTjZHVzVxZTcxNmxaUXRzZGRxZTB3bnpkalNKTHNEeDV3S1BSS1N3R1VPQ3RfcW9VVmlPbUE3MFJKaUowWXdNSWxFVl9ULTYxWTRfdXpfeE12VFNDQm1KVklZQzRjZzNkNGZlWjduR29qaGtadkROcWgydjlHcFp0WW96bTkxVnAzRHg5bVc3MHlYN0s20gG-AUFVX3lxTE1UVVczdmxJZzZlemFZbjViQUF1cFY0dG9Fd0hVWGxVNXl1cFNTZ3hKNjNOcDN0MDF2UGpIdUlubnVlakR5NFFqRW05WjQ0dDRsaVQzdGxjamxsU1NxSjRlU1BOcTBzQnRORlNpaWNsVXdkODkyNDA1b21qd0RlZVBSbWtNMFNOVnhaa0pucmNnMHN5RWZFUFhxUEJVYTVpN0htSHFlZ01RU1p5X0pKamlXWVJtS2pORlJwLXpfOUE?oc=5)
+
+---
 
 ### [Study links MS relapses to immune activation beyond EBV cells - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMivAFBVV95cUxPV3JQanRNQXAxRjgwVFBabjh0VFZSY2c2eFpsSGlUeGZKaU1WWVhGVUV1QzlyV2R6SzBMOGdDRjBBLTg1Sk42ZEs4RzZiWFZ1bkMzd21Od1g5LXlpaWcySFhydlNLQ2dHejd0NUpmdVdYSzB6X3NuNHR6Q1dfendhbEZSS25IbW9MYTh6czRMX3FYam1HX3RCVzdkVkp1am4yX3lmcm1NWExPbUsyU292SzJQUW9lMVctOFE2aA?oc=5)
 

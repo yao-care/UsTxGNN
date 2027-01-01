@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Atenolol News
@@ -39,6 +39,96 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 
 ## Related News (50)
 
+### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+---
+
+### [Three Days of The Year Stand Out For Heart-Related Deaths in The US, Experts Warn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkVyaTlibVFmSmtTSXFBTTE0bXU2bEI1N0t1VXM2ZDJTV2dxSmVENzdMWG1RdXlpalN2VG5XUHU1LWQ2YU1HQVF2a0hmakRhUGhQMkNuRHhEM3F0U0VoSlpUalRUb0pIVGppSDdGem1MME5LVUtmZ1JmM0RuZExMTjJnMVZpTDhKUUQwbWVuS0NSZXBaOWhtdWxScU1xNTZ3VEhpMzQ2Nzl3TUd6Qmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkVyaTlibVFmSmtTSXFBTTE0bXU2bEI1N0t1VXM2ZDJTV2dxSmVENzdMWG1RdXlpalN2VG5XUHU1LWQ2YU1HQVF2a0hmakRhUGhQMkNuRHhEM3F0U0VoSlpUalRUb0pIVGppSDdGem1MME5LVUtmZ1JmM0RuZExMTjJnMVZpTDhKUUQwbWVuS0NSZXBaOWhtdWxScU1xNTZ3VEhpMzQ2Nzl3TUd6Qmc?oc=5)
+
+---
+
+### [Doctor Punam warns never ignore heart attack sign many mistake for indigestion on Hogmanay - Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+---
+
+### [NHS GP shares 'easy to miss' heart attack symptom mistaken for indigestion at New Year - Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+---
+
+### [BBC doctor warns of 'easy to miss' heart attack sign common on December 31 - The Mirror](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTFKbHdZNkgzR2FQNWlBcXEzcnY5aEZoQjk5SkR5aklJYTFiekJsMkViWUhZWUNoVV9kX2o5azV6WW1MbzdFUkNVNG94a3ZHaTVMcjRoY0JfT016eUlzeWxEQnFBZl9IQWo3aEZvQjk3NnhfdE9rU0lHRmbSAYIBQVVfeXFMUF94eFd0UmFEcWl3UGVmZDFCTkZDSHppUFRtUWxyU2pRQkpTM0JPem04eGc5ZkQyakRfTTRZbU14TGtjbzJVRFFYRXc2aDZhR3ZyOTI3bEt1dzZSZTRfaWJRemthcXZJemxsWkdqeklFbGdLYnZMaTdaTWNoa1NWT2ZuUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTFKbHdZNkgzR2FQNWlBcXEzcnY5aEZoQjk5SkR5aklJYTFiekJsMkViWUhZWUNoVV9kX2o5azV6WW1MbzdFUkNVNG94a3ZHaTVMcjRoY0JfT016eUlzeWxEQnFBZl9IQWo3aEZvQjk3NnhfdE9rU0lHRmbSAYIBQVVfeXFMUF94eFd0UmFEcWl3UGVmZDFCTkZDSHppUFRtUWxyU2pRQkpTM0JPem04eGc5ZkQyakRfTTRZbU14TGtjbzJVRFFYRXc2aDZhR3ZyOTI3bEt1dzZSZTRfaWJRemthcXZJemxsWkdqeklFbGdLYnZMaTdaTWNoa1NWT2ZuUQ?oc=5)
+
+---
+
+### [Can you have a heart attack without chest pain? Signs to watch](https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2N2djcwY2FYclpMdTBKS0hFdXNpME9Vb1B6OUZpRk9yd3RGaC1wSDRJcWxZdmFkMm5QRi1QSHRSSThMM2FCM1F1eTVvN0gyYWwyaGNQRjlMQWc0blVNTzJSRTUxakhnb1ZhX3k2SGFSUUgwby1vMkhmMnNmUndUQWRQM0l2ci1GM2piNkNwZkxENjVxMVNjUzBybnctQVlfcTZNNm1TWEpDTjRtNnd6Z9IBtgFBVV95cUxQcWdrMkNXSFZaeDV1XzJNYXREdzJmYzYzNXktOGc0RERqY2pQaTA1dVBiQmJSSXYxZjM5djFSYnNPSXpvRUh2Yno1OXppSG5QU1o3RnZEYS1wOHZpa1ExaW5CX3hpR1UtVzV6aHlST3ZtTnotOHVkcGRxOFliZFZfbzI5YTBmX2xOWk5nZnJ3V1pqcUh4YVVSS1JJd2EzM3BzeGVGWnR1WnB4eEdYQWZuRzBxNmItUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2N2djcwY2FYclpMdTBKS0hFdXNpME9Vb1B6OUZpRk9yd3RGaC1wSDRJcWxZdmFkMm5QRi1QSHRSSThMM2FCM1F1eTVvN0gyYWwyaGNQRjlMQWc0blVNTzJSRTUxakhnb1ZhX3k2SGFSUUgwby1vMkhmMnNmUndUQWRQM0l2ci1GM2piNkNwZkxENjVxMVNjUzBybnctQVlfcTZNNm1TWEpDTjRtNnd6Z9IBtgFBVV95cUxQcWdrMkNXSFZaeDV1XzJNYXREdzJmYzYzNXktOGc0RERqY2pQaTA1dVBiQmJSSXYxZjM5djFSYnNPSXpvRUh2Yno1OXppSG5QU1o3RnZEYS1wOHZpa1ExaW5CX3hpR1UtVzV6aHlST3ZtTnotOHVkcGRxOFliZFZfbzI5YTBmX2xOWk5nZnJ3V1pqcUh4YVVSS1JJd2EzM3BzeGVGWnR1WnB4eEdYQWZuRzBxNmItUQ?oc=5)
+
+---
+
+### [New Year's Eve: beware, a heart attack can be mistaken for simple indigestion](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVBWnRhN19BN3AxTUJyOTQwdnJCSXFTbTJOTVVVUWxoMzZRQXM5djFlVGdnX0ZTdnVsa2o1LWNtMXU1TVRrY0JWNk5kX1QxcGNrOG10cHRwck1tcTBUbndndlJHenkxNVNuQkxyNUpQZ245TE5sd3RRVnNFUUZmRk8wMEtmU19yQWo4elFHT2RYZ0Fsc25JX1VR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVBWnRhN19BN3AxTUJyOTQwdnJCSXFTbTJOTVVVUWxoMzZRQXM5djFlVGdnX0ZTdnVsa2o1LWNtMXU1TVRrY0JWNk5kX1QxcGNrOG10cHRwck1tcTBUbndndlJHenkxNVNuQkxyNUpQZ245TE5sd3RRVnNFUUZmRk8wMEtmU19yQWo4elFHT2RYZ0Fsc25JX1VR?oc=5)
+
+---
+
+### [Expert says 'overlooked' heart attack symptom mistaken for Christmas indigestion - Cambridge News](https://news.google.com/rss/articles/CBMimwFBVV95cUxONWtENTFZY1JfcnFXTlNqNDdNa2NRdXFHbmN2MlZUTmpRUG95RjhaOU9BZ2psTThPMEcwSEVlOExndEg4clJGSE1jVS00bGpDUzFXczQ2UUU5elBsWXNudFNacGowUFhrVVZQLWxGMnc1eXctT2FTcFI4ZEJEOVpuVnd0LXBJSzg2QlpBbUI3d2dyVkJqY1ozaC1RUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMimwFBVV95cUxONWtENTFZY1JfcnFXTlNqNDdNa2NRdXFHbmN2MlZUTmpRUG95RjhaOU9BZ2psTThPMEcwSEVlOExndEg4clJGSE1jVS00bGpDUzFXczQ2UUU5elBsWXNudFNacGowUFhrVVZQLWxGMnc1eXctT2FTcFI4ZEJEOVpuVnd0LXBJSzg2QlpBbUI3d2dyVkJqY1ozaC1RUQ?oc=5)
+
+---
+
+### [Dr Amir Khan issues heart attack alert as 'perfect storm' to hit UK - Cambridge News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEhvdW1YTmk1SUFWZHdNczVOZENhQnVxVzZNTFUzQktuaGhHZS1ETDRISzQ0TjdmR1FLZ3YtRXNPWWoxOW13WlRLOEJ6SVB4cjZwd2VaYXo1YU02Z3c3eXcyVVYtcWpKLUl6ZWJURG55eEZKQVExTE5HenRLemVzci1kSlZzdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEhvdW1YTmk1SUFWZHdNczVOZENhQnVxVzZNTFUzQktuaGhHZS1ETDRISzQ0TjdmR1FLZ3YtRXNPWWoxOW13WlRLOEJ6SVB4cjZwd2VaYXo1YU02Z3c3eXcyVVYtcWpKLUl6ZWJURG55eEZKQVExTE5HenRLemVzci1kSlZzdw?oc=5)
+
+---
+
 ### [How low should your blood pressure go? Researchers make the case for going lower - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">heart attack</span>
@@ -46,6 +136,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+---
+
+### [Cleveland Clinic Study Links High Niacin Levels to Increased Heart Attack Risk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDI3eEJiMkJ2VUpkRnpBOTZmNkdPMDZ0WHBqMlIxVl93d2ptWm5tV0xaeE0xVk9iVGczUWVsTjNzR21odFZEYm5JY0FtNmF5cHNDMktsOE5qUE1KMWNGYmhZeC1OUEdESFQwSFV0UzBzZmhsdnl1MEI3M1A1ODQ1dzlDRQ?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Niacin</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDI3eEJiMkJ2VUpkRnpBOTZmNkdPMDZ0WHBqMlIxVl93d2ptWm5tV0xaeE0xVk9iVGczUWVsTjNzR21odFZEYm5JY0FtNmF5cHNDMktsOE5qUE1KMWNGYmhZeC1OUEdESFQwSFV0UzBzZmhsdnl1MEI3M1A1ODQ1dzlDRQ?oc=5)
 
 ---
 
@@ -436,106 +536,6 @@ Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
-
----
-
-### [How to deal with depression after a heart attack or stroke](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGRpOXgtZl9MNk1BbGpJZXBUM0hvS1FGUndwcjNQSDBWTGNPY0xSVnUybHc5TE9kZnBKbmQ3ek9KQWxHY2xpcFBLS2JNaEQyeTNHbFNyM3dIZlNsdGlsY2kwYi1KN08zcG9sQWxwSVJSQ3NSNEJ2bGMzZkRBdnEzUTcxR052amo1eUJXbjREZ21GUFdGUmpXcUc0SmtBdzdt?oc=5)
-
----
-
-### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaU5XLVFSUXg3RkxxTkhCendORG83ZWVrcUlPcWdFeGJvaWkyeDNJUVk2UHhtaUFRREtEYWNFS3JVc0lhRUU1WW9IUzFRVVdDeE5qNm1JRkdrUDJQdEZUWTdCNnRoWHgxQ21QZDE2aVgwUzhOUmJXR25yTFh3WFVXM0oxRWRrZ0d0akY0XzF1WnpSb2dEbmMwMjJyNTFxMnNtT3UzWlgyWW9lMG5MQ3k0?oc=5)
-
----
-
-### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
----
-
-### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Treprostinil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
-
----
-
-### [Intravascular Imaging in Acute Coronary Syndrome: An Evidence-Based Guiding Strategy - American Heart Association Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOFZXSUNIZk5uMjFmcVlPcmh2bHVCU0hxY2oyWWViTEZRWTAxNFVxRnlaRXh4TXBoRWxWbGV5X0dGeTA1ZmZYQlZYeklyQlZVbExPNUFwQzRiYUJoQ3BqREp2SXY5NVpTekJHOFRLZ1BYaXVIS0hB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">acute coronary syndrome</span>
-
-<span class="news-basis">Link: “acute coronary syndrome” → original (approved) indication</span>
-
-Source: [American Heart Association Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOFZXSUNIZk5uMjFmcVlPcmh2bHVCU0hxY2oyWWViTEZRWTAxNFVxRnlaRXh4TXBoRWxWbGV5X0dGeTA1ZmZYQlZYeklyQlZVbExPNUFwQzRiYUJoQ3BqREp2SXY5NVpTekJHOFRLZ1BYaXVIS0hB?oc=5)
-
----
-
-### [Pulmonary Arterial Hypertension Pipeline 2026: Therapeutic](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary arterial hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2VYZzd3c004TTZkM2J3amNOUWNmT0lPYUJNMjk4Mm5pYmZQMG0wNEZqeHR3NVBabVQ2WGVUa0hKTUVlRzVMbjlkdTVTS1U5NFVlQTR6V1FIWEpZdzc5YkFGVVVLelBNLWdNZHBWMnBOV3liVFNhLVNYY3BxQ1NKaHBhSV9GYzhtcG93dFllSzRfdzNjSQ?oc=5)
-
----
-
-### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
----
-
-### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
----
-
-### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Pregnancy-related hypertension threatens maternal lives – Dr Boafor - Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
 
 ---
 

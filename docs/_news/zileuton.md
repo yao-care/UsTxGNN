@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zileuton. 7 predicted indications."
 permalink: /news/zileuton/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Zileuton News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Zileuton with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Loneliness Is a Killer. Find Friends and 5 More Tips for a Long, Healthy Life.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNemN6QWNMYTM1VnJ2dElqcHdZSThNaUJCcG5WX2xXT2R3ZXY1SUxzODU1VFI2NTh4NmpOZGh2RlV1b1JmRHpQaFFFQUpSWVIzNDBnOXc5VWVFQVBXRkQ0UUhFcXRadXl0NEZHYnZYbEhUemZWSjVoM0VGQ1pqeXRYY0wzR0RZUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cardiovascular disease</span>
+
+<span class="news-basis">Link: “cardiovascular disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Barron's](https://news.google.com/rss/articles/CBMihgFBVV95cUxNemN6QWNMYTM1VnJ2dElqcHdZSThNaUJCcG5WX2xXT2R3ZXY1SUxzODU1VFI2NTh4NmpOZGh2RlV1b1JmRHpQaFFFQUpSWVIzNDBnOXc5VWVFQVBXRkQ0UUhFcXRadXl0NEZHYnZYbEhUemZWSjVoM0VGQ1pqeXRYY0wzR0RZUQ?oc=5)
+
+---
+
+### [Hybrid Treatment Preserved Options in One Young Patient’s Complex Heart Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart disease</span>
+
+<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
+
+---
 
 ### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
 
@@ -518,26 +538,6 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMingFBVV95cUxQUl96
 <span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
 
 Source: [MindBodyGreen](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1hvSElyWnk2Y1M5a2ZCSzVCS2pLVGszLWhmZDBBTW5melJQU0lJZjJIZ3hhUVliZUh0anpMVVJDbUxKNkdmNVg2TUhwWUgwSTlOQVBaal8zSnRZazI0X0NvdDUtU1dyLXduUVZXZEhkSmRUY2tiRF9OMjV5bFNiX3hQYjR2NW1STVNNZjFrb3ROb1JWRTJpM2FmMG9RcTBURzJRdVIxM3pYOWpzaUVYSDBQMk8xTmxsTVZXNVNUMTVUVHhX?oc=5)
-
----
-
-### [Cholesterol guidelines get a welcome overhaul - The Japan Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQURlOWZOYUtJQ045SFdWaVBNRUNVcXFQNnAzazdrcVZFUldEMXhNOE5KUVBmUUxlbVdvTGNJVzhJaXZqVHZCTjVjLVZ6NDdhTXRUWl9ycnVsS2JFVGxGUmRaQy00Z3U2YXhrY2VTdzNDMnF1aFJCT25pM1ZDWDBUeGFnS1ZZbUZ5OVdBblBUQkktVVk?oc=5)
-
-2026-12-21 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [The Japan Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQURlOWZOYUtJQ045SFdWaVBNRUNVcXFQNnAzazdrcVZFUldEMXhNOE5KUVBmUUxlbVdvTGNJVzhJaXZqVHZCTjVjLVZ6NDdhTXRUWl9ycnVsS2JFVGxGUmRaQy00Z3U2YXhrY2VTdzNDMnF1aFJCT25pM1ZDWDBUeGFnS1ZZbUZ5OVdBblBUQkktVVk?oc=5)
-
----
-
-### [Breastfeeding may lower mothers’ long-term heart disease risk](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
-
-2026-12-20 <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “heart disease” → predicted indication “heart disease” (L5)</span>
-
-Source: [Daijiworld](https://news.google.com/rss/articles/CBMid0FVX3lxTE05cS1zRzJQV2VqU0J5UWlUa1QtaHp2bFczdS1JLXF6TWR2ZFljeWJ0dzZiaWtvWVAyd093M2VQTHJScWpsV0RyZXA5QXBiMGlUenNHUDZIbnlxWnByejdkTUh3Si1pQkNfUkhVOF8wWnF1aldlbVVv?oc=5)
 
 ---
 

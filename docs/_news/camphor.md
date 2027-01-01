@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>42 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,11 +41,11 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (42)
 
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
-2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
 
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
@@ -460,16 +460,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQ
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [marketscreener.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
 
 ---
 

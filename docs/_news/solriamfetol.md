@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Solriamfetol News
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+---
+
+### [The Great ADHD Debate](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Mishpacha](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+---
+
+### [Family bonds predict how children with ADHD recover from earthquake trauma](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [WCVB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGRVM2gwSXFa
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [Central Oregon Daily](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZHRXTGc4SUw3Rk5Ed2h4alc2bC12dDNQZElPcHVRTzdicGZYU2QxRGlCLVMyLUZWUzd4b1E2TENub3pMY0E1d3pZbkU4NXp0cVV3dDVkcloxeDJnOERaV2RSM2h5REduaHI4Zzd3NHdVRzMzamRUa0YwcWZOZnZmTjktc094SUpoQl93Ml9vRUd3Zk5nVm9IZWROUXJyV19qTk9TMHlRVWxXYkNkTnVsOWpMR0JUbHJpM25VWjlMQkNjc2RoWDJ2MHlkTWFsYzN3WlFQSzZlSXQ4T2RIWXE1Y3RpSmtzTnpzTUl1Q1Fxc3VZOUc2NkpVV3lWVlI?oc=5) · [Detroit Free Press](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejluTGRBRDRabHlWUzZTQkd4UExjYWtWZF9tY1Bmcm4wNDQ3UXRpb216Y2V5U1g3WDg1ZTE1VFdOSFFzQzI2ejlSdXpySlNnaF9qLXEyQzN1OC1UXzhPa2RYX2laeUZIWGQ1ZmdYcEE0a3ZzNEYzM3l5NGVFRVA1THpKMzBXcUdYYUNub2dKbDU3eTdoSVB1RkJSN2hNMV9YYWRta29Gd0wwMFB4REhVRzl5cGp5V09kRTY1bUhfeWZpdHZpYTFkakx6LVdIbmdHUXc?oc=5) · [azcentral.com and The Arizona Republic](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQME1TbzNZUkRhWi1FejJoMnQ3VFVUcklabzhCOUhKUURZenZkZXJ1aHQtS2Rtd3hxR09SbWVYUmxvTTdiQW9BMVlibTlNdjkxMEpYZVJ1ZXFXMkh3VGxNNVptdjlheGtvbkFYZ0VSSTdqWmNiT3hwdG9TNHFDdm1zcEEzbHg3TDdjdzkwSW5MV21ZOXdodzl6bnJsenQ2Y1NyVHZOb0I2WmRaRnRaYnVna05CX0laZUt2Z2dfX2pZWENONkFEVXB6LVNJWkFFTExuMG5DcEpn?oc=5)
-
----
-
-### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5) · [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm1TVjJwaDVhOHZ5ZXowMV8tUjFMQ1RlUnRlQ3g4bzdqT2g3Z0lrRVlzdTc0TUxnMGlVY2VwXzRaRTVTdHBNT3RiX2k2Nkp3T3VhcEhkM2xzWXRfZVM2RWpRbU8zTUlfSmpDRzU0QjFXUTBRNkp1enJzMFljc3BJU3RRZlE3S21ZRS0zd0dPZWJrMFRPdTE4?oc=5)
-
----
-
-### [4 Big Insights About ADHD Brain Chemistry](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
 
 ---
 

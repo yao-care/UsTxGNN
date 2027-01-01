@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "heart condition (heart disease) News"
+title: "cardiovascular disease (heart disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart condition (heart disease). 50 articles, 3 related drugs."
+description: "Health news about cardiovascular disease (heart disease). 50 articles, 3 related drugs."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
-# heart condition (heart disease) News
+# cardiovascular disease (heart disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about heart condition (heart disease)?">
-<strong>heart condition (heart disease)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about cardiovascular disease (heart disease)?">
+<strong>cardiovascular disease (heart disease)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “heart condition” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cardiovascular disease” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ This page brings together the latest health news about “heart condition” and
 </div>
 
 ## Related News (50)
+
+### [Loneliness Is a Killer. Find Friends and 5 More Tips for a Long, Healthy Life.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNemN6QWNMYTM1VnJ2dElqcHdZSThNaUJCcG5WX2xXT2R3ZXY1SUxzODU1VFI2NTh4NmpOZGh2RlV1b1JmRHpQaFFFQUpSWVIzNDBnOXc5VWVFQVBXRkQ0UUhFcXRadXl0NEZHYnZYbEhUemZWSjVoM0VGQ1pqeXRYY0wzR0RZUQ?oc=5)
+
+2026-12-31
+
+Source: [Barron's](https://news.google.com/rss/articles/CBMihgFBVV95cUxNemN6QWNMYTM1VnJ2dElqcHdZSThNaUJCcG5WX2xXT2R3ZXY1SUxzODU1VFI2NTh4NmpOZGh2RlV1b1JmRHpQaFFFQUpSWVIzNDBnOXc5VWVFQVBXRkQ0UUhFcXRadXl0NEZHYnZYbEhUemZWSjVoM0VGQ1pqeXRYY0wzR0RZUQ?oc=5)
+
+---
+
+### [Hybrid Treatment Preserved Options in One Young Patient’s Complex Heart Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVhJcXU0ZGxud0Uxa3NuTnh0YXpmR2s0MmlsYnRqS1hxVEE3YUZfRjY5cS11RkxzdEFiY0lnSU5ZOG51MVhEUzJHYUtteldqSXlReGNLVTVoYVYwOGotaUN5eHN1VXE1WkszVE1ZbmJmeHVMdW5ITVdydG1ScUlxMXRYR3pVTmRTcFRTb0N2Z1A1VTFZTm5YSllia1FvVUxVMlVRV2F3?oc=5)
+
+---
 
 ### [These Common Drugs May Raise Risk of Irregular Heartbeat](https://news.google.com/rss/articles/CBMingFBVV95cUxPdlRRcHBjU29lVEVIVzIwckpHMkZrQ0NSQXVXcjFaWEdBbjZVUW5nX2xGVkx6RVVJY0tjUFlxQ1hiamd6RHFVOXFqR2RLR05Da3VfMHZnREZIVnNwREV0QzRPM1lzekJoRFJTYUpuVnVxOXVHMktQbjFwV1Y3Ujg0aG41QW1pZWNPTWVZbVBleFpiOGE1VzdTYk52cTlwZw?oc=5)
 
@@ -413,22 +429,6 @@ Source: [EatingWell](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEtQUH
 2026-12-19
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMilgJBVV95cUxPcGlaZktvM2lHT3NJeFJkTExELThHTDRjajlUbG52TExWY0VoN2psV19QMnhQZWZCYnhmMW11TEpaeGpNZVdONzdQUjRIcFlEdUwtVFpYLWJfWUlSY2EwQlFnTVdqV2VsdzVEMkFqX2dPTGxuREtOQUgwN2lvTzl6UVctUEZLdFZGV1YyXy11Wk1OZE9mUzBfa3pFMk5KaFVfcHJhMlRGZG5pLVh0a0hDRjcxMzR1b2dmVG1vX3NsUVJ5ZkRzaVZjcS1aaVFXc2J1NncyYmxPNzNxYW1PdGdUQ1dTanQ1c1hycXpNT2RGMzBRTmZnX0s2NXFHSUlubUNQVFVYN1V2ODd5WTNpNDZVS2FXQUt6UQ?oc=5)
-
----
-
-### [Eliminating These 3 Foods From Your Diet Can Be A Game-Changer For Heart Health](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU1aeFNQNG9kRU5VeWdmeUxnb3FaVnFfN1lSY084Zkc1NEtfaXVOOWNoVkxaTmhqcXROTWU0ZUc1bTZ2Q2dLVXBPQW1KOTA5RmtPLXhhXzdzSHRaVHd1ZzFkYU9ldjVqakRqczdzVlFfX2hGNExZMnhiemhVSjdkc1BTVnNwTzdtMGEzNXpOeUo0cS14emdLSmRuOUg2eHljTGM5cWJ2T1lLZzl0eUl1b0RxNjgxRktwc3N0RnVLZ3FyWlRSMHBmejFMMUxWaUpBcUJQcUxR0gHbAUFVX3lxTE1FMTVCZGVWa091eTZQQXF5M3c5b05RSzd5eXY0WDI0ZndiVV9wWk9TUTVkXzlBd0ZfYlhiTmtZUFFGdjhweFJ3SmxhZHF2Q3RyNVNkVVhUNjZHbnZUOVp0cFkzUW13aV92M2pGTnYtVzNhMkNENHdYRkt6THBkVlRVc09SanlMZU42a2ZrLTB5ODNBbkZDdk5CdHVCWTZHRnJsWmdEaTRYSnR1ZkJFakM0UTJGakF2WTFqTVltVXlPQkpYcDZjcG1malVKV3hGd2RkQWdjRU1veE82Yw?oc=5)
-
-2026-12-19
-
-Source: [HuffPost](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU1aeFNQNG9kRU5VeWdmeUxnb3FaVnFfN1lSY084Zkc1NEtfaXVOOWNoVkxaTmhqcXROTWU0ZUc1bTZ2Q2dLVXBPQW1KOTA5RmtPLXhhXzdzSHRaVHd1ZzFkYU9ldjVqakRqczdzVlFfX2hGNExZMnhiemhVSjdkc1BTVnNwTzdtMGEzNXpOeUo0cS14emdLSmRuOUg2eHljTGM5cWJ2T1lLZzl0eUl1b0RxNjgxRktwc3N0RnVLZ3FyWlRSMHBmejFMMUxWaUpBcUJQcUxR0gHbAUFVX3lxTE1FMTVCZGVWa091eTZQQXF5M3c5b05RSzd5eXY0WDI0ZndiVV9wWk9TUTVkXzlBd0ZfYlhiTmtZUFFGdjhweFJ3SmxhZHF2Q3RyNVNkVVhUNjZHbnZUOVp0cFkzUW13aV92M2pGTnYtVzNhMkNENHdYRkt6THBkVlRVc09SanlMZU42a2ZrLTB5ODNBbkZDdk5CdHVCWTZHRnJsWmdEaTRYSnR1ZkJFakM0UTJGakF2WTFqTVltVXlPQkpYcDZjcG1malVKV3hGd2RkQWdjRU1veE82Yw?oc=5)
-
----
-
-### [Westfield Health Bulletin: AHA, ACC issue new heart disease prevention guidelines](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
-
-2026-12-19
-
-Source: [MassLive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1NtMF9XZWp0QWtGcS1DRUdTQUZkbmJQVzdZSmNKcTlGQVlEVDhVN2RkOVBmVzVmdGtKdElya1Nic1VuMkc5dklxempmME9TVHk2eXkxODB3TW15MHhsNzBoSWM2TEVuUEl4aXZkMHVpOXdNRXhkQmo1bWNUVE9vbEZuLW9Fb09iMk14cjNycmpxQ0pjOVQ0c0JTRk1Mbk5kQW00dGFDVE8?oc=5)
 
 ---
 

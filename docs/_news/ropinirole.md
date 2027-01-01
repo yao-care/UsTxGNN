@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ropinirole News
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9TczF3QjgzNHNlRmtmNXJWT094ay1wSmF6eTJkd21YdVVDNjFVdEtMSWxsbGVuSGZ4S3YzbGNobWlUR1gybVFEY1BLQ2ZRVDdMd3pkaFdXbWJzb082X0RHLWZIZkc2Y042c1IzeU5mdTlLQ3FlalZEWEFzT1N4U2ZHYVZfM3ZCRUkxVGVzUVdYcmxrYWlhUm85dFNTSm9DR0NYYUNrc01NNGpvckppS1pSOUdmSGVSYklV?oc=5)
+
+---
+
+### [The Great ADHD Debate](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Mishpacha](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+---
+
+### [Family bonds predict how children with ADHD recover from earthquake trauma](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Health Exec](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0FFb
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [WCVB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGRVM2gwSXFaaGJ4MFlQdUVJQUdyb1dKck5fZW1YSzhtSXJWMEdoT1Y4cjJCM01pR18ybUNpOHpiWXUwa09PcTE5VjYxZVp4YmtnRFNqcW1TSjl4WW9HTUVQU2I0S3JvSC11REVJV1pLeXFXcUd3RjREcERRV1AwZ21KNHJ4LXVjVUhIVTBHWlZHOFhvOW5WOWx5NldxOW5oRnZnb1J2aVFuQVU?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxONG8xME9FcVN1bWhRYWxGTkh4Q3FnVm90YWdfMktFQVJUYWtLamJRNEthbWxWV3NYM2JBTFl1YmpIaml3ZXZaTFZOVkNnakJVd2RILVdUOEpPblIyR0N0SXVZWWZ4QjJ6QmdYRkItak1HX2ZLOTRSSlh5aVBJR0UzUmliVE4ydm8?oc=5)
-
----
-
-### ['Die on This Hill' singer Sienna Spiro opens up about ADHD, Beyoncé support - Central Oregon Daily](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZHRXTGc4SUw3Rk5Ed2h4alc2bC12dDNQZElPcHVRTzdicGZYU2QxRGlCLVMyLUZWUzd4b1E2TENub3pMY0E1d3pZbkU4NXp0cVV3dDVkcloxeDJnOERaV2RSM2h5REduaHI4Zzd3NHdVRzMzamRUa0YwcWZOZnZmTjktc094SUpoQl93Ml9vRUd3Zk5nVm9IZWROUXJyV19qTk9TMHlRVWxXYkNkTnVsOWpMR0JUbHJpM25VWjlMQkNjc2RoWDJ2MHlkTWFsYzN3WlFQSzZlSXQ4T2RIWXE1Y3RpSmtzTnpzTUl1Q1Fxc3VZOUc2NkpVV3lWVlI?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Central Oregon Daily](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZHRXTGc4SUw3Rk5Ed2h4alc2bC12dDNQZElPcHVRTzdicGZYU2QxRGlCLVMyLUZWUzd4b1E2TENub3pMY0E1d3pZbkU4NXp0cVV3dDVkcloxeDJnOERaV2RSM2h5REduaHI4Zzd3NHdVRzMzamRUa0YwcWZOZnZmTjktc094SUpoQl93Ml9vRUd3Zk5nVm9IZWROUXJyV19qTk9TMHlRVWxXYkNkTnVsOWpMR0JUbHJpM25VWjlMQkNjc2RoWDJ2MHlkTWFsYzN3WlFQSzZlSXQ4T2RIWXE1Y3RpSmtzTnpzTUl1Q1Fxc3VZOUc2NkpVV3lWVlI?oc=5) · [Detroit Free Press](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejluTGRBRDRabHlWUzZTQkd4UExjYWtWZF9tY1Bmcm4wNDQ3UXRpb216Y2V5U1g3WDg1ZTE1VFdOSFFzQzI2ejlSdXpySlNnaF9qLXEyQzN1OC1UXzhPa2RYX2laeUZIWGQ1ZmdYcEE0a3ZzNEYzM3l5NGVFRVA1THpKMzBXcUdYYUNub2dKbDU3eTdoSVB1RkJSN2hNMV9YYWRta29Gd0wwMFB4REhVRzl5cGp5V09kRTY1bUhfeWZpdHZpYTFkakx6LVdIbmdHUXc?oc=5) · [azcentral.com and The Arizona Republic](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQME1TbzNZUkRhWi1FejJoMnQ3VFVUcklabzhCOUhKUURZenZkZXJ1aHQtS2Rtd3hxR09SbWVYUmxvTTdiQW9BMVlibTlNdjkxMEpYZVJ1ZXFXMkh3VGxNNVptdjlheGtvbkFYZ0VSSTdqWmNiT3hwdG9TNHFDdm1zcEEzbHg3TDdjdzkwSW5MV21ZOXdodzl6bnJsenQ2Y1NyVHZOb0I2WmRaRnRaYnVna05CX0laZUt2Z2dfX2pZWENONkFEVXB6LVNJWkFFTExuMG5DcEpn?oc=5)
-
----
-
-### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5) · [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm1TVjJwaDVhOHZ5ZXowMV8tUjFMQ1RlUnRlQ3g4bzdqT2g3Z0lrRVlzdTc0TUxnMGlVY2VwXzRaRTVTdHBNT3RiX2k2Nkp3T3VhcEhkM2xzWXRfZVM2RWpRbU8zTUlfSmpDRzU0QjFXUTBRNkp1enJzMFljc3BJU3RRZlE3S21ZRS0zd0dPZWJrMFRPdTE4?oc=5)
 
 ---
 

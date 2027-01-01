@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etoposide. 10 predicted indications."
 permalink: /news/etoposide/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Etoposide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Etoposide?">
-<strong>Etoposide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Etoposide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Etoposide with the latest he
 <p><a href="{{ '/drugs/etoposide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Health Officials Confirm Childhood Cancer Cluster in California Suburb](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
 
@@ -141,16 +141,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER
 <span class="news-basis">Link: “Ewing's sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
-
----
-
-### [Retrospective Study Links Baseline PET Volume to Pediatric Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
 
 ---
 

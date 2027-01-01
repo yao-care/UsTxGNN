@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Droperidol. 10 predicted indications."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Droperidol News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Droperidol with the latest h
 
 ## Related News (50)
 
+### [Olathe child dies after apparent severe reaction to common cold virus](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [FOX4KC.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5)
+
+---
+
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">manic episode</span>
@@ -64,6 +74,26 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9T
 
 ---
 
+### [The Great ADHD Debate](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Mishpacha](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+---
+
+### [Family bonds predict how children with ADHD recover from earthquake trauma](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+---
+
 ### [Woman having manic episode becomes aggressive at home, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
 
 2026-12-30 <span class="news-indication-tag">manic episode</span>
@@ -76,7 +106,7 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
-2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
 
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
 
@@ -511,36 +541,6 @@ Source: [WCVB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGRVM2gwSXFa
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Central Oregon Daily](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZHRXTGc4SUw3Rk5Ed2h4alc2bC12dDNQZElPcHVRTzdicGZYU2QxRGlCLVMyLUZWUzd4b1E2TENub3pMY0E1d3pZbkU4NXp0cVV3dDVkcloxeDJnOERaV2RSM2h5REduaHI4Zzd3NHdVRzMzamRUa0YwcWZOZnZmTjktc094SUpoQl93Ml9vRUd3Zk5nVm9IZWROUXJyV19qTk9TMHlRVWxXYkNkTnVsOWpMR0JUbHJpM25VWjlMQkNjc2RoWDJ2MHlkTWFsYzN3WlFQSzZlSXQ4T2RIWXE1Y3RpSmtzTnpzTUl1Q1Fxc3VZOUc2NkpVV3lWVlI?oc=5) · [Detroit Free Press](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejluTGRBRDRabHlWUzZTQkd4UExjYWtWZF9tY1Bmcm4wNDQ3UXRpb216Y2V5U1g3WDg1ZTE1VFdOSFFzQzI2ejlSdXpySlNnaF9qLXEyQzN1OC1UXzhPa2RYX2laeUZIWGQ1ZmdYcEE0a3ZzNEYzM3l5NGVFRVA1THpKMzBXcUdYYUNub2dKbDU3eTdoSVB1RkJSN2hNMV9YYWRta29Gd0wwMFB4REhVRzl5cGp5V09kRTY1bUhfeWZpdHZpYTFkakx6LVdIbmdHUXc?oc=5) · [azcentral.com and The Arizona Republic](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQME1TbzNZUkRhWi1FejJoMnQ3VFVUcklabzhCOUhKUURZenZkZXJ1aHQtS2Rtd3hxR09SbWVYUmxvTTdiQW9BMVlibTlNdjkxMEpYZVJ1ZXFXMkh3VGxNNVptdjlheGtvbkFYZ0VSSTdqWmNiT3hwdG9TNHFDdm1zcEEzbHg3TDdjdzkwSW5MV21ZOXdodzl6bnJsenQ2Y1NyVHZOb0I2WmRaRnRaYnVna05CX0laZUt2Z2dfX2pZWENONkFEVXB6LVNJWkFFTExuMG5DcEpn?oc=5)
-
----
-
-### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
-
-2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5) · [Psychiatric Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRm1TVjJwaDVhOHZ5ZXowMV8tUjFMQ1RlUnRlQ3g4bzdqT2g3Z0lrRVlzdTc0TUxnMGlVY2VwXzRaRTVTdHBNT3RiX2k2Nkp3T3VhcEhkM2xzWXRfZVM2RWpRbU8zTUlfSmpDRzU0QjFXUTBRNkp1enJzMFljc3BJU3RRZlE3S21ZRS0zd0dPZWJrMFRPdTE4?oc=5)
-
----
-
-### [4 Big Insights About ADHD Brain Chemistry](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ETlozTGNQTWNET0N4Y1pLM0FRdW5xaEl4VHQxVVFZaDdmYnZlQ3lla3FMR3RwUm9mbDRwXy10YjAwYWtzRFM1Y1hqeUtDMzg5dHNRQnlELWxGcG0tOEt4QTJtdzZxVlU?oc=5)
-
----
-
-### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 ---
 

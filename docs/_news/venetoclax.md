@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Health Officials Confirm Childhood Cancer Cluster in California Suburb](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
 
@@ -187,16 +187,6 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHp
 <span class="news-basis">Link: “chronic myeloid leukemia” → predicted indication “chronic myelogenous leukemia, BCR-ABL1 positive” (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
-
----
-
-### [Retrospective Study Links Baseline PET Volume to Pediatric Ewing Sarcoma Survival](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3lVb3NnTXZGWEhyWFp4bnVteGFZOG1YWGZ0VV9RUEdTVlpUeWlka1NreG1rUDBKQWJ2T3IxcDNjMzRWSndsWEF0ZEFLMy1sdnE2OUVtdWhBVUNtSG9iM0d4ZTBFUThJUGRkaVhCbUx5Sl95OXRpenpiUXNmUld0THN3WG5SN1BUNUR5NDlud0JyMmtYRVdsNktnMng4OVhWTEJlWlBZY0pkZw?oc=5)
 
 ---
 

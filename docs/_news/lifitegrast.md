@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lifitegrast. 6 predicted indications."
 permalink: /news/lifitegrast/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Lifitegrast News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Lifitegrast?">
-<strong>Lifitegrast</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Lifitegrast</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Lifitegrast with the latest 
 <li>penile fibromatosis</li>
 <li class="indication-matched">palmar fibromatosis<span class="indication-tag">📰 Dupuytren's disease</span></li>
 <li>Ledderhose disease</li>
-<li>infantile digital fibromatosis</li>
+<li class="indication-matched">infantile digital fibromatosis<span class="indication-tag">📰 infantile digital fibromatosis</span></li>
 <li>severe nonproliferative diabetic retinopathy</li>
 <li class="indication-matched">diabetic retinopathy<span class="indication-tag">📰 diabetic retinopathy</span></li>
 </ul></li>
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Lifitegrast with the latest 
 <p><a href="{{ '/drugs/lifitegrast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Infantile Digital Fibromatosis of the Left Second Toe: A Rare Pediatric Soft Tissue Tumor](https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnIyVGpHLVQwVkNjWWZKNWFrbTI1bXo1clcxdXY3WWM3ZDBCU3pvUUtPZm12ekF6b2tDWVh3clFCc2YxZEhzdEVOeTRWUWdjamRvUHpJVXM3QThkQW95cV8weHItS0hYNjB0XzJEYmlza0s3MWdwN3hQQWpuUXQwZHp0MzZWWFFVUE56czVwcU1TU2ZyNWpWVnZJTk9nTHo3SHk4TkZkWFc1YjRCSHMwWE1ZRjRseHhxOHdNclFhSGdJYVpqN1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tumor</span> <span class="news-indication-tag">infantile digital fibromatosis</span>
+
+<span class="news-basis">Link: “infantile digital fibromatosis” → predicted indication “infantile digital fibromatosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnIyVGpHLVQwVkNjWWZKNWFrbTI1bXo1clcxdXY3WWM3ZDBCU3pvUUtPZm12ekF6b2tDWVh3clFCc2YxZEhzdEVOeTRWUWdjamRvUHpJVXM3QThkQW95cV8weHItS0hYNjB0XzJEYmlza0s3MWdwN3hQQWpuUXQwZHp0MzZWWFFVUE56czVwcU1TU2ZyNWpWVnZJTk9nTHo3SHk4TkZkWFc1YjRCSHMwWE1ZRjRseHhxOHdNclFhSGdJYVpqN1E?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 

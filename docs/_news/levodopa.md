@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Levodopa. 1 predicted indications."
 permalink: /news/levodopa/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Levodopa News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Levodopa with the latest hea
 </div>
 
 ## Related News (13)
+
+### [Scientists discover how discarded strawberry leaves could help fight Parkinson’s - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9oWGk2N213SWpnTFhaclZWb1F5b0drQjd3bTlMUTBTX3BVdmwxeXplXzZCUzVkMGJDRWduT0E5ZlNGSlNwNzlXZkFiV2RQTHctN0VCQWtrNDB1WlF1bTBNVlJ5TzVraXBwdWVyYlRHRQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9oWGk2N213SWpnTFhaclZWb1F5b0drQjd3bTlMUTBTX3BVdmwxeXplXzZCUzVkMGJDRWduT0E5ZlNGSlNwNzlXZkFiV2RQTHctN0VCQWtrNDB1WlF1bTBNVlJ5TzVraXBwdWVyYlRHRQ?oc=5)
+
+---
 
 ### [Experimental treatment linked to 87% drop in Parkinson’s biomarker - Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
 
@@ -152,16 +162,6 @@ Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmxNcEw3eGZKOU1xeE9oMlhqcnk4WUR5U1J4MHRtYUZYS2pzQ2xWMXZRaU9BSjVjU29UQUIyazNhdmhPR3NaS2x3ZmljS0FBamt1WVg4Tmp1NnNIdVBReDVRemlJVDI1RTZHTGU0dlJwNDg5ZTN6dm5Xb1BmLV9tbkFFT0sxa2ZCTnNGcWhCd1pFNkVPSFVKX0xVMlR0UTRGN1MwSGNuaDluSTVNNHlB?oc=5)
-
----
-
-### [International Day of Persons with Disabilities 2026: This sports carnival in Mumbai will bring together people with Parkinson's Disease](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Mid-Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxNSEhVWlpna1ZiZlVnWXUxYWtCU0xKcFlkWUtHaDRJbldsNFhRUHNlMUZBQUJvSnVURFN0WmkyZlYycElMbmZJbUFVQ0tVVzdtQlpFaXlGOUpDSU1fdUh1aUdILU1VdC1JcHB5ZDg3dHd0NnUxSkxWdXBvU3pGRTRYcnhKTmNOSE56TDY1UGhDT2trVjN5MnVwaUh3enU4bUtibklHQkg0S1Rkckt3WmtJWWVjUmFVS281T0pFclMxQktHN3NqcHFxekxSazFrWGVtOHpTcXU2dUsxaGt5bTV4SjA2MU1LbktRTmhSY1dka0g3OXh4dHp4a2liY3loams2T3BGU0czMktsMnpaSVgtdDl2TTUyamZ2S3kwQ2xZajZxWF9tVWc?oc=5)
 
 ---
 

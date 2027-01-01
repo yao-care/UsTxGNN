@@ -3,9 +3,9 @@ layout: default
 title: "noma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about noma. 17 articles, 1 related drugs."
+description: "Health news about noma. 16 articles, 1 related drugs."
 permalink: /news/noma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # noma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about noma?">
-<strong>noma</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>noma</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “noma” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Technology should take on more work so you have to do less: Utsav Malhotra on NOMA and the IntelliFlow air purifier launch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
 
@@ -157,14 +157,6 @@ Source: [PM News Nigeria](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNe
 2026-12-03
 
 Source: [Architect and Interiors India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVRYOGdwc1V4OVJZN3lEcXVJWDVjeG9HUGNYb2ZtNzFxQllNaWlqN3RCZV9lN0tWTmU3bEN2MnpqeHpvblBjcFVKRHRyMzBmeVEtbkphc2UtbE1ZWkZTZmZTRFB1cktYQlRNQ3NqcnpWbXpiVFhPaWlVRmVQTXh1bnFQU2hvSW5UNTdwd1dNNEhRUVhYZDRndFNnaldHWUJGXzh3N3RSNDVzOVplc1lzdDVfa2g0X0ZuYzQ3NC1jT2VlZTFCaW51d19QWG5ITHRIUFl5U1JPZTZGU2tNdEE?oc=5)
-
----
-
-### [Queen Noma, DJ Maphorisa And Nay Maps Tease New Single ‘Count Your Blessings’](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkNxcnEyUGZ6anFWekRuekVKUXgxaUtIY0xLajVyRndnQjZfaW8zS0hjRXNrM253LWRUZ0xMOVFMZEJpeUM5TER5ejlkV09LcTBiNnBwWXJQQkwzV0RKSjBLbFVITVZEdGhndGRYMTJKT2hQdDhSQnpkRktRR0ljYTRGN1RHQWZ3LWl4NGEzSmR3a01Xc2lrTDY0UEpKRWE5eUloSkFn?oc=5)
-
-2026-12-02
-
-Source: [SlikourOnLife](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkNxcnEyUGZ6anFWekRuekVKUXgxaUtIY0xLajVyRndnQjZfaW8zS0hjRXNrM253LWRUZ0xMOVFMZEJpeUM5TER5ejlkV09LcTBiNnBwWXJQQkwzV0RKSjBLbFVITVZEdGhndGRYMTJKT2hQdDhSQnpkRktRR0ljYTRGN1RHQWZ3LWl4NGEzSmR3a01Xc2lrTDY0UEpKRWE5eUloSkFn?oc=5)
 
 ---
 

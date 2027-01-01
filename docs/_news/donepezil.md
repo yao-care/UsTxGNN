@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Donepezil News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [Is Cuba's newly approved Alzheimer's drug linked to US airstrikes?](https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS0xN25xSjVZcjNUTQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [Snopes](https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS0xN25xSjVZcjNUTQ?oc=5)
+
+---
+
+### [The new diet that slows down dementia - The i Paper](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmpOR3R2U1pab1c4Ml92Rm9Wb0FKaFg0U214N1E4aVVLSkg3OXF6Z2xuRUNpUU5oLVpTc0V0RjhXMG5jOVU4NjkzNmQzMWduTEtFQmxyZW02ZGZlZ1I0TUdtTnB6ZXNMVGhNMUtmVHI3VU9sTWxNQUhybXQ1cnVCSWdzNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The i Paper](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmpOR3R2U1pab1c4Ml92Rm9Wb0FKaFg0U214N1E4aVVLSkg3OXF6Z2xuRUNpUU5oLVpTc0V0RjhXMG5jOVU4NjkzNmQzMWduTEtFQmxyZW02ZGZlZ1I0TUdtTnB6ZXNMVGhNMUtmVHI3VU9sTWxNQUhybXQ1cnVCSWdzNA?oc=5)
+
+---
+
 ### [An Early Signal of Alzheimer's May Be Hidden in The Way You Speak](https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJkSXFDUUNTOUZNY0I3VmJKSXZNVld3SUVheEJiWlhzeHF0bDhsLWtWVjFUb1M0bUJIVHprRTc5RWE4bm9IVk51R0piZTRmbExJM2lMZ0xMTFE0Vks1UUhoMzFVQWNUWURMSkJwbUlUQ3hVNnRYOTFUTVNuZXpTRkI0RkdXcGxNVktnN2FDcTB3Y0U4RDBrbg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">Alzheimer's</span>
@@ -54,9 +74,9 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJk
 
 ### [New dementia study shows women’s resilience to brain aging could be delaying diagnosis](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
 
-2026-12-30 <span class="news-indication-tag">dementia</span>
+2026-12-30 <span class="news-indication-tag">Alzheimer's</span>
 
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [CNN](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5)
 
@@ -104,9 +124,9 @@ Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiog
 
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
-2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
 
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [JAMA](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
@@ -519,26 +539,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RI
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlY?oc=5)
-
----
-
-### [People with dementia may live longer if they also have an ‘unhealthy’ characteristic: study - New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGpoYU9wM2NYMEpYUTE3NV9kTUhrQkhQVXphUExJR0JOUmRKOVp5bmZ2Wlo5U3VjMW9tNmFJWXd1anVhX0dKaDBXNnA1b3pVNVJjTENheWpQaWR4b0VrOEtUTS1MZ3VkeHp4TnBmd21TZVpqbWRUbDAyWkplR0ZRd2ZZd1EtMGZGLV8xRTZvc3g4VGF3RmFkeGxrWnk5b1o1RTYtVTdCNWt6S1ZPVEJDNmZ3?oc=5)
-
----
-
-### [Experts warn of blood sugar’s hidden toll on the brain - Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
-
-2026-12-20 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cognitive decline</span>
-
-<span class="news-basis">Link: “cognitive decline” → original (approved) indication</span>
-
-Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
 
 ---
 

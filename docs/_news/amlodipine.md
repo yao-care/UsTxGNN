@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Amlodipine News
@@ -35,13 +35,33 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <li>Braddock syndrome</li>
 <li>MRI defined brain infarct</li>
 <li>ABri amyloidosis</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 bleed on the brain</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+---
+
+### [Recombinant activated factor VII associated with less hematoma expansion after intracerebral hemorrhage, particularly among patients taking antiplatelets - 2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L1)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQaEh1TVpJRjVKM2ZOYkxTYzhGbV9HTlE0ZXRRYmg5QndwUml3Y1BiSGtZT2l2TUFHc3FCNzJpN0RLempkN2pWOWw5Z05lVHN6VmtCTTBTRVc1NzJaRllVTUxYTHZhcHVQM3BNMy1HVUttb3ExVnlIejBnUDVfYm5kOURwSllWZ2d6cGpianl2a3lXM2R6TDZfb21wclA4UkZFSWRMdEZuczNhU1NmRWFBNVBybEhHZGtWRWt0VHJOaENPeEQyTHJlRElZaDN4aTY1OGFnZVY0WFhuVkp4ZDZPN1kzNWVHczRtR0dDdVB5bDVGQ2NlOHdTREpGcGRZOHhzblZ5eVNYemYwWXRrTFYyYy1OZ3RpMW5pUjJjN1RkN20tUlV2WEhEUENGWm1qaWpEdmZ1UkVQY2JLc2hCY3JJZ3dn?oc=5)
+
+---
 
 ### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
 
@@ -520,26 +540,6 @@ Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNH
 <span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L1)</span>
 
 Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRndiVnJBWU1rcXZMNzN6Sm5mNjRpWFdVN1hVd0tXMTlJamx3a2FvNW41TjhXQVB6am1Z?oc=5) · [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
-
----
-
-### [im in the black and the guy in blue is a women beater. he now has a major concussion broken nose and a brain bleed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L1)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
-
----
-
-### [Kansas City performer suffers brain bleed after local Christmas performance - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tIZGlCc3RPYUVpOVp1Y2UzSXR2M3lNUDU1R1dqbzRQQmF5SEt0Q2xQT1JDLXVmRVZ0eTRhZHM5NXppQzNyOG50SzZPRnZ4TFFaR2dsaks2eVhmdVNXUUk5Q3Z2V1o5UExqY1hlNXA2TlVINWhXaWxxc2JmeEZueW9wWG5KZll1aEpWaHEzSzJZZ0V0bEdEWEM3YmJ6LXQwRTUxUm5fWDlTcW9pcDMyeUFrYW1KdXpJeTZtRU1OUkZWcHQyN25F?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L1)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0tIZGlCc3RPYUVpOVp1Y2UzSXR2M3lNUDU1R1dqbzRQQmF5SEt0Q2xQT1JDLXVmRVZ0eTRhZHM5NXppQzNyOG50SzZPRnZ4TFFaR2dsaks2eVhmdVNXUUk5Q3Z2V1o5UExqY1hlNXA2TlVINWhXaWxxc2JmeEZueW9wWG5KZll1aEpWaHEzSzJZZ0V0bEdEWEM3YmJ6LXQwRTUxUm5fWDlTcW9pcDMyeUFrYW1KdXpJeTZtRU1OUkZWcHQyN25F?oc=5)
 
 ---
 

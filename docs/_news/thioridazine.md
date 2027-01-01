@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thioridazine. 10 predicted indications."
 permalink: /news/thioridazine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Thioridazine News
@@ -64,6 +64,26 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk9T
 
 ---
 
+### [The Great ADHD Debate](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Mishpacha](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0g2VWJsVW85ZVN5THdtNDNDWFBjT1BSQ3VPcC1hYUtDQ0FIaFFMWEt6WHlOdFhCcWthSWJZTVRvSEk1cXBIeGNkenlCU1VtZTBtSFJCOA?oc=5)
+
+---
+
+### [Family bonds predict how children with ADHD recover from earthquake trauma](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlI3RW9pSEx5NkNlZW1KQ0JtUEhOVFFUbnZ2MUp5TmZfUFdFX0NkMTVQc3BIZXhRU0pSb3JqQzVCb1RBTkxhX0V6OUVZSHRabnd0bUVjTmpmR21oY1A2V0ZKX3B3YXoyQm5VSFJnU0dCZUNCVHZ3ckl1V0xLbTBqVHhQeDlwdEk2aFY0OWROSlhiVW85TlVoYUdFS2hRS1d5?oc=5)
+
+---
+
 ### [Woman having manic episode becomes aggressive at home, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
 
 2026-12-30 <span class="news-indication-tag">manic episode</span>
@@ -76,7 +96,7 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ### [Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4zTHJvSzlUVE03djNBWVVCQUw4ODhyeTVkRGpfb1VYVTRfMllsd0V4TlA3OHg4RjZzQTR1ZEtsNjQ0SW90bTAtN2lDWUEzWVpJTFZtZURrY1R6WGotbWRULXhRYUtpZVhzT2pxZ2t6dk1wS1Y1?oc=5)
 
-2026-12-28 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">Tourette's</span>
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Tourette's</span>
 
 <span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L4)</span>
 
@@ -521,26 +541,6 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [KTNV Las Vegas](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3BQUXhZWnViSTRuSzNLSUZ4U215R2JjNHVXblN6MzdxazQ4Ti1oVmRTTF9ucTdvLVM5R09JVUtMZU1LQnRkSGt6SVhrS2NlRUpmOGZlQ3cyZWJfalZIYlFBelZ5Y3FnckZ3cm9fQ2JxUmVKd0JOMU12SHlVaXdwSE1aWXpBajVxTkZMN2NKVG83YlFnaTU2aU1uRUZCNklXVkdIZGFUbk1lTHNyamRqNGYybS14OENTd1duLTF4WjFVTElZ?oc=5)
-
----
-
-### [6 practical considerations to inform the care of kids with ADHD - Health Exec](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0FFbGdqWTRJT2dHSXJLMEZ4Y0tMRXJFU2I5MVlvUk1RcVRRQTh4Rzh1Tm1GcVRkU3RRQ1V2b3dYckVUaTRoWGFiN1hpc1FJcmhnU1hLbmlaR05hOXppc0p4eEFHVklqa0lqYkxJZ2g1Mk1uS1RRTEpGSU9fbjRyTmdLcDlIWkRpTEVweVBRU0lmbDJQOUhqWlB1Mko5endwRkE5dVBYWEw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Health Exec](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0FFbGdqWTRJT2dHSXJLMEZ4Y0tMRXJFU2I5MVlvUk1RcVRRQTh4Rzh1Tm1GcVRkU3RRQ1V2b3dYckVUaTRoWGFiN1hpc1FJcmhnU1hLbmlaR05hOXppc0p4eEFHVklqa0lqYkxJZ2g1Mk1uS1RRTEpGSU9fbjRyTmdLcDlIWkRpTEVweVBRU0lmbDJQOUhqWlB1Mko5endwRkE5dVBYWEw?oc=5)
-
----
-
-### [ADHD symptoms in girls can be easier to miss, Boston psychiatrist says](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGRVM2gwSXFaaGJ4MFlQdUVJQUdyb1dKck5fZW1YSzhtSXJWMEdoT1Y4cjJCM01pR18ybUNpOHpiWXUwa09PcTE5VjYxZVp4YmtnRFNqcW1TSjl4WW9HTUVQU2I0S3JvSC11REVJV1pLeXFXcUd3RjREcERRV1AwZ21KNHJ4LXVjVUhIVTBHWlZHOFhvOW5WOWx5NldxOW5oRnZnb1J2aVFuQVU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [WCVB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGRVM2gwSXFaaGJ4MFlQdUVJQUdyb1dKck5fZW1YSzhtSXJWMEdoT1Y4cjJCM01pR18ybUNpOHpiWXUwa09PcTE5VjYxZVp4YmtnRFNqcW1TSjl4WW9HTUVQU2I0S3JvSC11REVJV1pLeXFXcUd3RjREcERRV1AwZ21KNHJ4LXVjVUhIVTBHWlZHOFhvOW5WOWx5NldxOW5oRnZnb1J2aVFuQVU?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMihwFBVV95cUxONG8xME9FcVN1bWhRYWxGTkh4Q3FnVm90YWdfMktFQVJUYWtLamJRNEthbWxWV3NYM2JBTFl1YmpIaml3ZXZaTFZOVkNnakJVd2RILVdUOEpPblIyR0N0SXVZWWZ4QjJ6QmdYRkItak1HX2ZLOTRSSlh5aVBJR0UzUmliVE4ydm8?oc=5)
 
 ---
 

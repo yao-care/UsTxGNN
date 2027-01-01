@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Travoprost News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+---
 
 ### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBw
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON01Da1NpM2N3MU9SNlZkYk1EbG56TVRzUVE2dHQzS3h0WHViRU9XNXhIRVdUek1sdGJiTllvdll1bmEzMWg4akJOMExkaEVOYW5va2pSamQ5MVdhbHF1QVJqTkRocW04VkpIbTZiaTFfSGc3dVRwaXgyT2xnN0E5Yi1BYXF5MWNvWjJUQXB0Z1pXcFlFMGpTaWVXemlwbWlGMGJrQWd5LURYQQ?oc=5)
-
----
-
-### [Turning 40? 5 Eye Health Warning Signs You Should Never Ignore, From Glaucoma To Cataracts](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVkJEdjkxLTV5STFUNXdicElLLXk1QThyLVRBU0pKOFZPdFRSUTNPQ1cweUFSZGdNQ2JTMWhGNmJ0Y1F5Z0NCOFdpcHRQZlVyTE5lRlczd04weWFEdlNZUG0zdU52U2JPYVFZQkFLVUtVXzVDT0xSd1RDZlVna0UyYkJtbjV2MXdKQU9XQU1NMHRIcUFaUkNJY0s5VVR0VmpDYlRUMks2QmZXa09TRFlwWk1mbERSMWRLaEhVWG90NFdYbmhhOU51TDJDNHhQV2lfTVgtVk0wVDFQZGtGOXBRSV85Mjg4Q0Z3UUHSAe8BQVVfeXFMUHdXTjJuRVUwOURMeW1PMVhGb1RPQXJBM3MyWnlNZzl4UkQxSW4wcEYzS0dOa01TUGF6MlNULVliV1NucU1zT0txYXZBcFJjb250Vm9xUDNSSVUzUVkxaUotczkwSk9iX28wVktCTFJJUlp2bDNnWlRvU0NHMlM4a0xjU21jS3FZWkwzRDBJQXAySWMxVV9ybnkyenE0WWM3eXZZVHNTa2RHOGxOMkh0Mk9uWjhxMml1M29HS1Bfbi13S3FuM3Rsd1o0YThyblh5a3JTc2NnbUVVSHRzY1JMRE1FbjM4MXhUZGo2cHFtUjQ?oc=5)
 
 ---
 

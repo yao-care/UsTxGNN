@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Cyclosporine News
@@ -51,6 +51,16 @@ Source: [Atlanta Black Star](https://news.google.com/rss/articles/CBMimgFBVV95cU
 
 ---
 
+### [Woman with ruptured brain aneurysm transported by air, Athens OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1E5VFFsRllUTVlZWFFOekZkOE56ZWppV21USFBTc1BjT0thLWJVWk9DSlV4N1FxZFFUakRfblhqNDBjOWpWQnh0TUJsREdpeUw5ZTdzaFlnX2V3aDhhT0ZGVTlSZzRQaEVIX0JtaWk0WDZaaTYya3pvVUZRLU1LUGFuaFJKUFFyMllWQVNfV2R3Z181b2VrMklqdFMyMDNRejRRdmFPTnN4UnItRDRlQUFwMV9JR0pVeEdBd1plbDFUa2xy?oc=5)
+
+2026-12-28 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1E5VFFsRllUTVlZWFFOekZkOE56ZWppV21USFBTc1BjT0thLWJVWk9DSlV4N1FxZFFUakRfblhqNDBjOWpWQnh0TUJsREdpeUw5ZTdzaFlnX2V3aDhhT0ZGVTlSZzRQaEVIX0JtaWk0WDZaaTYya3pvVUZRLU1LUGFuaFJKUFFyMllWQVNfV2R3Z181b2VrMklqdFMyMDNRejRRdmFPTnN4UnItRDRlQUFwMV9JR0pVeEdBd1plbDFUa2xy?oc=5)
+
+---
+
 ### [FPJ Exclusive | My Mother Never Gave Up: Sangram Singh Recalls Battling Rheumatoid Arthritis, Opens Up On - Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cUxNanNDRlV2Q3p0cnVZVEd3eEtoOWdydGVrYkVvUDhLMXVmbWMtVTZPaVdTa1hTTWs2blNpTHRTOXJVbERNMXg1eS1DS01OT2VONHQzOVpfemp1V1BwclpEclZCd0VjZXZHVmI3em02X0Q4N0dWWGpRd1dSOElSVE5FbzN5QXpraUwxRGhSY2JjR3ZKdXRCT2xITkpfU2pTa2ZEZEN0a08wNDk2YkZTMnlSR2FLSUlobGN5YWxZcjQwNXJHMkJPOG41VGFUejRtTEk2NTNWTXJBUFVUeDJTYzBjNWhpLTdEWVV6VUtjUzB5d0NRNzlsQmNDNTdkdUkyVUJ1UkhV0gGIAkFVX3lxTE5KMFE2NGJfRGFMY3EwcGdYby1NZ3l5WTJENFRNcXcyQmk5SU42N1JDUzVVVmhpejRWaGRwMzZpcmtMRFphbjJCODZyZmwtdWdDLWEzMW1RMlZ5am94R25BdlJUalNKSlVwcmV1ejRUcmZHR3NJREt0WVpEUEtZY21ValBRNUhGelpNbWJwcFlRWDZwbXRyb3ZRRXJVSTVPV2FtZHIwTFZ4eG1IeWx5d1BWSDU1bmdGTUU5U3A4YXoyaFVuT292SF90aHFPbU9SQk5YdWdQTmFhY2JzZ214ZjhTTEhrM1NYQy1VRXE5NWhlZTBFbzBZeTVURUJPWmg0cW5vS1M1czZ2SA?oc=5)
 
 2026-12-27 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -68,6 +78,16 @@ Source: [Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cU
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [The Edinburgh Reporter](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHBoZ1J6aTdxUmVxRnRPUUc0S3EtVmxIZGJ5S002aUYxRXdBcXdQUnV4RGItZmhfS3QycTYxX01wdlZiSndUWF9BaXJtTnRGNkVKMVFyN2Y4WlVlaUVuc2ZlV2tkZzR3VmtiVWJRdUdPaUZQdHZLVkhxT01fSzlad1dYdlIyRWVqWTNUbTdGTmlEdGZSeHF1cHJNdzRld0huRldfeHVyMm90c0U?oc=5)
+
+---
+
+### [Clinical Case Presentation Showing That Coital Cephalgia Warrants Additional Attention and May Suggest an Intracranial Process Such as a Cerebral Aneurysm](https://news.google.com/rss/articles/CBMingJBVV95cUxNUGMtNmdHeWdESWRHOGZrSFYxTnA5aVE4RG5WQmRlQzJwTEtDOEloSUFRc2EzOFd3U0lZa3RSUHVJUmY1TnYzTnVSX1NzWkxRNDRyb0E5eEs0X1E3MzNEdl9FTldjc3ZrSzlYQTNKT01JRXpfR3A1ajBIbHFqdVQ4UmE1Q2RSUkVzcEN4ZEptR2J3cDg0NmxuZy1qRWJta2piRWlLQzUxVVZHT2lQNGJxSl8xcVFsUFFvaWlvU2ZwQTA0UFZncFdTeE94R0lpaE4xU3hTR3p0TzRUS2ZvMVgwc1c0TkN0NUgtejRPcHBVcjB1Y0ZKczBXalh4b0o3U3cwYnhFSnJpZ09GRFRDQUI4YmZNNk5BTlJaZmxFUTln?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cerebral aneurysm</span>
+
+<span class="news-basis">Link: “cerebral aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNUGMtNmdHeWdESWRHOGZrSFYxTnA5aVE4RG5WQmRlQzJwTEtDOEloSUFRc2EzOFd3U0lZa3RSUHVJUmY1TnYzTnVSX1NzWkxRNDRyb0E5eEs0X1E3MzNEdl9FTldjc3ZrSzlYQTNKT01JRXpfR3A1ajBIbHFqdVQ4UmE1Q2RSUkVzcEN4ZEptR2J3cDg0NmxuZy1qRWJta2piRWlLQzUxVVZHT2lQNGJxSl8xcVFsUFFvaWlvU2ZwQTA0UFZncFdTeE94R0lpaE4xU3hTR3p0TzRUS2ZvMVgwc1c0TkN0NUgtejRPcHBVcjB1Y0ZKczBXalh4b0o3U3cwYnhFSnJpZ09GRFRDQUI4YmZNNk5BTlJaZmxFUTln?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [Morning Honey](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTlYaUVyVTB6bkw3cHNickRXV2Q2aEQtWm90NjZxRGVPRHJvMXpxeFNuME16bzRjTVlqTjRGZlM1QWhlY3RRNnBiajcza1dUWkVmak5EUWRYaGNkQUUwRU1DdEI2SVViZXp3cWlLLUxJa0JTZ1pxbXktcFlxYVpZelpOQ3phR01YR29ocTZuUkFFajI5Q09PSkowdUh3UlU?oc=5)
-
----
-
-### [Penelope Cruz Reveals She Filmed La Bola Negra Dance Scene Amid Brain Aneurysm Scare - Zoom TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1RXZW9qZVRxWVJzUnBGVnNta1dGRmlTQXNrZGxaWXk3Ry1ING5CaEJubEZKUGlEQ18zcEpJTWJvQ2wyc3lLUUtlNmo2aWpzSmtXbG8wZVlyLW15bHdhSm1LLWVqV1Q1aVFnbmw2R1hGM3BCQ3FmeXd4a2t6cVJqZHdNa0RQSGVhclRZOERhRVBWd3F3SU5OTTJ4SlFQemtHZ3B2QjFhYVpRQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Zoom TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1RXZW9qZVRxWVJzUnBGVnNta1dGRmlTQXNrZGxaWXk3Ry1ING5CaEJubEZKUGlEQ18zcEpJTWJvQ2wyc3lLUUtlNmo2aWpzSmtXbG8wZVlyLW15bHdhSm1LLWVqV1Q1aVFnbmw2R1hGM3BCQ3FmeXd4a2t6cVJqZHdNa0RQSGVhclRZOERhRVBWd3F3SU5OTTJ4SlFQemtHZ3B2QjFhYVpRQQ?oc=5)
-
----
-
-### [Penelope Cruz recalls brain aneurysm scare right before filming pivotal scene in La Bola Negra, says she will never forget those days on set - Hindustan Times](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSDcxRkRsVGFLYU8zaTNpeHNIcERmSTFUSUFXdUUyTW9IR0RKTEpJRlF1UlBCMmY1MlhGWF9YRXQyZTdiWFB2UjlMbXVNYk5IVzBtTVZEX1V0bFdHdlFTb2hmQjRvNzhtcnZCcTB5R2JDYUZJbTU5bTNLcW9HT2Itb0NUWEpDUzI2SXVDd0FFcTNNdUdYV1NFN25mVWFhWU9zME5mZ014UzBuaXpCbWk2aUs5Tnp4VXlGSXdTMDdRcUdvWVpTN1ZOekhnMHUtVWVUVkRnVFU1Q05MQ0o3T2ZDNlBQTFlrZzBWQWlhSHRsaVRFQzRpQ0swSTFNMFY5TVJtMmVZMjVGNnRYNFdGUWJEdEZLV3JCUWpDTzN4MXlzcGdhY3IzOWRQTVE3SVJhMVlWbjFheVZlcF9QWlk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwJBVV95cUxQSDcxRkRsVGFLYU8zaTNpeHNIcERmSTFUSUFXdUUyTW9IR0RKTEpJRlF1UlBCMmY1MlhGWF9YRXQyZTdiWFB2UjlMbXVNYk5IVzBtTVZEX1V0bFdHdlFTb2hmQjRvNzhtcnZCcTB5R2JDYUZJbTU5bTNLcW9HT2Itb0NUWEpDUzI2SXVDd0FFcTNNdUdYV1NFN25mVWFhWU9zME5mZ014UzBuaXpCbWk2aUs5Tnp4VXlGSXdTMDdRcUdvWVpTN1ZOekhnMHUtVWVUVkRnVFU1Q05MQ0o3T2ZDNlBQTFlrZzBWQWlhSHRsaVRFQzRpQ0swSTFNMFY5TVJtMmVZMjVGNnRYNFdGUWJEdEZLV3JCUWpDTzN4MXlzcGdhY3IzOWRQTVE3SVJhMVlWbjFheVZlcF9QWlk?oc=5)
 
 ---
 

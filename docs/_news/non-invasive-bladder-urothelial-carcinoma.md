@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma) News"
+title: "NMIBC (non-invasive bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma). 27 articles, 2 related drugs."
+description: "Health news about NMIBC (non-invasive bladder urothelial carcinoma). 29 articles, 2 related drugs."
 permalink: /news/non-invasive-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
-# non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma) News
+# NMIBC (non-invasive bladder urothelial carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma)?">
-<strong>non-muscle invasive bladder cancer (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about NMIBC (non-invasive bladder urothelial carcinoma)?">
+<strong>NMIBC (non-invasive bladder urothelial carcinoma)</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “non-muscle invasive bladder cancer” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “NMIBC” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “non-muscle invasive bl
 </ul>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [PIVOT-006 Top-Line Results of Cretostimogene Versus Surveillance in Intermediate-Risk NMIBC - Max Kates](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSXY1amtfTHVyaWw1ZERtZDFIbmFiSU5pYzNMbHp2YU5JaWFhaklkajNCb1JXLTVqaXBZcjNmZHQ1bXpSeUI5U3JrcFZoRWZoYVJqb3p3NFRZLWktRjhlN2ZyVFBrZHBobmtINTlweThpNTBGaWVWcXJyMTgzSlJoMV9aRVUtUVVJUzZPZ3dRcGQtOGszUHdqbi1HN0R5ZTRuSkZEdFl2RldtQ1NTUEEwdWV0UlNWeHM3cFliUThadUFha1BnTldsRU5EYWVfdjlGSUFiblJJcnRDR2UxTXNSZlRDalRJckpGYXBmeWo0VXVpQWtUUzUyUzRB?oc=5)
+
+2026-12-30
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSXY1amtfTHVyaWw1ZERtZDFIbmFiSU5pYzNMbHp2YU5JaWFhaklkajNCb1JXLTVqaXBZcjNmZHQ1bXpSeUI5U3JrcFZoRWZoYVJqb3p3NFRZLWktRjhlN2ZyVFBrZHBobmtINTlweThpNTBGaWVWcXJyMTgzSlJoMV9aRVUtUVVJUzZPZ3dRcGQtOGszUHdqbi1HN0R5ZTRuSkZEdFl2RldtQ1NTUEEwdWV0UlNWeHM3cFliUThadUFha1BnTldsRU5EYWVfdjlGSUFiblJJcnRDR2UxTXNSZlRDalRJckpGYXBmeWo0VXVpQWtUUzUyUzRB?oc=5)
+
+---
+
+### [Patient Education, Safety, and Expanding the Pharmacist’s Role in NMIBC Care - Pharmacy Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVU2MGt1OUFoNTNNblhGV3VGYmxRRURfdXVrRHFUWVVrYjZKZm52Z2NCWFZNV3o2UUVYZ2VzWFNsSWZjRHc1Unh6VTlNa3VaMlkxQktiNnVFdUpBMVNnVVNyM0RGRDVuNldHX0dwS1hJanlWMmV0TmtibUI3VU5xY0tNd0JXZWFHSVhCQmlCNjNBeVNFZjRvOG93eHBwdThMRkVvQ19mLUVudk9QN3c?oc=5)
+
+2026-12-25
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVU2MGt1OUFoNTNNblhGV3VGYmxRRURfdXVrRHFUWVVrYjZKZm52Z2NCWFZNV3o2UUVYZ2VzWFNsSWZjRHc1Unh6VTlNa3VaMlkxQktiNnVFdUpBMVNnVVNyM0RGRDVuNldHX0dwS1hJanlWMmV0TmtibUI3VU5xY0tNd0JXZWFHSVhCQmlCNjNBeVNFZjRvOG93eHBwdThMRkVvQ19mLUVudk9QN3c?oc=5)
+
+---
 
 ### [Relmada Therapeutics Submits Ind For Ndv-01 To Initiate Phase 3 Spectrum Program In Non-Muscle Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMilwJBVV95cUxQeWVrRWJUMWZTSU5vNVROblVITlo0Tmg3c2pSbllzOXVVRlZ4TUFHcWdLdFRvS3Y2SjIzMVhHaDVLQTVfM1NZb2JMc2oyVnpaMkZma0hZcUMzREM2b2ZDTHBZbUJZaHZyNlFVS3p0bVFkQWFFU1J3WThUVlptNnM0STZfSTBIaTdFemdKRG1JaEFUOUsya09fbDVkdkxxRjJ4SkxDMkJNQzFxcW85RENaMUxvNEJCWmhUdkp5Z0d1eU52VlRGRkZSdXRkck9zbFJtaGtva3BSVUxHbUxlNGc5RGRoUjVNX3k0RFJYQmtNVUgwRmRFOGNpLWhEdlVRNlExdnVUVnJmOUpRTDNvQXBrZVphR3IwQzQ?oc=5)
 

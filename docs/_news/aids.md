@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 41 articles, 9 related drugs."
+description: "Health news about aids. 38 articles, 9 related drugs."
 permalink: /news/aids/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>41 news articles</strong> and 9 related drugs.
+<strong>aids</strong> currently has <strong>38 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (41)
+## Related News (38)
 
 ### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
 
@@ -348,30 +348,6 @@ Source: [Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeX
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
-
----
-
-### [‘Mommy, I’m going to be okay’: 19-year-old Memphis woman, mother share journey of living with HIV on World AIDS Day](https://news.google.com/rss/articles/CBMipgJBVV95cUxPeHZiczhVZkw4WU5ZT0x2a25mLWRNZThBWUF4dE9aVjlwRHRmOUxvYzFUTXRaRDBfNFBacGwxOFdRaGR3TmFRQ0RLdHZqRDNURkdLYzd0V2FZbUxJSW1aUy1mOTJpUXVMZ253RE9fTm0xbzhkYndENkJxcWtvaXFWb3dVMEhENWRBNHpnZHpjT0FaWWU5aXpjVzlzRGxPWlV0VWl6eDU4a3BIbGh0NFJBVG91ZGZXQUJtUE1fYlkxUm41QmhMVmdLWmNsdzlyZ1piRFFGNHkySnRZZ2JoaDJTaVJLRkloMzBsLU9XSzRCYi1pQ0M4UmNweFJhUGRWcTRfckRQdWNsYUZCS0k4RVBjREJwbW02RTJVUEdoUl9kRldEekJ3MVE?oc=5)
-
-2026-12-02
-
-Source: [localmemphis.com](https://news.google.com/rss/articles/CBMipgJBVV95cUxPeHZiczhVZkw4WU5ZT0x2a25mLWRNZThBWUF4dE9aVjlwRHRmOUxvYzFUTXRaRDBfNFBacGwxOFdRaGR3TmFRQ0RLdHZqRDNURkdLYzd0V2FZbUxJSW1aUy1mOTJpUXVMZ253RE9fTm0xbzhkYndENkJxcWtvaXFWb3dVMEhENWRBNHpnZHpjT0FaWWU5aXpjVzlzRGxPWlV0VWl6eDU4a3BIbGh0NFJBVG91ZGZXQUJtUE1fYlkxUm41QmhMVmdLWmNsdzlyZ1piRFFGNHkySnRZZ2JoaDJTaVJLRkloMzBsLU9XSzRCYi1pQ0M4UmNweFJhUGRWcTRfckRQdWNsYUZCS0k4RVBjREJwbW02RTJVUEdoUl9kRldEekJ3MVE?oc=5)
-
----
-
-### [Atlanta woman living with HIV encourages others to get tested for virus, fights misconceptions - CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3WktMNFowZ0tzTlM2ZklNR2lrODhIMFRIRzBHQWdINjJjTFVlN0l4SlVRVHFVN05fb0Q4SjFyQWwwRzRrR2dKby1qMmdlQnc1dF9sSW5SVXlRS2NUM2hhWWNxR3pfUkd3aVRYa0ZSenhZQkl4T0NhR1ZiU1lWa2lKSkJxcV9VVTdmU2d2M1h5WHdsX1c3Q2ZPNmhPR1BGZzhYeVo3empVNWhFZjBpaXh5ZV81X2ZMZXRZTG02UmJEckhPclVVbw?oc=5)
-
-2026-12-01
-
-Source: [CBS News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm9GMjg3WktMNFowZ0tzTlM2ZklNR2lrODhIMFRIRzBHQWdINjJjTFVlN0l4SlVRVHFVN05fb0Q4SjFyQWwwRzRrR2dKby1qMmdlQnc1dF9sSW5SVXlRS2NUM2hhWWNxR3pfUkd3aVRYa0ZSenhZQkl4T0NhR1ZiU1lWa2lKSkJxcV9VVTdmU2d2M1h5WHdsX1c3Q2ZPNmhPR1BGZzhYeVo3empVNWhFZjBpaXh5ZV81X2ZMZXRZTG02UmJEckhPclVVbw?oc=5)
-
----
-
-### [World Aids Day Enlightening Oral Signs - Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
-
-2026-12-01
-
-Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0d9IBfkFVX3lxTE5heDgyUU93cGNGcW1abWlCMlFDREVsVXNxbzAyTTRPb1FSOWhvaXFWekxCZlVIbF9lSzFRVHdYOFdzRkxKSG9vNnctRDhFVWRXYk5mbWh5cTVSbDVYdW1PUV9Vdm1Ed0YwMnhZZTZDNlRWWnhNbHpma3VnN0d0dw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about Alzheimer's (alzheimer disease). 50 articles, 1 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Alzheimer's (alzheimer disease) News
@@ -31,6 +31,22 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </div>
 
 ## Related News (50)
+
+### [Is Cuba's newly approved Alzheimer's drug linked to US airstrikes?](https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS0xN25xSjVZcjNUTQ?oc=5)
+
+2026-12-31
+
+Source: [Snopes](https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS0xN25xSjVZcjNUTQ?oc=5)
+
+---
+
+### [The new diet that slows down dementia - The i Paper](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmpOR3R2U1pab1c4Ml92Rm9Wb0FKaFg0U214N1E4aVVLSkg3OXF6Z2xuRUNpUU5oLVpTc0V0RjhXMG5jOVU4NjkzNmQzMWduTEtFQmxyZW02ZGZlZ1I0TUdtTnB6ZXNMVGhNMUtmVHI3VU9sTWxNQUhybXQ1cnVCSWdzNA?oc=5)
+
+2026-12-31
+
+Source: [The i Paper](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmpOR3R2U1pab1c4Ml92Rm9Wb0FKaFg0U214N1E4aVVLSkg3OXF6Z2xuRUNpUU5oLVpTc0V0RjhXMG5jOVU4NjkzNmQzMWduTEtFQmxyZW02ZGZlZ1I0TUdtTnB6ZXNMVGhNMUtmVHI3VU9sTWxNQUhybXQ1cnVCSWdzNA?oc=5)
+
+---
 
 ### [An Early Signal of Alzheimer's May Be Hidden in The Way You Speak](https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJkSXFDUUNTOUZNY0I3VmJKSXZNVld3SUVheEJiWlhzeHF0bDhsLWtWVjFUb1M0bUJIVHprRTc5RWE4bm9IVk51R0piZTRmbExJM2lMZ0xMTFE0Vks1UUhoMzFVQWNUWURMSkJwbUlUQ3hVNnRYOTFUTVNuZXpTRkI0RkdXcGxNVktnN2FDcTB3Y0U4RDBrbg?oc=5)
 
@@ -413,22 +429,6 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGp
 2026-12-20
 
 Source: [Punch Newspapers](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWkgxMEE0VFE3cTN2MEFjcWtVTEpYTTlldmo3YkRjdnVINlhjZzVLZEkxblNhQUFZdG4yMVRRUXpwdWxuWWhBZFp4cFdKU1hSdUxzVFZyVk1SdUFGU1RjYjR3cjY0Mm9jaE5SblBOY3dCbzFtYWR2ZG9lV1NpWEk?oc=5)
-
----
-
-### [Scientists Say the Amount of Exercise You Need to Lower Your Dementia Risk Is Less Than You Think](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYmFxM2JlX3huazByRzJEVzJoTDc5SWVSVmpUUkJyRW5TYXYwWFdLMGZURWVJOU5XaktKU1hSSFB6bzA1SjcwZFdQZnEwY1VWTVVMRGthUTZqNzhtOWt3VFloUWlRdm1EQmkxQWVKemtkZV9JNHdjdEpNRWxnRWJkUWEtemlLR1RBc3VsSFFDdVZITTlF?oc=5)
-
-2026-12-19
-
-Source: [Prevention](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2NlYmFxM2JlX3huazByRzJEVzJoTDc5SWVSVmpUUkJyRW5TYXYwWFdLMGZURWVJOU5XaktKU1hSSFB6bzA1SjcwZFdQZnEwY1VWTVVMRGthUTZqNzhtOWt3VFloUWlRdm1EQmkxQWVKemtkZV9JNHdjdEpNRWxnRWJkUWEtemlLR1RBc3VsSFFDdVZITTlF?oc=5)
-
----
-
-### [Early Warning Signs of Alzheimer’s May Be Easier to Miss in Women](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
-
-2026-12-18
-
-Source: [Health.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwVWxxSF9uZWJTSGxtcXBqc2NZVk1fSXNscEhWMkJvVVF2M2N6Y1BRMnEzbFdWbVoxbjI4T3ZVTFFPaXNocWdPNDV2Q0tSTVdZSlVXOXNKcjVQRzhad2hqNEpqa3dQVjZCWU44QkNNVVJyazFO?oc=5)
 
 ---
 

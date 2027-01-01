@@ -3,9 +3,9 @@ layout: default
 title: "ischemic stroke (cerebral infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ischemic stroke (cerebral infarction). 6 articles, 4 related drugs."
+description: "Health news about ischemic stroke (cerebral infarction). 7 articles, 4 related drugs."
 permalink: /news/cerebral-infarction/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # ischemic stroke (cerebral infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about ischemic stroke (cerebral infarction)?">
-<strong>ischemic stroke (cerebral infarction)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
+<strong>ischemic stroke (cerebral infarction)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “ischemic stroke” and
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Multifocal Ischemic Stroke and an Aortic Valve Lesion With Negative Blood Cultures: Infective or Sterile?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxUUFpPcVNGNHNWU2xVTGstdm5zWVlxZHA0Vms4ZXBRemZwcWQwZGVuNnBTbTRSNXZGQXRUXzRZWWFpWjg4SklOZmRubjJDbDh3M0FkbnZXVU9EUks1WHAwclR0R2hvZGlTbnFwMGZhOUV1Tlg5YW5lODVYaEF1UEYzZGlkVENOa0tYRGpjeHZtT0F3MmZkODd4MFViamJWUjF1WlpzODFKbW1iQXRHNkpPNzlGQkFqc3dOb21wX2RaSjI0WVdfWnZhdnAzTmRadXNaVE13NnNvUQ?oc=5)
+
+2026-12-30
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWxUUFpPcVNGNHNWU2xVTGstdm5zWVlxZHA0Vms4ZXBRemZwcWQwZGVuNnBTbTRSNXZGQXRUXzRZWWFpWjg4SklOZmRubjJDbDh3M0FkbnZXVU9EUks1WHAwclR0R2hvZGlTbnFwMGZhOUV1Tlg5YW5lODVYaEF1UEYzZGlkVENOa0tYRGpjeHZtT0F3MmZkODd4MFViamJWUjF1WlpzODFKbW1iQXRHNkpPNzlGQkFqc3dOb21wX2RaSjI0WVdfWnZhdnAzTmRadXNaVE13NnNvUQ?oc=5)
+
+---
 
 ### [Identification of microbiota-host genes associated with prognosis of ischemic stroke patients with overweight](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTm1DMHdSOGxYcjN1WjA1NmY3U3NYb1B0QU0yVmNnUTlIWEVjZVlnMzUtNzhNdVU5cGtLSnhLM29pN0dpbkY3RTU1eVRwS0lnU2J0QV80MURvRFgzaU04ZHYxMmN5THotVXZYamd5YUwzc291a2VDMWpWTFBWYnhibkJEWElXUWhQSnRKaGIwUTNKVHFmQjFXRXc4T1VURHRKbmo3VjRpMHhPQQ?oc=5)
 

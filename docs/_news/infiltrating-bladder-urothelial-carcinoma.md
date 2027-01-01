@@ -3,9 +3,9 @@ layout: default
 title: "muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma). 9 articles, 2 related drugs."
+description: "Health news about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma). 10 articles, 2 related drugs."
 permalink: /news/infiltrating-bladder-urothelial-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)?">
-<strong>muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>muscle-invasive bladder cancer (infiltrating bladder urothelial carcinoma)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “muscle-invasive bladde
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Validation of BCG Failure Definitions and Progression Risk in Non-Muscle-Invasive Bladder Cancer - Paolo Gontero](https://news.google.com/rss/articles/CBMijgJBVV95cUxQYU04YnRFSjJLamNiRG5aVTVNVTZjMWhQd2FhTzNIRmtqdnA4elNMY0ZQX240dF9ZZ1VXa1FzV2RwOWlRM0JSNEtuNm13S1BQbXhBU1Z0aXF3QUtLbHlxSGF4OGxubEUzclFqRndsLUQ5OUtwSzJuLWJxUjlXY0J6cEY5MEw4bVZ5ZVRKbmZabU9sZk5oMmx6LWQ4NUc2VDMtN2JocVc1a0dPRkp2cVNFV0NJU2hhZVlGR0Juc2xYcTEyUnZsX0VLd1JQZ0VJcWhKRnJsc0xFTTUxVEFrbUs5Sk5PYXNqc283TnFQa01YaU1NeFhfV2MzaTNZZ0Nfa1BmY0F6alpsbHdOY0dpZlE?oc=5)
+
+2026-12-30
+
+Source: [UroToday](https://news.google.com/rss/articles/CBMijgJBVV95cUxQYU04YnRFSjJLamNiRG5aVTVNVTZjMWhQd2FhTzNIRmtqdnA4elNMY0ZQX240dF9ZZ1VXa1FzV2RwOWlRM0JSNEtuNm13S1BQbXhBU1Z0aXF3QUtLbHlxSGF4OGxubEUzclFqRndsLUQ5OUtwSzJuLWJxUjlXY0J6cEY5MEw4bVZ5ZVRKbmZabU9sZk5oMmx6LWQ4NUc2VDMtN2JocVc1a0dPRkp2cVNFV0NJU2hhZVlGR0Juc2xYcTEyUnZsX0VLd1JQZ0VJcWhKRnJsc0xFTTUxVEFrbUs5Sk5PYXNqc283TnFQa01YaU1NeFhfV2MzaTNZZ0Nfa1BmY0F6alpsbHdOY0dpZlE?oc=5)
+
+---
 
 ### [Shahrokh Shariat։ Discussing Phase III SunRISe-2 Trial Results on Bladder Preservation in Muscle-Invasive Bladder Cancer](https://news.google.com/rss/articles/CBMid0FVX3lxTE1VdmNUdVR0cVQ3WjJQVGJQMm9EaUxjbkRORXJQeHc3ZWpmVFVqWG41TkJvcVNxZXdXNy1VWkVGbXZnNUpMREN1RmF2b3lIbXM0SnhjNEdjYlVvUHVFOV9IV3RQd1pqbGZtMWY4RGl6VEdqMHBhcnZF?oc=5)
 

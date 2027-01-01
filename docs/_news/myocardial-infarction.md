@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 40 articles, 1 related drugs."
+description: "Health news about heart attack (myocardial infarction). 49 articles, 1 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,85 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (40)
+## Related News (49)
+
+### [Three Days of The Year Stand Out For Heart-Related Deaths in The US, Experts Warn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkVyaTlibVFmSmtTSXFBTTE0bXU2bEI1N0t1VXM2ZDJTV2dxSmVENzdMWG1RdXlpalN2VG5XUHU1LWQ2YU1HQVF2a0hmakRhUGhQMkNuRHhEM3F0U0VoSlpUalRUb0pIVGppSDdGem1MME5LVUtmZ1JmM0RuZExMTjJnMVZpTDhKUUQwbWVuS0NSZXBaOWhtdWxScU1xNTZ3VEhpMzQ2Nzl3TUd6Qmc?oc=5)
+
+2026-12-31
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkVyaTlibVFmSmtTSXFBTTE0bXU2bEI1N0t1VXM2ZDJTV2dxSmVENzdMWG1RdXlpalN2VG5XUHU1LWQ2YU1HQVF2a0hmakRhUGhQMkNuRHhEM3F0U0VoSlpUalRUb0pIVGppSDdGem1MME5LVUtmZ1JmM0RuZExMTjJnMVZpTDhKUUQwbWVuS0NSZXBaOWhtdWxScU1xNTZ3VEhpMzQ2Nzl3TUd6Qmc?oc=5)
+
+---
+
+### [Doctor Punam warns never ignore heart attack sign many mistake for indigestion on Hogmanay - Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+2026-12-31
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+---
+
+### [NHS GP shares 'easy to miss' heart attack symptom mistaken for indigestion at New Year - Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+2026-12-31
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+---
+
+### [BBC doctor warns of 'easy to miss' heart attack sign common on December 31 - The Mirror](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTFKbHdZNkgzR2FQNWlBcXEzcnY5aEZoQjk5SkR5aklJYTFiekJsMkViWUhZWUNoVV9kX2o5azV6WW1MbzdFUkNVNG94a3ZHaTVMcjRoY0JfT016eUlzeWxEQnFBZl9IQWo3aEZvQjk3NnhfdE9rU0lHRmbSAYIBQVVfeXFMUF94eFd0UmFEcWl3UGVmZDFCTkZDSHppUFRtUWxyU2pRQkpTM0JPem04eGc5ZkQyakRfTTRZbU14TGtjbzJVRFFYRXc2aDZhR3ZyOTI3bEt1dzZSZTRfaWJRemthcXZJemxsWkdqeklFbGdLYnZMaTdaTWNoa1NWT2ZuUQ?oc=5)
+
+2026-12-31
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTFKbHdZNkgzR2FQNWlBcXEzcnY5aEZoQjk5SkR5aklJYTFiekJsMkViWUhZWUNoVV9kX2o5azV6WW1MbzdFUkNVNG94a3ZHaTVMcjRoY0JfT016eUlzeWxEQnFBZl9IQWo3aEZvQjk3NnhfdE9rU0lHRmbSAYIBQVVfeXFMUF94eFd0UmFEcWl3UGVmZDFCTkZDSHppUFRtUWxyU2pRQkpTM0JPem04eGc5ZkQyakRfTTRZbU14TGtjbzJVRFFYRXc2aDZhR3ZyOTI3bEt1dzZSZTRfaWJRemthcXZJemxsWkdqeklFbGdLYnZMaTdaTWNoa1NWT2ZuUQ?oc=5)
+
+---
+
+### [Can you have a heart attack without chest pain? Signs to watch](https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2N2djcwY2FYclpMdTBKS0hFdXNpME9Vb1B6OUZpRk9yd3RGaC1wSDRJcWxZdmFkMm5QRi1QSHRSSThMM2FCM1F1eTVvN0gyYWwyaGNQRjlMQWc0blVNTzJSRTUxakhnb1ZhX3k2SGFSUUgwby1vMkhmMnNmUndUQWRQM0l2ci1GM2piNkNwZkxENjVxMVNjUzBybnctQVlfcTZNNm1TWEpDTjRtNnd6Z9IBtgFBVV95cUxQcWdrMkNXSFZaeDV1XzJNYXREdzJmYzYzNXktOGc0RERqY2pQaTA1dVBiQmJSSXYxZjM5djFSYnNPSXpvRUh2Yno1OXppSG5QU1o3RnZEYS1wOHZpa1ExaW5CX3hpR1UtVzV6aHlST3ZtTnotOHVkcGRxOFliZFZfbzI5YTBmX2xOWk5nZnJ3V1pqcUh4YVVSS1JJd2EzM3BzeGVGWnR1WnB4eEdYQWZuRzBxNmItUQ?oc=5)
+
+2026-12-31
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2N2djcwY2FYclpMdTBKS0hFdXNpME9Vb1B6OUZpRk9yd3RGaC1wSDRJcWxZdmFkMm5QRi1QSHRSSThMM2FCM1F1eTVvN0gyYWwyaGNQRjlMQWc0blVNTzJSRTUxakhnb1ZhX3k2SGFSUUgwby1vMkhmMnNmUndUQWRQM0l2ci1GM2piNkNwZkxENjVxMVNjUzBybnctQVlfcTZNNm1TWEpDTjRtNnd6Z9IBtgFBVV95cUxQcWdrMkNXSFZaeDV1XzJNYXREdzJmYzYzNXktOGc0RERqY2pQaTA1dVBiQmJSSXYxZjM5djFSYnNPSXpvRUh2Yno1OXppSG5QU1o3RnZEYS1wOHZpa1ExaW5CX3hpR1UtVzV6aHlST3ZtTnotOHVkcGRxOFliZFZfbzI5YTBmX2xOWk5nZnJ3V1pqcUh4YVVSS1JJd2EzM3BzeGVGWnR1WnB4eEdYQWZuRzBxNmItUQ?oc=5)
+
+---
+
+### [New Year's Eve: beware, a heart attack can be mistaken for simple indigestion](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVBWnRhN19BN3AxTUJyOTQwdnJCSXFTbTJOTVVVUWxoMzZRQXM5djFlVGdnX0ZTdnVsa2o1LWNtMXU1TVRrY0JWNk5kX1QxcGNrOG10cHRwck1tcTBUbndndlJHenkxNVNuQkxyNUpQZ245TE5sd3RRVnNFUUZmRk8wMEtmU19yQWo4elFHT2RYZ0Fsc25JX1VR?oc=5)
+
+2026-12-30
+
+Source: [Entrevue.fr](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVBWnRhN19BN3AxTUJyOTQwdnJCSXFTbTJOTVVVUWxoMzZRQXM5djFlVGdnX0ZTdnVsa2o1LWNtMXU1TVRrY0JWNk5kX1QxcGNrOG10cHRwck1tcTBUbndndlJHenkxNVNuQkxyNUpQZ245TE5sd3RRVnNFUUZmRk8wMEtmU19yQWo4elFHT2RYZ0Fsc25JX1VR?oc=5)
+
+---
+
+### [Expert says 'overlooked' heart attack symptom mistaken for Christmas indigestion - Cambridge News](https://news.google.com/rss/articles/CBMimwFBVV95cUxONWtENTFZY1JfcnFXTlNqNDdNa2NRdXFHbmN2MlZUTmpRUG95RjhaOU9BZ2psTThPMEcwSEVlOExndEg4clJGSE1jVS00bGpDUzFXczQ2UUU5elBsWXNudFNacGowUFhrVVZQLWxGMnc1eXctT2FTcFI4ZEJEOVpuVnd0LXBJSzg2QlpBbUI3d2dyVkJqY1ozaC1RUQ?oc=5)
+
+2026-12-30
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMimwFBVV95cUxONWtENTFZY1JfcnFXTlNqNDdNa2NRdXFHbmN2MlZUTmpRUG95RjhaOU9BZ2psTThPMEcwSEVlOExndEg4clJGSE1jVS00bGpDUzFXczQ2UUU5elBsWXNudFNacGowUFhrVVZQLWxGMnc1eXctT2FTcFI4ZEJEOVpuVnd0LXBJSzg2QlpBbUI3d2dyVkJqY1ozaC1RUQ?oc=5)
+
+---
+
+### [Dr Amir Khan issues heart attack alert as 'perfect storm' to hit UK - Cambridge News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEhvdW1YTmk1SUFWZHdNczVOZENhQnVxVzZNTFUzQktuaGhHZS1ETDRISzQ0TjdmR1FLZ3YtRXNPWWoxOW13WlRLOEJ6SVB4cjZwd2VaYXo1YU02Z3c3eXcyVVYtcWpKLUl6ZWJURG55eEZKQVExTE5HenRLemVzci1kSlZzdw?oc=5)
+
+2026-12-30
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEhvdW1YTmk1SUFWZHdNczVOZENhQnVxVzZNTFUzQktuaGhHZS1ETDRISzQ0TjdmR1FLZ3YtRXNPWWoxOW13WlRLOEJ6SVB4cjZwd2VaYXo1YU02Z3c3eXcyVVYtcWpKLUl6ZWJURG55eEZKQVExTE5HenRLemVzci1kSlZzdw?oc=5)
+
+---
 
 ### [How low should your blood pressure go? Researchers make the case for going lower - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
 
 2026-12-30
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nc3JyYmJubTM1LVVVYXlER1hhS0RLaTNRU0ppdEJQeHhkblEta1pNTjd4OVdQUkQ3ZnY0M0tyeDdVLXB6X3FkZHp4WXUzTXlvOGY1SDNqQlRtZzI5cU9pQUszMm42QzMtLURhY1Utcw?oc=5)
+
+---
+
+### [Cleveland Clinic Study Links High Niacin Levels to Increased Heart Attack Risk](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDI3eEJiMkJ2VUpkRnpBOTZmNkdPMDZ0WHBqMlIxVl93d2ptWm5tV0xaeE0xVk9iVGczUWVsTjNzR21odFZEYm5JY0FtNmF5cHNDMktsOE5qUE1KMWNGYmhZeC1OUEdESFQwSFV0UzBzZmhsdnl1MEI3M1A1ODQ1dzlDRQ?oc=5)
+
+2026-12-30
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDI3eEJiMkJ2VUpkRnpBOTZmNkdPMDZ0WHBqMlIxVl93d2ptWm5tV0xaeE0xVk9iVGczUWVsTjNzR21odFZEYm5JY0FtNmF5cHNDMktsOE5qUE1KMWNGYmhZeC1OUEdESFQwSFV0UzBzZmhsdnl1MEI3M1A1ODQ1dzlDRQ?oc=5)
 
 ---
 

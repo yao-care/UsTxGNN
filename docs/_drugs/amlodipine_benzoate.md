@@ -40,8 +40,14 @@ Evidence Level: **L5** | Predicted Indications: **9**
 ## One-Sentence Summary
 
 Amlodipine benzoate is a dihydropyridine L-type calcium channel blocker, supplied as an oral suspension.
-The TxGNN model predicts it may be effective for **腦幹梗塞 (brain stem infarction)**,
+The TxGNN model predicts it may be effective for **brain stem infarction**,
 but **no clinical trials and no publications** are currently linked to this specific prediction.
+
+<!-- review:begin us-lang-20270101-amlodipine_benzoate-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "The TxGNN model predicts it may be effective for **腦幹梗塞 (brain stem infarction)**," Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end us-lang-20270101-amlodipine_benzoate-1 -->
 
 ## Quick Overview
 
@@ -104,11 +110,12 @@ The prediction for brain stem infarction rests on a very high model score only. 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-20 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Amlodipine Besylate 2.5 Mg (amlodipine besylate) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1080fcea-a5da-499d-a855-690c13559071) |
+| 2027-01-01 | The TxGNN model predicts it may be effective for **腦幹梗塞 (brain stem infarction)**, | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

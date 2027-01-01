@@ -112,11 +112,17 @@ This preparation could not be evaluated because TxGNN produced no predictions, t
 **To proceed, the following is needed:**
 
 1. **Drug identity resolution** — Determine whether this preparation has a recognized brand name, a pharmacopoeial monograph, or a homeopathic registration number; submit a single INN or a structured multi-ingredient NDA filing number
-2. **Regulatory status clarification** — If this is a homeopathic or traditional medicine, document under which regulatory category (e.g., TFDA 中藥、成藥, or homeopathic exemption) it would be reviewed
+2. **Regulatory status clarification** — If this is a homeopathic or traditional medicine, document under which regulatory category (e.g., a traditional-medicine or over-the-counter category, or a homeopathic exemption) it would be reviewed
 3. **DrugBank mapping** — Identify the primary active component(s) for individual DrugBank lookup, enabling TxGNN to generate predictions on the lead molecule(s)
 4. **MOA documentation** — Provide a proposed mechanism of action for the preparation's intended therapeutic effect; this is required before any repurposing rationale can be constructed
 5. **Safety review** — Obtain or reconstruct a package insert for each active ingredient; several components (Ipecac, Antimony Trisulfide, Silver Nitrate) have well-documented toxicity profiles that must be formally assessed before any repurposing study is initiated
 6. **Re-submit as single-agent candidates** — If repurposing evaluation is the goal, consider splitting the preparation and submitting each pharmacologically active ingredient (e.g., Dopamine, Human Epidermal Growth Factor) as separate Evidence Pack entries
+
+<!-- review:begin us-lang-20270101-activated_charcoal_antimony_trisulfide_bismuth_sub-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "**Regulatory status clarification** — If this is a homeopathic or traditional medicine, document under which regulatory category (e.g., TFDA 中藥、成藥, or homeopathic exemption) it would be reviewed" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end us-lang-20270101-activated_charcoal_antimony_trisulfide_bismuth_sub-1 -->
 
 <!-- review:begin log -->
 
@@ -128,6 +134,7 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-12-01 | “&#124; Original Indication &#124; Unknown — no regulatory records foun…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-12-01 | “This preparation could not be evaluated because TxGNN produc…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2027-01-01 | **Regulatory status clarification** — If this is a homeopathic or traditional medicine, document under which regulatory category (e.g., TFDA 中藥、成藥, or homeopathic exemption) it would be reviewed | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

@@ -133,9 +133,15 @@ This Evidence Pack contains multiple blocking data gaps — no TxGNN predictions
 
 - **Resolve the TxGNN mapping failure**: Re-query using individual DrugBank IDs — Acetaminophen (DB00316) and Aspirin (DB00945) — separately, as the combined string likely caused the entity mapping to fail
 - **Clarify the evaluation scope**: Determine whether the intended target is the fixed-dose combination or each component independently; separate reports may be more appropriate
-- **Source safety data**: Obtain the package insert (仿單/prescribing information) for each component to populate warnings, contraindications, and drug interactions
+- **Source safety data**: Obtain the package insert (prescribing information) for each component to populate warnings, contraindications, and drug interactions
 - **Retrieve MOA from DrugBank**: The DrugBank query returned 1 result — extract MOA, drug categories, and toxicity data from that record
 - **Verify regulatory status**: Confirm whether this combination product is marketed under a different brand name or trade name that may explain the zero-result regulatory query
+
+<!-- review:begin us-lang-20270101-acetaminophen_aspirin-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "**Source safety data**: Obtain the package insert (仿單/prescribing information) for each component to populate warnings, contraindications, and drug interactions" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end us-lang-20270101-acetaminophen_aspirin-1 -->
 
 <!-- review:begin log -->
 
@@ -150,6 +156,7 @@ Below is the review log for this page: statements checked against official FDA d
 | 2026-12-01 | “no registration records” → pointer to Quick Overview | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “no license records” → removed | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/) |
 | 2026-12-01 | “&#124; Original Indication &#124; No regulatory registration found &#124;…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2027-01-01 | **Source safety data**: Obtain the package insert (仿單/prescribing information) for each component to populate warnings, contraindications, and drug interactions | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

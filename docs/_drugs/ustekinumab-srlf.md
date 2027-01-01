@@ -56,7 +56,7 @@ The TxGNN model predicts it may be effective for **dermatitis**, with **6 clinic
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the FDA-approved prescribing information for ustekinumab-srlf: "Ustekinumab products are human IgG1қ monoclonal antibodies that bind with specificity to the p40 protein subunit used by both the IL-12 and IL-23 cytokines. IL-12 and IL-23 are naturally occurring cytokines that are involved in inflammatory and immune responses, such as natural killer cell activation and CD4+ T-cell differentiation and activation." ([DailyMed: Steqeyma (ustekinumab-stba) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66085e17-e3f2-4196-8c81-87448e804b0c), label version 2026-11-23; accessed 2026-12-20.) Based on what is known about the drug class, ustekinumab blocks the shared p40 subunit of IL-12 and IL-23. This suppresses Th1 and Th17/Th22 signaling.
+According to the Mechanism of Action section of the FDA-approved prescribing information for ustekinumab-srlf: "Ustekinumab products are human IgG1κ monoclonal antibodies that bind with specificity to the p40 protein subunit used by both the IL-12 and IL-23 cytokines. IL-12 and IL-23 are naturally occurring cytokines that are involved in inflammatory and immune responses, such as natural killer cell activation and CD4+ T-cell differentiation and activation." ([DailyMed: Steqeyma (ustekinumab-stba) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66085e17-e3f2-4196-8c81-87448e804b0c), label version 2026-11-23; accessed 2026-12-20.) Based on what is known about the drug class, ustekinumab blocks the shared p40 subunit of IL-12 and IL-23. This suppresses Th1 and Th17/Th22 signaling.
 
 Atopic dermatitis is mainly driven by Th2 inflammation. However, chronic lesions and some subtypes (intrinsic, Asian and pediatric disease) show Th1, Th17 and Th22 activation. This gives partial biological plausibility. Efficacy in psoriasis, which is an IL-23/Th17 disease, does not transfer automatically to atopic dermatitis. Published Phase 2 data show inconsistent and modest clinical effects, so the mechanistic rationale is only weakly supported by outcomes.
 
@@ -127,7 +127,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-20 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Steqeyma (ustekinumab-stba) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66085e17-e3f2-4196-8c81-87448e804b0c) |
+| 2026-12-20 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2027-01-01; earlier version kept in the record) | [DailyMed: Steqeyma (ustekinumab-stba) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66085e17-e3f2-4196-8c81-87448e804b0c) |
 
 <!-- review:end log -->
 

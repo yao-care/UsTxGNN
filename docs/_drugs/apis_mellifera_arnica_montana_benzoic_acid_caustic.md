@@ -33,8 +33,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## APIS MELLIFERA / ARNICA MONTANA 複方組合：資料不足，無法完成老藥新用評估
+## APIS MELLIFERA / ARNICA MONTANA combination: insufficient data to complete a repurposing assessment
 {: .text-alpha }
+
+<!-- review:begin us-lang-20270101-apis_mellifera_arnica_montana_benzoic_acid_caustic-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## APIS MELLIFERA / ARNICA MONTANA 複方組合：資料不足，無法完成老藥新用評估" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end us-lang-20270101-apis_mellifera_arnica_montana_benzoic_acid_caustic-1 -->
 
 ## One-Sentence Summary
 
@@ -115,6 +121,7 @@ Below is the review log for this page: statements checked against official FDA d
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | “The TxGNN model was **unable to generate any repurposing pre…” → FDA application / NDC listing wording | Corrected | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
+| 2027-01-01 | ## APIS MELLIFERA / ARNICA MONTANA 複方組合：資料不足，無法完成老藥新用評估 | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

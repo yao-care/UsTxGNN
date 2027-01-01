@@ -8,7 +8,7 @@ indication_count: 1
 monitor_inn: "MODAFINIL"
 predicted_indications: ["insomnia (disease)"]
 last_modified_at: 2026-11-24
-description: "Modafinil: predicted new indication 失眠 (insomnia (disease)) (evidence level L5). In the US: 11 FDA applications (8 active)"
+description: "Modafinil: predicted new indication insomnia (disease) (evidence level L5). In the US: 11 FDA applications (8 active)"
 ---
 
 # Modafinil
@@ -33,8 +33,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Modafinil: 失眠 (insomnia (disease))
+## Modafinil: insomnia (disease)
 {: .text-alpha }
+
+<!-- review:begin us-lang-20270101-modafinil-2 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## Modafinil: 失眠 (insomnia (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end us-lang-20270101-modafinil-2 -->
 
 ## One-Sentence Summary
 
@@ -45,12 +51,18 @@ Modafinil is a wake-promoting agent that is mainly used to reduce excessive dayt
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | 失眠 (insomnia (disease)) |
+| Predicted New Indication | insomnia (disease) |
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L5 |
 | US Market Status | Marketed (active FDA-approved applications: 8 of 11) |
 | Number of FDA Applications | 11 (active: 8) |
 | Recommended Decision | Hold |
+
+<!-- review:begin us-lang-20270101-modafinil-3 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "Predicted New Indication / 失眠 (insomnia (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end us-lang-20270101-modafinil-3 -->
 
 ## Why is This Prediction Reasonable?
 
@@ -128,6 +140,9 @@ Below is the review log for this page: statements checked against official FDA d
 |------|------|------|------|
 | 2026-11-06 | Removed: "The list may be partial; 7 valid single-ingredient licences are recorded, all for oral tablets" | Corrected (revised 2026-11-24; earlier version kept in the record) | [openFDA Drugs@FDA](https://open.fda.gov/data/drugsfda/); [openFDA NDC Directory](https://open.fda.gov/data/ndc/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Provigil (modafinil) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7) |
+| 2027-01-01 | 失眠 (insomnia (disease)) (evidence level L5). In the US: 11 FDA applications (8 active)" | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | ## Modafinil: 失眠 (insomnia (disease)) | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | Predicted New Indication / 失眠 (insomnia (disease)) | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

@@ -40,7 +40,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 ## One-Sentence Summary
 
 Ibutilide fumarate is an injectable antiarrhythmic drug that is marketed in the United States.
-The TxGNN model predicts it may be effective for **rheumatoid arthritis** (類風濕性關節炎), but the data compiled for this report contain **no clinical trials** and **no publications** supporting this direction, so the prediction rests on the model alone.
+The TxGNN model predicts it may be effective for **rheumatoid arthritis**, but the data compiled for this report contain **no clinical trials** and **no publications** supporting this direction, so the prediction rests on the model alone.
+
+<!-- review:begin us-lang-20270101-ibutilide_fumarate-1 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "The TxGNN model predicts it may be effective for **rheumatoid arthritis** (類風濕性關節炎), but the data compiled for this report contain **no clinical trials** and **no publications** supporting this direction, so the prediction rests on the model alone." Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end us-lang-20270101-ibutilide_fumarate-1 -->
 
 ## Quick Overview
 
@@ -105,11 +111,12 @@ The prediction has no supporting clinical trials or publications and no plausibl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official FDA data (Drugs@FDA, the NDC Directory, or DailyMed labeling). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Corvert (ibutilide fumarate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2428969a-7431-4e94-9503-ad5c680e2ea4) |
+| 2027-01-01 | The TxGNN model predicts it may be effective for **rheumatoid arthritis** (類風濕性關節炎), but the data compiled for this report contain **no clinical trials** and **no publications** supporting this direction, so the prediction rests on the model alone. | Corrected | [本站語言設定 UsTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/UsTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

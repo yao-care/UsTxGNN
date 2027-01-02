@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 10 articles, 15 related drugs."
+description: "Health news about leprosy. 9 articles, 15 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>10 news articles</strong> and 15 related drugs.
+<strong>leprosy</strong> currently has <strong>9 news articles</strong> and 15 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Applications Open for LRI Flagship Grant for Leprosy Research](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
@@ -109,14 +109,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVj
 2026-12-03
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
-2026-12-03
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
 
 ---
 

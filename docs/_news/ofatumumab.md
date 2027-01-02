@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 
 ## Related News (50)
 
+### [A Cancer Diagnosis Turned Into A Blame Game When Her Mom Pointed At Stress, Sunscreen, And A Daughter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [TwistedSifter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+---
+
+### [Timing is everything in new cancer vaccine design - Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+---
+
 ### [Oak Creek family tries to stay positive in face of cancer diagnosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span>
@@ -175,6 +195,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOR25qM1Fm
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3lIcXRWYnRjOVNZWjhWeXlMYnhvNlhyYllpaDVNV0hpalBfZF83OENBOEs4WFpYaTItMldoUFUtSVNjNlplcy1DWmp0Q1ZXMmJMYnNDSzA3RzBINEF3UWtWeHFxejNxeVZ2OWdWX1hNb1NscVFBWDN5Y2FLWkNValFwRzBVQ0trNVV5RGpPSTgyQ0VueVE?oc=5)
+
+---
+
+### [97% vs 8%: Cancer Survival Rates Depend on Detection Stage](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [BusinessLine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2w2enNmd1VKMm5uek5yeEk1WVh4MkRoQkRFVV83emZQRHNGcVNraUNQV1JESVVyMFJuT1FpY0x0UXE0UEFpQkpkTFpIRTFyRXNGSTFsQ01VUm9MOWhHRXQ5TERxeG0zWWZDS1RYN2RPLTBLLU9SVDhXMXppbWUyeUEtS3lBbGxmalJYVlkyQXZsaHBfbVZ0NWZUMGhsUl9DLV8yWGlKZUR5MDVHMmdSVUtHSE1XVlg3Vk9CM0tkZ2RCLWRwQmlRNDVrUXJUYnZ2WjlWNzgtX2I?oc=5)
-
----
-
-### [From a small, painless bump, the man discovered he had penile cancer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
-
----
-
-### [Key facts: ONCY sets 1-for-40 split; expects colorectal data, plans Q1 anal cancer study](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGYxWFQtZ1lrbk9nTVg3ZVNwdlllajB0Q3Z6ZEFsSjR6Zml1eWxqVHE2a0Y2ZUlhLTdtbDNWcHM5UmlReDdJM3MtTjFqVlg3WWFPQTdYRzBpc0picUlpTWZ3ZlRVbTNiUnFTcmZkbHRXNzN6dEhNTzlld3Q0WUhCWG1kMEtUMHlaT1g0R0ZDTFpaOUV6NUdRQkpiVzl5QUFUR1hybHo4TzhabFZIS3h0b0V5MDI1UUtIUnc3OTU0ZkVsckxhVGI2SlNRQ1lTQTNDNlJzQmVSeDJQaEl6RjJlag?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGYxWFQtZ1lrbk9nTVg3ZVNwdlllajB0Q3Z6ZEFsSjR6Zml1eWxqVHE2a0Y2ZUlhLTdtbDNWcHM5UmlReDdJM3MtTjFqVlg3WWFPQTdYRzBpc0picUlpTWZ3ZlRVbTNiUnFTcmZkbHRXNzN6dEhNTzlld3Q0WUhCWG1kMEtUMHlaT1g0R0ZDTFpaOUV6NUdRQkpiVzl5QUFUR1hybHo4TzhabFZIS3h0b0V5MDI1UUtIUnc3OTU0ZkVsckxhVGI2SlNRQ1lTQTNDNlJzQmVSeDJQaEl6RjJlag?oc=5)
-
----
-
-### [Avoiding Overtreatment: Darier Disease Mimicking Squamous Cell Carcinoma During Mohs Surgery](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
-
-2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
 
 ---
 

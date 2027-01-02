@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mafenide. 10 predicted indications."
 permalink: /news/mafenide/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # Mafenide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Mafenide?">
-<strong>Mafenide</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Mafenide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Mafenide with the latest hea
 <p><a href="{{ '/drugs/mafenide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (14)
 
 ### [Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism](https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5)
 
@@ -181,26 +181,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ1VaVzZN
 <span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
 
 Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZUxBVndCazFYZUJNdmFtNDdQUnNwU2pMVHlkQWRVRVUzT21YZmt4UHlUckxScjdqeVI2S0VKM3RTSHVyN08tV3NlZk45OFdxbWpZam5UMGVFNldQVEtHZVhkdmpuc3pTSlN2QkIxaDJoU1VmM0dpdHR1VGlHT0hwbVl3cGxlZG1ZM3c?oc=5)
-
----
-
-### [PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
-
-2026-12-03 <span class="news-indication-tag">uveitis</span>
-
-<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhZbmRMRTdIZ0RfakZFa3B2cm03M0hGd3FrZUxYRVV0SnZiSWp6M1JvS05XdzhkYlZ1UHY0UXhOTjlndUFKTElfVHFadGMwMXlJblNqNUpiVFpZQk1jUjhsU3pqMVJUZG1JdXllS2tEN2J5bGZZaHl2QVRIYVd1aTRaODgyMV9rRGhydWowOXJSUy1pZWtGLUZvaWtZWDN6SGphS2o2R1Q?oc=5)
-
----
-
-### [PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5)
-
-2026-12-03 <span class="news-indication-tag">uveitis</span>
-
-<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
-
-Source: [Review of Optometry](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5)
 
 ---
 

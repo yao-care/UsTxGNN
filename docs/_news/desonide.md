@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desonide. 10 predicted indications."
 permalink: /news/desonide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Desonide News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Desonide?">
-<strong>Desonide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Desonide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <li>polyp of frontal sinus</li>
 <li>polyp of ureter</li>
 <li>polyp of vulva</li>
-<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
+<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tag</span></li>
 <li class="indication-matched">neoplastic polyp<span class="indication-tag">📰 adenoma</span></li>
 <li>epulis</li>
 <li>uterine polyp</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Desonide with the latest hea
 <p><a href="{{ '/drugs/desonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Review Finds AI Improved Adenoma Detection in One Colonoscopy Trial](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdGRVYVJUNEw0Tlh3ZE82cU1YRTBoWUZJY29qWW5vOHRqXzlyNlVEbDNURUpnLXJQNFRXYXZSN1c1N1Vvc1NiMG1PYW9Jc2NHT1V3N21zYUtKelRiSTdOUXM5T0tpNzVfeFE3ajBXUHNlbmhzZTh5ZzYtZzU2RVBxdjZTR0Nlc05aSGZ0cnA5MlhnSnRrT2xr?oc=5)
 
@@ -111,16 +111,6 @@ Source: [Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1
 <span class="news-basis">Link: “adenoma” → predicted indication “neoplastic polyp” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYTNpelRtWDBZbGdJaXE5ZjFNRWlPU190WE9ieGNvU3hqUWJ5SUExZGZNMm4xSy1MNlJvVnJVSG5MOWJkdDhTTGxCMF9nbVBxZkQzdGVrZUE3eUpubHZVR25fc2xUN1pZMmxfbWo2VE1GdTBxVEU5dllOeFQ0QlVIZlIxQ1BZN2ZUeGJYdDZJbUU3VFBnWEtiaWR4NGRXQnJ3M0VvWlY4UmFXcFJEMDQ1dHVEWXVXcmhqTTc0MFVrVjBUT2Y3VHJCbG41ZExrMGh6SWdXTE1iR1QteTBoMG1qNTg1UTRadw?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 ---
 

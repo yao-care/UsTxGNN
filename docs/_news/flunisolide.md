@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flunisolide. 9 predicted indications."
 permalink: /news/flunisolide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Flunisolide News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Flunisolide with the latest 
 <li>2-hydroxyethyl methacrylate sensitization</li>
 <li>polyp of vocal cord</li>
 <li>polyp of middle ear</li>
-<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
+<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tag</span></li>
 <li>polyp of frontal sinus</li>
 <li>polyp of external auditory canal</li>
 </ul></li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Flunisolide with the latest 
 </div>
 
 ## Related News (7)
+
+### [Winter Respiratory Concerns: Why Bronchitis And Lung Infections Are On The Rise - Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+---
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 
@@ -100,16 +110,6 @@ Source: [NTNU](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3
 <span class="news-basis">Link: “skin tag” → predicted indication “fibroepithelial polyp” (L5)</span>
 
 Source: [Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 ---
 

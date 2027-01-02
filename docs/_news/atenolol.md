@@ -159,6 +159,16 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDI3eEJiM
 
 ---
 
+### [This Morning's Dr Amir Khan alerts of 'perfect storm' as NHS issues winter heart warning](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RUVM4Y0I1cjdWcjVRaGFFYzRUYlFZV0VCRGxBeVZKZWIyc08wb1QtaDNJZVdmUE9JU2VKa2NfcW84OHdKSWtuY2ZSem5aTGhnanB0NzJRcjloUlJzOUtGYm1kTVlxbEFKc3RCaC1od1ZJdHpTRDRtSjN4S2Y?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RUVM4Y0I1cjdWcjVRaGFFYzRUYlFZV0VCRGxBeVZKZWIyc08wb1QtaDNJZVdmUE9JU2VKa2NfcW84OHdKSWtuY2ZSem5aTGhnanB0NzJRcjloUlJzOUtGYm1kTVlxbEFKc3RCaC1od1ZJdHpTRDRtSjN4S2Y?oc=5)
+
+---
+
 ### [New AI tool spots heart inflammation years before it can cause heart attack - The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
 
 2026-12-29 <span class="news-indication-tag">heart attack</span>
@@ -526,16 +536,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVF
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
-
----
-
-### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "pulmonary hypertension News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary hypertension. 23 articles, 23 related drugs."
+description: "Health news about pulmonary hypertension. 20 articles, 23 related drugs."
 permalink: /news/pulmonary-hypertension/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary hypertension?">
-<strong>pulmonary hypertension</strong> currently has <strong>23 news articles</strong> and 23 related drugs.
+<strong>pulmonary hypertension</strong> currently has <strong>20 news articles</strong> and 23 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ This page brings together the latest health news about “pulmonary hypertension
 </ul>
 </div>
 
-## Related News (23)
+## Related News (20)
 
 ### [Ten Blood Proteins Linked to Future Pulmonary Hypertension Risk, but No Test Is Ready for Patients Yet - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHJwNTEzaW9tbWNWMHY3LWl2a2hfRmgzZWQwRWVmTFlIM2xfYjY0VXNpdHQ4bDQ2VmZqanAzTVVMSzlBeERlYXJnS1RLNXFnTjlhZXY0NmdPa3lfVUlJejRkamVjeWw4a2lTNU4wNDRDTTFBd3VJTENSbE5jSldXcWY3ejloLUlXRktvOF9PN3VPUQ?oc=5)
 
@@ -203,30 +203,6 @@ Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxT
 2026-12-04
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [CalciMedica (CALC) Clears FDA IND for Auxora in Pulmonary Hypertension Study](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
-
-2026-12-03
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
-
----
-
-### [CalciMedica to Initiate a POC Phase 1b/2a Trial of Auxora™ in Patients with Group 4 Pulmonary Hypertension (CTEPH) - The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
-
-2026-12-03
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
 
 ---
 

@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 
 ## Related News (50)
 
+### [A Cancer Diagnosis Turned Into A Blame Game When Her Mom Pointed At Stress, Sunscreen, And A Daughter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [TwistedSifter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+---
+
+### [Timing is everything in new cancer vaccine design - Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+---
+
 ### [Oak Creek family tries to stay positive in face of cancer diagnosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span>
@@ -170,6 +190,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3lIcX
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5)
+
+---
+
+### [97% vs 8%: Cancer Survival Rates Depend on Detection Stage](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [NDTV](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJ
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
-
----
-
-### [What Myeloma's Definition of Cure Means for Oncology Nurses - Oncology Nursing News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">oncology</span> <span class="news-indication-tag">myeloma</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5)
-
----
-
-### [Spontaneously Ruptured Hepatocellular Carcinoma in a Patient With Initially Unrecognized Cirrhosis: A Case Report on Diagnostic Difficulties and Liver Imaging Reporting and Data System (LI-RADS) Applicability](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOWFYd0VDLVFzRVNYNWg5Zzl0TTdCX1p3VE81ZTJ1b0J0UlRKSE5CSENRd1dLODBZd0JFNzFnX0ZJUWNTd0dsd1VMX3pKZUpUdnBIdkY3WjRJS0hDYTBLZEstSzlCa1UyUlNyUVJKMWxjaldMMTJTc2FScjdWcUpON0tKNkFNQ1lFZUctbDZaV2tSazFXVmI3Y2d0aF9JYUhSUUIySjM1OFNrRklqWWs3VVB3SkpTM2NBZlhmNGNycVpMMGxTbTdoNGFreWpVRm9oQTk4TW4xaTlIWUtleGt1dDU0RGYwcVNhZmtIczJfd2NJNE03OC1rdnFvR1JJWjJzMExPOElFNGVrMFhSS1hyWUNBM1EtVkc1TlY2NndUMlBMbnJRWElDUmRxcXRIbHZLaXhuTGgzVDYyQUc5OUxFdU9Sc1NJS19JUHNENzduU3FWek1QTEZvNmlqd2c?oc=5)
-
-2026-12-29 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOWFYd0VDLVFzRVNYNWg5Zzl0TTdCX1p3VE81ZTJ1b0J0UlRKSE5CSENRd1dLODBZd0JFNzFnX0ZJUWNTd0dsd1VMX3pKZUpUdnBIdkY3WjRJS0hDYTBLZEstSzlCa1UyUlNyUVJKMWxjaldMMTJTc2FScjdWcUpON0tKNkFNQ1lFZUctbDZaV2tSazFXVmI3Y2d0aF9JYUhSUUIySjM1OFNrRklqWWs3VVB3SkpTM2NBZlhmNGNycVpMMGxTbTdoNGFreWpVRm9oQTk4TW4xaTlIWUtleGt1dDU0RGYwcVNhZmtIczJfd2NJNE03OC1rdnFvR1JJWjJzMExPOElFNGVrMFhSS1hyWUNBM1EtVkc1TlY2NndUMlBMbnJRWElDUmRxcXRIbHZLaXhuTGgzVDYyQUc5OUxFdU9Sc1NJS19JUHNENzduU3FWek1QTEZvNmlqd2c?oc=5)
-
----
-
-### [Review Finds Promising Oral Cancer Biomarkers, but Clinical Evidence Remains Limited](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3E1YnJQU2h0bVhRM3B6VzU4T20tOFRyQWQ1MkdxWThabUdxYTB1b3RNc2Y5Tk11U1FSc19vdldCR2hKaHd4ZEN0eVlCOE52c0c4ZWN4YUFleFdya3NfampUMGVFVEh2RDk1c2lWQTNPMjZVY1FwRm1VMUt3S29oYmtqY2lTYW9hVmQxOUlpQ3NEX0pBUjNYbUNqRE9WNHA1aW9UUzhoamhSMXFT?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3E1YnJQU2h0bVhRM3B6VzU4T20tOFRyQWQ1MkdxWThabUdxYTB1b3RNc2Y5Tk11U1FSc19vdldCR2hKaHd4ZEN0eVlCOE52c0c4ZWN4YUFleFdya3NfampUMGVFVEh2RDk1c2lWQTNPMjZVY1FwRm1VMUt3S29oYmtqY2lTYW9hVmQxOUlpQ3NEX0pBUjNYbUNqRE9WNHA1aW9UUzhoamhSMXFT?oc=5)
 
 ---
 

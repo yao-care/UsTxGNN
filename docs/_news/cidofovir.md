@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Cidofovir?">
-<strong>Cidofovir</strong> currently has <strong>46 news articles</strong>, with 4 predicted indications.
+<strong>Cidofovir</strong> currently has <strong>50 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Cidofovir with the latest he
 <p><a href="{{ '/drugs/cidofovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Olive oil for arthritis: reduces pain and damage](https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0xqajNqUlphRi1nLVlFQUxtWGNvcjVSUnpUNW9pZGJCTE1YNXhjOHBibGNfMExCSkhtTEYzdTBVS2xVQ2ZWa0s3aWh1SjlhMk9TTC1EQXBkZ2VpTENXcXVOWk1KcklIc1J0MnhxRzc5UzVjLThqSGJoSWxXT1JtTWRn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [OlivoNews](https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0xqajNqUlphRi1nLVlFQUxtWGNvcjVSUnpUNW9pZGJCTE1YNXhjOHBibGNfMExCSkhtTEYzdTBVS2xVQ2ZWa0s3aWh1SjlhMk9TTC1EQXBkZ2VpTENXcXVOWk1KcklIc1J0MnhxRzc5UzVjLThqSGJoSWxXT1JtTWRn?oc=5)
+
+---
+
+### [UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+---
 
 ### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
 
@@ -45,6 +65,36 @@ This page combines the AI-predicted indications for Cidofovir with the latest he
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
+
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
+
+### [SAA Reduced Arthritis Signs in Mice and Enhanced CXCR4 Signaling in Cultured T Cells](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
 
 ---
 
@@ -485,16 +535,6 @@ Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZX
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
----
-
-### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
 
 ---
 

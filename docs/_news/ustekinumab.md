@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [Olive oil for arthritis: reduces pain and damage](https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0xqajNqUlphRi1nLVlFQUxtWGNvcjVSUnpUNW9pZGJCTE1YNXhjOHBibGNfMExCSkhtTEYzdTBVS2xVQ2ZWa0s3aWh1SjlhMk9TTC1EQXBkZ2VpTENXcXVOWk1KcklIc1J0MnhxRzc5UzVjLThqSGJoSWxXT1JtTWRn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [OlivoNews](https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0xqajNqUlphRi1nLVlFQUxtWGNvcjVSUnpUNW9pZGJCTE1YNXhjOHBibGNfMExCSkhtTEYzdTBVS2xVQ2ZWa0s3aWh1SjlhMk9TTC1EQXBkZ2VpTENXcXVOWk1KcklIc1J0MnhxRzc5UzVjLThqSGJoSWxXT1JtTWRn?oc=5)
+
+---
+
+### [UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+---
+
 ### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
 
 2026-12-31 <span class="news-indication-tag">arthritis</span>
@@ -54,6 +74,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa
 
 ---
 
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
 ### [Psoriasis is mistaken for a rare disease, warning of complications due to seeking help from all directions.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
 
 2026-12-30 <span class="news-indication-tag">psoriasis</span>
@@ -61,6 +91,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
+
+### [SAA Reduced Arthritis Signs in Mice and Enhanced CXCR4 Signaling in Cultured T Cells](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVJ1eUpYTktVY01SMWhGM3FUcXJnVlRxUGRJVzdJdFBUaVowYXpPcVFkTy1ST1JLVGtHZTN0RFFZOGd5ZVgyUEpmM3J0NnVzQ3ZkYWNCTExhRFBPVWphNWd0SVU2ZDN4cUVSMFlWYk9ta21HaEMwbkptRTBqcFRIbDZadXlJZFUxSDBQOVJIV2NMLUFKRzdGSjJ4QVdNdEpmNEtEdkVWN0wzUQ?oc=5)
-
----
-
-### [Psoriatic Disease in Older Adults: Spotting Joint Involvement Early - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxQemtmTDBxbDVwRmhpaGZRM0tHeTRGU01tQWpzSDc2LWdQS3ZnUGpsMXhFZWhtWXo2Mk02VjYxVHctWGUyVnBVWmFYNXVIcjVOWjA3aWdua1ZwZmUxREVyNWExTjNvazZZaWpSZUVGZmgyOFAwZlpJaTZyZVRHUWRFUUZYbUNJTThzNjJDbm9EYW83QlFqUklnSHBnbkw0LVpyaldIdFNqWQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">psoriatic disease</span>
-
-<span class="news-basis">Link: “psoriatic disease” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxQemtmTDBxbDVwRmhpaGZRM0tHeTRGU01tQWpzSDc2LWdQS3ZnUGpsMXhFZWhtWXo2Mk02VjYxVHctWGUyVnBVWmFYNXVIcjVOWjA3aWdua1ZwZmUxREVyNWExTjNvazZZaWpSZUVGZmgyOFAwZlpJaTZyZVRHUWRFUUZYbUNJTThzNjJDbm9EYW83QlFqUklnSHBnbkw0LVpyaldIdFNqWQ?oc=5)
-
----
-
-### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
-
----
-
-### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
----
-
-### [Cleveland Clinic Study Finds Decline in Daily Steps May Signal Knee Osteoarthritis Months Before Clinical Diagnosis - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → original (approved) indication</span>
-
-Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVphemZ0bF9oeUlCdXQxYlMzY2xFRmZLWmlrTkgzZUpiMC1ZdlgxcXYxcFl3ckluYVJ6MV9Ga0FoSXZRckZpNDJPRkJkbHVvblkxam5WRXZtOEcybnY3ZkNqVnZ5NEgwUUlTWDJPc3NGQXpNeFFCVWlqY1JvdmN4MVZKMkJ1cTZfUEVDaDQwOVphUkZ4ZU1aamJyWjJZUVZzN1JTZmNEcFRQTGJlckNhenUzYnBUZ1V4U09HVzNoRWg5bnFsQms4ejM1TmN1LTZPb1lsWEtqd3o0eDFkLUd5QWhDR0RlN0RSdkZzRGNxTl9PUWZGYXc?oc=5)
-
----
-
-### [Bilateral Epididymo-Orchitis and Red Urine After Cyclosporine Initiation in Psoriasis: A Case Report With Positive Re-exposure](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Cyclosporine</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRGZYczFoMG1CT1JLdkl5Z3YxMjBnSFMzc2dRUmxlN2NtS0pyLWN3UTFmTUJ5bDB3QkpLbC1fcWgwTERQQnhJbmQ1a2poblUzMlEwUVFfYmdHVDI0Y0JGWUFxU3JFZTBzTV9VWGszUzVUeE1ja0tuS3BMbV9HVkgwdGdfRXFhSGpBVjVham9iREkycUpRMDh2YnRHWHY3Mko3ZS1hSmhLcGNVQndSTmR5b3NDZ1QxbVREZzk5R1FURjdsMUVZNWp4eTVEZFFyNzk0SExIZGs1WTFsaGVlOG5fSFg4bnpPNGlOSXo0MGRmM1dyTk5McWlr?oc=5)
 
 ---
 

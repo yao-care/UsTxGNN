@@ -3,9 +3,9 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 8 articles, 4 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 7 articles, 4 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-02
 ---
 
 # SCAD (idiopathic spontaneous coronary artery dissection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Partners in the Arts: After impressive Broadway careers, Mike and Tiffany Evariste are molding SCAD’s next stars - ARTS ATL](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekFjR1QyUXdweFpnb21yUFBMSTdjZF9FZld0bHRrZDZFcFJVRUpEUjR1Zkp5Q2tSVUk5QnNKeURrM2VjOUNUT0xtWnFCVHc5dGxWUXVnajJ3bE0yejBZUzZVSkZSNVRDb0N5VVBfMTdqS0Z5YTRTMkhXRmpQbjBLVUhIemUwS3NtQ3dRSTdrV05DdmowZ1NObExhOU52bU5BcDFRejIyQnlHM3F4cTYwWGVHSzRPdlFTdldPTjRQcDVtaDJsT1VmbzBtVVNtMms?oc=5)
 
@@ -86,14 +86,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEhEQWhVSzR
 2026-12-10
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkVab0dWNnRkWUlqVUZGRGJLYkFodHNMNUJ0VjY3c18tTHQ2THcyd0xrdklHNU53Y2ptS3JvengyYVJTelZQYXpmUW1OV083WWVZM1pYVnB1dFNJbndyMml2WWREazdKc3ViQ20xMFd6Q2gxN21YN3hmR3dqeXB0LVNWLTNJMW52elREcUU4ZGc2T1lfU0JRTS14R3h5YlF6RHNtekdB?oc=5)
-
----
-
-### [SCAD Returns to Design Miami 2026](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
-
-2026-12-03
-
-Source: [whitewall.art](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
 
 ---
 

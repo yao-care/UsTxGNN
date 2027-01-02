@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tecovirimat. 8 predicted indications."
 permalink: /news/tecovirimat/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Tecovirimat News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Tecovirimat?">
-<strong>Tecovirimat</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
+<strong>Tecovirimat</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Tecovirimat with the latest 
 <p><a href="{{ '/drugs/tecovirimat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (22)
 
 ### [Over 19.25 Lakh Cattle Vaccinated Against Lumpy Skin Disease in Jammu Kashmir: Centre - Kashmir Life](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjFfMGtBN2NzaHE1YUY1ZzRra05QaDU1RDVUbGJIdWFTOXhabEtmc2txQTl5c1JiZ01LZHBTWHlpSjEwRVhJMlNXV3VYSWdmb2dYTDIxOHViZW9ramlHbmFKSm1uQmxuNEFOUlRlY2ZSVGE3cllXUXJuYlJUMFF6bzRCWjVVcXljdXpXNUM0bnBXUk5RYzNEblNRcHdYVi1pWk9PZXJ4TThDeXZNZjdiYU9mdnJ0bTg?oc=5)
 
@@ -259,36 +259,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3VRQzNIM3d
 <span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRG54aE44dmNMaUVnczJ5d1gzTGNZRUZXay13NHlNbkE4bHUxbU5uS2o2YWlXVlR3VzJkaERNaUd5dDRCZ0liMXh0YUlUa2pWZTlLZg?oc=5)
-
----
-
-### [New supportive housing built in Noma marks Mayor Bowser’s legacy - Street Sense Media](https://news.google.com/rss/articles/CBMifkFVX3lxTE0wck1uTEstcHBLVWZCVWJBVTc5OG9QQ21wTVU5cTBxRUFzYkkzcmR2alQ1bTBSRlpibG9PTzNBOGNEMXJTc0kxZzZDQnctVHVQSXQwZmtfeDFjTFRyM3cxaEt5YmQ3V3NSQXRXQTF5UTZTdXhBejdfZExXS3o2QQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [Street Sense Media](https://news.google.com/rss/articles/CBMifkFVX3lxTE0wck1uTEstcHBLVWZCVWJBVTc5OG9QQ21wTVU5cTBxRUFzYkkzcmR2alQ1bTBSRlpibG9PTzNBOGNEMXJTc0kxZzZDQnctVHVQSXQwZmtfeDFjTFRyM3cxaEt5YmQ3V3NSQXRXQTF5UTZTdXhBejdfZExXS3o2QQ?oc=5)
-
----
-
-### [Colgate partners Federal Government to promote oral health, tackle Noma in Nigeria - PM News Nigeria](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEo4QjZlYTBNcTJBMUtxVnhCVFNqSWEtcFVZUUxxU0lLQTI4bWdtUzU0RmtCanVTOGUtdms2TFM5anVnTGFRVlpPZDRIY3ZwN2R0a0ROcFI2Zm11NkpiZHFPaENpaUhnaDEta2hGT2g3WmpKSXNXbDZDYmpCYTAzXzY1ODBLTkdBY3MzRGV0WTF3TUJkOTQ2T2RJTXk4b1dPaWptRmtuamdsMjNNQjF3bGNnMUEzLVh5eXdZ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [PM News Nigeria](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEo4QjZlYTBNcTJBMUtxVnhCVFNqSWEtcFVZUUxxU0lLQTI4bWdtUzU0RmtCanVTOGUtdms2TFM5anVnTGFRVlpPZDRIY3ZwN2R0a0ROcFI2Zm11NkpiZHFPaENpaUhnaDEta2hGT2g3WmpKSXNXbDZDYmpCYTAzXzY1ODBLTkdBY3MzRGV0WTF3TUJkOTQ2T2RJTXk4b1dPaWptRmtuamdsMjNNQjF3bGNnMUEzLVh5eXdZ?oc=5)
-
----
-
-### [Unveil Magari Furniture’s NOMA Collection that is inspired by the beauty of natural landscapes - Architect and Interiors India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVRYOGdwc1V4OVJZN3lEcXVJWDVjeG9HUGNYb2ZtNzFxQllNaWlqN3RCZV9lN0tWTmU3bEN2MnpqeHpvblBjcFVKRHRyMzBmeVEtbkphc2UtbE1ZWkZTZmZTRFB1cktYQlRNQ3NqcnpWbXpiVFhPaWlVRmVQTXh1bnFQU2hvSW5UNTdwd1dNNEhRUVhYZDRndFNnaldHWUJGXzh3N3RSNDVzOVplc1lzdDVfa2g0X0ZuYzQ3NC1jT2VlZTFCaW51d19QWG5ITHRIUFl5U1JPZTZGU2tNdEE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">noma</span>
-
-<span class="news-basis">Link: “noma” → predicted indication “noma” (L5)</span>
-
-Source: [Architect and Interiors India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVRYOGdwc1V4OVJZN3lEcXVJWDVjeG9HUGNYb2ZtNzFxQllNaWlqN3RCZV9lN0tWTmU3bEN2MnpqeHpvblBjcFVKRHRyMzBmeVEtbkphc2UtbE1ZWkZTZmZTRFB1cktYQlRNQ3NqcnpWbXpiVFhPaWlVRmVQTXh1bnFQU2hvSW5UNTdwd1dNNEhRUVhYZDRndFNnaldHWUJGXzh3N3RSNDVzOVplc1lzdDVfa2g0X0ZuYzQ3NC1jT2VlZTFCaW51d19QWG5ITHRIUFl5U1JPZTZGU2tNdEE?oc=5)
 
 ---
 

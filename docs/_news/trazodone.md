@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Trazodone News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 
 ## Related News (50)
 
+### [Fish, Poultry, or Red Meat? A New Review Reveals How Each Is Linked to Depression and Anxiety - Food & Wine](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0JtNFY0WTgwWE9abDF1NkRXaWFidEdHcjl0dGNmdDhhN1RiYS02ZTdaRnRkOU8wZ0xxdlhvX2g2Q1dURE1HbHFleHg3b3BnVE9NbEtxU0RyT1lDZEhmbGVNSG0zUC1JLWtiZkY2TW9wTXVnUTc4cjVaY3VXOGg0VW9OODF3dThXcXFYd1ltVVAzVDhwd3RFZHBMQ2dUVW5CeGJQNEFlakYzVUlKaWFGS3ktdXZiQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Food & Wine](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0JtNFY0WTgwWE9abDF1NkRXaWFidEdHcjl0dGNmdDhhN1RiYS02ZTdaRnRkOU8wZ0xxdlhvX2g2Q1dURE1HbHFleHg3b3BnVE9NbEtxU0RyT1lDZEhmbGVNSG0zUC1JLWtiZkY2TW9wTXVnUTc4cjVaY3VXOGg0VW9OODF3dThXcXFYd1ltVVAzVDhwd3RFZHBMQ2dUVW5CeGJQNEFlakYzVUlKaWFGS3ktdXZiQQ?oc=5)
+
+---
+
 ### [For the first time, scientists pinpoint two types of brain cells linked to depression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">depression</span>
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
+
+---
+
+### [UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+---
+
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNT
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
----
-
-### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L3)</span>
-
-Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
-
----
-
-### [Comorbid anxiety and depression linked to highest odds of COVID-19 vaccine hesitancy in Canadian survey analysis](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEJxZGh4Y1EyRTdqc0ZDRnplSENhREZ5cUpHOWk5b1J3Wm5ybGNTSjJydXUzTXo0MlhFVkl0LWpZcFpzQWRnem5TV1ltRnppQ1J5cFRCZ2V2N1E2Zl9RRzd0Wk8wY0VraWJOcUZyMVVPMWZvTF9MeVI0TUpTSGljeU04R3VCOFA5SENlTW9CcGE4dGJULVUwMW03WGoxLVUyWjVjSmZpSmFNeC1HTkFSc3BJNUtzWUtOdmdLLUdaZ0JWM2R3ejJFMWwxbmNOWTVvZXg0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEJxZGh4Y1EyRTdqc0ZDRnplSENhREZ5cUpHOWk5b1J3Wm5ybGNTSjJydXUzTXo0MlhFVkl0LWpZcFpzQWRnem5TV1ltRnppQ1J5cFRCZ2V2N1E2Zl9RRzd0Wk8wY0VraWJOcUZyMVVPMWZvTF9MeVI0TUpTSGljeU04R3VCOFA5SENlTW9CcGE4dGJULVUwMW03WGoxLVUyWjVjSmZpSmFNeC1HTkFSc3BJNUtzWUtOdmdLLUdaZ0JWM2R3ejJFMWwxbmNOWTVvZXg0?oc=5)
-
----
-
-### [Study: Genetic Predispositions for ADHD, Autism, and Depression Linked to Lifelong Outcomes](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXpGNWp2VG53UUlpUldvVUpqRnJybEJ0cVZUcGMzazRYdmJVU0FXM0U5TFQ5aV9fWmNqTmxxYzhrRnBYbEdkRGR4UUF4bUZ2YlZKSkl5cFJvMG5vOHFaQnFSRGFmcXB2RnF3ZmNzTXhYU0p3V1RreVpCQlBZR2UzZ2p5SXJRT2NETS1jRmFLYzFYMVJqdmpUNXFaTQ?oc=5)
 
 ---
 

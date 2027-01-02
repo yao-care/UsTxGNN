@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Teprotumumab. 10 predicted indications."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Teprotumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Teprotumumab?">
-<strong>Teprotumumab</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Teprotumumab</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Teprotumumab with the latest
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Veniselle Review Can This Cream Help With Varicose Veins - The Arab Tribune](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkJXdlMzSHZPeXdDcm5OdU5peDNlRXJxMWNzX1hGdU13bFZ4OWhLMnlnWnRhOGt3RTdSWlBoVlB2Q1J5RkdkRUZIbmVNenJtYk5RM214aTNUVWRsaENEUTRfemRDZmoxWnduVEZXY3JfTHRuUmMyODVrVDRycjhKV2xzem5pSFdEZ19OZnFpMnNvTmtVdjN1R0VnNGs0a05EUmd4QTl5RHp5UGUwbG9keldqZHBidFBTWmRxamMteENzTWg4RG1ZRnpmbWs5TjhG?oc=5)
 
@@ -101,16 +101,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “varicose veins” → predicted indication “varicose disease” (L5)</span>
 
 Source: [The Paducah Sun](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZGlDb3dQT1cxaXlxekdYZlVZaUdINFpPTzBwN0Yxc013a3k4aW1yYmhGbnN0RDhZSXRPODhhSFI1eXRTLWhFN2N5aG1icWhqX1YtYngzbFhHWFdKR3RZc0h3dEplc0N0ajNHLXU3Y21DY1ZfTDJfa190N3lFdFQzb0xLQzhmcFBQcjQtUXZDNUttZ0VITEFfMVJNeWtwMlFySFJrQnNFQjRqem9OVkpZRnhLbWdOYmlVWVN0cVU2MWVYMl85R3JXSllKdDhiUlpmVG0yQzg2NUZHRGJlNWZrQWZKZ0VTWEpDQ2lyRA?oc=5)
-
----
-
-### [More Than a Statistic: I was diagnosed with Turner syndrome, but my parents refused abortion - Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Turner syndrome</span>
-
-<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
-
-Source: [Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Winter Respiratory Concerns: Why Bronchitis And Lung Infections Are On The Rise - Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+---
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 

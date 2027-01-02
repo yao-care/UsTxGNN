@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [Respiratory failure patient intubated and transported, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZFJWWmYybktER2xOVzBfYS1MSWdkQ1JON3J3aThRMFJDYU85bGlyMTJEejU5OEJEdVExZHBramFYRDdoal82ZTVvZ1JvbUFQOW1zRGJjVlZJTVdVNFBqdGFWdHlOVmVvVy1rYkwzbnA0Q01ENjRBNDJMSkFLR1RLMU4zc0xFMDl6WVFUZlpzbWtQbkxzVnVLNFVxY2Y2dXYxMHFELWYwNE1nN3hJSG9iWGdkZnBtVDBqSHpQcnNpUlpVR1JRR1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZFJWWmYybktER2xOVzBfYS1MSWdkQ1JON3J3aThRMFJDYU85bGlyMTJEejU5OEJEdVExZHBramFYRDdoal82ZTVvZ1JvbUFQOW1zRGJjVlZJTVdVNFBqdGFWdHlOVmVvVy1rYkwzbnA0Q01ENjRBNDJMSkFLR1RLMU4zc0xFMDl6WVFUZlpzbWtQbkxzVnVLNFVxY2Y2dXYxMHFELWYwNE1nN3hJSG9iWGdkZnBtVDBqSHpQcnNpUlpVR1JRR1E?oc=5)
+
+---
+
+### [Patient flown for acute respiratory failure in NC, Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0VoWXh3bG1WTVphcU1hQ0RVSWFyNTNsaW0wa25CQ0ktSUhLbTc4bTNYa3MwR1B1M1pWY1hoR1VTSG4xR0NidkwzaEpENVBvUjBDbnFFZU1BLXhPR2xrRGk4SXhVZDc4UmMzWDRPdldhdUR1NHd1bVN1MmVVN2VMQW90RzBtbGpjOWRqeXpLS1Nra1JjRTVLdkgxZXhUTTBvRno1SzdTYTJCUDd0aS1nR25vZTFDazBzTFVVdk43ZGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0VoWXh3bG1WTVphcU1hQ0RVSWFyNTNsaW0wa25CQ0ktSUhLbTc4bTNYa3MwR1B1M1pWY1hoR1VTSG4xR0NidkwzaEpENVBvUjBDbnFFZU1BLXhPR2xrRGk4SXhVZDc4UmMzWDRPdldhdUR1NHd1bVN1MmVVN2VMQW90RzBtbGpjOWRqeXpLS1Nra1JjRTVLdkgxZXhUTTBvRno1SzdTYTJCUDd0aS1nR25vZTFDazBzTFVVdk43ZGc?oc=5)
+
+---
+
 ### [Salon focuses on women with hair loss: At San Mateo’s Bond Hair Bar, the power of hair loss solutions can be transformative - San Mateo Daily Journal](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEdkN0FVUEo5VEVGUmJsZy1pU1ZLRHBCbEd1b0VsZVd0TFNtRGVuZDZfQ0JOdWQwMTB1cF9oQlhkVWlMUzlVak5SaTViOXFNZkhUSnVLQnNpNFJqTktZcXZ0Y1JMRlc1OXV5MlVWbkNmS0tmZUNiTmhRVWFKbmdYOXoxUnRxcDRfS2hzTGtsRWpjNUgtd3ZpZGVZa2lMSUZXLVp1ZWk2VERYQmFoZUhuajNXMW01Umw0dlNfM2ppMDNaYnlUc3NCVVVpWnhpc1l2OHoyQW1PR3dIUno5OWJRZE5oakhQVkM4TnBVRjAtdmlIV0M5?oc=5)
 
 2026-12-31 <span class="news-indication-tag">hair loss</span>
@@ -138,6 +158,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+---
+
+### [The free K-beauty way to stop hair loss - Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vogue Australia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmFPcHVzQ3BfNGIyZ09GTlhqWDlXNjBjNENJYWdkRmRQUGw5dzY1UF9uV09sWExEVmtZVVFrcEctbHMtVmF2Rl9TSFVNeXFqNXJLSWdEb2t3QkF2Z3piUU8xRi1mOHBkZ0Vrak1ZSjVQQldOSGROb0ZjYVE3bGRIbHRBX2tQN1RxOTBsUnRmWGg2ZjdWajN1NDg4enRfRlJCaHZNd3hDWnc3WWI0VEt6a2NjcHcwNVpnRDNn0gHAAUFVX3lxTE5IT05TZjNENlNSV0tMVXU0VHh4RUV3TjNmaFo5OHRMdnZjUVI1SXhCWjBRRFdGSmdDWjBwdVljX0FjNWhRdFdMdkVIN3dTM1FDY1NJbS1lYlhhenFVUFNTbTdLOEVrZEYydURVZUtJRzhrTXFmTE1kREoyNFlUY3owalI5T0k5RGRZdWFjdF9oQ2M0eGtkbUZxVS1YU29WTVo0NXc4QTI0THVoVkJvdnFwT2dKTTVzLVIxMXVnVDItaw?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [AsiaOne.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXBHN
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
-
----
-
-### [Frankie Valli’s cause of death revealed as ‘pneumonia due to respiratory failure’ - Steamboat Radio](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDN5US1pVmh5aS1iZHdiWjE3WUJMYXdpV1hNUHJIUUd0ZXZvbnhFdVdrTjRNVEg1Uk12RVFpR2NtU2I0eDhEbWtJb0NER01EVEJxX1VTeWhQUnJwa3B1MktENmJnTFV4VUhsUVZXQTdQZnREVDliQXhmOVhnWG5SNlgwX1p6QUtEeTFpbGdvYlNMaXhGWGZpMGdqS2VILUxoYjUwVkw4RGZoMnlCNHRNY05adm1EQXhkeDIydFZB?oc=5)
-
-2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [Steamboat Radio](https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDN5US1pVmh5aS1iZHdiWjE3WUJMYXdpV1hNUHJIUUd0ZXZvbnhFdVdrTjRNVEg1Uk12RVFpR2NtU2I0eDhEbWtJb0NER01EVEJxX1VTeWhQUnJwa3B1MktENmJnTFV4VUhsUVZXQTdQZnREVDliQXhmOVhnWG5SNlgwX1p6QUtEeTFpbGdvYlNMaXhGWGZpMGdqS2VILUxoYjUwVkw4RGZoMnlCNHRNY05adm1EQXhkeDIydFZB?oc=5)
-
----
-
-### [Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
-
----
-
-### [Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
 
 ---
 

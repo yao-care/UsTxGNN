@@ -3,9 +3,9 @@ layout: default
 title: "melanoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about melanoma. 26 articles, 3 related drugs."
+description: "Health news about melanoma. 25 articles, 3 related drugs."
 permalink: /news/melanoma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # melanoma News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about melanoma?">
-<strong>melanoma</strong> currently has <strong>26 news articles</strong> and 3 related drugs.
+<strong>melanoma</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “melanoma” and lists 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Children With Uveal Melanoma Had Lower Adjusted Metastasis Hazard](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcnB4QU83bm9tR0FfOEh3b0Y3cmh4V3pvWGt3UDcyNjNpbjU1Y1UzM3ZRcVpPdlphWGRGVjJZVnhMQ3BOcG1GY3NZSHE2OTZWSnM3aUxnUHplSWpKM3BoYm8tTUtNckNtV2duLVJBRWxPcFNrTTNiNks4MUpFem1QNGtMNmNyb2xFMW5rODZpdHoweWxD?oc=5)
 
@@ -238,14 +238,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE55Q2xNc2tD
 2026-12-04
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
-
----
-
-### [The future of cancer treatment might be a single shot](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
-
-2026-12-03
-
-Source: [Vox](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
 
 ---
 

@@ -52,6 +52,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUU
 
 ---
 
+### [Olive oil for arthritis: reduces pain and damage](https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0xqajNqUlphRi1nLVlFQUxtWGNvcjVSUnpUNW9pZGJCTE1YNXhjOHBibGNfMExCSkhtTEYzdTBVS2xVQ2ZWa0s3aWh1SjlhMk9TTC1EQXBkZ2VpTENXcXVOWk1KcklIc1J0MnhxRzc5UzVjLThqSGJoSWxXT1JtTWRn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [OlivoNews](https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0xqajNqUlphRi1nLVlFQUxtWGNvcjVSUnpUNW9pZGJCTE1YNXhjOHBibGNfMExCSkhtTEYzdTBVS2xVQ2ZWa0s3aWh1SjlhMk9TTC1EQXBkZ2VpTENXcXVOWk1KcklIc1J0MnhxRzc5UzVjLThqSGJoSWxXT1JtTWRn?oc=5)
+
+---
+
+### [UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+---
+
 ### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">gout</span>
@@ -99,6 +119,36 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMimwFBVV95cUxONVBPLUNUT18wQlNyandwTnZaSi04eWdSMEppWU9WcXBSdWh4dnpVOURRQnB4bzJmZHRvVkl1SlVBa3ZyaWZQdlRVc0NBc1hMR3p2ODFjaDZDWXhjSG9HbWttaWgzMlhBd3U3MnFaV3ROSDR2Sk91MmFWMzZyZWI4X0FPei05eWVXQ010OUVQZTlIZWpFTEhtUnlWMNIBmwFBVV95cUxONVBPLUNUT18wQlNyandwTnZaSi04eWdSMEppWU9WcXBSdWh4dnpVOURRQnB4bzJmZHRvVkl1SlVBa3ZyaWZQdlRVc0NBc1hMR3p2ODFjaDZDWXhjSG9HbWttaWgzMlhBd3U3MnFaV3ROSDR2Sk91MmFWMzZyZWI4X0FPei05eWVXQ010OUVQZTlIZWpFTEhtUnlWMA?oc=5)
+
+---
+
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4); “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
+
+### [SAA Reduced Arthritis Signs in Mice and Enhanced CXCR4 Signaling in Cultured T Cells](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHZYRS1D
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUUyQ09jeXZkS21oYURPSHB0aTMwTFpFbV9RdWJ4SkVGbFFJczZCZDh3ak9hOWZXR3FYZkJlM1doN2FlbjlJUEcyNFpJdld4WHBwRjBvdzZnY0lrYUtOWjU3NmRqRlVxRnZ4NmdWeGpEUHVZYzlyeEN5aWVoWUhUanlJMTNoR2J4QkhGSURraHJYVTZLRlc5U01qTFdMcUFIN281UjNxckFEV3UzX2s3aUV2aUU?oc=5)
-
----
-
-### [PRP Reduces Recurrent Knee Arthritis Pain 48% Six Months After BMAC Treatment, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
-
----
-
-### [Childhood abuse linked to higher arthritis risk in adulthood](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHQwWWlzU19qU0dndFRrLUNCQUdxeDNXUXdUc19QaG43dzJjRjg0dWtpN2Y5NWFVbzkya1JiVlBYak5EMkNOeUNGbUppUGdTUnFDNEhtb196Zmo4cFMwTFhmREpaUjhRNXRMTmk3Rzc4TUcwbEFYUkJpV05WVW1SWnBEcVNNNEtKSzFKcnFCWUF2U1BsR05LZ01kQzRNQlFyck16RDNmWGNUUVFy?oc=5)
-
-2026-12-23 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHQwWWlzU19qU0dndFRrLUNCQUdxeDNXUXdUc19QaG43dzJjRjg0dWtpN2Y5NWFVbzkya1JiVlBYak5EMkNOeUNGbUppUGdTUnFDNEhtb196Zmo4cFMwTFhmREpaUjhRNXRMTmk3Rzc4TUcwbEFYUkJpV05WVW1SWnBEcVNNNEtKSzFKcnFCWUF2U1BsR05LZ01kQzRNQlFyck16RDNmWGNUUVFy?oc=5)
-
----
-
-### [5 mistakes in cold weather that trigger acute gout attacks.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
-
-2026-12-22 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYS1YSUlTQ3MydmlVeHRGMFkxbWdtNEFCUW5Ddm9tR0RDQk11SDd1YTBtY0hENlpES1FhYVlCcVJhbnVrNUhEVnpVVC1aem5DOWtVTmFLTUhCOWUwdk1aZ3QweTU2NnVrU2doWWZaVDJnMlA4NV9fTjRVdlFSX1Frci1PUFJ4UEV4TVdB?oc=5)
-
----
-
-### [Four-year-old goose Ppabu diagnosed with arthritis after honeymoon begins](https://news.google.com/rss/articles/CBMickFVX3lxTE5CdlE2MWZXODFNM2ZNWnZqQndzSzg3dzJlQzA5VWhldWdmN3NINlM3ZnoxcGhOS1cwdWgxUk84OGs1OHRqVFdPT29haEJLdlhXNzd6RWtVYW0tRGdOTHFmc3VlVGNLQ0VXejVNeHhrLVpOZw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE5CdlE2MWZXODFNM2ZNWnZqQndzSzg3dzJlQzA5VWhldWdmN3NINlM3ZnoxcGhOS1cwdWgxUk84OGs1OHRqVFdPT29haEJLdlhXNzd6RWtVYW0tRGdOTHFmc3VlVGNLQ0VXejVNeHhrLVpOZw?oc=5)
-
----
-
-### [Wealthy Dutch People Loved Pointy Shoes but Their Feet Paid the Price With Arthritis - ZME Science](https://news.google.com/rss/articles/CBMizgFBVV95cUxOS09SZ01HSDd4LUZTUEM0WjY5TFBQd25tSUxuQ241U3huaDEyaUJod3ZoWFl5VWRXYmEwQXdzdDgtcng1eHh1NnFRSWU3MTZsTWVEcVYtRmpMZTFja0xXYU1UbVIzdkp5cFFwUnNaNUpwUE9aLWtBMlRiLUlTQUpjNjROQlQ4ZEV3eFZGWWhpN1NaZFV4QzIxYWJiZkhIUU1iVkhwSE56NXhraWVQTVo2VzZ1SnlYRDJmaW8xVzZzM0hWaTU4d25tdjNnOWk5UQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [ZME Science](https://news.google.com/rss/articles/CBMizgFBVV95cUxOS09SZ01HSDd4LUZTUEM0WjY5TFBQd25tSUxuQ241U3huaDEyaUJod3ZoWFl5VWRXYmEwQXdzdDgtcng1eHh1NnFRSWU3MTZsTWVEcVYtRmpMZTFja0xXYU1UbVIzdkp5cFFwUnNaNUpwUE9aLWtBMlRiLUlTQUpjNjROQlQ4ZEV3eFZGWWhpN1NaZFV4QzIxYWJiZkhIUU1iVkhwSE56NXhraWVQTVo2VzZ1SnlYRDJmaW8xVzZzM0hWaTU4d25tdjNnOWk5UQ?oc=5)
 
 ---
 

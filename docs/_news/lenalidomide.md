@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 
 ## Related News (50)
 
+### [A Cancer Diagnosis Turned Into A Blame Game When Her Mom Pointed At Stress, Sunscreen, And A Daughter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [TwistedSifter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+---
+
+### [Timing is everything in new cancer vaccine design - Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+---
+
 ### [Oak Creek family tries to stay positive in face of cancer diagnosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span>
@@ -185,6 +205,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOR25qM1Fm
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3lIcXRWYnRjOVNZWjhWeXlMYnhvNlhyYllpaDVNV0hpalBfZF83OENBOEs4WFpYaTItMldoUFUtSVNjNlplcy1DWmp0Q1ZXMmJMYnNDSzA3RzBINEF3UWtWeHFxejNxeVZ2OWdWX1hNb1NscVFBWDN5Y2FLWkNValFwRzBVQ0trNVV5RGpPSTgyQ0VueVE?oc=5)
+
+---
+
+### [97% vs 8%: Cancer Survival Rates Depend on Detection Stage](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMipwFBVV95
 <span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
 
 Source: [NDTV](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5)
-
----
-
-### [2026 in Review: Breast Cancer's Biggest Approvals, Trials, and Voices](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “myeloid leukemia” (L2)</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkEycHJSa0poLVRqbVNkaldwamUzbHY0cG5KOGQtQlg1TUxPZVFGVmtZRHg4cUYzdU93eURrR3c5ZFpMdWR2UW9XQzBQMkZfcDNjbTlqN2JpNFFsVEJ4TFhSdmZKa2twUUM2UnhnY0h5MFAzWl9tT19ESm9jODVBeURHQlJYMkdkbXpTOEJXNVJ2YkVtSTY5WFI0ZFcwck5keUQ0?oc=5)
-
----
-
-### [Balancing Treatment Efficacy and Quality of Life in Multiple Myeloma](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEhMNTVVaHhjbzA2ajkxakxIWXNSTERMXzNYUG1ucnlfNFkxaGVaRTkxMmxBQnJnVWotOVNpdFB5aFREd0luZGJmV2pGcDRlTXpua0xzcWJsazVxSzEyR09vZlA5WjNyVjRRMjJRNVhrY1N2U3VyZ01hZzU3dHJuT210UVY0bHZGVVZHSURSdDVWTFZlLWNZc3lLWEJfOGJ0dDlvZElB?oc=5)
-
-2026-12-29 <span class="news-indication-tag">multiple myeloma</span>
-
-<span class="news-basis">Link: “multiple myeloma” → original (approved) indication</span>
-
-Source: [CancerNetwork](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEhMNTVVaHhjbzA2ajkxakxIWXNSTERMXzNYUG1ucnlfNFkxaGVaRTkxMmxBQnJnVWotOVNpdFB5aFREd0luZGJmV2pGcDRlTXpua0xzcWJsazVxSzEyR09vZlA5WjNyVjRRMjJRNVhrY1N2U3VyZ01hZzU3dHJuT210UVY0bHZGVVZHSURSdDVWTFZlLWNZc3lLWEJfOGJ0dDlvZElB?oc=5)
-
----
-
-### [ASH 2026 | Congress coverage: Indolent and mantle cell NHL - Lymphoma Hub](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTFMTXQ1UlQwc2pvUVp2eGNzR2txZV8zVzltemFBN184U1FQTXB4QUY3Xzg0cTJSOXk5N0pULWNuLVBXcm1MWG4zNzVKRkcyMWlQYW82OFVEUjdfMko3SFpqbXA2dEtSd2tmNmkyYlVuNEs4V2JlRHVzOV9nRnVMYUdIT3N4amVzQ1ZfQklMTWdjUDVxMWtGbzFaMkE0eEp5?oc=5)
-
-2026-12-29 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTFMTXQ1UlQwc2pvUVp2eGNzR2txZV8zVzltemFBN184U1FQTXB4QUY3Xzg0cTJSOXk5N0pULWNuLVBXcm1MWG4zNzVKRkcyMWlQYW82OFVEUjdfMko3SFpqbXA2dEtSd2tmNmkyYlVuNEs4V2JlRHVzOV9nRnVMYUdIT3N4amVzQ1ZfQklMTWdjUDVxMWtGbzFaMkE0eEp5?oc=5)
 
 ---
 

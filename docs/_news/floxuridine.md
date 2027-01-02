@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Floxuridine. 10 predicted indications."
 permalink: /news/floxuridine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Floxuridine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Floxuridine?">
-<strong>Floxuridine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Floxuridine</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Floxuridine with the latest 
 <p><a href="{{ '/drugs/floxuridine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [Determined Fall River multi-sport athlete Wesley Araujo rejoins teammates after battle with acute myeloid leukemia - Fall River Reporter](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTFFRT1RLbGpmckEzVE96UkFiWXJscExUX1BUN245RUN3NXF3a01COC1nVngycGJKVFBDMTQ2VGwwTXdQQUFsdlJqU0JLOTlZWUE4WEZ6LUxoVzRwb3RPWjJJaWVYNGVadmMyUmpSNldqdXp5NDlTM0NIX3RVVEFyNG9JM2xXaFZtTDB0MnpoY0NBclhMVWtCTlFQVjdMWWRfQlRLcEhmMVJpVUJmUkxRbFY0NS1PTHpOWUxuWjZvQ09tS0ZzaUpBa091TV9PelhVemRMQlQ0RTNxNGRXR2c?oc=5)
 
@@ -331,16 +331,6 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VW
 <span class="news-basis">Link: “myeloid leukaemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [National Health Executive](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbURMYzkyLXRITXVXNUdqR3hUZ19PRzRkOFJ0NDFMTWNKTTN6MWUwdk1JdlJGUzhpa0pIQ3VfcDFTUG1TME0tMjU1djBNVGMyUy1aMjQyY0ZYejBONTgyb1gtcDZXV0JDaXdnWmk4b2VRRTkzWEtCVVQzUUpXWmF0U0M5WGRTVjlWbWZiaHFaNEo3LWNJUlRhZ25URDlyQW1OZ2VlM0RaV1JYeWMyb1hKYTRqUGZwdHhBUGQtVmhZaDU?oc=5)
-
----
-
-### [The future of cancer treatment might be a single shot](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
-
-Source: [Vox](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkNuY2lGM05KRWt1b3pKR01LNVFYR24wWkpQT2RmVzRuTDRvV2gyMGZqTjBnMEhKRUJFcGE3cjlFTjllTl9ON29MUXN1X01xWnlDeTU1SXNXTkoxQkVvcjZ3SDB0V2tTckt0aG4tOWRjWFdjdjRLcVdBbHU1RUJ0TUZTZ2hUSzZqZDlYNmI3Vy1FOWZt?oc=5)
 
 ---
 

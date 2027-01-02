@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Granisetron. 10 predicted indications."
 permalink: /news/granisetron/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Granisetron News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Granisetron?">
-<strong>Granisetron</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
+<strong>Granisetron</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Granisetron with the latest 
 <p><a href="{{ '/drugs/granisetron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Winter Respiratory Concerns: Why Bronchitis And Lung Infections Are On The Rise - Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+---
 
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
 

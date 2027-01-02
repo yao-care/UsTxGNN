@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>46 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
+
+### [Winter Respiratory Concerns: Why Bronchitis And Lung Infections Are On The Rise - Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+---
 
 ### [Psoriasis is mistaken for a rare disease, warning of complications due to seeking help from all directions.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUJfUjBMQVY5WWVYX2VrT29YZnVFWlBybVl2MTY3SXJidHVuTmkyMVZ2ZDVQQnhfSlpPTGdETUprcHdaa2phU3NLelIwVHVRcHVaTmZKLXhrOU1vcjhaTHZoQzZndVp3cDhVSVVhQkhWVlNRMzhQUy0xQmlIRjNPMGZzd3F3SHl2UDcyVWhienE0akU?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plecanatide. 10 predicted indications."
 permalink: /news/plecanatide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Plecanatide News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Plecanatide?">
-<strong>Plecanatide</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Plecanatide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Plecanatide with the latest 
 <p><a href="{{ '/drugs/plecanatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Could “Werewolf Syndrome” Hold The Secret To Preventing Hair Loss? What Hypertrichosis Has Revealed About Growing Our Unruly Locks](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQekI4TjFpWWxTSk1HXzl0ZlJHUjJjMXhyckhzbzFWQjloWXF0RWFzeHFNY19acFBTbE8xLVlEQ2VQS010bE9LWkZ4T0tDa19uMXYyRkJ4eWd0VDROSzJpSEwxcjNnbXZXYUV1VVVnYk1Za1ZsWWk4MldZMHBTSy1WUi1DSnhYSERMNFl6LTJvbWRnVkxaOWZEaWdmR2E2UkR1b25pUjZFRjFqMGdMb2VheTlwQ2ZTMUxuM3VGT3o2VDRDWHNGclZsSmhQbHBwYTdvQ0NEeHcyQjh5R0IwZXdNVnY0NWF2ajVOT2QwSExVV19PUQ?oc=5)
 
@@ -181,16 +181,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [SCAD Returns to Design Miami 2026](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">SCAD</span>
-
-<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
-
-Source: [whitewall.art](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
 
 ---
 

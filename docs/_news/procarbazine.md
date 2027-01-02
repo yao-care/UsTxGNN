@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 
 ## Related News (50)
 
+### [A Cancer Diagnosis Turned Into A Blame Game When Her Mom Pointed At Stress, Sunscreen, And A Daughter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+2027-01-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
+
+Source: [TwistedSifter](https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkUxWW1mSFRiNEdMVEMxcjA4T0YteUk5TUp3M1UxOHAtU3hQRG9hRG1DSnA3ZlV3R2dKdE1KQ28xcnVjR0pXWTBIZU9wOFU3TEtEVW5iQ2JMWDFWczRWaG56UE9XTkhCcFZYUDlJRmI5ZENjQk5nREZWMTF5bXowWVQ3aExjbVJ2SkhnWFJZbk5GSXFodTlQWm9wVEdMQWNQdC1vUm1ydVhMNEh5dnEzdmdoQVV3NTFZbUU1ZHEyVmpJajJNZTFqRnFELV91Yzg?oc=5)
+
+---
+
+### [Timing is everything in new cancer vaccine design - Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGX3J6cXlicU1KWWlodnNOVDZrS19MYW9aT2w0X1BjSDNxRnZjaUpGWWpnZ3c2cGstYXZXNVJ4RE5KRkFzMENHZHo4NFZaME56bE1Gb3RrOGxsclNPbDFFYXJndF95N1k4eXc?oc=5)
+
+---
+
 ### [Oak Creek family tries to stay positive in face of cancer diagnosis](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cancer</span>
@@ -186,6 +206,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOR25qM1Fm
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3lIcXRWYnRjOVNZWjhWeXlMYnhvNlhyYllpaDVNV0hpalBfZF83OENBOEs4WFpYaTItMldoUFUtSVNjNlplcy1DWmp0Q1ZXMmJMYnNDSzA3RzBINEF3UWtWeHFxejNxeVZ2OWdWX1hNb1NscVFBWDN5Y2FLWkNValFwRzBVQ0trNVV5RGpPSTgyQ0VueVE?oc=5)
+
+---
+
+### [97% vs 8%: Cancer Survival Rates Depend on Detection Stage](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Source: [Lymphoma Hub](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTFM
 <span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlpYR3B3Y295Y3Z2S0ZTejFTbk1uVGsyVDRkTG15eGU3NmQ0UVo0NW1UdkNiZ3FjcmRBMWhNWVNETFUzd3N6dFNld1BGeXViX2VLbWpxUjk5cWdkYTdlQ3g2a3BkYnVrbF93QWl5R3UwYTRsazQwaHY5RnE3VEY3US1fdjZCdF8yMTQ2YzI5RFdoVmxwVDh1OQ?oc=5)
-
----
-
-### [Spontaneously Ruptured Hepatocellular Carcinoma in a Patient With Initially Unrecognized Cirrhosis: A Case Report on Diagnostic Difficulties and Liver Imaging Reporting and Data System (LI-RADS) Applicability](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOWFYd0VDLVFzRVNYNWg5Zzl0TTdCX1p3VE81ZTJ1b0J0UlRKSE5CSENRd1dLODBZd0JFNzFnX0ZJUWNTd0dsd1VMX3pKZUpUdnBIdkY3WjRJS0hDYTBLZEstSzlCa1UyUlNyUVJKMWxjaldMMTJTc2FScjdWcUpON0tKNkFNQ1lFZUctbDZaV2tSazFXVmI3Y2d0aF9JYUhSUUIySjM1OFNrRklqWWs3VVB3SkpTM2NBZlhmNGNycVpMMGxTbTdoNGFreWpVRm9oQTk4TW4xaTlIWUtleGt1dDU0RGYwcVNhZmtIczJfd2NJNE03OC1rdnFvR1JJWjJzMExPOElFNGVrMFhSS1hyWUNBM1EtVkc1TlY2NndUMlBMbnJRWElDUmRxcXRIbHZLaXhuTGgzVDYyQUc5OUxFdU9Sc1NJS19JUHNENzduU3FWek1QTEZvNmlqd2c?oc=5)
-
-2026-12-29 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOWFYd0VDLVFzRVNYNWg5Zzl0TTdCX1p3VE81ZTJ1b0J0UlRKSE5CSENRd1dLODBZd0JFNzFnX0ZJUWNTd0dsd1VMX3pKZUpUdnBIdkY3WjRJS0hDYTBLZEstSzlCa1UyUlNyUVJKMWxjaldMMTJTc2FScjdWcUpON0tKNkFNQ1lFZUctbDZaV2tSazFXVmI3Y2d0aF9JYUhSUUIySjM1OFNrRklqWWs3VVB3SkpTM2NBZlhmNGNycVpMMGxTbTdoNGFreWpVRm9oQTk4TW4xaTlIWUtleGt1dDU0RGYwcVNhZmtIczJfd2NJNE03OC1rdnFvR1JJWjJzMExPOElFNGVrMFhSS1hyWUNBM1EtVkc1TlY2NndUMlBMbnJRWElDUmRxcXRIbHZLaXhuTGgzVDYyQUc5OUxFdU9Sc1NJS19JUHNENzduU3FWek1QTEZvNmlqd2c?oc=5)
-
----
-
-### [Review Finds Promising Oral Cancer Biomarkers, but Clinical Evidence Remains Limited](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3E1YnJQU2h0bVhRM3B6VzU4T20tOFRyQWQ1MkdxWThabUdxYTB1b3RNc2Y5Tk11U1FSc19vdldCR2hKaHd4ZEN0eVlCOE52c0c4ZWN4YUFleFdya3NfampUMGVFVEh2RDk1c2lWQTNPMjZVY1FwRm1VMUt3S29oYmtqY2lTYW9hVmQxOUlpQ3NEX0pBUjNYbUNqRE9WNHA1aW9UUzhoamhSMXFT?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3E1YnJQU2h0bVhRM3B6VzU4T20tOFRyQWQ1MkdxWThabUdxYTB1b3RNc2Y5Tk11U1FSc19vdldCR2hKaHd4ZEN0eVlCOE52c0c4ZWN4YUFleFdya3NfampUMGVFVEh2RDk1c2lWQTNPMjZVY1FwRm1VMUt3S29oYmtqY2lTYW9hVmQxOUlpQ3NEX0pBUjNYbUNqRE9WNHA1aW9UUzhoamhSMXFT?oc=5)
-
----
-
-### [BDR Pharmaceuticals launches generic version of oral cancer drug Ibrutinib](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2w2enNmd1VKMm5uek5yeEk1WVh4MkRoQkRFVV83emZQRHNGcVNraUNQV1JESVVyMFJuT1FpY0x0UXE0UEFpQkpkTFpIRTFyRXNGSTFsQ01VUm9MOWhHRXQ5TERxeG0zWWZDS1RYN2RPLTBLLU9SVDhXMXppbWUyeUEtS3lBbGxmalJYVlkyQXZsaHBfbVZ0NWZUMGhsUl9DLV8yWGlKZUR5MDVHMmdSVUtHSE1XVlg3Vk9CM0tkZ2RCLWRwQmlRNDVrUXJUYnZ2WjlWNzgtX2I?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L3), predicted indication “neuroblastoma” (L4)</span>
-
-Source: [BusinessLine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2w2enNmd1VKMm5uek5yeEk1WVh4MkRoQkRFVV83emZQRHNGcVNraUNQV1JESVVyMFJuT1FpY0x0UXE0UEFpQkpkTFpIRTFyRXNGSTFsQ01VUm9MOWhHRXQ5TERxeG0zWWZDS1RYN2RPLTBLLU9SVDhXMXppbWUyeUEtS3lBbGxmalJYVlkyQXZsaHBfbVZ0NWZUMGhsUl9DLV8yWGlKZUR5MDVHMmdSVUtHSE1XVlg3Vk9CM0tkZ2RCLWRwQmlRNDVrUXJUYnZ2WjlWNzgtX2I?oc=5)
 
 ---
 

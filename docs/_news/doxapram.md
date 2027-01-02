@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxapram. 10 predicted indications."
 permalink: /news/doxapram/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Doxapram News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Doxapram?">
-<strong>Doxapram</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Doxapram</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Doxapram with the latest hea
 <p><a href="{{ '/drugs/doxapram/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Respiratory failure patient intubated and transported, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZFJWWmYybktER2xOVzBfYS1MSWdkQ1JON3J3aThRMFJDYU85bGlyMTJEejU5OEJEdVExZHBramFYRDdoal82ZTVvZ1JvbUFQOW1zRGJjVlZJTVdVNFBqdGFWdHlOVmVvVy1rYkwzbnA0Q01ENjRBNDJMSkFLR1RLMU4zc0xFMDl6WVFUZlpzbWtQbkxzVnVLNFVxY2Y2dXYxMHFELWYwNE1nN3hJSG9iWGdkZnBtVDBqSHpQcnNpUlpVR1JRR1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZFJWWmYybktER2xOVzBfYS1MSWdkQ1JON3J3aThRMFJDYU85bGlyMTJEejU5OEJEdVExZHBramFYRDdoal82ZTVvZ1JvbUFQOW1zRGJjVlZJTVdVNFBqdGFWdHlOVmVvVy1rYkwzbnA0Q01ENjRBNDJMSkFLR1RLMU4zc0xFMDl6WVFUZlpzbWtQbkxzVnVLNFVxY2Y2dXYxMHFELWYwNE1nN3hJSG9iWGdkZnBtVDBqSHpQcnNpUlpVR1JRR1E?oc=5)
+
+---
+
+### [Patient flown for acute respiratory failure in NC, Raeford NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0VoWXh3bG1WTVphcU1hQ0RVSWFyNTNsaW0wa25CQ0ktSUhLbTc4bTNYa3MwR1B1M1pWY1hoR1VTSG4xR0NidkwzaEpENVBvUjBDbnFFZU1BLXhPR2xrRGk4SXhVZDc4UmMzWDRPdldhdUR1NHd1bVN1MmVVN2VMQW90RzBtbGpjOWRqeXpLS1Nra1JjRTVLdkgxZXhUTTBvRno1SzdTYTJCUDd0aS1nR25vZTFDazBzTFVVdk43ZGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd0VoWXh3bG1WTVphcU1hQ0RVSWFyNTNsaW0wa25CQ0ktSUhLbTc4bTNYa3MwR1B1M1pWY1hoR1VTSG4xR0NidkwzaEpENVBvUjBDbnFFZU1BLXhPR2xrRGk4SXhVZDc4UmMzWDRPdldhdUR1NHd1bVN1MmVVN2VMQW90RzBtbGpjOWRqeXpLS1Nra1JjRTVLdkgxZXhUTTBvRno1SzdTYTJCUDd0aS1nR25vZTFDazBzTFVVdk43ZGc?oc=5)
+
+---
 
 ### [RSV can cause respiratory failure in young children, experts warn - Sinar Daily](https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmRPdUE3dVNBVXFzbzctQnRhdi01cDQtWHgxYUVOR0d4MVVmZTJqMWo1TU1IdjhqeG5RVmlIdnZkc3FqZzNUYlhTaE1QN0pmVjI1WUdnSzgzZmNtQndxUHNxWGZKOFhrandkR2M0Vlo4RG84WU9mVUlJdjVWclRrb2I3ZEhUNExYT2l1OEJ5N3YtckI1Z1h0VzJVTnUtSVNUM1Jpb0JxYkdFMmlvZGtURDdVNDFoeFpVWVo3eA?oc=5)
 

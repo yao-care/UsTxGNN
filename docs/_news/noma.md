@@ -3,9 +3,9 @@ layout: default
 title: "noma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about noma. 16 articles, 1 related drugs."
+description: "Health news about noma. 13 articles, 1 related drugs."
 permalink: /news/noma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # noma News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about noma?">
-<strong>noma</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>noma</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “noma” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (13)
 
 ### [Technology should take on more work so you have to do less: Utsav Malhotra on NOMA and the IntelliFlow air purifier launch](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3dRelo4cDl6RU5XZWpvRGV0LU1lTEFfak9GMlpTUFVBN05EQTU0WDRZVDJDSWJEaE4xeVpCNmN5cy1CTkhrVHY0RnFmanEtcmd5UDRBN0E1aXRZMDhRY2hxVDlpMnVXNElZRi1QdVpnN2ltbUZJZDBUMkNqNXpFMTc2NU51RTMzaTI4YXM0UFNPaXJOeUFsZzRWNzhjX0w3TjhYLXlMT0hpNGpyQ0ZBdGh4Z25RRzNfUzdfMUs1Nm1lM2vSAcoBQVVfeXFMTWVLMHhoOXNMYjZzd05ySVE4UXRXbkNoeE9obFVHVTBJak81MVFIdzF2cXFiMU56bVNLSUctbks2SVh3UW1rN1p2akVVUVA5NGREaUo0dHl4QVh4MkFuOU5td25ka01sNGp6WFU3YVpwcHhJM1FKdHNWQnhnOTlfcGJXSU00Rl95V3VoWHVZRFlsLXBtUUQ4X2k0aW1JdWJ6SjdOLXAwSGFkWExRak1Ta2ZGN0JYMlpBMENhV3NfYzNTdFFSQWlraVhMUQ?oc=5)
 
@@ -133,30 +133,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3VRQzNIM3d
 2026-12-04
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRG54aE44dmNMaUVnczJ5d1gzTGNZRUZXay13NHlNbkE4bHUxbU5uS2o2YWlXVlR3VzJkaERNaUd5dDRCZ0liMXh0YUlUa2pWZTlLZg?oc=5)
-
----
-
-### [New supportive housing built in Noma marks Mayor Bowser’s legacy - Street Sense Media](https://news.google.com/rss/articles/CBMifkFVX3lxTE0wck1uTEstcHBLVWZCVWJBVTc5OG9QQ21wTVU5cTBxRUFzYkkzcmR2alQ1bTBSRlpibG9PTzNBOGNEMXJTc0kxZzZDQnctVHVQSXQwZmtfeDFjTFRyM3cxaEt5YmQ3V3NSQXRXQTF5UTZTdXhBejdfZExXS3o2QQ?oc=5)
-
-2026-12-03
-
-Source: [Street Sense Media](https://news.google.com/rss/articles/CBMifkFVX3lxTE0wck1uTEstcHBLVWZCVWJBVTc5OG9QQ21wTVU5cTBxRUFzYkkzcmR2alQ1bTBSRlpibG9PTzNBOGNEMXJTc0kxZzZDQnctVHVQSXQwZmtfeDFjTFRyM3cxaEt5YmQ3V3NSQXRXQTF5UTZTdXhBejdfZExXS3o2QQ?oc=5)
-
----
-
-### [Colgate partners Federal Government to promote oral health, tackle Noma in Nigeria - PM News Nigeria](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEo4QjZlYTBNcTJBMUtxVnhCVFNqSWEtcFVZUUxxU0lLQTI4bWdtUzU0RmtCanVTOGUtdms2TFM5anVnTGFRVlpPZDRIY3ZwN2R0a0ROcFI2Zm11NkpiZHFPaENpaUhnaDEta2hGT2g3WmpKSXNXbDZDYmpCYTAzXzY1ODBLTkdBY3MzRGV0WTF3TUJkOTQ2T2RJTXk4b1dPaWptRmtuamdsMjNNQjF3bGNnMUEzLVh5eXdZ?oc=5)
-
-2026-12-03
-
-Source: [PM News Nigeria](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEo4QjZlYTBNcTJBMUtxVnhCVFNqSWEtcFVZUUxxU0lLQTI4bWdtUzU0RmtCanVTOGUtdms2TFM5anVnTGFRVlpPZDRIY3ZwN2R0a0ROcFI2Zm11NkpiZHFPaENpaUhnaDEta2hGT2g3WmpKSXNXbDZDYmpCYTAzXzY1ODBLTkdBY3MzRGV0WTF3TUJkOTQ2T2RJTXk4b1dPaWptRmtuamdsMjNNQjF3bGNnMUEzLVh5eXdZ?oc=5)
-
----
-
-### [Unveil Magari Furniture’s NOMA Collection that is inspired by the beauty of natural landscapes - Architect and Interiors India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVRYOGdwc1V4OVJZN3lEcXVJWDVjeG9HUGNYb2ZtNzFxQllNaWlqN3RCZV9lN0tWTmU3bEN2MnpqeHpvblBjcFVKRHRyMzBmeVEtbkphc2UtbE1ZWkZTZmZTRFB1cktYQlRNQ3NqcnpWbXpiVFhPaWlVRmVQTXh1bnFQU2hvSW5UNTdwd1dNNEhRUVhYZDRndFNnaldHWUJGXzh3N3RSNDVzOVplc1lzdDVfa2g0X0ZuYzQ3NC1jT2VlZTFCaW51d19QWG5ITHRIUFl5U1JPZTZGU2tNdEE?oc=5)
-
-2026-12-03
-
-Source: [Architect and Interiors India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVRYOGdwc1V4OVJZN3lEcXVJWDVjeG9HUGNYb2ZtNzFxQllNaWlqN3RCZV9lN0tWTmU3bEN2MnpqeHpvblBjcFVKRHRyMzBmeVEtbkphc2UtbE1ZWkZTZmZTRFB1cktYQlRNQ3NqcnpWbXpiVFhPaWlVRmVQTXh1bnFQU2hvSW5UNTdwd1dNNEhRUVhYZDRndFNnaldHWUJGXzh3N3RSNDVzOVplc1lzdDVfa2g0X0ZuYzQ3NC1jT2VlZTFCaW51d19QWG5ITHRIUFl5U1JPZTZGU2tNdEE?oc=5)
 
 ---
 

@@ -35,6 +35,26 @@ This page combines the AI-predicted indications for Enalaprilat with the latest 
 
 ## Related News (50)
 
+### [Air transport requested for elderly male with heart failure, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFFCMk1NRU9nWDBWRzkwdUZoa2hZVExXWlltM2k0WW44eFM3OUhSaXEzRnMwbGZNNWFFbzZEaHhleF9XdTNxQ1FERkVZdE45aWNHMUJ3T0xqLVphWnRrOUxOOFhXY1VnVzhnVEVZSmIzV1I3aXZCSkxDcmVQQkJwblZLcW5NUkhIdmw2dVJZU2M5bUp3U0V4cEpGaDlKOThGRVZ5alR4X1BSaVJ4NE5MQ1ZuZzJDV0NEeTFxUnY3c1Q4emJuZDc5NmdvU2xhQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFFCMk1NRU9nWDBWRzkwdUZoa2hZVExXWlltM2k0WW44eFM3OUhSaXEzRnMwbGZNNWFFbzZEaHhleF9XdTNxQ1FERkVZdE45aWNHMUJ3T0xqLVphWnRrOUxOOFhXY1VnVzhnVEVZSmIzV1I3aXZCSkxDcmVQQkJwblZLcW5NUkhIdmw2dVJZU2M5bUp3U0V4cEpGaDlKOThGRVZ5alR4X1BSaVJ4NE5MQ1ZuZzJDV0NEeTFxUnY3c1Q4emJuZDc5NmdvU2xhQQ?oc=5)
+
+---
+
+### [Study Identifies Key Predictors of Heart Failure in Patients With RA - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+---
+
 ### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
 
 2026-12-31 <span class="news-indication-tag">high blood pressure</span>
@@ -512,26 +532,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [Duke University School of Medicine](https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1dUSlFTSXVGS01Wam54WkMzRjN4b0ktd1ZkVlUxdXhuRlBaUlZxMEswRTdGb09VRWVrMjlpNmFGZ3otTkQyWlRoUzAyb3V5YnFsbGZGSlR2ZU5WUTBsS1ZWWGUyYWUzTEZJM3duZ1Ztb29USVZJTmduQWF3VmNIR2V3?oc=5)
-
----
-
-### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
-
----
-
-### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure - PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
-
-2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR0ZlS2tHN2hGR1E3Y2t3dFlPRWhfQ0F2YURnb1VlM0JfRmptM19LRmY5b1BGMjUwSll3ejgxMUxCRnB2WUlWNGZQcWhFb2hXanV0UXNqempQN3diZ3dMamI5UFF3VXFuLW5vN09VazZ1YWRvN01qMi0wVDBvVzZ3a0VrYnM5N2UxRnVoX1pPUURWVmpDWDd5cmJMY2RtRkVjaUUzN3ZSMmNTQjdrOUxzcUJLb0xYLWxZdGtwaDNkQXlMRzNPTWUtRS1rel9faVNURS1NWEIwVl9NcWFtdkhfc1lCazhSM21FLUF3VFBrZmctWkI4U2xkUDBGNE9xYWs?oc=5)
 
 ---
 

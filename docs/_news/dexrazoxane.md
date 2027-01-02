@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Dexrazoxane News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 </div>
 
 ## Related News (22)
+
+### [Winter Respiratory Concerns: Why Bronchitis And Lung Infections Are On The Rise - Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+2027-01-02 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmpzTzdweDVqd2daNlR0Q1J3Z2VUVUQxd1g1SFZLWXk0LWZJLVpodGo4VnJSN1FoTlJHdzUzaEYyMlYzenBucUowYTlSOTkxMU92UG5val9pWHo1SnhxSzFCaTQ1VkhxLXFzTGhTd2tWNnEyWWhpc3JFUTJqOWdnTzFZTkVyVGdDWDZ4UDZOV3NWbUptcTdzN1RnVFpGb0FjZzhnUUE5NE9PQm5IN1I4N2JHSXE1NDJmbHJ3TENNNmxPTURsTXhWbTdWMHVvZV9fNVJOeVZEYw?oc=5)
+
+---
 
 ### [Galvanize Therapeutics to Expand Chronic Bronchitis Treatment - Respiratory Therapy](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaWJTZTdHN3ladk80dlBGY1dodm4zYUc0Y2xGWkpObjVfYUhaejNhVmtfVGRlTHFDWERQQ2c2Qi1JamtIME1ESnJPRzRHenB5WG1aelJDNnhRdHZlcnlRR2F2VktZcGZKUWZZYlhSSS1wUUxSa1BfRW1HaUl1MXNMVmZwVzJXX3JPN0d4eVpvN2w1MF9VdG9Jczl6UVkwX3BqNkNPSGNIVDhrM3B3ZDkwRnJobnZ3UzdyR3J4N0ZvMVVfUWpaTTZreFA5NTRtTVhNXzdNc1lIbkRkb3lYUFV1Z1NvRFZvbDQ?oc=5)
 
@@ -251,16 +261,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS0
 <span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
-
----
-
-### [NHS Inpatient Cost-Savings After RADA 16 Application for Radiation Cystitis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cystitis</span>
-
-<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
 
 ---
 

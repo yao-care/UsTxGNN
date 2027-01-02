@@ -80,7 +80,7 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb0Y2T25iTl
 
 ---
 
-### [Patients Saw CVD Benefit After Taking Statins for 30 Years](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnVPSlEwOGEyUm1hOTNURVMtN0JEc0pEMC1nRmJVNWFURklYd3JTd2NVYzdYQU8wRGR2WUpvaTJodzBQTW1ra3FqeU9hMzhxaFdoaVcyVl9kc0tEV1ZXeTVLWHhCQmszZGVzV0E2Qlh4WWF6ZUZtVzhDakZSQ2RsTWRMdS1ubHJud0lxQ1BZZkRERVNNUU81ajhFSGhWdEpNTXRLWGQ3Rmk?oc=5)
+### [30-Year Follow-up Shows Benefit of Statins in CVD](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnVPSlEwOGEyUm1hOTNURVMtN0JEc0pEMC1nRmJVNWFURklYd3JTd2NVYzdYQU8wRGR2WUpvaTJodzBQTW1ra3FqeU9hMzhxaFdoaVcyVl9kc0tEV1ZXeTVLWHhCQmszZGVzV0E2Qlh4WWF6ZUZtVzhDakZSQ2RsTWRMdS1ubHJud0lxQ1BZZkRERVNNUU81ajhFSGhWdEpNTXRLWGQ3Rmk?oc=5)
 
 2026-12-29
 
@@ -112,19 +112,19 @@ Source: [ForumDaily New York](https://news.google.com/rss/articles/CBMiqAFBVV95c
 
 ---
 
-### [New pacemaker device helps 17-year-old with rare heart condition - The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVY3a25XUU9NWC1IakU0UG95RkZaT1gxVTg4LU5aTkREbWVDRXdjT01wV2tDSDBaN0FJcEhBNEJxQkhFa3ROSVZPRjFxSzFQcXM4cm4xdUFNTzZwQ1lIQUJSSTRydW5ieV9rVjR6MFY3ZUNqS2s4bXg4Si1QcllGOF9za2p0UXcxNkY4UVZXaE9iakhxQmVIZ0M1SjV4ZGlQTy0tUTh3cw?oc=5)
-
-2026-12-28
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVY3a25XUU9NWC1IakU0UG95RkZaT1gxVTg4LU5aTkREbWVDRXdjT01wV2tDSDBaN0FJcEhBNEJxQkhFa3ROSVZPRjFxSzFQcXM4cm4xdUFNTzZwQ1lIQUJSSTRydW5ieV9rVjR6MFY3ZUNqS2s4bXg4Si1QcllGOF9za2p0UXcxNkY4UVZXaE9iakhxQmVIZ0M1SjV4ZGlQTy0tUTh3cw?oc=5)
-
----
-
 ### [3 major takeaways about heart health from 2026 - The Washington Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGxlMmdIdVhIdVNUQkpzZTZJbWtobGxDUUgxT0dGUkVDSkotZGtIM3ZWcmJiZTZFbG4xc1FDM0xhMUVHNmhZbEIyX3dfSm9oMTVfbWkzVFR6RkJKeTR3SDJTS21QOTQ1NlFyS09oMW5zLW9JNDFtTm5fNFFad1hmVXJnemN6RFE2NC03OGJIYWxWSU1zTFk1Ng?oc=5)
 
 2026-12-28
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdGxlMmdIdVhIdVNUQkpzZTZJbWtobGxDUUgxT0dGUkVDSkotZGtIM3ZWcmJiZTZFbG4xc1FDM0xhMUVHNmhZbEIyX3dfSm9oMTVfbWkzVFR6RkJKeTR3SDJTS21QOTQ1NlFyS09oMW5zLW9JNDFtTm5fNFFad1hmVXJnemN6RFE2NC03OGJIYWxWSU1zTFk1Ng?oc=5)
+
+---
+
+### [New pacemaker device helps 17-year-old with rare heart condition - The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVY3a25XUU9NWC1IakU0UG95RkZaT1gxVTg4LU5aTkREbWVDRXdjT01wV2tDSDBaN0FJcEhBNEJxQkhFa3ROSVZPRjFxSzFQcXM4cm4xdUFNTzZwQ1lIQUJSSTRydW5ieV9rVjR6MFY3ZUNqS2s4bXg4Si1QcllGOF9za2p0UXcxNkY4UVZXaE9iakhxQmVIZ0M1SjV4ZGlQTy0tUTh3cw?oc=5)
+
+2026-12-28
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVY3a25XUU9NWC1IakU0UG95RkZaT1gxVTg4LU5aTkREbWVDRXdjT01wV2tDSDBaN0FJcEhBNEJxQkhFa3ROSVZPRjFxSzFQcXM4cm4xdUFNTzZwQ1lIQUJSSTRydW5ieV9rVjR6MFY3ZUNqS2s4bXg4Si1QcllGOF9za2p0UXcxNkY4UVZXaE9iakhxQmVIZ0M1SjV4ZGlQTy0tUTh3cw?oc=5)
 
 ---
 

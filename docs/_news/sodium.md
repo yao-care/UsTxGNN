@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Bushwick and Williamsburg have the second-highest gonorrhea rate in NYC - Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+---
+
+### [Dear Doctor: My sodium is below normal, but that doesn't necessarily mean I need treatment](https://news.google.com/rss/articles/CBMizAFBVV95cUxNck1MT3ZFcVA1TldEX1hQdFAtQWp6aUg3TlRoX1ltbkNwNERmd2pEMS1uTllZM3haQ20xQWt3bGQ3d3ZjeE1oUm8wTkRHSXFGeU5xOXhSaXkxZ3YwVlVQYk02QlJWZi1pdjNpTGtuaTdkSm1heWpxX0ZneWk0M1hMYWhYTWZoTUkwMHlkQ1p5UHlUVlpXME1KWlo1a1lIWUVTWDQyaHRkcGs4RHd6WWwyRXQyZUJaV1diQi01TzFwQ293YmZySnppdXZHWXc?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Sodium</span>
+
+<span class="news-basis">Link: “sodium” → the news mentions this drug</span>
+
+Source: [PennLive.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNck1MT3ZFcVA1TldEX1hQdFAtQWp6aUg3TlRoX1ltbkNwNERmd2pEMS1uTllZM3haQ20xQWt3bGQ3d3ZjeE1oUm8wTkRHSXFGeU5xOXhSaXkxZ3YwVlVQYk02QlJWZi1pdjNpTGtuaTdkSm1heWpxX0ZneWk0M1hMYWhYTWZoTUkwMHlkQ1p5UHlUVlpXME1KWlo1a1lIWUVTWDQyaHRkcGs4RHd6WWwyRXQyZUJaV1diQi01TzFwQ293YmZySnppdXZHWXc?oc=5)
 
 ---
 

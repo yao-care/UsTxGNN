@@ -3,9 +3,9 @@ layout: default
 title: "depressive disorder (depression) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depressive disorder (depression). 44 articles, 3 related drugs."
+description: "Health news about depressive disorder (depression). 47 articles, 3 related drugs."
 permalink: /news/depression/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # depressive disorder (depression) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about depressive disorder (depression)?">
-<strong>depressive disorder (depression)</strong> currently has <strong>44 news articles</strong> and 3 related drugs.
+<strong>depressive disorder (depression)</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,37 @@ This page brings together the latest health news about “depressive disorder”
 </ul>
 </div>
 
-## Related News (44)
+## Related News (47)
+
+### [Fish, Poultry, or Red Meat? A New Review Reveals How Each Is Linked to Depression and Anxiety - Food & Wine](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0JtNFY0WTgwWE9abDF1NkRXaWFidEdHcjl0dGNmdDhhN1RiYS02ZTdaRnRkOU8wZ0xxdlhvX2g2Q1dURE1HbHFleHg3b3BnVE9NbEtxU0RyT1lDZEhmbGVNSG0zUC1JLWtiZkY2TW9wTXVnUTc4cjVaY3VXOGg0VW9OODF3dThXcXFYd1ltVVAzVDhwd3RFZHBMQ2dUVW5CeGJQNEFlakYzVUlKaWFGS3ktdXZiQQ?oc=5)
+
+2027-01-02
+
+Source: [Food & Wine](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0JtNFY0WTgwWE9abDF1NkRXaWFidEdHcjl0dGNmdDhhN1RiYS02ZTdaRnRkOU8wZ0xxdlhvX2g2Q1dURE1HbHFleHg3b3BnVE9NbEtxU0RyT1lDZEhmbGVNSG0zUC1JLWtiZkY2TW9wTXVnUTc4cjVaY3VXOGg0VW9OODF3dThXcXFYd1ltVVAzVDhwd3RFZHBMQ2dUVW5CeGJQNEFlakYzVUlKaWFGS3ktdXZiQQ?oc=5)
+
+---
 
 ### [For the first time, scientists pinpoint two types of brain cells linked to depression - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
 
 2027-01-01
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ROG5Pd2UyODlrWWRPZ2hNWVRkV0Nrd1VQWUVObDlfeFZicllIZE9TNTFzYV9sTnZFMUpTeUVqdEhvMmU3TDVkY05IMmV2c1RlaS1vU2I5TzZoX1dJYUh3WTlIWmdKVl9fR3JfaE1XTQ?oc=5)
+
+---
+
+### [UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+2027-01-01
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+---
+
+### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+2026-12-30
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
 ---
 

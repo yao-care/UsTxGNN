@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 
 ## Related News (50)
 
+### [Experts Warn These Early Dementia Signs Often Get Missed — But Early Detection Makes A Big Difference](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUS1ZNWtEVXVjcm1jV3RqVE85a2FOQ0pTUGd6UTByaVNjVUxWSEloTXFEWE1aeDV3VUJ0UDBpSmdOc0F2N2RSU1VMMGJBOWg2aXRZdGN4MTBlelBtRlpTWldEN1U1czFZWVRWNGVFelc1TnhUTnI5eWxTc25HM3EyeEpNR2lpWDZUalhUYmNvUV84YWl5ZDViVVhn0gGfAUFVX3lxTE95aWtXWlJwNTF5ZUV2cE1yNjhfa0p2VU9YRDBnQ0I4MzZVSmtOTEdobVZhaE94RDdQZlZUZVlMYTRDcVIwYXhSVGRNUVZRcXdJTXIyclV5TVlabjBydnlFT0JZWDRYNkNRWVVuaE5QS253RGZ2VEdiVmZKSTFYQmtEb2xqSXJLZTl2U0EzVjc1VXdua2lsUjdfeFBqUVdRTQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [HuffPost](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUS1ZNWtEVXVjcm1jV3RqVE85a2FOQ0pTUGd6UTByaVNjVUxWSEloTXFEWE1aeDV3VUJ0UDBpSmdOc0F2N2RSU1VMMGJBOWg2aXRZdGN4MTBlelBtRlpTWldEN1U1czFZWVRWNGVFelc1TnhUTnI5eWxTc25HM3EyeEpNR2lpWDZUalhUYmNvUV84YWl5ZDViVVhn0gGfAUFVX3lxTE95aWtXWlJwNTF5ZUV2cE1yNjhfa0p2VU9YRDBnQ0I4MzZVSmtOTEdobVZhaE94RDdQZlZUZVlMYTRDcVIwYXhSVGRNUVZRcXdJTXIyclV5TVlabjBydnlFT0JZWDRYNkNRWVVuaE5QS253RGZ2VEdiVmZKSTFYQmtEb2xqSXJLZTl2U0EzVjc1VXdua2lsUjdfeFBqUVdRTQ?oc=5)
+
+---
+
+### [Science is showing us a way out of the darkness of dementia - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGdLOThEbjFoUjhha2l1dkxQRlJzUEZQVU9Mb0VOSDlkYTVmQ0o4TWhHc3JBUG1uVklwN0dfTmxWcmFNNzFBakRrMEU0VFYwd281d2hyWDhMTF9BdmVWMzlBQmRxc1d6dXREcXN3TmdvTTZYSkhtbTRRTzY2cHlaV19haS0?oc=5)
+
+2027-01-02 <span class="news-indication-tag">Alzheimer's</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGdLOThEbjFoUjhha2l1dkxQRlJzUEZQVU9Mb0VOSDlkYTVmQ0o4TWhHc3JBUG1uVklwN0dfTmxWcmFNNzFBakRrMEU0VFYwd281d2hyWDhMTF9BdmVWMzlBQmRxc1d6dXREcXN3TmdvTTZYSkhtbTRRTzY2cHlaV19haS0?oc=5)
+
+---
+
 ### [Is Cuba's newly approved Alzheimer's drug linked to US airstrikes?](https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnJBelFVdDFYT1MwS0wzOF9xUmpQV3Y5R1YwQ1B3bnYxaTRKMzhabkRERUR6cDdDdHlQa2U2RXFwM1p2NThFVlh1TkFkRjlveW1tbndSZExZb0ZUY3Q0WUREalZzWVBIc0RKM1ppVS0xN25xSjVZcjNUTQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">Alzheimer's</span>
@@ -139,6 +159,16 @@ Source: [WSJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTEIzb2RZRm5kR
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Neuroscience News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1prel90R2phTHRUMU1mMzM5UTJZV0k3Zkw5SXc2Xy1fcUNRUjJURWNQSFRhVkJKMlFRSmZFRjNHVFVKWF82eHhJdmFPcXhaQVQtZGhlYU84T0RaaEw5ZXZrVjBBdngzbk9jcnlFVVE2MHVtaVptdW0zVHg2UkdfYXpn?oc=5)
+
+---
+
+### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc25lMGJF
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IZkh4UjRYRmR3RWlWUFlJWnlhMGtIa0RFVmo2Y0xzZno2V0hEUmt4SU5rNzlNWFdBOTZPOFB4UmNkaVJTSTVWUDNtdmZRME43NHVoRVZ4d2FSSWc?oc=5)
-
----
-
-### [New clues to the origins of Alzheimer's disease: Study links Src protein to abnormal changes in tau - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd2hyRExCVEg0dEVDcll0V1hXUU9oZGd2UDZoU1dsSEl5OF8yazhBU3VGM1FKX0VFVWM1aV9ucnBYcF85OHFnZXpPOTZCeFd5YmlDVVZqNGJfbFBPWXVLZzY0d1ZFNVVUd2VleXR3VUpwQWRSNG02dkdoeW5ZdFdScmFYUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd2hyRExCVEg0dEVDcll0V1hXUU9oZGd2UDZoU1dsSEl5OF8yazhBU3VGM1FKX0VFVWM1aV9ucnBYcF85OHFnZXpPOTZCeFd5YmlDVVZqNGJfbFBPWXVLZzY0d1ZFNVVUd2VleXR3VUpwQWRSNG02dkdoeW5ZdFdScmFYUQ?oc=5)
-
----
-
-### [Scientists hail ‘major step forward’ with jab that could halt dementia - The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjNFOVFJWjNmdVV5SDN1RzlMZWN1LWhKNng3VGdyVVIzaHM4RzZ0dFVIUnhPckJORzNBVGxiMlE5bXRaOUtHdzlrVUxhNGt6N2tFNVRBcllzZmFHRFBkQjRhUzItdlpGZURZR2dMTk5yMHh2bzl6TDlmSWtBdjNoZzYxX1k0TWJCOGY0MUEzYmlLbjV5d2pfODdn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjNFOVFJWjNmdVV5SDN1RzlMZWN1LWhKNng3VGdyVVIzaHM4RzZ0dFVIUnhPckJORzNBVGxiMlE5bXRaOUtHdzlrVUxhNGt6N2tFNVRBcllzZmFHRFBkQjRhUzItdlpGZURZR2dMTk5yMHh2bzl6TDlmSWtBdjNoZzYxX1k0TWJCOGY0MUEzYmlLbjV5d2pfODdn?oc=5)
-
----
-
-### [Jab raises hope for Alzheimer’s cure after early trial results - The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">Alzheimer's</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5)
 
 ---
 

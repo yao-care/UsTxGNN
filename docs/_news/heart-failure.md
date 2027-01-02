@@ -3,7 +3,7 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 49 articles, 2 related drugs."
+description: "Health news about heart failure. 50 articles, 2 related drugs."
 permalink: /news/heart-failure/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>49 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Air transport requested for elderly male with heart failure, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFFCMk1NRU9nWDBWRzkwdUZoa2hZVExXWlltM2k0WW44eFM3OUhSaXEzRnMwbGZNNWFFbzZEaHhleF9XdTNxQ1FERkVZdE45aWNHMUJ3T0xqLVphWnRrOUxOOFhXY1VnVzhnVEVZSmIzV1I3aXZCSkxDcmVQQkJwblZLcW5NUkhIdmw2dVJZU2M5bUp3U0V4cEpGaDlKOThGRVZ5alR4X1BSaVJ4NE5MQ1ZuZzJDV0NEeTFxUnY3c1Q4emJuZDc5NmdvU2xhQQ?oc=5)
+
+2027-01-02
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFFCMk1NRU9nWDBWRzkwdUZoa2hZVExXWlltM2k0WW44eFM3OUhSaXEzRnMwbGZNNWFFbzZEaHhleF9XdTNxQ1FERkVZdE45aWNHMUJ3T0xqLVphWnRrOUxOOFhXY1VnVzhnVEVZSmIzV1I3aXZCSkxDcmVQQkJwblZLcW5NUkhIdmw2dVJZU2M5bUp3U0V4cEpGaDlKOThGRVZ5alR4X1BSaVJ4NE5MQ1ZuZzJDV0NEeTFxUnY3c1Q4emJuZDc5NmdvU2xhQQ?oc=5)
+
+---
+
+### [Study Identifies Key Predictors of Heart Failure in Patients With RA - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+2027-01-02
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+---
 
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 
@@ -414,14 +430,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzbkZRQm1sRk
 2026-12-04
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNS1oSlV4QkNCMHFfQ0dfZzBpTkNHVEJnVG5vSUt5WVJxTzNQRXdwVUJZYWprb280eUZub0U1aVNKVmtpVTRQbGk3b3JhTHZZV0ZzUXEwdGFVTlpnUkcwTGVnNWNlQ3pqRVZPWVpfbnNON05sUDdrYjltRmpKUG1RZ3pXV0RmN1UzSjFTTE5DbnowUEJPWHlBLW1hbGVaRXZiSk5mREdiNGh0bVBS?oc=5)
-
----
-
-### [From Waistline to Heart: GLP-1s for Heart Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
-
-2026-12-04
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1E1YWhvcTg4NFpzNDlqQmstajB6cE45cUZ4NVR5RDBmaW03N0FGTlNiOUlJVHl0dkszNDBZYjh2bFhWa0pxZXI2alZKemtnTVdKakhmeTluSHVTczRmNHdTTWRlYXVqVndTb0lqOUQyREdtQmphVE4xRWM3SHR0X09FOXNrWGo5NGkyR3ZB?oc=5)
 
 ---
 

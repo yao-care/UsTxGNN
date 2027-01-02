@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 
 ## Related News (50)
 
+### [A pregnant mom's third-trimester stroke revealed a rare brain condition. That was just the beginning of her ordeal. - CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FcnhrNEE2Q21oLWFVZkozQ0s4b3d3TVFkd0FONnhYclpwdmF0VVJfX3RnMllDTFFzT3FESmg4OXpDVUhrVmpMeWEwa1dTalI5TXcwWXhaSEJxaVk1NW9QUjNlLVZHLS1BMG1hRHJ2UlVLbDRXQ0pkd0NUNA?oc=5)
+
+2027-01-02 <span class="news-indication-tag">stroke</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FcnhrNEE2Q21oLWFVZkozQ0s4b3d3TVFkd0FONnhYclpwdmF0VVJfX3RnMllDTFFzT3FESmg4OXpDVUhrVmpMeWEwa1dTalI5TXcwWXhaSEJxaVk1NW9QUjNlLVZHLS1BMG1hRHJ2UlVLbDRXQ0pkd0NUNA?oc=5)
+
+---
+
 ### [Brain cooling during stroke treatment shows mixed results in clinical trials - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxON1JWcUZCZFR2V0ZTcWRFbzdmSkFtaXFDM1ExX09sQndHcGkycG9lb1lUUGgzcFVOZk16TFJOUGUyWEVQU2tGcnU4aWJvOEFRTmo5RFZEV3dBZHRHZDhJOFRFQUNqeTM3TTZ5bG5pazA1VGFWM0lTcGtTakJNeWViZVJGRWIxNUpRVVJlQQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">stroke</span>
@@ -110,6 +120,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcT
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
+
+### [Ozempic, Wegovy linked to rare vision loss. What a study found](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
+
+Source: [LehighValleyLive.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTRwd2
 <span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4); “ischemic stroke” → predicted indication “stroke disorder” (L4)</span>
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZUhnMjFlSWszTDBTMkJIZTNaUnA4VkVlU1RDNS1IUGt5LTlFdlhIWXgtSmhKTDNXbFpuTXZmYm4zTnNBcmRnSlF1ckhITG9Cb2VFdFVZdXZYeWF1blpuQkFBc1pCS3A3bFE?oc=5)
-
----
-
-### [The Common Heart Condition Cardiologists Say Raises Stroke Risk - Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDRhdktXSGx4c3gzbm94QWJzcEQ3V2lOTFEwa3ROUGhBLW5ERGFDOHNJcG1uQzBDaGFoZk9wZlloZTFGWXBUTDlQa25hV2tOd1hVMV9vVm1sWDc5bXJtd3lncFlocEszRXlyeThxR0hpZENUVldKay1zWUxEWUluZ1RuSDZHelpQQWZEc2xLR24?oc=5)
-
-2026-12-18 <span class="news-indication-tag">heart condition</span> <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDRhdktXSGx4c3gzbm94QWJzcEQ3V2lOTFEwa3ROUGhBLW5ERGFDOHNJcG1uQzBDaGFoZk9wZlloZTFGWXBUTDlQa25hV2tOd1hVMV9vVm1sWDc5bXJtd3lncFlocEszRXlyeThxR0hpZENUVldKay1zWUxEWUluZ1RuSDZHelpQQWZEc2xLR24?oc=5)
-
----
-
-### [American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care - PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">stroke</span>
-
-<span class="news-basis">Link: “stroke” → predicted indication “stroke disorder” (L4)</span>
-
-Source: [PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5)
 
 ---
 

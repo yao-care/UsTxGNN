@@ -3,9 +3,9 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 14 articles, 2 related drugs."
+description: "Health news about wart (common wart). 13 articles, 2 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # wart (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Guangzhou Xinhongda Trading Service Updates DailyMed Documentation for Gemachlich Zuhause Wart Remover](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0dhQlZtMWI5ZWFaR21PZkZ1WGZjdVUtZEZHdXk2VzAtLTdpT0ZtMWdteS1Db0l3TmV6WjdsdVVnQzFvS25rZG41RnJXbTdqM0ozV1RURlpFTVhIbnVWRkZ1WWI1S2tyVU9KcWRhazQ1blJ2Wlg3aGNRdDJnbGZrOTUyeEg5WDJhUzh2REUxVWRjU3FocmVvUk9hcUJ5UnFuaWRsNi1XdGtDNWlGNVQxSUFFRExjRFFHQUdIQkxuY2xLdzU1UTB2SlZn?oc=5)
 
@@ -134,14 +134,6 @@ Source: [South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV9
 2026-12-04
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMXNSSFJMdjJPUlc5RHI1bnhLN2dwUDVsREozRm1ySEhyUVA0YXdrODNNeGFkZ0ZyYndOelhYbnpRTThoQVp0S25SNThnQmdUbFdzVnlzb3dBbzZSd3BJVklaT2wtcEIwSnFXaVN1RUswSXVJVFNSd0ZYb1ljSmZWTnQ5UHYyQlh4V2hHN2IxSVpvaWJRcnRBV1EyRnRYMlZCMkkyb19Gb29nemRhck14bFNzMXhwanlfdllIQTJqQ3hJNWtSeUNlc1NTOVpLelBZS1BsMnYwa3lSODAzRGhTMnFzeVMxNzc0Y2c?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 ---
 

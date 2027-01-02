@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Tinidazole?">
-<strong>Tinidazole</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Tinidazole</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tinidazole with the latest h
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
 
@@ -421,16 +421,6 @@ Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0x
 <span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
 
 Source: [Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxNanRhWkplQ05teC1uSkRnRDZYc2lpZk4xZDdQMXlFMjVXODBmT1FqSHZkVmNnN1lqWkxsanVKejN1SW95WEFwc2gySDhZSHBUazh4ZEpBVldEdHZ4cnZNNklwSkdnTkVCXzREMUV0UGlHZWhpQW9GeEVpQ19wWHVzbmRqQU9iM1FidkxLQ2FfV2lSTmhhRG5HbTNlNElVdGZ5c3dpbmFPYkdxOVNYTWlWR0hBVUozbmU3bGc?oc=5)
-
----
-
-### [Kili Trust bolsters ties with stakeholders in fight against HIV/ Aids - Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “aids” → predicted indication “AIDS” (L5)</span>
-
-Source: [Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
 
 ---
 

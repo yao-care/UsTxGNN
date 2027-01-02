@@ -105,7 +105,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY
 
 ### [Ozempic, Wegovy linked to rare vision loss. What a study found](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)
 
-2026-12-28 <span class="news-indication-tag">obesity</span>
+2026-12-28 <span class="news-indication-tag">stroke</span> <span class="news-indication-tag">obesity</span>
 
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L5)</span>
 

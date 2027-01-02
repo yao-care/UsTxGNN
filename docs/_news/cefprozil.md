@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Bushwick and Williamsburg have the second-highest gonorrhea rate in NYC - Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+---
+
+### [96-year-old female with respiratory infection transported, Indianapolis IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGF4eGRQQ01WNTNpRE1DNHcwcGYxWVNSLWlaNDduWkllQnhQekYyN0xsODFqNnRlVEdqTkhudXVHUXBRX3F4Z0t5OVBjMk5DSzdpU3g3dno1UHRISGdiTUEwNU5yV05iQlQyMmdfYVdXaXhCZHhoaGpvQ2NGcGtyV25obXMyRnA1V0xWeWJRWVF6RUx2OTVyYnZuZ09IUFM4UUtGUS16SlRJdERGRm5xU0VUeWNrNXg2SUJrVVk4SGxUUGtnZ01sYlFNQ2lISVlpakE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">respiratory infection</span>
+
+<span class="news-basis">Link: “respiratory infection” → predicted indication “pneumonia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGF4eGRQQ01WNTNpRE1DNHcwcGYxWVNSLWlaNDduWkllQnhQekYyN0xsODFqNnRlVEdqTkhudXVHUXBRX3F4Z0t5OVBjMk5DSzdpU3g3dno1UHRISGdiTUEwNU5yV05iQlQyMmdfYVdXaXhCZHhoaGpvQ2NGcGtyV25obXMyRnA1V0xWeWJRWVF6RUx2OTVyYnZuZ09IUFM4UUtGUS16SlRJdERGRm5xU0VUeWNrNXg2SUJrVVk4SGxUUGtnZ01sYlFNQ2lISVlpakE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQODlIVEcyY0Z6RzdWaDMxbGVzUVEyN1ZXV21kRzV5UmdfNFhZWE12VjYxUU9lLWN0U1g3bnUwUEthTF9jQ3NTYk5fUFFpVGZHZ09zajNxc2JtUHg2S2FEN1M4clVOajRVQmE4YWJfNW93aVk4STZ3M25FTldaS21sb2NRYkhBekRXMFNUMGJxNmJ0RkdtZnNoODdqMlRDQXB1ZnljVG5XYUl3c0h6YzF4bFBDeHRjZnU2Mnd4YWhTS1RjN0RQeGV3?oc=5)
+
+---
+
+### [Romania, without an anti-COVID vaccine in the midst of the respiratory infection season / How the Ministry of Health explains the absence of the anti-COVID vaccine in Romania](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDZrWFNrakI2aE05SThJYkVKeE9TMnZlWmxCYXVUR2tjSXk2cUM1dUJmUDMyWnZwdmQ2ZWl5ZmRoREdTT3loWXd1aFFHbl9xdGZMWTlmaGVyVlRtUHBlbW8zRFVvUXpxVnFMUUk1VHQzaXhGcnBqZ1NfUkhUbF9pT1hnbHhpVjN2TEx2NnNxM09mczE1UlNMUGtNbmNLS3BhY2YtTC1xR2JmTUhqakE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">respiratory infection</span>
+
+<span class="news-basis">Link: “respiratory infection” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDZrWFNrakI2aE05SThJYkVKeE9TMnZlWmxCYXVUR2tjSXk2cUM1dUJmUDMyWnZwdmQ2ZWl5ZmRoREdTT3loWXd1aFFHbl9xdGZMWTlmaGVyVlRtUHBlbW8zRFVvUXpxVnFMUUk1VHQzaXhGcnBqZ1NfUkhUbF9pT1hnbHhpVjN2TEx2NnNxM09mczE1UlNMUGtNbmNLS3BhY2YtTC1xR2JmTUhqakE?oc=5)
 
 ---
 
@@ -431,16 +451,6 @@ Source: [Antelope Valley Press](https://news.google.com/rss/articles/CBMivAFBVV9
 <span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
 
 Source: [Money Talks News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5)
-
----
-
-### [Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5) · [CIDRAP](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3lOUjdWT3JGWVotNmd4TnhzaFJybXdubnhZdmFiRGw5MkZHN1BRZlVvSjBwUko5UExLRVdoZWc2eXNqU1ZzbkszWW00QnctM3JZRTBrZWtONkY2UUptVGxKU2xhaWFtVDdzU2FyOFJoWXhWQ01VSU1LUnljVHQ2VDY3dXNjMzNEbUZWV1B0VEZRYjhnUENQZkhaVjFucDdfb0RyTGphZF9Bd0lZdnJ4WXJwQkczY2dN?oc=5)
 
 ---
 

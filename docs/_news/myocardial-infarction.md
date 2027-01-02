@@ -120,6 +120,14 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDI3eEJiM
 
 ---
 
+### [This Morning's Dr Amir Khan alerts of 'perfect storm' as NHS issues winter heart warning](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RUVM4Y0I1cjdWcjVRaGFFYzRUYlFZV0VCRGxBeVZKZWIyc08wb1QtaDNJZVdmUE9JU2VKa2NfcW84OHdKSWtuY2ZSem5aTGhnanB0NzJRcjloUlJzOUtGYm1kTVlxbEFKc3RCaC1od1ZJdHpTRDRtSjN4S2Y?oc=5)
+
+2026-12-29
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5RUVM4Y0I1cjdWcjVRaGFFYzRUYlFZV0VCRGxBeVZKZWIyc08wb1QtaDNJZVdmUE9JU2VKa2NfcW84OHdKSWtuY2ZSem5aTGhnanB0NzJRcjloUlJzOUtGYm1kTVlxbEFKc3RCaC1od1ZJdHpTRDRtSjN4S2Y?oc=5)
+
+---
+
 ### [New AI tool spots heart inflammation years before it can cause heart attack - The Guardian](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
 
 2026-12-29
@@ -413,14 +421,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE5
 2026-12-04
 
 Source: [SelectScience](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTNNRVZJOTAwTmgtSnp2aDVweHY4S1pRaVNXc3RpMGdic3JlbG9QdGlKSklvWGUxajNNUzVjY0RxM0t1MUVOWjFGNUdnSklfa0xGMS1nNVJHZHprbHJzNFlsczAxcmszU3ZBczJ3Mzc3Q2dudm5VQVplZm8walM1WmIyUEJBckxWNi1XNzNLcFNLanZKYXFaQXJOdkdxSUg2amg0VUZfUlAxcnhVVUNjaTlwMUJwYnNzUkVV?oc=5)
-
----
-
-### [Woman's Sister Excluded Her Husband From Party After His Heart Attack, and People Are Outraged](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
-
-2026-12-03
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkh5Mm51eUhfc1IyYnM0UXBBcGFLMURub09oeURIRmxCdE8xUVVia0xrTmNXUDVEajgzV3k3cFdFRUZoRWdvVTV0VXBrSnFOVUxBZXdld1dDSmJkLWZUWXljR2ZUSVFPTGVTOVN3aHE1S3RnNXhEYVVQbUhKVkh4NEFYWGVkOGU5VjhUQ2hGbGRyNUtkdFhuai1YZUdfUG04cUVjbHEwOEFkUl9pcGdHVA?oc=5)
 
 ---
 

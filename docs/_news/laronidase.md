@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [Girl with Sanfilippo Syndrome still loves Santa and Christmas - The Detroit News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb25UUXQxcEhXVkhJYXpnYzdOUDR5a29vR2NnLXp3LVlWdzI3RE5RSUNWQkN2ampBOVFJVm5UXzd2T0tuZUxmczNqNl96c0tSUGxjZjVJRmszcWxmalhRWWxR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb25UUXQxcEhXVkhJYXpnYzdOUDR5a29vR2NnLXp3LVlWdzI3RE5RSUNWQkN2ampBOVFJVm5UXzd2T0tuZUxmczNqNl96c0tSUGxjZjVJRmszcWxmalhRWWxR?oc=5)
+
+---
+
+### [Nasal Peptide Eases Sanfilippo Syndrome in Mice - Technology Org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVE5WWNyNy1Od2JnNlhVYlNxeXdYTG5OVVVlNUFFMUg4ZEFQZGpHOXhiS29YLTNkMWZoZDFFaGJxdmc1OVQwenZ4cFFOSlkwZ1Fma2FSOGJ2WUphTXYxVEx2eVFCcjBobjBMdWFHalMxTFVRdE8yOXZzenQydF9kRDd5dw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Technology Org](https://news.google.com/rss/articles/CBMigwFBVV95cUxQWVE5WWNyNy1Od2JnNlhVYlNxeXdYTG5OVVVlNUFFMUg4ZEFQZGpHOXhiS29YLTNkMWZoZDFFaGJxdmc1OVQwenZ4cFFOSlkwZ1Fma2FSOGJ2WUphTXYxVEx2eVFCcjBobjBMdWFHalMxTFVRdE8yOXZzenQydF9kRDd5dw?oc=5)
+
+---
+
+### [8-Year-Old American Girl Diagnosed With Childhood Dementia: What Is Sanfilippo Syndrome? - Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">sanfilippo syndrome</span>
+
+<span class="news-basis">Link: “sanfilippo syndrome” → predicted indication “Sanfilippo syndrome” (L5)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmlnRHhPVzFkQXJoVk40Tzg5LVJkcGNFVmtSMk5vbGZqMDNZZE9IUDBiMjBzdmdWWUpDQU9UNWdmUXFGYTZqN3hKSWptWElrYU5fVHF3OHVmZDRWdnZsQVlGMHA0MDVtbktWNWJCZlNRVkNUeGpRbkZDeTFsU19lXzB2V2s1RFRUNkgzTmVnYV9JMHZDVGVOeG5LdHFFNGh2RENlMHBiTGQxeFdaZnBwZFJ5blF2RU04ekMxcWd3UUhoYVc0YzNnMGlPSDhycG8yTjljdThUVElaZ0J2?oc=5)
+
+---
 
 ### [Parents of girl, 8, with rare childhood dementia wish for 'more time' this Christmas - The Mirror](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDcxVmotNlV0bXFsbEdVd3lQUHhBbDNSbndiandsQ1Npam9VUUxUZ0ZRM1BydUd2SHRfdm9rX3VzY1h0OVZSYUlvOFlTampZaHpiMjdUVmlOcXE2ZDA1MGx6QVJnRzNrdWFLdnFJcEM3YU9GdzlVZC1POFlXZHFGVDFreDg0VS05bm1ocThNVHdpd9IBlwFBVV95cUxQejdQWnZOQW9feEtZaEV6Rzl4bzJDbXhuazd0YjhQNENTSGVYclBRUGhzcjdQd3NpS0U3QVZraHBMeTRibVZsQl9yUWpTRWpCZ0ptcm9oUG9WaFcwYWRUMkxMX0MxVXhRQjlRNTVUT0tnNW94QlNsWm14MElCcE9DRXhwSDNRMmpCTVhqVTMtS1JYeWlQdy1Z?oc=5)
 

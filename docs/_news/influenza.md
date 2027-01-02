@@ -3,9 +3,9 @@ layout: default
 title: "seasonal flu (influenza) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about seasonal flu (influenza). 22 articles, 1 related drugs."
+description: "Health news about seasonal flu (influenza). 23 articles, 1 related drugs."
 permalink: /news/influenza/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # seasonal flu (influenza) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about seasonal flu (influenza)?">
-<strong>seasonal flu (influenza)</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
+<strong>seasonal flu (influenza)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “seasonal flu” and li
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [San Diego County’s emergency departments are flooded with flu, COVID cases - San Diego Union](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnFFZ19iWFlRR25zS1c1MkltV2cxcko0cFhuWjM0RThjVnJfQW1EbWJJTmh5aHpnbWNfTG16R3FRazVRQkNidHo0MTRkbUVqVEtJQi1vQ2lDeDdUNTFFbmtUV0syU2dlLUJvWE5iZTM3QUhidzRzcjdGRUYzNDZUOG9tUkl1X1VUQWN6Mnp4cHNFWG1QUHpvZzg0QngxTVJURkliMmgzeHFrNW8zcmxOc0dXT0FRb1JUWVA2OXI5Uno?oc=5)
+
+2027-01-01
+
+Source: [San Diego Union-Tribune](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnFFZ19iWFlRR25zS1c1MkltV2cxcko0cFhuWjM0RThjVnJfQW1EbWJJTmh5aHpnbWNfTG16R3FRazVRQkNidHo0MTRkbUVqVEtJQi1vQ2lDeDdUNTFFbmtUV0syU2dlLUJvWE5iZTM3QUhidzRzcjdGRUYzNDZUOG9tUkl1X1VUQWN6Mnp4cHNFWG1QUHpvZzg0QngxTVJURkliMmgzeHFrNW8zcmxOc0dXT0FRb1JUWVA2OXI5Uno?oc=5)
+
+---
 
 ### [Italy's Perijove Covid variant more frequent than seasonal flu, data show](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5)
 

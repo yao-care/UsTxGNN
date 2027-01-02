@@ -3,9 +3,9 @@ layout: default
 title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 20 articles, 1 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 21 articles, 1 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # kidney stones (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “kidney stones” and l
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Calcifications in body tissues driven by universal pathology - Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWNZa3FmQUJhbmF0NTcwWGdTOGxSRGFRY2pxNktabkFEdWN0U3VCNWFlNTI4R0hPVEw4MlZsdk9yV25EVTk1TkFiVEhvcDRzMklmMzJjY2dUUWtWT0hRX2dRZVlLYWlETUQxb2NSUzB0cFJMaDZfQUZEM29tVmpGWlRUM1lqNFZjLWR6My1QVzJwdw?oc=5)
+
+2027-01-01
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWNZa3FmQUJhbmF0NTcwWGdTOGxSRGFRY2pxNktabkFEdWN0U3VCNWFlNTI4R0hPVEw4MlZsdk9yV25EVTk1TkFiVEhvcDRzMklmMzJjY2dUUWtWT0hRX2dRZVlLYWlETUQxb2NSUzB0cFJMaDZfQUZEM29tVmpGWlRUM1lqNFZjLWR6My1QVzJwdw?oc=5)
+
+---
 
 ### [Foods That Cause Kidney Stones: Avoid Spinach, Chocolate & Soda](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVW8tcEZLMEduYmkxenY5R1ZjQ3Q3OGNTMWJXeVh0VGZ3TklNemlGdlJQTFhSQW5VektVSGFkR09mV3lsbW41bW5LMVlHdVBFOGJQVTJJZTQ5bU1EQVhsUjMzN3Y2TDdMcHhLSGJEbEVmWWNnR18ybjA5dDhRLVJmLXY4S0M3eHVEVFJtTnhHMGpVVUdUcHFaREUwWGdFMzV1Q1NYaHF0bXVsZw?oc=5)
 

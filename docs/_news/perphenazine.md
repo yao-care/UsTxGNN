@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Perphenazine News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 </div>
 
 ## Related News (50)
+
+### [Medicinal Plant Review Maps Anxiety Evidence, Finds Clinical Gaps](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+---
+
+### [Separation anxiety and parental accommodation are more tightly linked when attachment security is lower](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
+
+---
 
 ### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
 
@@ -520,26 +540,6 @@ Source: [kare11.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeW5zOT
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [BlackSportsOnline](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUk1T0FxMThyaExwcDh6M0pVdGdEbTVfRU9xQUhEdFZ3dE4zRWZlN09OWjAtRjJqMmdzempQWGhaWUYxWmFwLWw0d291Y3JMZ1NnclRaY1RFSW1aUFFJcDgzRl9lQUdGOUdHSlBfeDFoZmtLM05zUlQ1dDV0VlJtajJJNzFIZVcyZVN0TTdKcFpFZ2RDVkphbmFNV0hvSDZrandLUWd4MWVWZw?oc=5)
-
----
-
-### [Brain network peripheral pathways show alterations in people with insomnia and anxiety](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
-
----
-
-### [Canine Separation Anxiety’s Gut-Brain Links Remain Largely Unproven](https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0lld1prU3Y4RUxsWGhVQXVtVEdVSk1ZSWVieGVCSTU2S0RadU9NYWxweFFuLUNTME5mVU1abUI2NkJGb1NqcGJMbmhxMklleXFsNmo5cnplZXRkSkxDbE9RV0hrWjAtYTd2THhtZ1NpeUljeFJ2dlFkTFk4WHBnNFduMTRfN3FMZksxOWltN2FUWmNKMmc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0lld1prU3Y4RUxsWGhVQXVtVEdVSk1ZSWVieGVCSTU2S0RadU9NYWxweFFuLUNTME5mVU1abUI2NkJGb1NqcGJMbmhxMklleXFsNmo5cnplZXRkSkxDbE9RV0hrWjAtYTd2THhtZ1NpeUljeFJ2dlFkTFk4WHBnNFduMTRfN3FMZksxOWltN2FUWmNKMmc?oc=5)
 
 ---
 

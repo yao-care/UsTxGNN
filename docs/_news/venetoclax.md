@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Venetoclax. 6 predicted indications."
 permalink: /news/venetoclax/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Venetoclax News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>15 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>17 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Real-World Outcomes With CAR T-Cell Therapy in Follicular Lymphoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+---
+
+### [New Chemo-Free Option for Untreated Follicular Lymphoma: ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+---
 
 ### [Health Officials Confirm Childhood Cancer Cluster in California Suburb](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegaspargase. 7 predicted indications."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-02
 ---
 
 # Pegaspargase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Pegaspargase?">
-<strong>Pegaspargase</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Pegaspargase</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Pegaspargase with the latest
 <p><a href="{{ '/drugs/pegaspargase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Real-World Outcomes With CAR T-Cell Therapy in Follicular Lymphoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+---
+
+### [New Chemo-Free Option for Untreated Follicular Lymphoma: ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+---
 
 ### [High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
 

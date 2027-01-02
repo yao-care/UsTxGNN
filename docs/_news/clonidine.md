@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Clonidine News
@@ -91,6 +91,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
+
+---
+
+### [Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV
 <span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
 
 Source: [MedCity News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHRfUHZHNGQxdHdnU0dqc0pRTHd2dUI0U1RlYU1WeDNZUHRjSDFwN3ZjMElaMHVUSEpUNDJFUkttNGMybW1UT3lvdUFHdGJ2VDdleVVxQ0k0RVRkYVJidjktM1NyMnMydFNTUGFxMkN0RmlGeHZlREZGV1IwUUdhYzY2d0dxTXFPc3FfWDMwOUs5OXRndGFzdVVLQURfdjc4bTJHWHJaOFotSnlEMnJiREE0MA?oc=5)
-
----
-
-### [Novo’s Glemway Becomes First Obesity Drug With A Physical Function Claim - Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
-
-2026-12-18 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → predicted indication “obesity disorder” (L3)</span>
-
-Source: [Pink Sheet](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTkxaMXkxejFhMmtXc3JxQ1RsYlo1dXJ2T01YTUI0LVdOU0dDQldRcDlPcjZDY2V2VUN2TmlLT1RRMDhoSW5TU3NlUFdycTFCbUgxXy1NNlA3TVV3X0w1SDJSQlBnNWxzTFRZTmp0ZnR2WUtyZGVuX0FCLTkyemhuMjhZZGI4QzhZUXJTbDEyM3Y0Wmh3QmNDZEpzamxjeXhiY29lcUlRbzd2bzg3ODMwcFpYaUR3cTkwb0F0UmJEQ1dMUERwalppSnhTdEduZzI0NkxQYVVydnVhYmRqcWFDNWpPVWZsaFpKX1VYOWRJbFFNVWE2M3ppSS1B?oc=5)
 
 ---
 

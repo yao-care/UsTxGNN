@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mono (infectious mononucleosis) News"
+title: "glandular fever (infectious mononucleosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mono (infectious mononucleosis). 17 articles, 1 related drugs."
+description: "Health news about glandular fever (infectious mononucleosis). 18 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# mono (infectious mononucleosis) News
+# glandular fever (infectious mononucleosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
-<strong>mono (infectious mononucleosis)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about glandular fever (infectious mononucleosis)?">
+<strong>glandular fever (infectious mononucleosis)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mono” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “glandular fever” and lists the drugs in the UsTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mono” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Mathieu Croce has Pfeiffer's glandular fever - blue News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHRCeGxyY0NSNWd0eDh1c2FKX01nOWxydHhFZnRQSHNJaXpUeGhadEctdGRGMGlZd0F5ZFg2OW00UklscTdWVU9OS3hpalVIUGRTZm00eEhoSi1udi1QV3FYdzFnWFlpZ2s0b2tiRGgwTEF4Z2pqR3c5aVhBd2xGNzNkUHFzNzE5dnp4U0c1Nk8?oc=5)
+
+2027-01-01
+
+Source: [blue News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHRCeGxyY0NSNWd0eDh1c2FKX01nOWxydHhFZnRQSHNJaXpUeGhadEctdGRGMGlZd0F5ZFg2OW00UklscTdWVU9OS3hpalVIUGRTZm00eEhoSi1udi1QV3FYdzFnWFlpZ2s0b2tiRGgwTEF4Z2pqR3c5aVhBd2xGNzNkUHFzNzE5dnp4U0c1Nk8?oc=5)
+
+---
 
 ### [The 'mono' virus — a key trigger for MS — may push immune cells into overdrive - Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
 

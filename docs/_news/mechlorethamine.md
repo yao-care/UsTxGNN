@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mechlorethamine. 2 predicted indications."
 permalink: /news/mechlorethamine/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-02
 ---
 
 # Mechlorethamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Mechlorethamine?">
-<strong>Mechlorethamine</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
+<strong>Mechlorethamine</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Mechlorethamine with the lat
 <p><a href="{{ '/drugs/mechlorethamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Real-World Outcomes With CAR T-Cell Therapy in Follicular Lymphoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+---
+
+### [New Chemo-Free Option for Untreated Follicular Lymphoma: ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+---
 
 ### [Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
 

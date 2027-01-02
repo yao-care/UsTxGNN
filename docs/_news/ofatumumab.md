@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofatumumab. 4 predicted indications."
 permalink: /news/ofatumumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ofatumumab News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>follicular lymphoma</li>
+<li class="indication-matched">follicular lymphoma<span class="indication-tag">📰 follicular lymphoma</span></li>
 <li>metastatic neoplasm</li>
 <li>malignant spiradenoma</li>
 <li>Langerhans cell histiocytosis</li>
@@ -45,6 +45,26 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [SteamboatToday.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
+
+---
+
+### [Real-World Outcomes With CAR T-Cell Therapy in Follicular Lymphoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+---
+
+### [High Tumor Burden, Bridging Therapy, and Cost-Effectiveness of CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
 
 ---
 
@@ -95,6 +115,16 @@ Source: [East Idaho News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOd
 <span class="news-basis">Link: “tumor” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnIyVGpHLVQwVkNjWWZKNWFrbTI1bXo1clcxdXY3WWM3ZDBCU3pvUUtPZm12ekF6b2tDWVh3clFCc2YxZEhzdEVOeTRWUWdjamRvUHpJVXM3QThkQW95cV8weHItS0hYNjB0XzJEYmlza0s3MWdwN3hQQWpuUXQwZHp0MzZWWFFVUE56czVwcU1TU2ZyNWpWVnZJTk9nTHo3SHk4TkZkWFc1YjRCSHMwWE1ZRjRseHhxOHdNclFhSGdJYVpqN1E?oc=5)
+
+---
+
+### [New Chemo-Free Option for Untreated Follicular Lymphoma: ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGYxW
 <span class="news-basis">Link: “carcinoma” → predicted indication “follicular lymphoma” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
-
----
-
-### [Can Racura Oncology (ASX:RAC) keep its three RC220 trials on schedule into 2027?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
-
----
-
-### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
-
----
-
-### [Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027 - New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “follicular lymphoma” (L2)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5)
 
 ---
 

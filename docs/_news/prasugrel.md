@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Prasugrel News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 </div>
 
 ## Related News (50)
+
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
 
 ### [FPJ Exclusive | My Mother Never Gave Up: Sangram Singh Recalls Battling Rheumatoid Arthritis, Opens Up On - Free Press Journal](https://news.google.com/rss/articles/CBMigwJBVV95cUxNanNDRlV2Q3p0cnVZVEd3eEtoOWdydGVrYkVvUDhLMXVmbWMtVTZPaVdTa1hTTWs2blNpTHRTOXJVbERNMXg1eS1DS01OT2VONHQzOVpfemp1V1BwclpEclZCd0VjZXZHVmI3em02X0Q4N0dWWGpRd1dSOElSVE5FbzN5QXpraUwxRGhSY2JjR3ZKdXRCT2xITkpfU2pTa2ZEZEN0a08wNDk2YkZTMnlSR2FLSUlobGN5YWxZcjQwNXJHMkJPOG41VGFUejRtTEk2NTNWTXJBUFVUeDJTYzBjNWhpLTdEWVV6VUtjUzB5d0NRNzlsQmNDNTdkdUkyVUJ1UkhV0gGIAkFVX3lxTE5KMFE2NGJfRGFMY3EwcGdYby1NZ3l5WTJENFRNcXcyQmk5SU42N1JDUzVVVmhpejRWaGRwMzZpcmtMRFphbjJCODZyZmwtdWdDLWEzMW1RMlZ5am94R25BdlJUalNKSlVwcmV1ejRUcmZHR3NJREt0WVpEUEtZY21ValBRNUhGelpNbWJwcFlRWDZwbXRyb3ZRRXJVSTVPV2FtZHIwTFZ4eG1IeWx5d1BWSDU1bmdGTUU5U3A4YXoyaFVuT292SF90aHFPbU9SQk5YdWdQTmFhY2JzZ214ZjhTTEhrM1NYQy1VRXE5NWhlZTBFbzBZeTVURUJPWmg0cW5vS1M1czZ2SA?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMi9gF
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
-
----
-
-### [Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’ - Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Safety+Health Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzdLeTN5dVljYlUxZ2Y4MEs3RHhxbG0ydjRzbU5hWFU5cUgyQ0V1czFMV0ZFblY3SWNwenhySEYwLVdLNUJTdDV5MnM4aV9VMS04VkxRZENiQUNid1ktMjlDVXNPSFhPbzFYZWc1Q0JsZTFVb2RWS2FYOFBUQjZaUnFBcXFHQVo0VGRhOVFINFlaM2hDRDQ0WE03R3FEOHM5MFRzdHVQbzJ2bXZzMnJGSm82V01fRmVkZVlSX1JLTWRyQQ?oc=5)
 
 ---
 

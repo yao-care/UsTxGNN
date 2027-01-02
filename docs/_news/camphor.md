@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Camphor. 9 predicted indications."
 permalink: /news/camphor/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Camphor News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Camphor?">
-<strong>Camphor</strong> currently has <strong>41 news articles</strong>, with 9 predicted indications.
+<strong>Camphor</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Camphor with the latest heal
 <p><a href="{{ '/drugs/camphor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (40)
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -440,16 +440,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzE
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
-
----
-
-### [Cereno Scientific Gets Argentina's Nod for Phase 2b Pulmonary Hypertension Trial](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXlVdUYtUzFJRVFEV044eDRwNllWMVdUdWhaaVBZS3JHUmpid05hOXdoVGpVeUtpRVBUWjU3RWZLdU1tMC1hOGQ4Tm1BV3hXVWdYQlV3bjFKeHM1WEN5WjZ5Qjk0dHBTcllBbXNibkNKVFdwaEhDcUxKemZGc1VhVnNub1Q1ODZncUNmekptOUdnQ3h1eWNTM3h6Tk1QT0xGRmJ1TFRpRFlmY1lwNnVjQXBuWU5YUXhKZHc2QllYd0k3ZDBGUVR2OE5zSm5hdw?oc=5)
 
 ---
 

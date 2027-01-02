@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Atenolol News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 </div>
 
 ## Related News (50)
+
+### [CT scans on asymptomatic patients are not the best use of resources | Letter - The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWNoa2QzZTFXQ1pUT00tQWRHWUVVNlpXR2hMa2NOQmRVdDUwd0lyelh0MkpnNE9BSmI1YkZkUjR3UkNIQXBROE51MXBlVGhnbTBoX0ZiYnRQWjhnbDNJbV8zM2xEdVg0azdSVlZtbTNwcExpWWtjSUFWMGVFWVdEU2NnVW5oZnNWTVpoSWQ5ZlpFUnY0d2txLU4wWlJCRnZoVEs1eWVydi1FdjU3cW9IZUZDaEpVUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWNoa2QzZTFXQ1pUT00tQWRHWUVVNlpXR2hMa2NOQmRVdDUwd0lyelh0MkpnNE9BSmI1YkZkUjR3UkNIQXBROE51MXBlVGhnbTBoX0ZiYnRQWjhnbDNJbV8zM2xEdVg0azdSVlZtbTNwcExpWWtjSUFWMGVFWVdEU2NnVW5oZnNWTVpoSWQ5ZlpFUnY0d2txLU4wWlJCRnZoVEs1eWVydi1FdjU3cW9IZUZDaEpVUQ?oc=5)
+
+---
 
 ### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
 
@@ -526,16 +536,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZi
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
----
-
-### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
 
 ---
 

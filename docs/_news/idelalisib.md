@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Idelalisib News
@@ -47,6 +47,26 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [SteamboatToday.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
+
+---
+
+### [Real-World Outcomes With CAR T-Cell Therapy in Follicular Lymphoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “follicular lymphoma” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+---
+
+### [High Tumor Burden, Bridging Therapy, and Cost-Effectiveness of CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
 
 ---
 
@@ -97,6 +117,26 @@ Source: [East Idaho News](https://news.google.com/rss/articles/CBMixAFBVV95cUxOd
 <span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnIyVGpHLVQwVkNjWWZKNWFrbTI1bXo1clcxdXY3WWM3ZDBCU3pvUUtPZm12ekF6b2tDWVh3clFCc2YxZEhzdEVOeTRWUWdjamRvUHpJVXM3QThkQW95cV8weHItS0hYNjB0XzJEYmlza0s3MWdwN3hQQWpuUXQwZHp0MzZWWFFVUE56czVwcU1TU2ZyNWpWVnZJTk9nTHo3SHk4TkZkWFc1YjRCSHMwWE1ZRjRseHhxOHdNclFhSGdJYVpqN1E?oc=5)
+
+---
+
+### [Top 5 Non-Hodgkin Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
+
+---
+
+### [New Chemo-Free Option for Untreated Follicular Lymphoma: ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “follicular lymphoma” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVFJlX05jOW
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3E1YnJQU2h0bVhRM3B6VzU4T20tOFRyQWQ1MkdxWThabUdxYTB1b3RNc2Y5Tk11U1FSc19vdldCR2hKaHd4ZEN0eVlCOE52c0c4ZWN4YUFleFdya3NfampUMGVFVEh2RDk1c2lWQTNPMjZVY1FwRm1VMUt3S29oYmtqY2lTYW9hVmQxOUlpQ3NEX0pBUjNYbUNqRE9WNHA1aW9UUzhoamhSMXFT?oc=5)
-
----
-
-### [BDR Pharmaceuticals launches generic version of oral cancer drug Ibrutinib](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2w2enNmd1VKMm5uek5yeEk1WVh4MkRoQkRFVV83emZQRHNGcVNraUNQV1JESVVyMFJuT1FpY0x0UXE0UEFpQkpkTFpIRTFyRXNGSTFsQ01VUm9MOWhHRXQ5TERxeG0zWWZDS1RYN2RPLTBLLU9SVDhXMXppbWUyeUEtS3lBbGxmalJYVlkyQXZsaHBfbVZ0NWZUMGhsUl9DLV8yWGlKZUR5MDVHMmdSVUtHSE1XVlg3Vk9CM0tkZ2RCLWRwQmlRNDVrUXJUYnZ2WjlWNzgtX2I?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [BusinessLine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2w2enNmd1VKMm5uek5yeEk1WVh4MkRoQkRFVV83emZQRHNGcVNraUNQV1JESVVyMFJuT1FpY0x0UXE0UEFpQkpkTFpIRTFyRXNGSTFsQ01VUm9MOWhHRXQ5TERxeG0zWWZDS1RYN2RPLTBLLU9SVDhXMXppbWUyeUEtS3lBbGxmalJYVlkyQXZsaHBfbVZ0NWZUMGhsUl9DLV8yWGlKZUR5MDVHMmdSVUtHSE1XVlg3Vk9CM0tkZ2RCLWRwQmlRNDVrUXJUYnZ2WjlWNzgtX2I?oc=5)
-
----
-
-### [From a small, painless bump, the man discovered he had penile cancer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
-
----
-
-### [Key facts: ONCY sets 1-for-40 split; expects colorectal data, plans Q1 anal cancer study](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGYxWFQtZ1lrbk9nTVg3ZVNwdlllajB0Q3Z6ZEFsSjR6Zml1eWxqVHE2a0Y2ZUlhLTdtbDNWcHM5UmlReDdJM3MtTjFqVlg3WWFPQTdYRzBpc0picUlpTWZ3ZlRVbTNiUnFTcmZkbHRXNzN6dEhNTzlld3Q0WUhCWG1kMEtUMHlaT1g0R0ZDTFpaOUV6NUdRQkpiVzl5QUFUR1hybHo4TzhabFZIS3h0b0V5MDI1UUtIUnc3OTU0ZkVsckxhVGI2SlNRQ1lTQTNDNlJzQmVSeDJQaEl6RjJlag?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNGYxWFQtZ1lrbk9nTVg3ZVNwdlllajB0Q3Z6ZEFsSjR6Zml1eWxqVHE2a0Y2ZUlhLTdtbDNWcHM5UmlReDdJM3MtTjFqVlg3WWFPQTdYRzBpc0picUlpTWZ3ZlRVbTNiUnFTcmZkbHRXNzN6dEhNTzlld3Q0WUhCWG1kMEtUMHlaT1g0R0ZDTFpaOUV6NUdRQkpiVzl5QUFUR1hybHo4TzhabFZIS3h0b0V5MDI1UUtIUnc3OTU0ZkVsckxhVGI2SlNRQ1lTQTNDNlJzQmVSeDJQaEl6RjJlag?oc=5)
-
----
-
-### [Avoiding Overtreatment: Darier Disease Mimicking Squamous Cell Carcinoma During Mohs Surgery](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
-
-2026-12-29 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">squamous cell carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “mantle cell lymphoma” (L2)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUDFVa3BETFZGRGZlb2lkcGt4WnhfMDFXWnh0V0xSQTZGR3NVay0xUWdJeHJnTDNydE9iMGFQMlQtQ1A5OWVZb0hGY25ua2FPeVNUUm9JOVRaSXBuSXg3Q0kzZm5RYTczOTYtVkp5cUJjVnh0aHhsaWpxUHZrbkkwMDhKeS1TM2JXcEZmdmxhUHRvT1g0MklUb3lKVXJybFBtVTdlR0JVU2w5LVVzYXE4LVQxYTZpaUxNUTFiLURIcVgxbHVB?oc=5)
 
 ---
 

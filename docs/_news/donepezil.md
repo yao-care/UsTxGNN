@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Donepezil News
@@ -119,6 +119,16 @@ Source: [Gazeta Express](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [BBC Science Focus Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZoQUlBSWVqREllUC16ckpQSFFhcVRPbFk3WlVwYXlMcUtMTm96WVh0ZUF1VWNMdG9VaDlsb3JCNF9lZjJ6V2dINEVNb3dyWlNqVEdCNXNYUVhqZnZCQ3IyLTFKM1hJLXUtMm5pbHMwSFhFVGlKM3VJb212Qjd3cmxDMHJIbFZNSldjVGw2Um01Q1gyY2JoYzVGM0t6anozTGc?oc=5)
+
+---
+
+### [Why Scientists See Promise for Alzheimer’s Breakthroughs After Years of Failures](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTEIzb2RZRm5kREZVbmZyZ0RTYzVEaHA3c3o1U2VWLXVKRE9jLXR0MXhyVDdMZ1NzWlhKcmxSN2VzVGx0RUh3QzdOaExkOGNCb19JRk1XMW00LTZsZkpRVW5xNDMzMnFhTWpzamdWakY1M1M4VUJBeXhCNXdTa3l4bDRVM01IMWJDV3hpOTBWNkVtZHItN0tQS1ZpeWIwdlRrRm8xbjZRc0tmZU82WEFybXhqTzZuTFdOekIxR2FvNA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [WSJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTEIzb2RZRm5kREZVbmZyZ0RTYzVEaHA3c3o1U2VWLXVKRE9jLXR0MXhyVDdMZ1NzWlhKcmxSN2VzVGx0RUh3QzdOaExkOGNCb19JRk1XMW00LTZsZkpRVW5xNDMzMnFhTWpzamdWakY1M1M4VUJBeXhCNXdTa3l4bDRVM01IMWJDV3hpOTBWNkVtZHItN0tQS1ZpeWIwdlRrRm8xbjZRc0tmZU82WEFybXhqTzZuTFdOekIxR2FvNA?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnVGQXFlVWdMcnBpSjMwR09nMUFKMzJqRjRKNUdxNXdFV0hSd1lyQV9Dbmw3WjNNQVZSdlpxWXkxLUlTdDJKdm1EcWVLbU9kQWgwN3VDWWhTa3pfZFp0U2VxWW1PUURCREY0ZHFTQk80bWxfbk5QaVZPckNHaFVkZTgtcU1Jb0dSa3Jxa2R3MDNHTlExSzdZWmNiQnlqWmVCcUViQ1FvbWE?oc=5)
-
----
-
-### [One simple weekly habit could cut dementia risk by up to 67%, study finds - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlbSAaIBQVVfeXFMT0tTRlNNUjZhY2djaS01a1FaX0RXbzdVU1VJcjJzalVTVU90cnZJcjZuOWFGSUViaWNwdGt2djdkcXl5enkyNG9fSTZZQUktWlNZUV9ZbHgteTBMdFdYRmtZV1dlWEUxSjBaNEJtNTFsemFmQ1gyTVBfREd3RjlSdjJSYndoVE0tU29NbS1laDRYd1lUbU5nRmVrdE44eFhuajJ3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFJBT2RIOUItbG8wNy1PX3ZZQWRWSDBydWxRejZBU3ZyNFd0UmwwT2c3dG9Yc3NfMmowWEdxWlZYVlNvZ2w3LWtQa1VCZXE1RXM2T19UX0N1VVQ2cXF3V3lPTW1MN2tZczF6SGtyZ2diZF9oazViR3cxc3lwTEMwdTV6cFlfVE1FZlJYQjRmNHg0NlkzY2M4Tkd3dlbSAaIBQVVfeXFMT0tTRlNNUjZhY2djaS01a1FaX0RXbzdVU1VJcjJzalVTVU90cnZJcjZuOWFGSUViaWNwdGt2djdkcXl5enkyNG9fSTZZQUktWlNZUV9ZbHgteTBMdFdYRmtZV1dlWEUxSjBaNEJtNTFsemFmQ1gyTVBfREd3RjlSdjJSYndoVE0tU29NbS1laDRYd1lUbU5nRmVrdE44eFhuajJ3?oc=5)
 
 ---
 

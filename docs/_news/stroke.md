@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about stroke. 50 articles, 1 related drugs."
 permalink: /news/stroke/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # stroke News
@@ -141,6 +141,14 @@ Source: [Firstpost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmd2blg
 2026-12-26
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnY1Z2huUTAyMkdEZGVabFBFWFlJTElWX2tPbEZEVndYOFdVRWFwaHZLNmhuWHBSVUVBUGllLUxNdkJoSDdUWUNURGlRbnJ2SDN3NFdKYWVUWmxlMW1lQmlaM3F2cElBSXlCNnllYkNmZi1aSnJMVEtac1gxak9xS1BqMmQxSkdmZU5MSURicmVKRUVlb0N2VGVUT04xWVByTlZWdQ?oc=5)
+
+---
+
+### [Stroke in young Indians: Why every minute matters](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGRFSFMtc2stV1E5dzQ5MzNhZ3hTWUF1Mzd5Z3o2YldVUW1UWmZQOGhYTVBCRUt4YlVyR0xCTnc4bEpNamhzWTZicVJPUlZweU5JUV9SSGtkUnltSDREa2dkQkV5dUM5UVlTTHMzeW9zQy16dzlHcXY4bVRFS2hJaUpPdW9JN2lFeG1fajdSM0Z1NVNwX19fQjd2aW82cmc?oc=5)
+
+2026-12-26
+
+Source: [https://www.metroindia.net/](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGRFSFMtc2stV1E5dzQ5MzNhZ3hTWUF1Mzd5Z3o2YldVUW1UWmZQOGhYTVBCRUt4YlVyR0xCTnc4bEpNamhzWTZicVJPUlZweU5JUV9SSGtkUnltSDREa2dkQkV5dUM5UVlTTHMzeW9zQy16dzlHcXY4bVRFS2hJaUpPdW9JN2lFeG1fajdSM0Z1NVNwX19fQjd2aW82cmc?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ Source: [Parade Magazine](https://news.google.com/rss/articles/CBMikAFBVV95cUxNT
 2026-12-18
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5)
-
----
-
-### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
-
-2026-12-18
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 
 ---
 

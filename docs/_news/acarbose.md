@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Acarbose News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Cauliflower-Like Skin Bumps Were Fat From His Blood, and They Exposed Hidden Diabetes - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+---
 
 ### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3Jud0
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
-
----
-
-### [Chennai walkathon spotlights diabetes-related eye disease](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">eye disease</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5)
 
 ---
 

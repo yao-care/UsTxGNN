@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 3 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # diabetes (diabetes mellitus) News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Cauliflower-Like Skin Bumps Were Fat From His Blood, and They Exposed Hidden Diabetes - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+2026-12-30
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+---
 
 ### [Chemicals Hiding in Everyday Foods Linked to Diabetes, Heart Disease, and High Blood Pressure](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFY0dWxBZWEzOUxZYnI4cm9qZ044Mnc5a2xqVElCZ1RnVXZEYkwzaHd0LUl0UDY0Zkp3STdlSmJlaGFJNnVsQ19LUU1wMDNjTmF5STBrbHBYTEFkd0ZITWVSal9aaFgtYVgzSnZTb3VqbzM2dEs4emgxM1c1MGlGLV9ZdHF3TGZKNzhiWGVocElyRC16OVg1Y1JHMzgwSXJCYS1JWTlpWXBxZ1cyWHpfeHVTbUlaQi0x?oc=5)
 
@@ -422,14 +430,6 @@ Source: [NYOOOZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6Vz
 2026-12-14
 
 Source: [Oxford Academic](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkd6UTVfNjI0Ujh1RklRSzFUVUlJc1c3bTdsUk1DSTd2bTYyaTV0V1hDcXdpbmQ0ajZGQnpRN1BUbEFBR2xMQkFHNjdPYVVBYWVVTXJxNDRCQ3p2Q0hEc3ZOOU93U2dFaENjV3VON2RKU2p2Wmh2Tmh3SThjNmZsVVRWbmFxamVQdmRZVWZlSGxKZw?oc=5)
-
----
-
-### [Mental Disorders Linked to Higher Mortality and Hospitalization Risk in People With Diabetes: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5)
-
-2026-12-14
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5)
 
 ---
 

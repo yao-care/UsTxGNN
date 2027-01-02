@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 50 articles, 2 related drugs."
+description: "Health news about heart failure. 49 articles, 2 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
+<strong>heart failure</strong> currently has <strong>49 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,15 +31,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (50)
-
-### [30-Year Study Challenges What We Thought About Ultra-Processed Foods](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lxUWVKb3Nmbm1qdHZfc1VlWHNUT05pMXdaaEtCWWNaT3RrMGJObVpadnV6Y3hPeXU0dllXcTlxUk9HeEdzU1pnQVBoRUVJbXlTVUllRTZQYWFianFaR2VKa2E3RWR5OWlDczRCVnd3ZERUQkhOUm1sUXU1d3U2emFOWW9xTk9rS0MtS2RMZVZmMU11Qi1WdUY2cm1kNWFHNmFsdWpJM0h0SGtJM2g1cm5sZk4?oc=5)
-
-2026-12-29
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2lxUWVKb3Nmbm1qdHZfc1VlWHNUT05pMXdaaEtCWWNaT3RrMGJObVpadnV6Y3hPeXU0dllXcTlxUk9HeEdzU1pnQVBoRUVJbXlTVUllRTZQYWFianFaR2VKa2E3RWR5OWlDczRCVnd3ZERUQkhOUm1sUXU1d3U2emFOWW9xTk9rS0MtS2RMZVZmMU11Qi1WdUY2cm1kNWFHNmFsdWpJM0h0SGtJM2g1cm5sZk4?oc=5)
-
----
+## Related News (49)
 
 ### [Heart Failure Links Were Strongest With Obesity in UK Biobank Study](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY29oWEphZHViU2twb0p0M2k1SlhJVnQtT2tPY1R2S01tOHJPWlliZjhZTWoyaTdHOFJBNEt2WTNjZXltb2VtankxeHJMbkllaVRHN2QzdElIbXZWQ1N0VDIwLW1NMzJKNHB4UFQ2QTFTTDcyNjNDRVNadXR2aTlhOGtMY2RaRy0tUEFfS3lCOHhuQXE5OFhB?oc=5)
 

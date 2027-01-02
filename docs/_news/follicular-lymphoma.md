@@ -3,9 +3,9 @@ layout: default
 title: "follicular lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about follicular lymphoma. 4 articles, 8 related drugs."
+description: "Health news about follicular lymphoma. 6 articles, 8 related drugs."
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-02
 ---
 
 # follicular lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about follicular lymphoma?">
-<strong>follicular lymphoma</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
+<strong>follicular lymphoma</strong> currently has <strong>6 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,23 @@ This page brings together the latest health news about “follicular lymphoma”
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Real-World Outcomes With CAR T-Cell Therapy in Follicular Lymphoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+2027-01-01
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+---
+
+### [New Chemo-Free Option for Untreated Follicular Lymphoma: ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+2026-12-31
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+---
 
 ### [High-Risk Features That Prompt Early CAR T-Cell Referral in Follicular Lymphoma](https://news.google.com/rss/articles/CBMirAFBVV95cUxObUhVLUc4STF0YmtxTWVsellBNWliUTNCdTRDNGtGNlpOT3pNWXc2VTkzd3hyMDNnZHZLcFJWS3pPeGdXSDkwaDlVbnFSLTVqQmhCUzB4eFdUc3dELXUwaGFfQUpuMGxZSkJtUlpZa0ZXQl83UUxsOE5MMGRadEpGRDlsLUROTF9SenVvUHprSElrSjh6d0xzNTBPbmREZ3pEVGtjSzdoOWpkYUI4?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Platinum. 10 predicted indications."
 permalink: /news/platinum/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Platinum News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Platinum with the latest hea
 <span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [SteamboatToday.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
+
+---
+
+### [High Tumor Burden, Bridging Therapy, and Cost-Effectiveness of CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2pYalNmUD
 <span class="news-basis">Link: “oncology” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
-
----
-
-### [The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
-
-2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart disease</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “urinary bladder carcinoma” (L1), predicted indication “infiltrating bladder urothelial carcinoma” (L2), predicted indication “non-invasive bladder urothelial carcinoma” (L2)</span>
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5)
 
 ---
 

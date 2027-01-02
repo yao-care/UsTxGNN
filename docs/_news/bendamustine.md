@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bendamustine. 10 predicted indications."
 permalink: /news/bendamustine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Bendamustine News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Bendamustine with the latest
 <span class="news-basis">Link: “cancer” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [SteamboatToday.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnhaczFjTzlCcHBFREtWSklITWhXdEZHRlV1LWNqMVFTZGpDekotSEtaaUd2bW9ybTk3Z0tFV1RmeU52SlpxcnRMWkhJdU9tXy1MQTl2TmNTcjZ1Rks3cjZ4bnRyTkJZMjVvdTNocmFqQm1OcUVZdUs3SmxVaUlFRzFpdFVSWTdUeUYzX1diR1BlZnNmanVEQmFqS0xSQzNYVEliU1Bjdw?oc=5)
+
+---
+
+### [High Tumor Burden, Bridging Therapy, and Cost-Effectiveness of CAR T-Cell Therapy](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
+
+2027-01-01 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “mantle cell lymphoma” (L1)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwNjRISDVLVDdKbXRYcDhhaXhaQjIyaG9wMEVFTlJvSXNNcGZXdjltbjhKakZGem42ZjlBZ2IzZkFROXRubEVVS21VQWdTd29uVEZPZUVDNmRlbDl3eUhhUTVvajdWZE5JOEZKM1BVeTR2WUdVQWVlSW55YTdJTlpDdDR2a2RRUjBxQVFJX1N2YUpwdWRzcGRWZmR0R0lkSEE1NlY2bm42?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE81dVR
 <span class="news-basis">Link: “oncology” → predicted indication “mantle cell lymphoma” (L1)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3poQ2Jxb1RDZTFnWWxTcXJ5OEZ1bTVXMXlmS3pGb2gyMlhzcGpMczFBM1dFaWExNVhkbFl0eDNNYmRNQ3FXa1NvRGZHV1NJWHU3VXY0S25iMmx6bERwN3kySWRBZUg2WURWZXJlczA3TE9QSW1rZEpqMk1WTkFNalpYdzAzdHFOZ01ZVHRHUTRFOVVKTHdsRkxhOXdmNmVVS2VCN3ZpOXVSUUhUb0haZEVZakxqQQ?oc=5)
-
----
-
-### [TRANSTHERA-B (02617.HK) Completes First Patient Dosing in China Clinical Trial of TT-01488 Combination Therapy for Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
-
-2026-12-29 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
-
-<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L1)</span>
-
-Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVVfSEdickVack1teFAwQTBfTjJFeW95d2pPVkhWZWhOaU5ZQ25BUlBNc0ZvaFhpUWgxcHdfZDVIaUZmYThYaHduMGs1WHhxTzdJWVNqa2JmcWRaUFlMTVNGVWVkanhVaU9EVW9TeW95SjhJanQyUVByREFOS1EycS1RS01Tdw?oc=5)
 
 ---
 

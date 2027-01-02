@@ -3,9 +3,9 @@ layout: default
 title: "lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lymphoma. 44 articles, 7 related drugs."
+description: "Health news about lymphoma. 47 articles, 7 related drugs."
 permalink: /news/lymphoma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about lymphoma?">
-<strong>lymphoma</strong> currently has <strong>44 news articles</strong> and 7 related drugs.
+<strong>lymphoma</strong> currently has <strong>47 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ This page brings together the latest health news about “lymphoma” and lists 
 </ul>
 </div>
 
-## Related News (44)
+## Related News (47)
+
+### [Real-World Outcomes With CAR T-Cell Therapy in Follicular Lymphoma](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+2027-01-01
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNG0wNmtmNTlRYklBeWNuYjVRdVpTSXNTOVpYSzZIVzhCTmVJQ3Z6RlRBVnBIN25ZMnlZaVY2UFZJRnBRSHppc1pZeGsyX0lNbDJ3dTNQbU55N1RjRlVnRjN4cmZ6bUxneU13dDZWM3doZlMwU2lOSFJyVVlZQWNhNEFKbmg3a3l0TzRXUGdwdEN0WGtQbEZyLVMzTQ?oc=5)
+
+---
+
+### [Top 5 Non-Hodgkin Lymphoma Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
+
+2026-12-31
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMid0FVX3lxTFBjdGJhTmZFcXBxTnUxMjgzZlZ1cUxZVW1leGxTRGVfanhSbk1tbGhaSm5fMUtDNW10TU5TOE5fcmNXeG5wanNKa3c4UlBLdmhqb2pmaGg5NS1Tb0h6bEVBclZUcmlocHozd3ZoQ2Nxci1sdVJlLTFR?oc=5)
+
+---
+
+### [New Chemo-Free Option for Untreated Follicular Lymphoma: ASH 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+2026-12-31
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQzkwbk1KY0pOdUxWU2gwZE0wUFhzWnpFVWpVaGxIX2VOUGFHcWIzM0ZXMGZfSGVUVVhzMU1oVjM1WHI3S3hrRF9NQklmRHpnZV8ySUhHenZ0TWpwNmxaa09EMTE0Sjc4aTk3Y015WmdZRDRRako1V0RkS0ZLMkY3bWRGajhZVEdiV3FLOVdnNGlCeFlJckdYU0ktTzNQYlJ2YnI1b0Q0ZVFzQQ?oc=5)
+
+---
 
 ### [UTSW team identify mitochondrial protein FAM210A as drug target in B-cell lymphoma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0l4WjlnakItUV9ZTnhMNi10WTJ6aXRiNXNfdzQxWnpSZ3Zlb3hseldVVVVpWG9OaE5mdHRtajBtUVF2ck5WcG5JS0VLZ0FGSlRyb1oxbmNkbG9CazlkZjlFXzJ5UzljUDdLa05UUlNaSk9heGhUM282TjhvUHN0LXhEUklFX2g3Q0ZV?oc=5)
 

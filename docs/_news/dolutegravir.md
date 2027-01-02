@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dolutegravir. 3 predicted indications."
 permalink: /news/dolutegravir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Dolutegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Dolutegravir?">
-<strong>Dolutegravir</strong> currently has <strong>48 news articles</strong>, with 3 predicted indications.
+<strong>Dolutegravir</strong> currently has <strong>47 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Dolutegravir with the latest
 <p><a href="{{ '/drugs/dolutegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (47)
 
 ### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
 
@@ -504,16 +504,6 @@ Source: [Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxN
 <span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
 
 Source: [Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
-
----
-
-### [Global Delphi Survey Backs Advanced HIV Disease Term Without Dropping AIDS](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">aids</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication; “aids” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
 
 ---
 

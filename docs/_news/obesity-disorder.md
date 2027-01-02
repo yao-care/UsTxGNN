@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about obesity (obesity disorder). 50 articles, 3 related drugs."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # obesity (obesity disorder) News
@@ -47,6 +47,14 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJ
 2026-12-29
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1A4LWFqYV8wUTRxMzdxa0IyTm1RQXRXTnhWWnFNejN0UEN5ZF9sZmdPUGRjMmZDWHpROTBISC14U0x6MF90dEpYN3ZPd1kwTFh2Z1F5XzlHTXZ2MHFWUjZXOVNGVXo0ZlI1dWI2c3oxRUFMSHlycE1vZzR5NVZfeXlwbkRMUlhzYzJseXU5VW9zSWlIOWNCeEhpWFJDYW9Vc3NxYzdBVkFDQQ?oc=5)
+
+---
+
+### [Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
+
+2026-12-29
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
 
 ---
 
@@ -423,14 +431,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVjRRNlVNYk
 2026-12-04
 
 Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVJlVmt4TXhibzBZNjdXMk9MeV83ekY0V0szRXJJSDNieTd0bDlMZ2JSYmQ3N0JUeF9MWEY5NEtxZVhTUTBpSFd3eUQ3OU9fRXhpZHVhT2FKODM0T3R2d0tFcElJLUtFRS0zZUUwejU2bEVUcUE3Y0V3ZlRVWU9oVGFxTVJZZGVPbDVIOXBETV9QRWk3T2VvYjRlS1Q?oc=5)
-
----
-
-### [Can Precision Medicine Guide Obesity Treatment?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTRZdVEyZTlGcFRHQVEtc0hBZjBPRlR5Q2R0dUZyMlowSWFWNGVaSi1QNVdhM0pkMjRQT3djVWtoQ1dqelh2dVNVdkV6elNYRWNSSHFmOFVSN25VdlNIWENoQmQ1ZXpkTWNiREhFN2JFbWZfbml4TW0wSEg0MmgtWlRpbnl0d2NFTTg2TjdZYnBINTB3bFdOVFlOTUE?oc=5)
-
-2026-12-04
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTRZdVEyZTlGcFRHQVEtc0hBZjBPRlR5Q2R0dUZyMlowSWFWNGVaSi1QNVdhM0pkMjRQT3djVWtoQ1dqelh2dVNVdkV6elNYRWNSSHFmOFVSN25VdlNIWENoQmQ1ZXpkTWNiREhFN2JFbWZfbml4TW0wSEg0MmgtWlRpbnl0d2NFTTg2TjdZYnBINTB3bFdOVFlOTUE?oc=5)
 
 ---
 

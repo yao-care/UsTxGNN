@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vitamin A. 10 predicted indications."
 permalink: /news/vitamin-a/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Vitamin A News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Vitamin A?">
-<strong>Vitamin A</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Vitamin A</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vitamin A with the latest he
 
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Vitamin A crucial to boost immune system: RpCC Administrator - Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sOVNldFoxWXI3bVdfSUMwbWp6djAyYV9DT3Yxak1OQ0VLSm5TeFlGdTBOYmg1OXRmaldrYjlRUF9ZaDA0aXpEQldSa2JqNXk1?oc=5)
 
@@ -161,16 +161,6 @@ Source: [bdnews24.com](https://news.google.com/rss/articles/CBMiT0FVX3lxTE95Mjk0
 <span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPd0lWakRFMWluelVjUDdXU0dLN3piM2VJNnFQY0M4aVRITFJ1VGZkQmR0VVFfRGFRNFZ6cXFidHl4c0VEZXdWcFVfYjJxVWsxYlZEbWR3ejVZS3dHX0w3YjQtV3k3MjBIWlZiV0tWVFZweXZrbG9qbWIwNE5UaUE1aQ?oc=5)
-
----
-
-### [Can Tho launches the second phase of the high-dose vitamin A supplementation campaign in 2026.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRF8tQV85ZUJSZmx1SEgzS2s2XzVNZlVZNk9RLUs0VXgzMUVZd1kyTEM4V2Y4TXEwUHBtNHRyUXNwTjdqMlhwSjdRZXhLWlNfRnNnb3Vac2I2eUt0RklwMG9KLVIyTmtlc3RKNVlrVHI0cnlNWGlhTkNRdnZnRWM0TDdRSXowN0I3b0g1RFN2RmlqVGN4?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Vitamin A</span>
-
-<span class="news-basis">Link: “vitamin a” → the news mentions this drug</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNRF8tQV85ZUJSZmx1SEgzS2s2XzVNZlVZNk9RLUs0VXgzMUVZd1kyTEM4V2Y4TXEwUHBtNHRyUXNwTjdqMlhwSjdRZXhLWlNfRnNnb3Vac2I2eUt0RklwMG9KLVIyTmtlc3RKNVlrVHI0cnlNWGlhTkNRdnZnRWM0TDdRSXowN0I3b0g1RFN2RmlqVGN4?oc=5)
 
 ---
 

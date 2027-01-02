@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Bushwick and Williamsburg have the second-highest gonorrhea rate in NYC - Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+---
 
 ### [Doctor Punam warns never ignore heart attack sign many mistake for indigestion on Hogmanay - Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
 

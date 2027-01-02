@@ -3,9 +3,9 @@ layout: default
 title: "gout News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gout. 23 articles, 8 related drugs."
+description: "Health news about gout. 27 articles, 8 related drugs."
 permalink: /news/gout/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # gout News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about gout?">
-<strong>gout</strong> currently has <strong>23 news articles</strong> and 8 related drugs.
+<strong>gout</strong> currently has <strong>27 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,39 @@ This page brings together the latest health news about “gout” and lists the 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (27)
+
+### [Acute Gout Masquerading as a Football-Related Toe Injury Despite Normal Serum Urate Levels](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5)
+
+2027-01-02
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5)
+
+---
+
+### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+2027-01-01
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+---
+
+### [Man with severe gout pain and swelling treated at hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+---
+
+### [A gout-fighting enzyme that cleans up its own toxic byproduct | Newswise](https://news.google.com/rss/articles/CBMimwFBVV95cUxONVBPLUNUT18wQlNyandwTnZaSi04eWdSMEppWU9WcXBSdWh4dnpVOURRQnB4bzJmZHRvVkl1SlVBa3ZyaWZQdlRVc0NBc1hMR3p2ODFjaDZDWXhjSG9HbWttaWgzMlhBd3U3MnFaV3ROSDR2Sk91MmFWMzZyZWI4X0FPei05eWVXQ010OUVQZTlIZWpFTEhtUnlWMNIBmwFBVV95cUxONVBPLUNUT18wQlNyandwTnZaSi04eWdSMEppWU9WcXBSdWh4dnpVOURRQnB4bzJmZHRvVkl1SlVBa3ZyaWZQdlRVc0NBc1hMR3p2ODFjaDZDWXhjSG9HbWttaWgzMlhBd3U3MnFaV3ROSDR2Sk91MmFWMzZyZWI4X0FPei05eWVXQ010OUVQZTlIZWpFTEhtUnlWMA?oc=5)
+
+2026-12-31
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMimwFBVV95cUxONVBPLUNUT18wQlNyandwTnZaSi04eWdSMEppWU9WcXBSdWh4dnpVOURRQnB4bzJmZHRvVkl1SlVBa3ZyaWZQdlRVc0NBc1hMR3p2ODFjaDZDWXhjSG9HbWttaWgzMlhBd3U3MnFaV3ROSDR2Sk91MmFWMzZyZWI4X0FPei05eWVXQ010OUVQZTlIZWpFTEhtUnlWMNIBmwFBVV95cUxONVBPLUNUT18wQlNyandwTnZaSi04eWdSMEppWU9WcXBSdWh4dnpVOURRQnB4bzJmZHRvVkl1SlVBa3ZyaWZQdlRVc0NBc1hMR3p2ODFjaDZDWXhjSG9HbWttaWgzMlhBd3U3MnFaV3ROSDR2Sk91MmFWMzZyZWI4X0FPei05eWVXQ010OUVQZTlIZWpFTEhtUnlWMA?oc=5)
+
+---
 
 ### [Rinehart, Hird, Gout Gout: The 2026 sport dramas that broke the internet - CODE Sports](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFdSRTNQN3FaRHAtZ1VZUWp1bWZVX1I1Q1RfLVlvQnFPV0s2d085b1FqUE1MOGNSbFYteWd0cjduTmFaUDhRVE9NZGRSOWlQVEZjRDhHb041UnJJdEpYaXZuZDVhc1VMQ0xtdklnNGVqMWlnMkxEaGdQRlJNOUE4R25SWktfSnEzRzVtb3h0cmdMc09ZaWdMNkMtUVo0NlZ0Rmk1djJxRmVKNWI2UmJnM3VBXzZ6QTBmVGFOdXoybUNWTnRzaTlRUHVNU25PdkhRZFg3aTVWd2MwcHNMd2hCbXlZbFN1VUN6MWdsS0pTSW4?oc=5)
 

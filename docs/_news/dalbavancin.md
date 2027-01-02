@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (25)
+
+### [Mathieu Croce has Pfeiffer's glandular fever - blue News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHRCeGxyY0NSNWd0eDh1c2FKX01nOWxydHhFZnRQSHNJaXpUeGhadEctdGRGMGlZd0F5ZFg2OW00UklscTdWVU9OS3hpalVIUGRTZm00eEhoSi1udi1QV3FYdzFnWFlpZ2s0b2tiRGgwTEF4Z2pqR3c5aVhBd2xGNzNkUHFzNzE5dnp4U0c1Nk8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">glandular fever</span>
+
+<span class="news-basis">Link: “glandular fever” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [blue News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHRCeGxyY0NSNWd0eDh1c2FKX01nOWxydHhFZnRQSHNJaXpUeGhadEctdGRGMGlZd0F5ZFg2OW00UklscTdWVU9OS3hpalVIUGRTZm00eEhoSi1udi1QV3FYdzFnWFlpZ2s0b2tiRGgwTEF4Z2pqR3c5aVhBd2xGNzNkUHFzNzE5dnp4U0c1Nk8?oc=5)
+
+---
 
 ### [The 'mono' virus — a key trigger for MS — may push immune cells into overdrive - Live Science](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0RSdTczMjRJb2xhQXZpRnp2cGJPR0FfcFlHWng3SFQ5elNtb3NkQ3BBX3h2LTBJWjJSZ0xEZTJtUFhNVE5zNlZ0eFBpX29FZ0c0RHZ6V19ET2pJcVljWGNQTFNielVuTjdYU0JOdmtlMXpMbU41dDhNdGcwbHJscnI1dU1oQmR4UTNLcUJEbEdmbkVDSmNxdU5rTWd4R2toYkRtcmdmc0xpTDRhd1hSUUVxWlk0XzNjQnFlRE93?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cyclosporine News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 </div>
 
 ## Related News (50)
+
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
 
 ### [Trump's Hunt for Dirt on Ilhan Omar Goes Off the Rails as Feds Hound Woman With a Brain Aneurysm, Then Come Back for More - Atlanta Black Star](https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEMxUnBhTHhUNmRkTFRPV2RldEp3aTZlcWtaOXZwT3p5aUxHbHBpdS1aQVVwX1UzWjBQMnFnOUNpLXc2QkctaFR0SUZfTGFFVVYtMENqc0p4T2ZKWjhvZHFadVVQWlRqRjlPel9Jek1OYVdlMFcxdFN0dWVYQ3FjRG1XTUd2a2tlZmdVaGJmZEpkNlRMNEx4S1NR?oc=5)
 
@@ -528,16 +538,6 @@ Source: [IndulgExpress](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT2h
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikgJBVV95cUxQdHA0RGg0ZldjV0hkZXBGQmNtT0RVRjB3YnBfYUNKcTJMcmdoR0R1M1ZFTVpldzdBWHdweU9YWlN3QXNOMHNJUmFrWWlxd1ZuMU5jWUlLZ2Q0N2ZqY0dMYUVLU05HZ3BqMzcwYXdVcElWTlV3bklhaXh0M2stYm55N09mSGdqTXMzdlliUDlacm1PemR4SkRtQXdfdkdzcVgwU2s2b0cxWFNZWjkwZHdzOVc3TkJuYUxtemZXNUtMMEZ1V2tNMG0xRktKVDB6OVE5NVJReGJnUWo0VEpUUkVQNkpqejJrQ19SaTdzWHBZQzR4cjBITzRsSGhlbUxBaFdYM0ZfUnZYa0RRQWdMdl9wa2FB?oc=5)
-
----
-
-### [Penélope Cruz could have had a brain aneurysm - Morning Honey](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTlYaUVyVTB6bkw3cHNickRXV2Q2aEQtWm90NjZxRGVPRHJvMXpxeFNuME16bzRjTVlqTjRGZlM1QWhlY3RRNnBiajcza1dUWkVmak5EUWRYaGNkQUUwRU1DdEI2SVViZXp3cWlLLUxJa0JTZ1pxbXktcFlxYVpZelpOQ3phR01YR29ocTZuUkFFajI5Q09PSkowdUh3UlU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain aneurysm</span>
-
-<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
-
-Source: [Morning Honey](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMTlYaUVyVTB6bkw3cHNickRXV2Q2aEQtWm90NjZxRGVPRHJvMXpxeFNuME16bzRjTVlqTjRGZlM1QWhlY3RRNnBiajcza1dUWkVmak5EUWRYaGNkQUUwRU1DdEI2SVViZXp3cWlLLUxJa0JTZ1pxbXktcFlxYVpZelpOQ3phR01YR29ocTZuUkFFajI5Q09PSkowdUh3UlU?oc=5)
 
 ---
 

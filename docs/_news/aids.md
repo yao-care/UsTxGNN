@@ -3,9 +3,9 @@ layout: default
 title: "aids News"
 parent: Health News
 nav_exclude: true
-description: "Health news about aids. 39 articles, 9 related drugs."
+description: "Health news about aids. 38 articles, 9 related drugs."
 permalink: /news/aids/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # aids News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about aids?">
-<strong>aids</strong> currently has <strong>39 news articles</strong> and 9 related drugs.
+<strong>aids</strong> currently has <strong>38 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ This page brings together the latest health news about “aids” and lists the 
 </ul>
 </div>
 
-## Related News (39)
+## Related News (38)
 
 ### [Neymar aids search for missing Santos goalkeeper Diógenes - The News Mill](https://news.google.com/rss/articles/CBMilAFBVV95cUxNME1fV3o5N21yVEtJQWVCVDVZaVVrMG5wZjdGeWRxWVdGemFfbEF6eHJMNEpHT1B6ZFFzallOLWlBQUhNREZyN0lET3RVeDlCMVFLVkdoNHdzRERTemVsaTVBTXRzT2FEbGNhZlR6TlBLQzZueUllYWE5QnN0ZHM5SktKYlVTLUJIVUdSZUQ2d0VJdGJi?oc=5)
 
@@ -348,14 +348,6 @@ Source: [Beebe Healthcare](https://news.google.com/rss/articles/CBMiugFBVV95cUxN
 2026-12-03
 
 Source: [Daily News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXdHeXdXX3lkZVdESGhGSE93aGh1Uk5mblRFNUVaM0FyMlc2cURKcWRaZjNncUc3QkVRZ3h4bTRMWjJXVGRFNlBSb1p6N0ZCTnQtLXptU1FLaWZpYnhsTGU1THMyd1ZCb1J1NzlFeFhmZmFmOEV1Wk41elNpbDFfWXp2NzBlSWI3Vm16X1AwTlBmUlRFdWd2dQ?oc=5)
-
----
-
-### [Global Delphi Survey Backs Advanced HIV Disease Term Without Dropping AIDS](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQUURSR2ZJVzltTU4wVkFycHh4ajRRNVhCZUN4T21oLTJxZmZ1UjRhYXNablVIWlk0amxMVzU3N2MzeFJISVhXYWFsZy01elB1NkkyTG9vVTZsd1RIdVVjZUV5MUJvbnQyb0NKdVZTOUZQU2IxUUNTY0FHd3ZWQnNwQWNFVThHbVZtN3ZVcnFEUnI0TXVZT2VGbzVPbDg4cjM3?oc=5)
 
 ---
 

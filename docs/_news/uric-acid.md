@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Uric Acid. 4 predicted indications."
 permalink: /news/uric-acid/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Uric Acid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Uric Acid?">
-<strong>Uric Acid</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Uric Acid</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Uric Acid with the latest he
 
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Not only beer and alcohol, this drink also increases uric acid](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzZQZkhhajN5VUpURmVwNHJnMmE4U25JZk9JQVNXOUJWczYwT1hBNmx0VTNNbU02RTRJTEVoUm9SX21HVldueFlHNUgzeGVhMm9ncXFpc3k4d3F0TXVrNWowaGpYeGtHRS0zV1R1T1pnNElsZXlQZFdPTkI5S1lGTGFESXlmN21qMWVCbWZMRWd5Q3RUTlZZcHRvZGZIamZYNzZQcnJ3?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Uric Acid</span>
+
+<span class="news-basis">Link: “uric acid” → the news mentions this drug</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzZQZkhhajN5VUpURmVwNHJnMmE4U25JZk9JQVNXOUJWczYwT1hBNmx0VTNNbU02RTRJTEVoUm9SX21HVldueFlHNUgzeGVhMm9ncXFpc3k4d3F0TXVrNWowaGpYeGtHRS0zV1R1T1pnNElsZXlQZFdPTkI5S1lGTGFESXlmN21qMWVCbWZMRWd5Q3RUTlZZcHRvZGZIamZYNzZQcnJ3?oc=5)
+
+---
 
 ### [Experts guide eating oatmeal for people with high blood fat and uric acid](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmZCQXcwSG9jbFZEM3Rmckd6Si02SWN5ZzBPUWVqdjM4aV90LTJJQ0FZS0xWcy1Fdzd1cXZGeDlGbmpXYnVJb1c0RGdKNUpYYWN4ZkhpMjdpQTJxTXMwajZuV2k4RGs5UkREcUN0NGllNHI5dElYa01FWk9OdzB1bE5uYmliVGYtLTJOeG9wMURCODdYS194SmtuU2VlMm0wNUN6UVo1WlJmVk5seGJKaQ?oc=5)
 
